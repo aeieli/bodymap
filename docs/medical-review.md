@@ -4253,14 +4253,14 @@ The English pages show the text below, written from the Chinese above and the En
 
 #### Percussion tenderness (`percussion-tenderness`)
 
-- [ ] Everyday words: Hurts when tapped; card: A gentle tap / hurts deep inside
+- [ ] Everyday words: Hurts when tapped; card: A gentle tap / and it hurts deep down
 - [ ] Definition: Pain deep inside that appears when a doctor lays one hand flat on an area and gently taps the back of that hand with the other fist. The place checked most often is on the back, between the lowest rib and the spine (the costovertebral angle). This is also called tenderness over the kidney area.
 - [ ] Mechanism: The kidney lies just under the costovertebral angle. When the kidney is inflamed, or swollen because the urinary tract is blocked, the force of the tap reaches the kidney and causes pain. Doctors usually press lightly with their fingers first, and switch to tapping only if pressing does not bring out pain. This sign is not only found in kidney disease. It can also appear with other problems, such as an inflamed appendix lying behind the start of the large intestine. So it can only be used as a clue.
 - [ ] Examples: Acute kidney infection (acute pyelonephritis); Kidney or ureter stones
 
 #### Colicky pain (`colic`)
 
-- [ ] Everyday words: Comes in waves; card: Wave after wave / tightens, then lets go
+- [ ] Everyday words: Comes in waves; card: Wave after wave / tight, then easing
 - [ ] Definition: Severe pain that comes in waves. Each wave builds from mild to a peak, then slowly fades, and after a short break it comes back. The classic example is renal colic, caused by a kidney stone stuck in the ureter (the tube from the kidney to the bladder).
 - [ ] Mechanism: When a stone is stuck in the ureter, urine cannot drain, so the ureter above it and the kidney are stretched. Pain from internal organs mainly responds to stretching and muscle contraction. The pain peaks each time the wall of the tube squeezes hard, and eases between squeezes. A blocked bowel is similar. The bowel above the blockage is stretched by food, fluid and gas, and the pain rises and falls in waves. In the end it may become constant.
 - [ ] Examples: Kidney stone pain from stones in the kidney or ureter (renal colic), running from the side of the lower back to the lower abdomen and groin; Blocked bowel, or bowel obstruction (belly pain that rises and falls, with bloating); Gallstone attack (biliary colic)
@@ -4379,7 +4379,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 #### Allodynia (`allodynia`)
 
-- [ ] Everyday words: Even a light touch hurts; card: A light touch / is enough to hurt
+- [ ] Everyday words: Even a light touch hurts; card: Just a light touch / and it hurts
 - [ ] Definition: Something that would normally never hurt, such as a light touch, clothes rubbing on the skin, or something slightly warm or cool, now causes pain. It is also called touch-evoked pain.
 - [ ] Mechanism: Once the nervous system has become sensitized, the nerve cells in the spinal cord and brain that process sensation become overexcited, and signals that would not normally cause pain are treated as pain. What changes here is the kind of sensation, from feeling a touch to feeling pain. This differs from hyperalgesia, where something that already hurts hurts more.
 - [ ] Examples: Shingles (a light touch on the rash causes severe pain); Migraine; Fibromyalgia; Complex regional pain syndrome
@@ -4393,7 +4393,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 #### Phantom limb pain (`phantom-limb-pain`)
 
-- [ ] Everyday words: Pain in a missing limb; card: A removed arm or leg / still seems to hurt
+- [ ] Everyday words: Pain in a missing limb; card: The arm or leg is gone / but it still hurts
 - [ ] Definition: Pain felt after an amputation in the part of the limb that is no longer there. The pain is real. The word phantom refers only to where it is felt.
 - [ ] Mechanism: The exact mechanism is still unclear, and both the nerves in the body and the brain and spinal cord may play a part. The cut ends of nerves can grow small lumps of nerve tissue (neuromas) that send signals on their own. The area of the brain that used to handle the limb can be taken over by neighboring areas, and the more marked this reorganization is, the worse the pain tends to be. The pain often comes in bouts and is described as pricking, shooting, throbbing, burning or squeezing.
 - [ ] Examples: After a leg amputation, feeling pain in a foot that is no longer there; After an arm amputation, feeling that a hand that is no longer there is being squeezed
