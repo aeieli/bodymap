@@ -24,7 +24,7 @@
 **Goal**: 从开源解剖模型生成一个网页用的 GLB（皮肤、主要肌群、骨骼、主要器官、坐骨神经，节点有名字），以及可重跑的转换脚本。
 **Success Criteria**: GLB 压缩后不超过 15 MB；`regions.ts` 的每个 `anchor` 落在皮肤表面附近（脚本校验）；页脚有许可证署名。
 **Tests**: 校验脚本检查所需节点名都存在、每个 anchor 到皮肤的距离小于阈值。
-**Status**: Not Started（等 `research/3d-models.md`）
+**Status**: Complete。模型拆成 `body-core.glb`（1.88 MB）和 `muscles.glb`（2.04 MB），流程、预算和许可见 `docs/model-pipeline.md`。页脚署名留给 Stage 4。
 
 ## Stage 3: 内容数据
 **Goal**: 约 20 种疼痛术语、约 40 种常见病、约 9 项生命体征，来源于 `research/` 下的调研，转成 `src/content/` 下经 schema 校验的数据。
