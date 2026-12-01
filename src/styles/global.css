@@ -94,7 +94,7 @@ button {
 }
 
 input::placeholder {
-  color: #61778a;
+  color: var(--muted);
 }
 
 .visually-hidden {
