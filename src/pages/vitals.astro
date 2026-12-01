@@ -1,0 +1,186 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { loadContent } from '../domain/schema';
+import { SEVERITY_ZH } from '../lib/severity';
+
+const { vitals } = loadContent();
+---
+
+<Layout title="身体数值" description="血压、心率、血氧、体温、血糖等身体数值怎么分段，不同范围会有什么感觉，家用设备和手表能直接测还是只能提示。" current="vital">
+  <main class="wrap page">
+    <header class="head">
+      <h1>身体数值</h1>
+      <p>血压高了会有什么感觉？手表能发现吗？每项数值按一个标准分段，中国指南优先；其他标准写在备注里，不混用。</p>
+    </header>
+    <div class="grid">
+      {
+        vitals.map((v) => {
+          const direct = [...new Set(v.devices.filter((d) => d.measuresDirectly).map((d) => d.name))];
+          const flags = [...new Set(v.devices.filter((d) => !d.measuresDirectly).map((d) => d.name))].filter((n) => !direct.includes(n));
+          const normal = v.bands.find((b) => b.severity === 'normal');
+          return (
+            <a class="card" href={`/vital/${v.id}/`}>
+              <span class="label">
+                {v.zh}
+                <span class="unit">{v.unit.split('；')[0]}</span>
+              </span>
+              {normal && (
+                <span class="value">
+                  <small>正常</small>
+                  {normal.range}
+                </span>
+              )}
+              <span class="bands" aria-label={`${v.bands.length} 个分段`}>
+                {v.bands.map((b) => (
+                  <span class="band" data-severity={b.severity} title={`${b.label}：${b.range}`}>
+                    <span class="visually-hidden">
+                      {b.label}（{SEVERITY_ZH[b.severity]}）
+                    </span>
+                  </span>
+                ))}
+              </span>
+              <span class="devices">
+                {direct.length > 0 && <span class="tag">直接测：{direct.join('、')}</span>}
+                {flags.length > 0 && <span class="tag quiet">只提示：{flags.join('、')}</span>}
+              </span>
+            </a>
+          );
+        })
+      }
+    </div>
+  </main>
+</Layout>
+
+<style>
+  .page {
+    padding-top: 40px;
+    padding-bottom: 72px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .head {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: 700;
+  }
+
+  .head p {
+    margin: 0;
+    max-width: 42em;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--text-2);
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 16px;
+  }
+
+  .card {
+    padding: 24px;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    transition: border-color 150ms var(--ease-out);
+  }
+
+  .card:hover {
+    border-color: var(--hover-line);
+    color: var(--ink);
+  }
+
+  .label {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .unit {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--muted);
+  }
+
+  .value {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .value small {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--muted);
+  }
+
+  .bands {
+    display: flex;
+    gap: 3px;
+    height: 8px;
+  }
+
+  .band {
+    flex: 1;
+    border-radius: 4px;
+  }
+
+  .devices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: auto;
+  }
+
+  .tag.quiet {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    color: var(--muted);
+  }
+
+  [data-severity='low'] {
+    background: #8fbbdd;
+  }
+  [data-severity='normal'] {
+    background: #c9dcea;
+  }
+  [data-severity='elevated'] {
+    background: #f2b48a;
+  }
+  [data-severity='high'] {
+    background: #e0582b;
+  }
+  [data-severity='critical'] {
+    background: #c8352b;
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding-top: 24px;
+    }
+    h1 {
+      font-size: 28px;
+    }
+    .grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

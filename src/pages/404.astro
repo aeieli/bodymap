@@ -3,6 +3,24 @@ import Layout from '../layouts/Layout.astro';
 ---
 
 <Layout title="页面不存在" description="找不到这个页面。">
-  <h1>页面不存在</h1>
-  <p><a href="/">回到首页</a></p>
+  <main class="wrap page">
+    <h1>页面不存在</h1>
+    <p>这个地址没有内容。可以<a href="/">回到首页</a>，或者直接<a href="/find/">按症状查</a>。</p>
+  </main>
 </Layout>
+
+<style>
+  .page {
+    padding-top: 64px;
+    padding-bottom: 96px;
+  }
+  h1 {
+    margin: 0 0 12px;
+    font-size: 32px;
+  }
+  p {
+    margin: 0;
+    font-size: 16px;
+    color: var(--text);
+  }
+</style>

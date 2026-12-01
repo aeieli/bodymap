@@ -1,0 +1,152 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { loadContent } from '../domain/schema';
+import type { Source } from '../domain/types';
+import { shortName } from '../lib/names';
+
+const { painTypes, diseases, vitals } = loadContent();
+const sections: { title: string; entries: { anchor: string; name: string; href: string; sources: readonly Source[] }[] }[] = [
+  { title: '疾病', entries: diseases.map((d) => ({ anchor: `disease-${d.id}`, name: shortName(d.zh), href: `/disease/${d.id}/`, sources: d.sources })) },
+  { title: '疼痛词典', entries: painTypes.map((p) => ({ anchor: `pain-${p.id}`, name: p.zh, href: `/pain/${p.id}/`, sources: p.sources })) },
+  { title: '身体数值', entries: vitals.map((v) => ({ anchor: `vital-${v.id}`, name: v.zh, href: `/vital/${v.id}/`, sources: v.sources })) },
+];
+---
+
+<Layout title="版权与内容来源" description="本站三维人体模型的许可与署名，以及每个疾病、疼痛术语和身体数值页面的参考来源。">
+  <main class="wrap page">
+    <header class="head">
+      <h1>版权与内容来源</h1>
+      <p>本站为医学科普，不能代替医生诊断。文字是本站根据下面的来源转述整理的，未经医生逐条审核前，请以医生的意见为准。</p>
+    </header>
+
+    <section class="block">
+      <h2>三维人体模型</h2>
+      <p>
+        页面上的三维人体和动画片段改编自 <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy" rel="noopener">Z-Anatomy</a>（The libre
+        3D atlas of anatomy，作者 Gauthier Kervyn、Marcin Zielinski、Kousaku Okubo），以
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a> 发布。原始几何数据来自 BodyParts3D, © The Database
+        Center for Life Science（<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html" rel="noopener">CC BY 4.0</a>）；Mitsuhashi N, et al. Nucleic
+        Acids Res. 2009;37:D782-5。
+      </p>
+      <p>本站只保留体表分区、骨骼、肌肉、部分内脏和周围神经，做了减面、坐标转换和压缩；疼痛动画片段由同一模型离线渲染。改编后的模型文件同样以 CC BY-SA 4.0 发布。</p>
+      <p><a href="/models/LICENSE.txt">许可与署名全文</a> · 软件：three.js（MIT）、Draco 解码器（Apache-2.0）</p>
+    </section>
+
+    {
+      sections.map((section) => (
+        <section class="block">
+          <h2>{section.title}</h2>
+          <div class="entries">
+            {section.entries.map((entry) => (
+              <div class="entry" id={entry.anchor}>
+                <h3>
+                  <a href={entry.href}>{entry.name}</a>
+                </h3>
+                <ul>
+                  {entry.sources.map((s) => (
+                    <li>
+                      <a href={s.url} rel="noopener" target="_blank">
+                        {s.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
+      ))
+    }
+  </main>
+</Layout>
+
+<style>
+  .page {
+    padding-top: 40px;
+    padding-bottom: 72px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .head {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: 700;
+  }
+
+  .head p,
+  .block > p {
+    margin: 0;
+    max-width: 46em;
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--text);
+  }
+
+  .block {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  .entries {
+    columns: 3 320px;
+    column-gap: 32px;
+  }
+
+  .entry {
+    break-inside: avoid;
+    padding: 10px 0 14px;
+    scroll-margin-top: 88px;
+  }
+
+  .entry:target {
+    background: var(--tint-2);
+    border-radius: 12px;
+    padding: 10px 12px 14px;
+  }
+
+  h3 {
+    margin: 0 0 6px;
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  h3 a {
+    color: var(--ink);
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--text-2);
+  }
+
+  ul a {
+    word-break: break-word;
+  }
+
+  @media (max-width: 600px) {
+    .page {
+      padding-top: 24px;
+    }
+    h1 {
+      font-size: 28px;
+    }
+  }
+</style>

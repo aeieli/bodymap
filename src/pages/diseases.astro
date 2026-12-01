@@ -1,0 +1,457 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { CHAPTER_IDS, CHAPTER_ZH } from '../domain/chapters';
+import { DEPARTMENT_IDS, DEPARTMENT_ZH } from '../domain/departments';
+import { loadContent } from '../domain/schema';
+import { normalise } from '../domain/search';
+import { URGENCIES, type Disease } from '../domain/types';
+import { shortName } from '../lib/names';
+import { URGENCY_GROUP } from '../lib/urgency';
+
+const { diseases, painTypes, vitals, index } = loadContent();
+
+interface Group {
+  id: string;
+  title: string;
+  term?: { label: string; href: string };
+  note?: string;
+  items: readonly Disease[];
+}
+
+const tabs: { id: string; label: string; hint: string; groups: Group[] }[] = [
+  {
+    id: 'system',
+    label: '身体系统',
+    hint: `按器官系统分 ${CHAPTER_IDS.length} 类，和默沙东诊疗手册大众版的章节一致`,
+    groups: CHAPTER_IDS.map((id) => ({ id, title: CHAPTER_ZH[id], items: diseases.filter((d) => d.chapter === id) })),
+  },
+  {
+    id: 'department',
+    label: '挂号科室',
+    hint: '先想好挂哪个科；一种病可能在几个科都能看，痛得厉害或有急症信号直接挂急诊',
+    groups: DEPARTMENT_IDS.map((id) => ({
+      id: `department-${id}`,
+      title: DEPARTMENT_ZH[id],
+      note: id === 'emergency' ? '这些病先到急诊，再由急诊分到专科' : undefined,
+      items: index.byDepartment.get(id) ?? [],
+    })),
+  },
+  {
+    id: 'pain',
+    label: '痛起来的样子',
+    hint: '按痛起来的样子找；点小字的名称可以看动画',
+    groups: [...painTypes]
+      .sort((a, b) => (a.pickable ?? 99) - (b.pickable ?? 99))
+      .map((p) => ({
+        id: `pain-${p.id}`,
+        title: p.plain.card.join('，'),
+        term: { label: `医生叫它“${p.zh}”`, href: `/pain/${p.id}/` },
+        items: index.byPainType.get(p.id) ?? [],
+      })),
+  },
+  {
+    id: 'urgency',
+    label: '紧急程度',
+    hint: '同一种病轻重不同，去处也不同；以每个病页上的急症信号为准',
+    groups: URGENCIES.map((u) => ({
+      id: `urgency-${u}`,
+      title: URGENCY_GROUP[u],
+      note: u === 'emergency' ? '出现急症信号时拨打 120 或直接去急诊' : undefined,
+      items: diseases.filter((d) => d.urgency === u),
+    })),
+  },
+  {
+    id: 'device',
+    label: '在家能测',
+    hint: '家用设备或手表能发现线索的病；设备读数不能代替诊断',
+    groups: vitals.map((v) => {
+      const direct = [...new Set(v.devices.filter((d) => d.measuresDirectly).map((d) => d.name))];
+      const flags = [...new Set(v.devices.filter((d) => !d.measuresDirectly).map((d) => d.name))];
+      const note = [direct.length ? `直接测：${direct.join('、')}` : '', flags.length ? `只提示：${flags.join('、')}` : ''].filter(Boolean).join('；');
+      return { id: `device-${v.id}`, title: v.zh, term: { label: '看数值怎么分段', href: `/vital/${v.id}/` }, note, items: diseases.filter((d) => d.vitals.includes(v.id)) };
+    }),
+  },
+];
+for (const tab of tabs) tab.groups = tab.groups.filter((g) => g.items.length > 0);
+
+const searchTerms = (d: Disease) => normalise([d.zh, d.en, ...d.symptoms.map((s) => s.note ?? '')].join(' '));
+---
+
+<Layout title="常见病目录" description={`${diseases.length} 种家庭常见病，按身体系统、挂号科室、痛起来的样子、紧急程度和在家能测什么分类浏览。`} current="disease">
+  <section class="intro">
+    <div class="wrap intro-inner">
+      <div class="intro-row">
+        <div class="intro-text">
+          <h1>常见病目录</h1>
+          <p>{diseases.length} 种家庭常见病，换一个角度找</p>
+        </div>
+        <label class="filter">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle>
+            <path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+          <span class="visually-hidden">在目录中筛选</span>
+          <input type="search" placeholder="病名或一个症状，如 胸痛" data-filter autocomplete="off" />
+        </label>
+      </div>
+      <div role="tablist" aria-label="分类方式" class="tabs">
+        {
+          tabs.map((tab, i) => (
+            <button type="button" role="tab" id={`tab-${tab.id}`} aria-controls={`panel-${tab.id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} data-tab={tab.id}>
+              {tab.label}
+            </button>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap page">
+    {
+      tabs.map((tab, i) => (
+        <div role="tabpanel" id={`panel-${tab.id}`} aria-labelledby={`tab-${tab.id}`} hidden={i !== 0} data-panel={tab.id}>
+          <div class="legend">
+            <span>{tab.hint}</span>
+            <span class="legend-dot">
+              <span class="emergency-dot" />
+              有要立即拨打 120 的信号
+            </span>
+          </div>
+          <div class="groups">
+            {tab.groups.map((group) => (
+              <section class="group" id={tab.id === 'system' ? group.id : undefined} data-group>
+                <div class="group-head">
+                  <h2>{group.title}</h2>
+                  <span class="count" data-count>
+                    {group.items.length} 种
+                  </span>
+                </div>
+                {group.term && (
+                  <a class="term" href={group.term.href}>
+                    {group.term.label}
+                  </a>
+                )}
+                {group.note && <p class="note">{group.note}</p>}
+                <div class="items">
+                  {group.items.map((d) => (
+                    <a class="item" href={`/disease/${d.id}/`} data-terms={searchTerms(d)}>
+                      {shortName(d.zh)}
+                      {d.redFlags.length > 0 && <span class="emergency-dot" role="img" aria-label="有急症信号" />}
+                    </a>
+                  ))}
+                </div>
+              </section>
+            ))}
+          </div>
+          <p class="none" data-none hidden>
+            没有对得上的病。换个说法，或者去<a href="/find/">按症状查</a>。
+          </p>
+        </div>
+      ))
+    }
+  </main>
+</Layout>
+
+<script>
+  import { normalise } from '../domain/search';
+
+  const tabs = [...document.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+  const panels = [...document.querySelectorAll<HTMLElement>('[data-panel]')];
+  const filter = document.querySelector<HTMLInputElement>('[data-filter]')!;
+
+  function select(id: string, focus = false) {
+    for (const tab of tabs) {
+      const on = tab.dataset.tab === id;
+      tab.setAttribute('aria-selected', String(on));
+      tab.tabIndex = on ? 0 : -1;
+      if (on && focus) tab.focus();
+    }
+    for (const panel of panels) panel.hidden = panel.dataset.panel !== id;
+    const url = new URL(location.href);
+    if (id === 'system') url.searchParams.delete('by');
+    else url.searchParams.set('by', id);
+    history.replaceState(null, '', url);
+  }
+
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => select(tab.dataset.tab!));
+    tab.addEventListener('keydown', (event) => {
+      const step = event.key === 'ArrowRight' ? 1 : event.key === 'ArrowLeft' ? -1 : 0;
+      if (!step) return;
+      event.preventDefault();
+      select(tabs[(i + step + tabs.length) % tabs.length]!.dataset.tab!, true);
+    });
+  });
+
+  function applyFilter() {
+    const query = normalise(filter.value);
+    for (const panel of panels) {
+      let shown = 0;
+      for (const group of panel.querySelectorAll<HTMLElement>('[data-group]')) {
+        let count = 0;
+        for (const item of group.querySelectorAll<HTMLElement>('[data-terms]')) {
+          const match = !query || item.dataset.terms!.includes(query);
+          item.hidden = !match;
+          if (match) count++;
+        }
+        group.hidden = count === 0;
+        group.querySelector('[data-count]')!.textContent = `${count} 种`;
+        shown += count;
+      }
+      panel.querySelector<HTMLElement>('[data-none]')!.hidden = shown > 0;
+    }
+  }
+  filter.addEventListener('input', applyFilter);
+
+  const by = new URLSearchParams(location.search).get('by');
+  if (by && tabs.some((t) => t.dataset.tab === by)) select(by);
+</script>
+
+<style>
+  .intro {
+    background: var(--wash);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .intro-inner {
+    padding-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .intro-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .intro-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: 700;
+  }
+
+  .intro-text p {
+    margin: 0;
+    font-size: 15px;
+    color: var(--muted);
+  }
+
+  .filter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 44px;
+    padding: 0 14px;
+    border: 1px solid var(--line-3);
+    border-radius: 12px;
+    min-width: 280px;
+    background: #ffffff;
+    color: var(--muted);
+  }
+
+  .filter:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgb(30 120 194 / 0.15);
+  }
+
+  .filter input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font: inherit;
+    font-size: 16px;
+    color: var(--ink);
+  }
+
+  .tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: -1px;
+    overflow-x: auto;
+  }
+
+  [role='tab'] {
+    flex: none;
+    min-height: 46px;
+    padding: 12px 20px;
+    border: 1px solid transparent;
+    border-radius: 12px 12px 0 0;
+    background: transparent;
+    color: var(--text-2);
+    font-size: 15px;
+    transition: color 150ms var(--ease-out);
+  }
+
+  [role='tab']:hover {
+    color: var(--ink);
+  }
+
+  [role='tab'][aria-selected='true'] {
+    border-color: var(--line);
+    border-bottom-color: #ffffff;
+    background: #ffffff;
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .page {
+    padding-top: 32px;
+    padding-bottom: 72px;
+  }
+
+  [role='tabpanel'] {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  [role='tabpanel'][hidden] {
+    display: none;
+  }
+
+  .legend {
+    display: flex;
+    gap: 8px 20px;
+    flex-wrap: wrap;
+    align-items: center;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .legend-dot {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 20px;
+    align-items: start;
+  }
+
+  .group {
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    scroll-margin-top: 88px;
+  }
+
+  .group[hidden],
+  .item[hidden],
+  .none[hidden] {
+    display: none;
+  }
+
+  .group:target {
+    border-color: var(--hover-line);
+    box-shadow: 0 0 0 3px rgb(30 120 194 / 0.12);
+  }
+
+  .group-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  .count {
+    flex: none;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .term {
+    align-self: flex-start;
+    font-size: 13px;
+    margin-top: -6px;
+  }
+
+  .note {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
+  .items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 40px;
+    padding: 7px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: #ffffff;
+    color: var(--ink);
+    font-size: 14px;
+    transition: border-color 150ms var(--ease-out);
+  }
+
+  .item:hover {
+    border-color: var(--hover-line);
+    color: var(--ink);
+  }
+
+  .none {
+    margin: 0;
+    font-size: 15px;
+    color: var(--text);
+  }
+
+  @media (max-width: 600px) {
+    .intro-inner {
+      padding-top: 24px;
+      gap: 14px;
+    }
+    h1 {
+      font-size: 28px;
+    }
+    .filter {
+      min-width: 0;
+      width: 100%;
+    }
+    [role='tab'] {
+      padding: 10px 14px;
+      font-size: 14px;
+    }
+    .page {
+      padding-top: 20px;
+    }
+    .groups {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+    }
+    .group {
+      padding: 16px;
+    }
+  }
+</style>

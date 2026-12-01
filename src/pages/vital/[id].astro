@@ -1,0 +1,463 @@
+---
+import BodyViewer from '../../components/BodyViewer.astro';
+import SourcesLine from '../../components/SourcesLine.astro';
+import Layout from '../../layouts/Layout.astro';
+import { regionName } from '../../domain/finder-regions';
+import { loadContent } from '../../domain/schema';
+import type { Vital } from '../../domain/types';
+import { shortName } from '../../lib/names';
+import { SEVERITY_ZH } from '../../lib/severity';
+
+export function getStaticPaths() {
+  return loadContent().vitals.map((vital) => ({ params: { id: vital.id }, props: { vital } }));
+}
+
+interface Props {
+  vital: Vital;
+}
+
+const { vital } = Astro.props;
+const { diseases } = loadContent();
+const related = diseases.filter((d) => d.vitals.includes(vital.id));
+// Open on the first band people feel, since a band with no feelings lights nothing on the body.
+const start = Math.max(0, vital.bands.findIndex((b) => b.regions.length > 0));
+const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map(regionName).join('、') }));
+---
+
+<Layout title={vital.zh} description={`${vital.zh}怎么分段、不同范围会有什么感觉、哪些设备能直接测。`} current="vital">
+  <main class="wrap layout">
+    <div class="main-col">
+      <header class="head">
+        <nav aria-label="位置" class="crumbs"><a href="/vitals/">身体数值</a><span aria-hidden="true">/</span><span>{vital.zh}</span></nav>
+        <h1>{vital.zh} <span class="en">{vital.en}</span></h1>
+        <p class="unit">单位：{vital.unit}</p>
+        <p class="standard">{vital.standard}</p>
+      </header>
+
+      <section>
+        <h2>分段，以及每段会有什么感觉</h2>
+        <div class="bands" role="radiogroup" aria-label="选一个分段，在人体上看感觉出现在哪里">
+          {
+            vital.bands.map((band, i) => (
+              <button type="button" role="radio" class="band" data-band={i} data-severity={band.severity} aria-checked={i === start ? 'true' : 'false'}>
+                <span class="band-top">
+                  <span class="band-label">{band.label}</span>
+                  <span class="sev">{SEVERITY_ZH[band.severity]}</span>
+                </span>
+                <span class="band-range">{band.range}</span>
+                <span class="band-feel">{band.feelings.join('、')}</span>
+              </button>
+            ))
+          }
+        </div>
+      </section>
+
+      <section>
+        <h2>用什么测</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">设备</th>
+                <th scope="col">能做什么</th>
+                <th scope="col">读数</th>
+                <th scope="col">要注意</th>
+              </tr>
+            </thead>
+            <tbody>
+              {
+                vital.devices.map((d) => (
+                  <tr>
+                    <th scope="row">{d.name}</th>
+                    <td>{d.feature}</td>
+                    <td>
+                      <span class:list={['tag', { direct: d.measuresDirectly }]}>{d.measuresDirectly ? '直接测' : '只提示'}</span>
+                    </td>
+                    <td class="notes">{d.notes}</td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      {
+        vital.notes.length > 0 && (
+          <section>
+            <h2>还要知道</h2>
+            <ul class="list">
+              {vital.notes.map((n) => (
+                <li>{n}</li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+
+      {
+        related.length > 0 && (
+          <section>
+            <h2>和它有关的病</h2>
+            <div class="links">
+              {related.map((d) => (
+                <a href={`/disease/${d.id}/`}>{shortName(d.zh)}</a>
+              ))}
+            </div>
+          </section>
+        )
+      }
+
+      <SourcesLine sources={vital.sources} anchor={`vital-${vital.id}`} />
+    </div>
+
+    <aside class="side">
+      <BodyViewer class="vital-viewer" label={`三维人体：${vital.zh}在所选分段时感觉出现的部位`} controls="views" height="var(--viewer-height)">
+        <p class="where" data-where aria-live="polite">{bands[start]!.where ? `感觉出现在：${bands[start]!.where}` : '这个范围通常没有感觉'}</p>
+      </BodyViewer>
+    </aside>
+  </main>
+  <script id="vital-bands" type="application/json" set:html={JSON.stringify({ bands, start })} />
+</Layout>
+
+<script>
+  import { whenViewer } from '../../client/viewer-ready';
+  import type { RegionId } from '../../domain/types';
+
+  const { bands, start } = JSON.parse(document.getElementById('vital-bands')!.textContent!) as {
+    bands: { regions: RegionId[]; where: string }[];
+    start: number;
+  };
+  const figure = document.querySelector<HTMLElement>('figure.vital-viewer')!;
+  const where = figure.querySelector<HTMLElement>('[data-where]')!;
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-band]')];
+  let current = start;
+
+  const show = async () => {
+    const band = bands[current]!;
+    where.textContent = band.where ? `感觉出现在：${band.where}` : '这个范围通常没有感觉';
+    for (const b of buttons) b.setAttribute('aria-checked', String(Number(b.dataset.band) === current));
+    const viewer = await whenViewer(figure);
+    viewer.setHighlight(band.regions.map((region) => ({ region, level: region === 'whole-body' ? 0.35 : 0.85 })));
+  };
+
+  buttons.forEach((button, i) => {
+    button.addEventListener('click', () => {
+      current = i;
+      void show();
+    });
+    button.addEventListener('keydown', (event) => {
+      const step = event.key === 'ArrowDown' || event.key === 'ArrowRight' ? 1 : event.key === 'ArrowUp' || event.key === 'ArrowLeft' ? -1 : 0;
+      if (!step) return;
+      event.preventDefault();
+      current = (current + step + buttons.length) % buttons.length;
+      buttons[current]!.focus();
+      void show();
+    });
+  });
+  void show();
+</script>
+
+<style>
+  .layout {
+    --viewer-height: min(620px, calc(100vh - 140px));
+    padding-top: 28px;
+    padding-bottom: 72px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(320px, 420px);
+    gap: 32px;
+    align-items: start;
+  }
+
+  .main-col {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+  }
+
+  .head {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .crumbs {
+    display: flex;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .crumbs a {
+    color: var(--muted);
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 40px;
+    line-height: 1.2;
+    font-weight: 700;
+  }
+
+  .en {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--muted);
+  }
+
+  .unit {
+    margin: 0;
+    font-size: 15px;
+    color: var(--text);
+  }
+
+  .standard {
+    margin: 0;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: var(--wash);
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--text);
+    max-width: 48em;
+  }
+
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  .bands {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .band {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+    padding: 14px 16px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: #ffffff;
+    text-align: left;
+    transition:
+      border-color 150ms var(--ease-out),
+      background-color 150ms var(--ease-out);
+  }
+
+  .band:hover {
+    border-color: var(--hover-line);
+  }
+
+  .band[aria-checked='true'] {
+    border-color: var(--accent);
+    box-shadow: inset 0 0 0 1px var(--accent);
+    background: var(--tint-2);
+  }
+
+  .band-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: baseline;
+  }
+
+  .band-label {
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .sev {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--sev-ink);
+  }
+
+  .sev::before {
+    content: '';
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--sev);
+  }
+
+  .band-range {
+    font-size: 14px;
+    color: var(--text);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .band-feel {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
+  [data-severity='low'] {
+    --sev: #8fbbdd;
+    --sev-ink: #134e7e;
+  }
+  [data-severity='normal'] {
+    --sev: #c9dcea;
+    --sev-ink: #4a6072;
+  }
+  [data-severity='elevated'] {
+    --sev: #f2b48a;
+    --sev-ink: #8a3a0b;
+  }
+  [data-severity='high'] {
+    --sev: #e0582b;
+    --sev-ink: #a3381a;
+  }
+  [data-severity='critical'] {
+    --sev: #c8352b;
+    --sev-ink: #8e2219;
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+  }
+
+  table {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  thead tr {
+    background: var(--wash);
+    text-align: left;
+  }
+
+  th,
+  td {
+    padding: 12px 16px;
+    vertical-align: top;
+    text-align: left;
+  }
+
+  thead th {
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  tbody tr {
+    border-top: 1px solid var(--tag);
+  }
+
+  tbody th {
+    font-weight: 600;
+  }
+
+  .notes {
+    color: var(--text-2);
+    font-size: 13px;
+  }
+
+  .tag.direct {
+    background: var(--tint);
+    color: var(--link-strong);
+  }
+
+  .list {
+    margin: 0;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+    line-height: 1.75;
+    color: var(--text);
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 7px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    color: var(--ink);
+    font-size: 14px;
+  }
+
+  .links a:hover {
+    border-color: var(--hover-line);
+  }
+
+  .side {
+    position: sticky;
+    top: 88px;
+  }
+
+  .side :global(.vital-viewer) {
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    overflow: hidden;
+  }
+
+  .where {
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    top: 16px;
+    margin: 0;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: rgb(255 255 255 / 0.94);
+    border: 1px solid var(--line);
+    font-size: 14px;
+    color: var(--text);
+  }
+
+  @media (max-width: 960px) {
+    .layout {
+      --viewer-height: 380px;
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .side {
+      position: sticky;
+      top: 56px;
+      order: -1;
+      z-index: 1;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .layout {
+      --viewer-height: 300px;
+      padding-top: 12px;
+      gap: 20px;
+    }
+    h1 {
+      font-size: 30px;
+    }
+    .side {
+      position: static;
+    }
+  }
+</style>
