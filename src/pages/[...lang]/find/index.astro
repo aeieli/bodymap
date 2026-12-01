@@ -765,9 +765,12 @@ const posters = manifest?.body ?? null;
     position: absolute;
     left: 12px;
     top: 12px;
+    /* The 男 / 女 switch sits in the top-right corner; a long name wraps instead of running under it. */
+    max-width: calc(100% - 24px - var(--sex-switch, 9.5rem));
     margin: 0;
     padding: 6px 12px;
-    border-radius: 999px;
+    border-radius: 16px;
+    line-height: 1.45;
     background: rgb(255 255 255 / 0.94);
     border: 1px solid var(--line);
     font-size: 13px;
@@ -1850,6 +1853,10 @@ const posters = manifest?.body ?? null;
     }
     .finder[data-region-sheet='true'] {
       padding-bottom: min(56vh, 460px);
+    }
+    /* The sheet's heading names the picked place, so the label over the body would only cover it. */
+    .finder[data-region-sheet='true'] .picked[data-on='true'] {
+      display: none;
     }
     .sheet-grip {
       display: block;
