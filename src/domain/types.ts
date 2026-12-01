@@ -26,12 +26,12 @@ export type Pattern =
   | { kind: 'steady'; region: RegionId; level: number; breatheSec: number }
   | { kind: 'pulse'; region: RegionId; bpm: number }
   | { kind: 'colic'; region: RegionId; periodSec: number; restRatio: number }
-  | { kind: 'radiate'; path: readonly RegionId[]; travelSec: number }
+  | { kind: 'radiate'; path: readonly [RegionId, RegionId, ...RegionId[]]; travelSec: number }
   | { kind: 'referred'; source: RegionId; sourceMesh: string; targets: readonly RegionId[]; periodSec: number }
   | { kind: 'migrate'; from: RegionId; to: RegionId; durationSec: number }
   | { kind: 'tender'; region: RegionId }
   | { kind: 'rebound'; region: RegionId }
-  | { kind: 'lancinate'; path: readonly RegionId[]; meanGapSec: number }
+  | { kind: 'lancinate'; path: readonly [RegionId, ...RegionId[]]; meanGapSec: number }
   | { kind: 'squeeze'; region: RegionId; periodSec: number }
   | { kind: 'burn'; region: RegionId; flicker: number }
   | { kind: 'spread'; region: RegionId; periodSec: number; maxRadius: number };
@@ -103,4 +103,5 @@ export interface HotSpot {
   radius: number;
   intensity: number;
   hue: 'ache' | 'sharp' | 'source';
+  shape: 'glow' | 'ring';
 }
