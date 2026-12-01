@@ -11,7 +11,7 @@ export const site: Dict['site'] = {
   closeMenu: 'Close menu',
   search: {
     label: 'Search symptoms or conditions',
-    placeholder: 'Search symptoms or conditions',
+    placeholder: 'Search symptoms',
     menuPlaceholder: 'Type a symptom, e.g. lower right belly pain',
     results: 'Search results',
     kinds: { symptom: 'Symptom', disease: 'Condition', pain: 'Pain dictionary' },
