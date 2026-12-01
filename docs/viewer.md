@@ -69,3 +69,7 @@ Light theme: background `#FFFFFF`, floor `#EAF4FB`, skin `#DCE6EE` at 30 % opaci
 | rebound (idle, pressed, released, later) | ![](img/viewer/rebound-idle.jpg) ![](img/viewer/rebound-pressed.jpg) ![](img/viewer/rebound-released.jpg) ![](img/viewer/rebound-later.jpg) |
 
 The other kinds are in `docs/img/viewer/`. `radiate.gif` and `rebound.gif` there are made from the viewer canvas at 80 ms per frame.
+
+## Pre-rendered clips
+
+Cards and thumbnails use looping videos that this viewer renders offline through `frameNow()` and `renderAt()`. See [Pre-rendered pain clips](clips.md).

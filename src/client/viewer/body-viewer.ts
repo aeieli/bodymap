@@ -44,9 +44,16 @@ export interface Highlight {
   level: number;
 }
 
+/** One frame of a scripted playback: the viewer clock, the press input, and how far the press marker is pushed in (0-1). */
+export interface ScriptedFrame {
+  t: number;
+  input: PointerInput;
+  press: number;
+}
+
 const FOV = 30;
 const CAMERA_RESPONSE = 0.55;
-const PRESS_RESPONSE = 0.12;
+export const PRESS_RESPONSE = 0.12;
 const FLOOR_CLEARANCE = 0.03;
 const MAX_DPR = 2;
 const HIT_SLACK = 1.25;
@@ -283,6 +290,44 @@ export class BodyViewer implements Surface {
   /** The hot spots drawn in the latest frame. */
   get currentSpots(): readonly HotSpot[] {
     return this.spots;
+  }
+
+  /**
+   * For offline capture (scripts/clips): frames exactly these regions from `view` at once, `zoom` times closer than the
+   * live framing, and keeps that camera through later resizes.
+   */
+  frameNow(regionIds: readonly RegionId[], view?: ViewName, zoom = 1): void {
+    const framing = frameRegions(regionIds.map((id) => this.regions[id]), this.camera.aspect, FOV, view);
+    this.framing = { ...framing, distance: framing.distance / zoom };
+    const { target, azimuth, polar, distance } = this.framing;
+    this.springs = {
+      x: spring(target[0]),
+      y: spring(target[1]),
+      z: spring(target[2]),
+      azimuth: spring(azimuth),
+      polar: spring(polar),
+      distance: spring(distance),
+    };
+    this.transitioning = false;
+    this.userMoved = true;
+    this.applyCamera();
+  }
+
+  /**
+   * For offline capture: draws the frame at viewer time `frame.t` with this press input and press depth, right now,
+   * ignoring the wall clock and the hub's choice of which viewer animates.
+   */
+  renderAt(frame: ScriptedFrame): void {
+    this.clock = frame.t;
+    this.input = frame.input;
+    Object.assign(this.pressAmount, spring(frame.press));
+    this.paint(true);
+    getHub().drawNow(this);
+  }
+
+  /** Resolves once every mesh this viewer shows is loaded, including muscles.glb when its regions need it. */
+  loaded(): Promise<void> {
+    return this.musclesLoaded ?? Promise.resolve();
   }
 
   dispose(): void {

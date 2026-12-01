@@ -1,0 +1,108 @@
+---
+// Renders one pain clip frame or one body still for scripts/clips/render-clips.mjs; not linked from the site.
+// Query: ?pain=<id> or ?body=<front|back|side>, optional &w=&h= (CSS px), &t= (clip seconds, held on screen), and
+// &regions=a,b&view=&zoom=&nerves=1 to try a framing before writing it into CLIP_SHOTS.
+import { CARD_SIZE, clipPlan, shotFor, STILL_SIZE } from '../../client/viewer/clip-plan';
+import { REGIONS } from '../../domain/regions';
+import { loadContent } from '../../domain/schema';
+
+const { painTypes } = loadContent();
+const catalog = {
+  card: CARD_SIZE,
+  still: STILL_SIZE,
+  pain: Object.fromEntries(
+    painTypes.map((p) => [p.id, { pattern: p.pattern, shot: shotFor(p), plan: clipPlan(p.pattern, REGIONS) }]),
+  ),
+  body: ['front', 'back', 'side'],
+};
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>片段渲染</title>
+  </head>
+  <body>
+    <canvas data-catalog={JSON.stringify(catalog)}></canvas>
+    <script>
+      import { BodyViewer } from '../../client/viewer/body-viewer';
+      import { clipFrame, type ClipPlan, type Shot } from '../../client/viewer/clip-plan';
+      import type { ViewName } from '../../client/viewer/framing';
+      import type { Pattern, RegionId } from '../../domain/types';
+
+      interface Size {
+        width: number;
+        height: number;
+      }
+      interface Catalog {
+        card: Size;
+        still: Size;
+        pain: Record<string, { pattern: Pattern; shot: Shot; plan: ClipPlan }>;
+        body: ViewName[];
+      }
+
+      const canvas = document.querySelector('canvas')!;
+      const catalog = JSON.parse(canvas.dataset.catalog!) as Catalog;
+      const params = new URLSearchParams(location.search);
+      const painId = params.get('pain');
+      const bodyView = params.get('body') as ViewName | null;
+      const entry = painId ? catalog.pain[painId] : null;
+      const size = entry ? catalog.card : catalog.still;
+      canvas.style.width = `${Number(params.get('w')) || size.width}px`;
+      canvas.style.height = `${Number(params.get('h')) || size.height}px`;
+
+      async function start() {
+        if (painId && !entry) throw new Error(`No pain type ${painId}`);
+        if (!entry && !(bodyView && catalog.body.includes(bodyView))) {
+          Object.assign(window, { clipCapture: { ids: Object.keys(catalog.pain), body: catalog.body } });
+          return;
+        }
+        const pattern = entry?.pattern ?? null;
+        const viewer = new BodyViewer();
+        await viewer.mount(canvas, { pattern, theme: 'light', layers: entry?.shot.layers });
+        await viewer.loaded();
+        const shot = { ...(entry?.shot ?? { regions: [], view: bodyView!, zoom: 1 }) };
+        if (params.has('regions')) shot.regions = params.get('regions')!.split(',') as RegionId[];
+        if (params.has('view')) shot.view = params.get('view') as ViewName;
+        if (params.has('zoom')) shot.zoom = Number(params.get('zoom'));
+        if (params.has('nerves')) viewer.setLayers({ nerves: params.get('nerves') === '1' });
+        viewer.frameNow(shot.regions, shot.view, shot.zoom);
+
+        const render = (t: number) => {
+          viewer.renderAt(pattern ? clipFrame(pattern, t) : { t: 0, input: { pressing: null, releasedAtSec: null }, press: 0 });
+          return canvas.toDataURL('image/png');
+        };
+        Object.assign(window, {
+          clipCapture: { plan: entry?.plan ?? null, pixelWidth: canvas.width, pixelHeight: canvas.height, render },
+        });
+
+        // The hub keeps animating the live viewer, so a frame asked for in the URL is drawn again after every hub tick.
+        const held = params.get('t');
+        if (held !== null) {
+          const hold = () => {
+            render(Number(held));
+            requestAnimationFrame(hold);
+          };
+          hold();
+        }
+      }
+
+      start().then(
+        () => (document.body.dataset.ready = 'true'),
+        (error: unknown) => (document.body.dataset.error = String(error)),
+      );
+    </script>
+    <style>
+      body {
+        margin: 0;
+        background: #ffffff;
+      }
+      canvas {
+        display: block;
+      }
+    </style>
+  </body>
+</html>
