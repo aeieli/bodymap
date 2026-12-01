@@ -104,7 +104,7 @@ const siteName = LOCALES[locale].siteName;
     font-size: 15px;
     color: var(--text);
     white-space: nowrap;
-    transition: background-color 150ms var(--ease-out);
+    transition: background-color var(--dur-fast) var(--ease-out);
   }
 
   .nav a:hover {
@@ -169,26 +169,54 @@ const siteName = LOCALES[locale].siteName;
     box-shadow: var(--shadow-pop);
     flex-direction: column;
     gap: 16px;
-    transform: translateX(100%);
+    /* Slides in from the edge it lives on and back out the same way; with less motion it only fades. */
+    transform: translateX(var(--menu-off, 100%));
+    opacity: var(--menu-fade, 1);
     transition:
-      transform 240ms var(--ease-out),
-      overlay 240ms allow-discrete,
-      display 240ms allow-discrete;
+      transform var(--dur-base) var(--ease-out),
+      opacity var(--dur-base) var(--ease-out),
+      overlay var(--dur-base) allow-discrete,
+      display var(--dur-base) allow-discrete;
   }
 
   .menu:popover-open {
     display: flex;
     transform: none;
+    opacity: 1;
+    transition-duration: var(--dur-slow);
+    transition-timing-function: var(--ease-sheet);
   }
 
   @starting-style {
     .menu:popover-open {
-      transform: translateX(100%);
+      transform: translateX(var(--menu-off, 100%));
+      opacity: var(--menu-fade, 1);
     }
   }
 
   .menu::backdrop {
+    background: rgb(15 42 61 / 0);
+    transition:
+      background-color var(--dur-base) var(--ease-out),
+      overlay var(--dur-base) allow-discrete,
+      display var(--dur-base) allow-discrete;
+  }
+
+  .menu:popover-open::backdrop {
     background: rgb(15 42 61 / 0.25);
+  }
+
+  @starting-style {
+    .menu:popover-open::backdrop {
+      background: rgb(15 42 61 / 0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .menu {
+      --menu-off: 0px;
+      --menu-fade: 0;
+    }
   }
 
   .menu-head {

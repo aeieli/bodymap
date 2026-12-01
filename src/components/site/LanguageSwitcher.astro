@@ -34,7 +34,7 @@ const options = ENABLED_LOCALES.map((code) => ({ code, href: localePath(code, pa
         </svg>
         <span>{LOCALES[locale].native}</span>
       </button>
-      <div id={id} class="lang-menu" popover role="menu" aria-label={t.label}>
+      <div id={id} class="lang-menu pop" popover role="menu" aria-label={t.label}>
         {options.map((o) => (
           <a role="menuitem" href={o.href} hreflang={o.info.tag} lang={o.info.tag} data-lang={o.code} aria-current={o.code === locale ? 'true' : undefined}>
             {o.info.native}

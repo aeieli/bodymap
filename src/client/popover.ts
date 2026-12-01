@@ -10,15 +10,19 @@ export function anchorPopover(panel: HTMLElement): void {
   const place = () => {
     if (!anchor || matchMedia('(max-width: 560px)').matches) {
       panel.style.left = panel.style.top = '';
+      panel.style.removeProperty('--pop-origin');
       return;
     }
     const button = anchor.getBoundingClientRect();
     const box = panel.getBoundingClientRect();
     const left = Math.min(Math.max(GAP, button.right - box.width), innerWidth - box.width - GAP);
     const above = button.top - box.height - GAP;
-    const top = above >= GAP ? above : Math.min(button.bottom + GAP, innerHeight - box.height - GAP);
+    const top = Math.max(GAP, above >= GAP ? above : Math.min(button.bottom + GAP, innerHeight - box.height - GAP));
     panel.style.left = `${left}px`;
-    panel.style.top = `${Math.max(GAP, top)}px`;
+    panel.style.top = `${top}px`;
+    // The panel grows out of its button: the origin is the button's centre, on the edge that faces it.
+    const x = Math.min(Math.max(0, button.left + button.width / 2 - left), box.width);
+    panel.style.setProperty('--pop-origin', `${x}px ${top < button.top ? '100%' : '0'}`);
   };
   for (const button of document.querySelectorAll<HTMLElement>(`[popovertarget="${panel.id}"]`)) {
     button.addEventListener('click', () => (anchor = button));
