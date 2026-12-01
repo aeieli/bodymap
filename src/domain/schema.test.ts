@@ -22,6 +22,8 @@ const painType = {
   review: [],
 };
 
+const course = { severity: { min: 3, max: 8 }, onset: 'gradual', duration: ['days', 'weeks'] };
+
 const disease = {
   id: 'lumbar-disc-herniation',
   name: '腰椎间盘突出症',
@@ -30,9 +32,12 @@ const disease = {
   regions: ['lower-back', 'thigh-back'],
   symptoms: [{ symptom: 'leg-pain', note: '腿痛重于腰痛' }] as { symptom: string; note?: string }[],
   signs: ['久坐后加重'],
-  pain: [{ painType: 'radiating-pain', pattern: { kind: 'radiate', path: ['lower-back', 'thigh-back'], travelSec: 2 } }] as {
+  pain: [{ painType: 'radiating-pain', pattern: { kind: 'radiate', path: ['lower-back', 'thigh-back'], travelSec: 2 }, ...course }] as {
     painType: string;
     pattern: Record<string, unknown>;
+    severity?: { min: number; max: number };
+    onset?: string;
+    duration?: string[];
   }[],
   vitals: ['heart-rate'],
   urgency: 'routine',
@@ -88,7 +93,7 @@ describe('parseContent', () => {
   it('accepts a valid fixture and returns typed data', () => {
     const content = parseContent(fixture());
     expect(content.painTypes[0]?.pattern).toEqual(painType.pattern);
-    expect(content.diseases[0]?.pain[0]?.pattern).toEqual(disease.pain[0]?.pattern);
+    expect(content.diseases[0]?.pain[0]).toEqual(disease.pain[0]);
     expect(content.symptoms[0]?.group).toBe('pain');
     expect(content.vitals[0]?.bands[0]?.severity).toBe('normal');
   });
@@ -145,7 +150,7 @@ describe('parseContent', () => {
 
   it('rejects a disease or symptom that references a missing pain type or vital', () => {
     const raw = fixture();
-    raw.diseases[0]!.pain.push({ painType: 'stabbing-pain', pattern: { kind: 'tender', region: 'thigh-back' } });
+    raw.diseases[0]!.pain.push({ painType: 'stabbing-pain', pattern: { kind: 'tender', region: 'thigh-back' }, ...course });
     raw.diseases[0]!.vitals.push('blood-glucose');
     raw.symptoms[0]!.painTypes.push('burning-pain');
     const message = failure(raw);
@@ -185,7 +190,7 @@ describe('parseContent', () => {
     radiate.diseases[0]!.pain[0]!.pattern.path = ['lower-back', 'buttock', 'thigh-back'];
     expect(failure(radiate)).toMatch(/pain region "buttock" is not one of the disease's regions[\s\S]*diseases\[0\]\.pain\[0\]\.pattern/);
     const tender = fixture();
-    tender.diseases[0]!.pain.push({ painType: 'radiating-pain', pattern: { kind: 'tender', region: 'rlq' } });
+    tender.diseases[0]!.pain.push({ painType: 'radiating-pain', pattern: { kind: 'tender', region: 'rlq' }, ...course });
     expect(failure(tender)).toContain('pain region "rlq"');
   });
 
@@ -193,6 +198,56 @@ describe('parseContent', () => {
     const raw = fixture();
     raw.diseases[0]!.pain[0]!.pattern = { kind: 'tender', region: 'thigh-back' };
     expect(failure(raw)).toMatch(/"radiating-pain" is drawn as radiate, not tender[\s\S]*diseases\[0\]\.pain\[0\]\.pattern\.kind/);
+  });
+
+  it('rejects disease pain without a severity, an onset or a duration', () => {
+    for (const field of ['severity', 'onset', 'duration'] as const) {
+      const raw = fixture();
+      delete raw.diseases[0]!.pain[0]![field];
+      expect(failure(raw)).toContain(`diseases[0].pain[0].${field}`);
+    }
+  });
+
+  it('rejects a pain severity whose low end is above its high end', () => {
+    const raw = fixture();
+    raw.diseases[0]!.pain[0]!.severity = { min: 7, max: 4 };
+    expect(failure(raw)).toMatch(/severity min 7 is above max 4[\s\S]*diseases\[0\]\.pain\[0\]\.severity/);
+    const equal = fixture();
+    equal.diseases[0]!.pain[0]!.severity = { min: 5, max: 5 };
+    expect(failure(equal)).toBe('');
+  });
+
+  it('rejects a pain severity off the 0-10 scale', () => {
+    for (const [severity, end] of [
+      [{ min: 3, max: 11 }, 'max'],
+      [{ min: -1, max: 4 }, 'min'],
+      [{ min: 2.5, max: 4 }, 'min'],
+    ] as const) {
+      const raw = fixture();
+      raw.diseases[0]!.pain[0]!.severity = severity;
+      expect(failure(raw)).toContain(`diseases[0].pain[0].severity.${end}`);
+    }
+    const ends = fixture();
+    ends.diseases[0]!.pain[0]!.severity = { min: 0, max: 10 };
+    expect(failure(ends)).toBe('');
+  });
+
+  it('rejects an empty or repeated duration list and a duration bucket it does not know', () => {
+    const empty = fixture();
+    empty.diseases[0]!.pain[0]!.duration = [];
+    expect(failure(empty)).toContain('diseases[0].pain[0].duration');
+    const repeated = fixture();
+    repeated.diseases[0]!.pain[0]!.duration = ['days', 'weeks', 'days'];
+    expect(failure(repeated)).toMatch(/duration "days" is listed twice[\s\S]*diseases\[0\]\.pain\[0\]\.duration/);
+    const unknown = fixture();
+    unknown.diseases[0]!.pain[0]!.duration = ['days', 'years'];
+    expect(failure(unknown)).toMatch(/Unknown duration "years"[\s\S]*diseases\[0\]\.pain\[0\]\.duration\[1\]/);
+  });
+
+  it('rejects an onset it does not know', () => {
+    const raw = fixture();
+    raw.diseases[0]!.pain[0]!.onset = 'slowly';
+    expect(failure(raw)).toMatch(/Unknown onset "slowly"[\s\S]*diseases\[0\]\.pain\[0\]\.onset/);
   });
 
   it('sends people to the emergency department first exactly when urgency is emergency', () => {

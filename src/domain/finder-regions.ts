@@ -6,11 +6,11 @@ import type { Region, RegionId } from './types';
 // The finder's region list, grouped the way people scan their own body, top to bottom. Every region appears once.
 export const REGION_GROUPS = [
   { id: 'head-neck', regions: ['head', 'forehead', 'temple', 'occiput', 'eye', 'ear', 'face-jaw', 'throat', 'neck'] },
-  { id: 'chest', regions: ['chest-center', 'chest-l', 'chest-r'] },
+  { id: 'chest', regions: ['chest-center', 'chest-l', 'chest-r', 'breast'] },
   { id: 'belly', regions: ['epigastrium', 'ruq', 'luq', 'periumbilical', 'rlq', 'llq', 'suprapubic', 'groin'] },
-  { id: 'back-waist', regions: ['upper-back', 'lower-back', 'flank-l', 'flank-r', 'buttock'] },
-  { id: 'shoulders-arms', regions: ['shoulder-l', 'shoulder-r', 'arm-l-inner', 'arm-r', 'elbow', 'wrist-hand-l', 'wrist-hand-r'] },
-  { id: 'legs-feet', regions: ['thigh-back', 'knee', 'calf', 'ankle-foot', 'heel'] },
+  { id: 'back-waist', regions: ['upper-back', 'scapula', 'mid-back', 'lower-back', 'flank-l', 'flank-r', 'sacrum', 'buttock'] },
+  { id: 'shoulders-arms', regions: ['shoulder-l', 'shoulder-r', 'arm-l-inner', 'arm-r', 'elbow', 'forearm', 'wrist-hand-l', 'wrist-hand-r'] },
+  { id: 'legs-feet', regions: ['hip', 'thigh-front', 'thigh-back', 'knee', 'knee-back', 'shin', 'calf', 'ankle-foot', 'heel'] },
   { id: 'skin-whole', regions: ['skin-dermatome', 'whole-body'] },
 ] as const satisfies readonly { id: string; regions: readonly RegionId[] }[];
 export type RegionGroupId = (typeof REGION_GROUPS)[number]['id'];

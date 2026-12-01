@@ -6,11 +6,11 @@ export type Vec3 = readonly [number, number, number];
 
 export const REGION_IDS = [
   'head', 'forehead', 'temple', 'occiput', 'face-jaw', 'eye', 'ear', 'throat', 'neck',
-  'shoulder-l', 'shoulder-r', 'chest-center', 'chest-l', 'chest-r', 'upper-back',
-  'arm-l-inner', 'arm-r', 'elbow', 'wrist-hand-l', 'wrist-hand-r',
+  'shoulder-l', 'shoulder-r', 'chest-center', 'chest-l', 'chest-r', 'breast', 'upper-back', 'scapula', 'mid-back',
+  'arm-l-inner', 'arm-r', 'elbow', 'forearm', 'wrist-hand-l', 'wrist-hand-r',
   'epigastrium', 'ruq', 'luq', 'periumbilical', 'rlq', 'llq', 'suprapubic',
-  'flank-l', 'flank-r', 'lower-back', 'buttock', 'thigh-back', 'knee', 'calf',
-  'ankle-foot', 'heel', 'groin', 'skin-dermatome', 'whole-body',
+  'flank-l', 'flank-r', 'lower-back', 'sacrum', 'buttock', 'hip', 'thigh-front', 'thigh-back', 'knee', 'knee-back',
+  'shin', 'calf', 'ankle-foot', 'heel', 'groin', 'skin-dermatome', 'whole-body',
 ] as const;
 export type RegionId = (typeof REGION_IDS)[number];
 
@@ -25,6 +25,11 @@ export interface Region {
   skin: readonly string[];
   /** Organ, muscle, bone and nerve node names to show under the skin; muscles live in muscles.glb. */
   deep: readonly string[];
+  /**
+   * Skin strips shared with other regions, such as the spine's midline strip: a click on one picks the nearest of the
+   * regions that list it. Not part of the region's patch, so they move neither its anchor nor its radius.
+   */
+  pick: readonly string[];
 }
 
 export type Pattern =
@@ -113,12 +118,34 @@ export interface Exam {
 export const URGENCIES = ['emergency', 'soon', 'routine'] as const;
 export type Urgency = (typeof URGENCIES)[number];
 
+// How a pain started. 'sudden': at its worst within seconds to minutes. 'hours': got worse over a few hours.
+// 'gradual': came on over days or longer.
+export const ONSETS = ['sudden', 'hours', 'gradual'] as const;
+export type Onset = (typeof ONSETS)[number];
+
+// How long the pain has lasted so far. 'minutes': under an hour. 'hours': a few hours. 'days': one to three days.
+// 'weeks': over a week. 'months': coming back, or never quite gone, for over a month.
+export const DURATIONS = ['minutes', 'hours', 'days', 'weeks', 'months'] as const;
+export type Duration = (typeof DURATIONS)[number];
+
+/** The top of the 0-10 pain scale: 0 is no pain, 10 the worst pain imaginable. */
+export const PAIN_LEVEL_MAX = 10;
+
+/** How a disease's pain typically behaves, for matching what someone says about their own pain. */
+export interface PainCourse {
+  /** The typical range on the 0-10 scale, both ends included. */
+  severity: { min: number; max: number };
+  onset: Onset;
+  /** Every duration the typical course fits; pain that comes back in attacks can fit a short one and 'months'. */
+  duration: readonly Duration[];
+}
+
 export interface DiseaseSymptom {
   symptom: string;
   note?: string;
 }
 
-export interface DiseasePain {
+export interface DiseasePain extends PainCourse {
   painType: string;
   // Located on this disease's own regions, unlike the pain type's demonstration pattern.
   pattern: Pattern;

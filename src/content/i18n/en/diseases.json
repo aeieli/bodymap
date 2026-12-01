@@ -1781,5 +1781,1159 @@
       "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea",
       "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea-osa"
     }
+  },
+  "back-muscle-strain": {
+    "name": "Upper and middle back muscle strain",
+    "symptomNotes": {
+      "upper-back-pain": "Pain between the shoulder blades or in the middle of the back, often with stiffness",
+      "stiffness": "A stiff back with tight or spasming muscles"
+    },
+    "signs": [
+      "Back pain is very common; one common cause is an injury such as a pulled muscle",
+      "There may be stiffness, muscle spasms or swelling in the back",
+      "Often there is no clear cause; it usually gets better on its own within a few weeks, but can last longer or keep coming back"
+    ],
+    "redFlags": [
+      "Back pain with pain, tingling, weakness or numbness in both legs",
+      "No feeling around the genitals or anus",
+      "Changes in peeing or bowel habits, such as difficulty peeing, or wetting or soiling yourself",
+      "Changed feeling in the penis or vagina during sex, or suddenly being unable to get an erection or reach orgasm",
+      "Back pain together with chest pain",
+      "Back pain that starts after a serious accident, such as a car crash"
+    ],
+    "seeDoctorSoon": [
+      "Back pain with a fever, feeling hot and shivery, or feeling generally unwell",
+      "Back pain that is sudden and severe, or gets worse quickly",
+      "Pain at the top of the back between the shoulders: pain in this place should be checked by a doctor for causes other than muscle",
+      "Unexplained weight loss, a lump on your back, or a change in the shape of your back",
+      "Pain that does not ease with rest or is worse at night; pain that is worse when you sneeze, cough or have a bowel movement",
+      "No better after a few weeks of home care, or the pain stops you doing everyday things"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "ankylosing-spondylitis": {
+    "name": "Ankylosing spondylitis (axial spondyloarthritis)",
+    "symptomNotes": {
+      "low-back-pain": "Worse in the morning and at night and may wake you; eases with exercise, not with rest",
+      "stiffness": "A stiff back, worst in the morning",
+      "leg-pain": "Pain around the buttocks",
+      "foot-pain": "Pain under the heel or at the back of the heel (Achilles tendon)",
+      "joint-pain": "Pain, swelling and warmth in joints such as the hips and knees, painful to move",
+      "chest-pain": "Pain where the ribs join the breastbone; deep breaths can be hard",
+      "fatigue": "Extreme tiredness",
+      "red-eye": "The front of the eye is red and swollen (iritis)"
+    },
+    "signs": [
+      "It usually starts between the ages of 18 and 40",
+      "Symptoms usually develop slowly over months or years and may come and go; for some people they improve, for others they get worse",
+      "Back pain and stiffness are the main symptoms; it can also affect joints such as the hips and knees, and places where tendons attach to bone, such as the heel and the front of the chest",
+      "Iritis, psoriasis or inflammatory bowel disease often occur alongside it",
+      "The cause is not known; it is linked to a gene variant called HLA-B27",
+      "In severe cases the spine can fuse and stiffen, and osteoporosis and spinal fractures can follow"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Back pain and stiffness that do not go away, or keep coming back, especially if worse in the morning and better with exercise"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Ankylosing spondylitis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
+      },
+      {
+        "title": "NHS: Ankylosing spondylitis – Symptoms",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/"
+      },
+      {
+        "title": "NHS: Ankylosing spondylitis – Diagnosis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/diagnosis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/ankylosing-spondylitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/ankylosing-spondylitis"
+    }
+  },
+  "osteoporotic-vertebral-fracture": {
+    "name": "Osteoporotic spinal fracture (vertebral compression fracture)",
+    "symptomNotes": {
+      "upper-back-pain": "Pain in the middle of the back that does not improve after a few weeks",
+      "low-back-pain": "Back pain that does not improve after a few weeks"
+    },
+    "signs": [
+      "Osteoporosis makes bones fragile, so a minor fall or injury can break one; this is often the first sign of osteoporosis",
+      "Small breaks in the bones of the spine can cause back pain, a curved or hunched back, and getting shorter",
+      "Many people with osteoporosis have no symptoms",
+      "More likely in older people, women after the menopause, people whose parent had osteoporosis, people taking steroid tablets for a long time, smokers, heavy drinkers, and people who are underweight or low in calcium or vitamin D"
+    ],
+    "redFlags": [
+      "Severe pain after a fall or injury",
+      "Back pain with pain, tingling, weakness or numbness in both legs, or changes in peeing or bowel habits"
+    ],
+    "seeDoctorSoon": [
+      "A recent fall or injury, and the pain is not getting better",
+      "Back pain that is not getting better after a few weeks",
+      "Your spine has become curved, your posture hunched, or you have got shorter"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Osteoporosis",
+        "url": "https://www.nhs.uk/conditions/osteoporosis/"
+      },
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/fractures/compression-fractures-of-the-spine",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/vertebral-compression-fractures"
+    }
+  },
+  "intercostal-neuralgia": {
+    "name": "Intercostal neuralgia",
+    "symptomNotes": {
+      "skin-band-pain": "Pain in a band that wraps around the chest or belly along a rib",
+      "chest-pain": "Pain in the chest wall on one side, worse when you cough, sneeze or breathe",
+      "upper-back-pain": "The pain can be felt in the back or the shoulder blade",
+      "numbness": "Numbness or tingling in the painful patch of skin"
+    },
+    "signs": [
+      "Pain from an injured or irritated nerve between the ribs, often in a band around the chest or belly",
+      "The pain can be sharp, aching, burning, stabbing or spreading along the rib; it can be constant or come and go",
+      "Coughing, sneezing, jumping and breathing make it worse",
+      "Common causes: chest surgery, shingles, injury, a chest drain or breast surgery; pregnancy, a trapped nerve, infection or inflammation can also cause it",
+      "The pain can last long after the original cause has healed"
+    ],
+    "redFlags": [
+      "Pain in the chest or upper back with sudden difficulty breathing, a very fast heartbeat, or fainting: this may be a blood clot in the lung (pulmonary embolism)"
+    ],
+    "seeDoctorSoon": [
+      "Chest pain for the first time: have a doctor rule out heart and lung problems first",
+      "A patch of rash or blisters on the painful side: this may be shingles, and the sooner it is seen the better"
+    ],
+    "sources": [
+      {
+        "title": "WebMD: What to Know About Intercostal Neuralgia",
+        "url": "https://www.webmd.com/pain-management/what-to-know-intercostal-neuralgia"
+      },
+      {
+        "title": "NHS: Pulmonary embolism",
+        "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "torticollis": {
+    "name": "Acute stiff neck (acute torticollis)",
+    "symptomNotes": {
+      "neck-pain": "Neck pain; turning the head is hard",
+      "stiffness": "A stiff neck; the head may tilt to one side",
+      "headache": "Sometimes with a headache"
+    },
+    "signs": [
+      "Neck muscles go into spasm or cramp, causing pain and stiffness; the head may be pulled to one side",
+      "Common causes: the neck getting stuck in an awkward position during sleep, sitting awkwardly for a long time (for example on a flight), or a minor strain of a neck muscle",
+      "It is common in young people and is usually not linked to an earlier neck injury",
+      "It usually gets better within 7 to 10 days"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "A fever, or also a sore throat, trouble swallowing or more drooling than usual",
+      "Trouble breathing",
+      "Changes in vision",
+      "Changes in feeling or movement in the arms or legs, such as numbness, pins and needles, a cold arm or weakness",
+      "Pain that gets worse, or is no better after 7 to 10 days",
+      "Painkillers do not help"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Neck pain",
+        "url": "https://www.nhs.uk/conditions/neck-pain/"
+      },
+      {
+        "title": "healthdirect (Australia): Torticollis",
+        "url": "https://www.healthdirect.gov.au/torticollis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/neck-pain",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/overview-of-neck-and-back-pain"
+    }
+  },
+  "coccydynia": {
+    "name": "Tailbone pain (coccydynia)",
+    "symptomNotes": {
+      "tailbone-pain": "Pain and tenderness at the base of the spine, just above the buttocks; worse when sitting, sitting down or standing up, bending forward and pooing"
+    },
+    "signs": [
+      "The pain is usually dull and achy, with occasional sharp pains",
+      "Sitting, sitting down or standing up, bending forward and pooing make it worse; it can make sleep and daily life hard",
+      "Common causes: pregnancy and childbirth, a fall onto the tailbone, long periods of driving or cycling, poor posture, being overweight or underweight, and a joint that is too loose or too stiff; sometimes no cause is found",
+      "It may get better after a few weeks, but sometimes lasts longer"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "No better after a few weeks of home care",
+      "The pain affects your daily life",
+      "A high temperature together with tailbone pain and pain somewhere else, such as the tummy or lower back"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tailbone (coccyx) pain",
+        "url": "https://www.nhs.uk/conditions/tailbone-coccyx-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/coccyx-disorders/coccygeal-area-pain"
+    }
+  },
+  "pulmonary-embolism": {
+    "name": "Pulmonary embolism",
+    "symptomNotes": {
+      "shortness-of-breath": "Sudden difficulty breathing",
+      "chest-pain": "Worse when you breathe in",
+      "upper-back-pain": "Upper back pain",
+      "cough": "Coughing up blood",
+      "palpitations": "A very fast heartbeat",
+      "leg-swelling": "Pain and swelling in one leg (usually the calf), with red, blue or darker skin: signs of a blood clot in the leg"
+    },
+    "signs": [
+      "It usually happens when a blood clot from the leg (deep vein thrombosis) breaks off and blocks a blood vessel in the lungs",
+      "People in hospital for other conditions, and people sitting still on a plane, train or car journey of 4 hours or more, are more likely to get a clot in the leg",
+      "Most people recover fully when it is found and treated early; treatment is with anticoagulant medicine for at least 3 months"
+    ],
+    "redFlags": [
+      "Sudden difficulty breathing",
+      "Pain in the chest or upper back",
+      "A very fast heartbeat",
+      "Someone has passed out"
+    ],
+    "seeDoctorSoon": [
+      "Coughing up blood"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pulmonary embolism",
+        "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pulmonary-embolism/pulmonary-embolism-pe",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/pulmonary-embolism/pulmonary-embolism-pe"
+    }
+  },
+  "mastitis": {
+    "name": "Mastitis",
+    "symptomNotes": {
+      "breast-pain": "A red, swollen, hot and painful area on one breast, sometimes a wedge-shaped lump; the pain may burn",
+      "fever": "A high temperature, or feeling hot, cold and shivery",
+      "body-aches": "Flu-like aches"
+    },
+    "signs": [
+      "It is most common in women who are breastfeeding, usually from a build-up of milk; women who are not breastfeeding, and men, can also get it",
+      "It usually affects one breast, and symptoms often come on quickly",
+      "Redness can be harder to see on black or brown skin",
+      "The nipple may leak a white or blood-streaked fluid",
+      "Smoking, a damaged nipple (piercing or eczema), breast implants, a weakened immune system such as from diabetes, and shaving or plucking hair around the nipple raise the risk"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "You feel very unwell",
+      "Symptoms get worse quickly",
+      "Not starting to get better 12 to 24 hours after treating it at home",
+      "Not starting to get better 48 hours after starting antibiotics",
+      "You have mastitis and are not breastfeeding"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Mastitis",
+        "url": "https://www.nhs.uk/conditions/mastitis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/postpartum-care/mastitis",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/mastitis"
+    }
+  },
+  "breast-pain": {
+    "name": "Breast pain",
+    "symptomNotes": {
+      "breast-pain": "A heavy, dull or aching pain in one or both breasts, sometimes spreading to the armpit"
+    },
+    "signs": [
+      "Breast pain linked to periods starts up to 2 weeks before a period, gets worse and goes away when the period ends; it often affects both breasts and can spread to the armpit",
+      "Other causes: a sprain or strain in the neck, shoulder or back felt as breast pain; the contraceptive pill, hormone replacement therapy and some antidepressants; mastitis or a breast abscess; pregnancy; hormone changes at the menopause; a badly fitting bra",
+      "Breast pain on its own is unlikely to be a sign of breast cancer"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Breast pain with a very high temperature, or feeling hot, cold and shivery",
+      "Part of the breast is hot, swollen or has changed colour (red or darker)",
+      "A lump, swelling, a change in the nipple, or dimpled skin on the breast",
+      "The pain is not getting better, or painkillers do not help",
+      "A family history of breast cancer",
+      "The pain is new or different from before"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Breast pain",
+        "url": "https://www.nhs.uk/conditions/breast-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/breast-disorders/breast-pain",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/breast-disorders/mastalgia-breast-pain"
+    }
+  },
+  "subarachnoid-haemorrhage": {
+    "name": "Subarachnoid haemorrhage",
+    "symptomNotes": {
+      "headache": "A sudden, extremely severe headache that does not ease (thunderclap headache)",
+      "neck-pain": "Neck pain",
+      "stiffness": "A stiff neck",
+      "confusion": "Confusion or drowsiness",
+      "facial-droop": "One side of the face is weak or drooping; cannot smile",
+      "slurred-speech": "Difficulty speaking or finding words",
+      "weakness": "Weakness in one arm or one side of the body",
+      "blurred-vision": "Blurred vision or loss of sight in one or both eyes"
+    },
+    "signs": [
+      "A rare type of stroke: a blood vessel on the surface of the brain bleeds into the space around the brain, which can be life-threatening",
+      "The most common cause is a burst brain aneurysm (a bulge in a blood vessel wall); a severe head injury or a fault in how the brain's blood vessels formed can also cause it; a family history of aneurysms makes it more likely",
+      "It can happen at any time, but is more likely while coughing, straining on the toilet, lifting something heavy or during sex",
+      "There may also be sensitivity to light, a seizure or uncontrolled shaking",
+      "Recovery can take months or years, and some people are left with lasting physical or mental problems"
+    ],
+    "redFlags": [
+      "A sudden, extremely painful headache that does not go away",
+      "One side of the face is weak or drooping, or the person cannot smile",
+      "Weakness or numbness in one arm or one side of the body, or cannot lift both arms and keep them up",
+      "Difficulty speaking, confusion, or trouble finding words",
+      "Blurred vision or loss of sight in one or both eyes"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Subarachnoid haemorrhage",
+        "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/subarachnoid-hemorrhage",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage"
+    }
+  },
+  "gastroenteritis": {
+    "name": "Gastroenteritis (stomach bug)",
+    "symptomNotes": {
+      "diarrhea": "Runny or watery poo, which usually stops within 5 to 7 days",
+      "nausea-vomiting": "Vomiting usually stops within 1 or 2 days",
+      "periumbilical-pain": "Tummy pain",
+      "epigastric-pain": "Tummy pain",
+      "thirst": "Diarrhoea and vomiting can dehydrate you: thirst and peeing less"
+    },
+    "signs": [
+      "Usually caused by a stomach bug or by food that was not safe to eat",
+      "Food poisoning usually starts a few hours to a few days after the food, occasionally a few weeks later",
+      "Diarrhoea, feeling or being sick, and sometimes tummy pain, a high temperature and feeling generally unwell",
+      "Diarrhoea usually stops within 5 to 7 days and vomiting within 1 or 2 days",
+      "Drink plenty of fluids, in small sips if you feel sick; eat when you can and avoid fatty or spicy food at first",
+      "It spreads easily: wash your hands with soap and water often, and stay off work or school until you have had no diarrhoea or vomiting for 2 days"
+    ],
+    "redFlags": [
+      "Vomiting blood, or vomit that looks like coffee grounds",
+      "Green vomit",
+      "You may have swallowed something poisonous",
+      "A stiff neck and pain when looking at bright lights",
+      "A sudden, severe headache",
+      "A sudden, severe tummy ache",
+      "Blue, grey, pale or blotchy skin, lips or tongue",
+      "Severe difficulty breathing, or fast, shallow breathing",
+      "Confusion, or not responding as usual"
+    ],
+    "seeDoctorSoon": [
+      "You keep being sick and cannot keep fluids down",
+      "Bloody diarrhoea or bleeding from the bottom",
+      "Diarrhoea for more than 7 days, or vomiting for more than 2 days",
+      "Signs of dehydration that last after using oral rehydration sachets",
+      "A child under 5 with signs of dehydration, such as fewer wet nappies",
+      "A baby under 12 months who worries you, or a child who stops breast or bottle feeding while ill"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diarrhoea and vomiting",
+        "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
+      },
+      {
+        "title": "NHS: Food poisoning",
+        "url": "https://www.nhs.uk/conditions/food-poisoning/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Gastroenteritis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis",
+      "professional": null
+    }
+  },
+  "constipation": {
+    "name": "Constipation",
+    "symptomNotes": {
+      "constipation": "Fewer than 3 poos in a week; poo that is dry, hard or lumpy and needs straining",
+      "bloating": "Bloated tummy",
+      "lower-abdominal-pain": "Tummy ache",
+      "nausea-vomiting": "Feeling sick",
+      "confusion": "Older people or people with dementia may not say they are in pain; confusion or a change in behaviour may be the only sign"
+    },
+    "signs": [
+      "Fewer than 3 poos in the last week, or pooing less often than usual",
+      "Poo that is unusually large or small, and dry, hard or lumpy",
+      "Straining or pain when pooing, and feeling you have not fully emptied your bowels",
+      "Tummy ache, bloating and feeling sick",
+      "Common causes: too little fibre, too little to drink, sitting or lying down a lot, ignoring the urge to poo, changes to diet or routine, some medicines, stress, anxiety or depression",
+      "More common during and after pregnancy and over 65; rarely caused by a condition such as diverticular disease or bowel cancer",
+      "Long-term constipation can make poo build up in the back passage; a common sign is runny poo leaking around it"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Not getting better with treatment, or constipated regularly",
+      "Bloated regularly",
+      "Blood in your poo",
+      "Losing weight without trying",
+      "Constipated and tired all the time",
+      "A medicine you take is causing it, such as an opioid painkiller",
+      "A sudden change in your bowel habits",
+      "Tummy pain"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Constipation",
+        "url": "https://www.nhs.uk/conditions/constipation/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Constipation in Adults",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/constipation"
+    }
+  },
+  "diverticulitis": {
+    "name": "Diverticulitis",
+    "symptomNotes": {
+      "lower-abdominal-pain": "Usually in the lower left belly, severe and constant; a few people feel it on the right",
+      "fever": "A high temperature, or feeling hot and cold with shivering",
+      "gi-bleeding": "Bleeding from the bottom, or blood or mucus in your poo"
+    },
+    "signs": [
+      "Small pouches called diverticula form in the wall of the large intestine as many people age; most never cause symptoms",
+      "When they cause symptoms it is called diverticular disease: usually pain in the lower left belly that gets worse after eating and better after pooing or passing wind",
+      "When the pouches become inflamed or infected it is diverticulitis: the pain is more severe and constant, often with a high temperature",
+      "Constipation, diarrhoea, bloating, and blood or mucus in your poo",
+      "The symptoms can be similar to irritable bowel syndrome (IBS)",
+      "Rarely it leads to an abscess, a blocked bowel or a hole in the bowel"
+    ],
+    "redFlags": [
+      "Severe tummy pain with vomiting, a swollen tummy, or being unable to poo or pass wind",
+      "Heavy bleeding from the bottom",
+      "Confusion, pale or blotchy skin, a very high or low temperature, or fast breathing (possible sepsis)"
+    ],
+    "seeDoctorSoon": [
+      "Blood or mucus in your poo",
+      "Tummy pain that is getting worse or not going away",
+      "A high temperature, or feeling hot and cold with shivering",
+      "Repeated vomiting and you cannot keep fluids down",
+      "Diarrhoea for more than 7 days, or vomiting for more than 2 days"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diverticular disease and diverticulitis",
+        "url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Diverticulitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/diverticular-disease/colonic-diverticulitis"
+    }
+  },
+  "ruptured-spleen": {
+    "name": "Ruptured spleen",
+    "symptomNotes": {
+      "luq-pain": "Pain behind the left ribs that hurts more when pressed",
+      "shoulder-pain": "The pain can spread to the tip of the left shoulder or the left side of the chest, and gets worse when breathing in",
+      "dizziness": "Dizziness from internal bleeding and low blood pressure",
+      "palpitations": "A fast heartbeat",
+      "fainting": "Feeling faint",
+      "confusion": "Confusion, restlessness or anxiety",
+      "nausea-vomiting": "Feeling sick"
+    },
+    "signs": [
+      "The spleen sits in the upper left belly behind the left ribs; the commonest cause of rupture is an injury such as a car accident, a blow in sport, a punch or broken ribs",
+      "The spleen can rupture at the time of the injury or days or even weeks later",
+      "An enlarged spleen, for example from glandular fever (mononucleosis), malaria or lymphoma, ruptures more easily and occasionally ruptures without an injury",
+      "Pain behind the left ribs that is tender to touch; the pain can spread to the tip of the left shoulder or the left chest and gets worse when breathing in",
+      "Internal bleeding can cause dizziness, a fast heartbeat, pale skin, restlessness or confusion, nausea and blurred vision",
+      "Other injuries from the same accident, such as broken ribs, can make it hard to tell where the pain comes from",
+      "It can cause life-threatening internal bleeding and needs emergency care; some tears are treated without surgery or with a procedure to block the bleeding, and the spleen is removed when bleeding cannot be stopped"
+    ],
+    "redFlags": [
+      "Severe pain in the upper left belly or behind the left ribs after an injury to the tummy, even if the injury was days or weeks ago",
+      "Pain at the tip of the left shoulder or in the left chest with upper left belly pain or a recent tummy injury",
+      "Dizziness, a fast heartbeat, pale skin, feeling faint or confusion after a tummy injury",
+      "Sudden upper left belly pain in someone with an enlarged spleen, such as from glandular fever"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Spleen problems and spleen removal",
+        "url": "https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/"
+      },
+      {
+        "title": "Cleveland Clinic: Ruptured Spleen",
+        "url": "https://my.clevelandclinic.org/health/diseases/17953-ruptured-spleen"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Spleen Injury",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/abdominal-trauma/splenic-injury"
+    }
+  },
+  "functional-dyspepsia": {
+    "name": "Functional dyspepsia (indigestion)",
+    "symptomNotes": {
+      "epigastric-pain": "Pain, burning or discomfort in the upper belly, usually after eating or drinking",
+      "bloating": "Feeling full after a few bites, or uncomfortably full after a small meal; bloating and burping",
+      "nausea-vomiting": "Feeling sick",
+      "heartburn": "Heartburn can come with it, but heartburn and indigestion are two different problems"
+    },
+    "signs": [
+      "Pain, burning or discomfort in the upper belly; feeling full too soon or uncomfortably full after eating; bloating, feeling sick and burping",
+      "Symptoms usually come on after eating or drinking, and keep coming back",
+      "It is called functional when tests such as an endoscopy find no ulcer, inflammation or other cause; it is a problem with how the gut and brain work together",
+      "How it differs from gastritis and stomach ulcers: those show an inflamed stomach lining or an ulcer on endoscopy, often caused by H. pylori or by painkillers such as ibuprofen; in functional dyspepsia these tests find nothing",
+      "Things that can set off symptoms: coffee, alcohol, chocolate, fatty or spicy food, anxiety or depression, and painkillers such as ibuprofen or aspirin",
+      "Indigestion is more likely if you are overweight, smoke or are pregnant"
+    ],
+    "redFlags": [
+      "Pain in the chest, jaw, neck or arm",
+      "Shortness of breath",
+      "Vomiting blood",
+      "Black, tarry poo",
+      "Severe, constant tummy pain"
+    ],
+    "seeDoctorSoon": [
+      "Indigestion that keeps coming back, or severe pain",
+      "Difficulty swallowing, or pain when swallowing",
+      "Repeated vomiting",
+      "Losing weight without trying, or losing your appetite",
+      "Long-lasting bloating, or a swollen tummy",
+      "Yellow skin or whites of the eyes",
+      "Iron deficiency anaemia",
+      "A feeling of a lump in your tummy"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Indigestion",
+        "url": "https://www.nhs.uk/conditions/indigestion/"
+      },
+      {
+        "title": "NIDDK: Symptoms & Causes of Indigestion",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Indigestion",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/dyspepsia"
+    }
+  },
+  "acute-hepatitis": {
+    "name": "Acute viral hepatitis",
+    "symptomNotes": {
+      "jaundice": "Yellow skin and whites of the eyes",
+      "urine-change": "Dark brown pee",
+      "body-aches": "Aching muscles, like flu",
+      "ruq-pain": "Pain in the upper tummy",
+      "itching": "Itchy skin, sometimes with a raised rash (hives)",
+      "diarrhea": "Diarrhoea, or constipation"
+    },
+    "signs": [
+      "At first it can feel like flu: a high temperature, tiredness, headache and aching muscles",
+      "Feeling or being sick, pain in the upper tummy, diarrhoea or constipation",
+      "Yellow skin and whites of the eyes, dark pee, pale yellow or grey poo, and itchy skin",
+      "Many people, especially children, have mild symptoms or none",
+      "Hepatitis A spreads through poo: unclean water, food washed or grown in unclean water, food handled by someone with it, or close contact; it usually clears up on its own within 3 to 6 months",
+      "Hepatitis B spreads through blood and body fluids: sex without a condom, shared needles, unsterilised equipment for tattoos, piercings or medical treatment, and from mother to baby at birth; in adults a new infection usually clears within 1 to 3 months, and it is called chronic if it lasts more than 6 months",
+      "Do not drink alcohol while ill, and ask a pharmacist or doctor before taking painkillers"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Symptoms of hepatitis while pregnant",
+      "Symptoms of hepatitis when you are over 60",
+      "You already have a liver condition",
+      "You have recently been to a country where hepatitis A is common, or been in close contact with someone who has it",
+      "You may have been exposed to hepatitis B, for example through sex without a condom or shared needles"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hepatitis A",
+        "url": "https://www.nhs.uk/conditions/hepatitis-a/"
+      },
+      {
+        "title": "NHS: Hepatitis B",
+        "url": "https://www.nhs.uk/conditions/hepatitis-b/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis",
+      "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+    }
+  },
+  "inguinal-hernia": {
+    "name": "Inguinal hernia",
+    "symptomNotes": {
+      "groin-lump": "A bulge in the groin that gets bigger when you cough, sneeze or strain, and smaller when you lie down"
+    },
+    "signs": [
+      "Part of the bowel or other tissue from inside the tummy pushes through a weak spot in the groin",
+      "A bulge in the groin that gets bigger when you cough, sneeze or cry, and smaller or gone when you lie down",
+      "The skin over the bulge may look tight and stretched",
+      "A heavy, dragging feeling in the leg",
+      "Smaller hernias are more likely to hurt; pain in the hernia can mean it has become trapped and squeezed",
+      "A large hernia may look uncomfortable but may not hurt",
+      "The usual treatment is surgery to repair it; a hernia that causes no symptoms is sometimes watched first"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Pain in or around the hernia",
+      "A bloated tummy",
+      "Feeling or being sick",
+      "Vomiting blood, or vomit that looks like coffee grounds",
+      "Being unable to poo",
+      "A high temperature, or feeling hot and cold with shivering",
+      "Sudden confusion"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hernia",
+        "url": "https://www.nhs.uk/conditions/hernia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Inguinal Hernia",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/inguinal-hernia"
+    }
+  },
+  "testicular-torsion": {
+    "name": "Testicular torsion",
+    "symptomNotes": {
+      "testicle-pain": "Sudden, severe pain in one testicle",
+      "lower-abdominal-pain": "Tummy pain can come with it"
+    },
+    "signs": [
+      "The testicle twists, causing sudden, severe pain in one testicle",
+      "Feeling sick, being sick or tummy pain can come with it",
+      "Testicle pain that lasts more than an hour or does not ease with rest should be treated as possible torsion",
+      "Without quick treatment the testicle can be lost, so go to hospital as soon as possible"
+    ],
+    "redFlags": [
+      "Sudden, severe pain in a testicle",
+      "Testicle pain with feeling sick, being sick or tummy pain",
+      "Testicle pain that lasts more than an hour or continues when you rest"
+    ],
+    "seeDoctorSoon": [
+      "Aching or discomfort in a testicle that worries you",
+      "A swollen testicle, a lump, or a change in shape or feel",
+      "One testicle larger than the other"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Testicle pain",
+        "url": "https://www.nhs.uk/conditions/testicle-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Testicular Torsion",
+        "url": "https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion",
+      "professional": "https://www.msdmanuals.com/professional/genitourinary-disorders/penile-and-scrotal-disorders/testicular-torsion"
+    }
+  },
+  "cluster-headache": {
+    "name": "Cluster headache",
+    "symptomNotes": {
+      "headache": "Severe pain around one eye, lasting 15 minutes to 3 hours, several times a day",
+      "eye-pain": "Pain around one eye",
+      "red-eye": "A red eye on the side of the pain",
+      "eye-irritation": "A watering eye on the side of the pain",
+      "nasal-congestion": "A blocked or runny nose on the same side",
+      "sweating": "A sweaty face",
+      "nausea-vomiting": "Feeling sick"
+    },
+    "signs": [
+      "Severe sharp, burning or piercing pain on one side of the head, around the eye",
+      "Attacks start and stop quickly without warning and last about 15 minutes to 3 hours",
+      "The pain makes you restless, so you may want to walk around",
+      "On the same side as the pain: a red, watering eye, a drooping and swollen eyelid, a smaller pupil, a sweaty face, and a blocked or runny nose",
+      "Attacks can come several times a day for weeks or months, often at the same time of year or the same time of day; the gaps between these periods can last weeks to years, or there may be no gap",
+      "More common in men in their 30s and 40s and in people with a close relative who has them; smoking, alcohol, strong smells such as perfume, paint or petrol, and exercise can set off an attack",
+      "Paracetamol and ibuprofen do not help; attacks are treated with oxygen or a triptan injection or nasal spray"
+    ],
+    "redFlags": [
+      "A drooping eyelid on one side for the first time",
+      "The pupil of one eye smaller than the other for the first time"
+    ],
+    "seeDoctorSoon": [
+      "A severe headache with jaw pain when eating",
+      "A severe headache with blurred or double vision",
+      "A severe headache with a sore scalp",
+      "A severe headache with numbness or weakness in the arms or legs",
+      "Headaches that keep coming back and painkillers do not help",
+      "You have been diagnosed but the headaches are getting worse, lasting longer, or your usual treatment is not working"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cluster Headaches",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/cluster-headache"
+    }
+  },
+  "giant-cell-arteritis": {
+    "name": "Giant cell arteritis (temporal arteritis)",
+    "symptomNotes": {
+      "headache": "Frequent, severe headaches; the temples or scalp are tender to touch",
+      "face-pain": "Jaw pain when eating or talking",
+      "blurred-vision": "Double vision, or loss of sight in one or both eyes",
+      "body-aches": "Feeling generally unwell, like flu",
+      "stiffness": "Some people have pain and stiffness around the shoulders, neck and hips"
+    },
+    "signs": [
+      "Inflamed arteries, most often the arteries at the temples",
+      "Frequent, severe headaches",
+      "Pain or tenderness at the temples or on the scalp",
+      "Jaw pain when eating or talking",
+      "Double vision, or loss of sight in one or both eyes",
+      "Flu-like symptoms, tiredness, losing weight without trying, and low mood",
+      "Some people also have pain and stiffness around the shoulders, neck and hips (polymyalgia rheumatica)",
+      "Without quick treatment it can cause blindness or a stroke; because of the risk to sight, doctors often start steroids before the diagnosis is confirmed"
+    ],
+    "redFlags": [
+      "Sudden double vision, or loss of sight in one or both eyes"
+    ],
+    "seeDoctorSoon": [
+      "You think you might have temporal arteritis: a new headache with pain at the temples or scalp, or jaw pain when eating"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Temporal arteritis",
+        "url": "https://www.nhs.uk/conditions/giant-cell-arteritis/"
+      },
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Giant Cell Arteritis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/giant-cell-arteritis"
+    }
+  },
+  "hip-osteoarthritis": {
+    "name": "Hip osteoarthritis",
+    "symptomNotes": {
+      "hip-pain": "Pain in the groin or the outer hip, worse when walking or moving",
+      "stiffness": "The hip is stiff after sitting or on waking; putting on shoes and socks or getting in and out of a car is hard",
+      "joint-pain": "Sometimes the knee hurts too, although the problem is in the hip"
+    },
+    "signs": [
+      "Pain is usually in the groin or the outer hip, and can spread down to the thigh, buttock or knee",
+      "It usually starts slowly and gets worse over time; it hurts more when you walk or move, and later can hurt at rest and at night",
+      "The hip is stiff after sitting for a while or on waking, so putting on shoes and socks or getting in and out of a car becomes hard",
+      "The hip may grind or catch when it moves; it moves less far than before, and you may limp",
+      "Symptoms come and go, and can change with how active you are and with the weather",
+      "Most common over the age of 50; more likely if you are overweight, have injured the hip before, have family members with it, or were born with a badly formed hip joint (hip dysplasia)"
+    ],
+    "redFlags": [
+      "Severe hip pain after a fall or injury",
+      "You cannot walk or put weight on your leg",
+      "Tingling or loss of feeling in your hip or leg after an injury"
+    ],
+    "seeDoctorSoon": [
+      "Severe hip pain that started suddenly, without a fall or injury",
+      "The hip is swollen or feels hot, or the skin around it has changed colour",
+      "Hip pain with a high temperature, feeling hot and shivery, or feeling generally unwell",
+      "Hip pain that stops normal activities or affects sleep, keeps getting worse or coming back, or is no better after 2 weeks of home care",
+      "Hip stiffness lasting more than 30 minutes after waking up"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      },
+      {
+        "title": "AAOS OrthoInfo: Osteoarthritis of the Hip",
+        "url": "https://www.orthoinfo.org/en/diseases--conditions/osteoarthritis-of-the-hip/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Osteoarthritis (OA)",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa"
+    }
+  },
+  "greater-trochanteric-pain": {
+    "name": "Greater trochanteric pain syndrome (outer hip pain)",
+    "symptomNotes": {
+      "hip-pain": "Pain on the outside of the hip, worse when lying on that side, climbing stairs, or after standing or sitting for long",
+      "poor-sleep": "Lying on the painful side hurts and disturbs sleep"
+    },
+    "signs": [
+      "Pain on the outside of the hip, which can also be felt on the outer thigh or in the buttock",
+      "Lying on the painful side, walking, climbing stairs, standing on one leg for long, sitting for long, standing up from a chair or crossing your legs can bring it on",
+      "The sore spot hurts when pressed; the pain is usually a dull ache",
+      "It used to be called trochanteric bursitis; it is now thought to come mostly from repeated strain on the buttock tendons that attach to the outer hip bone (gluteal tendinopathy)",
+      "It improves slowly, usually over 6 to 9 months and sometimes longer; flare-ups along the way usually settle in about 6 weeks",
+      "Most common between 40 and 60, and about 4 times more common in women; more likely with low back pain, hip or knee osteoarthritis, being overweight, a sudden increase in activity, or sitting in low chairs"
+    ],
+    "redFlags": [
+      "Severe hip pain after a fall or injury",
+      "You cannot walk or put weight on your leg",
+      "Tingling or loss of feeling in your hip or leg after an injury"
+    ],
+    "seeDoctorSoon": [
+      "The hip is swollen or feels hot, or the skin around it has changed colour",
+      "Hip pain with a high temperature, or feeling hot, cold or shivery",
+      "You cannot move the joint, or the pain is very severe, sharp or shooting",
+      "No better, or getting worse, after 1 to 2 weeks of looking after it yourself"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Bursitis",
+        "url": "https://www.nhs.uk/conditions/bursitis/"
+      },
+      {
+        "title": "NHS Lanarkshire: Greater Trochanteric Pain Syndrome (GTPS)",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/greater-trochanteric-pain-syndrome/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bursitis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/bursa-muscle-and-tendon-disorders/bursitis"
+    }
+  },
+  "achilles-tendinopathy": {
+    "name": "Achilles tendinopathy",
+    "symptomNotes": {
+      "foot-pain": "Pain at the back of the heel, worst on the first steps out of bed or after sitting",
+      "stiffness": "The tendon is stiff in the morning or after rest",
+      "leg-pain": "The pain can reach up into the ankle and calf"
+    },
+    "signs": [
+      "Pain in the thick tendon at the back of the ankle (the Achilles tendon), usually 2 to 6 cm above the heel, or where the tendon attaches to the heel bone",
+      "It usually comes on gradually; the back of the heel is painful and stiff on the first steps after getting up or after rest",
+      "The tendon can feel warm and tender and may look swollen or thickened; it may click when you move the ankle",
+      "Some people feel pain during exercise, others afterwards or when walking and carrying weight",
+      "Most common between 30 and 50, and more common in men; more likely after a sudden increase in activity, and with being overweight, diabetes, inflammatory arthritis such as rheumatoid arthritis, long-term steroid tablets, some fluoroquinolone antibiotics, smoking, or very flat, hard shoes",
+      "Most people improve within 6 months of following the advice; some take up to a year"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "You heard a snap or pop when you were injured and had sudden severe pain at the back of the heel or calf (the tendon may have torn)",
+      "You cannot walk, stand on your toes or climb stairs",
+      "Swelling and bruising in the calf and ankle",
+      "The pain makes you feel faint, dizzy or sick",
+      "No better after 2 weeks of home treatment, or getting worse",
+      "Tingling or numbness in the foot; or heel pain when you have diabetes"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Heel pain",
+        "url": "https://www.nhs.uk/conditions/heel-pain/"
+      },
+      {
+        "title": "NHS Lanarkshire: Achilles Tendinopathy",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/achilles-tendinopathy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Achilles Tendinopathy",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/achilles-tendinopathy"
+    }
+  },
+  "bakers-cyst": {
+    "name": "Baker's cyst (popliteal cyst)",
+    "symptomNotes": {
+      "knee-back-lump": "A soft lump behind the knee, easier to see when standing",
+      "joint-pain": "Knee or leg pain and tightness, worse after walking",
+      "stiffness": "The knee is stiff and hard to bend",
+      "leg-swelling": "If the cyst bursts, the calf can suddenly get more painful and swollen"
+    },
+    "signs": [
+      "A soft, fluid-filled lump behind the knee, easier to see when you stand",
+      "Knee or leg pain, tightness, stiffness or aching; the knee is hard to bend and may click; worse after walking",
+      "In adults it usually comes from another knee problem, such as a knee injury, osteoarthritis, rheumatoid arthritis or gout; most common between 35 and 70",
+      "If the cyst bursts, leg pain and swelling are worse than usual for a few weeks. Sudden worse pain and swelling in the calf, with red or darker skin that feels warm, looks very like a blood clot in the leg (deep vein thrombosis); only a doctor can tell them apart",
+      "It may go away by itself, or shrink once the knee problem is treated; full recovery can take months to years"
+    ],
+    "redFlags": [
+      "Shortness of breath or chest pain along with leg pain and swelling: a clot may have reached your lungs (pulmonary embolism), which can be life-threatening"
+    ],
+    "seeDoctorSoon": [
+      "Pain or swelling in your leg that suddenly gets worse",
+      "Swelling, bruising and warm skin on your leg",
+      "Red or darker skin on your leg (harder to see on brown or black skin)",
+      "Swelling in your leg that gets harder or softer",
+      "A lump anywhere on your body and you do not know what it is"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Baker's cyst",
+        "url": "https://www.nhs.uk/conditions/bakers-cyst/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Baker Cysts",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/baker-cysts"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/baker-cysts",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/bursa-muscle-and-tendon-disorders/popliteal-cysts"
+    }
+  },
+  "hamstring-injury": {
+    "name": "Hamstring injury",
+    "symptomNotes": {
+      "leg-pain": "Sudden sharp pain at the back of the thigh during exercise",
+      "leg-swelling": "Swelling and bruising at the back of the thigh within a few hours"
+    },
+    "signs": [
+      "Sudden sharp pain at the back of the thigh during exercise or sport; with a bad injury you may feel a snap or hear a pop",
+      "The back of the thigh is tender, and swelling and bruising appear within a few hours",
+      "It is hard to stand or walk on the injured leg",
+      "Mild injuries get better in a few days; bad ones take weeks or months, and several months after surgery",
+      "More likely when you are not fit, your muscles are tired, or you skip the warm-up"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "It is very painful, or the pain is getting worse",
+      "There is a lot of swelling or bruising, or it is getting worse",
+      "It hurts to stand or walk on the injured leg",
+      "Your leg feels very stiff or is hard to move",
+      "It is not getting better after treating it yourself",
+      "A very high temperature, or feeling hot and shivery"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hamstring injury",
+        "url": "https://www.nhs.uk/conditions/hamstring-injury/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Hamstring Injury",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/hamstring-injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/hamstring-injury",
+      "professional": null
+    }
+  },
+  "shin-splints": {
+    "name": "Shin splints (medial tibial stress syndrome)",
+    "symptomNotes": {
+      "leg-pain": "Pain along the front of the lower leg that is tender to touch, usually after running or similar exercise"
+    },
+    "signs": [
+      "Pain along the front of the lower leg (the shin bone), which is tender to touch",
+      "It usually follows exercise such as running or jumping, when too much strain is put on the leg",
+      "More likely when you start exercising after a break, run or jump on hard ground, or run with poor technique",
+      "It usually gets better within a few weeks; switch to gentle exercise such as swimming or yoga while it heals, then build back up slowly"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "The pain is severe",
+      "You have injured your shin",
+      "The pain is getting worse or not getting better after trying things yourself"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Shin splints",
+        "url": "https://www.nhs.uk/conditions/shin-splints/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shin Splints",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/shin-splints"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/shin-splints",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/shin-splints"
+    }
+  },
+  "meralgia-paraesthetica": {
+    "name": "Meralgia paraesthetica (trapped thigh nerve)",
+    "symptomNotes": {
+      "numbness": "A patch of numb, tingling, painful skin on the outer thigh, with edges you can trace with a finger"
+    },
+    "signs": [
+      "A painful patch of numbness on the outer thigh, with clear edges you can outline with a finger",
+      "Pins and needles in the same patch, which can be very uncomfortable",
+      "No other symptoms in the legs",
+      "A nerve that carries feeling from the skin of the outer thigh (the lateral cutaneous nerve of the thigh) is squeezed, usually in the groin; recent weight gain and pregnancy are the most common causes",
+      "It is harmless and most people need no treatment; it can last a while, and a doctor can suggest tablets if the pain is troublesome"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS Borders Right Decisions: Meralgia paraesthetica",
+        "url": "https://rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/neurology/nerve-entrapment-syndromes/meralgia-paraesthetica"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "repetitive-strain-injury": {
+    "name": "Repetitive strain injury (RSI)",
+    "symptomNotes": {
+      "arm-hand-pain": "Pain in the shoulder, elbow, forearm, wrist or fingers that can burn, ache or throb",
+      "stiffness": "Stiffness",
+      "numbness": "Tingling, pins and needles, or numbness",
+      "weakness": "Weakness"
+    },
+    "signs": [
+      "Pain after moving one part of the body the same way again and again; common in the shoulders, elbows, forearms, wrists, hands and fingers",
+      "It usually starts gradually; the pain can burn, ache or throb, and there may be stiffness, weakness, tingling, numbness, cramps or swelling",
+      "Linked to work and sport such as hairdressing, decorating, typing, assembly-line work, racket sports or golf, poor posture at work, and hand-held power tools; repetitive work does not always cause it, and age and other things play a part",
+      "Most people get better without treatment; do not rest the painful part for more than a few days, as it can get stiffer and weaker, and ask your employer about changing how or how long you work"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Symptoms are not going away or are getting worse"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Repetitive strain injury (RSI)",
+        "url": "https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "cellulitis": {
+    "name": "Cellulitis",
+    "symptomNotes": {
+      "red-swollen-skin": "A patch of skin that is painful, hot, swollen and tender, usually on the lower leg",
+      "fever": "A high temperature or chills",
+      "rash-blisters": "The swollen skin may blister"
+    },
+    "signs": [
+      "A patch of skin that is painful, hot, swollen and tender; it usually looks red, which is harder to see on brown or black skin",
+      "Most common on the lower legs; also on the hands, fingers or feet (near the toes, especially with athlete's foot); around the eye it is rare but very serious",
+      "The skin may blister; you may feel unwell as if you had flu, with a fever or chills and swollen, painful glands",
+      "Bacteria get into the deeper skin through a break, such as a bite, a cut or cracked dry skin, which may be too small to notice; it does not spread to other people",
+      "More likely with poor circulation in the arms or legs (for example from being overweight), difficulty moving around, a weak immune system (for example from chemotherapy or diabetes), lymphoedema, injecting drugs, a surgical wound, or cellulitis before",
+      "It needs antibiotics; symptoms can get worse in the first 48 hours of treatment and then improve, and most people recover in 7 to 10 days. Untreated, the infection can spread to the blood, muscles and bones"
+    ],
+    "redFlags": [
+      "A very high temperature, or feeling hot, cold or shivery",
+      "A fast heartbeat or fast breathing",
+      "Purple patches on the skin (harder to see on brown or black skin)",
+      "Feeling dizzy or faint",
+      "Confusion or not knowing where you are",
+      "Cold, clammy or pale skin",
+      "Not responding, or passing out"
+    ],
+    "seeDoctorSoon": [
+      "A patch of skin that is painful, hot and swollen",
+      "No better 2 to 3 days after starting antibiotics"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cellulitis",
+        "url": "https://www.nhs.uk/conditions/cellulitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cellulitis",
+        "url": "https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/bacterial-skin-infections/cellulitis"
+    }
   }
 }

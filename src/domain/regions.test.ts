@@ -1,6 +1,15 @@
 import { describe, expect, it } from 'vitest';
+import index from './model-index.json';
 import { REGIONS } from './regions';
 import { REGION_IDS } from './types';
+
+const INDEX: Readonly<Record<string, { bboxMin: readonly number[]; bboxMax: readonly number[] }>> = index;
+
+/** Midway between the front-most and back-most points of a region's skin patches. */
+function patchMidZ(skin: readonly string[]): number {
+  const z = skin.flatMap((name) => [INDEX[name]!.bboxMin[2]!, INDEX[name]!.bboxMax[2]!]);
+  return (Math.min(...z) + Math.max(...z)) / 2;
+}
 
 describe('REGIONS', () => {
   it('keys every region by its own id', () => {
@@ -17,10 +26,11 @@ describe('REGIONS', () => {
     }
   });
 
-  it('puts front regions at +z, back regions at -z, and the body left at +x', () => {
+  // The lower leg stands behind the body's z=0 plane, so the shin's front is judged against its own skin patch.
+  it('puts front regions on the front of their skin, back regions on the back, and the body left at +x', () => {
     for (const r of Object.values(REGIONS)) {
-      if (r.side === 'front') expect(r.anchor[2]).toBeGreaterThan(0);
-      if (r.side === 'back') expect(r.anchor[2]).toBeLessThan(0);
+      if (r.side === 'front') expect(r.anchor[2], r.id).toBeGreaterThan(patchMidZ(r.skin));
+      if (r.side === 'back') expect(r.anchor[2], r.id).toBeLessThan(patchMidZ(r.skin));
     }
     expect(REGIONS['shoulder-l'].anchor[0]).toBeGreaterThan(0);
     expect(REGIONS['shoulder-r'].anchor[0]).toBeLessThan(0);

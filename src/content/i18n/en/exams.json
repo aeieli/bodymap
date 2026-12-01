@@ -222,5 +222,57 @@
   "pelvic-ultrasound": {
     "name": "Pelvic ultrasound",
     "plain": "An ultrasound scan done through the abdomen or the vagina, to look at the uterus and ovaries for fibroids, cysts or endometriosis."
+  },
+  "esr-crp": {
+    "name": "ESR and C-reactive protein",
+    "plain": "A blood test that shows whether there is inflammation in the body. High values mean inflammation, but not where it is or what causes it."
+  },
+  "hla-b27": {
+    "name": "HLA-B27 gene test",
+    "plain": "A blood test for a gene linked to ankylosing spondylitis. Most people with the condition have it, but having it does not mean you have the condition, and not having it does not fully rule it out."
+  },
+  "sacroiliac-mri": {
+    "name": "Sacroiliac joint MRI",
+    "plain": "A magnetic scan of the joints where the back of the pelvis meets the spine, to look for inflammation. It shows changes earlier than an X-ray."
+  },
+  "bone-density-scan": {
+    "name": "Bone density scan (DEXA)",
+    "plain": "You lie still while a machine passes over your lower spine and hip. It measures how dense your bones are in a few minutes, to check for osteoporosis. The radiation dose is very low."
+  },
+  "ctpa": {
+    "name": "CT pulmonary angiogram (CTPA)",
+    "plain": "A CT scan after a dye is injected into a vein, to see whether a blood clot is blocking an artery in the lungs."
+  },
+  "lumbar-puncture": {
+    "name": "Lumbar puncture",
+    "plain": "You lie on your side and curl up. A thin needle goes in between two bones in the lower back to take a small amount of the fluid around the brain and spinal cord, which is tested for blood or infection."
+  },
+  "head-cta": {
+    "name": "CT angiogram of the head and neck",
+    "plain": "A CT scan after a dye is injected into a vein, to look at the blood vessels in the brain and neck for a bulge (aneurysm), narrowing or abnormal vessels."
+  },
+  "breast-ultrasound": {
+    "name": "Breast ultrasound",
+    "plain": "An ultrasound scan of the breast to look for a lump, fluid or an abscess. It uses no radiation."
+  },
+  "hepatitis-serology": {
+    "name": "Hepatitis virus blood tests",
+    "plain": "A blood test for antigens or antibodies of hepatitis A, B, C, E and other viruses, to tell which hepatitis it is and whether the infection is new or old."
+  },
+  "scrotal-ultrasound": {
+    "name": "Scrotal ultrasound",
+    "plain": "An ultrasound scan of the testicles and scrotum to check blood flow and look for fluid or lumps."
+  },
+  "temporal-artery-ultrasound": {
+    "name": "Temporal artery ultrasound",
+    "plain": "An ultrasound scan of the arteries at the temples; an inflamed artery wall looks thicker."
+  },
+  "temporal-artery-biopsy": {
+    "name": "Temporal artery biopsy",
+    "plain": "Under local anaesthetic, a small piece of the artery at the temple is removed and checked under a microscope for inflammation."
+  },
+  "joint-mri": {
+    "name": "Joint MRI",
+    "plain": "An MRI scan of a joint that shows the cartilage, the ligaments, and any fluid or cyst around the joint. No radiation, but it takes longer than an X-ray."
   }
 }

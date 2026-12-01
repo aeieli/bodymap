@@ -2,8 +2,9 @@ import type { ChapterId } from '../../../domain/chapters';
 import type { DepartmentId } from '../../../domain/departments';
 import type { Facing, RegionGroupId } from '../../../domain/finder-regions';
 import type { PainGroupId } from '../../../domain/pain-groups';
+import type { PainLevelBand } from '../../../domain/pain-course';
 import type { Sex } from '../../../domain/sex';
-import type { RegionId, SymptomGroup, Urgency, VitalBand } from '../../../domain/types';
+import type { Duration, Onset, RegionId, SymptomGroup, Urgency, VitalBand } from '../../../domain/types';
 import type { Section } from '../../../components/site/nav';
 
 // Names for the ids the domain uses. Region names are the words a person uses for their own body, not a textbook's.
@@ -23,10 +24,14 @@ export const terms = {
     'chest-center': '胸口正中',
     'chest-l': '左胸',
     'chest-r': '右胸',
+    breast: '乳房',
     'upper-back': '上背（两肩胛之间）',
+    scapula: '肩胛骨',
+    'mid-back': '背中间（肩胛骨下面）',
     'arm-l-inner': '左胳膊内侧',
     'arm-r': '右胳膊',
     elbow: '胳膊肘',
+    forearm: '小臂',
     'wrist-hand-l': '左手和手腕',
     'wrist-hand-r': '右手和手腕',
     epigastrium: '上腹（心窝）',
@@ -39,9 +44,14 @@ export const terms = {
     'flank-l': '左侧腰',
     'flank-r': '右侧腰',
     'lower-back': '下背和后腰',
+    sacrum: '尾巴骨（骶尾部）',
     buttock: '屁股',
+    hip: '胯骨外侧',
+    'thigh-front': '大腿前面',
     'thigh-back': '大腿后面',
     knee: '膝盖',
+    'knee-back': '膝盖后面（腿弯）',
+    shin: '小腿前面',
     calf: '小腿肚',
     'ankle-foot': '脚踝和脚',
     heel: '脚后跟',
@@ -107,6 +117,7 @@ export const terms = {
     blood: '血液',
     'ear-nose-throat': '耳鼻喉',
     eye: '眼',
+    skin: '皮肤',
     'womens-health': '女性健康',
     sleep: '睡眠',
   } satisfies Record<ChapterId, string> as Record<ChapterId, string>,
@@ -146,6 +157,24 @@ export const terms = {
     soon: '一两天内看医生',
     routine: '普通门诊、长期管理',
   } satisfies Record<Urgency, string> as Record<Urgency, string>,
+  /** The three bands of the 0-10 pain level, by what the pain stops you doing. */
+  painLevel: {
+    mild: '还能正常做事，只是分心',
+    moderate: '影响干活和睡觉',
+    severe: '什么都做不了，坐不住也躺不住',
+  } satisfies Record<PainLevelBand, string> as Record<PainLevelBand, string>,
+  onset: {
+    sudden: '几秒到几分钟内就到最痛',
+    hours: '几个小时里越来越重',
+    gradual: '几天以上慢慢出现',
+  } satisfies Record<Onset, string> as Record<Onset, string>,
+  duration: {
+    minutes: '不到一小时',
+    hours: '几个小时',
+    days: '1–3 天',
+    weeks: '一周以上',
+    months: '一个月以上，反反复复',
+  } satisfies Record<Duration, string> as Record<Duration, string>,
   nav: {
     region: '按部位',
     symptom: '按症状',

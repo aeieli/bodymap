@@ -143,7 +143,16 @@
           "kind": "squeeze",
           "region": "chest-center",
           "periodSec": 6
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 7
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "months"
+        ]
       },
       {
         "painType": "referred-pain",
@@ -157,7 +166,16 @@
             "face-jaw"
           ],
           "periodSec": 4
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 7
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "months"
+        ]
       },
       {
         "painType": "dull-pain",
@@ -166,7 +184,16 @@
           "region": "chest-center",
           "level": 0.5,
           "breatheSec": 10
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 7
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -217,7 +244,8 @@
       "pain 为编辑归类：crushing-pain 对应 NHS “tightness, squeezing or pressure”，dull-pain 对应 “like a dull ache”，radiating-pain 对应 999 框里的 “spreads to your left or right arm, neck, jaw, shoulder, stomach or back”。",
       "regions：去掉研究稿的 chest-l（来源只写 chest）；加 shoulder-r 和 arm-r（来源写 shoulders 和 left or right arm）。来源写 neck；本站 neck 区域是颈后，心脏牵涉的颈部痛在颈前，改用 throat（颈前）区域，请确认。epigastrium 和 upper-back 只出自 999 框的扩散部位。",
       "pain：来源只写痛“扩散到”颈、下巴、肩、手臂、背。按本站定义（放射痛＝神经根受压沿神经传开；牵涉痛＝内脏病变痛在远处体表），心脏引起的这些部位痛归为牵涉痛，替换了 radiating-pain。请确认。",
-      "urgency 为 soon：指休息几分钟就缓解的典型心绞痛；新出现、加重或休息不缓解的胸痛按 redFlags 去急诊。exams 依据默沙东大众版：心电图、负荷试验、超声心动图、CT 冠脉造影、冠脉造影。"
+      "urgency 为 soon：指休息几分钟就缓解的典型心绞痛；新出现、加重或休息不缓解的胸痛按 redFlags 去急诊。exams 依据默沙东大众版：心电图、负荷试验、超声心动图、CT 冠脉造影、冠脉造影。",
+      "pain 程度/起病/持续：依据 NHS 心绞痛页，痛在活动、激动或受冷时突然出现，一次通常不到 10 分钟，休息或用药后几分钟停止，并会反复发作，故起病 sudden，持续“不到一小时”“反复一个月以上”。程度 2–7 分为编者估计，NHS 未给分值。"
     ]
   },
   {
@@ -280,7 +308,16 @@
           "kind": "squeeze",
           "region": "chest-center",
           "periodSec": 4
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours"
+        ]
       },
       {
         "painType": "referred-pain",
@@ -294,7 +331,16 @@
             "upper-back"
           ],
           "periodSec": 4
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours"
+        ]
       },
       {
         "painType": "burning-pain",
@@ -302,7 +348,16 @@
           "kind": "burn",
           "region": "epigastrium",
           "flicker": 0.4
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours"
+        ]
       }
     ],
     "vitals": [],
@@ -351,7 +406,8 @@
       "signs 第 5 条：默沙东写糖尿病患者也属于更可能无胸痛的人群，未写进正文以保持简短，医生可考虑加回。",
       "默沙东写怀疑心脏病发作时应立即呼叫急救并嚼服阿司匹林；NHS 写有阿司匹林可服 300mg（过敏者不服）。这是处置建议，未放进字段，是否在页面写阿司匹林请医生决定。",
       "pain：来源只写痛“扩散到”手臂、颈、下巴、背。按本站定义归为牵涉痛（心脏→左肩、左臂内侧、下颌），替换了 radiating-pain。请确认。",
-      "exams 依据默沙东大众版：心电图最先做，同时抽血查肌钙蛋白并复查，再按需做超声心动图和冠脉造影。"
+      "exams 依据默沙东大众版：心电图最先做，同时抽血查肌钙蛋白并复查，再按需做超声心动图和冠脉造影。",
+      "pain 程度/起病/持续：依据 NHS 心脏病发作症状页（挤压样胸痛，可传到手臂、颈部、下巴；有的像消化不良、胸口烧灼），起病 sudden，持续“不到一小时”“几个小时”。程度 2–10 分为编者估计：NHS 未给分值；老人和糖尿病患者心梗可能只有轻微不适，故下限放到 2 分，不按“剧痛”收窄。"
     ]
   },
   {
@@ -397,7 +453,17 @@
           "kind": "squeeze",
           "region": "chest-center",
           "periodSec": 6
-        }
+        },
+        "severity": {
+          "min": 1,
+          "max": 6
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours",
+          "months"
+        ]
       }
     ],
     "vitals": [
@@ -444,7 +510,8 @@
       "redFlags 第 3 条：卒中信号出自 NHS 房颤页 999 框本身（剧烈头痛、一侧无力或麻木、视物模糊或失明、意识混乱或说话困难），与原稿一致，措辞按来源补全。",
       "pain：crushing-pain 是对 NHS “chest pain or tightness” 的归类；房颤胸痛不是特征性表现，是否保留请医生确认。",
       "regions：去掉研究稿的 chest-l，来源只写 chest。",
-      "exams：24 小时动态心电图不在默沙东大众版房颤诊断部分，列入是因为它是发现阵发性房颤的常规办法，请确认。"
+      "exams：24 小时动态心电图不在默沙东大众版房颤诊断部分，列入是因为它是发现阵发性房颤的常规办法，请确认。",
+      "pain 程度/起病/持续：依据 NHS 房颤页，心慌可持续几秒到几分钟，可反复出现；胸痛或胸口发紧只是部分人有。起病 sudden，持续“不到一小时”“几个小时”“反复一个月以上”；程度 1–6 分为编者估计。"
     ]
   },
   {
@@ -497,7 +564,16 @@
             "lower-back"
           ],
           "travelSec": 4.5
-        }
+        },
+        "severity": {
+          "min": 5,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours"
+        ]
       }
     ],
     "vitals": [],
@@ -539,7 +615,8 @@
       "signs 第 4 条：两臂血压不同是医生检查所见，读者自己察觉不到。",
       "icd11：统计表没有单独的“主动脉夹层”总码，BD50 是“主动脉瘤或夹层”，夹层按部位细分为 BD50.0–BD50.2。",
       "exams：默沙东写胸片通常最先做，CT 血管造影最常用；心电图不在其诊断部分，列在首位是因为急诊胸痛都先做心电图排除心梗，请确认。",
-      "departments：A 型夹层多由心脏大血管外科（心外科）手术，B 型多由血管外科处理；这里只列血管外科，请确认科室名称。"
+      "departments：A 型夹层多由心脏大血管外科（心外科）手术，B 型多由血管外科处理；这里只列血管外科，请确认科室名称。",
+      "pain 程度/起病/持续：依据 MedlinePlus 主动脉夹层页，突然出现剧烈的撕裂样胸痛或背痛，故起病 sudden，程度上限 10 分；持续选“不到一小时”“几个小时”，因患者应立即就医。下限 5 分是编者估计，少数患者痛不重，请医生确认下限是否应更低。"
     ]
   },
   {
@@ -575,7 +652,16 @@
           "kind": "pulse",
           "region": "calf",
           "bpm": 75
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 7
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks"
+        ]
       }
     ],
     "vitals": [],
@@ -613,7 +699,8 @@
       "regions：来源写 “calf or thigh”，本站大腿只有 thigh-back，映射为编辑归类。NHS 还提到症状偶见于手臂，少数人只有下腹痛（盆腔静脉血栓），本条未收。",
       "seeDoctorSoon 来自 NHS“预约紧急全科门诊或拨打 111”框；孕妇另需联系产科。",
       "exams 依据默沙东大众版：多普勒超声确诊，有时先查 D-二聚体。",
-      "departments：国内也常由介入科诊治；出现气短或胸痛（疑似肺栓塞）时去急诊，见 redFlags。"
+      "departments：国内也常由介入科诊治；出现气短或胸痛（疑似肺栓塞）时去急诊，见 redFlags。",
+      "pain 程度/起病/持续：编者按常见病程估计。NHS 深静脉血栓页只说一条腿一跳一跳地痛，未写程度、起病快慢和持续时间；按几天里逐渐出现定为 gradual，程度 2–7 分，持续“1–3 天”“一周以上”。"
     ]
   },
   {
@@ -663,7 +750,16 @@
           "region": "whole-body",
           "level": 0.4,
           "breatheSec": 6
-        }
+        },
+        "severity": {
+          "min": 1,
+          "max": 4
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks"
+        ]
       }
     ],
     "vitals": [
@@ -707,7 +803,8 @@
       "seeDoctorSoon 全部来自 NHS“非紧急，看全科医生”框。",
       "pain：aching-pain 对应 NHS “aching muscles”；嗓子痛未归入任何疼痛类型。",
       "vitals：body-temperature，因为来源以发热天数和体温很高作为就医信号。",
-      "departments：很多医院要求发热的人先到发热门诊，所以列入 fever-clinic，请确认。exams：默沙东写凭症状诊断，通常不需要化验。"
+      "departments：很多医院要求发热的人先到发热门诊，所以列入 fever-clinic，请确认。exams：默沙东写凭症状诊断，通常不需要化验。",
+      "pain 程度/起病/持续：依据 NHS 普通感冒页，症状在两三天里慢慢出现，一般 1 到 2 周好转，故起病 gradual，持续“1–3 天”“一周以上”。肌肉酸痛程度 1–4 分为编者估计。"
     ]
   },
   {
@@ -769,7 +866,16 @@
           "region": "whole-body",
           "level": 0.45,
           "breatheSec": 6
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks"
+        ]
       }
     ],
     "vitals": [
@@ -820,7 +926,8 @@
       "regions：chest-l 和 chest-r 是编辑归类，来源只写“胸痛”，没有写哪一侧。",
       "vitals：respiratory-rate 依据默沙东“婴幼儿有时仅表现为呼吸加快”；spo2 依据默沙东把“血中氧含量低”列为严重并发症。",
       "seeDoctorSoon：NHS 111/紧急全科框还写了“咳嗽已持续至多 3 周”，措辞含糊，未收。第 4 条出自 NHS 治疗部分。",
-      "departments：列入发热门诊的理由同普通感冒，请确认。"
+      "departments：列入发热门诊的理由同普通感冒，请确认。",
+      "pain 程度/起病/持续：依据 NHS 肺炎页，症状可突然出现，也可在几天里慢慢出现，多数人 2 到 4 周好转。起病只能选一项，按几天里出现选 gradual，请医生确认；持续“1–3 天”“一周以上”。胸痛和全身酸痛程度 2–6 分为编者估计。"
     ]
   },
   {
@@ -860,7 +967,17 @@
           "kind": "squeeze",
           "region": "chest-center",
           "periodSec": 6
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 7
+        },
+        "onset": "hours",
+        "duration": [
+          "minutes",
+          "hours",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -901,7 +1018,8 @@
       "redFlags 第 2 条的吸入次数出自 NHS（蓝色缓解剂每 30–60 秒 1 下最多 10 下；AIR/MART 吸入剂每 1–3 分钟 1 下最多 6 下，本条未写）。NHS 还写叫救护车后 10 分钟未到可按同样最大剂量再用一次。国内常用药物与用法请医生确认。",
       "seeDoctorSoon：第 1 条来自 NHS 紧急全科建议；第 2、3 条来自“非紧急，看全科医生”框。",
       "pain：crushing-pain 是对 NHS “your chest feeling tight” 的归类，请确认。",
-      "exams：呼出气一氧化氮（FeNO）不在默沙东大众版诊断部分，依据国内哮喘诊治常规列入，请确认。urgency 为 routine：指症状时有时无、尚未确诊的情况；急性发作见 redFlags。"
+      "exams：呼出气一氧化氮（FeNO）不在默沙东大众版诊断部分，依据国内哮喘诊治常规列入，请确认。urgency 为 routine：指症状时有时无、尚未确诊的情况；急性发作见 redFlags。",
+      "pain 程度/起病/持续：编者按常见病程估计。NHS 哮喘页说症状时有时无、夜里和清晨更重，未写一次发作的起病快慢；按几个小时里加重选 hours（运动或过敏原诱发时可在几分钟内出现，请医生确认），持续“不到一小时”“几个小时”“反复一个月以上”，胸口发紧程度 2–7 分。"
     ]
   },
   {
@@ -1097,7 +1215,17 @@
           "kind": "burn",
           "region": "epigastrium",
           "flicker": 0.6
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 7
+        },
+        "onset": "gradual",
+        "duration": [
+          "hours",
+          "weeks",
+          "months"
+        ]
       },
       {
         "painType": "vague-pain",
@@ -1106,7 +1234,17 @@
           "region": "epigastrium",
           "level": 0.3,
           "breatheSec": 12
-        }
+        },
+        "severity": {
+          "min": 1,
+          "max": 4
+        },
+        "onset": "gradual",
+        "duration": [
+          "hours",
+          "weeks",
+          "months"
+        ]
       },
       {
         "painType": "aching-pain",
@@ -1115,7 +1253,17 @@
           "region": "epigastrium",
           "level": 0.45,
           "breatheSec": 6
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "hours",
+          "weeks",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -1164,7 +1312,8 @@
       "pain 删除“压痛”：按肚子痛在 NHS 是急症信号，多见于穿孔这类并发症，不是溃疡本身的痛。新增 aching-pain（酸痛），依据默沙东“咬痛、灼烧感、隐痛或酸痛”。",
       "signs 删除“油腻、辛辣、咖啡和晚上吃得太晚可能加重”：本次所读 NHS 和默沙东页面都没有这一说法。",
       "signs“上午十点左右开始痛、两三个小时后又痛”来自默沙东，只适用于十二指肠溃疡；默沙东说胃溃疡规律性较差，进食可能减轻也可能加重疼痛。",
-      "exams 依据默沙东大众版：胃镜加活检，同时查幽门螺杆菌；症状典型时也可能先按溃疡治疗。"
+      "exams 依据默沙东大众版：胃镜加活检，同时查幽门螺杆菌；症状典型时也可能先按溃疡治疗。",
+      "pain 程度/起病/持续：依据 NHS 胃溃疡页和本条 signs，十二指肠溃疡空腹时痛，吃东西或抗酸药后缓解，两三个小时后又痛，反复多周，故起病 gradual，持续“几个小时”“一周以上”“反复一个月以上”。程度为编者估计：烧灼痛 2–7 分，隐痛 1–4 分，酸痛 2–6 分；突然剧痛可能是穿孔，已在 redFlags。"
     ]
   },
   {
@@ -1223,21 +1372,48 @@
           "from": "periumbilical",
           "to": "rlq",
           "durationSec": 8
-        }
+        },
+        "severity": {
+          "min": 3,
+          "max": 10
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days"
+        ]
       },
       {
         "painType": "tenderness",
         "pattern": {
           "kind": "tender",
           "region": "rlq"
-        }
+        },
+        "severity": {
+          "min": 3,
+          "max": 10
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days"
+        ]
       },
       {
         "painType": "rebound-tenderness",
         "pattern": {
           "kind": "rebound",
           "region": "rlq"
-        }
+        },
+        "severity": {
+          "min": 3,
+          "max": 10
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days"
+        ]
       }
     ],
     "vitals": [],
@@ -1280,7 +1456,8 @@
       "redFlags 第 1 条：NHS 999 列表写的是“腹部剧痛”；“痛一度减轻后变成满肚子剧痛”来自同一页面对阑尾破裂的描述，两者合并成一条。",
       "seeDoctorSoon 两条来自 NHS 紧急预约全科医生或 111 的条目。",
       "默沙东指出有典型症状的人不到一半，老人和孕妇的痛和压痛常不明显。",
-      "exams 依据默沙东大众版：先查腹部，拿不准时做 CT 或超声（儿童优先超声），白细胞常升高但不能确诊。"
+      "exams 依据默沙东大众版：先查腹部，拿不准时做 CT 或超声（儿童优先超声），白细胞常升高但不能确诊。",
+      "pain 程度/起病/持续：依据 NHS 阑尾炎页，痛从肚脐周围开始，几个小时后移到右下腹并加重，故起病 hours，持续“几个小时”“1–3 天”。程度 3–10 分：痛会越来越重，但孕妇、小孩和老人的痛可能较轻，下限 3 分为编者估计。"
     ]
   },
   {
@@ -1340,7 +1517,17 @@
           "region": "ruq",
           "level": 1,
           "breatheSec": 6
-        }
+        },
+        "severity": {
+          "min": 4,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours",
+          "days"
+        ]
       },
       {
         "painType": "referred-pain",
@@ -1353,14 +1540,33 @@
             "upper-back"
           ],
           "periodSec": 4
-        }
+        },
+        "severity": {
+          "min": 4,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours",
+          "days"
+        ]
       },
       {
         "painType": "tenderness",
         "pattern": {
           "kind": "tender",
           "region": "ruq"
-        }
+        },
+        "severity": {
+          "min": 3,
+          "max": 8
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days"
+        ]
       }
     ],
     "vitals": [
@@ -1413,7 +1619,8 @@
       "NHS 胆囊炎页把“突然剧烈腹痛”写成尽快看全科医生或 111，胆结石页写成拨打 999；本条按更紧急的处理。",
       "vitals body-temperature：体温很高是急症信号之一。",
       "pain：来源写痛向右肩扩散。按本站定义归为牵涉痛（胆囊→右肩、右肩胛），替换了 radiating-pain。请确认。",
-      "urgency 为 emergency：典型发作是突然的剧烈腹痛，正是本条 redFlags 第一条，所以急诊在前；症状缓解后再到肝胆外科或消化内科复诊。exams 依据默沙东胆结石页，急性胆囊炎的检查未单独核对。"
+      "urgency 为 emergency：典型发作是突然的剧烈腹痛，正是本条 redFlags 第一条，所以急诊在前；症状缓解后再到肝胆外科或消化内科复诊。exams 依据默沙东胆结石页，急性胆囊炎的检查未单独核对。",
+      "pain 程度/起病/持续：依据 NHS 胆结石页和急性胆囊炎页，胆结石发作是突然的剧痛，持续半小时到几个小时；胆囊炎的痛几个小时内不消退。锐痛和牵涉痛起病 sudden，持续“不到一小时”“几个小时”“1–3 天”；胆囊炎的压痛起病 hours，持续“几个小时”“1–3 天”。程度下限（锐痛 4 分，压痛 3 分）为编者估计：老人可能痛得不重，未按“剧痛”收窄到高分。"
     ]
   },
   {
@@ -1463,7 +1670,16 @@
           "region": "epigastrium",
           "level": 1,
           "breatheSec": 6
-        }
+        },
+        "severity": {
+          "min": 4,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "hours",
+          "days"
+        ]
       },
       {
         "painType": "referred-pain",
@@ -1477,7 +1693,16 @@
             "flank-r"
           ],
           "periodSec": 4
-        }
+        },
+        "severity": {
+          "min": 4,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "hours",
+          "days"
+        ]
       }
     ],
     "vitals": [
@@ -1529,7 +1754,8 @@
       "只开了 NHS 一个来源；默沙东大众版急性胰腺炎页未打开。",
       "pain：来源写痛扩散到背部。按本站定义归为牵涉痛（胰腺→背部），替换了 radiating-pain。请确认。",
       "exams 依据默沙东大众版：血淀粉酶和脂肪酶，首次发作都做腹部超声查胆石，重症做 CT。",
-      "departments：胆源性胰腺炎常转肝胆外科，酒精性等多在消化内科住院，请确认顺序。"
+      "departments：胆源性胰腺炎常转肝胆外科，酒精性等多在消化内科住院，请确认顺序。",
+      "pain 程度/起病/持续：依据 NHS 急性胰腺炎页，突然出现剧烈腹痛，持续不退，故起病 sudden，持续“几个小时”“1–3 天”。程度 4–10 分：来源说剧痛，下限放宽到 4 分是编者估计（老人症状可能不典型），请医生确认。"
     ]
   },
   {
@@ -1577,7 +1803,17 @@
           "kind": "burn",
           "region": "chest-center",
           "flicker": 0.6
-        }
+        },
+        "severity": {
+          "min": 1,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "hours",
+          "weeks",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -1616,7 +1852,8 @@
       "seeDoctorSoon：“症状加重”NHS 写联系全科医生或 111；“食物卡在喉咙、经常呕吐、体重不明原因下降”NHS 列在“看全科医生”下，没有标紧急，因为属于报警表现而收录，请医生确认分级。",
       "regions 删除 epigastrium：来源描述的是胸骨后烧灼和嘴里发酸，没有写上腹痛。throat 依据声音嘶哑、咳嗽和食物卡在喉咙。",
       "默沙东提到反流损伤食管后可出血（呕血、黑便），但没写就医时机，未收录。",
-      "exams：默沙东写症状典型时不必检查，可直接治疗；诊断不清或治疗无效时先做胃镜，再考虑食管 pH 监测。"
+      "exams：默沙东写症状典型时不必检查，可直接治疗；诊断不清或治疗无效时先做胃镜，再考虑食管 pH 监测。",
+      "pain 程度/起病/持续：依据 NHS 烧心和反酸页，烧灼感在饭后、躺下或弯腰时更明显，是反复出现的长期问题，故持续“几个小时”“一周以上”“反复一个月以上”。起病选 gradual、程度 1–6 分为编者估计：一次烧心常在饭后几十分钟内出现，也可理解为 hours，请医生确认。"
     ]
   },
   {
@@ -1660,7 +1897,18 @@
           "region": "llq",
           "periodSec": 10,
           "restRatio": 0.4
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 7
+        },
+        "onset": "gradual",
+        "duration": [
+          "hours",
+          "days",
+          "weeks",
+          "months"
+        ]
       },
       {
         "painType": "dull-pain",
@@ -1669,7 +1917,18 @@
           "region": "suprapubic",
           "level": 0.4,
           "breatheSec": 10
-        }
+        },
+        "severity": {
+          "min": 1,
+          "max": 5
+        },
+        "onset": "gradual",
+        "duration": [
+          "hours",
+          "days",
+          "weeks",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -1710,7 +1969,8 @@
       "pain：colic 和 dull-pain 来自默沙东“钝痛或绞痛”，NHS 写 pain or cramps。删除“胀痛”：来源把腹胀写成胀满不适，不是疼痛性质。",
       "signs 删除“两者交替”的说法：本次所读 NHS 页面只分别列出腹泻和便秘。",
       "默沙东：发热、便血、体重下降、呕吐不是肠易激的常见表现，45 岁以上或有这些表现时医生会进一步检查。",
-      "exams：大便常规和潜血不在默沙东大众版列表中，按国内常规列入；肠镜用于 45 岁以上或有便血、消瘦等报警症状的人。"
+      "exams：大便常规和潜血不在默沙东大众版列表中，按国内常规列入；肠镜用于 45 岁以上或有便血、消瘦等报警症状的人。",
+      "pain 程度/起病/持续：依据 NHS 肠易激综合征症状页，症状时好时坏，饭后加重、排便后减轻，是长期反复的病，故起病 gradual，持续“几个小时”“1–3 天”“一周以上”“反复一个月以上”。程度为编者估计：抽痛 2–7 分，钝痛 1–5 分。"
     ]
   },
   {
@@ -1757,7 +2017,17 @@
           "region": "flank-l",
           "periodSec": 8,
           "restRatio": 0.25
-        }
+        },
+        "severity": {
+          "min": 3,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "hours",
+          "days",
+          "weeks"
+        ]
       },
       {
         "painType": "referred-pain",
@@ -1769,7 +2039,17 @@
             "groin"
           ],
           "periodSec": 4
-        }
+        },
+        "severity": {
+          "min": 3,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "hours",
+          "days",
+          "weeks"
+        ]
       }
     ],
     "vitals": [
@@ -1816,7 +2096,8 @@
       "pain：来源写痛从腰侧向下传到腹股沟。按本站定义归为牵涉痛（肾和输尿管→下腹、腹股沟），替换了 radiating-pain。请确认。",
       "exams 依据默沙东大众版：尿液分析，CT 最准，超声无辐射可替代。",
       "urgency 为 soon，departments 把急诊放第二：绞痛剧烈时多数人直接去急诊。本病 redFlags 为空，请医生考虑补充（例如绞痛同时发热寒战，或尿量明显减少）。",
-      "pain：绞痛和牵涉痛都画在左侧（flank-l 传到 groin），因为模型的 groin 区域在身体左侧。"
+      "pain：绞痛和牵涉痛都画在左侧（flank-l 传到 groin），因为模型的 groin 区域在身体左侧。",
+      "pain 程度/起病/持续：依据 NHS 肾结石页，较大的结石会剧痛，痛时重时轻甚至暂停，结石可能要几周才排出，故程度 3–10 分，持续“几个小时”“1–3 天”“一周以上”。起病 sudden 为编者按肾绞痛常见表现估计，NHS 未写起病快慢。"
     ]
   },
   {
@@ -1875,7 +2156,16 @@
           "kind": "burn",
           "region": "suprapubic",
           "flicker": 0.6
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days"
+        ]
       }
     ],
     "vitals": [
@@ -1920,7 +2210,8 @@
       "vitals body-temperature：体温异常是 NHS 紧急就医条件，肾脏感染常伴发热。",
       "只开了 NHS 一个来源。",
       "exams 依据默沙东大众版“膀胱感染”页，尿路感染总论页没有诊断部分。泌尿系超声只用于男性、儿童、反复感染或疑似肾脏受累的人。",
-      "departments：女性单纯膀胱炎在全科、泌尿外科或肾内科都可以看；肾盂肾炎多在肾内科，请确认。"
+      "departments：女性单纯膀胱炎在全科、泌尿外科或肾内科都可以看；肾盂肾炎多在肾内科，请确认。",
+      "pain 程度/起病/持续：编者按常见病程估计。NHS 尿路感染页未写起病快慢和程度；按一天内出现排尿烧灼痛选 hours，程度 2–6 分，持续“几个小时”“1–3 天”；48 小时不见好已列入 seeDoctorSoon。"
     ]
   },
   {
@@ -1977,7 +2268,17 @@
             "ankle-foot"
           ],
           "travelSec": 1.5
-        }
+        },
+        "severity": {
+          "min": 3,
+          "max": 9
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
       },
       {
         "painType": "sharp-pain",
@@ -1986,7 +2287,17 @@
           "region": "thigh-back",
           "level": 0.9,
           "breatheSec": 6
-        }
+        },
+        "severity": {
+          "min": 3,
+          "max": 9
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
       },
       {
         "painType": "burning-pain",
@@ -1994,7 +2305,17 @@
           "kind": "burn",
           "region": "calf",
           "flicker": 0.6
-        }
+        },
+        "severity": {
+          "min": 3,
+          "max": 8
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -2047,7 +2368,8 @@
       "signs：原研究第 4 条“腿痛常比腰痛重”已删除，所读两页 NHS 均无此说法。",
       "redFlags：原“严重外伤后出现的腰痛”改为“严重事故（如车祸）之后”，按 NHS Slipped disc 页 999 框原文。新增“排便失控/感觉不到便意”，来自 NHS Sciatica 页 999 框。",
       "seeDoctorSoon：这些条目在 NHS 原文属于 Non-urgent advice: See a GP，不是 111/急诊。",
-      "exams 依据默沙东大众版：MRI 或 CT 确定突出部位，有时加神经传导和肌电图。departments：有脊柱外科的医院可直接挂脊柱外科。"
+      "exams 依据默沙东大众版：MRI 或 CT 确定突出部位，有时加神经传导和肌电图。departments：有脊柱外科的医院可直接挂脊柱外科。",
+      "pain 程度/起病/持续：依据 NHS 坐骨神经痛页，症状可突然出现也可慢慢出现，通常几周到几个月好转，有时更久。起病只能选一项，选 gradual，请医生确认；持续“1–3 天”“一周以上”“反复一个月以上”。程度 3–9 分（烧灼痛 3–8 分）为编者估计，NHS 只说腿痛常比腰痛重。"
     ]
   },
   {
@@ -2110,7 +2432,17 @@
             "arm-l-inner"
           ],
           "travelSec": 1.5
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -2159,7 +2491,8 @@
       "redFlags：原研究把“颈痛突然剧烈、手臂或腿无力发沉、两肩胛之间痛”混在 redFlags 里，NHS 原文属于 urgent GP / 111，已移到 seeDoctorSoon。卒中迹象一条在本病 NHS 页的 999 框中，予以保留。",
       "signs：原研究“神经受压时手臂发麻”中的“神经受压”机制在 NHS 页未写，已改为只描述症状。",
       "exams：颈椎 X 光片不在默沙东诊断部分（只写 MRI 和 CT），按国内常规列入，请确认。",
-      "pain：新增 radiating-pain（颈→肩→手臂），依据 signs 里“一侧手臂像针扎一样发麻”和放射痛条目的颈椎神经根变体，请确认。"
+      "pain：新增 radiating-pain（颈→肩→手臂），依据 signs 里“一侧手臂像针扎一样发麻”和放射痛条目的颈椎神经根变体，请确认。",
+      "pain 程度/起病/持续：依据 NHS 颈椎病页，颈椎随年龄磨损，脖子和肩膀的痛时轻时重，几周不好要就医，故起病 gradual，持续“1–3 天”“一周以上”“反复一个月以上”。程度 2–6 分为编者估计；突然剧痛已列入 seeDoctorSoon。"
     ]
   },
   {
@@ -2263,7 +2596,16 @@
         "pattern": {
           "kind": "tender",
           "region": "knee"
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 7
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -2309,7 +2651,8 @@
       "pain：原研究“酸痛”已删除，来源未描述；保留“压痛”，对应 NHS 症状页 joint tenderness。",
       "signs：原研究“多见于 45 岁以上”和“用得越多越痛”已删除，NHS 两页均未给出年龄界限，只说风险随年龄增加；痛与活动的关系改为 NHS 原意“时好时坏，与活动量和天气有关”以及“膝盖走路时最痛”。",
       "seeDoctorSoon 第 1 条：NHS 原文是正文“症状持续应看 GP”，不是紧急框。",
-      "exams 依据默沙东大众版：症状、查体和 X 光即可诊断，抽血和关节液只用于排除其他病。"
+      "exams 依据默沙东大众版：症状、查体和 X 光即可诊断，抽血和关节液只用于排除其他病。",
+      "pain 程度/起病/持续：依据 NHS 骨关节炎页，症状长期存在，时好时坏，与活动多少和天气有关，故起病 gradual，持续“一周以上”“反复一个月以上”。程度 2–7 分为编者估计。"
     ]
   },
   {
@@ -2352,7 +2695,18 @@
         "pattern": {
           "kind": "tender",
           "region": "ankle-foot"
-        }
+        },
+        "severity": {
+          "min": 5,
+          "max": 10
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days",
+          "weeks",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -2392,7 +2746,8 @@
       "seeDoctorSoon 第 3 条：默沙东大众版原文为“应致电医生或前往急诊科”，介于尽快就医与急诊之间，编辑放在 seeDoctorSoon，请医生决定是否升为 redFlags。",
       "pain：“压痛”是对默沙东“活动或触到关节时疼痛更难忍受”的归类。",
       "signs：“常在夜里发作”来自默沙东大众版；默沙东写最初几次发作持续 7 至 10 天，NHS 写 1 到 2 周，正文采用 NHS 数字。",
-      "exams：默沙东以关节液里找到尿酸盐结晶为确诊依据，血尿酸单独不能诊断；按国内就诊顺序把血尿酸放首位，请确认。departments：国内痛风在风湿免疫科和内分泌科都看，部分医院有痛风专病门诊。urgency 为 soon：指急性发作。"
+      "exams：默沙东以关节液里找到尿酸盐结晶为确诊依据，血尿酸单独不能诊断；按国内就诊顺序把血尿酸放首位，请确认。departments：国内痛风在风湿免疫科和内分泌科都看，部分医院有痛风专病门诊。urgency 为 soon：指急性发作。",
+      "pain 程度/起病/持续：依据 NHS 痛风页，关节突然剧痛，不治疗时一次发作通常 1 到 2 周，几个月或几年后可再发，故程度 5–10 分，持续“几个小时”“1–3 天”“一周以上”“反复一个月以上”。NHS 写“突然”，本条 signs 写常在夜里发作、越来越重，编者按几个小时内到最痛选 hours，请医生确认。"
     ]
   },
   {
@@ -2489,7 +2844,16 @@
         "pattern": {
           "kind": "tender",
           "region": "elbow"
-        }
+        },
+        "severity": {
+          "min": 1,
+          "max": 7
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -2524,7 +2888,8 @@
       "pain：原研究“放射痛”已删除，NHS 只说肘外侧痛和前臂痛，未说放射。“压痛”对应 NHS tenderness。",
       "regions：前臂只用 arm-r 表示是沿用研究的编辑归类；网球肘左右都可能发生，arm-l-inner 是上臂内侧，不对应网球肘的外侧，故未加。请确认区域划分。",
       "redFlags：NHS 页没有 999/急诊框，为空。",
-      "exams：默沙东只写查体（抗阻伸腕时肘外侧痛），未提影像。"
+      "exams：默沙东只写查体（抗阻伸腕时肘外侧痛），未提影像。",
+      "pain 程度/起病/持续：依据 NHS 网球肘页，痛从活动时轻微不适到持续疼痛、影响睡觉，休息几周常好转，有时超过一年，故程度 1–7 分，持续“一周以上”“反复一个月以上”。起病 gradual 为编者估计（由反复用力引起，NHS 未写起病快慢）。"
     ]
   },
   {
@@ -2625,14 +2990,34 @@
           "region": "chest-l",
           "level": 0.9,
           "breatheSec": 6
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 7
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
       },
       {
         "painType": "tenderness",
         "pattern": {
           "kind": "tender",
           "region": "chest-center"
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -2671,7 +3056,8 @@
       "pain：原研究“刺痛”(stabbing-pain) 改为“锐痛”(sharp-pain)，NHS 原文为 sharp pain。“压痛”对应“按压胸口中间或肋骨时痛”。",
       "signs：原研究“胸骨两旁、肋骨与胸骨连接处痛”已删除，NHS 页未写具体解剖位置，只写胸前或侧胸。",
       "regions：chest-center 依据“按压胸口中间时痛”，属编辑归类。",
-      "exams 和 departments 没有文献来源：默沙东没有对应页，NHS 页只说胸痛要先排除心脏病和肺栓塞。先看全科或心内科排除心脏问题，是编辑判断，请确认。urgency 为 soon，理由相同。"
+      "exams 和 departments 没有文献来源：默沙东没有对应页，NHS 页只说胸痛要先排除心脏病和肺栓塞。先看全科或心内科排除心脏问题，是编辑判断，请确认。urgency 为 soon，理由相同。",
+      "pain 程度/起病/持续：依据 NHS 肋软骨炎页，痛可持续几周到几个月，故持续“1–3 天”“一周以上”“反复一个月以上”。起病 gradual 和程度（锐痛 2–7 分，压痛 2–6 分）为编者估计；突然开始的胸痛按 redFlags 先当心梗处理。"
     ]
   },
   {
@@ -2718,7 +3104,17 @@
           "kind": "pulse",
           "region": "temple",
           "bpm": 75
-        }
+        },
+        "severity": {
+          "min": 3,
+          "max": 9
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -2769,7 +3165,8 @@
       "redFlags：NHS 偏头痛页 999 框只写“高烧并有脑膜炎症状”，未举例；“脖子发硬、按压不褪色的皮疹”取自 NHS 脑膜炎页症状列表，供读者识别。",
       "seeDoctorSoon：前三条为 NHS urgent GP / 111，最后一条为 Non-urgent See a GP。",
       "regions：新增 temple，让搏动性痛画在一侧太阳穴（偏头痛常在头的一侧）。",
-      "exams：默沙东写没有检查能证实偏头痛，靠症状和神经系统查体；头颅 MRI 只用于新出现或与以往不同的头痛。"
+      "exams：默沙东写没有检查能证实偏头痛，靠症状和神经系统查体；头颅 MRI 只用于新出现或与以往不同的头痛。",
+      "pain 程度/起病/持续：依据 NHS 偏头痛页，一跳一跳的头痛可能很重，一次通常 4 小时到 3 天，有人每周几次，故持续“几个小时”“1–3 天”“反复一个月以上”。程度 3–9 分和起病 hours 为编者估计：NHS 只说头痛前几小时到两天可有疲倦等早期症状；突然出现的极剧烈头痛属 redFlags。"
     ]
   },
   {
@@ -2811,14 +3208,36 @@
           "kind": "squeeze",
           "region": "head",
           "periodSec": 8
-        }
+        },
+        "severity": {
+          "min": 1,
+          "max": 5
+        },
+        "onset": "hours",
+        "duration": [
+          "minutes",
+          "hours",
+          "days",
+          "months"
+        ]
       },
       {
         "painType": "tenderness",
         "pattern": {
           "kind": "tender",
           "region": "head"
-        }
+        },
+        "severity": {
+          "min": 1,
+          "max": 5
+        },
+        "onset": "hours",
+        "duration": [
+          "minutes",
+          "hours",
+          "days",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -2867,7 +3286,8 @@
       "redFlags：原研究“视力模糊或吃东西时下巴痛”在 NHS 属 urgent GP / 111，已移到 seeDoctorSoon。新增 NHS 999 框中的说话或记忆问题、视力丧失、嗜睡或意识混乱、高烧伴脑膜炎表现、眼白发红。NHS 另有 12 岁以下儿童的专门条目，本词条未收录。",
       "signs：原研究“和偏头痛不同：不跳痛，一般不伴恶心、怕光怕声”在 NHS 原文是 See a GP 的提示，已改写后放入 seeDoctorSoon。",
       "redFlags：“脖子发硬、按压不褪色的皮疹”取自 NHS 脑膜炎页。",
-      "exams：默沙东写没有特异检查，依据头痛描述和查体诊断。"
+      "exams：默沙东写没有特异检查，依据头痛描述和查体诊断。",
+      "pain 程度/起病/持续：依据 NHS 紧张型头痛页，一般还能照常做事，每次至少 30 分钟，有时几天，一周几次要看医生，故程度 1–5 分，持续“不到一小时”“几个小时”“1–3 天”“反复一个月以上”。起病 hours 为编者估计，NHS 未写。"
     ]
   },
   {
@@ -2997,7 +3417,16 @@
             "face-jaw"
           ],
           "meanGapSec": 2.5
-        }
+        },
+        "severity": {
+          "min": 6,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -3034,7 +3463,8 @@
       "redFlags：NHS 页没有 999/急诊框，为空。seeDoctorSoon 为 NHS 正文“See a GP”，不是紧急框。",
       "exams 依据默沙东大众版：凭特征性疼痛诊断，头颅 MRI 查看有没有血管或肿瘤压迫神经。",
       "pain：去掉 sharp-pain。它的动画是持续的锐痛，与几秒钟一阵的发作不符，尖锐感已由电击样痛表达。请确认。",
-      "departments：需要手术（微血管减压）时转神经外科。"
+      "departments：需要手术（微血管减压）时转神经外科。",
+      "pain 程度/起病/持续：依据 NHS 三叉神经痛页，突然出现的过电样剧痛，每次几秒到约 2 分钟，会反复发作，故起病 sudden，持续“不到一小时”“反复一个月以上”。程度 6–10 分按来源“剧痛”定，下限为编者估计。"
     ]
   },
   {
@@ -3142,7 +3572,16 @@
           "region": "skin-dermatome",
           "level": 0.45,
           "breatheSec": 6
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 8
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
       },
       {
         "painType": "burning-pain",
@@ -3150,7 +3589,16 @@
           "kind": "burn",
           "region": "skin-dermatome",
           "flicker": 0.6
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 8
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
       },
       {
         "painType": "sharp-pain",
@@ -3159,14 +3607,32 @@
           "region": "skin-dermatome",
           "level": 0.9,
           "breatheSec": 6
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 8
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
       },
       {
         "painType": "allodynia",
         "pattern": {
           "kind": "tender",
           "region": "skin-dermatome"
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 8
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -3200,7 +3666,8 @@
       "pain：原研究“刺痛”(stabbing-pain) 改为“锐痛”(sharp-pain)，NHS 原文为 aching, burning or sharp pain；新增“酸痛”(aching-pain)。“痛觉超敏”(allodynia) 是对 NHS“轻碰、轻压或温度变化就痛”的归类，来源未用该术语。",
       "regions：原研究 chest-l、chest-r、upper-back 已删除，NHS 页只写“原来出疹的地方”，用 skin-dermatome 表示。",
       "redFlags：NHS 页没有 999/急诊框，为空。seeDoctorSoon 为 Non-urgent See a GP。",
-      "exams：默沙东写根据症状和查体即可诊断。"
+      "exams：默沙东写根据症状和查体即可诊断。",
+      "pain 程度/起病/持续：依据 NHS 带状疱疹后神经痛页，痛在出疹期间或疹子好后不久开始，可一直痛或时有时无，几个月到一年多慢慢好转，故起病 gradual，持续“一周以上”“反复一个月以上”。程度 2–8 分为编者估计。"
     ]
   },
   {
@@ -3245,7 +3712,16 @@
           "region": "wrist-hand-r",
           "level": 0.45,
           "breatheSec": 6
-        }
+        },
+        "severity": {
+          "min": 1,
+          "max": 5
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
       },
       {
         "painType": "burning-pain",
@@ -3253,7 +3729,16 @@
           "kind": "burn",
           "region": "wrist-hand-r",
           "flicker": 0.6
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -3290,7 +3775,8 @@
       "redFlags：原研究“症状加重或不消退时就医”不是急症信号，已移到 seeDoctorSoon；两个来源都没有急诊指征。",
       "regions：默沙东提到少数人前臂也有烧灼和刺麻感，未加 arm 区域。",
       "exams 依据默沙东大众版：查手和腕，有时做神经传导检查，考虑手术时做超声或 MRI。",
-      "departments：不少医院由手外科诊治。"
+      "departments：不少医院由手外科诊治。",
+      "pain 程度/起病/持续：依据 NHS 腕管综合征页，以手麻、刺麻为主，夜里更重，会一直存在或加重，故起病 gradual，持续“一周以上”“反复一个月以上”。程度为编者估计：酸痛 1–5 分，夜里的烧灼痛 2–6 分。"
     ]
   },
   {
@@ -3729,7 +4215,16 @@
           "region": "ear",
           "level": 0.6,
           "breatheSec": 5
-        }
+        },
+        "severity": {
+          "min": 3,
+          "max": 8
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days"
+        ]
       }
     ],
     "vitals": [
@@ -3778,7 +4273,8 @@
       "默沙东耳痛页提到感染少数会扩散到耳后乳突骨（乳突炎），警示体征包括耳后红肿；本条用“耳朵周围肿”覆盖。",
       "默沙东急性中耳炎大众版页面本次访问返回 404，改用耳痛症状页。",
       "exams 依据默沙东大众版：耳镜检查。",
-      "departments：儿童可挂儿科或小儿耳鼻喉科。urgency 为 soon：多数 3 天内好转，但孩子耳痛发热通常当天或次日就诊。"
+      "departments：儿童可挂儿科或小儿耳鼻喉科。urgency 为 soon：多数 3 天内好转，但孩子耳痛发热通常当天或次日就诊。",
+      "pain 程度/起病/持续：依据 NHS 耳部感染页，症状通常来得快，多数 3 天内好，有时到一周，故起病 hours，持续“几个小时”“1–3 天”。程度 3–8 分为编者估计，NHS 未写程度。"
     ]
   },
   {
@@ -3912,7 +4408,16 @@
         "pattern": {
           "kind": "tender",
           "region": "face-jaw"
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks"
+        ]
       }
     ],
     "vitals": [],
@@ -3955,7 +4460,8 @@
       "研究稿 redFlags 唯一一条（全身很差、止痛药无效）移到 seeDoctorSoon：NHS 列为紧急预约全科医生或 111。",
       "pain 删除“胀痛”：来源写疼痛、肿胀和压痛，没有写胀痛。",
       "signs“躺下或前倾时加重”来自默沙东。",
-      "exams：默沙东写主要凭症状诊断，鼻内镜和鼻窦 CT 用于慢性或有并发症的情况。"
+      "exams：默沙东写主要凭症状诊断，鼻内镜和鼻窦 CT 用于慢性或有并发症的情况。",
+      "pain 程度/起病/持续：依据 NHS 鼻窦炎页，一般 4 周内自己好，故持续“1–3 天”“一周以上”。起病 gradual 和程度 2–6 分为编者估计，NHS 未写。"
     ]
   },
   {
@@ -4000,7 +4506,16 @@
         "pattern": {
           "kind": "tender",
           "region": "eye"
-        }
+        },
+        "severity": {
+          "min": 5,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours"
+        ]
       }
     ],
     "vitals": [],
@@ -4038,7 +4553,8 @@
       "pain 删除“胀痛”：NHS 写 intense eye pain，默沙东写剧烈眼痛，都没描述性质。新增 tenderness，来自 NHS tenderness around the eyes。",
       "regions 删除 forehead：来源只写头痛，没写额部。",
       "redFlags：NHS 写突然出现青光眼症状时拨打 999 或去急诊；默沙东写急性闭角型青光眼属于眼科急症。NHS 提醒类似症状也可见于葡萄膜炎或眼外伤。",
-      "exams 依据默沙东青光眼总论页（不是急性闭角型专页）：眼压、房角镜等；裂隙灯为眼科常规检查。departments：大医院有眼科急诊，可直接去。"
+      "exams 依据默沙东青光眼总论页（不是急性闭角型专页）：眼压、房角镜等；裂隙灯为眼科常规检查。departments：大医院有眼科急诊，可直接去。",
+      "pain 程度/起病/持续：依据 NHS 青光眼页，青光眼可突然发病，出现剧烈眼痛、眼红、视物模糊，是急症，故起病 sudden，程度 5–10 分（下限为编者估计），持续“不到一小时”“几个小时”，因应立即就医。"
     ]
   },
   {
@@ -4072,7 +4588,17 @@
           "kind": "burn",
           "region": "eye",
           "flicker": 0.4
-        }
+        },
+        "severity": {
+          "min": 1,
+          "max": 3
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days",
+          "weeks"
+        ]
       }
     ],
     "vitals": [],
@@ -4111,7 +4637,8 @@
       "pain burning-pain：NHS 写眼睛 burn or feel gritty，指烧灼感，归为烧灼痛是编辑分类。",
       "signs“一般不会真正眼痛”改写为“眼痛不是常见表现，可能说明是更严重的眼病”：NHS 没有直接说结膜炎不痛，而是把眼痛列为可能有更严重眼病的信号。",
       "只开了 NHS 一个来源。",
-      "exams 依据默沙东大众版：通常凭症状和裂隙灯检查即可诊断。"
+      "exams 依据默沙东大众版：通常凭症状和裂隙灯检查即可诊断。",
+      "pain 程度/起病/持续：依据 NHS 结膜炎页，眼睛烧灼或像进了沙子，通常几周内自己好，7 天不好要就医，故持续“几个小时”“1–3 天”“一周以上”。起病 hours 和程度 1–3 分为编者估计，NHS 未写；眼痛说明可能是更严重的眼病。"
     ]
   },
   {
@@ -4149,7 +4676,17 @@
           "kind": "squeeze",
           "region": "suprapubic",
           "periodSec": 10
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 8
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days",
+          "months"
+        ]
       },
       {
         "painType": "sharp-pain",
@@ -4158,7 +4695,17 @@
           "region": "suprapubic",
           "level": 0.9,
           "breatheSec": 6
-        }
+        },
+        "severity": {
+          "min": 2,
+          "max": 8
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days",
+          "months"
+        ]
       },
       {
         "painType": "dull-pain",
@@ -4167,7 +4714,17 @@
           "region": "lower-back",
           "level": 0.5,
           "breatheSec": 10
-        }
+        },
+        "severity": {
+          "min": 1,
+          "max": 6
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days",
+          "months"
+        ]
       }
     ],
     "vitals": [],
@@ -4208,7 +4765,8 @@
       "icd11：GA34.3 不区分原发与继发痛经（研究稿原注）。",
       "只开了 NHS 一个来源。",
       "pain：去掉 referred-pain。模型里没有子宫，牵涉痛画不出源器官；扩散到腰背由 lower-back 上的钝痛表示。请确认。",
-      "exams 依据默沙东大众版：盆腔检查和盆腔超声；育龄女性还会做妊娠试验，本站未单列。"
+      "exams 依据默沙东大众版：盆腔检查和盆腔超声；育龄女性还会做妊娠试验，本站未单列。",
+      "pain 程度/起病/持续：依据 NHS 痛经页，月经刚来或快来时开始痛，通常不超过 3 天，可影响日常活动，每次月经都可能出现，故持续“几个小时”“1–3 天”“反复一个月以上”。起病 hours 和程度（抽筋样痛、锐痛 2–8 分，钝痛 1–6 分）为编者估计；重到吃止痛药也不管用属 seeDoctorSoon。"
     ]
   },
   {
@@ -4285,6 +4843,3046 @@
       "vitals：sleep-breathing 依据默沙东对呼吸暂停低通气指数（AHI）和睡眠监测的说明；spo2 依据默沙东“血液中氧气水平会显著降低”。",
       "exams 依据默沙东大众版：家庭便携睡眠监测或睡眠实验室多导睡眠图。",
       "departments：很多医院设睡眠医学中心，也可挂呼吸内科或耳鼻喉科。"
+    ]
+  },
+  {
+    "id": "back-muscle-strain",
+    "name": "背部肌肉劳损（上背和背中间）",
+    "en": "Upper and middle back muscle strain",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "upper-back",
+      "scapula",
+      "mid-back"
+    ],
+    "symptoms": [
+      {
+        "symptom": "upper-back-pain",
+        "note": "两侧肩胛骨之间或背中间痛，常伴发僵"
+      },
+      {
+        "symptom": "stiffness",
+        "note": "背部发僵，肌肉发紧或抽紧"
+      }
+    ],
+    "signs": [
+      "背痛很常见，常见原因之一是肌肉拉伤之类的损伤",
+      "可伴有背部发僵、肌肉抽紧（痉挛）或局部肿",
+      "很多时候找不到确切原因，通常几周内自己好转，但有时会持续更久或反复出现"
+    ],
+    "pain": [],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rehabilitation",
+      "pain-management"
+    ],
+    "exams": [
+      "physical-exam"
+    ],
+    "redFlags": [
+      "背痛同时两条腿都痛、刺麻、无力或发麻",
+      "生殖器或肛门周围没有感觉",
+      "大小便出现变化，比如排尿困难，或尿裤子、拉裤子",
+      "性生活时阴茎或阴道的感觉变了，或突然不能勃起、不能达到高潮",
+      "背痛同时胸痛",
+      "严重事故（如车祸）之后出现的背痛"
+    ],
+    "seeDoctorSoon": [
+      "背痛同时发热、忽冷忽热发抖或全身不舒服",
+      "背痛突然剧烈，或很快加重",
+      "痛在两侧肩胛骨之间的上背部：这个位置的痛要请医生看看，排除肌肉以外的原因",
+      "体重不明原因下降，背上有肿块或背的形状变了",
+      "休息不缓解，或夜里更重；打喷嚏、咳嗽、排便时更痛",
+      "在家处理几周仍不好，或痛得影响日常生活"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    },
+    "review": [
+      "NHS 没有单独的上背或背中间肌肉劳损页，本条依据 NHS 背痛总页（以下腰背痛为主）。regions 只取上背、肩胛、背中间，与 low-back-strain（下腰部）分开。",
+      "NHS 背痛页把“痛在上背部两肩之间而不是下腰部”列为 See a GP 的理由，即这个位置的痛不宜直接当作肌肉劳损。已写进 seeDoctorSoon 第 3 条。请医生确认上背、背中间的单纯肌肉痛是否适合作为独立条目，以及是否应把 urgency 提到 soon。",
+      "redFlags 为 NHS 背痛页 999 框全部六条（措辞按上背改写，例如“腰痛”改为“背痛”）。seeDoctorSoon 前两条为 NHS urgent GP / 111，后四条为 NHS See a GP。",
+      "pain：留空。NHS 只写痛、发僵、肌肉痉挛和肿，没有写疼痛性质，按 low-back-strain 的先例不标疼痛类型，因此也没有 severity、onset、duration。若补疼痛类型，编者估计为酸痛（aching-pain），程度 3–6，几小时内出现（hours），持续 days、weeks。",
+      "icd11：没有把握的编码，未填。",
+      "msd：默沙东没有上背肌肉劳损的专题，consumer 和 professional 都留空（match-msd.mjs PINNED）。"
+    ]
+  },
+  {
+    "id": "ankylosing-spondylitis",
+    "name": "强直性脊柱炎",
+    "en": "Ankylosing spondylitis (axial spondyloarthritis)",
+    "icd11": "FA92.0",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "lower-back",
+      "sacrum",
+      "buttock",
+      "mid-back",
+      "heel",
+      "hip",
+      "knee",
+      "chest-center"
+    ],
+    "symptoms": [
+      {
+        "symptom": "low-back-pain",
+        "note": "早上和夜里更重，可能半夜痛醒；活动后减轻，休息不减轻甚至更重"
+      },
+      {
+        "symptom": "stiffness",
+        "note": "背部发僵，早上最明显"
+      },
+      {
+        "symptom": "leg-pain",
+        "note": "屁股周围痛"
+      },
+      {
+        "symptom": "foot-pain",
+        "note": "脚后跟下面或后面（跟腱）痛"
+      },
+      {
+        "symptom": "joint-pain",
+        "note": "髋、膝等关节痛、肿、发热，活动时痛"
+      },
+      {
+        "symptom": "chest-pain",
+        "note": "肋骨和胸骨连接处痛，深呼吸困难"
+      },
+      {
+        "symptom": "fatigue",
+        "note": "特别容易累"
+      },
+      {
+        "symptom": "red-eye",
+        "note": "眼睛前部发红、肿（虹膜炎）"
+      }
+    ],
+    "signs": [
+      "多在 18 到 40 岁之间开始",
+      "症状通常在几个月到几年里慢慢出现，时好时坏，有人慢慢好转，有人逐渐加重",
+      "背痛和发僵是主要表现；还可能累及髋、膝等关节，以及肌腱附着在骨头上的地方，比如脚后跟和胸前",
+      "常同时有虹膜炎、银屑病或炎症性肠病",
+      "病因不明，和一种叫 HLA-B27 的基因有关",
+      "病情重的可以出现脊柱融合变僵、骨质疏松和脊柱骨折"
+    ],
+    "pain": [
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "hip"
+        },
+        "severity": {
+          "min": 3,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "rheumatology",
+      "orthopedics"
+    ],
+    "exams": [
+      "physical-exam",
+      "esr-crp",
+      "hla-b27",
+      "joint-xray",
+      "sacroiliac-mri"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "背痛和发僵一直不好，或时好时坏反复出现，尤其是早上重、活动后减轻"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Ankylosing spondylitis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
+      },
+      {
+        "title": "NHS: Ankylosing spondylitis – Symptoms",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/"
+      },
+      {
+        "title": "NHS: Ankylosing spondylitis – Diagnosis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/diagnosis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Joint-Disorders/Ankylosing-Spondylitis",
+      "professional": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Joint-Disorders/Ankylosing-Spondylitis"
+    },
+    "review": [
+      "NHS 强直性脊柱炎三页都没有 999、urgent GP / 111 或 See a GP 框，只写有持续症状时看全科医生，再转风湿科。seeDoctorSoon 唯一一条据此写成；redFlags 为空。",
+      "NHS 症状页列了虹膜炎（眼睛前部红、肿），但没有说多快要看医生。急性虹膜炎通常需要当天看眼科，请医生考虑是否补一条 seeDoctorSoon 或 redFlags，需另找来源。",
+      "regions：mid-back 是任务要求，NHS 只写 back pain，没有写高度，属编辑归类。sacrum 依据诊断页“骶髂关节炎”。buttock 依据“屁股周围痛”。heel 依据“脚跟下面、跟腱”。hip、knee 依据“髋、膝等关节炎”。chest-center 依据“肋骨与胸骨连接处”。",
+      "pain：NHS 没有写背痛的性质，只写关节“检查时压痛”，因此只标压痛（tenderness），画在髋部。severity 3–6、onset gradual、duration weeks/months：onset 和 duration 依据症状页“几个月到几年慢慢出现，时好时坏”；severity 为编者按常见病程估计。",
+      "exams：诊断页写血液查炎症、HLA-B27 基因检测、X 光、MRI 或超声看脊柱和骨盆；“炎症指标”具体为血沉和 C 反应蛋白是编者补充。joint-xray 的通俗说明写的是膝、肩、脚等，这里指骨盆和骶髂关节 X 光片。",
+      "icd11：FA92.0（中轴型脊柱关节炎，强直性脊柱炎归在其下），请核对。"
+    ]
+  },
+  {
+    "id": "osteoporotic-vertebral-fracture",
+    "name": "骨质疏松性椎体骨折",
+    "en": "Osteoporotic spinal fracture (vertebral compression fracture)",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "mid-back",
+      "lower-back"
+    ],
+    "symptoms": [
+      {
+        "symptom": "upper-back-pain",
+        "note": "背中间痛，几周都不见好"
+      },
+      {
+        "symptom": "low-back-pain",
+        "note": "腰背痛，几周都不见好"
+      }
+    ],
+    "signs": [
+      "骨质疏松让骨头变脆，轻微摔倒或受伤就可能骨折，这常常是发现骨质疏松的第一个信号",
+      "脊柱骨头上的小骨折可以引起背痛、驼背和个子变矮",
+      "很多人骨质疏松时没有任何感觉",
+      "老年人、绝经后的女性、父母有骨质疏松、长期吃激素片、吸烟、喝酒多、偏瘦或缺钙缺维生素 D 的人更容易得"
+    ],
+    "pain": [],
+    "vitals": [],
+    "urgency": "soon",
+    "departments": [
+      "orthopedics",
+      "spine-surgery",
+      "endocrinology"
+    ],
+    "exams": [
+      "spine-xray",
+      "bone-density-scan"
+    ],
+    "redFlags": [
+      "摔倒或受伤后痛得很厉害",
+      "背痛同时两条腿都痛、刺麻、无力或发麻，或大小便出现变化"
+    ],
+    "seeDoctorSoon": [
+      "最近摔倒或受过伤，痛一直不见好",
+      "背痛几周都不见好",
+      "背变弯、驼背，或个子变矮"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Osteoporosis",
+        "url": "https://www.nhs.uk/conditions/osteoporosis/"
+      },
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Fractures/Compression-Fractures-of-the-Spine",
+      "professional": "https://www.msdmanuals.cn/professional/Injuries-Poisoning/Fractures/Vertebral-Compression-Fractures"
+    },
+    "review": [
+      "来源是 NHS 骨质疏松总页，它对脊柱骨折只写了几句（轻微摔倒后骨折、背痛、驼背、变矮）。若要更具体的椎体骨折内容，可补英国皇家骨质疏松学会（theros.org.uk）的脊柱骨折页，本次未读取。",
+      "redFlags 第 1 条为 NHS 骨质疏松页 999 框；第 2 条取自 NHS 背痛页 999 框（双腿症状、大小便变化），是编者认为椎体骨折压迫神经时适用的条目，请确认。seeDoctorSoon 第 1 条为骨质疏松页 urgent GP / 111，后两条为 See a GP。",
+      "urgency 为 soon：编者判断。疑似骨折需要拍片，但 NHS 只有在摔伤后剧痛时才写 999。",
+      "pain：留空。NHS 只写背痛，没有写性质、起病快慢和程度，因此没有 severity、onset、duration。编者估计：常在轻微受伤或弯腰后突然出现（sudden），程度 4–8，持续 weeks、months；请医生确认后再补。",
+      "exams：NHS 写全科医生会评估风险并可能转去做骨密度检查（DEXA）。spine-xray 是编者补充，用来确认骨折；它的通俗说明写的是颈椎或腰椎，这里也包括胸椎。",
+      "icd11：没有把握的编码，未填。"
+    ]
+  },
+  {
+    "id": "intercostal-neuralgia",
+    "name": "肋间神经痛",
+    "en": "Intercostal neuralgia",
+    "chapter": "brain-nerves",
+    "regions": [
+      "skin-dermatome",
+      "chest-l",
+      "chest-r",
+      "mid-back",
+      "scapula"
+    ],
+    "symptoms": [
+      {
+        "symptom": "skin-band-pain",
+        "note": "沿肋骨绕胸或腹部一圈的带状痛"
+      },
+      {
+        "symptom": "chest-pain",
+        "note": "一侧胸壁痛，咳嗽、打喷嚏、呼吸时更痛"
+      },
+      {
+        "symptom": "upper-back-pain",
+        "note": "痛可以出现在背部或肩胛骨"
+      },
+      {
+        "symptom": "numbness",
+        "note": "痛的那片皮肤发麻或刺麻"
+      }
+    ],
+    "signs": [
+      "肋骨之间的神经受伤或受刺激引起的痛，常像一条带子绕着胸部或腹部",
+      "痛可以是锐痛、酸痛、烧灼样痛、刺痛，或顺着肋骨往前传；可以一直痛，也可以一阵一阵",
+      "咳嗽、打喷嚏、跳跃和呼吸时更痛",
+      "常见原因：开胸手术后、带状疱疹后、外伤、放胸腔引流管或乳房手术后；怀孕、神经受压、感染或炎症也可引起",
+      "原来的病好了以后，痛还可能持续很久"
+    ],
+    "pain": [
+      {
+        "painType": "sharp-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "chest-l",
+          "level": 0.85,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 4,
+          "max": 8
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "stabbing-pain",
+        "pattern": {
+          "kind": "lancinate",
+          "path": [
+            "chest-l"
+          ],
+          "meanGapSec": 4
+        },
+        "severity": {
+          "min": 4,
+          "max": 8
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "burning-pain",
+        "pattern": {
+          "kind": "burn",
+          "region": "chest-l",
+          "flicker": 0.6
+        },
+        "severity": {
+          "min": 3,
+          "max": 7
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "aching-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "mid-back",
+          "level": 0.45,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 2,
+          "max": 5
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "radiating-pain",
+        "pattern": {
+          "kind": "radiate",
+          "path": [
+            "mid-back",
+            "chest-l"
+          ],
+          "travelSec": 1.5
+        },
+        "severity": {
+          "min": 4,
+          "max": 8
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "soon",
+    "departments": [
+      "neurology",
+      "pain-management"
+    ],
+    "exams": [
+      "physical-exam",
+      "ecg"
+    ],
+    "redFlags": [
+      "胸口或上背痛，同时突然喘不上气、心跳很快或晕倒：可能是肺栓塞"
+    ],
+    "seeDoctorSoon": [
+      "第一次出现的胸痛，先请医生排除心脏和肺的问题",
+      "痛的那一侧皮肤出现成片的红疹或水疱：可能是带状疱疹，越早看越好"
+    ],
+    "sources": [
+      {
+        "title": "WebMD: What to Know About Intercostal Neuralgia",
+        "url": "https://www.webmd.com/pain-management/what-to-know-intercostal-neuralgia"
+      },
+      {
+        "title": "NHS: Pulmonary embolism",
+        "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    },
+    "review": [
+      "来源：NHS 没有肋间神经痛页。改用 WebMD“What to Know About Intercostal Neuralgia”（Carol DerSarkissian, MD 审核，2025-07-20）。StatPearls（NCBI Bookshelf）和 statpearls.com 本次都拒绝访问，没有引用。WebMD 不属于国家卫生机构，来源强度较弱，请医生核对全部内容。",
+      "redFlags：WebMD 没有急症框。唯一一条取自 NHS 肺栓塞页 999 框（胸口或上背痛、突然呼吸困难、心跳很快、晕倒），用于和肺栓塞区分。NHS 背痛页 999 框有“背痛同时胸痛”，本病本身就是胸背痛，照搬会让每个病例都成急诊，未采用，请确认。",
+      "seeDoctorSoon 第 1 条（首次胸痛先排除心肺问题）是编者补充，没有来源，参照 costochondritis 的处理。第 2 条依据 WebMD“怀疑带状疱疹时尽快看医生”。",
+      "urgency 为 soon、departments、exams（查体、心电图）都是编者判断：胸痛要先排除心脏问题。WebMD 没有写检查。",
+      "pain：WebMD 写痛为 sharp、aching、radiating、burning、stabbing，五种各标一条。radiating 画成从背中间传到左胸。severity、onset、duration 为编者按常见病程估计；WebMD 只写“可以持续或间歇，原发病好后仍可能持续很久”。",
+      "regions：scapula 依据 WebMD“可以牵涉到肩胛骨、背部或腹股沟”；groin 未加。",
+      "icd11：没有把握的编码，未填。msd：默沙东没有对应专题，留空。"
+    ]
+  },
+  {
+    "id": "torticollis",
+    "name": "落枕（急性斜颈）",
+    "en": "Acute stiff neck (acute torticollis)",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "neck",
+      "scapula",
+      "occiput"
+    ],
+    "symptoms": [
+      {
+        "symptom": "neck-pain",
+        "note": "脖子痛，转头受限"
+      },
+      {
+        "symptom": "stiffness",
+        "note": "脖子发僵，头有时歪向一侧"
+      },
+      {
+        "symptom": "headache",
+        "note": "有时伴头痛"
+      }
+    ],
+    "signs": [
+      "脖子的肌肉痉挛（抽筋）引起痛和发僵，头有时被拉得歪向一侧",
+      "常见原因：睡觉时脖子长时间卡在别扭的位置，长时间坐姿不当（比如坐飞机），或颈部肌肉轻微拉伤",
+      "在年轻人中常见，通常和以前的颈部外伤无关",
+      "一般 7 到 10 天内好转"
+    ],
+    "pain": [
+      {
+        "painType": "cramping-pain",
+        "pattern": {
+          "kind": "squeeze",
+          "region": "neck",
+          "periodSec": 10
+        },
+        "severity": {
+          "min": 3,
+          "max": 6
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days",
+          "weeks"
+        ]
+      }
+    ],
+    "vitals": [
+      "body-temperature"
+    ],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rehabilitation",
+      "pain-management"
+    ],
+    "exams": [
+      "physical-exam"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "发热，或同时嗓子痛、吞咽困难、流口水比平时多",
+      "呼吸困难",
+      "看东西有变化",
+      "手臂或腿的感觉或活动有变化，比如发麻、刺麻、发凉或无力",
+      "越来越痛，或 7 到 10 天仍不见好",
+      "止痛药不管用"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Neck pain",
+        "url": "https://www.nhs.uk/conditions/neck-pain/"
+      },
+      {
+        "title": "healthdirect (Australia): Torticollis",
+        "url": "https://www.healthdirect.gov.au/torticollis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Low-Back-and-Neck-Pain/Neck-Pain",
+      "professional": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Neck-and-Back-Pain/Overview-of-Neck-and-Back-Pain"
+    },
+    "review": [
+      "来源：NHS 颈痛页没有写落枕或斜颈的名称，只写“睡觉时脖子卡在别扭的位置”是原因之一。主要内容依据澳大利亚政府健康网站 healthdirect 的 Torticollis 页。NICE CKS 急性斜颈页（403）和 patient.info（403）本次都无法访问。",
+      "regions：scapula 和 occiput 是任务要求。healthdirect 写落枕“可引起头痛”，可勉强支持 occiput；本次读到的来源都没有写痛会传到肩胛骨，scapula 没有来源，请医生确认或删除。",
+      "seeDoctorSoon：前四条来自 healthdirect“可能是更严重原因、需要尽快就医”的列表（发热、流口水、嗓子痛、呼吸困难、吞咽困难、视力变化、四肢感觉或活动变化），“发凉”来自 NHS See a GP 框的“胳膊发凉”；后两条为 healthdirect see a doctor 和 NHS See a GP。redFlags 为空：两个来源都没有把这些列为 999 / 000。呼吸困难放在 seeDoctorSoon 偏轻，请医生考虑是否升为 redFlags。",
+      "pain：healthdirect 写“肌肉痉挛或抽筋”，标为痉挛痛（cramping-pain）。severity 3–6 为编者估计；onset hours 依据“睡觉姿势别扭后出现”，属编者推断；duration 依据“7 到 10 天内好转”。",
+      "exams：两个来源都没有写检查，只标查体。icd11：没有把握的编码，未填。",
+      "msd：中文为默沙东“颈痛”和“颈痛和背痛概述”（match-msd.mjs PINNED），没有落枕专题；先天性斜颈和颈部肌张力障碍是别的病，不能用。"
+    ]
+  },
+  {
+    "id": "coccydynia",
+    "name": "尾骨痛",
+    "en": "Tailbone pain (coccydynia)",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "sacrum",
+      "buttock"
+    ],
+    "symptoms": [
+      {
+        "symptom": "tailbone-pain",
+        "note": "脊柱最下端、屁股上方痛，按着也痛；坐着、起坐、弯腰和大便时更痛"
+      }
+    ],
+    "signs": [
+      "痛多是钝痛、酸痛，偶尔有一下一下的尖痛",
+      "坐着、坐下或站起来、向前弯腰和大便时更痛，可能影响睡觉和日常生活",
+      "常见原因：怀孕和分娩、摔倒时尾骨着地、长时间开车或骑车、姿势不好、过胖或过瘦、关节太松或太僵；有时找不到原因",
+      "几周后可能好转，有时会持续更久"
+    ],
+    "pain": [
+      {
+        "painType": "dull-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "sacrum",
+          "level": 0.5,
+          "breatheSec": 10
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "stabbing-pain",
+        "pattern": {
+          "kind": "lancinate",
+          "path": [
+            "sacrum"
+          ],
+          "meanGapSec": 4
+        },
+        "severity": {
+          "min": 4,
+          "max": 7
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "sacrum"
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [
+      "body-temperature"
+    ],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "pain-management",
+      "rehabilitation"
+    ],
+    "exams": [
+      "physical-exam"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "在家处理几周仍不好",
+      "痛得影响日常生活",
+      "发高烧，同时尾骨痛和肚子、腰等别的地方痛"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tailbone (coccyx) pain",
+        "url": "https://www.nhs.uk/conditions/tailbone-coccyx-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Coccyx-Disorders/Coccygeal-Area-Pain"
+    },
+    "review": [
+      "NHS 页地址是 /conditions/tailbone-coccyx-pain/（/conditions/coccydynia/ 返回 404）。",
+      "redFlags 为空：NHS 页只有 See a GP 框，三条 seeDoctorSoon 都来自这个框。",
+      "pain：NHS 写“通常是钝痛、酸痛，偶尔有尖锐的痛”和“压痛”。钝痛标 dull-pain；偶尔的尖痛按本站定义（来得快去得快、一下一下）标 stabbing-pain，没有用 sharp-pain（锐痛是持续的），请确认。severity、onset 为编者按常见病程估计；duration 依据“几周后可能好转，有时持续更久”。",
+      "regions：buttock 依据“屁股上方”，属编辑归类。",
+      "exams：NHS 没有写检查，只标查体。icd11：没有把握的编码，未填。",
+      "msd：默沙东大众版没有尾骨痛专题，consumer 留空；professional 由 match-msd.mjs 填。"
+    ]
+  },
+  {
+    "id": "pulmonary-embolism",
+    "name": "肺栓塞",
+    "en": "Pulmonary embolism",
+    "icd11": "BB00",
+    "chapter": "lungs-airways",
+    "regions": [
+      "chest-l",
+      "chest-r",
+      "upper-back",
+      "calf"
+    ],
+    "symptoms": [
+      {
+        "symptom": "shortness-of-breath",
+        "note": "突然喘不上气"
+      },
+      {
+        "symptom": "chest-pain",
+        "note": "吸气时更痛"
+      },
+      {
+        "symptom": "upper-back-pain",
+        "note": "上背痛"
+      },
+      {
+        "symptom": "cough",
+        "note": "咳血"
+      },
+      {
+        "symptom": "palpitations",
+        "note": "心跳很快"
+      },
+      {
+        "symptom": "fainting"
+      },
+      {
+        "symptom": "leg-swelling",
+        "note": "一条腿（多在小腿）痛、肿，皮肤发红、发青或发暗：腿上有血块的表现"
+      }
+    ],
+    "signs": [
+      "多数是腿上的血块（深静脉血栓）脱落，随血流堵住肺里的血管",
+      "因别的病住院的人，以及坐 4 小时以上不怎么动的长途飞机、火车或汽车的人，腿上更容易长血块",
+      "发现及时并尽早治疗，多数人可以完全恢复；治疗用抗凝药，至少用 3 个月"
+    ],
+    "pain": [
+      {
+        "painType": "stabbing-pain",
+        "pattern": {
+          "kind": "lancinate",
+          "path": [
+            "chest-r"
+          ],
+          "meanGapSec": 4
+        },
+        "severity": {
+          "min": 4,
+          "max": 8
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours",
+          "days"
+        ]
+      }
+    ],
+    "vitals": [
+      "heart-rate"
+    ],
+    "urgency": "emergency",
+    "departments": [
+      "emergency",
+      "respiratory"
+    ],
+    "exams": [
+      "d-dimer",
+      "ctpa",
+      "ecg",
+      "chest-xray",
+      "leg-vein-ultrasound"
+    ],
+    "redFlags": [
+      "突然喘不上气",
+      "胸口或上背痛",
+      "心跳很快",
+      "有人晕倒"
+    ],
+    "seeDoctorSoon": [
+      "咳血"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pulmonary embolism",
+        "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Lung-and-Airway-Disorders/Pulmonary-Embolism/Pulmonary-Embolism-PE",
+      "professional": "https://www.msdmanuals.cn/professional/Pulmonary-Disorders/Pulmonary-Embolism/Pulmonary-Embolism-PE"
+    },
+    "review": [
+      "redFlags 为 NHS 肺栓塞页 999 / A&E 框四条原样分开列出；seeDoctorSoon 为 urgent GP / 111 框的“咳血”。同一框的“其他让你担心的症状”太泛，未列。",
+      "pain：NHS 只写“吸气时更痛的胸痛”。本站刺痛（stabbing-pain）定义的例子是胸膜炎“吸气、咳嗽时胸痛”，据此归为刺痛，属编辑分类，请确认。severity 4–8 为编者估计；onset sudden 依据“突然呼吸困难”；duration 为编者估计（发病到求助通常在几天内）。",
+      "regions：calf 依据 NHS“腿或手臂痛、肿，多在小腿”，是深静脉血栓的表现。",
+      "exams：NHS 只写去医院做进一步检查，没有写名称。D-二聚体、肺动脉 CTA、心电图、胸片、下肢静脉超声是编者按常规诊疗补充，请确认。NICE CKS 本次拒绝访问。",
+      "departments：急诊后多由呼吸与危重症医学科收治，属编者判断。vitals：heart-rate 依据“心跳很快”。",
+      "icd11：BB00 肺血栓栓塞，请核对。"
+    ]
+  },
+  {
+    "id": "mastitis",
+    "name": "乳腺炎",
+    "en": "Mastitis",
+    "chapter": "womens-health",
+    "regions": [
+      "breast"
+    ],
+    "symptoms": [
+      {
+        "symptom": "breast-pain",
+        "note": "一侧乳房一块地方红、肿、发热、痛，可摸到楔形硬块；痛可能是烧灼样"
+      },
+      {
+        "symptom": "fever",
+        "note": "发热，或忽冷忽热发抖"
+      },
+      {
+        "symptom": "body-aches",
+        "note": "像感冒一样全身酸痛"
+      },
+      {
+        "symptom": "fatigue"
+      }
+    ],
+    "signs": [
+      "最常见于哺乳期女性，多是乳汁淤积引起；不哺乳的女性和男性也会得",
+      "通常只有一侧乳房，症状常来得很快",
+      "红在深色皮肤上可能看不明显",
+      "乳头可能流出白色或带血丝的液体",
+      "吸烟、乳头受损（穿孔或湿疹）、有隆胸假体、糖尿病等免疫力弱、剃或拔乳头周围的毛，都会增加风险"
+    ],
+    "pain": [
+      {
+        "painType": "burning-pain",
+        "pattern": {
+          "kind": "burn",
+          "region": "breast",
+          "flicker": 0.5
+        },
+        "severity": {
+          "min": 3,
+          "max": 7
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days"
+        ]
+      }
+    ],
+    "vitals": [
+      "body-temperature"
+    ],
+    "urgency": "soon",
+    "departments": [
+      "general-surgery"
+    ],
+    "exams": [
+      "physical-exam",
+      "breast-ultrasound"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "觉得非常不舒服",
+      "症状很快加重",
+      "在家处理 12 到 24 小时仍没有开始好转",
+      "用抗生素 48 小时仍没有开始好转",
+      "不在哺乳期却得了乳腺炎"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Mastitis",
+        "url": "https://www.nhs.uk/conditions/mastitis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Women-s-Health-Issues/Postpartum-Care/Mastitis",
+      "professional": "https://www.msdmanuals.cn/professional/Gynecology-and-Obstetrics/Postpartum-Care-and-Associated-Disorders/Mastitis"
+    },
+    "review": [
+      "sex 未设：NHS 写不哺乳的女性和男性也会得。",
+      "seeDoctorSoon 前两条为 NHS urgent GP / 111，后三条为 See a GP。redFlags 为空，NHS 页没有 999 框。",
+      "pain：NHS 写“烧灼样乳房痛，可以一直痛或只在喂奶时痛”，标 burning-pain。onset hours 依据“症状常来得很快”；severity 和 duration 为编者估计。",
+      "urgency 为 soon：NHS 建议先在家处理，12 到 24 小时不好转再看医生；编者按“同一两天内看”取 soon，请确认。",
+      "exams：NHS 没有写检查。乳腺超声（查有没有脓肿）是编者补充，请确认。departments：国内乳腺问题多挂普外科下的乳腺外科。",
+      "chapter 取 womens-health（默沙东把乳腺炎放在产后护理）。icd11：哺乳期和非哺乳期乳腺炎编码不同，没有把握，未填。"
+    ]
+  },
+  {
+    "id": "breast-pain",
+    "name": "乳房疼痛",
+    "en": "Breast pain",
+    "chapter": "womens-health",
+    "regions": [
+      "breast"
+    ],
+    "symptoms": [
+      {
+        "symptom": "breast-pain",
+        "note": "一侧或两侧乳房发沉、发胀或酸痛，可延伸到腋下"
+      }
+    ],
+    "signs": [
+      "和月经有关的乳房痛：月经前最多 2 周开始，越来越重，月经结束后消失；常是两侧都痛，有时延伸到腋下",
+      "其他原因：颈、肩、背扭伤拉伤时会觉得是乳房痛；避孕药、激素替代治疗和某些抗抑郁药；乳腺炎或乳房脓肿；怀孕；绝经期激素变化；胸罩不合适",
+      "单纯乳房痛很少是乳腺癌的表现"
+    ],
+    "pain": [
+      {
+        "painType": "dull-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "breast",
+          "level": 0.45,
+          "breatheSec": 10
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "aching-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "breast",
+          "level": 0.4,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 2,
+          "max": 5
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [
+      "body-temperature"
+    ],
+    "urgency": "routine",
+    "departments": [
+      "general-surgery"
+    ],
+    "exams": [
+      "physical-exam",
+      "breast-ultrasound"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "乳房痛同时发高烧，或忽冷忽热发抖",
+      "乳房某处发热、肿，或颜色变了（发红或发暗）",
+      "乳房有肿块、肿胀，乳头有变化，或皮肤凹陷",
+      "痛不见好，或止痛药不管用",
+      "家里有人得过乳腺癌",
+      "痛是新出现的，或和以往不一样"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Breast pain",
+        "url": "https://www.nhs.uk/conditions/breast-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Women-s-Health-Issues/Breast-Disorders/Breast-Pain",
+      "professional": "https://www.msdmanuals.cn/professional/Gynecology-and-Obstetrics/Breast-Disorders/Mastalgia-Breast-Pain"
+    },
+    "review": [
+      "sex 未设：NHS 乳房疼痛页没有说只有女性会有。和月经有关的痛只发生在女性，但颈肩背拉伤、药物等原因男女都有。请医生确认。",
+      "NHS 页没有用“周期性 / 非周期性”这两个词；signs 第 1 条写和月经有关的痛，第 2 条列其他原因，对应这两类。",
+      "seeDoctorSoon 前两条为 NHS urgent GP / 111，后四条为 See a GP（“担心”一条太泛，未列）。redFlags 为空，NHS 页没有 999 框。",
+      "pain：NHS 写和月经有关的痛“钝痛、发沉或酸痛”，标 dull-pain 和 aching-pain。onset gradual、duration 依据“月经前最多 2 周开始、月经后消失、按月反复”；severity 为编者估计。腋下没有对应部位，只写在 signs。",
+      "exams：NHS 没有写检查。乳腺超声是编者补充（有肿块时常做），请确认。departments 同乳腺炎。",
+      "icd11：没有把握的编码，未填。"
+    ]
+  },
+  {
+    "id": "subarachnoid-haemorrhage",
+    "name": "蛛网膜下腔出血",
+    "en": "Subarachnoid haemorrhage",
+    "icd11": "8B01",
+    "chapter": "brain-nerves",
+    "regions": [
+      "head",
+      "occiput",
+      "neck"
+    ],
+    "symptoms": [
+      {
+        "symptom": "headache",
+        "note": "突然出现、极其剧烈、一直不缓解的头痛（雷击样头痛）"
+      },
+      {
+        "symptom": "neck-pain",
+        "note": "脖子痛"
+      },
+      {
+        "symptom": "stiffness",
+        "note": "脖子发僵"
+      },
+      {
+        "symptom": "nausea-vomiting"
+      },
+      {
+        "symptom": "confusion",
+        "note": "糊涂，或昏昏欲睡"
+      },
+      {
+        "symptom": "fainting"
+      },
+      {
+        "symptom": "facial-droop",
+        "note": "一侧脸无力、下垂，笑不起来"
+      },
+      {
+        "symptom": "slurred-speech",
+        "note": "说话困难，找不到词"
+      },
+      {
+        "symptom": "weakness",
+        "note": "一只手臂或一侧身体无力"
+      },
+      {
+        "symptom": "blurred-vision",
+        "note": "一只或两只眼睛看不清或看不见"
+      }
+    ],
+    "signs": [
+      "一种少见的脑卒中：大脑表面的血管出血，血流到包着大脑的腔隙里，会危及生命",
+      "最常见的原因是脑动脉瘤（血管壁鼓出的包）破裂；严重头部外伤和脑血管长得不正常也会引起；家里有人有脑动脉瘤的人更容易有",
+      "可以在任何时候发生，咳嗽、上厕所用力、搬重物或性生活时更容易发生",
+      "还可能怕光、抽搐或不由自主地发抖",
+      "恢复可能要几个月到几年，有人会留下长期的身体或思维方面的问题"
+    ],
+    "pain": [],
+    "vitals": [],
+    "urgency": "emergency",
+    "departments": [
+      "emergency",
+      "neurology"
+    ],
+    "exams": [
+      "head-ct",
+      "lumbar-puncture",
+      "head-cta"
+    ],
+    "redFlags": [
+      "突然头痛，痛得极其厉害，一直不缓解",
+      "一侧脸无力、下垂，或笑不起来",
+      "一只手臂或一侧身体无力、发麻，或两只手臂不能都抬起并保持住",
+      "说话困难、糊涂，或想不出词",
+      "一只或两只眼睛看东西模糊或看不见"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Subarachnoid haemorrhage",
+        "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Stroke/Subarachnoid-Hemorrhage",
+      "professional": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Stroke/Subarachnoid-Hemorrhage"
+    },
+    "review": [
+      "redFlags 为 NHS 页 999 框全部五条。NHS 页没有 urgent GP 或 See a GP 框，seeDoctorSoon 为空。",
+      "pain：留空。NHS 写“突然、极其剧烈、不缓解的头痛”，但没有写疼痛性质（跳痛、压迫样等），本站没有对应“雷击样头痛”的疼痛类型，因此没有 severity、onset、duration。按来源应为 severity 9–10、onset sudden、duration minutes/hours。这是全站结构问题：病程字段只能挂在疼痛类型下，来源只写痛多重、多快而不写痛法的病就丢了病程。请总负责人决定。",
+      "exams：NHS 页没有写检查名称。头颅 CT、腰椎穿刺、头颈部 CTA 是编者按常规诊疗补充，请确认。NHS 写的弹簧圈栓塞是经大腿根动脉做的治疗，不是检查。",
+      "departments：国内多由神经外科处理，但本站科室列表没有神经外科，第二科室用神经内科，请确认。",
+      "regions：occiput、neck 依据“脖子痛或发僵”和头痛，NHS 没有写头痛的具体位置。",
+      "icd11：8B01 蛛网膜下腔出血，请核对。"
+    ]
+  },
+  {
+    "id": "gastroenteritis",
+    "name": "急性胃肠炎（吃坏肚子、肠胃病毒）",
+    "en": "Gastroenteritis (stomach bug)",
+    "chapter": "digestive",
+    "regions": [
+      "periumbilical",
+      "epigastrium",
+      "whole-body"
+    ],
+    "symptoms": [
+      {
+        "symptom": "diarrhea",
+        "note": "拉稀或水样便，一般 5 到 7 天内停"
+      },
+      {
+        "symptom": "nausea-vomiting",
+        "note": "呕吐一般 1 到 2 天内停"
+      },
+      {
+        "symptom": "periumbilical-pain",
+        "note": "肚子痛"
+      },
+      {
+        "symptom": "epigastric-pain",
+        "note": "肚子痛"
+      },
+      {
+        "symptom": "fever"
+      },
+      {
+        "symptom": "thirst",
+        "note": "上吐下泻容易脱水，口渴、尿少"
+      }
+    ],
+    "signs": [
+      "多由肠胃病毒感染或吃了不干净的食物引起",
+      "吃坏东西后，通常几小时到几天内发病，偶尔几周后才出现",
+      "拉肚子、恶心呕吐，可有肚子痛、发热和全身不舒服",
+      "拉肚子一般 5 到 7 天停，呕吐一般 1 到 2 天停",
+      "要多喝水，恶心时小口慢慢喝；可以吃东西时再吃，先避开油腻和辛辣",
+      "会传染：勤用肥皂洗手，症状完全停止 2 天后再上班上学"
+    ],
+    "pain": [],
+    "vitals": [
+      "body-temperature"
+    ],
+    "urgency": "routine",
+    "departments": [
+      "gastroenterology",
+      "general-practice"
+    ],
+    "exams": [
+      "physical-exam",
+      "stool-test",
+      "blood-routine"
+    ],
+    "redFlags": [
+      "呕血，或吐出像咖啡渣的东西",
+      "吐出绿色的东西",
+      "可能误吃了有毒的东西",
+      "脖子发硬，看亮光时眼睛痛",
+      "突然剧烈头痛",
+      "突然剧烈肚子痛",
+      "皮肤、嘴唇或舌头发青、发灰、苍白或发花",
+      "呼吸非常困难，或呼吸又快又浅",
+      "意识混乱，或反应和平时不一样"
+    ],
+    "seeDoctorSoon": [
+      "一直吐，喝水也留不住",
+      "大便带血，或肛门出血",
+      "拉肚子超过 7 天，或呕吐超过 2 天",
+      "喝了口服补液盐后仍有脱水表现",
+      "5 岁以下孩子有脱水表现，比如尿布湿得比平时少",
+      "1 岁以下婴儿生病让你担心，或孩子生病后不肯吃奶"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diarrhoea and vomiting",
+        "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
+      },
+      {
+        "title": "NHS: Food poisoning",
+        "url": "https://www.nhs.uk/conditions/food-poisoning/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：胃肠炎概述",
+        "url": "https://www.msdmanuals.cn/home/Digestive-Disorders/Gastroenteritis/Overview-of-Gastroenteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Digestive-Disorders/Gastroenteritis/Overview-of-Gastroenteritis",
+      "professional": null
+    },
+    "review": [
+      "NHS 没有单独的“胃肠炎”页面，用“腹泻和呕吐”页（页面称 stomach bug）和“食物中毒”页。病名“急性胃肠炎”是国内常用名，请确认括号里的俗称是否合适。",
+      "redFlags 来自两页相同的 Call 999 / A&E 框；seeDoctorSoon 来自 Call 111 框。两页都没有 See a GP 框。",
+      "pain 留空：食物中毒页只写 tummy pain，没有描述疼痛性质，也没写部位。按 gastritis 的先例不归类。疼痛程度、起病方式、持续时间因此没有地方填写；如医生认为应加痉挛痛（squeeze），需要一个写明绞痛或痉挛的来源。",
+      "regions periumbilical、epigastrium 是任务指定；来源只写“肚子痛”，没写具体位置，symptoms 里的肚脐周围痛和上腹痛是编辑归类。",
+      "urgency routine：NHS 以居家处理和药剂师为主，只有 111 和 999 两档。国内腹泻病人常去肠道门诊，现有科室 id 没有肠道门诊，用消化内科和全科。",
+      "exams：两页都没写检查。查体、大便常规、血常规按国内常规列出，请确认。",
+      "icd11 未填：不确定该用感染性胃肠炎的哪个编码。",
+      "signs“症状完全停止 2 天后再上班上学”依据 NHS“至少 2 天没有呕吐腹泻”。"
+    ]
+  },
+  {
+    "id": "constipation",
+    "name": "便秘",
+    "en": "Constipation",
+    "chapter": "digestive",
+    "regions": [
+      "llq",
+      "periumbilical"
+    ],
+    "symptoms": [
+      {
+        "symptom": "constipation",
+        "note": "一周拉不到 3 次，大便干硬或结块，要使劲"
+      },
+      {
+        "symptom": "bloating",
+        "note": "肚子胀"
+      },
+      {
+        "symptom": "lower-abdominal-pain",
+        "note": "肚子痛"
+      },
+      {
+        "symptom": "nausea-vomiting",
+        "note": "恶心"
+      },
+      {
+        "symptom": "confusion",
+        "note": "老人或有痴呆的人可能说不清，只表现为糊涂或行为改变"
+      }
+    ],
+    "signs": [
+      "过去一周大便少于 3 次，或比平时少",
+      "大便特别大或特别小，干、硬、成块",
+      "拉的时候要使劲或会痛，拉完总觉得没拉干净",
+      "可伴肚子痛、肚子胀、恶心",
+      "常见原因：蔬菜水果和粗粮吃得少、喝水少、久坐少动、有便意总憋着、饮食或作息改变、某些药物、压力大或焦虑抑郁",
+      "怀孕期间、产后和 65 岁以上更常见；少数由憩室病或肠癌等疾病引起",
+      "长期便秘可在直肠里积成硬块，常见表现是稀便从硬块旁边漏出来"
+    ],
+    "pain": [],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "gastroenterology",
+      "general-practice"
+    ],
+    "exams": [
+      "physical-exam",
+      "stool-test",
+      "colonoscopy"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "调整饮食和用药后仍不见好，或经常便秘",
+      "经常肚子胀",
+      "大便带血",
+      "没有刻意减肥，体重却在下降",
+      "便秘同时总觉得很累",
+      "吃的药引起便秘，比如阿片类止痛药",
+      "排便习惯突然改变",
+      "肚子痛"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Constipation",
+        "url": "https://www.nhs.uk/conditions/constipation/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：成人便秘",
+        "url": "https://www.msdmanuals.cn/home/Digestive-Disorders/Symptoms-of-Digestive-Disorders/Constipation-in-Adults"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Digestive-Disorders/Symptoms-of-Digestive-Disorders/Constipation-in-Adults",
+      "professional": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Symptoms-of-Gastrointestinal-Disorders/Constipation"
+    },
+    "review": [
+      "id 用 constipation，与症状 constipation 同名：两者在不同集合，页面分别是 /disease/constipation/ 和 /find/?s=constipation，schema 只查同一集合内的重复。",
+      "redFlags 留空：NHS 便秘页没有 999 或 111 框。肠梗阻表现（剧烈腹痛、呕吐、不排气不排便）在 NHS 憩室病页的 999 框里，医生如认为便秘也应列出，需要一个写明的来源。",
+      "seeDoctorSoon 来自 NHS Non-urgent: See a GP 列表，按 plantar-fasciitis 的先例放在 seeDoctorSoon。",
+      "pain 留空：NHS 只写肚子痛和排便时痛，没有描述疼痛性质。",
+      "exams：NHS 没写全科医生做什么检查。查体（含肛门指检）、大便潜血、有出血或消瘦时做肠镜，按国内常规列出，请确认。",
+      "regions llq、periumbilical 是任务指定，NHS 没写肚子痛的部位。",
+      "icd11 未填：ME05.0 是便秘症状，DD91.1 是功能性便秘；本条覆盖一般便秘，不确定用哪个。"
+    ]
+  },
+  {
+    "id": "diverticulitis",
+    "name": "憩室炎",
+    "en": "Diverticulitis",
+    "chapter": "digestive",
+    "regions": [
+      "llq"
+    ],
+    "symptoms": [
+      {
+        "symptom": "lower-abdominal-pain",
+        "note": "多在左下腹，持续剧痛；少数人在右下腹"
+      },
+      {
+        "symptom": "fever",
+        "note": "发热，或一阵冷一阵热、发抖"
+      },
+      {
+        "symptom": "constipation"
+      },
+      {
+        "symptom": "diarrhea"
+      },
+      {
+        "symptom": "bloating"
+      },
+      {
+        "symptom": "gi-bleeding",
+        "note": "肛门出血，或大便带血、黏液"
+      }
+    ],
+    "signs": [
+      "大肠壁上长出的小袋子叫憩室，很多人随年龄增长长出憩室，大多没有症状",
+      "憩室引起症状叫憩室病：多为左下腹痛，吃东西后加重，排便或放屁后减轻",
+      "憩室发炎或感染就是憩室炎：痛更重、一直不缓解，常伴发热",
+      "可有便秘、腹泻、肚子胀，大便带血或黏液",
+      "症状和肠易激综合征相似",
+      "少数会并发脓肿、肠梗阻或肠穿孔"
+    ],
+    "pain": [],
+    "vitals": [
+      "body-temperature"
+    ],
+    "urgency": "soon",
+    "departments": [
+      "gastroenterology",
+      "general-surgery",
+      "emergency"
+    ],
+    "exams": [
+      "blood-routine",
+      "abdominal-ct",
+      "stool-test",
+      "colonoscopy"
+    ],
+    "redFlags": [
+      "肚子剧痛，同时呕吐、肚子鼓胀，或排不出大便和屁",
+      "肛门大量出血",
+      "意识混乱、皮肤苍白或发花、体温很高或很低、呼吸急促（可能是败血症）"
+    ],
+    "seeDoctorSoon": [
+      "大便带血或黏液",
+      "肚子痛越来越重，或一直不好",
+      "发热，或一阵冷一阵热、发抖",
+      "反复呕吐，喝水也留不住",
+      "拉肚子超过 7 天，或呕吐超过 2 天"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diverticular disease and diverticulitis",
+        "url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：憩室炎",
+        "url": "https://www.msdmanuals.cn/home/Digestive-Disorders/Diverticular-Disease/Diverticulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Digestive-Disorders/Diverticular-Disease/Diverticulitis",
+      "professional": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Diverticular-Disease/Colonic-Diverticulitis"
+    },
+    "review": [
+      "redFlags 来自 NHS Call 999 / A&E 框；seeDoctorSoon 来自 Urgent: urgent GP / 111 框。",
+      "urgency soon：典型的憩室炎（持续腹痛加发热）落在 NHS urgent GP / 111 框里。departments 急诊放第三，国内急性腹痛发热多数人直接去急诊。",
+      "regions 只用 llq。NHS 写少数人痛在右侧；东亚人群右侧结肠憩室较多，右侧憩室炎容易和阑尾炎混淆。加 rlq 会让右下腹的症状排序和 rlq-pain 的页面文案（finder.test、seo.test 固定为只见于阑尾炎）改变，留给医生决定是否加 rlq 和右下腹痛",
+      "pain 留空：NHS 只写“剧烈、持续”，没有疼痛性质；也没有写压痛。程度、起病和持续时间因此无处填写。",
+      "exams 依据 NHS：抽血或留大便，CT 确诊并排除其他病，肠镜或乙状结肠镜看肠内。肠镜通常在急性炎症消退后做，这一点来源没写，请确认。",
+      "icd11 未填：不确定结肠憩室炎的编码。"
+    ]
+  },
+  {
+    "id": "ruptured-spleen",
+    "name": "脾破裂",
+    "en": "Ruptured spleen",
+    "chapter": "blood",
+    "regions": [
+      "luq",
+      "shoulder-l"
+    ],
+    "symptoms": [
+      {
+        "symptom": "luq-pain",
+        "note": "左边肋骨后面痛，一按更痛"
+      },
+      {
+        "symptom": "shoulder-pain",
+        "note": "痛可传到左肩尖或左胸，吸气时更重"
+      },
+      {
+        "symptom": "dizziness",
+        "note": "内出血、血压下降时头晕"
+      },
+      {
+        "symptom": "palpitations",
+        "note": "心跳快"
+      },
+      {
+        "symptom": "pale-skin"
+      },
+      {
+        "symptom": "fainting",
+        "note": "快要晕倒"
+      },
+      {
+        "symptom": "confusion",
+        "note": "意识混乱、烦躁不安"
+      },
+      {
+        "symptom": "blurred-vision"
+      },
+      {
+        "symptom": "nausea-vomiting",
+        "note": "恶心"
+      }
+    ],
+    "signs": [
+      "脾在左上腹、左边肋骨后面；最常见的原因是外伤，比如车祸、运动中被撞、挨打或肋骨骨折",
+      "脾可能受伤当时就破，也可能几天甚至几周后才破",
+      "脾肿大的人（如传染性单核细胞增多症、疟疾、淋巴瘤）脾更容易破，偶尔没有外伤也会破",
+      "左肋下痛，一按更痛；痛可以传到左肩尖或左胸，吸气时更重",
+      "内出血可引起头晕、心跳快、脸色苍白、烦躁或糊涂、恶心、看东西模糊",
+      "同一次外伤里断了的肋骨等其他伤，可能让人分不清痛从哪里来",
+      "会危及生命的内出血，需要立即急诊；有的能保守治疗或介入止血，出血止不住时要切除脾"
+    ],
+    "pain": [
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "luq"
+        },
+        "severity": {
+          "min": 4,
+          "max": 9
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours",
+          "days"
+        ]
+      },
+      {
+        "painType": "referred-pain",
+        "pattern": {
+          "kind": "referred",
+          "source": "luq",
+          "sourceMesh": "spleen",
+          "targets": [
+            "shoulder-l"
+          ],
+          "periodSec": 4
+        },
+        "severity": {
+          "min": 4,
+          "max": 9
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours",
+          "days"
+        ]
+      }
+    ],
+    "vitals": [
+      "heart-rate",
+      "blood-pressure"
+    ],
+    "urgency": "emergency",
+    "departments": [
+      "emergency",
+      "general-surgery"
+    ],
+    "exams": [
+      "abdominal-ultrasound",
+      "abdominal-ct",
+      "blood-routine"
+    ],
+    "redFlags": [
+      "肚子受伤后左上腹或左肋下剧痛，哪怕受伤已经是几天或几周前",
+      "左上腹痛或肚子受过伤，同时左肩尖或左胸痛",
+      "肚子受伤后头晕、心跳快、脸色苍白、快要晕倒或意识混乱",
+      "脾肿大的人（如传染性单核细胞增多症）突然左上腹痛"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Spleen problems and spleen removal",
+        "url": "https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/"
+      },
+      {
+        "title": "Cleveland Clinic: Ruptured Spleen",
+        "url": "https://my.clevelandclinic.org/health/diseases/17953-ruptured-spleen"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：脾损伤",
+        "url": "https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Abdominal-Injuries/Spleen-Injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Abdominal-Injuries/Spleen-Injury",
+      "professional": "https://www.msdmanuals.cn/professional/Injuries-Poisoning/Abdominal-Trauma/Splenic-Injury"
+    },
+    "review": [
+      "NHS 没有单独的 Ruptured spleen 页（/conditions/ruptured-spleen/ 返回 404），用“脾脏问题和脾切除”页。该页写“怀疑脾破裂或受损就直接去急诊”，没有分档框。",
+      "左肩尖痛（Kehr 征）NHS 页没有写，来自 Cleveland Clinic 页：血刺激左膈神经，痛可传到左肩或左胸，吸气时加重。Mayo Clinic 页返回 403 未用。Cleveland Clinic 不在首选来源名单里，请医生确认能否接受，或换成国内指南。",
+      "redFlags 第 1、2 条依据 Cleveland Clinic“左上腹剧痛或 Kehr 征，即使在受伤一段时间后，也立即去急诊”；第 3 条依据 NHS“头晕和心跳快是失血、血压下降的表现”和 Cleveland 列出的失血症状；第 4 条依据 Cleveland“单核细胞增多症等使脾肿大，可自发破裂”，把它写成急症信号是编辑判断，请确认。",
+      "pain：压痛依据 NHS“左肋下痛，按压时痛”；牵涉痛依据 Cleveland 的 Kehr 征，画为左上腹（sourceMesh spleen）传到左肩。程度、起病、持续时间为编者按常见病程估计：外伤当时突然出现，延迟破裂可在几天后才痛。",
+      "chapter 用 blood：默沙东把脾病放在血液病章，脾损伤放在外伤章，本站没有外伤章。",
+      "exams 依据 Cleveland：外伤时床旁超声（FAST）查腹腔出血，情况稳定时做 CT 分级；血常规按国内常规列出，来源没写。",
+      "vitals 列心率和血压：NHS 写心跳快、血压低是失血表现。",
+      "icd11 未填：不确定脾损伤的编码。"
+    ]
+  },
+  {
+    "id": "functional-dyspepsia",
+    "name": "功能性消化不良",
+    "en": "Functional dyspepsia (indigestion)",
+    "icd11": "DD90.3",
+    "chapter": "digestive",
+    "regions": [
+      "epigastrium",
+      "luq"
+    ],
+    "symptoms": [
+      {
+        "symptom": "epigastric-pain",
+        "note": "上腹痛、烧灼感或不舒服，多在吃喝之后"
+      },
+      {
+        "symptom": "bloating",
+        "note": "吃几口就饱，或吃得不多却撑得难受；胀气、打嗝"
+      },
+      {
+        "symptom": "nausea-vomiting",
+        "note": "恶心"
+      },
+      {
+        "symptom": "heartburn",
+        "note": "可同时有烧心，但烧心和消化不良是两回事"
+      }
+    ],
+    "signs": [
+      "上腹痛、烧灼感或不舒服；吃几口就饱，或饭后撑得难受；胀气、恶心、打嗝",
+      "症状多在吃东西或喝东西之后出现，反复发作",
+      "做了胃镜等检查，没找到溃疡、炎症或其他病变，才叫“功能性”消化不良；它是胃肠和大脑配合出了问题",
+      "和胃炎、消化性溃疡的区别：那两种病胃镜下能看到胃黏膜发炎或溃疡，常由幽门螺杆菌或布洛芬一类止痛药引起；功能性消化不良查不到这些病变",
+      "可能诱发症状的：咖啡、酒、巧克力、油腻或辛辣食物、焦虑抑郁、布洛芬或阿司匹林一类止痛药",
+      "超重、吸烟、怀孕时更容易消化不良"
+    ],
+    "pain": [
+      {
+        "painType": "burning-pain",
+        "pattern": {
+          "kind": "burn",
+          "region": "epigastrium",
+          "flicker": 0.5
+        },
+        "severity": {
+          "min": 2,
+          "max": 5
+        },
+        "onset": "gradual",
+        "duration": [
+          "hours",
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "gastroenterology"
+    ],
+    "exams": [
+      "h-pylori-breath-test",
+      "gastroscopy"
+    ],
+    "redFlags": [
+      "胸口、下巴、脖子或手臂痛",
+      "呼吸困难",
+      "呕血",
+      "大便黑得像柏油",
+      "持续剧烈的肚子痛"
+    ],
+    "seeDoctorSoon": [
+      "消化不良反复出现，或痛得厉害",
+      "吞咽困难或吞咽时痛",
+      "反复呕吐",
+      "没有刻意减肥，体重却在下降，或没有胃口",
+      "长时间肚子胀，或肚子鼓起来",
+      "皮肤或眼白发黄",
+      "缺铁性贫血",
+      "摸着肚子里像有肿块"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Indigestion",
+        "url": "https://www.nhs.uk/conditions/indigestion/"
+      },
+      {
+        "title": "NIDDK: Symptoms & Causes of Indigestion",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：消化不良",
+        "url": "https://www.msdmanuals.cn/home/Digestive-Disorders/Symptoms-of-Digestive-Disorders/Indigestion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Digestive-Disorders/Symptoms-of-Digestive-Disorders/Indigestion",
+      "professional": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Symptoms-of-Gastrointestinal-Disorders/Dyspepsia"
+    },
+    "review": [
+      "“功能性消化不良”的定义和症状来自 NIDDK：多数慢性消化不良是功能性消化不良，属于肠脑互动障碍，没有可查到的结构病变；与消化性溃疡、幽门螺杆菌等感染引起的消化不良相对。NHS 消化不良页没有提功能性消化不良。",
+      "与 gastritis、peptic-ulcer 的区别写在 signs 第 4 条：区别在于胃镜和幽门螺杆菌检查查不到病变。症状本身重叠很多，请医生确认措辞。",
+      "NHS 消化不良页写“肚子痛和背痛通常不是消化不良的症状”，与 NIDDK“上腹痛、烧灼或不适”不一致。按 NIDDK 和功能性消化不良的通行定义保留上腹痛，请确认。",
+      "redFlags 来自 NIDDK“立即就医”列表（胸、下巴、脖子或手臂痛，呼吸困难，呕血，柏油样黑便，持续剧烈腹痛）。NIDDK 写的是 see a doctor right away，没有写打急救电话；列为 redFlags 是编辑判断。",
+      "seeDoctorSoon 来自 NHS Non-urgent: See a GP 列表和 NIDDK 其余“立即就医”条目（吞咽痛、频繁呕吐、消瘦或没胃口、长期腹胀、黄疸）。NHS 页没有 999 或 111 框。",
+      "pain 烧灼痛依据 NIDDK“上腹烧灼感”；程度、起病、持续时间为编者按常见病程估计（饭后发作几小时，反复几周到几个月）。",
+      "regions luq 是任务指定，NIDDK 只写 upper abdomen。",
+      "exams：两个来源都没写检查。幽门螺杆菌检测和胃镜（排除溃疡等病变后才能诊断功能性消化不良）按国内常规列出，请确认。",
+      "中文名用“功能性消化不良”。NHS 的 Indigestion 页覆盖所有消化不良，范围更大；请医生确认中文名和来源范围是否匹配。"
+    ]
+  },
+  {
+    "id": "acute-hepatitis",
+    "name": "急性病毒性肝炎（甲肝、乙肝等）",
+    "en": "Acute viral hepatitis",
+    "chapter": "liver-gallbladder-pancreas",
+    "regions": [
+      "ruq",
+      "whole-body"
+    ],
+    "symptoms": [
+      {
+        "symptom": "jaundice",
+        "note": "皮肤和眼白发黄"
+      },
+      {
+        "symptom": "urine-change",
+        "note": "尿色变深，像浓茶"
+      },
+      {
+        "symptom": "fatigue"
+      },
+      {
+        "symptom": "fever"
+      },
+      {
+        "symptom": "body-aches",
+        "note": "像感冒一样肌肉酸痛"
+      },
+      {
+        "symptom": "nausea-vomiting"
+      },
+      {
+        "symptom": "ruq-pain",
+        "note": "上腹痛"
+      },
+      {
+        "symptom": "itching",
+        "note": "皮肤痒，有时起风团"
+      },
+      {
+        "symptom": "diarrhea",
+        "note": "可腹泻，也可便秘"
+      }
+    ],
+    "signs": [
+      "起初像感冒：发热、乏力、头痛、肌肉酸痛",
+      "恶心呕吐，上腹痛，腹泻或便秘",
+      "皮肤和眼白发黄，尿色变深，大便颜色变浅（浅黄或灰白），皮肤痒",
+      "不少人（尤其是孩子）症状很轻，或没有症状",
+      "甲肝经粪口传播：喝了不干净的水、吃了被污染的食物、与病人密切接触；一般 3 到 6 个月内自己好",
+      "乙肝经血液和体液传播：无保护的性行为、共用针头、消毒不严的纹身穿孔或医疗操作、母婴传播；成人急性乙肝多在 1 到 3 个月内好转，超过 6 个月没好就成了慢性乙肝",
+      "患病期间不要喝酒；用止痛药前先问医生或药师"
+    ],
+    "pain": [
+      {
+        "painType": "aching-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "whole-body",
+          "level": 0.4,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 2,
+          "max": 5
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks"
+        ]
+      }
+    ],
+    "vitals": [
+      "body-temperature"
+    ],
+    "urgency": "soon",
+    "departments": [
+      "gastroenterology",
+      "general-practice"
+    ],
+    "exams": [
+      "blood-biochemistry",
+      "hepatitis-serology",
+      "abdominal-ultrasound"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "怀孕时出现肝炎症状",
+      "60 岁以上出现肝炎症状",
+      "原本就有肝病",
+      "最近去过甲肝常见的地区，或接触过甲肝病人",
+      "可能接触过乙肝，比如无保护的性行为或共用针头"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hepatitis A",
+        "url": "https://www.nhs.uk/conditions/hepatitis-a/"
+      },
+      {
+        "title": "NHS: Hepatitis B",
+        "url": "https://www.nhs.uk/conditions/hepatitis-b/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：急性病毒性肝炎概述",
+        "url": "https://www.msdmanuals.cn/home/Liver-and-Gallbladder-Disorders/Hepatitis/Overview-of-Acute-Viral-Hepatitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Liver-and-Gallbladder-Disorders/Hepatitis/Overview-of-Acute-Viral-Hepatitis",
+      "professional": "https://www.msdmanuals.cn/professional/Hepatic-and-Biliary-Disorders/Hepatitis/Overview-of-Acute-Viral-Hepatitis"
+    },
+    "review": [
+      "本条合写急性甲肝和急性乙肝，依据 NHS 甲肝、乙肝两页。没有读 NHS Hepatitis 总页（本次抓取次数用完）。国内急性肝炎还有戊肝，来源没覆盖，请医生确认是否在病名和 signs 里提戊肝。",
+      "urgency soon：NHS 甲肝页只对孕妇、60 岁以上、有肝病的人写 urgent GP / 111，其余为 Non-urgent: See a GP；乙肝页只有 See a GP。选 soon 是因为出现黄疸时国内通常尽快抽血查肝功能和病毒标志物，这是编辑判断，请确认。",
+      "seeDoctorSoon 前三条来自甲肝页 urgent GP / 111 框，后两条来自甲肝页和乙肝页的 See a GP 条目。",
+      "redFlags 留空：两页都没有 999 框。急性肝衰竭表现（意识改变、出血、黄疸迅速加深）来源没写，医生如认为应列出，需要一个写明急诊的来源。",
+      "pain：肌肉酸痛依据甲肝页“头痛和肌肉酸痛”，画在全身。上腹痛两页都只写 pain in the upper tummy，没有性质，未归类。pain-types.json 压痛的举例里有“急性病毒性肝炎肝区压痛”，本条来源没写，未加。程度、起病、持续时间为编者按常见病程估计。",
+      "departments：国内急性病毒性肝炎多在感染科或肝病科就诊，现有科室 id 没有感染科，暂用消化内科和全科，请确认。",
+      "exams：NHS 两页都没写诊断检查（甲肝页只说会抽血查肝功能）。肝功能、肝炎病毒标志物、腹部超声按国内常规列出。hepatitis-serology 是新增检查。",
+      "icd11 未填：甲肝、乙肝编码不同，本条合写。"
+    ]
+  },
+  {
+    "id": "inguinal-hernia",
+    "name": "腹股沟疝（疝气）",
+    "en": "Inguinal hernia",
+    "icd11": "DD51",
+    "chapter": "digestive",
+    "regions": [
+      "groin"
+    ],
+    "symptoms": [
+      {
+        "symptom": "groin-lump",
+        "note": "大腿根鼓起一个包，咳嗽、打喷嚏或用力时变大，躺下变小"
+      }
+    ],
+    "signs": [
+      "肠子或腹腔里的组织从大腿根（腹股沟）的薄弱处鼓出来",
+      "大腿根有个鼓包，咳嗽、打喷嚏、哭的时候变大，躺下变小或消失",
+      "鼓包表面的皮肤可能绷得很紧",
+      "腿有沉重、往下坠的感觉",
+      "小的疝更容易痛；疝的地方痛，可能是被卡住、勒住了",
+      "大的疝看着吓人，但不一定痛",
+      "主要靠手术修补；没有症状时有时可以先观察"
+    ],
+    "pain": [],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "general-surgery"
+    ],
+    "exams": [
+      "physical-exam"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "疝的地方或周围痛",
+      "肚子胀",
+      "恶心或呕吐",
+      "呕血，或吐出像咖啡渣的东西",
+      "排不出大便",
+      "发热，或一阵冷一阵热、发抖",
+      "突然糊涂"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hernia",
+        "url": "https://www.nhs.uk/conditions/hernia/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：腹股沟疝",
+        "url": "https://www.msdmanuals.cn/home/Digestive-Disorders/Gastrointestinal-Emergencies/Inguinal-Hernia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Digestive-Disorders/Gastrointestinal-Emergencies/Inguinal-Hernia",
+      "professional": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Acute-Abdomen-and-Surgical-Gastroenterology/Inguinal-Hernia"
+    },
+    "review": [
+      "来源是 NHS Hernia 总页的腹股沟疝部分。先抓的 NHS Inguinal hernia repair 页只讲手术，未引用。",
+      "seeDoctorSoon 来自 NHS Urgent: 111 框（有疝，同时痛、腹胀、恶心呕吐、呕血、便秘、发热、突然糊涂）。页面没有 999 框。国内把嵌顿疝或绞窄疝（鼓包变硬、推不回去、剧痛、呕吐）当急诊处理，NHS 这一页只放在 111。医生如认为应列为 redFlags 并改 urgency，需要一个写明急诊的来源。“呕血”放在 111 档是照 NHS 原样，请确认。",
+      "pain 留空：NHS 只写疝的地方痛和腿发沉下坠，没有描述疼痛性质。",
+      "exams：NHS 只写全科医生可能转诊做检查，没写是什么检查。腹股沟疝多数靠查体诊断，只列查体；如需超声，请医生补充。",
+      "sex 未设：女性也会得腹股沟疝。NHS 页没写哪些人更容易得。",
+      "icd11 DD51 为腹股沟疝。",
+      "groin-lump 是新增症状。"
+    ]
+  },
+  {
+    "id": "testicular-torsion",
+    "name": "睾丸扭转",
+    "en": "Testicular torsion",
+    "chapter": "kidney-urinary",
+    "sex": "male",
+    "regions": [
+      "groin",
+      "suprapubic"
+    ],
+    "symptoms": [
+      {
+        "symptom": "testicle-pain",
+        "note": "一侧睾丸突然剧痛"
+      },
+      {
+        "symptom": "lower-abdominal-pain",
+        "note": "可伴肚子痛"
+      },
+      {
+        "symptom": "nausea-vomiting"
+      }
+    ],
+    "signs": [
+      "睾丸发生扭转，表现为一侧睾丸突然剧痛",
+      "可同时恶心、呕吐或肚子痛",
+      "痛超过 1 小时、休息也不缓解，要按睾丸扭转处理",
+      "不及时治疗可能保不住这个睾丸，必须尽快到医院"
+    ],
+    "pain": [
+      {
+        "painType": "sharp-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "groin",
+          "level": 1,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 7,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "emergency",
+    "departments": [
+      "emergency",
+      "urology"
+    ],
+    "exams": [
+      "physical-exam",
+      "scrotal-ultrasound"
+    ],
+    "redFlags": [
+      "一侧睾丸突然剧痛",
+      "睾丸痛，同时恶心、呕吐或肚子痛",
+      "睾丸痛超过 1 小时，或休息时也痛"
+    ],
+    "seeDoctorSoon": [
+      "睾丸隐痛或不舒服，让你担心",
+      "睾丸肿、摸到肿块，或形状、手感变了",
+      "一边睾丸比另一边大"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Testicle pain",
+        "url": "https://www.nhs.uk/conditions/testicle-pain/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：睾丸扭转",
+        "url": "https://www.msdmanuals.cn/home/Men-s-Health-Issues/Penile-and-Testicular-Disorders/Testicular-Torsion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Men-s-Health-Issues/Penile-and-Testicular-Disorders/Testicular-Torsion",
+      "professional": "https://www.msdmanuals.cn/professional/Genitourinary-Disorders/Penile-and-Scrotal-Disorders/Testicular-Torsion"
+    },
+    "review": [
+      "NHS 没有单独的睾丸扭转页，来源是 NHS“睾丸痛”页。该页只写扭转会突然剧痛、不及时治疗可能失去睾丸、要尽快去医院；发病年龄、几小时内要手术、诊断和治疗都没写，signs 因此很短。请医生确认是否需要从国内指南补充“多见于青少年”“越早手术越可能保住睾丸”。",
+      "redFlags 来自 NHS Immediate action: go to A&E or call 999 框；seeDoctorSoon 来自 urgent GP / 111 框，这一框针对各种睾丸问题，不专指扭转。",
+      "pain 锐痛：NHS 写“突然、剧烈的睾丸痛”，没写性质。归为锐痛（剧烈、位置明确）是编辑分类，与 kidney-stone 的“归为绞痛是编辑分类”同类，请确认。模型没有阴囊区域，画在 groin。程度 7-10、突然起病依据 NHS“突然剧痛”；持续时间按“超过 1 小时要去急诊”估计为几分钟到几小时。",
+      "regions suprapubic 依据 NHS“同时肚子痛”；肚子痛的位置来源没写。",
+      "exams：阴囊超声按国内常规列出，来源没写。临床上高度怀疑扭转时不应为等检查耽误手术，请医生确认 exams 顺序和是否需要在 signs 写明。scrotal-ultrasound 是新增检查。",
+      "chapter 用 kidney-urinary：本站没有男性生殖章。",
+      "icd11 未填：不确定睾丸扭转的编码。",
+      "testicle-pain 是新增症状。"
+    ]
+  },
+  {
+    "id": "cluster-headache",
+    "name": "丛集性头痛",
+    "en": "Cluster headache",
+    "icd11": "8A81.0",
+    "chapter": "brain-nerves",
+    "regions": [
+      "eye",
+      "temple",
+      "forehead"
+    ],
+    "symptoms": [
+      {
+        "symptom": "headache",
+        "note": "一侧眼睛周围剧痛，每次 15 分钟到 3 小时，一天可发作几次"
+      },
+      {
+        "symptom": "eye-pain",
+        "note": "痛在一侧眼睛周围"
+      },
+      {
+        "symptom": "red-eye",
+        "note": "痛的那侧眼睛发红"
+      },
+      {
+        "symptom": "eye-irritation",
+        "note": "痛的那侧流眼泪"
+      },
+      {
+        "symptom": "nasal-congestion",
+        "note": "同侧鼻塞或流鼻涕"
+      },
+      {
+        "symptom": "sweating",
+        "note": "脸上出汗"
+      },
+      {
+        "symptom": "nausea-vomiting",
+        "note": "恶心"
+      }
+    ],
+    "signs": [
+      "头的一侧、眼睛周围剧痛，像刀割、火烧或钻透",
+      "说来就来、说停就停，没有预兆，每次约 15 分钟到 3 小时",
+      "痛得坐立不安，想来回走动",
+      "痛的同侧：眼睛发红流泪，眼皮下垂、发肿，瞳孔变小，脸上出汗，鼻塞或流鼻涕",
+      "一天可发作几次，连续几周到几个月；常在每年同一季节或每天固定时间发作；两段发作期之间可隔几周到几年，也可能不间断",
+      "多见于 30 到 40 多岁的男性，有家人得过的更常见；吸烟、喝酒、香水和油漆汽油等气味、运动可能诱发",
+      "对乙酰氨基酚、布洛芬这类止痛药没有用；发作时可吸氧或用曲普坦类药物的注射剂或鼻喷剂"
+    ],
+    "pain": [
+      {
+        "painType": "sharp-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "eye",
+          "level": 1,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 8,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours",
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "burning-pain",
+        "pattern": {
+          "kind": "burn",
+          "region": "eye",
+          "flicker": 0.6
+        },
+        "severity": {
+          "min": 8,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours",
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "neurology"
+    ],
+    "exams": [
+      "physical-exam",
+      "head-mri"
+    ],
+    "redFlags": [
+      "第一次出现一侧眼皮下垂",
+      "第一次出现一侧瞳孔比另一侧小"
+    ],
+    "seeDoctorSoon": [
+      "剧烈头痛，同时吃东西时下巴痛",
+      "剧烈头痛，同时看东西模糊或重影",
+      "剧烈头痛，同时头皮一碰就痛",
+      "剧烈头痛，同时手脚发麻或无力",
+      "头痛反复发作，普通止痛药没用",
+      "已经确诊，但发作越来越重、越来越长，或平时的治疗不管用了"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：丛集性头痛",
+        "url": "https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Headaches/Cluster-Headaches"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Headaches/Cluster-Headaches",
+      "professional": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Headache/Cluster-Headache"
+    },
+    "review": [
+      "redFlags 来自 NHS Call 999 / A&E 框：第一次出现一侧眼皮下垂或瞳孔变小，即使已经确诊丛集性头痛。",
+      "seeDoctorSoon 前四条来自 NHS urgent GP / 111 框（页面说这些可能是颞动脉炎），后两条来自 Non-urgent: See a GP 框。",
+      "pain：NHS 写“尖锐、烧灼或钻透样”的痛，归为锐痛和烧灼痛，都画在眼部。“钻透样”没有对应类型，未单列。程度 8-10 为编者估计（NHS 写痛到坐立不安）；起病突然依据“说来就来”；持续时间依据“每次 15 分钟到 3 小时，持续几周到几个月”。",
+      "eye-irritation 的症状名是“眼睛痒、干或流泪”，这里只取流泪。眼皮下垂没有合适的现有症状（facial-droop 是面瘫），只写在 signs。",
+      "exams：NHS 写没有专门检查，靠问诊；可能转诊做脑部扫描排除其他病。",
+      "icd11 8A81.0 为丛集性头痛。"
+    ]
+  },
+  {
+    "id": "giant-cell-arteritis",
+    "name": "巨细胞动脉炎（颞动脉炎）",
+    "en": "Giant cell arteritis (temporal arteritis)",
+    "chapter": "heart-vessels",
+    "regions": [
+      "temple",
+      "head",
+      "face-jaw",
+      "eye"
+    ],
+    "symptoms": [
+      {
+        "symptom": "headache",
+        "note": "经常剧烈头痛，太阳穴或头皮一碰就痛"
+      },
+      {
+        "symptom": "face-pain",
+        "note": "吃东西或说话时下巴痛"
+      },
+      {
+        "symptom": "blurred-vision",
+        "note": "重影，或一只眼、两只眼看不见"
+      },
+      {
+        "symptom": "fatigue"
+      },
+      {
+        "symptom": "weight-loss"
+      },
+      {
+        "symptom": "body-aches",
+        "note": "像感冒一样浑身不舒服"
+      },
+      {
+        "symptom": "stiffness",
+        "note": "部分人肩、脖子、髋部疼痛发僵"
+      }
+    ],
+    "signs": [
+      "动脉发炎，太阳穴的动脉最常受累",
+      "经常剧烈头痛",
+      "太阳穴或头皮痛，一碰就痛",
+      "吃东西或说话时下巴痛",
+      "看东西重影，或一只眼、两只眼看不见",
+      "像感冒一样不舒服、乏力、没减肥却变瘦、情绪低落",
+      "部分人同时有肩、脖子、髋部的疼痛和发僵（风湿性多肌痛）",
+      "不及时治疗可能失明或中风；因为怕失明，医生常在确诊前就开始用激素"
+    ],
+    "pain": [
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "temple"
+        },
+        "severity": {
+          "min": 3,
+          "max": 7
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "soon",
+    "departments": [
+      "rheumatology",
+      "ophthalmology",
+      "neurology"
+    ],
+    "exams": [
+      "esr-crp",
+      "temporal-artery-ultrasound",
+      "temporal-artery-biopsy"
+    ],
+    "redFlags": [
+      "突然看东西重影，或一只眼、两只眼看不见"
+    ],
+    "seeDoctorSoon": [
+      "怀疑巨细胞动脉炎：新出现的头痛，同时太阳穴或头皮痛、吃东西时下巴痛"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Temporal arteritis",
+        "url": "https://www.nhs.uk/conditions/giant-cell-arteritis/"
+      },
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：巨细胞动脉炎",
+        "url": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Vasculitic-Disorders/Giant-Cell-Arteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Vasculitic-Disorders/Giant-Cell-Arteritis",
+      "professional": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Vasculitis/Giant-Cell-Arteritis"
+    },
+    "review": [
+      "urgency soon：NHS 颞动脉炎页只有一个 Urgent advice 框（怀疑颞动脉炎就紧急预约全科医生或找 111），没有 999 框；页面说有视力问题要当天看医院眼科。选 soon 对应当天或次日就诊。",
+      "redFlags“突然重影或看不见”依据 NHS“有视力问题要当天去医院眼科”和“不治疗会失明”。国内对应的是去急诊或眼科急诊，所以列为 redFlags，这是编辑判断，请确认。",
+      "seeDoctorSoon 来自 NHS Urgent advice 框；括号里的症状组合取自 NHS 丛集性头痛页 urgent GP / 111 框（剧烈头痛加吃东西时下巴痛、视物模糊或重影、头皮痛，页面说可能是颞动脉炎）。",
+      "regions 加了 eye：依据 NHS 写的重影和失明，是编辑归类，不是眼痛。",
+      "pain：太阳穴压痛依据 NHS“太阳穴或头皮痛、一碰就痛”。头痛和吃东西时下巴痛来源没写性质，未归类。程度、起病、持续时间为编者按常见病程估计。",
+      "NHS 页没写哪些人容易得。临床上几乎只见于 50 岁以上，女性多于男性，请医生确认是否从其他来源补进 signs。",
+      "departments：国内多在风湿免疫科诊治，视力受影响时看眼科。",
+      "exams 依据 NHS：抽血、太阳穴超声、局麻下取一小段颞动脉化验。NHS 没写抽血查什么；血沉和 C 反应蛋白按通行做法列出。esr-crp、temporal-artery-ultrasound、temporal-artery-biopsy 都是新增检查。",
+      "chapter 用 heart-vessels：这是血管炎。",
+      "icd11 未填：不确定巨细胞动脉炎的编码（可能是 4A44.2），请确认。"
+    ]
+  },
+  {
+    "id": "hip-osteoarthritis",
+    "name": "髋关节骨关节炎",
+    "en": "Hip osteoarthritis",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "hip",
+      "groin",
+      "buttock",
+      "thigh-front",
+      "knee"
+    ],
+    "symptoms": [
+      {
+        "symptom": "hip-pain",
+        "note": "大腿根（腹股沟）或胯骨外侧痛，走路、活动时更重"
+      },
+      {
+        "symptom": "stiffness",
+        "note": "坐久了或早上起来髋部发僵，穿鞋袜、上下车费劲"
+      },
+      {
+        "symptom": "joint-pain",
+        "note": "有时膝盖也痛，问题其实在髋关节"
+      }
+    ],
+    "signs": [
+      "痛多在大腿根（腹股沟）或胯骨外侧，也可往下传到大腿、屁股或膝盖",
+      "多是慢慢开始、越来越重；走路和活动时更痛，重了以后休息和夜里也会痛",
+      "坐久了或早上起床后髋部发僵，穿鞋袜、上下车变得费劲",
+      "活动时髋部可能有摩擦声，或像被卡住；髋部能活动的范围变小，走路可能一瘸一拐",
+      "症状时轻时重，可能随活动多少和天气变化",
+      "多见于 50 岁以上；超重、髋部受过伤、家里有人得过、天生髋关节发育不良的人更容易得"
+    ],
+    "pain": [
+      {
+        "painType": "radiating-pain",
+        "pattern": {
+          "kind": "radiate",
+          "path": [
+            "groin",
+            "thigh-front",
+            "knee"
+          ],
+          "travelSec": 1.5
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rheumatology",
+      "rehabilitation"
+    ],
+    "exams": [
+      "physical-exam",
+      "joint-xray"
+    ],
+    "redFlags": [
+      "摔倒或受伤后髋部剧痛",
+      "腿不能走路，或不能承重",
+      "受伤后髋部或腿发麻、刺麻或没有感觉"
+    ],
+    "seeDoctorSoon": [
+      "没有摔倒或受伤，髋部却突然剧痛",
+      "髋部肿起来、摸着发烫，或周围皮肤颜色变了",
+      "髋痛同时发热、忽冷忽热发抖或全身不舒服",
+      "髋痛影响日常活动或睡觉，越来越重或反复出现，或在家处理 2 周仍不见好",
+      "早上起床后髋部发僵超过 30 分钟"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      },
+      {
+        "title": "AAOS OrthoInfo: Osteoarthritis of the Hip",
+        "url": "https://www.orthoinfo.org/en/diseases--conditions/osteoarthritis-of-the-hip/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：骨关节炎",
+        "url": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Joint-Disorders/Osteoarthritis-OA"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Joint-Disorders/Osteoarthritis-OA",
+      "professional": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Joint-Disorders/Osteoarthritis-OA"
+    },
+    "review": [
+      "regions：NHS 骨关节炎症状页写髋关节骨关节炎的痛多在腹股沟或髋外侧；AAOS 写最常在腹股沟或大腿，可传到屁股或膝盖。据此收 groin、hip、buttock、thigh-front、knee。本站大腿只有前后两区，“大腿”映射为 thigh-front 属编辑归类。",
+      "pain：AAOS 用 radiates 描述，归为放射痛，画成腹股沟→大腿前→膝盖。临床上髋关节病引起的膝痛也常称牵涉痛，请确认用 radiating-pain 还是 referred-pain（后者需要髋关节的网格名）。来源未写疼痛性质，未加酸痛、钝痛。",
+      "pain 病程：severity 2–6 为编者按常见病程估计；onset gradual、duration weeks/months 依据 AAOS“慢慢开始、逐渐加重（也可突然开始）”和 NHS“症状时有时无，重者持续”。",
+      "redFlags 来自 NHS Hip pain 的“Call 999 or go to A&E”框，针对髋部骨折等外伤，不是骨关节炎本身。seeDoctorSoon 前三条来自同页“urgent GP / 111”框（提示关节感染等），后两条来自“See a GP”框。",
+      "signs 第 6 条：NHS Hip pain 写 45 岁以上，AAOS 写 50 岁以上，取 AAOS；风险因素来自 AAOS。",
+      "exams 依据 AAOS：查体加 X 光为主，少数需要 MRI 或 CT（未列）。",
+      "icd11：不确定髋关节骨关节炎的 ICD-11 编码，未填。"
+    ]
+  },
+  {
+    "id": "greater-trochanteric-pain",
+    "name": "大转子疼痛综合征（髋外侧滑囊炎）",
+    "en": "Greater trochanteric pain syndrome",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "hip",
+      "thigh-front",
+      "buttock"
+    ],
+    "symptoms": [
+      {
+        "symptom": "hip-pain",
+        "note": "胯骨外侧痛，侧躺压着、上楼、久站久坐后更重"
+      },
+      {
+        "symptom": "poor-sleep",
+        "note": "侧躺压着痛的一侧会痛，影响睡觉"
+      }
+    ],
+    "signs": [
+      "痛在胯骨外侧，也可以到大腿外侧或屁股",
+      "侧躺压着痛的一侧、走路、上楼、单腿久站、久坐或坐着站起来、跷二郎腿时容易痛",
+      "痛处一按就痛，平时多是发酸的钝痛",
+      "以前叫“转子滑囊炎”；现在认为多数是胯骨外侧附着的臀部肌腱反复劳损（臀肌腱病）引起",
+      "好转很慢，通常要 6 到 9 个月，有时更久；中间反复加重时，一般 6 周左右能缓下来",
+      "多见于 40 到 60 岁，女性约是男性的 4 倍；有腰痛、髋或膝骨关节炎、超重、活动量突然加大、常坐低矮椅子的人更容易得"
+    ],
+    "pain": [
+      {
+        "painType": "aching-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "hip",
+          "level": 0.45,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "hip"
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "radiating-pain",
+        "pattern": {
+          "kind": "radiate",
+          "path": [
+            "hip",
+            "thigh-front"
+          ],
+          "travelSec": 1.5
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rehabilitation",
+      "pain-management"
+    ],
+    "exams": [
+      "physical-exam",
+      "msk-ultrasound"
+    ],
+    "redFlags": [
+      "摔倒或受伤后髋部剧痛",
+      "腿不能走路，或不能承重",
+      "受伤后髋部或腿发麻、刺麻或没有感觉"
+    ],
+    "seeDoctorSoon": [
+      "髋部肿起来、摸着发烫，或周围皮肤颜色变了",
+      "髋痛同时发热，或忽冷忽热发抖",
+      "髋部动不了，或关节剧痛，像刀割或过电一样",
+      "自己处理 1 到 2 周仍不好，或越来越重"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Bursitis",
+        "url": "https://www.nhs.uk/conditions/bursitis/"
+      },
+      {
+        "title": "NHS Lanarkshire: Greater Trochanteric Pain Syndrome (GTPS)",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/greater-trochanteric-pain-syndrome/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：黏液囊炎",
+        "url": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Muscle-Bursa-and-Tendon-Disorders/Bursitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Muscle-Bursa-and-Tendon-Disorders/Bursitis",
+      "professional": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Bursa-Muscle-and-Tendon-Disorders/Bursitis"
+    },
+    "review": [
+      "name：按主管给定的中文名。NHS Lanarkshire 写它旧称 trochanteric bursitis，现多认为是臀肌腱病；括号里保留“滑囊炎”便于检索，请确认。",
+      "regions：NHS Lanarkshire 写髋外侧、大腿外侧或屁股。本站没有大腿外侧区，映射为 thigh-front，属编辑归类。",
+      "pain：NHS Bursitis 写 dull, achy pain → 酸痛；按压加重 → 压痛；NHS Hip pain 写滑囊炎的痛可传到大腿 → 放射痛。NHS Bursitis 是一般滑囊炎页，不专指大转子。",
+      "pain 病程：onset gradual、duration weeks/months 依据 NHS Lanarkshire“通常 6 到 9 个月好转”；severity 2–6 为编者按常见病程估计。",
+      "redFlags 来自 NHS Hip pain 的 999 框（针对外伤和骨折）。seeDoctorSoon 第 1 条来自 NHS Hip pain 的 urgent GP / 111 框；第 2–4 条来自 NHS Bursitis 的 See a GP 框（提示滑囊感染等）。",
+      "exams：NHS Bursitis 写查体，有时抽液、验血或做扫描；NHS Lanarkshire 未写诊断方法。肌骨超声为编者按国内常用做法补充，请确认。",
+      "icd11：不确定编码，未填。NICE CKS 本病页抓取时返回 403，未使用。"
+    ]
+  },
+  {
+    "id": "achilles-tendinopathy",
+    "name": "跟腱炎（跟腱病）",
+    "en": "Achilles tendinopathy",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "heel",
+      "calf"
+    ],
+    "symptoms": [
+      {
+        "symptom": "foot-pain",
+        "note": "脚后跟后面痛，早上下床头几步或久坐后刚走时最明显"
+      },
+      {
+        "symptom": "stiffness",
+        "note": "跟腱在早上或休息后发僵"
+      },
+      {
+        "symptom": "leg-pain",
+        "note": "痛可往上到脚踝和小腿"
+      }
+    ],
+    "signs": [
+      "痛在脚后跟后面那根粗的肌腱（跟腱）上：多在脚跟上方 2 到 6 厘米处，也可在跟腱连着脚跟骨的地方",
+      "一般慢慢出现；早上下床头几步或久坐后刚走时，脚后跟后面又痛又僵",
+      "跟腱摸着发热、按着痛，看着可能变粗或肿；动脚踝时可能有咔嗒感",
+      "有的人运动时痛，有的人运动后或走路负重时更痛",
+      "多见于 30 到 50 岁，男性多些；运动量突然加大、超重、糖尿病、类风湿等炎症性关节病、长期口服激素、用过某些喹诺酮类抗生素、吸烟、鞋子太平太硬的人更容易得",
+      "多数人按建议处理后 6 个月内好转，有的要一年"
+    ],
+    "pain": [
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "heel"
+        },
+        "severity": {
+          "min": 2,
+          "max": 5
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rehabilitation"
+    ],
+    "exams": [
+      "physical-exam",
+      "msk-ultrasound"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "受伤时听到“啪”的一声，脚后跟或小腿后面突然剧痛（可能是跟腱断了）",
+      "走不了路、踮不起脚，或上不了楼梯",
+      "小腿和脚踝又肿又青",
+      "痛得头晕、想吐或快要晕倒",
+      "在家处理 2 周仍不见好，或越来越重",
+      "脚有刺麻感或发麻；或有糖尿病，同时脚跟痛"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Heel pain",
+        "url": "https://www.nhs.uk/conditions/heel-pain/"
+      },
+      {
+        "title": "NHS Lanarkshire: Achilles Tendinopathy",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/achilles-tendinopathy/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：跟腱病",
+        "url": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Foot-and-Ankle-Problems/Achilles-Tendinopathy"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Foot-and-Ankle-Problems/Achilles-Tendinopathy",
+      "professional": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Foot-and-Ankle-Disorders/Achilles-Tendinopathy"
+    },
+    "review": [
+      "来源：nhs.uk 的跟腱病页（/conditions/achilles-tendinopathy/）抓取时返回 404，改用 NHS Heel pain 和 NHS Lanarkshire 的跟腱病页。",
+      "seeDoctorSoon 第 1–4 条来自 NHS Heel pain 的 urgent 111 框（该框同时针对足跟骨折）；NHS Lanarkshire 对疑似跟腱断裂写“打 111 或尽快去急诊”。按 NHS 主站定为 seeDoctorSoon；是否把疑似跟腱断裂升为 redFlags 请医生决定。第 5–6 条来自 Heel pain 的 See a GP 框。",
+      "pain：NHS Lanarkshire 写跟腱发热、压痛 → 压痛，画在 heel。来源未写疼痛性质，未加刺痛、酸痛。",
+      "pain 病程：onset gradual 依据 NHS Lanarkshire“gradual onset”；duration weeks/months 依据“6 个月到一年好转”；severity 2–5 为编者按常见病程估计。",
+      "regions：NHS Heel pain 写跟腱炎的痛可延伸到脚踝和小腿，收 calf；跟腱本身多在脚跟上方，本站画在 heel。",
+      "exams：NHS Lanarkshire 写靠病史和查体诊断，很少需要扫描；肌骨超声列第二，供需要时用。",
+      "name：“跟腱炎”是常用说法，现多称跟腱病（默沙东中文题目“跟腱病”）。icd11 不确定，未填。"
+    ]
+  },
+  {
+    "id": "bakers-cyst",
+    "name": "腘窝囊肿（贝克囊肿）",
+    "en": "Baker's cyst (popliteal cyst)",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "knee-back",
+      "calf",
+      "knee"
+    ],
+    "symptoms": [
+      {
+        "symptom": "knee-back-lump",
+        "note": "膝盖后面一个软包，站着时更明显"
+      },
+      {
+        "symptom": "joint-pain",
+        "note": "膝盖或腿痛、发紧，走路多了更重"
+      },
+      {
+        "symptom": "stiffness",
+        "note": "膝盖发僵，不好弯"
+      },
+      {
+        "symptom": "leg-swelling",
+        "note": "囊肿破了时，小腿可能突然更痛、更肿"
+      }
+    ],
+    "signs": [
+      "膝盖后面（腿弯）鼓起一个软包，里面是液体，站着时更明显",
+      "膝盖或腿痛、发紧、发僵或发酸，膝盖不好弯，可能有咔嗒声；走路多了更重",
+      "成人多是膝关节本身有病引起，比如膝盖受过伤、骨关节炎、类风湿关节炎或痛风；多见于 35 到 70 岁",
+      "囊肿破了以后，腿痛腿肿会比平时重，要过几周才消。小腿突然更痛更肿、皮肤发红或颜色变深、摸着发热，这和下肢深静脉血栓（腿里长了血块）很像，自己分不清，需要医生检查",
+      "有的会自己消失，或在膝关节的病治好后变小；完全好转可能要几个月到几年"
+    ],
+    "pain": [
+      {
+        "painType": "aching-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "knee-back",
+          "level": 0.4,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 1,
+          "max": 4
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rheumatology"
+    ],
+    "exams": [
+      "physical-exam",
+      "msk-ultrasound",
+      "leg-vein-ultrasound",
+      "joint-mri"
+    ],
+    "redFlags": [
+      "腿痛腿肿的同时出现气短或胸痛：可能是腿里的血块到了肺部（肺栓塞），会危及生命"
+    ],
+    "seeDoctorSoon": [
+      "腿痛或腿肿突然加重",
+      "腿肿、发青，皮肤摸着发热",
+      "腿上皮肤发红或颜色变深（深色皮肤不易看出）",
+      "腿肿的地方变硬或变软",
+      "身上摸到一个包，不知道是什么"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Baker's cyst",
+        "url": "https://www.nhs.uk/conditions/bakers-cyst/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：腘窝囊肿",
+        "url": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Muscle-Bursa-and-Tendon-Disorders/Baker-Cysts"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Muscle-Bursa-and-Tendon-Disorders/Baker-Cysts",
+      "professional": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Bursa-Muscle-and-Tendon-Disorders/Popliteal-Cysts"
+    },
+    "review": [
+      "signs 第 4 条（与下肢深静脉血栓相像）：NHS 在 urgent 框里写这些症状可能是囊肿破裂，也可能是 DVT，需要评估；NHS 没写液体流到小腿，本条也没写。",
+      "regions：NHS 写 knee or leg pain，收 knee；calf 对应囊肿破裂后的小腿症状。",
+      "pain：NHS 列 aching → 酸痛，画在 knee-back。severity 1–4、onset gradual、duration weeks/months 为编者按常见病程估计；破裂时会更痛，未单列条目。",
+      "redFlags 来自 NHS 的“Call 999 or go to A&E”框；seeDoctorSoon 第 1–4 条来自 urgent GP / 111 框，第 5 条来自 See a GP 框。",
+      "exams：NHS 写查体，可能做超声或 MRI。下肢静脉超声是编者为排除深静脉血栓加的，请确认。新增 joint-mri。",
+      "departments：国内多在骨科（运动医学）；有类风湿或痛风时看风湿免疫科。icd11 不确定，未填。"
+    ]
+  },
+  {
+    "id": "hamstring-injury",
+    "name": "腘绳肌拉伤",
+    "en": "Hamstring injury",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "thigh-back",
+      "knee-back"
+    ],
+    "symptoms": [
+      {
+        "symptom": "leg-pain",
+        "note": "运动中大腿后面突然一阵锐痛"
+      },
+      {
+        "symptom": "leg-swelling",
+        "note": "几小时内大腿后面肿起、发青"
+      }
+    ],
+    "signs": [
+      "运动或比赛时大腿后面突然锐痛；伤得重时会感到“啪”的一下或听到响声",
+      "大腿后面按着痛，几小时内肿起来、出现淤青",
+      "受伤的腿站不住，走路困难",
+      "轻的几天内好转，重的要几周到几个月；做了手术要几个月",
+      "体能差、肌肉疲劳、运动前不热身时更容易拉伤"
+    ],
+    "pain": [
+      {
+        "painType": "sharp-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "thigh-back",
+          "level": 1,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 3,
+          "max": 8
+        },
+        "onset": "sudden",
+        "duration": [
+          "hours",
+          "days",
+          "weeks"
+        ]
+      },
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "thigh-back"
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "sudden",
+        "duration": [
+          "hours",
+          "days",
+          "weeks"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rehabilitation"
+    ],
+    "exams": [
+      "physical-exam",
+      "msk-ultrasound"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "痛得很厉害，或越来越痛",
+      "肿或淤青范围很大，或越来越大",
+      "受伤的腿一站一走就痛",
+      "腿很僵，活动困难",
+      "自己处理后不见好",
+      "发高烧，或忽冷忽热发抖"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hamstring injury",
+        "url": "https://www.nhs.uk/conditions/hamstring-injury/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：股后肌损伤",
+        "url": "https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Sports-Injuries/Hamstring-Injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Sports-Injuries/Hamstring-Injury",
+      "professional": null
+    },
+    "review": [
+      "regions：knee-back 为主管指定。NHS 只写大腿后面；腘绳肌腱经膝盖后方附着，痛有时在腿弯，属解剖推断，请确认。pain 只画在 thigh-back。",
+      "pain：NHS 写 sharp pain → 锐痛，tenderness → 压痛。severity 为编者按常见病程估计（轻伤 3–4，重伤可到 8）；onset sudden 依据“运动中突然开始”；duration 依据“轻的几天好，重的几周到几个月”。",
+      "seeDoctorSoon 来自 NHS 的 111 框（页面唯一的分诊框）；NHS 没有 999 条目，redFlags 为空。",
+      "exams：NHS 未写检查。肌骨超声为编者补充，重者可能需要 MRI，请确认。",
+      "name：“腘绳肌”是术语，默沙东中文用“股后肌损伤”；可考虑改名为“大腿后侧拉伤（腘绳肌拉伤）”。icd11 不确定，未填。"
+    ]
+  },
+  {
+    "id": "shin-splints",
+    "name": "胫骨骨膜炎（胫骨内侧应力综合征）",
+    "en": "Shin splints (medial tibial stress syndrome)",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "shin"
+    ],
+    "symptoms": [
+      {
+        "symptom": "leg-pain",
+        "note": "小腿前面胫骨一带痛，按着也痛，多在跑步等运动后出现"
+      }
+    ],
+    "signs": [
+      "小腿前面（胫骨一带）痛，按着也痛",
+      "多在跑步、跳跃这类运动后出现，是腿部负担过重引起的",
+      "停了一段时间突然开始运动、在硬地面上跑跳、跑步姿势不对时更容易得",
+      "通常几周内好转；养伤期间改做游泳、瑜伽这类轻运动，好了以后再一步步恢复原来的运动量"
+    ],
+    "pain": [
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "shin"
+        },
+        "severity": {
+          "min": 2,
+          "max": 5
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rehabilitation"
+    ],
+    "exams": [
+      "physical-exam"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "痛得很厉害",
+      "小腿前面受过伤",
+      "自己处理后仍越来越痛，或一直不好"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Shin splints",
+        "url": "https://www.nhs.uk/conditions/shin-splints/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：胫纤维炎",
+        "url": "https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Sports-Injuries/Shin-Splints"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Sports-Injuries/Shin-Splints",
+      "professional": "https://www.msdmanuals.cn/professional/Injuries-Poisoning/Sports-Injury/Shin-Splints"
+    },
+    "review": [
+      "name：俗称“胫骨骨膜炎”放在前面便于检索，医学名在括号里。默沙东大众版中文题目“胫纤维炎”，专业版“胫骨骨膜炎”。",
+      "pain：NHS 写 pain and tenderness → 压痛；未写疼痛性质。onset gradual、severity 2–5 为编者按常见病程估计；duration days/weeks 依据 NHS“通常几周内好转”。",
+      "seeDoctorSoon 第 1–2 条来自 NHS 的 111 框，第 3 条来自 See a GP 框。NHS 页没提应力性骨折和骨筋膜室综合征，未收；请医生考虑是否补充相应的就医信号。",
+      "exams：NHS 写查体和问症状即可诊断。icd11 不确定，未填。"
+    ]
+  },
+  {
+    "id": "meralgia-paraesthetica",
+    "name": "股外侧皮神经卡压（感觉异常性股痛）",
+    "en": "Meralgia paraesthetica",
+    "chapter": "brain-nerves",
+    "regions": [
+      "thigh-front"
+    ],
+    "symptoms": [
+      {
+        "symptom": "numbness",
+        "note": "大腿外侧一块皮肤发麻、刺麻，又有痛感，范围用手指能画出来"
+      }
+    ],
+    "signs": [
+      "大腿外侧一块皮肤发麻，同时有痛感；范围清楚，自己用手指能画出边界",
+      "同一块皮肤有针扎样的刺麻，可能很难受",
+      "腿上没有别的症状",
+      "管大腿外侧皮肤感觉的一条神经（股外侧皮神经）在大腿根处被压住引起；最常见的原因是最近体重增加或怀孕",
+      "是良性的病，多数不需要特别治疗；症状可能持续一段时间，痛得厉害时医生可以开药"
+    ],
+    "pain": [
+      {
+        "painType": "neuropathic-pain",
+        "pattern": {
+          "kind": "burn",
+          "region": "thigh-front",
+          "flicker": 0.9
+        },
+        "severity": {
+          "min": 1,
+          "max": 5
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "neurology",
+      "pain-management"
+    ],
+    "exams": [
+      "physical-exam"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS Borders Right Decisions: Meralgia paraesthetica",
+        "url": "https://rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/neurology/nerve-entrapment-syndromes/meralgia-paraesthetica"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    },
+    "review": [
+      "来源：nhs.uk 没有本病的病情页。改用 NHS Borders（苏格兰）Right Decisions 转诊工具包的本病页，面向医生，内容很少。patient.info 和 Mayo Clinic 的本病页抓取时返回 403，未使用。",
+      "regions：来源写大腿外侧；本站没有大腿外侧区，映射为 thigh-front，属编辑归类。",
+      "pain：来源写 painful patch of numbness 和 pins and needles → 神经病理性痛（又烧又麻）。来源未写烧灼感，请确认是否合适。",
+      "pain 病程：来源只写症状可能持续；severity 1–5、onset gradual、duration weeks/months 为编者按常见病程估计。",
+      "redFlags 和 seeDoctorSoon 为空：来源没有分诊框。signs 第 3 条“腿上没有别的症状”来自来源；请医生补充就医信号，例如腿没力气、腰痛同时腿麻（应考虑腰椎神经根受压）。",
+      "exams：来源写靠病史和麻木位置诊断，不需要其他检查。",
+      "msd 为 null：默沙东没有本病专题，只有“单神经病”总论。departments：国内多看神经内科，疼痛难控时看疼痛科。icd11 不确定，未填。"
+    ]
+  },
+  {
+    "id": "repetitive-strain-injury",
+    "name": "重复性劳损",
+    "en": "Repetitive strain injury (RSI)",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "forearm",
+      "wrist-hand-l",
+      "wrist-hand-r",
+      "elbow",
+      "shoulder-l",
+      "shoulder-r"
+    ],
+    "symptoms": [
+      {
+        "symptom": "arm-hand-pain",
+        "note": "肩、肘、小臂、手腕或手指痛，烧灼样、发酸或一跳一跳地痛"
+      },
+      {
+        "symptom": "stiffness",
+        "note": "发僵"
+      },
+      {
+        "symptom": "numbness",
+        "note": "刺麻、针扎感或发麻"
+      },
+      {
+        "symptom": "weakness",
+        "note": "没力气"
+      }
+    ],
+    "signs": [
+      "身体某处反复做同样的动作后出现疼痛，常见在肩、肘、小臂、手腕、手和手指",
+      "一般慢慢出现；痛可以是烧灼样、发酸或一跳一跳的，还可能发僵、没力气、刺麻、发麻、抽筋或肿",
+      "常见于理发、装修刷漆、打字、流水线工作、打网球羽毛球或高尔夫、工作姿势不好、常用手持电动工具的人；但重复用力不一定都会得，年龄等多种因素都有关系",
+      "多数会自己好转；休息不要超过几天，以免更僵、更没力气，可以和单位商量调整工作方式或时间"
+    ],
+    "pain": [
+      {
+        "painType": "burning-pain",
+        "pattern": {
+          "kind": "burn",
+          "region": "forearm",
+          "flicker": 0.6
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "aching-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "forearm",
+          "level": 0.45,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "throbbing-pain",
+        "pattern": {
+          "kind": "pulse",
+          "region": "wrist-hand-r",
+          "bpm": 75
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rehabilitation",
+      "pain-management"
+    ],
+    "exams": [
+      "physical-exam"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "症状一直不消失，或越来越重"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Repetitive strain injury (RSI)",
+        "url": "https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    },
+    "review": [
+      "NHS 只有“See a GP”一个分诊框，seeDoctorSoon 唯一一条来自它；没有 999 或 111 条目，redFlags 为空。",
+      "pain：NHS 写 burning, aching or throbbing → 烧灼痛、酸痛、搏动性痛三条。画在小臂和右手腕，属编辑选择。",
+      "pain 病程：onset gradual 依据 NHS“通常慢慢开始”；severity 2–6、duration weeks/months 为编者按常见病程估计，NHS 没写持续多久。",
+      "regions：NHS 列了肩、肘、小臂、手腕、手和手指，收 shoulder-l/r。",
+      "这是一个笼统的说法，包括腕管综合征、网球肘、腱鞘炎等具体病；本站已有 carpal-tunnel-syndrome 和 tennis-elbow。请确认是否保留为独立条目。",
+      "exams：NHS 没写检查。msd 为 null：默沙东没有对应专题。ICD-11 没有单一对应编码，未填。"
+    ]
+  },
+  {
+    "id": "cellulitis",
+    "name": "蜂窝织炎",
+    "en": "Cellulitis",
+    "chapter": "skin",
+    "regions": [
+      "shin",
+      "ankle-foot",
+      "forearm",
+      "wrist-hand-l",
+      "wrist-hand-r",
+      "whole-body"
+    ],
+    "symptoms": [
+      {
+        "symptom": "red-swollen-skin",
+        "note": "一片皮肤又痛、又热、又肿，按着痛，多在小腿"
+      },
+      {
+        "symptom": "fever",
+        "note": "发热、发冷"
+      },
+      {
+        "symptom": "rash-blisters",
+        "note": "红肿的皮肤上可能起水疱"
+      }
+    ],
+    "signs": [
+      "一片皮肤又痛、又热、又肿，按着痛；多数发红，深色皮肤不易看出",
+      "最常见在小腿，也可在手、手指或脚（脚趾附近，尤其有脚气时）；眼睛周围少见但很严重",
+      "可能起水疱；人也可能像得了流感一样不舒服，发热、发冷，附近的淋巴结肿痛",
+      "是细菌从皮肤破口进去引起的，破口可能是咬伤、割伤或皮肤干裂，可能小到看不见；不会传染给别人",
+      "手脚血液循环差（比如超重）、行动不便、免疫力低（比如化疗、糖尿病）、有淋巴水肿、注射毒品、有手术伤口、以前得过的人更容易得",
+      "需要用抗生素；开始用药后头 48 小时症状可能更重，之后好转，多数 7 到 10 天痊愈。不治疗时感染可能扩散到血液、肌肉和骨头"
+    ],
+    "pain": [
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "shin"
+        },
+        "severity": {
+          "min": 3,
+          "max": 7
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days",
+          "weeks"
+        ]
+      }
+    ],
+    "vitals": [
+      "body-temperature",
+      "heart-rate",
+      "respiratory-rate"
+    ],
+    "urgency": "soon",
+    "departments": [
+      "dermatology",
+      "general-surgery"
+    ],
+    "exams": [
+      "physical-exam",
+      "blood-routine"
+    ],
+    "redFlags": [
+      "发高烧，或忽冷忽热发抖",
+      "心跳快或呼吸快",
+      "皮肤上出现紫色斑块（深色皮肤不易看出）",
+      "头晕或快要晕倒",
+      "糊涂，认不清人或地方",
+      "皮肤湿冷、发白",
+      "叫不醒或失去意识"
+    ],
+    "seeDoctorSoon": [
+      "一片皮肤又痛、又热、又肿",
+      "用抗生素 2 到 3 天仍不见好"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cellulitis",
+        "url": "https://www.nhs.uk/conditions/cellulitis/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：蜂窝组织炎",
+        "url": "https://www.msdmanuals.cn/home/Infections/Bacterial-Skin-Infections/Cellulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Infections/Bacterial-Skin-Infections/Cellulitis",
+      "professional": "https://www.msdmanuals.cn/professional/Infectious-Diseases/Bacterial-Skin-Infections/Cellulitis"
+    },
+    "review": [
+      "chapter：现有章节没有皮肤或感染类，新增 skin（皮肤）章节。默沙东大众版把蜂窝织炎放在“感染 > 皮肤细菌感染”。请主管决定用 skin、infections，还是并入现有章节。",
+      "regions：NHS 写最常见在小腿，也有手和脚。forearm 为主管指定，NHS 没有单独提前臂（只在风险因素里提到手臂循环差），请确认。whole-body 对应发热和全身不适。",
+      "pain：NHS 写 painful, hot, swollen, tender → 压痛，画在 shin。severity 3–7、onset hours 为编者按常见病程估计；duration 依据 NHS“多数 7 到 10 天痊愈”。",
+      "redFlags 来自 NHS 的“Call 999 or go to A&E”框（得了蜂窝织炎又出现这些情况，提示可能脓毒症）。seeDoctorSoon 第 1 条来自 urgent GP / 111 框，第 2 条来自 NHS“用抗生素 2–3 天不好联系全科医生”。",
+      "departments：国内轻症多看皮肤科，有脓肿要切开时看普外科；出现 redFlags 去急诊。",
+      "exams：NHS 未写检查，靠看和摸诊断；血常规为编者补充，请确认。",
+      "vitals：体温对应发热；心率、呼吸频率对应 999 框的“心跳快或呼吸快”。icd11 不确定，未填。"
     ]
   }
 ]

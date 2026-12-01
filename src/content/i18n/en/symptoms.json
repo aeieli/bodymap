@@ -774,5 +774,80 @@
       "waking in the middle of the night"
     ],
     "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+  },
+  "breast-pain": {
+    "name": "Breast pain",
+    "aliases": [
+      "sore breasts",
+      "tender breasts",
+      "breast tenderness",
+      "swollen breast",
+      "painful breast"
+    ],
+    "msd": "https://www.msdmanuals.com/home/women-s-health-issues/breast-disorders/breast-pain"
+  },
+  "tailbone-pain": {
+    "name": "Tailbone pain",
+    "aliases": [
+      "coccyx pain",
+      "sore tailbone",
+      "pain when sitting on tailbone",
+      "bottom of spine pain"
+    ]
+  },
+  "luq-pain": {
+    "name": "Upper left belly pain",
+    "aliases": [
+      "pain under left ribs",
+      "left upper abdominal pain",
+      "spleen pain",
+      "stomach ache"
+    ]
+  },
+  "groin-lump": {
+    "name": "Lump in the groin",
+    "aliases": [
+      "groin bulge",
+      "groin swelling",
+      "hernia",
+      "bump in groin"
+    ]
+  },
+  "testicle-pain": {
+    "name": "Testicle pain",
+    "aliases": [
+      "testicular pain",
+      "sore balls",
+      "scrotum pain",
+      "pain in testicles"
+    ],
+    "msd": "https://www.msdmanuals.com/home/men-s-health-issues/men-s-health-symptoms/scrotal-pain"
+  },
+  "hip-pain": {
+    "name": "Hip pain",
+    "aliases": [
+      "hip hurts",
+      "outer hip pain",
+      "groin pain",
+      "hip joint pain",
+      "hip pain lying on side"
+    ]
+  },
+  "knee-back-lump": {
+    "name": "Lump behind the knee",
+    "aliases": [
+      "swelling behind the knee",
+      "bulge behind the knee",
+      "lump at the back of the knee"
+    ]
+  },
+  "red-swollen-skin": {
+    "name": "Red, hot, swollen skin",
+    "aliases": [
+      "skin red and hot",
+      "swollen painful skin",
+      "red patch on the leg",
+      "red skin around a cut"
+    ]
   }
 }

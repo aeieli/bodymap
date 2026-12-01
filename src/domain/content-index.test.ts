@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { DEPARTMENT_IDS } from './departments';
 import { loadContent } from '../i18n/content';
-import type { Disease } from './types';
+import { REGION_IDS, type Disease } from './types';
 
 const content = loadContent('zh');
 const { index } = content;
@@ -31,5 +31,13 @@ describe('loadContent("zh").index', () => {
     expect(index.bySymptom.get('ruq-pain')?.map((d) => d.id)).toContain('gallstones-cholecystitis');
     expect(index.byExam.get('abdominal-ultrasound')?.map((d) => d.id)).toContain('gallstones-cholecystitis');
     expect(index.byDepartment.get('hepatobiliary-surgery')?.map((d) => d.id)).toContain('gallstones-cholecystitis');
+  });
+});
+
+describe('region coverage', () => {
+  // A region with one disease turns the finder into a single answer; two at least give something to compare.
+  it('gives every region at least two diseases', () => {
+    const thin = REGION_IDS.filter((region) => content.diseases.filter((d) => d.regions.includes(region)).length < 2);
+    expect(thin).toEqual([]);
   });
 });

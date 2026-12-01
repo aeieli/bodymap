@@ -18,6 +18,8 @@ export interface RegionBinding {
   skin: readonly string[];
   /** Organ, muscle, bone and nerve node names to show under the skin. */
   deep: readonly string[];
+  /** Skin strips shared with other regions that pick this one when clicked (Region.pick). */
+  pick: readonly string[];
 }
 
 export interface BodyModel {
@@ -32,7 +34,7 @@ export interface BodyModel {
 }
 
 type AnchorJson = Readonly<Record<string, { anchor: readonly number[]; radius: number }>>;
-type BindingJson = Readonly<Record<string, { skin: readonly string[]; deep: readonly string[] }>>;
+type BindingJson = Readonly<Record<string, { skin: readonly string[]; deep: readonly string[]; pick?: readonly string[] }>>;
 
 function placements(json: AnchorJson, file: string): Record<RegionId, RegionPlacement> {
   const out = {} as Record<RegionId, RegionPlacement>;
@@ -52,7 +54,7 @@ function bindings(json: BindingJson, file: string): Record<RegionId, RegionBindi
   for (const id of REGION_IDS) {
     const entry = json[id];
     if (!entry) throw new Error(`${file}: ${id} is not bound`);
-    out[id] = { skin: entry.skin, deep: entry.deep };
+    out[id] = { skin: entry.skin, deep: entry.deep, pick: entry.pick ?? [] };
   }
   return out;
 }

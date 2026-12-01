@@ -102,7 +102,12 @@
 - 新部位（初定）：肩胛部、背中段（肩胛下）、脊柱正中、骶尾部、膝后（腘窝）、大腿前侧、小腿前侧（胫前）、前臂、乳房、髋部。男性模型绑定已有皮肤分区，女性模型按锚点。
 - 新增约 20 种病，优先背部本身的痛（肌肉劳损/肌筋膜痛、强直性脊柱炎、骨质疏松椎体骨折、肋间神经痛、落枕、尾骨痛、肺栓塞等）和左上腹、太阳穴、后脑勺、足跟、腹股沟等单薄部位；中文和英文同时写。
 **Tests**: 每个部位至少 2 种病；点选测试覆盖新部位（两种性别、正背面）；内容 schema 与覆盖率测试。
-**Status**: Not Started
+**Status**: In Progress（数据部分在分支 `stage8-data`）。
+- 新部位 9 个：`breast` 乳房、`scapula` 肩胛骨、`mid-back` 背中间（肩胛骨下面）、`forearm` 小臂、`sacrum` 尾巴骨（骶尾部）、`hip` 胯骨外侧、`thigh-front` 大腿前面、`knee-back` 膝盖后面（腿弯）、`shin` 小腿前面。男性模型各绑一块原来没用的体表分区，锚点和女性锚点用原有脚本生成，绑定表见 `docs/model-pipeline.md`。
+- 脊柱正中不单设部位：Z-Anatomy 的 `vertebral_region` 是从肩胛顶到骶骨顶的一条窄带，一个部位只有一个锚点，单设会让颈、胸、腰的毛病都亮在背中间。这条带改为上背、背中间、下背三个部位共用的 `pick` 带，点在哪个高度就选哪个部位；以前点到带的两端会选成后脖子和尾巴骨。
+- 新部位自动进入按症状查第 1 步的部位分组（`REGION_GROUPS`），中英文名称在 `terms.ts`。后背痛、腿痛、胳膊或手痛、手脚发麻、关节痛这几个症状加上了对应的新部位。
+- 新增 29 种病（中英文同写，待医生审核，已进 `docs/medical-review.md`）。背部：`back-muscle-strain`、`ankylosing-spondylitis`、`osteoporotic-vertebral-fracture`、`intercostal-neuralgia`、`torticollis`、`coccydynia`。胸和乳房：`pulmonary-embolism`、`mastitis`、`breast-pain`。头：`subarachnoid-haemorrhage`、`cluster-headache`、`giant-cell-arteritis`。肚子和大腿根：`gastroenteritis`、`constipation`、`diverticulitis`、`ruptured-spleen`、`functional-dyspepsia`、`acute-hepatitis`、`inguinal-hernia`、`testicular-torsion`。腿、手臂和皮肤：`hip-osteoarthritis`、`greater-trochanteric-pain`、`achilles-tendinopathy`、`bakers-cyst`、`hamstring-injury`、`shin-splints`、`meralgia-paraesthetica`、`repetitive-strain-injury`、`cellulitis`。新增 8 个症状、13 项检查和 `skin`（皮肤）章节。每个部位至少 2 种病（`content-index.test.ts`）。
+- 共 76 种病。22 种病的 `pain` 为空（来源没写疼痛性质），它们没有程度、起病方式、持续时间，三问不影响它们的排序；其中蛛网膜下腔出血、骨质疏松性椎体骨折、背部肌肉劳损的估计值写在各自的审核说明里。是否把这三项挪到疾病层级，待定。
 
 ### Stage 8 追加：疼痛程度、起病方式、持续时间
 
@@ -121,6 +126,21 @@
 - 「突然开始 + 7 分以上」且部位在头、胸、背、腹，直接弹出急诊提示（主动脉夹层、蛛网膜下腔出血、心梗、肺栓塞、睾丸扭转等），不论排序结果。
 
 **Tests**：排序吻合加分、不吻合不排除；跳过时结果与现在一致；急诊提示的触发与不触发；程度低时紧急程度不变；schema 要求每个疾病 pain 条目都有这三个字段；浏览器实测这一步在手机和桌面、两种语言下可用且能返回修改。
+
+**Status**：数据和纯函数完成（分支 `stage8-data`），界面未做。
+
+已有的（`src/domain`）：
+- `types.ts`：`ONSETS`（`sudden` `hours` `gradual`）、`DURATIONS`（`minutes` 不到一小时、`hours` 几个小时、`days` 1–3 天、`weeks` 一周以上、`months` 一个月以上反复）、`PAIN_LEVEL_MAX`、`PainCourse`；每个 `DiseasePain` 都带 `severity`、`onset`、`duration`，schema 必填。
+- `finder.ts`：`FinderQuery` 多了可选的 `level`（0–10）、`onset`、`duration`，跳过就不写这个键。`rankDiseases` 的结果多了 `course`（每问 `match` / `mismatch` / `null`）和 `score`（每个匹配 10 分，每问吻合 +3、不吻合 −3）。三问只调整顺序，不增减结果；全部跳过时顺序与以前完全相同；低于急症典型范围的程度不算不吻合。比较时优先用用户选的疼痛类型对应的条目。网址参数是 `level=`、`onset=`、`dur=`，`parseFinderQuery` 丢掉不在刻度上的值，`finderHref` 写回。
+- `pain-course.ts`：`painLevelBand(level)` 给出滑杆三段（`mild` 0–3、`moderate` 4–6、`severe` 7–10）；`emergencyNotice({ region, level, onset }, diseases)` 在「几分钟内到最痛 + 7 分以上」且部位属于头颈、胸、背腰、肚子四组时返回 `{ area, diseases }`（该区域的急症病，按性别过滤后传入），否则 `null`；没选部位时也会弹，`area` 为 `null`。
+- 文案：`terms.painLevel`、`terms.onset`、`terms.duration`（中英文）。
+
+界面要做的：
+- `finder-flow.ts` 在 `pain` 和 `symptoms` 之间加一步（例如 `course`），三问各有「说不清」；「跳过」清掉三问。`FlowState` 继承 `FinderQuery`，三问自然进网址。
+- `src/pages/[...lang]/find/index.astro` 生成精简疾病数据时，`pain` 要带上 `severity`、`onset`、`duration`，否则排序不会用到三问（`FinderDisease` 里这三项是可选的）。
+- 滑杆 0–10，显示 `painLevelBand` 对应的说法；三维动画亮度和脉动幅度随程度变化。
+- 每次三问变化都调用 `emergencyNotice`，有结果就在结果上方显示急诊提示（拨打 120 / 急诊），列出 `diseases` 的链接；提示不受排序影响。
+- 结果卡片可以用 `course` 标出「和你说的痛法相符」。
 
 ## Stage 9: 法、西、德、日、韩
 **Goal**: 在 Stage 7 骨架上加 `fr` `es` `de` `ja` `ko` 五种语言的界面词典和内容覆盖文件，OG 分享图按语言渲染。

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { finderHref, parseFinderQuery, rankDiseases, symptomsAt, type FinderDisease } from './finder';
+import { finderHref, MATCH_POINTS, parseFinderQuery, rankDiseases, symptomsAt, type FinderDisease, type FinderQuery } from './finder';
+import { PICKABLE_REGIONS } from './region-pick';
 import { loadContent } from '../i18n/content';
 import { forSex } from './sex';
 
@@ -55,6 +56,90 @@ describe('rankDiseases', () => {
   });
 });
 
+describe('rankDiseases with level, onset and duration', () => {
+  const withCourse = (base: FinderDisease, pain: FinderDisease['pain']): FinderDisease => ({ ...base, pain });
+  // Two routine back problems at the same region with the same picks, told apart only by how the pain behaves.
+  const strain = withCourse(disease('strain', '肌肉劳损', 'routine', ['mid-back'], [], ['upper-back-pain']), [
+    { painType: 'aching-pain', severity: { min: 2, max: 6 }, onset: 'hours', duration: ['days', 'weeks'] },
+  ]);
+  const fracture = withCourse(disease('fracture', '椎体骨折', 'routine', ['mid-back'], [], ['upper-back-pain']), [
+    { painType: 'sharp-pain', severity: { min: 6, max: 10 }, onset: 'sudden', duration: ['days', 'weeks', 'months'] },
+    { painType: 'aching-pain', severity: { min: 3, max: 6 }, onset: 'gradual', duration: ['months'] },
+  ]);
+  const dissection = withCourse(disease('dissection', '主动脉夹层', 'emergency', ['mid-back'], [], []), [
+    { painType: 'tearing-pain', severity: { min: 7, max: 10 }, onset: 'sudden', duration: ['minutes', 'hours'] },
+  ]);
+  const back = [strain, fracture, dissection];
+  const base = { region: 'mid-back' as const, painTypes: [], symptoms: ['upper-back-pain'] };
+
+  it('moves the disease whose pain fits the answers ahead, and reports what fitted', () => {
+    expect(ids(rankDiseases(back, base))).toEqual(['strain', 'fracture', 'dissection']);
+    const results = rankDiseases(back, { ...base, level: 8, onset: 'sudden', duration: 'weeks' });
+    expect(ids(results)).toEqual(['fracture', 'strain', 'dissection']);
+    expect(results[0]).toMatchObject({ matches: 1, course: { level: 'match', onset: 'match', duration: 'match' }, score: 19 });
+    expect(results[1]).toMatchObject({ course: { level: 'mismatch', onset: 'mismatch', duration: 'match' }, score: 7 });
+  });
+
+  it('never drops a disease for answers that do not fit, with or without a region', () => {
+    const answers = { level: 1, onset: 'gradual', duration: 'months' } as const;
+    expect(ids(rankDiseases(back, { ...base, ...answers })).sort()).toEqual(ids(rankDiseases(back, base)).sort());
+    const noRegion = { ...base, region: null };
+    expect(ids(rankDiseases(back, { ...noRegion, ...answers })).sort()).toEqual(ids(rankDiseases(back, noRegion)).sort());
+  });
+
+  it('compares with the pain entries of the picked pain types', () => {
+    const [sharp] = rankDiseases([fracture], { ...base, painTypes: ['sharp-pain'], onset: 'gradual' });
+    const [aching] = rankDiseases([fracture], { ...base, painTypes: ['aching-pain'], onset: 'gradual' });
+    expect([sharp?.course.onset, aching?.course.onset]).toEqual(['mismatch', 'match']);
+  });
+
+  it('ignores the answers for a slim copy without the course', () => {
+    const [result] = rankDiseases([migraine], { region: 'head', painTypes: [], symptoms: [], level: 9, onset: 'sudden', duration: 'hours' });
+    expect(result).toMatchObject({ course: { level: null, onset: null, duration: null }, score: 0 });
+  });
+
+  it('never lets a low level lower an emergency', () => {
+    const { diseases } = loadContent('zh');
+    const emergencies = [dissection, ...diseases.filter((d) => d.urgency === 'emergency')];
+    for (const level of [0, 1, 2, 3]) {
+      for (const d of emergencies) {
+        const query = { region: d.regions[0]!, painTypes: d.pain.map((p) => p.painType), symptoms: [] };
+        const [skipped] = rankDiseases([d], query);
+        const [low] = rankDiseases([d], { ...query, level });
+        expect(low!.score, `${d.id} at ${level}`).toBeGreaterThanOrEqual(skipped!.score);
+      }
+    }
+  });
+
+  // The order before level, onset and duration existed: matches, then urgency, then the Chinese name.
+  it('gives exactly the earlier results when every course question is skipped', () => {
+    const { diseases, symptoms } = loadContent('zh');
+    const urgencyRank = { emergency: 0, soon: 1, routine: 2 } as const;
+    const collator = new Intl.Collator('zh-Hans-CN');
+    const earlier = (query: FinderQuery) =>
+      diseases
+        .filter((d) => query.region === null || d.regions.includes(query.region))
+        .map((d) => ({
+          id: d.id,
+          matches: query.painTypes.filter((p) => d.pain.some((x) => x.painType === p)).length + query.symptoms.filter((x) => d.symptoms.some((s) => s.symptom === x)).length,
+          d,
+        }))
+        .filter((r) => query.region !== null || r.matches > 0)
+        .sort((a, b) => b.matches - a.matches || urgencyRank[a.d.urgency] - urgencyRank[b.d.urgency] || collator.compare(a.d.name, b.d.name))
+        .map((r) => [r.id, r.matches]);
+    const queries: FinderQuery[] = [
+      ...PICKABLE_REGIONS.map((region) => ({ region, painTypes: [], symptoms: [] })),
+      ...PICKABLE_REGIONS.map((region) => ({ region, painTypes: ['sharp-pain', 'aching-pain'], symptoms: symptoms.filter((s) => s.regions.includes(region)).map((s) => s.id) })),
+      { region: null, painTypes: ['colic', 'burning-pain'], symptoms: ['fever', 'nausea-vomiting'] },
+    ];
+    for (const query of queries) {
+      const now = rankDiseases(diseases, query);
+      expect(now.map((r) => [r.disease.id, r.matches]), JSON.stringify(query)).toEqual(earlier(query));
+      expect(now.every((r) => r.score === r.matches * MATCH_POINTS)).toBe(true);
+    }
+  });
+});
+
 describe('finder URL', () => {
   const known = { painTypes: new Set(['colic', 'burning-pain']), symptoms: new Set(['fever']) };
 
@@ -69,6 +154,19 @@ describe('finder URL', () => {
     expect(href).toBe('/find/?region=rlq&pain=colic,burning-pain&s=fever');
     expect(parseFinderQuery(new URL(href, 'https://x').searchParams, known)).toEqual(query);
     expect(finderHref({})).toBe('/find/');
+  });
+
+  it('round-trips the level, onset and duration answers, including a level of 0', () => {
+    const query = { region: 'chest-center' as const, painTypes: [], symptoms: [], level: 0, onset: 'sudden' as const, duration: 'hours' as const };
+    const href = finderHref(query);
+    expect(href).toBe('/find/?region=chest-center&level=0&onset=sudden&dur=hours');
+    expect(parseFinderQuery(new URL(href, 'https://x').searchParams, known)).toEqual(query);
+  });
+
+  it('drops answers that are not on their scale', () => {
+    for (const bad of ['level=11', 'level=-1', 'level=4.5', 'level=x', 'onset=soon', 'dur=years']) {
+      expect(parseFinderQuery(new URLSearchParams(bad), known), bad).toEqual({ region: null, painTypes: [], symptoms: [] });
+    }
   });
 });
 

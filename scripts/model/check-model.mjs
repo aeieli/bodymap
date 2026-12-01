@@ -51,14 +51,14 @@ for (const [sex, set] of Object.entries(MODEL_SETS)) {
 
   const binding = readJson(paths.binding);
   let bindingResolves = true;
-  for (const [id, { skin, deep }] of Object.entries(binding)) {
-    for (const name of [...skin, ...deep]) {
+  for (const [id, { skin, deep, pick = [] }] of Object.entries(binding)) {
+    for (const name of [...skin, ...deep, ...pick]) {
       if (!indexed.has(name)) {
         fail(`region-binding ${id}: ${name} is not in ${paths.index.split('/').pop()}`);
         bindingResolves = false;
       }
     }
-    for (const name of skin) {
+    for (const name of [...skin, ...pick]) {
       if (index[name] && index[name].system !== 'skin') fail(`region-binding ${id}: ${name} is listed as skin but is ${index[name].system}`);
     }
   }

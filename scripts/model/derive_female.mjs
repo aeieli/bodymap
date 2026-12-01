@@ -15,6 +15,26 @@ import { add, MODEL_SETS, readAllModels, readMeshNodes, round, scale } from './g
 export const WARP = 'scripts/model/female-warp.json';
 const OFFSET_M = 0.005;
 
+// The female breast stands further forward than the male chest, so the nearest skin point to the warped male anchor
+// lands on the breast's outer edge, towards the armpit. These regions take the front-most skin point within a few
+// centimetres of the warped anchor, on its side of the body: the top of the breast.
+const FRONT_MOST = new Set(['breast']);
+const FRONT_MOST_REACH = { x: 0.06, y: 0.08 };
+
+/** The skin vertex with the largest z within FRONT_MOST_REACH of p on p's side of the body. */
+export function frontMostPoint(meshes, p) {
+  let best = null;
+  for (const { positions } of meshes) {
+    for (let i = 0; i < positions.length; i += 3) {
+      const [x, y, z] = [positions[i], positions[i + 1], positions[i + 2]];
+      if (x * p[0] <= 0 || Math.abs(x - p[0]) > FRONT_MOST_REACH.x || Math.abs(y - p[1]) > FRONT_MOST_REACH.y) continue;
+      if (!best || z > best[2]) best = [x, y, z];
+    }
+  }
+  if (!best) throw new Error(`no skin near ${p}`);
+  return nearestSurfacePoint(meshes, best);
+}
+
 const FEMALE_DEEP = {
   suprapubic: ['uterus'],
   llq: ['ovary_L', 'uterine_tube_L'],
@@ -52,7 +72,8 @@ export function deriveFemale({ warp, maleAnchors, maleBinding, maleSkin, femaleS
       anchors[id] = deriveAnchors(femaleSkin, { [id]: { skin: [] } })[id];
       continue;
     }
-    const { point, normal } = nearestSurfacePoint(femaleSkin, warpPoint(warp, maleAnchors[id].anchor));
+    const warped = warpPoint(warp, maleAnchors[id].anchor);
+    const { point, normal } = FRONT_MOST.has(id) ? frontMostPoint(femaleSkin, warped) : nearestSurfacePoint(femaleSkin, warped);
     const { area } = centroidAndArea(skin.map((name) => warpMesh(warp, maleByName.get(name))));
     anchors[id] = {
       anchor: add(point, scale(normal, OFFSET_M)).map((v) => round(v)),
