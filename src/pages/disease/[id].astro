@@ -1,11 +1,11 @@
 ---
-import BodyCanvas from '../../components/BodyCanvas.astro';
+import BodyViewer from '../../components/BodyViewer.astro';
 import Sources from '../../components/Sources.astro';
 import Layout from '../../layouts/Layout.astro';
 import { CHAPTER_ZH } from '../../domain/chapters';
 import { REGIONS } from '../../domain/regions';
 import { loadContent } from '../../domain/schema';
-import type { Disease, Pattern } from '../../domain/types';
+import type { Disease } from '../../domain/types';
 
 export function getStaticPaths() {
   return loadContent().diseases.map((disease) => ({ params: { id: disease.id }, props: { disease } }));
@@ -19,17 +19,12 @@ const { disease } = Astro.props;
 const content = loadContent();
 const painTypes = content.painTypes.filter((p) => disease.pain.some((own) => own.painType === p.id));
 const vitals = content.vitals.filter((v) => disease.vitals.includes(v.id));
-const patterns: Pattern[] = [
-  ...disease.regions.map((region): Pattern => ({ kind: 'steady', region, level: 0.3, breatheSec: 4 })),
-  ...painTypes.map((p) => p.pattern),
-];
-const interactive = painTypes.some((p) => p.pattern.kind === 'tender' || p.pattern.kind === 'rebound');
 ---
 
 <Layout title={disease.zh} description={disease.signs.join('；')}>
   <h1>{disease.zh}<small>（{disease.en}）</small></h1>
   <p>所属章节：{CHAPTER_ZH[disease.chapter]}。涉及部位：{disease.regions.map((r) => REGIONS[r].zh).join('、')}。</p>
-  <BodyCanvas patterns={patterns} label={`${disease.zh}的疼痛部位演示`} interactive={interactive} />
+  <BodyViewer pattern={disease.pain[0]?.pattern ?? null} focus={disease.regions} label={`${disease.zh}的疼痛部位演示`} />
   {
     painTypes.length > 0 && (
       <p>

@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { evaluate, REBOUND_DECAY_SEC, type RegionMap } from '../../domain/evaluate';
+import { PICKABLE_REGIONS, regionAtPoint } from '../../domain/region-pick';
 import { REGIONS } from '../../domain/regions';
 import type { HotSpot, Pattern, PointerInput, Region, RegionId, Vec3 } from '../../domain/types';
 import { frameRegions, MAX_DISTANCE, MIN_DISTANCE, type Framing, type ViewName } from './framing';
@@ -31,6 +32,16 @@ export interface BodyViewerOptions {
   regions?: RegionMap;
   /** Called when the press state changes, from the pointer or from press()/release(). */
   onPressChange?: (pressed: boolean) => void;
+  /** Makes a click on the skin choose a region; called with null when the click lands on no region. */
+  onPick?: (region: RegionId | null) => void;
+  /** Called as the pointer moves over the body, with the region under it and the pointer's client position. */
+  onHover?: (region: RegionId | null, clientX: number, clientY: number) => void;
+}
+
+/** A region lit steadily, independent of the pain pattern: the finder's chosen region, a hovered one. */
+export interface Highlight {
+  region: RegionId;
+  level: number;
 }
 
 const FOV = 30;
@@ -41,6 +52,9 @@ const MAX_DPR = 2;
 const HIT_SLACK = 1.25;
 const MIN_HIT_RADIUS = 0.05;
 const REBOUND_ACTIVE_SEC = 2 * REBOUND_DECAY_SEC;
+// A pointer that moves less than this between down and up, and lifts within CLICK_MS, clicked instead of orbiting.
+const CLICK_SLOP_PX = 6;
+const CLICK_MS = 600;
 
 interface CameraSprings {
   x: Spring;
@@ -140,6 +154,12 @@ export class BodyViewer implements Surface {
   private mounted = false;
   private disposed = false;
   private onPressChange: (pressed: boolean) => void = () => {};
+  private onPick: ((region: RegionId | null) => void) | null = null;
+  private onHover: ((region: RegionId | null, clientX: number, clientY: number) => void) | null = null;
+  private highlightSpots: HotSpot[] = [];
+  private userPaused = false;
+  private pointerDown: { x: number; y: number; ms: number } | null = null;
+  private hoverFrame = 0;
   private readonly cleanups: (() => void)[] = [];
 
   /** Resolves once body-core.glb is in and the first frame is drawn. Throws if WebGL is unavailable. */
@@ -154,6 +174,8 @@ export class BodyViewer implements Surface {
     this.extraFocus = [...(options.focus ?? [])];
     this.pattern = options.pattern ?? null;
     if (options.onPressChange) this.onPressChange = options.onPressChange;
+    this.onPick = options.onPick ?? null;
+    this.onHover = options.onHover ?? null;
 
     this.buildScene();
     this.listen(canvas);
@@ -199,6 +221,25 @@ export class BodyViewer implements Surface {
     this.applyVisibility();
     this.ensureMuscles();
     this.markDirty();
+  }
+
+  /** Lights these regions steadily on top of the pain pattern; an empty list clears them. */
+  setHighlight(highlights: readonly Highlight[]): void {
+    this.highlightSpots = highlights.flatMap(({ region, level }) =>
+      evaluate({ kind: 'steady', region, level, breatheSec: 1 }, this.regions, 0, { pressing: null, releasedAtSec: null }),
+    );
+    this.markDirty();
+  }
+
+  /** Holds the pain pattern on its still frame, as reduced motion does, until unpaused. */
+  setPaused(paused: boolean): void {
+    this.usedAtMs = performance.now();
+    this.userPaused = paused;
+    this.markDirty();
+  }
+
+  get paused(): boolean {
+    return this.userPaused;
   }
 
   getLayers(): Readonly<Layers> {
@@ -303,7 +344,7 @@ export class BodyViewer implements Surface {
   /** Whether the pattern changes on its own right now; a still or idle press pattern needs no frames. */
   private moves(): boolean {
     const pattern = this.pattern;
-    if (!pattern || this.reducedMotion) return false;
+    if (!pattern || this.reducedMotion || this.userPaused) return false;
     if (pattern.kind === 'tender') return false;
     if (pattern.kind === 'rebound') {
       const released = this.input.releasedAtSec;
@@ -328,6 +369,7 @@ export class BodyViewer implements Surface {
     } else {
       this.spots = this.stills;
     }
+    if (this.highlightSpots.length > 0) this.spots = [...this.spots, ...this.highlightSpots];
     if (this.uniforms) writeSpots(this.uniforms, packHotSpots(this.spots, this.packed, gain));
     this.paintSource(peakIntensity(this.spots, 'source') * gain);
     this.paintPress();
@@ -653,6 +695,19 @@ export class BodyViewer implements Surface {
     return { point: hit.point, normal };
   }
 
+  /** The region under a client position on the skin, from the regions a click may choose. */
+  private regionAt(clientX: number, clientY: number): RegionId | null {
+    if (!this.canvas) return null;
+    const box = this.canvas.getBoundingClientRect();
+    const pointer = new THREE.Vector2(((clientX - box.left) / box.width) * 2 - 1, -((clientY - box.top) / box.height) * 2 + 1);
+    const raycaster = new THREE.Raycaster();
+    raycaster.setFromCamera(pointer, this.camera);
+    const skin = [...this.meshes.values()].filter((mesh) => mesh.userData.system === 'skin' && mesh.visible);
+    const hit = raycaster.intersectObjects(skin, false)[0];
+    if (!hit) return null;
+    return regionAtPoint([hit.point.x, hit.point.y, hit.point.z], hit.object.name, this.regions, PICKABLE_REGIONS);
+  }
+
   private listen(canvas: HTMLCanvasElement): void {
     const on = <E extends Event>(target: EventTarget, type: string, handler: (event: E) => void, options?: AddEventListenerOptions) => {
       const listener = handler as (event: Event) => void;
@@ -668,6 +723,7 @@ export class BodyViewer implements Surface {
         this.engaged = true;
         this.usedAtMs = performance.now();
         this.wake();
+        if (event.button === 0) this.pointerDown = { x: event.clientX, y: event.clientY, ms: performance.now() };
         if (event.button !== 0 || !this.pattern) return;
         const hit = this.hitPressRegion(event);
         if (!hit) return;
@@ -675,10 +731,27 @@ export class BodyViewer implements Surface {
         event.preventDefault();
         canvas.setPointerCapture(event.pointerId);
         this.pressPointer = event.pointerId;
+        this.pointerDown = null;
         this.startPress(pressRegion(this.pattern)!, hit.point, hit.normal);
       },
       { capture: true },
     );
+    on(canvas, 'pointerup', (event: PointerEvent) => {
+      const down = this.pointerDown;
+      this.pointerDown = null;
+      if (!down || !this.onPick || !this.mounted) return;
+      const still = Math.hypot(event.clientX - down.x, event.clientY - down.y) < CLICK_SLOP_PX;
+      if (still && performance.now() - down.ms < CLICK_MS) this.onPick(this.regionAt(event.clientX, event.clientY));
+    });
+    on(canvas, 'pointermove', (event: PointerEvent) => {
+      if (!this.onHover || !this.mounted || event.pointerType === 'touch' || this.hoverFrame) return;
+      const { clientX, clientY } = event;
+      this.hoverFrame = requestAnimationFrame(() => {
+        this.hoverFrame = 0;
+        this.onHover?.(this.pointerDown ? null : this.regionAt(clientX, clientY), clientX, clientY);
+      });
+    });
+    this.cleanups.push(() => cancelAnimationFrame(this.hoverFrame));
     const release = (event: PointerEvent) => {
       if (event.pointerId === this.pressPointer) this.release();
     };
@@ -689,8 +762,9 @@ export class BodyViewer implements Surface {
       this.engaged = true;
       this.wake();
     });
-    on(canvas, 'pointerleave', () => {
+    on(canvas, 'pointerleave', (event: PointerEvent) => {
       if (this.pressPointer === null) this.engaged = false;
+      this.onHover?.(null, event.clientX, event.clientY);
     });
     on(
       canvas,

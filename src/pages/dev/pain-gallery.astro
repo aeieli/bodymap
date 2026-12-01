@@ -1,6 +1,8 @@
 ---
 // One 3D viewer per pattern kind with hand-written patterns; a visual check for Stage 4, not linked from the site.
+import '../../styles/global.css';
 import BodyViewer from '../../components/BodyViewer.astro';
+import CreditsPopover from '../../components/site/CreditsPopover.astro';
 import type { ViewName } from '../../client/viewer/framing';
 import type { Layers } from '../../client/viewer/layers';
 import type { Pattern } from '../../domain/types';
@@ -104,12 +106,14 @@ const examples: Example[] = [
           examples.map(({ title, note, pattern, layers, view }) => (
             <section id={pattern.kind}>
               <h2>{title}</h2>
-              <BodyViewer pattern={pattern} layers={layers} view={view} caption={note} height="30rem" />
+              <BodyViewer pattern={pattern} layers={layers} view={view} label={note} height="30rem" />
+              <p class="note">{note}</p>
             </section>
           ))
         }
       </div>
     </main>
+    <CreditsPopover />
     <script>
       const viewers: unknown[] = [];
       Object.assign(window, { bodyViewers: viewers });

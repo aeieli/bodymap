@@ -1,0 +1,44 @@
+---
+import CreditsButton from './CreditsButton.astro';
+---
+
+<footer class="site-footer">
+  <div class="wrap row">
+    <span>本站为医学科普，不能代替医生诊断。出现急症信号请拨打 120。</span>
+    <div class="end">
+      <a href="/credits/">内容来源</a>
+      <CreditsButton />
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    margin-top: auto;
+    border-top: 1px solid var(--line);
+    background: var(--wash);
+  }
+
+  .row {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .end {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .end a {
+    color: var(--muted);
+    padding: 12px 0;
+  }
+</style>

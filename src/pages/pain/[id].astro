@@ -1,5 +1,5 @@
 ---
-import BodyCanvas from '../../components/BodyCanvas.astro';
+import BodyViewer from '../../components/BodyViewer.astro';
 import Sources from '../../components/Sources.astro';
 import Layout from '../../layouts/Layout.astro';
 import { loadContent } from '../../domain/schema';
@@ -15,13 +15,12 @@ interface Props {
 
 const { painType } = Astro.props;
 const related = loadContent().diseases.filter((d) => d.pain.some((p) => p.painType === painType.id));
-const interactive = painType.pattern.kind === 'tender' || painType.pattern.kind === 'rebound';
 ---
 
 <Layout title={painType.zh} description={painType.definition}>
   <h1>{painType.zh}<small>（{painType.en}）</small></h1>
   <p>{painType.definition}</p>
-  <BodyCanvas patterns={[painType.pattern]} label={`${painType.zh}的动画演示`} interactive={interactive} />
+  <BodyViewer pattern={painType.pattern} label={`${painType.zh}的动画演示`} />
   <h2>为什么会这样</h2>
   <p>{painType.mechanism}</p>
   <h2>常见于</h2>

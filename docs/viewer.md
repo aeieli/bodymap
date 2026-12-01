@@ -8,27 +8,33 @@
 ---
 import BodyViewer from '../components/BodyViewer.astro';
 ---
-<BodyViewer pattern={painType.pattern} caption="一句话说明" />
+<BodyViewer pattern={painType.pattern} label="放射痛的三维演示" />
 ```
 
-Props: `pattern`, `focus` (extra regions to frame), `layers` (`{skin, skeleton, organs, nerves, muscles}`), `view` (`front`, `back` or `side`), `height` (CSS length), `caption`, `label` (canvas text alternative).
+Props: `pattern`, `focus` (extra regions to frame), `layers` (`{skin, skeleton, organs, nerves, muscles}`), `view` (`front`, `back` or `side`), `height` (CSS length), `label` (canvas text alternative, required), `pickable` (a click on the skin dispatches `bodyviewer:pick` with a `RegionId` or `null`, and pointer movement dispatches `bodyviewer:hover`), `controls` (`full` or `views`). Children render over the canvas, for captions and cards.
 
-The component loads three.js and `body-core.glb` only when it comes within 400 px of the viewport. Until then it shows a silhouette placeholder. Without WebGL 2 it shows the 2D canvas from `src/client/body-canvas.ts`. The © button opens the model attribution, and the 图层 button opens the layer toggles.
+The component waits for first paint and an idle moment, then loads three.js and `body-core.glb` once the viewer comes within 400 px of the viewport. Until then it shows the Stage 4c body poster from `public/clips/manifest.json`, or a silhouette when there is no manifest. Without WebGL 2 the poster stays and a status line says the model cannot show. The toolbar holds pause, press (for tender and rebound patterns), the three views and the layers popover. The © button opens the page's single attribution popover (`CreditsPopover.astro`).
+
+Page scripts get the viewer with `whenViewer(figure)` from `src/client/viewer-ready.ts`.
 
 ## The BodyViewer class
 
 ```ts
 const viewer = new BodyViewer();
-await viewer.mount(canvas, { pattern, focus, layers, view, theme, onPressChange });
+await viewer.mount(canvas, { pattern, focus, layers, view, theme, onPressChange, onPick, onHover });
 viewer.setPattern(pattern | null);
 viewer.focus(regionIds);
 viewer.setLayers({ nerves: true });
 viewer.setView('back');
 viewer.press(); viewer.release();   // the keyboard path for tender and rebound
+viewer.setHighlight([{ region: 'rlq', level: 0.6 }]);  // steady light on top of the pattern
+viewer.setPaused(true);
 viewer.dispose();
 ```
 
-Read-only: `view`, `pressed`, `currentSpots`, `getLayers()`.
+Read-only: `view`, `pressed`, `paused`, `currentSpots`, `getLayers()`.
+
+`onPick` fires when a pointer goes down and up within 6 px and 600 ms; the viewer raycasts the visible skin and maps the hit to a region with `regionAtPoint` in `src/domain/region-pick.ts`.
 
 ## How it renders
 

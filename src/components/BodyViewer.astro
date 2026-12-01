@@ -4,6 +4,8 @@ import { DEFAULT_LAYERS, type Layers } from '../client/viewer/layers';
 import { pressRegion } from '../client/viewer/playback';
 import { REGIONS } from '../domain/regions';
 import type { Pattern, RegionId } from '../domain/types';
+import { loadClipManifest } from '../lib/clips';
+import CreditsButton from './site/CreditsButton.astro';
 
 interface Props {
   pattern?: Pattern | null;
@@ -13,16 +15,21 @@ interface Props {
   view?: ViewName;
   /** Any CSS length for the 3D stage. */
   height?: string;
-  /** One short line under the canvas; leave it out when the page already says what the viewer shows. */
-  caption?: string;
-  /** Text alternative for the canvas; defaults to the caption. */
-  label?: string;
+  /** Text alternative for the canvas. */
+  label: string;
+  /** A click on the skin dispatches `bodyviewer:pick` with the RegionId (or null) in `detail`. */
+  pickable?: boolean;
+  /** Which controls float over the canvas: all of them, or only the views and the © button. */
+  controls?: 'full' | 'views';
+  class?: string;
 }
 
-const { pattern = null, focus = [], layers = {}, view, height = 'min(34rem, 72vh)', caption, label } = Astro.props;
+const { pattern = null, focus = [], layers = {}, view, height = 'min(34rem, 72vh)', label, pickable = false, controls = 'full', class: className } = Astro.props;
 const initialLayers = { ...DEFAULT_LAYERS, ...layers };
 const pressId = pattern ? pressRegion(pattern) : null;
 const pressName = pressId ? REGIONS[pressId].zh : null;
+const moving = pattern !== null && pressId === null;
+const poster = loadClipManifest()?.body[view ?? 'front'] ?? null;
 const views = [
   ['front', '正面'],
   ['back', '背面'],
@@ -35,132 +42,100 @@ const layerNames = [
   ['nerves', '神经'],
   ['muscles', '肌肉'],
 ] as const;
-const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
+const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pickable });
 ---
 
-<figure class="body-viewer" data-body-viewer data-state="idle" data-config={config}>
+<figure class:list={['body-viewer', className]} data-body-viewer data-state="idle" data-config={config} data-pickable={pickable ? 'true' : undefined}>
   <div class="stage" style={`--stage-height: ${height}`}>
-    <canvas class="gl" role="img" aria-label={label ?? caption ?? '三维人体模型'}></canvas>
+    <div class="floor" aria-hidden="true"></div>
     <div class="placeholder" aria-hidden="true">
-      <svg viewBox="0 0 120 300" preserveAspectRatio="xMidYMid meet">
-        <ellipse cx="60" cy="22" rx="15" ry="18"></ellipse>
-        <rect x="53" y="38" width="14" height="12" rx="5"></rect>
-        <path d="M30 52 Q60 44 90 52 L86 140 Q60 150 34 140 Z"></path>
-        <path d="M30 54 L18 140 L26 142 L38 70 Z"></path>
-        <path d="M90 54 L102 140 L94 142 L82 70 Z"></path>
-        <path d="M36 140 L58 142 L54 288 L42 288 Z"></path>
-        <path d="M84 140 L62 142 L66 288 L78 288 Z"></path>
-      </svg>
-    </div>
-    <canvas class="fallback" width="640" height="520" data-patterns={JSON.stringify(pattern ? [pattern] : [])} hidden
-    ></canvas>
-    <p class="status" role="status" aria-live="polite"></p>
-
-    <button type="button" class="chip credit" data-credit aria-label="版权与署名">©</button>
-
-    <div class="views controls" role="group" aria-label="视角">
       {
-        views.map(([view, name]) => (
-          <button type="button" data-view={view} aria-pressed="false">
-            {name}
-          </button>
-        ))
+        poster ? (
+          <img src={poster.webp} width={poster.width} height={poster.height} alt="" decoding="async" />
+        ) : (
+          <svg viewBox="0 0 120 300" preserveAspectRatio="xMidYMid meet">
+            <ellipse cx="60" cy="22" rx="15" ry="18" />
+            <rect x="53" y="38" width="14" height="12" rx="5" />
+            <path d="M30 52 Q60 44 90 52 L86 140 Q60 150 34 140 Z" />
+            <path d="M30 54 L18 140 L26 142 L38 70 Z" />
+            <path d="M90 54 L102 140 L94 142 L82 70 Z" />
+            <path d="M36 140 L58 142 L54 288 L42 288 Z" />
+            <path d="M84 140 L62 142 L66 288 L78 288 Z" />
+          </svg>
+        )
       }
     </div>
+    <canvas class="gl" role="img" aria-label={label}></canvas>
+    <p class="status" role="status" aria-live="polite"></p>
+    <slot />
 
-    {
-      pressName && (
-        <button
-          type="button"
-          class="chip press controls"
-          data-press
-          aria-pressed="false"
-          aria-label={`按压${pressName}`}
-          title={`按住${pressName}的圆圈再松开，或用这个按钮切换按下和松开`}
-        >
-          按压
-        </button>
-      )
-    }
-
-    <button type="button" class="chip layers-button controls" data-layers-button>
-      <svg viewBox="0 0 16 16" aria-hidden="true">
-        <path d="M8 2 14.5 5.5 8 9 1.5 5.5Z"></path>
-        <path d="M1.5 8.25 8 11.75 14.5 8.25"></path>
-        <path d="M1.5 11 8 14.5 14.5 11"></path>
-      </svg>
-      图层
-    </button>
+    <div class="toolbar controls" role="toolbar" aria-label="三维人体控制">
+      {
+        controls === 'full' && moving && (
+          <button type="button" class="tool" data-pause aria-pressed="false" aria-label="暂停动画">
+            <svg class="when-playing" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 6v12M16 6v12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <svg class="when-paused" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 5.5v13l10-6.5z" fill="currentColor" />
+            </svg>
+          </button>
+        )
+      }
+      {
+        controls === 'full' && pressName && (
+          <button type="button" class="tool press" data-press aria-pressed="false" aria-label={`按压${pressName}`} title={`在模型上按住${pressName}的圆圈再松开，或用这个按钮`}>
+            按压
+          </button>
+        )
+      }
+      <div class="views" role="group" aria-label="视角">
+        {
+          views.map(([name, zh]) => (
+            <button type="button" data-view={name} aria-pressed="false">
+              {zh}
+            </button>
+          ))
+        }
+      </div>
+      {
+        controls === 'full' && (
+          <button type="button" class="tool" data-layers-button aria-label="图层：皮肤、骨骼、器官、神经、肌肉">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 4l8 4-8 4-8-4 8-4zM4 12l8 4 8-4M4 16l8 4 8-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            </svg>
+          </button>
+        )
+      }
+    </div>
+    <CreditsButton class="viewer-credit" />
   </div>
 
-  <div class="popover layers" popover data-layers-panel role="group" aria-label="显示的图层">
-    {
-      layerNames.map(([layer, name]) => (
-        <button type="button" data-layer={layer} aria-pressed={initialLayers[layer] ? 'true' : 'false'}>
-          <span class="check" aria-hidden="true"></span>
-          {name}
-        </button>
-      ))
-    }
-  </div>
-
-  <div class="popover attribution" popover data-credit-panel role="note" aria-label="版权与署名">
-    <p>
-      三维人体模型改编自 <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy">Z-Anatomy</a>（The libre 3D
-      atlas of anatomy，CC BY-SA 4.0）。原始几何数据：BodyParts3D, © The Database Center for Life Science（CC BY
-      4.0）。
-    </p>
-    <p>改编后的模型文件以 CC BY-SA 4.0 发布。<a href="/models/LICENSE.txt">完整许可与署名</a></p>
-  </div>
-
-  {caption && <figcaption>{caption}</figcaption>}
+  {
+    controls === 'full' && (
+      <div class="layers" popover data-layers-panel role="group" aria-label="显示的图层">
+        {layerNames.map(([layer, name]) => (
+          <button type="button" data-layer={layer} aria-pressed={initialLayers[layer] ? 'true' : 'false'}>
+            <span class="check" aria-hidden="true" />
+            {name}
+          </button>
+        ))}
+      </div>
+    )
+  }
 </figure>
 
 <script>
-  import { mountBodyCanvas } from '../client/body-canvas';
+  import { anchorPopover } from '../client/popover';
+  import { markViewerReady } from '../client/viewer-ready';
   import type { BodyViewerOptions, ViewName } from '../client/viewer/body-viewer';
   import type { Layers } from '../client/viewer/layers';
 
-  type Config = Required<Pick<BodyViewerOptions, 'pattern' | 'focus'>> & { layers: Layers; view?: ViewName };
+  type Config = Required<Pick<BodyViewerOptions, 'pattern' | 'focus'>> & { layers: Layers; view?: ViewName; pickable: boolean };
 
-  const GAP = 6;
-
-  // Popovers live in the top layer, out of the stage's flow, so they are placed next to the button that opens them.
-  // The native popover gives Esc, outside-click dismissal and focus return.
-  function attachPopover(button: HTMLButtonElement, panel: HTMLElement) {
-    button.popoverTargetElement = panel;
-    const place = () => {
-      const anchor = button.getBoundingClientRect();
-      const box = panel.getBoundingClientRect();
-      const stage = button.closest('.stage')!.getBoundingClientRect();
-      // Open toward the stage's middle so the panel stays over its own viewer.
-      const leftOfCentre = anchor.left + anchor.width / 2 < stage.left + stage.width / 2;
-      const preferred = leftOfCentre ? anchor.left : anchor.right - box.width;
-      const left = Math.min(Math.max(GAP, preferred), innerWidth - box.width - GAP);
-      const below = anchor.bottom + GAP;
-      const top = below + box.height <= innerHeight - GAP ? below : anchor.top - box.height - GAP;
-      panel.style.left = `${left}px`;
-      panel.style.top = `${Math.max(GAP, top)}px`;
-    };
-    const follow = () => place();
-    panel.addEventListener('toggle', (event) => {
-      if ((event as ToggleEvent).newState === 'open') {
-        place();
-        addEventListener('scroll', follow, { passive: true });
-        addEventListener('resize', follow);
-      } else {
-        removeEventListener('scroll', follow);
-        removeEventListener('resize', follow);
-      }
-    });
-  }
-
-  function fallback(figure: HTMLElement, message: string) {
+  function unavailable(figure: HTMLElement, message: string) {
     figure.dataset.state = 'fallback';
     figure.querySelector('.status')!.textContent = message;
-    const canvas = figure.querySelector<HTMLCanvasElement>('canvas.fallback')!;
-    canvas.hidden = false;
-    mountBodyCanvas(canvas, null);
   }
 
   async function start(figure: HTMLElement) {
@@ -168,12 +143,12 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
     const canvas = figure.querySelector<HTMLCanvasElement>('canvas.gl')!;
     const status = figure.querySelector('.status')!;
     const pressButton = figure.querySelector<HTMLButtonElement>('[data-press]');
+    const pauseButton = figure.querySelector<HTMLButtonElement>('[data-pause]');
     figure.dataset.state = 'loading';
-    status.textContent = '正在载入三维模型';
 
     const { BodyViewer, webglAvailable } = await import('../client/viewer/body-viewer');
     if (!webglAvailable()) {
-      fallback(figure, '这台设备无法显示三维模型，这里是平面示意图。');
+      unavailable(figure, '这台设备显示不了三维模型。');
       return;
     }
     const viewer = new BodyViewer();
@@ -182,11 +157,21 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
       pressButton.setAttribute('aria-pressed', String(pressed));
       pressButton.textContent = pressed ? '松开' : '按压';
     };
+    const emit = (type: string, detail: unknown) => figure.dispatchEvent(new CustomEvent(type, { detail, bubbles: true }));
     try {
-      await viewer.mount(canvas, { ...config, onPressChange: showPress });
+      await viewer.mount(canvas, {
+        ...config,
+        onPressChange: showPress,
+        ...(config.pickable
+          ? {
+              onPick: (region) => emit('bodyviewer:pick', region),
+              onHover: (region, x, y) => emit('bodyviewer:hover', { region, x, y }),
+            }
+          : {}),
+      });
     } catch (error) {
       viewer.dispose();
-      fallback(figure, '三维模型载入失败，这里是平面示意图。');
+      unavailable(figure, '三维模型没有载入成功，刷新页面再试一次。');
       throw error;
     }
 
@@ -200,6 +185,7 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
         showView();
       });
     }
+    figure.addEventListener('bodyviewer:reframed', showView);
     showView();
 
     for (const button of figure.querySelectorAll<HTMLButtonElement>('[data-layer]')) {
@@ -212,24 +198,36 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
     }
 
     pressButton?.addEventListener('click', () => (viewer.pressed ? viewer.release() : viewer.press()));
+    pauseButton?.addEventListener('click', () => {
+      viewer.setPaused(!viewer.paused);
+      pauseButton.setAttribute('aria-pressed', String(viewer.paused));
+      pauseButton.setAttribute('aria-label', viewer.paused ? '播放动画' : '暂停动画');
+    });
 
     status.textContent = '';
     figure.dataset.state = 'ready';
-    figure.dispatchEvent(new CustomEvent('bodyviewer:ready', { detail: viewer, bubbles: true }));
+    markViewerReady(figure, viewer);
   }
 
   for (const figure of document.querySelectorAll<HTMLElement>('[data-body-viewer]')) {
-    attachPopover(figure.querySelector('[data-credit]')!, figure.querySelector('[data-credit-panel]')!);
-    attachPopover(figure.querySelector('[data-layers-button]')!, figure.querySelector('[data-layers-panel]')!);
+    const button = figure.querySelector<HTMLButtonElement>('[data-layers-button]');
+    const panel = figure.querySelector<HTMLElement>('[data-layers-panel]');
+    if (button && panel) {
+      panel.id = `layers-${Math.random().toString(36).slice(2, 8)}`;
+      button.setAttribute('popovertarget', panel.id);
+      anchorPopover(panel);
+    }
   }
 
-  // three.js and the model load only when a viewer comes near the viewport.
+  // three.js and the model load after first paint and only for viewers near the viewport.
   const nearby = new IntersectionObserver(
     (entries) => {
       for (const entry of entries) {
         if (!entry.isIntersecting) continue;
         nearby.unobserve(entry.target);
-        void start(entry.target as HTMLElement);
+        const run = () => void start(entry.target as HTMLElement);
+        if ('requestIdleCallback' in window) requestIdleCallback(run, { timeout: 600 });
+        else setTimeout(run, 0);
       }
     },
     { rootMargin: '400px 0px' },
@@ -239,34 +237,41 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
 
 <style>
   .body-viewer {
-    --viewer-ink: light-dark(#1d2a36, #e3edf4);
-    --viewer-muted: light-dark(#52606d, #a3b4c2);
-    --viewer-line: light-dark(#d5e3ee, #2a3b4a);
-    --viewer-accent: light-dark(#1f6fa8, #7cc0ec);
-    --viewer-accent-wash: light-dark(#e6f2fa, #17324a);
-    --viewer-stage: light-dark(#ffffff, #0f1820);
-    --viewer-surface: light-dark(rgb(255 255 255 / 0.9), rgb(21 34 45 / 0.9));
-    --viewer-placeholder: light-dark(#e4eef5, #1c2a36);
-    margin: 1.5rem 0;
-    color: var(--viewer-ink);
+    margin: 0;
+    color: var(--ink);
   }
 
   .stage {
     position: relative;
     height: var(--stage-height);
-    border-radius: 0.75rem;
+    border-radius: inherit;
     overflow: hidden;
-    background: var(--viewer-stage);
-    box-shadow: inset 0 0 0 1px var(--viewer-line);
+    background: #ffffff;
+  }
+
+  .floor {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 22%;
+    background: linear-gradient(to bottom, rgb(238 246 252 / 0), #eef6fc 60%);
+    pointer-events: none;
   }
 
   canvas.gl {
+    position: relative;
     display: block;
     width: 100%;
     height: 100%;
     opacity: 0;
-    transition: opacity 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition: opacity 320ms var(--ease-out);
     cursor: grab;
+    touch-action: pan-y;
+  }
+
+  [data-pickable] canvas.gl {
+    cursor: pointer;
   }
 
   canvas.gl:active {
@@ -277,57 +282,48 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
     opacity: 1;
   }
 
-  canvas.fallback {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    background: var(--viewer-stage);
-  }
-
   .placeholder {
     position: absolute;
-    inset: 8% 0 4%;
+    inset: 6% 0 3%;
     display: grid;
     place-items: center;
     pointer-events: none;
-    transition: opacity 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition: opacity 320ms var(--ease-out);
+  }
+
+  .placeholder svg,
+  .placeholder img {
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
   }
 
   .placeholder svg {
-    height: 100%;
-    fill: var(--viewer-placeholder);
+    fill: #e4eef6;
     animation: breathe 1.6s ease-in-out infinite alternate;
   }
 
-  [data-state='ready'] .placeholder,
-  [data-state='fallback'] .placeholder {
+  [data-state='ready'] .placeholder {
     opacity: 0;
   }
 
   .status {
     position: absolute;
-    inset: auto 0 0.75rem;
+    inset: auto 16px 72px;
     margin: 0;
     text-align: center;
-    font-size: 0.8125rem;
-    color: var(--viewer-muted);
+    font-size: 13px;
+    color: var(--muted);
   }
 
   .status:empty {
     display: none;
   }
 
-  [data-state='fallback'] .status {
-    inset: 0.75rem 3rem auto;
-  }
-
-  /* Controls float over the canvas corners and appear once the model is ready. */
   .controls {
     visibility: hidden;
     opacity: 0;
-    transition: opacity 200ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition: opacity 200ms var(--ease-out);
   }
 
   [data-state='ready'] .controls {
@@ -335,225 +331,157 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
     opacity: 1;
   }
 
-  button {
-    font: inherit;
-    cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-  }
-
-  button:focus-visible {
-    outline: 2px solid var(--viewer-accent);
-    outline-offset: 2px;
-  }
-
-  .chip,
-  .views {
+  .toolbar {
     position: absolute;
-    border: 1px solid var(--viewer-line);
-    border-radius: 999px;
-    background: var(--viewer-surface);
-    color: var(--viewer-muted);
-    font-size: 0.75rem;
-    line-height: 1;
+    left: 12px;
+    bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    padding: 3px;
+    background: rgb(255 255 255 / 0.94);
+    border: 1px solid var(--line);
+    border-radius: 12px;
   }
 
-  .chip {
+  .tool {
     display: inline-flex;
     align-items: center;
-    gap: 0.3rem;
-    min-height: 1.75rem;
-    padding: 0 0.65rem;
-    transition:
-      color 150ms ease-out,
-      background-color 150ms ease-out,
-      transform 100ms ease-out;
-  }
-
-  .chip:hover {
-    color: var(--viewer-ink);
-  }
-
-  .chip:active {
-    transform: scale(0.96);
-  }
-
-  .credit {
-    top: 0.5rem;
-    left: 0.5rem;
     justify-content: center;
-    width: 1.75rem;
-    padding: 0;
-    font-size: 0.8125rem;
-  }
-
-  .views {
-    top: 0.5rem;
-    right: 0.5rem;
-    display: inline-flex;
-    padding: 2px;
-  }
-
-  .views button {
-    min-height: calc(1.75rem - 6px);
-    padding: 0 0.55rem;
+    min-width: 44px;
+    height: 44px;
+    padding: 0 6px;
     border: 0;
-    border-radius: 999px;
+    border-radius: 9px;
     background: transparent;
-    color: inherit;
-    font-size: inherit;
-    transition:
-      color 150ms ease-out,
-      background-color 150ms ease-out;
+    color: var(--text);
+    font-size: 14px;
+    transition: background-color 150ms var(--ease-out);
   }
 
-  .views button:hover {
-    color: var(--viewer-ink);
+  .tool:hover {
+    background: var(--tint-2);
   }
 
-  .views button[aria-pressed='true'] {
-    color: var(--viewer-accent);
-    background: var(--viewer-accent-wash);
-    font-weight: 600;
+  .tool .when-paused,
+  .tool[aria-pressed='true'] .when-playing {
+    display: none;
   }
 
-  .views button:focus-visible {
-    outline-offset: 0;
-  }
-
-  .layers-button {
-    right: 0.5rem;
-    bottom: 0.5rem;
-  }
-
-  .layers-button svg {
-    width: 0.875rem;
-    height: 0.875rem;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.3;
-    stroke-linejoin: round;
+  .tool[aria-pressed='true'] .when-paused {
+    display: block;
   }
 
   .press {
-    left: 0.5rem;
-    bottom: 0.5rem;
-    min-width: 4rem;
-    justify-content: center;
-    border-color: var(--viewer-accent);
-    background: var(--viewer-accent);
-    color: light-dark(#ffffff, #0f1820);
+    padding: 0 14px;
+    background: var(--accent);
+    color: #ffffff;
     font-weight: 600;
   }
 
   .press:hover {
-    color: light-dark(#ffffff, #0f1820);
+    background: var(--link-strong);
   }
 
   .press[aria-pressed='true'] {
-    background: var(--viewer-accent-wash);
-    color: var(--viewer-accent);
+    background: var(--tint);
+    color: var(--link-strong);
   }
 
-  .popover {
+  .views {
+    display: flex;
+    gap: 2px;
+    padding: 0 2px;
+  }
+
+  .views button {
+    min-width: 44px;
+    height: 38px;
+    padding: 0 10px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--muted);
+    font-size: 13px;
+    transition:
+      background-color 150ms var(--ease-out),
+      color 150ms var(--ease-out);
+  }
+
+  .views button:hover {
+    color: var(--ink);
+  }
+
+  .views button[aria-pressed='true'] {
+    background: var(--tint);
+    color: var(--link-strong);
+    font-weight: 600;
+  }
+
+  .stage :global(.viewer-credit) {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .layers {
     position: fixed;
     inset: auto;
     margin: 0;
-    border: 1px solid var(--viewer-line);
-    border-radius: 0.625rem;
-    background: light-dark(#ffffff, #15222d);
-    color: var(--viewer-ink);
-    box-shadow: 0 8px 24px light-dark(rgb(29 42 54 / 0.12), rgb(0 0 0 / 0.4));
+    padding: 4px;
+    min-width: 128px;
+    border: 1px solid var(--line-2);
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: var(--shadow-pop);
     opacity: 0;
-    transform: translateY(-4px);
     transition:
-      opacity 160ms ease-out,
-      transform 160ms ease-out,
+      opacity 160ms var(--ease-out),
       overlay 160ms allow-discrete,
       display 160ms allow-discrete;
   }
 
-  .popover:popover-open {
+  .layers:popover-open {
+    display: grid;
     opacity: 1;
-    transform: none;
   }
 
   @starting-style {
-    .popover:popover-open {
+    .layers:popover-open {
       opacity: 0;
-      transform: translateY(-4px);
     }
-  }
-
-  .layers {
-    display: none;
-    padding: 0.25rem;
-    min-width: 7.5rem;
-  }
-
-  .layers:popover-open {
-    display: grid;
   }
 
   .layers button {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    min-height: 2rem;
-    padding: 0 0.625rem;
+    gap: 10px;
+    min-height: 44px;
+    padding: 0 12px;
     border: 0;
-    border-radius: 0.375rem;
+    border-radius: 8px;
     background: transparent;
-    color: var(--viewer-ink);
-    font-size: 0.8125rem;
+    font-size: 14px;
     text-align: left;
   }
 
   .layers button:hover {
-    background: var(--viewer-accent-wash);
-  }
-
-  .layers button:focus-visible {
-    outline-offset: -2px;
+    background: var(--tint-2);
   }
 
   .check {
-    width: 0.875rem;
-    height: 0.875rem;
-    border: 1.5px solid var(--viewer-muted);
-    border-radius: 0.25rem;
+    width: 16px;
+    height: 16px;
+    border: 1.5px solid var(--muted);
+    border-radius: 4px;
   }
 
   .layers button[aria-pressed='true'] .check {
-    border-color: var(--viewer-accent);
+    border-color: var(--accent);
     background:
-      center / 0.625rem no-repeat
+      center / 11px no-repeat
         url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M1.5 5.2 4 7.5 8.5 2.5' fill='none' stroke='white' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"),
-      var(--viewer-accent);
-  }
-
-  .attribution {
-    max-width: min(20rem, calc(100vw - 12px));
-    padding: 0.75rem 0.875rem;
-    font-size: 0.75rem;
-    line-height: 1.6;
-  }
-
-  .attribution p {
-    margin: 0;
-  }
-
-  .attribution p + p {
-    margin-top: 0.375rem;
-  }
-
-  .attribution a {
-    color: var(--viewer-accent);
-  }
-
-  figcaption {
-    margin: 0.5rem 0 0;
-    font-size: 0.875rem;
-    color: var(--viewer-muted);
+      var(--accent);
   }
 
   @keyframes breathe {
@@ -565,15 +493,15 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
     }
   }
 
+  @media (max-width: 560px) {
+    .views button {
+      padding: 0 8px;
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .placeholder svg {
       animation: none;
-    }
-    canvas.gl,
-    .placeholder,
-    .controls,
-    .popover {
-      transition: none;
     }
   }
 </style>

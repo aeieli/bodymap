@@ -1,0 +1,122 @@
+---
+// The one place attribution appears on a page; every © button opens it.
+---
+
+<div id="credits" class="credits" popover role="dialog" aria-labelledby="credits-title">
+  <div class="head">
+    <h2 id="credits-title">版权与署名</h2>
+    <button type="button" class="icon-button" popovertarget="credits" popovertargetaction="hide" aria-label="关闭">
+      <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+  <section>
+    <h3>三维人体模型</h3>
+    <p>改编自 Z-Anatomy，CC BY-SA 4.0；原始几何数据 BodyParts3D © DBCLS，CC BY 4.0。本站做了筛选、减面和格式转换。</p>
+  </section>
+  <section>
+    <h3>文字内容</h3>
+    <p>本站转述整理，每页的参考来源列在内容来源页。</p>
+  </section>
+  <div class="links">
+    <a href="/models/LICENSE.txt">许可全文</a>
+    <a href="/credits/">内容来源</a>
+  </div>
+</div>
+
+<script>
+  import { anchorPopover } from '../../client/popover';
+
+  const panel = document.getElementById('credits');
+  if (panel) anchorPopover(panel);
+</script>
+
+<style>
+  .credits {
+    position: fixed;
+    inset: auto;
+    margin: 0;
+    width: min(340px, calc(100vw - 16px));
+    padding: 18px 20px;
+    border: 1px solid var(--line-2);
+    border-radius: 16px;
+    background: #ffffff;
+    color: var(--ink);
+    box-shadow: var(--shadow-pop);
+    flex-direction: column;
+    gap: 12px;
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+    transform-origin: bottom right;
+    transition:
+      opacity 180ms var(--ease-out),
+      transform 180ms var(--ease-out),
+      overlay 180ms allow-discrete,
+      display 180ms allow-discrete;
+  }
+
+  .credits:popover-open {
+    display: flex;
+    opacity: 1;
+    transform: none;
+  }
+
+  @starting-style {
+    .credits:popover-open {
+      opacity: 0;
+      transform: translateY(6px) scale(0.98);
+    }
+  }
+
+  @media (max-width: 560px) {
+    .credits {
+      left: 8px;
+      right: 8px;
+      bottom: 8px;
+      width: auto;
+      transform-origin: bottom center;
+    }
+  }
+
+  .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: -8px -12px -4px 0;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--text);
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  p {
+    margin: 0;
+  }
+
+  .links {
+    display: flex;
+    gap: 16px;
+    font-size: 13px;
+  }
+
+  .links a {
+    padding: 8px 0;
+  }
+</style>

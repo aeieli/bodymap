@@ -1,0 +1,114 @@
+import { search, type SearchEntry, type SearchKind } from '../domain/search';
+
+const KIND_ZH: Readonly<Record<SearchKind, string>> = { symptom: '症状', disease: '疾病', pain: '疼痛词典' };
+
+let entries: SearchEntry[] | null = null;
+
+function index(): SearchEntry[] {
+  entries ??= JSON.parse(document.getElementById('search-index')?.textContent ?? '[]') as SearchEntry[];
+  return entries;
+}
+
+function option(entry: SearchEntry, id: string): HTMLLIElement {
+  const item = document.createElement('li');
+  item.role = 'option';
+  item.id = id;
+  item.ariaSelected = 'false';
+  const link = document.createElement('a');
+  link.href = entry.href;
+  link.tabIndex = -1;
+  const main = document.createElement('span');
+  main.className = 'main';
+  const label = document.createElement('span');
+  label.className = 'label';
+  label.textContent = entry.label;
+  const kind = document.createElement('span');
+  kind.className = 'kind';
+  kind.textContent = KIND_ZH[entry.kind];
+  main.append(label, kind);
+  link.append(main);
+  if (entry.hint) {
+    const hint = document.createElement('span');
+    hint.className = 'hint';
+    hint.textContent = entry.hint;
+    link.append(hint);
+  }
+  item.append(link);
+  return item;
+}
+
+/** Wires one search box: a combobox input and its listbox of results. */
+export function mountSearch(root: HTMLElement): void {
+  const input = root.querySelector('input')!;
+  const list = root.querySelector<HTMLUListElement>('[role="listbox"]')!;
+  const form = root.closest('form');
+  let results: SearchEntry[] = [];
+  let active = -1;
+
+  const setActive = (next: number) => {
+    active = next;
+    [...list.children].forEach((child, i) => child.setAttribute('aria-selected', String(i === active)));
+    const current = list.children[active];
+    if (current) input.setAttribute('aria-activedescendant', current.id);
+    else input.removeAttribute('aria-activedescendant');
+  };
+
+  const close = () => {
+    list.hidden = true;
+    input.setAttribute('aria-expanded', 'false');
+    setActive(-1);
+  };
+
+  const render = () => {
+    const text = input.value.trim();
+    results = search(index(), text);
+    list.replaceChildren();
+    if (!text) return close();
+    if (results.length === 0) {
+      const empty = document.createElement('li');
+      empty.className = 'empty';
+      empty.role = 'presentation';
+      empty.textContent = `没找到“${text}”。换个说法，或者在人体图上点一下部位。`;
+      list.append(empty);
+    } else {
+      results.forEach((entry, i) => list.append(option(entry, `${list.id}-${i}`)));
+    }
+    list.hidden = false;
+    input.setAttribute('aria-expanded', 'true');
+    setActive(results.length ? 0 : -1);
+  };
+
+  const go = () => {
+    const target = results[Math.max(active, 0)];
+    if (target) location.assign(target.href);
+  };
+
+  input.addEventListener('input', render);
+  input.addEventListener('focus', () => input.value.trim() && render());
+  input.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      if (list.hidden) render();
+      if (!results.length) return;
+      event.preventDefault();
+      const step = event.key === 'ArrowDown' ? 1 : -1;
+      setActive((active + step + results.length) % results.length);
+    } else if (event.key === 'Escape' && !list.hidden) {
+      event.preventDefault();
+      close();
+    } else if (event.key === 'Enter' && !form) {
+      event.preventDefault();
+      go();
+    }
+  });
+  form?.addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (!results.length) render();
+    go();
+  });
+  list.addEventListener('pointerdown', (event) => event.preventDefault());
+  root.addEventListener('focusout', (event) => {
+    if (!root.contains(event.relatedTarget as Node | null)) close();
+  });
+}
+
+for (const root of document.querySelectorAll<HTMLElement>('[data-search]')) mountSearch(root);

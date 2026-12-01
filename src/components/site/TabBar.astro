@@ -1,0 +1,71 @@
+---
+import type { Section } from './nav';
+
+interface Props {
+  current?: Section | 'home';
+}
+const { current } = Astro.props;
+const tabs = [
+  { key: 'home', zh: '首页', href: '/', icon: 'M4 11l8-6 8 6v8H4z' },
+  { key: 'symptom', zh: '症状', href: '/find/', icon: 'M15.5 15.5L20 20M17 11a6 6 0 1 1-12 0 6 6 0 0 1 12 0z' },
+  { key: 'disease', zh: '疾病', href: '/diseases/', icon: 'M5 5h6v6H5zM13 5h6v6h-6zM5 13h6v6H5zM13 13h6v6h-6z' },
+  { key: 'pain', zh: '词典', href: '/pain/', icon: 'M4 13c2.5-5 5 5 8 0s5.5 5 8 0' },
+  { key: 'vital', zh: '数值', href: '/vitals/', icon: 'M3 12h4l2-5 4 10 2-5h6' },
+] as const;
+const active = current === 'region' ? 'symptom' : current;
+---
+
+<nav class="tab-bar" aria-label="底部导航">
+  {
+    tabs.map((tab) => (
+      <a href={tab.href} aria-current={tab.key === active ? 'page' : undefined}>
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <path d={tab.icon} fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        {tab.zh}
+      </a>
+    ))
+  }
+</nav>
+
+<style>
+  .tab-bar {
+    display: none;
+  }
+
+  @media (max-width: 820px) {
+    .tab-bar {
+      position: fixed;
+      z-index: var(--z-sticky);
+      left: 0;
+      right: 0;
+      bottom: 0;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      height: calc(60px + env(safe-area-inset-bottom));
+      padding-bottom: env(safe-area-inset-bottom);
+      background: rgb(255 255 255 / 0.94);
+      backdrop-filter: saturate(180%) blur(12px);
+      border-top: 1px solid var(--line);
+    }
+
+    :global(body) {
+      padding-bottom: calc(60px + env(safe-area-inset-bottom));
+    }
+  }
+
+  a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    font-size: 11px;
+    color: var(--muted);
+  }
+
+  a[aria-current='page'] {
+    color: var(--link);
+    font-weight: 600;
+  }
+</style>

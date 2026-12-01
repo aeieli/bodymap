@@ -1,0 +1,155 @@
+---
+interface Props {
+  id: string;
+  placeholder: string;
+  size?: 'sm' | 'lg';
+  label?: string;
+}
+const { id, placeholder, size = 'sm', label = '搜索症状或疾病' } = Astro.props;
+---
+
+<div class="search" data-search data-size={size}>
+  <label class="box">
+    <svg width={size === 'lg' ? 20 : 16} height={size === 'lg' ? 20 : 16} viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle>
+      <path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+    <span class="visually-hidden">{label}</span>
+    <input
+      type="search"
+      placeholder={placeholder}
+      role="combobox"
+      aria-expanded="false"
+      aria-controls={`${id}-list`}
+      aria-autocomplete="list"
+      autocomplete="off"
+      enterkeyhint="search"
+    />
+  </label>
+  <ul id={`${id}-list`} role="listbox" aria-label="搜索结果" hidden></ul>
+</div>
+
+<script>
+  import '../../client/search-box';
+</script>
+
+<style>
+  .search {
+    position: relative;
+    min-width: 0;
+  }
+
+  .box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 44px;
+    padding: 0 14px;
+    border: 1px solid var(--line-2);
+    border-radius: 10px;
+    background: var(--wash-2);
+    color: var(--muted);
+    transition:
+      border-color 150ms var(--ease-out),
+      box-shadow 150ms var(--ease-out);
+  }
+
+  .box:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgb(30 120 194 / 0.15);
+    background: #ffffff;
+  }
+
+  [data-size='lg'] .box {
+    height: 56px;
+    padding: 0 18px;
+    gap: 10px;
+    border-color: var(--line-3);
+    border-radius: 14px;
+    background: #ffffff;
+    color: #2b8fd6;
+  }
+
+  input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font: inherit;
+    font-size: 16px;
+    color: var(--ink);
+  }
+
+  [data-size='lg'] input {
+    font-size: 17px;
+  }
+
+  input::-webkit-search-cancel-button {
+    cursor: pointer;
+  }
+
+  [role='listbox'] {
+    position: absolute;
+    z-index: var(--z-dropdown);
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    min-width: 280px;
+    max-height: min(420px, 60vh);
+    overflow: auto;
+    margin: 0;
+    padding: 6px;
+    list-style: none;
+    background: #ffffff;
+    border: 1px solid var(--line-2);
+    border-radius: 14px;
+    box-shadow: var(--shadow-pop);
+  }
+
+  [role='listbox'] :global(a) {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    color: var(--ink);
+  }
+
+  [role='listbox'] :global([aria-selected='true'] a),
+  [role='listbox'] :global(a:hover) {
+    background: var(--row-hover);
+  }
+
+  [role='listbox'] :global(.main) {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  [role='listbox'] :global(.label) {
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  [role='listbox'] :global(.kind) {
+    flex: none;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  [role='listbox'] :global(.hint) {
+    font-size: 13px;
+    color: var(--muted);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  [role='listbox'] :global(.empty) {
+    padding: 12px;
+    font-size: 14px;
+    color: var(--text);
+  }
+</style>
