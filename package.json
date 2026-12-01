@@ -14,7 +14,8 @@
     "model:build": "sh scripts/model/build.sh",
     "check:model": "node scripts/model/check-model.mjs",
     "clips:build": "node scripts/clips/render-clips.mjs",
-    "check:pages": "node scripts/seo/check-pages.mjs"
+    "check:pages": "node scripts/seo/check-pages.mjs",
+    "seo:lastmod": "node scripts/seo/stamp-lastmod.mjs"
   },
   "dependencies": {
     "astro": "^7.4.13",

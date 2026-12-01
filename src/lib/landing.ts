@@ -1,0 +1,131 @@
+import type { ContentIndex } from '../domain/content-index';
+import { DEPARTMENT_IDS, type DepartmentId } from '../domain/departments';
+import type { Content } from '../domain/schema';
+import { URGENCIES, type Disease, type Exam, type Symptom } from '../domain/types';
+
+// What the symptom, department and exam landing pages show, derived from the diseases that reference each one.
+
+export interface Tally<T> {
+  item: T;
+  /** How many of the page's diseases reference it. */
+  count: number;
+}
+
+/** A warning sign as one or more diseases word it, listed once with every disease that lists it. */
+export interface Attributed {
+  text: string;
+  diseases: readonly Disease[];
+}
+
+type Indexed = Pick<Content, 'symptoms' | 'exams' | 'diseases'> & { index: ContentIndex };
+
+const URGENCY_RANK = new Map(URGENCIES.map((u, i) => [u, i]));
+const byName = new Intl.Collator('zh-Hans-CN');
+
+/** Emergency first, then soon, then routine; equal urgency by Chinese name, so the order never shuffles. */
+export function byUrgency(diseases: readonly Disease[]): Disease[] {
+  return [...diseases].sort((a, b) => URGENCY_RANK.get(a.urgency)! - URGENCY_RANK.get(b.urgency)! || byName.compare(a.zh, b.zh));
+}
+
+/** Counts each referenced item across the diseases, most first; ties keep the order of `items`. */
+export function tally<T extends { id: string }>(diseases: readonly Disease[], refs: (d: Disease) => readonly string[], items: readonly T[], skip?: string): Tally<T>[] {
+  const counts = new Map<string, number>();
+  for (const disease of diseases) {
+    for (const id of new Set(refs(disease))) if (id !== skip) counts.set(id, (counts.get(id) ?? 0) + 1);
+  }
+  return items
+    .filter((item) => counts.has(item.id))
+    .map((item) => ({ item, count: counts.get(item.id)! }))
+    .sort((a, b) => b.count - a.count);
+}
+
+export function mergeSigns(diseases: readonly Disease[], pick: (d: Disease) => readonly string[]): Attributed[] {
+  const merged = new Map<string, Disease[]>();
+  for (const disease of diseases) {
+    for (const text of pick(disease)) merged.set(text, [...(merged.get(text) ?? []), disease]);
+  }
+  return [...merged].map(([text, list]) => ({ text, diseases: list }));
+}
+
+export interface Department {
+  id: DepartmentId;
+}
+export const DEPARTMENTS: readonly Department[] = DEPARTMENT_IDS.map((id) => ({ id }));
+
+export interface SymptomLanding {
+  diseases: Disease[];
+  departments: Tally<Department>[];
+  exams: Tally<Exam>[];
+  emergency: Attributed[];
+  soon: Attributed[];
+  /** Other symptoms these diseases list, most shared first. */
+  nearby: Tally<Symptom>[];
+}
+
+export function symptomLanding(symptom: Symptom, content: Indexed): SymptomLanding {
+  const diseases = byUrgency(content.index.bySymptom.get(symptom.id) ?? []);
+  return {
+    diseases,
+    departments: tally(diseases, (d) => d.departments, DEPARTMENTS),
+    exams: tally(diseases, (d) => d.exams, content.exams),
+    emergency: mergeSigns(diseases, (d) => d.redFlags),
+    soon: mergeSigns(diseases, (d) => d.seeDoctorSoon),
+    nearby: tally(diseases, (d) => d.symptoms.map((s) => s.symptom), content.symptoms, symptom.id),
+  };
+}
+
+/** Why a disease lists this symptom, in the disease's own words; the symptom's name when it gave none. */
+export function symptomNote(disease: Disease, symptomId: string): string | null {
+  return disease.symptoms.find((s) => s.symptom === symptomId)?.note ?? null;
+}
+
+// Where a department sits in a disease's list of departments to try. Disease.departments puts 急诊 first exactly when
+// the disease is an emergency, and lists 急诊 later when only a severe episode needs it.
+export type DepartmentRole = 'first' | 'after-emergency' | 'alternative' | 'when-severe';
+
+export function departmentRole(disease: Disease, id: DepartmentId): DepartmentRole {
+  const i = disease.departments.indexOf(id);
+  if (i === 0) return 'first';
+  if (id === 'emergency') return 'when-severe';
+  if (i === 1 && disease.departments[0] === 'emergency') return 'after-emergency';
+  return 'alternative';
+}
+
+export interface DepartmentLanding {
+  diseases: { disease: Disease; role: DepartmentRole }[];
+  symptoms: Tally<Symptom>[];
+  exams: Tally<Exam>[];
+  emergency: Attributed[];
+  /** Other departments the same diseases list. */
+  alongside: Tally<Department>[];
+}
+
+export function departmentLanding(id: DepartmentId, content: Indexed): DepartmentLanding {
+  const diseases = byUrgency(content.index.byDepartment.get(id) ?? []);
+  return {
+    diseases: diseases.map((disease) => ({ disease, role: departmentRole(disease, id) })),
+    symptoms: tally(diseases, (d) => d.symptoms.map((s) => s.symptom), content.symptoms),
+    exams: tally(diseases, (d) => d.exams, content.exams),
+    emergency: mergeSigns(diseases, (d) => d.redFlags),
+    alongside: tally(diseases, (d) => d.departments, DEPARTMENTS, id),
+  };
+}
+
+export interface ExamLanding {
+  /** `first` when the disease lists this exam as the usual first one. */
+  diseases: { disease: Disease; first: boolean }[];
+  symptoms: Tally<Symptom>[];
+  departments: Tally<Department>[];
+  /** Other exams the same diseases list. */
+  alongside: Tally<Exam>[];
+}
+
+export function examLanding(exam: Exam, content: Indexed): ExamLanding {
+  const diseases = byUrgency(content.index.byExam.get(exam.id) ?? []);
+  return {
+    diseases: diseases.map((disease) => ({ disease, first: disease.exams[0] === exam.id })),
+    symptoms: tally(diseases, (d) => d.symptoms.map((s) => s.symptom), content.symptoms),
+    departments: tally(diseases, (d) => d.departments, DEPARTMENTS),
+    alongside: tally(diseases, (d) => d.exams, content.exams, exam.id),
+  };
+}
