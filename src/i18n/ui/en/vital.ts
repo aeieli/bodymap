@@ -7,7 +7,7 @@ export const vital: Dict['vital'] = {
   list,
   phrases: (items) => list(items.map((item, i) => (i === 0 ? item : lower(item)))),
   feelings: (items) => items.map((item, i) => (i === 0 ? item : lower(item))).join('; '),
-  shortUnit: (unit) => unit.split(';')[0]!,
+  shortUnit: (unit) => unit.split(';')[0]!.replace(/\s*\([^()]*\)$/, ''),
   measuresDirectly: (devices) => `Measures it: ${devices}`,
   hintOnly: (devices) => `Hints only: ${devices}`,
   index: {
