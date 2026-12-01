@@ -332,7 +332,7 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
     background: transparent;
     color: var(--text-2);
     font-size: 15px;
-    transition: color 150ms var(--ease-out);
+    transition: color var(--dur-fast) var(--ease-out);
   }
 
   [role='tab']:hover {
@@ -468,7 +468,7 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
     background: #ffffff;
     color: var(--ink);
     font-size: 14px;
-    transition: border-color 150ms var(--ease-out);
+    transition: border-color var(--dur-fast) var(--ease-out);
   }
 
   .item:hover {

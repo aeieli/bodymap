@@ -29,7 +29,16 @@
   --pain-ink: #b4441c;
   --shadow-pop: 0 16px 40px rgb(15 42 61 / 0.14);
   --shadow-card: 0 8px 24px rgb(15 42 61 / 0.08);
+  /* Motion: one set of durations and curves for the whole site; src/client/motion.ts mirrors them for scripts. */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 320ms;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+  --rise: 8px;
+  --press: 0.97;
+  --pop-scale: 0.96;
   --page: 1240px;
   --gutter: 24px;
   --z-sticky: 10;
@@ -169,7 +178,7 @@ input::placeholder {
   border-radius: 10px;
   background: transparent;
   color: var(--text);
-  transition: background-color 150ms var(--ease-out);
+  transition: background-color var(--dur-fast) var(--ease-out);
 }
 
 .icon-button:hover {
@@ -189,8 +198,8 @@ input::placeholder {
   background: #ffffff;
   color: var(--muted);
   transition:
-    border-color 150ms var(--ease-out),
-    transform 100ms ease-out;
+    border-color var(--dur-fast) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out);
 }
 
 .round-button:hover {
@@ -200,15 +209,49 @@ input::placeholder {
 
 .round-button:active,
 .icon-button:active {
-  transform: scale(0.96);
+  transform: scale(var(--press));
 }
 
+/*
+ * Popovers grow from the control that opened them (popover.ts sets --pop-origin to that button) and leave a little
+ * faster than they came.
+ */
+.pop {
+  opacity: 0;
+  transform: scale(var(--pop-scale));
+  transform-origin: var(--pop-origin, top right);
+  transition:
+    opacity var(--dur-fast) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out),
+    overlay var(--dur-fast) allow-discrete,
+    display var(--dur-fast) allow-discrete;
+}
+
+.pop:popover-open {
+  opacity: 1;
+  transform: none;
+  transition-duration: var(--dur-base);
+}
+
+@starting-style {
+  .pop:popover-open {
+    opacity: 0;
+    transform: scale(var(--pop-scale));
+  }
+}
+
+/* Less motion: nothing slides, scales or loops; colour and opacity changes stay, because they still say what changed. */
 @media (prefers-reduced-motion: reduce) {
+  :root {
+    --rise: 0px;
+    --press: 1;
+    --pop-scale: 1;
+  }
   *,
   *::before,
   *::after {
-    transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
   }
 }
