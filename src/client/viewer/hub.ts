@@ -94,6 +94,12 @@ class Hub {
     this.renderer.setAnimationLoop(this.tick);
   }
 
+  /** Draws one surface now, outside the loop, so offline capture gets exactly the frame it asked for. */
+  drawNow(surface: Surface): void {
+    this.fit(surface);
+    surface.draw(this.renderer);
+  }
+
   dispose(): void {
     this.renderer.setAnimationLoop(null);
     document.removeEventListener('visibilitychange', this.onVisibility);
