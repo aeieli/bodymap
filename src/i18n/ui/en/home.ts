@@ -2,8 +2,8 @@ import type { Dict } from '../types';
 
 const and = new Intl.ListFormat('en-GB', { type: 'conjunction' });
 const or = new Intl.ListFormat('en-GB', { type: 'disjunction' });
-// "Dizziness" reads as "dizziness" mid-sentence; a word like "AFib" keeps its capitals.
-const inSentence = (word: string) => (/^[A-Z][a-z]/.test(word) ? word[0]!.toLowerCase() + word.slice(1) : word);
+// "Dizziness" reads as "dizziness" mid-sentence; "GERD" and "Bell's palsy" keep their capitals.
+const inSentence = (word: string) => (/^[A-Z][a-z]*\b(?!['’])/.test(word) ? word[0]!.toLowerCase() + word.slice(1) : word);
 
 export const home: Dict['home'] = {
   title: 'Where does it hurt? Find possible causes on a 3D body',
@@ -12,10 +12,10 @@ export const home: Dict['home'] = {
   kicker: 'Health basics · Pain you can see',
   heading: { first: 'Where does it hurt?', rest: 'See what your body is telling you' },
   lede: 'Tap a spot on the body or type a symptom to see which conditions it may be linked to, which doctor to see and what tests are usual. You can also start from a condition and see how it usually shows up.',
-  search: { placeholder: 'Try: belly pain, dizziness, chest tightness', label: 'Type a symptom', button: 'Search' },
+  search: { placeholder: 'Try: belly pain, dizziness', label: 'Type a symptom', button: 'Search' },
   popular: 'Often looked up',
   viewerLabel: '3D body model. Tap a spot to see common problems there',
-  regionLine: (names) => `Common causes here: ${or.format(names)}`,
+  regionLine: (names) => `Common causes here: ${or.format(names.map(inSentence))}`,
   regionGo: 'See possible causes →',
   hint: 'Tap the body to see common problems in that spot',
   tip: '{name} · tap to look up',
