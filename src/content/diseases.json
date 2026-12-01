@@ -1,0 +1,77 @@
+[
+  {
+    "id": "lumbar-disc-herniation",
+    "zh": "腰椎间盘突出症",
+    "en": "Lumbar disc herniation",
+    "system": "骨骼肌肉与神经",
+    "regions": ["lower-back", "buttock", "thigh-back", "calf", "ankle-foot"],
+    "painTypes": ["radiating-pain"],
+    "vitals": [],
+    "signs": [
+      "痛多在一侧的臀部和腿后侧，常延伸到脚和脚趾",
+      "痛感尖锐或像烧灼，活动、咳嗽、打喷嚏时加重",
+      "腿上可能刺痛、发麻或无力",
+      "也可以有腰痛，但通常不如腿痛重"
+    ],
+    "redFlags": [
+      "两条腿都出现坐骨神经痛",
+      "双腿麻木或无力很重，或越来越重",
+      "会阴部或肛门周围发麻",
+      "排尿困难、尿不出来或控制不住小便",
+      "感觉不到便意或控制不住大便"
+    ],
+    "sources": [
+      { "title": "NHS: Sciatica", "url": "https://www.nhs.uk/conditions/sciatica/" },
+      {
+        "title": "Murphy DR et al. Pain patterns and descriptions in patients with radicular pain: Does the pain necessarily follow a specific dermatome? (2009)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2753622/"
+      }
+    ]
+  },
+  {
+    "id": "kidney-stone",
+    "zh": "肾结石（肾绞痛）",
+    "en": "Kidney stone (renal colic)",
+    "system": "泌尿系统",
+    "regions": ["flank-l", "llq", "groin"],
+    "painTypes": ["colic"],
+    "vitals": [],
+    "signs": [
+      "痛多从一侧腰部或侧腹开始，向前下方传到腹股沟，男性可到睾丸",
+      "痛一阵一阵来，剧痛一段时间后会减轻甚至暂时消失",
+      "可伴恶心、呕吐、尿频、尿液混浊",
+      "小结石常常没有症状，自己排出也察觉不到"
+    ],
+    "redFlags": [
+      "疼痛剧烈难忍",
+      "发热，或一阵冷一阵热、寒战"
+    ],
+    "sources": [
+      { "title": "NHS: Kidney stones, symptoms", "url": "https://www.nhs.uk/conditions/kidney-stones/symptoms/" },
+      { "title": "StatPearls: Acute Renal Colic", "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK431091/" }
+    ]
+  },
+  {
+    "id": "appendicitis",
+    "zh": "急性阑尾炎",
+    "en": "Acute appendicitis",
+    "system": "消化系统",
+    "regions": ["periumbilical", "rlq"],
+    "painTypes": ["rebound-tenderness"],
+    "vitals": [],
+    "signs": [
+      "痛常先出现在肚脐周围，几小时后转到右下腹并加重",
+      "走动、咳嗽或按压时更痛，蜷起双腿可能稍微好受些",
+      "可有恶心、呕吐、没胃口、发热、腹泻或便秘",
+      "儿童、孕妇和老人的痛可能较轻、来得较慢或位置不典型"
+    ],
+    "redFlags": [
+      "腹痛剧烈",
+      "意识模糊、皮肤发花或比平时苍白、呼吸困难（可能是脓毒症）"
+    ],
+    "sources": [
+      { "title": "NHS: Appendicitis", "url": "https://www.nhs.uk/conditions/appendicitis/" },
+      { "title": "Wikipedia: Blumberg's sign", "url": "https://en.wikipedia.org/wiki/Blumberg%27s_sign" }
+    ]
+  }
+]

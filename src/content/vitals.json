@@ -1,0 +1,126 @@
+[
+  {
+    "id": "blood-pressure",
+    "zh": "血压",
+    "en": "Blood pressure",
+    "unit": "mmHg",
+    "bands": [
+      {
+        "label": "正常（美国心脏协会分级）",
+        "range": "收缩压 < 120 且舒张压 < 80",
+        "severity": "normal",
+        "feelings": ["通常没有感觉"],
+        "regions": []
+      },
+      {
+        "label": "血压偏高",
+        "range": "收缩压 120–129 且舒张压 < 80",
+        "severity": "elevated",
+        "feelings": ["通常没有感觉"],
+        "regions": []
+      },
+      {
+        "label": "高血压 1 期",
+        "range": "收缩压 130–139 或舒张压 80–89",
+        "severity": "high",
+        "feelings": ["通常没有感觉"],
+        "regions": []
+      },
+      {
+        "label": "高血压 2 期",
+        "range": "收缩压 ≥ 140 或舒张压 ≥ 90",
+        "severity": "high",
+        "feelings": ["通常没有感觉"],
+        "regions": []
+      },
+      {
+        "label": "高血压急症",
+        "range": "收缩压 > 180 和/或舒张压 > 120，并伴有症状",
+        "severity": "critical",
+        "feelings": ["胸痛", "气短", "背痛", "麻木或无力", "视物改变", "说话困难"],
+        "regions": ["chest-center", "upper-back", "eye", "whole-body"]
+      }
+    ],
+    "devices": [
+      {
+        "name": "Apple Watch",
+        "feature": "高血压通知",
+        "measuresDirectly": false,
+        "notes": "用光学心率传感器的数据，以 30 天为一个周期分析，发现可能的高血压模式时提醒；不给出血压数值。需要 Series 9、Ultra 2 或更新的机型，使用者需年满 22 岁、未确诊高血压且不在孕期。没收到提醒不代表没有高血压。"
+      },
+      {
+        "name": "袖带式电子血压计",
+        "feature": "测量收缩压和舒张压",
+        "measuresDirectly": true,
+        "notes": "收到 Apple Watch 高血压通知后，Apple 建议用第三方袖带血压计连续记录 7 天，再拿给医生看。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "American Heart Association: Understanding Blood Pressure Readings",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings"
+      },
+      { "title": "Apple Support: Hypertension notifications on your Apple Watch", "url": "https://support.apple.com/117296" }
+    ]
+  },
+  {
+    "id": "heart-rate",
+    "zh": "心率",
+    "en": "Heart rate",
+    "unit": "次/分",
+    "bands": [
+      {
+        "label": "训练有素的运动员",
+        "range": "静息 40–60",
+        "severity": "normal",
+        "feelings": [],
+        "regions": []
+      },
+      {
+        "label": "成人正常静息心率",
+        "range": "静息 60–100",
+        "severity": "normal",
+        "feelings": [],
+        "regions": ["wrist-hand-l", "throat"]
+      },
+      {
+        "label": "静息心率持续偏快",
+        "range": "静息时持续 > 100",
+        "severity": "elevated",
+        "feelings": [],
+        "regions": []
+      },
+      {
+        "label": "静息心率持续偏慢（非运动员）",
+        "range": "静息时持续 < 60",
+        "severity": "low",
+        "feelings": [],
+        "regions": []
+      }
+    ],
+    "devices": [
+      {
+        "name": "手指摸脉",
+        "feature": "在手腕拇指侧或颈侧计数脉搏",
+        "measuresDirectly": true,
+        "notes": "先静坐 10 分钟，数满 1 分钟，或数 30 秒再乘 2。摸颈部时一次只按一侧。"
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "心率 App 与高/低心率通知",
+        "measuresDirectly": true,
+        "notes": "可以自己设定高、低心率阈值，心率持续越过阈值时提醒。需要 Series 1 或更新的机型，13 岁以上。Apple Watch 不能检测心脏病发作，出现胸痛、胸闷要立即呼叫急救。"
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "心律不齐通知",
+        "measuresDirectly": false,
+        "notes": "在静止时不定期检查心律，多次确认后才提示可能有房颤。它不是持续监测，有房颤的人也可能收不到提醒；不适用于 22 岁以下或已确诊房颤的人。"
+      }
+    ],
+    "sources": [
+      { "title": "MedlinePlus: Pulse", "url": "https://medlineplus.gov/ency/article/003399.htm" },
+      { "title": "Apple Support: Heart health notifications on your Apple Watch", "url": "https://support.apple.com/en-us/120276" }
+    ]
+  }
+]
