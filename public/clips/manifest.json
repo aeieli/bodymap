@@ -1,0 +1,229 @@
+{
+  "pain": {
+    "radiating-pain": {
+      "webm": "/clips/pain/radiating-pain.webm",
+      "mp4": "/clips/pain/radiating-pain.mp4",
+      "poster": "/clips/pain/radiating-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 3
+    },
+    "referred-pain": {
+      "webm": "/clips/pain/referred-pain.webm",
+      "mp4": "/clips/pain/referred-pain.mp4",
+      "poster": "/clips/pain/referred-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 4
+    },
+    "spreading-pain": {
+      "webm": "/clips/pain/spreading-pain.webm",
+      "mp4": "/clips/pain/spreading-pain.mp4",
+      "poster": "/clips/pain/spreading-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 6
+    },
+    "tenderness": {
+      "webm": "/clips/pain/tenderness.webm",
+      "mp4": "/clips/pain/tenderness.mp4",
+      "poster": "/clips/pain/tenderness.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 3.2
+    },
+    "rebound-tenderness": {
+      "webm": "/clips/pain/rebound-tenderness.webm",
+      "mp4": "/clips/pain/rebound-tenderness.mp4",
+      "poster": "/clips/pain/rebound-tenderness.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 5.2
+    },
+    "percussion-tenderness": {
+      "webm": "/clips/pain/percussion-tenderness.webm",
+      "mp4": "/clips/pain/percussion-tenderness.mp4",
+      "poster": "/clips/pain/percussion-tenderness.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 3.2
+    },
+    "colic": {
+      "webm": "/clips/pain/colic.webm",
+      "mp4": "/clips/pain/colic.mp4",
+      "poster": "/clips/pain/colic.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 8
+    },
+    "distending-pain": {
+      "webm": "/clips/pain/distending-pain.webm",
+      "mp4": "/clips/pain/distending-pain.mp4",
+      "poster": "/clips/pain/distending-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 5
+    },
+    "stabbing-pain": {
+      "webm": "/clips/pain/stabbing-pain.webm",
+      "mp4": "/clips/pain/stabbing-pain.mp4",
+      "poster": "/clips/pain/stabbing-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 8
+    },
+    "burning-pain": {
+      "webm": "/clips/pain/burning-pain.webm",
+      "mp4": "/clips/pain/burning-pain.mp4",
+      "poster": "/clips/pain/burning-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 10
+    },
+    "dull-pain": {
+      "webm": "/clips/pain/dull-pain.webm",
+      "mp4": "/clips/pain/dull-pain.mp4",
+      "poster": "/clips/pain/dull-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 10
+    },
+    "sharp-pain": {
+      "webm": "/clips/pain/sharp-pain.webm",
+      "mp4": "/clips/pain/sharp-pain.mp4",
+      "poster": "/clips/pain/sharp-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 6
+    },
+    "tearing-pain": {
+      "webm": "/clips/pain/tearing-pain.webm",
+      "mp4": "/clips/pain/tearing-pain.mp4",
+      "poster": "/clips/pain/tearing-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 4.5
+    },
+    "throbbing-pain": {
+      "webm": "/clips/pain/throbbing-pain.webm",
+      "mp4": "/clips/pain/throbbing-pain.mp4",
+      "poster": "/clips/pain/throbbing-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 2.4
+    },
+    "lancinating-pain": {
+      "webm": "/clips/pain/lancinating-pain.webm",
+      "mp4": "/clips/pain/lancinating-pain.mp4",
+      "poster": "/clips/pain/lancinating-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 5
+    },
+    "crushing-pain": {
+      "webm": "/clips/pain/crushing-pain.webm",
+      "mp4": "/clips/pain/crushing-pain.mp4",
+      "poster": "/clips/pain/crushing-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 6
+    },
+    "vague-pain": {
+      "webm": "/clips/pain/vague-pain.webm",
+      "mp4": "/clips/pain/vague-pain.mp4",
+      "poster": "/clips/pain/vague-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 12
+    },
+    "aching-pain": {
+      "webm": "/clips/pain/aching-pain.webm",
+      "mp4": "/clips/pain/aching-pain.mp4",
+      "poster": "/clips/pain/aching-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 6
+    },
+    "migratory-shifting-pain": {
+      "webm": "/clips/pain/migratory-shifting-pain.webm",
+      "mp4": "/clips/pain/migratory-shifting-pain.mp4",
+      "poster": "/clips/pain/migratory-shifting-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 9.6
+    },
+    "wandering-pain": {
+      "webm": "/clips/pain/wandering-pain.webm",
+      "mp4": "/clips/pain/wandering-pain.mp4",
+      "poster": "/clips/pain/wandering-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 4.6
+    },
+    "traction-pain": {
+      "webm": "/clips/pain/traction-pain.webm",
+      "mp4": "/clips/pain/traction-pain.mp4",
+      "poster": "/clips/pain/traction-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 4
+    },
+    "cramping-pain": {
+      "webm": "/clips/pain/cramping-pain.webm",
+      "mp4": "/clips/pain/cramping-pain.mp4",
+      "poster": "/clips/pain/cramping-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 10
+    },
+    "neuropathic-pain": {
+      "webm": "/clips/pain/neuropathic-pain.webm",
+      "mp4": "/clips/pain/neuropathic-pain.mp4",
+      "poster": "/clips/pain/neuropathic-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 10
+    },
+    "allodynia": {
+      "webm": "/clips/pain/allodynia.webm",
+      "mp4": "/clips/pain/allodynia.mp4",
+      "poster": "/clips/pain/allodynia.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 3.2
+    },
+    "hyperalgesia": {
+      "webm": "/clips/pain/hyperalgesia.webm",
+      "mp4": "/clips/pain/hyperalgesia.mp4",
+      "poster": "/clips/pain/hyperalgesia.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 3.2
+    },
+    "phantom-limb-pain": {
+      "webm": "/clips/pain/phantom-limb-pain.webm",
+      "mp4": "/clips/pain/phantom-limb-pain.mp4",
+      "poster": "/clips/pain/phantom-limb-pain.webp",
+      "width": 240,
+      "height": 168,
+      "durationSec": 6
+    }
+  },
+  "body": {
+    "front": {
+      "webp": "/clips/body/front.webp",
+      "width": 560,
+      "height": 760
+    },
+    "back": {
+      "webp": "/clips/body/back.webp",
+      "width": 560,
+      "height": 760
+    },
+    "side": {
+      "webp": "/clips/body/side.webp",
+      "width": 560,
+      "height": 760
+    }
+  }
+}
