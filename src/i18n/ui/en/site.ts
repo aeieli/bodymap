@@ -64,7 +64,7 @@ export const site: Dict['site'] = {
   notFound: {
     title: 'Page not found',
     description:
-      'There is nothing at this address. BodyMap helps you look up common conditions by body part or symptom, see which doctor to see and which tests are usual, and watch pain types on a 3D body.',
+      'There is nothing at this address. BodyMap looks up common conditions by body part or symptom, which doctor to see and usual tests, on a 3D body.',
     before: 'There is nothing at this address. You can ',
     home: 'go to the home page',
     middle: ' or ',
