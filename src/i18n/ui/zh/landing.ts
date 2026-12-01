@@ -43,6 +43,9 @@ export const landing = {
     examsMany: '按用到它的病的多少排；每项写明它是查哪种病的。具体做哪项由医生看过后决定。',
     examMeta: (names: readonly string[], plain: string) => `用于查${list(names)}。${plain}`,
     painChip: (card: readonly string[], name: string) => `${card.join('，')}（${name}）`,
+    feelTitle: (symptom: string) => `${symptom}按痛的感觉分`,
+    feelIntro: (symptom: string) =>
+      `同样是${symptom}，痛起来的感觉不同，常见的病也不一样。下面按本站各病页写的痛法归类，一种病可能在几组里。感觉只是线索，要靠医生检查才能确定。`,
     painTitle: '痛起来可能是这些样子',
     painIntro: '点开看三维动画，比一比哪种最像你的痛。',
     nearbyTitle: '常和它一起出现的情况',

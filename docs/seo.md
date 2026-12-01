@@ -29,6 +29,8 @@ Most searches are questions: 右下腹痛是什么原因, 头晕挂什么科, CT
 
 The symptom, department, and exam pages are built from the disease records. `src/lib/landing.ts` derives what each page shows: the related diseases (emergencies first), the departments ranked by how many of those diseases list them, the exams, and the merged emergency signs with the disease each sign comes from. When only one disease leads to a page, the page says so and says that other causes are not covered. Nothing is written for these pages by hand, so they cannot drift from the disease pages.
 
+A pain symptom page also groups its diseases by how the pain feels where the symptom is (`byFeeling`), using the pain type each disease record gives there, so 像火烧的胸痛 and 压着闷的胸痛 each name their causes. The group shows only when it separates causes: at least two feelings and at least two diseases. Exam and pain pages show when to see a doctor (`doctorAdvice`): the merged warning signs of their diseases, or, for a pain term no disease on the site has, the general signs in `src/i18n/ui/<language>/doctor.ts`. A pain page's comparison heading names the term and its nearest confusable term (放射痛和牵涉痛的区别).
+
 `/symptoms/`, `/departments/`, and `/exams/` list every page of their type. The footer links all three, so every public page is at most three clicks from the home page. `npm run check:pages` enforces that limit.
 
 ### Titles and descriptions

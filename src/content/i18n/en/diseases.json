@@ -206,7 +206,8 @@
     "name": "Blood clot in the leg (deep vein thrombosis)",
     "symptomNotes": {
       "leg-pain": "Throbbing pain in one leg, usually the calf",
-      "leg-swelling": "Swelling in the same leg; the skin over the painful area turns red or darker"
+      "leg-swelling": "Swelling in the same leg; the skin over the painful area turns red or darker",
+      "red-swollen-skin": "The skin over the painful area is red or darker and warm, and the same leg swells"
     },
     "signs": [
       "Throbbing pain in one leg (rarely both), usually in the calf or thigh",
@@ -561,7 +562,8 @@
     "symptomNotes": {
       "epigastric-pain": "Sudden, severe, knife-like pain that does not ease; leaning forward or hugging your knees makes it better",
       "flank-pain": "The pain can spread to both sides of the body",
-      "upper-back-pain": "The pain can spread to the back"
+      "upper-back-pain": "The pain can spread to the back",
+      "luq-pain": "Sudden severe pain that can be on one side of the upper belly and does not let up"
     },
     "signs": [
       "Sudden severe belly pain, like being cut with a knife, that does not ease; it can be in the middle of the upper belly, on one side, or across the whole belly",
@@ -601,7 +603,9 @@
       "heartburn": "Burning behind the breastbone and a sour taste in the mouth; worse after eating, lying down or bending over",
       "cough": "A cough that keeps coming back",
       "sore-throat": "A hoarse voice",
-      "bloating": "Burping and bloating"
+      "bloating": "Burping and bloating",
+      "difficulty-swallowing": "Food feels stuck in the throat; see a doctor soon",
+      "chest-pain": "Burning behind the breastbone, worse after eating, lying down or bending over; if it is new, or comes with breathlessness, sweating or pain in the arm or jaw, treat it as a heart problem and get emergency care"
     },
     "signs": [
       "A burning feeling in the middle of the chest, behind the breastbone (heartburn)",
@@ -635,7 +639,9 @@
   "ibs": {
     "name": "Irritable bowel syndrome",
     "symptomNotes": {
-      "lower-abdominal-pain": "Usually in the lower belly; worse after eating and better after a bowel movement"
+      "lower-abdominal-pain": "Usually in the lower belly; worse after eating and better after a bowel movement",
+      "llq-pain": "Belly pain or cramps, can be in the lower left; eases after a poo",
+      "rlq-pain": "Belly pain or cramps, can be in the lower right; eases after a poo"
     },
     "signs": [
       "Belly pain or cramps, usually in the lower belly, worse after eating and better after a bowel movement",
@@ -671,7 +677,12 @@
     "symptomNotes": {
       "flank-pain": "Waves of severe pain in the side or lower back on one side, which can spread down to the groin",
       "frequent-urination": "Needing to pee often",
-      "urine-change": "Cloudy, dark or bloody urine"
+      "urine-change": "Cloudy, dark or bloody urine",
+      "llq-pain": "Pain in one side of the back, below the ribs, spreads down to that side of the lower belly and the groin, in waves",
+      "rlq-pain": "Pain in one side of the back, below the ribs, spreads down to that side of the lower belly and the groin, in waves",
+      "groin-pain": "The pain spreads down from the side to the inner groin",
+      "testicle-pain": "The pain can spread down to the area around the testicles",
+      "painful-urination": "A stone near the bladder can make peeing hurt and feel urgent; with a fever or chills, get help the same day"
     },
     "signs": [
       "The pain usually starts in the side of the belly or the lower back on one side, between the ribs and the hip",
@@ -869,7 +880,8 @@
     "symptomNotes": {
       "joint-pain": "Knee pain, noticeable when walking and going up or down stairs and slopes",
       "stiffness": "Stiff after a period of rest; morning stiffness lasts no more than 30 minutes",
-      "joint-swelling": "The knee may swell"
+      "joint-swelling": "The knee may swell",
+      "knee-pain": "Knee pain, noticeable when walking and going up or down stairs and slopes"
     },
     "signs": [
       "Knee pain, stiffness and difficulty moving; it hurts most when walking, especially up or down slopes and stairs",
@@ -911,7 +923,9 @@
     "symptomNotes": {
       "joint-pain": "Sudden severe joint pain, often starting at night",
       "foot-pain": "Most often at the base of the big toe",
-      "joint-swelling": "The joint is red, swollen and hot, and very painful to touch"
+      "joint-swelling": "The joint is red, swollen and hot, and very painful to touch",
+      "knee-pain": "The knee can also suddenly become red, swollen and very painful",
+      "red-swollen-skin": "The skin over the joint is red, swollen and hot"
     },
     "signs": [
       "Sudden severe joint pain, most often at the base of the big toe, but it can also be in the foot, ankle, knee, hand, wrist or elbow",
@@ -944,7 +958,8 @@
   "plantar-fasciitis": {
     "name": "Plantar fasciitis",
     "symptomNotes": {
-      "foot-pain": "Pain in the heel and arch, worst when you first get out of bed in the morning or start walking after rest"
+      "foot-pain": "Pain in the heel and arch, worst when you first get out of bed in the morning or start walking after rest",
+      "heel-pain": "Pain in the heel and arch, worst when you first get out of bed in the morning or start walking after rest"
     },
     "signs": [
       "Pain on the bottom of the foot, around the heel and arch",
@@ -1080,7 +1095,8 @@
     "symptomNotes": {
       "headache": "Often a throbbing pain on one side of the head that gets worse when you move, lasting 4 hours to 3 days; light and sound are hard to bear",
       "blurred-vision": "An attack may start with a warning sign (aura): zigzag lines or flashing lights",
-      "numbness": "The aura can also be numbness or pins and needles"
+      "numbness": "The aura can also be numbness or pins and needles",
+      "vertigo": "For some people the aura or the attack is a spinning feeling"
     },
     "signs": [
       "A throbbing headache, which may be severe, often on one side of the head and worse when you move",
@@ -1179,7 +1195,9 @@
       "slurred-speech": "Slurred speech, or trouble finding words",
       "blurred-vision": "Blurred vision or loss of sight in one or both eyes",
       "dizziness": "Dizziness or falling",
-      "headache": "A severe headache"
+      "headache": "A severe headache",
+      "vertigo": "Sudden spinning, losing balance or falling",
+      "difficulty-swallowing": "Swallowing can become hard, and food or drink may go down the wrong way"
     },
     "signs": [
       "Face: one side of the face has drooped, and the person may not be able to smile",
@@ -1830,7 +1848,9 @@
       "joint-pain": "Pain, swelling and warmth in joints such as the hips and knees, painful to move",
       "chest-pain": "Pain where the ribs join the breastbone; deep breaths can be hard",
       "fatigue": "Extreme tiredness",
-      "red-eye": "The front of the eye is red and swollen (iritis)"
+      "red-eye": "The front of the eye is red and swollen (iritis)",
+      "knee-pain": "The knee can be painful, swollen and warm",
+      "heel-pain": "Pain under the heel or at the back of the heel (Achilles tendon)"
     },
     "signs": [
       "It usually starts between the ages of 18 and 40",
@@ -2041,7 +2061,8 @@
     "symptomNotes": {
       "breast-pain": "A red, swollen, hot and painful area on one breast, sometimes a wedge-shaped lump; the pain may burn",
       "fever": "A high temperature, or feeling hot, cold and shivery",
-      "body-aches": "Flu-like aches"
+      "body-aches": "Flu-like aches",
+      "red-swollen-skin": "A patch of skin on the breast is red, swollen and hot"
     },
     "signs": [
       "It is most common in women who are breastfeeding, usually from a build-up of milk; women who are not breastfeeding, and men, can also get it",
@@ -2199,7 +2220,8 @@
       "bloating": "Bloated tummy",
       "lower-abdominal-pain": "Tummy ache",
       "nausea-vomiting": "Feeling sick",
-      "confusion": "Older people or people with dementia may not say they are in pain; confusion or a change in behaviour may be the only sign"
+      "confusion": "Older people or people with dementia may not say they are in pain; confusion or a change in behaviour may be the only sign",
+      "llq-pain": "Can come with belly pain or bloating, sometimes in the lower left"
     },
     "signs": [
       "Fewer than 3 poos in the last week, or pooing less often than usual",
@@ -2241,7 +2263,9 @@
     "symptomNotes": {
       "lower-abdominal-pain": "Usually in the lower left belly, severe and constant; a few people feel it on the right",
       "fever": "A high temperature, or feeling hot and cold with shivering",
-      "gi-bleeding": "Bleeding from the bottom, or blood or mucus in your poo"
+      "gi-bleeding": "Bleeding from the bottom, or blood or mucus in your poo",
+      "llq-pain": "In Western countries usually in the lower left; when inflamed the pain is severe and constant, often with fever",
+      "rlq-pain": "In people of Asian descent it is often in the lower right; when inflamed the pain is severe and constant, often with fever"
     },
     "signs": [
       "Small pouches called diverticula form in the wall of the large intestine as many people age; most never cause symptoms",
@@ -2330,7 +2354,8 @@
       "epigastric-pain": "Pain, burning or discomfort in the upper belly, usually after eating or drinking",
       "bloating": "Feeling full after a few bites, or uncomfortably full after a small meal; bloating and burping",
       "nausea-vomiting": "Feeling sick",
-      "heartburn": "Heartburn can come with it, but heartburn and indigestion are two different problems"
+      "heartburn": "Heartburn can come with it, but heartburn and indigestion are two different problems",
+      "luq-pain": "Upper belly discomfort, can be more on the left, mostly after eating or drinking"
     },
     "signs": [
       "Pain, burning or discomfort in the upper belly; feeling full too soon or uncomfortably full after eating; bloating, feeling sick and burping",
@@ -2425,7 +2450,9 @@
   "inguinal-hernia": {
     "name": "Inguinal hernia",
     "symptomNotes": {
-      "groin-lump": "A bulge in the groin that gets bigger when you cough, sneeze or strain, and smaller when you lie down"
+      "groin-lump": "A bulge in the groin that gets bigger when you cough, sneeze or strain, and smaller when you lie down",
+      "groin-pain": "Pain or a heavy, dragging feeling at the groin bulge, worse when straining",
+      "testicle-pain": "When the hernia bulges into the scrotum, the testicle area can ache or feel heavy"
     },
     "signs": [
       "Part of the bowel or other tissue from inside the tummy pushes through a weak spot in the groin",
@@ -2465,7 +2492,8 @@
     "name": "Testicular torsion",
     "symptomNotes": {
       "testicle-pain": "Sudden, severe pain in one testicle",
-      "lower-abdominal-pain": "Tummy pain can come with it"
+      "lower-abdominal-pain": "Tummy pain can come with it",
+      "groin-pain": "Sudden severe pain in one testicle, which some people describe as groin or belly pain"
     },
     "signs": [
       "The testicle twists, causing sudden, severe pain in one testicle",
@@ -2594,7 +2622,9 @@
     "symptomNotes": {
       "hip-pain": "Pain in the groin or the outer hip, worse when walking or moving",
       "stiffness": "The hip is stiff after sitting or on waking; putting on shoes and socks or getting in and out of a car is hard",
-      "joint-pain": "Sometimes the knee hurts too, although the problem is in the hip"
+      "joint-pain": "Sometimes the knee hurts too, although the problem is in the hip",
+      "knee-pain": "Sometimes the knee hurts too, although the problem is in the hip",
+      "groin-pain": "Pain in the groin, worse when walking or moving"
     },
     "signs": [
       "Pain is usually in the groin or the outer hip, and can spread down to the thigh, buttock or knee",
@@ -2692,7 +2722,8 @@
     "symptomNotes": {
       "foot-pain": "Pain at the back of the heel, worst on the first steps out of bed or after sitting",
       "stiffness": "The tendon is stiff in the morning or after rest",
-      "leg-pain": "The pain can reach up into the ankle and calf"
+      "leg-pain": "The pain can reach up into the ankle and calf",
+      "heel-pain": "Pain at the back of the heel, worst on the first steps out of bed or after sitting"
     },
     "signs": [
       "Pain in the thick tendon at the back of the ankle (the Achilles tendon), usually 2 to 6 cm above the heel, or where the tendon attaches to the heel bone",
@@ -2736,7 +2767,8 @@
       "knee-back-lump": "A soft lump behind the knee, easier to see when standing",
       "joint-pain": "Knee or leg pain and tightness, worse after walking",
       "stiffness": "The knee is stiff and hard to bend",
-      "leg-swelling": "If the cyst bursts, the calf can suddenly get more painful and swollen"
+      "leg-swelling": "If the cyst bursts, the calf can suddenly get more painful and swollen",
+      "knee-pain": "Knee pain or tightness, with a soft lump behind the knee"
     },
     "signs": [
       "A soft, fluid-filled lump behind the knee, easier to see when you stand",
@@ -2842,7 +2874,7 @@
   "meralgia-paraesthetica": {
     "name": "Meralgia paraesthetica (trapped thigh nerve)",
     "symptomNotes": {
-      "numbness": "A patch of numb, tingling, painful skin on the outer thigh, with edges you can trace with a finger"
+      "leg-pain": "A patch of numb, tingling, painful skin on the outer thigh, with edges you can trace with a finger"
     },
     "signs": [
       "A painful patch of numbness on the outer thigh, with clear edges you can outline with a finger",

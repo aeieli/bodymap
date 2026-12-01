@@ -43,3 +43,10 @@ describe('interface dictionaries', () => {
     expect(ui('en').site.trust.date('2026-12-01')).toBe('December 1, 2026');
   });
 });
+
+describe('pain term comparison heading', () => {
+  it('names the pair people search for', () => {
+    expect(ui('zh').pain.page.confusable('放射痛', '牵涉痛')).toBe('放射痛和牵涉痛的区别');
+    expect(ui('en').pain.page.confusable('Radiating pain', 'Referred pain')).toBe('Radiating pain vs referred pain: how to tell them apart');
+  });
+});

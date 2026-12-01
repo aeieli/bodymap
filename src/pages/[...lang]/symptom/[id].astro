@@ -7,6 +7,7 @@ import Block from '../../../components/landing/Block.astro';
 import ChipLinks from '../../../components/landing/ChipLinks.astro';
 import DerivedSources from '../../../components/landing/DerivedSources.astro';
 import DiseaseRows from '../../../components/landing/DiseaseRows.astro';
+import FeelingGroups from '../../../components/landing/FeelingGroups.astro';
 import LandingShell from '../../../components/landing/LandingShell.astro';
 import LinkList from '../../../components/landing/LinkList.astro';
 import Panel from '../../../components/landing/Panel.astro';
@@ -109,6 +110,14 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
       <DiseaseRows rows={rows} />
     </Block>
 
+    {
+      page.feelings.length > 0 && (
+        <Block title={t.feelTitle(shortName(symptom.name))} intro={t.feelIntro(shortName(symptom.name))}>
+          <FeelingGroups groups={page.feelings} />
+        </Block>
+      )
+    }
+
     <Block
       title={t.examsTitle}
       intro={diseases.length === 1 ? t.examsOne(names(diseases)) : t.examsMany}
@@ -117,7 +126,7 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
     </Block>
 
     {
-      painChips.length > 0 && (
+      page.feelings.length === 0 && painChips.length > 0 && (
         <Block title={t.painTitle} intro={t.painIntro}>
           <ChipLinks items={painChips} />
         </Block>

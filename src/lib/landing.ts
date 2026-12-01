@@ -2,7 +2,8 @@ import type { ContentIndex } from '../domain/content-index';
 import { DEPARTMENT_IDS, type DepartmentId } from '../domain/departments';
 import type { Content } from '../domain/schema';
 import { LOCALES, type Locale } from '../i18n/locales';
-import { URGENCIES, type Disease, type Exam, type Symptom } from '../domain/types';
+import { feltRegions } from '../domain/pattern-regions';
+import { URGENCIES, type Disease, type Exam, type PainType, type Symptom } from '../domain/types';
 
 // What the symptom, department and exam landing pages show, derived from the diseases that reference each one.
 
@@ -18,7 +19,7 @@ export interface Attributed {
   diseases: readonly Disease[];
 }
 
-type Indexed = Pick<Content, 'symptoms' | 'exams' | 'diseases'> & { index: ContentIndex };
+type Indexed = Pick<Content, 'symptoms' | 'exams' | 'diseases' | 'painTypes'> & { index: ContentIndex };
 
 const URGENCY_RANK = new Map(URGENCIES.map((u, i) => [u, i]));
 
@@ -48,6 +49,48 @@ export function mergeSigns(diseases: readonly Disease[], pick: (d: Disease) => r
   return [...merged].map(([text, list]) => ({ text, diseases: list }));
 }
 
+/**
+ * When to see a doctor. A page about diseases merges their warning signs; a page the site has no disease for (some pain
+ * terms) gives the general signs that hold for any pain.
+ */
+export type DoctorAdvice = { kind: 'diseases'; emergency: Attributed[]; soon: Attributed[] } | { kind: 'general' };
+
+export function doctorAdvice(diseases: readonly Disease[]): DoctorAdvice {
+  if (diseases.length === 0) return { kind: 'general' };
+  return { kind: 'diseases', emergency: mergeSigns(diseases, (d) => d.redFlags), soon: mergeSigns(diseases, (d) => d.seeDoctorSoon) };
+}
+
+/** The diseases on a symptom page whose pain at that place feels a given way. */
+export interface FeelingGroup {
+  painType: PainType;
+  diseases: Disease[];
+}
+
+/**
+ * A pain symptom's diseases grouped by how their pain feels where the symptom is, from the pain each disease record
+ * gives. Groups whose first disease is more urgent come first, then larger groups. Empty unless it separates causes:
+ * at least two feelings and at least two diseases.
+ */
+export function byFeeling(symptom: Symptom, diseases: readonly Disease[], painTypes: readonly PainType[]): FeelingGroup[] {
+  if (symptom.group !== 'pain') return [];
+  const here = new Set(symptom.regions);
+  const groups = new Map<string, Disease[]>();
+  for (const disease of diseases) {
+    for (const { painType, pattern } of disease.pain) {
+      if (!feltRegions(pattern).some((r) => here.has(r))) continue;
+      const list = groups.get(painType) ?? [];
+      if (!list.includes(disease)) groups.set(painType, [...list, disease]);
+    }
+  }
+  const diseaseCount = new Set([...groups.values()].flat()).size;
+  if (groups.size < 2 || diseaseCount < 2) return [];
+  const rank = (list: readonly Disease[]) => diseases.indexOf(list[0]!);
+  return painTypes
+    .filter((p) => groups.has(p.id))
+    .map((painType) => ({ painType, diseases: groups.get(painType.id)! }))
+    .sort((a, b) => rank(a.diseases) - rank(b.diseases) || b.diseases.length - a.diseases.length);
+}
+
 export interface Department {
   id: DepartmentId;
 }
@@ -61,6 +104,7 @@ export interface SymptomLanding {
   soon: Attributed[];
   /** Other symptoms these diseases list, most shared first. */
   nearby: Tally<Symptom>[];
+  feelings: FeelingGroup[];
 }
 
 export function symptomLanding(symptom: Symptom, content: Indexed, locale: Locale): SymptomLanding {
@@ -72,6 +116,7 @@ export function symptomLanding(symptom: Symptom, content: Indexed, locale: Local
     emergency: mergeSigns(diseases, (d) => d.redFlags),
     soon: mergeSigns(diseases, (d) => d.seeDoctorSoon),
     nearby: tally(diseases, (d) => d.symptoms.map((s) => s.symptom), content.symptoms, symptom.id),
+    feelings: byFeeling(symptom, diseases, content.painTypes),
   };
 }
 
@@ -119,6 +164,7 @@ export interface ExamLanding {
   departments: Tally<Department>[];
   /** Other exams the same diseases list. */
   alongside: Tally<Exam>[];
+  doctor: DoctorAdvice;
 }
 
 export function examLanding(exam: Exam, content: Indexed, locale: Locale): ExamLanding {
@@ -128,5 +174,6 @@ export function examLanding(exam: Exam, content: Indexed, locale: Locale): ExamL
     symptoms: tally(diseases, (d) => d.symptoms.map((s) => s.symptom), content.symptoms),
     departments: tally(diseases, (d) => d.departments, DEPARTMENTS),
     alongside: tally(diseases, (d) => d.exams, content.exams, exam.id),
+    doctor: doctorAdvice(diseases),
   };
 }

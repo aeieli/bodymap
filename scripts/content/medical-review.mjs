@@ -7,6 +7,8 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { CHAPTER_IDS } from '../../src/domain/chapters.ts';
+import { doctor as doctorEn } from '../../src/i18n/ui/en/doctor.ts';
+import { doctor } from '../../src/i18n/ui/zh/doctor.ts';
 import { terms } from '../../src/i18n/ui/zh/terms.ts';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
@@ -141,6 +143,12 @@ function englishSection({ painTypes, symptoms, exams, diseases, vitals }, en) {
       ...block('Devices', checklist(o.devices.map((d) => `${d.name}: ${d.feature}. ${d.notes}`))),
     );
   }
+  lines.push(
+    '### General signs on pain terms without a condition',
+    '',
+    ...block(`Get help ${EN_URGENCY.emergency}`, checklist(doctorEn.general.emergency)),
+    ...block('See a doctor soon', checklist(doctorEn.general.soon)),
+  );
   lines.push('### Symptoms', '', ...checklist(symptoms.map((s) => `${en.symptoms[s.id].name}: also searched as ${en.symptoms[s.id].aliases.join(', ')}`)), '');
   lines.push('### Medical tests', '', ...checklist(exams.map((e) => `${en.exams[e.id].name}: ${en.exams[e.id].plain}`)), '');
   return lines;
@@ -175,6 +183,14 @@ export function renderMedicalReview(content, en) {
   for (const painType of painTypes) lines.push(...painTypeSection(painType));
   lines.push('## 体征', '');
   for (const vital of vitals) lines.push(...vitalSection(vital));
+  lines.push(
+    '## 通用就医信号',
+    '',
+    `本站没有收录对应疾病的疼痛类型页（${painTypes.filter((p) => !diseases.some((d) => d.pain.some((x) => x.painType === p.id))).map((p) => p.name).join('、')}）显示下面这些信号，代替从疾病页汇总的信号。文字在 \`src/i18n/ui/zh/doctor.ts\`。`,
+    '',
+    ...block('立即就医信号（拨打 120 或去急诊）', checklist(doctor.general.emergency)),
+    ...block('尽快就医', checklist(doctor.general.soon)),
+  );
   lines.push(...englishSection(content, en));
   return `${lines.join('\n').trimEnd()}\n`;
 }

@@ -1,0 +1,103 @@
+---
+import { localePath, splitLocale } from '../../i18n/locales';
+import { ui } from '../../i18n/ui';
+import type { FeelingGroup } from '../../lib/landing';
+import { shortName } from '../../lib/names';
+
+interface Props {
+  groups: readonly FeelingGroup[];
+}
+const { groups } = Astro.props;
+const { locale } = splitLocale(Astro.url.pathname);
+const { pain, terms } = ui(locale);
+---
+
+<ul class="groups">
+  {
+    groups.map(({ painType, diseases }) => (
+      <li class="group">
+        <div class="head">
+          <h3>{painType.plain.short}</h3>
+          <a class="term" href={localePath(locale, `/pain/${painType.id}/`)}>
+            {pain.doctorsCall(painType.name)}
+          </a>
+        </div>
+        <ul class="diseases">
+          {diseases.map((d) => (
+            <li>
+              <a href={localePath(locale, `/disease/${d.id}/`)}>{shortName(d.name)}</a>
+              {d.urgency === 'emergency' && (
+                <span class="pill" data-urgency="emergency">
+                  {terms.urgency.emergency}
+                </span>
+              )}
+            </li>
+          ))}
+        </ul>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .groups {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 12px;
+  }
+
+  .group {
+    padding: 16px 18px;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    background: var(--pain-wash);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .head {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--pain-ink);
+  }
+
+  .term {
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: underline;
+    text-decoration-color: var(--line-3);
+    text-underline-offset: 3px;
+  }
+
+  .diseases {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .diseases li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 8px;
+  }
+
+  .diseases a {
+    font-size: 15px;
+    font-weight: 600;
+  }
+</style>

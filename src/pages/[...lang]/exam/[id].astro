@@ -6,6 +6,7 @@ import Block from '../../../components/landing/Block.astro';
 import ChipLinks from '../../../components/landing/ChipLinks.astro';
 import DerivedSources from '../../../components/landing/DerivedSources.astro';
 import DiseaseRows from '../../../components/landing/DiseaseRows.astro';
+import DoctorAdvice from '../../../components/landing/DoctorAdvice.astro';
 import LandingShell from '../../../components/landing/LandingShell.astro';
 import LinkList from '../../../components/landing/LinkList.astro';
 import Panel from '../../../components/landing/Panel.astro';
@@ -101,6 +102,7 @@ const alongside = page.alongside.slice(0, 8).map(({ item }) => ({ href: `/exam/$
     </div>
 
     <Fragment slot="aside">
+      <DoctorAdvice advice={page.doctor} />
       <Panel title={t.departmentsTitle} note={diseases.length > 1 ? t.departmentsNote : undefined}>
         <LinkList items={departments} />
       </Panel>

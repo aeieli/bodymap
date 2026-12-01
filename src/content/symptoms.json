@@ -121,6 +121,21 @@
     ]
   },
   {
+    "id": "llq-pain",
+    "name": "左下腹痛",
+    "aliases": [
+      "左下边肚子疼",
+      "左小腹疼",
+      "左下腹疼",
+      "左边小肚子疼",
+      "肚子疼"
+    ],
+    "group": "pain",
+    "regions": [
+      "llq"
+    ]
+  },
+  {
     "id": "lower-abdominal-pain",
     "name": "下腹痛",
     "aliases": [
@@ -148,9 +163,7 @@
       "腰子疼",
       "侧腰疼",
       "肾区疼",
-      "腰眼疼",
-      "大腿根疼",
-      "腹股沟疼"
+      "腰眼疼"
     ],
     "group": "pain",
     "regions": [
@@ -277,7 +290,8 @@
       "大腿后面疼",
       "小腿疼",
       "屁股疼",
-      "坐骨神经痛"
+      "坐骨神经痛",
+      "大腿外侧发麻"
     ],
     "group": "pain",
     "regions": [
@@ -301,7 +315,6 @@
     "name": "关节痛",
     "aliases": [
       "关节疼",
-      "膝盖疼",
       "骨节疼",
       "大脚趾疼"
     ],
@@ -320,17 +333,47 @@
     "msd": "https://www.msdmanuals.cn/home/bone-joint-and-muscle-disorders/symptoms-of-musculoskeletal-disorders/joint-pain-single-joint"
   },
   {
+    "id": "knee-pain",
+    "name": "膝盖痛",
+    "aliases": [
+      "膝盖疼",
+      "膝关节痛",
+      "膝盖肿痛",
+      "上下楼膝盖疼",
+      "蹲下膝盖疼"
+    ],
+    "group": "pain",
+    "regions": [
+      "knee",
+      "knee-back"
+    ]
+  },
+  {
     "id": "foot-pain",
     "name": "脚痛",
     "aliases": [
       "脚疼",
-      "脚后跟疼",
       "脚底疼",
       "早上下床脚疼"
     ],
     "group": "pain",
     "regions": [
       "ankle-foot",
+      "heel"
+    ]
+  },
+  {
+    "id": "heel-pain",
+    "name": "脚后跟痛",
+    "aliases": [
+      "脚后跟疼",
+      "脚跟痛",
+      "足跟痛",
+      "早上下床脚后跟疼",
+      "跟腱疼"
+    ],
+    "group": "pain",
+    "regions": [
       "heel"
     ]
   },
@@ -1301,7 +1344,6 @@
       "胯骨疼",
       "胯疼",
       "髋关节疼",
-      "大腿根疼",
       "侧躺胯疼",
       "屁股外侧疼"
     ],
@@ -1314,6 +1356,20 @@
       "radiating-pain",
       "aching-pain",
       "tenderness"
+    ]
+  },
+  {
+    "id": "groin-pain",
+    "name": "腹股沟痛",
+    "aliases": [
+      "大腿根疼",
+      "腹股沟疼",
+      "大腿根痛",
+      "走路大腿根疼"
+    ],
+    "group": "pain",
+    "regions": [
+      "groin"
     ]
   },
   {

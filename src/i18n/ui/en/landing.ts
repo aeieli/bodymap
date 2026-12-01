@@ -47,6 +47,9 @@ export const landing: Dict['landing'] = {
     examsMany: 'Sorted by how many of these conditions use the test. Each one says which condition it checks for. A doctor decides which you need after seeing you.',
     examMeta: (items: readonly string[], plain: string) => `Used to check for ${names(items)}. ${plain}`,
     painChip: (card: readonly string[], name: string) => `${card.join(', ')} (${name})`,
+    feelTitle: (symptom: string) => `${shortName(symptom)} by how it feels`,
+    feelIntro: (symptom: string) =>
+      `The same ${inText(symptom)} can feel different, and each feeling points to different conditions. These groups come from how each condition page on this site describes the pain; a condition can sit in more than one group. A feeling is only a clue: a doctor's examination decides.`,
     painTitle: 'What the pain may feel like',
     painIntro: 'Open one to watch a 3D animation and see which is most like your pain.',
     nearbyTitle: 'Often comes with',
