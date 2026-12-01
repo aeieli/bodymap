@@ -1,4 +1,6 @@
 {
   "earPattern": "cochle|vestibul|semicircular|labyrinth|bony ampulla|membranous ampulla|utricle|saccule|endolymph|perilymph|modiolus|spiral canal|internal ear|inner ear|malleus|incus|stapes|ossicle|tympanic membrane",
-  "earReason": "Z-Anatomy ships the inner ear under CC BY-NC-SA 4.0 (University of Dundee). The middle ear goes with it because the .blend does not say which ear parts came from that source."
+  "earReason": "Z-Anatomy ships the inner ear under CC BY-NC-SA 4.0 (University of Dundee). The middle ear goes with it because the .blend does not say which ear parts came from that source.",
+  "externalGenitalPattern": "urogenital region|penis|scrot|testis|testes|epididym|glans|corpus cavernosum|corpus spongiosum|bulbospongios|ischiocavernos|cremaster|clitor|vulva|labium (majus|minus)|labia (majora|minora)|pudendum",
+  "externalGenitalReason": "Open question whether the site shows external genitalia. The female export never ships them; the male export still does (skin nodes urogenital_region_L and urogenital_region_R), and a viewer can hide any node whose source name matches this pattern."
 }

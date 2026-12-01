@@ -17,7 +17,9 @@
     "check:pages": "node scripts/seo/check-pages.mjs",
     "seo:lastmod": "node scripts/seo/stamp-lastmod.mjs",
     "og:build": "node scripts/og/render-og.mjs",
-    "seo:baidu-push": "node scripts/seo/baidu-push.mjs"
+    "seo:baidu-push": "node scripts/seo/baidu-push.mjs",
+    "model:build:female": "sh scripts/model/build_female.sh",
+    "model:previews:female": "sh scripts/model/render_female_previews.sh"
   },
   "dependencies": {
     "astro": "^7.4.13",

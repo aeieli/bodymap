@@ -50,7 +50,7 @@ The pipeline is deterministic. A second run on the same zip leaves `git status` 
 | `public/models/body-core.glb` | Skin regions, skeleton, organs, nerves. The page loads it first. | 1.88 MB (budget 3 MB) | 462,093 |
 | `public/models/muscles.glb` | Muscles. Load it when a region needs a muscle. | 2.04 MB (budget 4 MB) | 433,227 |
 | `public/models/LICENSE.txt` | The license and the full upstream credits. | | |
-| `src/domain/model-index.json` | `{nodeName: {system, zaName, centroid, bboxMin, bboxMax, triangles}}` for all 1,106 nodes in both GLBs. | | |
+| `src/domain/model-index.json` | `{nodeName: {system, source, sourceName, centroid, bboxMin, bboxMax, triangles}}` for all 1,106 nodes in both GLBs. `sourceName` is the Z-Anatomy name. | | |
 | `src/domain/region-anchors.json` | `{RegionId: {anchor, radius}}`, generated. | | |
 
 `body-core.glb` holds 37,031 skin, 175,677 skeleton, 68,348 organ, and 181,037 nerve triangles.
@@ -85,17 +85,18 @@ Text labels and muscle insertion markers are never exported. Subdivision modifie
 
 ## What check:model enforces
 
-`npm run check:model` exits with status 1 if any of these is true:
+`npm run check:model` checks the male and the female model. `MODEL_SETS` in `scripts/model/glb.mjs` lists each model's files, budgets, index, binding, anchors, and license. It exits with status 1 if any of these is true for either model:
 
-- A node name in `region-binding.json` is missing from `model-index.json`, or a `skin` entry is not a skin node.
-- An anchor in `region-anchors.json` is more than 2 cm from the nearest skin vertex.
-- `region-anchors.json` differs from what `derive_anchors.mjs` would write from the current binding.
-- `model-index.json` lists a node that no GLB has, or misses one that a GLB has.
-- `body-core.glb` is over 3,000,000 bytes, or `muscles.glb` is over 4,000,000 bytes.
-- A shipped node has a `za_name` that matches `earPattern` in `scripts/model/exclusions.json`.
-- `public/models/LICENSE.txt` is missing.
+- A node name in the binding is missing from that model's index, or a `skin` entry is not a skin node.
+- An anchor is more than 2 cm from the nearest skin vertex of that model.
+- The anchors differ from what `derive_anchors.mjs` (male) or `derive_female.mjs` (female) would write. For the female model the binding is checked the same way.
+- The index lists a node that no GLB has, or misses one that a GLB has.
+- A GLB is over its budget: male `body-core.glb` 3,000,000 bytes, female `body-core.glb` 3,500,000 bytes, `muscles.glb` 4,000,000 bytes.
+- A shipped node's source name matches `earPattern` in `scripts/model/exclusions.json`.
+- A female node's source name matches `externalGenitalPattern`.
+- The model's `LICENSE.txt` is missing.
 
-`scripts/model/check-model.test.ts` runs the checker on the real files and on two fixtures in `scripts/model/fixtures/` that must fail.
+`scripts/model/check-model.test.ts` runs the checker on the real files and on four fixtures in `scripts/model/fixtures/` that must fail, two for each sex.
 
 ## How anchors are derived
 
@@ -133,6 +134,95 @@ The export leaves out these parts of Z-Anatomy:
 - Wikipedia definition texts.
 
 Do not commit `Z-Anatomy.zip` or `Startup.blend`. `research/samples/` and `assets-src/` are gitignored.
+
+## External genitalia
+
+Whether the site shows external genitalia is an open question. `externalGenitalPattern` in `scripts/model/exclusions.json` names them. The female export never ships a matching node, and `check:model` enforces that. The male export is unchanged and still ships the skin regions `urogenital_region_L` and `urogenital_region_R`, which hold the male external genitalia. A viewer can hide them by matching node source names (`sourceName` in the index, `za_name` in the GLB extras) against the pattern.
+
+## Female model
+
+The female body is a second, separate build. Its sources, licensing analysis, and the options that were rejected are in `research/female-model.md`.
+
+### Rebuild it
+
+Build the male model first, because the female anchors start from the male anchors.
+
+```sh
+npm run model:build -- research/samples/z-anatomy-official/Z-Anatomy.zip
+npm run model:build:female -- research/samples/z-anatomy-official/Z-Anatomy.zip
+npm run model:previews:female
+```
+
+`scripts/model/build_female.sh` runs these steps:
+
+1. `fetch_hra.sh` downloads the 22 HRA female reference organs listed in `scripts/model/hra-files.txt` into the gitignored `research/samples/hra/`, one request a second. Each file must match its pinned SHA-256. Files already there are not downloaded again. The largest is 48 MB, and the total is about 101 MB.
+2. Blender runs `scripts/model/export_female.py` on `Startup.blend`, with the same flags as the male export. The script builds the Z-Anatomy parts with `za_scene.py`, imports the HRA files, fits the Z-Anatomy parts into the female body, and writes `public/models/female/body-core.glb`, `public/models/female/muscles.glb`, and `scripts/model/female-warp.json`.
+3. `build_index.mjs --sex female` writes `src/domain/model-index.female.json`.
+4. `derive_female.mjs` writes `src/domain/region-anchors.female.json` and `src/domain/region-binding.female.json`.
+5. `check-model.mjs` checks both models.
+
+The run takes about a minute. A second run leaves `git status` clean.
+
+`npm run model:previews:female` renders `docs/img/female/*.png` with Blender's workbench renderer. Look at them after a change to the fit. The PNGs are not byte-identical between runs, so commit them only when the model changed.
+
+### Outputs
+
+| File | Contents | Size | Triangles |
+|---|---|---|---|
+| `public/models/female/body-core.glb` | Skin, skeleton, organs, nerves. | 2.59 MB (budget 3.5 MB) | 497,740 |
+| `public/models/female/muscles.glb` | Muscles. | 2.06 MB (budget 4 MB) | 433,226 |
+| `public/models/female/LICENSE.txt` | The license and the attribution for HRA, NLM, Z-Anatomy, and BodyParts3D. | | |
+| `scripts/model/female-warp.json` | The spline's landmark labels, centres, weights, and affine part. | 58 KB | |
+
+`body-core.glb` holds 40,004 skin, 189,836 skeleton, 86,863 organ, and 181,037 nerve triangles. The coordinate convention is the male one: metres, `y` up, soles at `y = 0`, `+z` front, `+x` the body's left. The female body is 1.658 m tall. Its sacrum is on `x = 0` at the depth of the male sacrum. The arms hang about 45 degrees from the body, against about 15 degrees in the male model.
+
+These 15 nodes come from HRA. Their extras hold `source: "HRA"` and `source_name`, the HRA nodes they were merged from:
+
+| Node | HRA source |
+|---|---|
+| `skin` | `VH_F_skin`, decimated to 15 % |
+| `hip_bone_L`, `hip_bone_R` | the compact bone of the ilium, ischium, and pubis on that side |
+| `sacrum`, `coccyx` | `VH_F_sacrum`, `VH_F_coccyx` |
+| `uterus` | the anterior and posterior walls, fundus, and cervix |
+| `ovary_L`, `ovary_R` | `VH_F_left_ovary`, `VH_F_right_ovary` |
+| `uterine_tube_L`, `uterine_tube_R` | all segments of each fallopian tube |
+| `urinary_bladder` | the base and dome of the bladder |
+| `kidney_L`, `kidney_R` | the kidney capsule |
+| `ureter_L`, `ureter_R` | the ureter |
+
+They keep the Z-Anatomy node names where Z-Anatomy has the same part, so a binding that names `kidney_L` or `sacrum` works on both bodies. The other 849 nodes are Z-Anatomy parts with their usual names and `source: "Z-Anatomy"`.
+
+### How the Z-Anatomy parts are fitted
+
+`scripts/model/female_fit.py` measures about 690 landmark pairs, each measured the same way on both bodies, and solves a thin-plate spline through them. The landmarks are spine discs, the pelvis, long bones, the sternum, thoracic and abdominal organs, the head, the arms, hands and fingers, the feet, and rings of skin points around the limbs and the sides and back of the trunk. The front of the trunk has no landmarks, so breast and belly fat do not pull the ribs and organs forward. The spline moves every Z-Anatomy vertex. Z-Anatomy parts that HRA replaces (hip bones, sacrum, coccyx, kidneys, ureters, bladder) serve as landmarks and are not exported.
+
+After the spline, a few parts still stick out of the female skin by up to 1.5 cm, mostly where the female outline differs most from the male one: the lateral thigh, the fingers, the forearm. `export_female.py` moves every Z-Anatomy vertex that is outside the skin, or less than 3 mm inside it, to 3 mm inside the nearest skin face. If a vertex is more than 3 cm outside, the fit is wrong and the export stops. The `EXPORT_REPORT` line lists the parts that were moved and how far they were outside.
+
+`research/female-model.md` lists what this fit approximates.
+
+### Female anchors and binding
+
+`derive_female.mjs` moves each male anchor with the same spline, which it evaluates from `female-warp.json`. It snaps the anchor to the nearest point of the female skin and moves it 5 mm out along that triangle's normal. The radius is the radius of a disc with the area of the region's male skin patch after the spline. `whole-body` uses the male rule on the female skin.
+
+The female skin is one mesh, so every region's `skin` list is empty. The viewer's glow is distance-based and does not need skin patches. Each region's `deep` list is the male list plus these female additions, from `FEMALE_DEEP` in `derive_female.mjs`:
+
+| Region | Added |
+|---|---|
+| `suprapubic` | `uterus` |
+| `llq` | `ovary_L`, `uterine_tube_L` |
+| `rlq` | `ovary_R`, `uterine_tube_R` |
+
+`derive_female.mjs` fails if a male deep node is missing from the female model.
+
+### Using it from the site
+
+`src/domain/models.ts` exports `MODELS`, keyed by `'male'` and `'female'`. Each entry has the URLs of `core`, `muscles`, and `license`, and the parsed `anchors` and `binding`. `muscles` is `null` for a body without a muscle layer. Both bodies currently have one. `regionsFor(sex)` returns `REGIONS` with that body's anchors, radii, and bound nodes. `regionsFor('male')` equals `REGIONS`.
+
+The pre-rendered clips in `public/clips/` stay male. The capture page that renders them is under `src/pages/`, and the clip pipeline has no option to choose the body.
+
+### Female licensing
+
+The female GLBs combine HRA (CC BY 4.0) and Z-Anatomy (CC BY-SA 4.0), so they are released under CC BY-SA 4.0. `public/models/female/LICENSE.txt` holds the HRA attribution with the creators and the version URL of each reference organ, the NLM credit line ("Courtesy of the U.S. National Library of Medicine"), the Z-Anatomy and BodyParts3D attribution strings, and the list of changes. Show the female attribution wherever the female model or renderings of it appear. The rules for keeping the site's code separate from the model files are the same as for the male model.
 
 ## The dev page
 

@@ -1,0 +1,23 @@
+# HRA female reference organs the female export reads, pinned by SHA-256. scripts/model/fetch_hra.sh downloads and checks them.
+b7dc8b3e5bae070f22f2619b10194b012a6f3cf930836d251828d5893e69594c https://cdn.humanatlas.io/digital-objects/ref-organ/skin-female/v1.5/assets/3d-vh-f-skin.glb
+6ef3436e42b7203afcdfa075e57098e97c4e1aaaec08cfdacf6300ba3d5a551d https://cdn.humanatlas.io/digital-objects/ref-organ/pelvis-female/v1.3/assets/3d-vh-f-pelvis.glb
+41014d2b222c2dbbe8d1cc38206b0099ce76d79659a9fdea9f28b8c7d669b864 https://cdn.humanatlas.io/digital-objects/ref-organ/uterus-female/v1.2/assets/3d-vh-f-uterus.glb
+defd5cdc4b053b4e92193c5864bab2abae1807864ffde8bde7a7cb57f4736609 https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-left/v1.3/assets/3d-vh-f-ovary-l.glb
+381df741bf3d2511716e68db3ff70d94c0eda770d28a503af2d9fcb7b65113f8 https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-right/v1.3/assets/3d-vh-f-ovary-r.glb
+34817c498e038b599b338f8a35e6c1b3cbda576255c4f2ecca6d9efdebac6c15 https://cdn.humanatlas.io/digital-objects/ref-organ/fallopian-tube-female-left/v1.2/assets/3d-vh-f-fallopian-tube-l.glb
+eec911de07307d1a27cfe27c939e3f3562590e5c419e27decaf3b1d7b13ab038 https://cdn.humanatlas.io/digital-objects/ref-organ/fallopian-tube-female-right/v1.2/assets/3d-vh-f-fallopian-tube-r.glb
+4bec5fdc117cbc4247a7d16f22f320717264f0fe7cae75fcb2e06432e1ab1a3c https://cdn.humanatlas.io/digital-objects/ref-organ/urinary-bladder-female/v1.2/assets/3d-vh-f-urinary-bladder.glb
+58f0227d45b14d7bcfd2ed05a7bcd76000051ea08d52f844feebd70d612f8084 https://cdn.humanatlas.io/digital-objects/ref-organ/kidney-female-left/v1.3/assets/3d-vh-f-kidney-l.glb
+d80ee5a109a5cd5c90ca0770d1087e28786e2c545747cbae15a5ea22b4b0af86 https://cdn.humanatlas.io/digital-objects/ref-organ/kidney-female-right/v1.3/assets/3d-vh-f-kidney-r.glb
+a530ed1b4064221db5d3e82774911a9735ebe6c878ec2671be3faff7cf849df9 https://cdn.humanatlas.io/digital-objects/ref-organ/ureter-female-left/v1.2/assets/3d-vh-f-ureter-l.glb
+5f800b7dfd8056054ee030fad32de4e648920fbf1bada134fb989b2cc66f4436 https://cdn.humanatlas.io/digital-objects/ref-organ/ureter-female-right/v1.2/assets/3d-vh-f-ureter-r.glb
+31d8c829ef6bc21bd249f8a246f0d69878a1e4884fa394b409a65fab585eb9b8 https://cdn.humanatlas.io/digital-objects/ref-organ/intervertebral-disk-female/v1.0/assets/3d-vh-f-intervertebral-disk.glb
+8c65eec0419b5c576e6fb0fb9f149384df4df29c543a171a0173281cb43f7f4c https://cdn.humanatlas.io/digital-objects/ref-organ/knee-female-left/v1.3/assets/3d-vh-f-knee-l.glb
+529e94d69a5f0212fbe541021539fb060fa59476fbca61e1d71452672984e674 https://cdn.humanatlas.io/digital-objects/ref-organ/knee-female-right/v1.3/assets/3d-vh-f-knee-r.glb
+101f48ec64f2ed762fde03fc1193eaae583a0d35c47b72a9ca007d72eefb5f71 https://cdn.humanatlas.io/digital-objects/ref-organ/lung-female/v1.4/assets/3d-vh-f-lung.glb
+98f66e46b149bfc3836592d9404c50290e21d302ec55c98813435e2d9847b1d9 https://cdn.humanatlas.io/digital-objects/ref-organ/heart-female/v1.3/assets/3d-vh-f-heart.glb
+2ab712216dc8af026f87c43b0ad783273fffdf080bb312bcb4c34724f53e5fa6 https://cdn.humanatlas.io/digital-objects/ref-organ/liver-female/v1.2/assets/3d-vh-f-liver.glb
+530d45a6f7919b29fead3e66e8fa95dd18380e3069d5fbdcd0fd18a8cc230535 https://cdn.humanatlas.io/digital-objects/ref-organ/sternum-female/v1.0/assets/3d-vh-f-sternum.glb
+65d757efc43367e5245f76c11689e9b50ba07115e575f9ce90c5c47bfb17c70e https://cdn.humanatlas.io/digital-objects/ref-organ/manubrium-female/v1.0/assets/3d-vh-f-manubrium.glb
+09231afe99908ac8c08be0945c76431ac247faed2e7f10e80ae4374f8c1f0251 https://cdn.humanatlas.io/digital-objects/ref-organ/spleen-female/v1.3/assets/3d-vh-f-spleen.glb
+3896867da7e9d9c6614deaba723ab180b479da85d81af9b0e6a4af4d104535fe https://cdn.humanatlas.io/digital-objects/ref-organ/trachea-female/v1.1/assets/3d-vh-f-trachea.glb

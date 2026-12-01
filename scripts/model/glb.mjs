@@ -2,7 +2,25 @@ import { NodeIO } from '@gltf-transform/core';
 import { KHRDracoMeshCompression } from '@gltf-transform/extensions';
 import draco3d from 'draco3dgltf';
 
-export const MODEL_FILES = { 'body-core': 'public/models/body-core.glb', muscles: 'public/models/muscles.glb' };
+/** Everything the pipeline writes or checks for one body. `src/domain/models.ts` is the site's view of the same table. */
+export const MODEL_SETS = {
+  male: {
+    files: { 'body-core': 'public/models/body-core.glb', muscles: 'public/models/muscles.glb' },
+    budgets: { 'body-core': 3_000_000, muscles: 4_000_000 },
+    index: 'src/domain/model-index.json',
+    binding: 'src/domain/region-binding.json',
+    anchors: 'src/domain/region-anchors.json',
+    license: 'public/models/LICENSE.txt',
+  },
+  female: {
+    files: { 'body-core': 'public/models/female/body-core.glb', muscles: 'public/models/female/muscles.glb' },
+    budgets: { 'body-core': 3_500_000, muscles: 4_000_000 },
+    index: 'src/domain/model-index.female.json',
+    binding: 'src/domain/region-binding.female.json',
+    anchors: 'src/domain/region-anchors.female.json',
+    license: 'public/models/female/LICENSE.txt',
+  },
+};
 
 let io;
 async function getIO() {
@@ -22,7 +40,9 @@ function transform(m, x, y, z) {
 
 /**
  * Reads every mesh node of a GLB into world space.
- * @returns {Promise<{name: string, system: string, zaName: string, positions: Float32Array, indices: Uint32Array}[]>}
+ * source is 'Z-Anatomy' or 'HRA'; sourceName is the Z-Anatomy name, or for an HRA part the HRA node names it was
+ * merged from.
+ * @returns {Promise<{name: string, system: string, source: string, sourceName: string, positions: Float32Array, indices: Uint32Array}[]>}
  */
 export async function readMeshNodes(path) {
   const doc = await (await getIO()).read(path);
@@ -48,7 +68,8 @@ export async function readMeshNodes(path) {
     out.push({
       name: node.getName(),
       system: String(extras.system ?? ''),
-      zaName: String(extras.za_name ?? ''),
+      source: String(extras.source ?? 'Z-Anatomy'),
+      sourceName: String(extras.za_name ?? extras.source_name ?? ''),
       positions: Float32Array.from(positions),
       indices: Uint32Array.from(indices),
     });
@@ -56,9 +77,9 @@ export async function readMeshNodes(path) {
   return out;
 }
 
-export async function readAllModels() {
+export async function readAllModels(sex = 'male') {
   const all = [];
-  for (const [file, path] of Object.entries(MODEL_FILES)) {
+  for (const [file, path] of Object.entries(MODEL_SETS[sex].files)) {
     for (const node of await readMeshNodes(path)) all.push({ ...node, file });
   }
   return all;

@@ -1,9 +1,12 @@
-// Writes src/domain/model-index.json from the shipped GLBs, so the index describes exactly what the browser loads.
+// Writes src/domain/model-index.json (or model-index.female.json with --sex female) from the shipped GLBs, so the
+// index describes exactly what the browser loads.
 import { writeFileSync } from 'node:fs';
-import { add, forEachTriangle, readAllModels, round, scale } from './glb.mjs';
+import { parseArgs } from 'node:util';
+import { add, forEachTriangle, MODEL_SETS, readAllModels, round, scale } from './glb.mjs';
 
+const { sex } = parseArgs({ options: { sex: { type: 'string', default: 'male' } } }).values;
 const index = {};
-for (const node of await readAllModels()) {
+for (const node of await readAllModels(sex)) {
   if (index[node.name]) throw new Error(`duplicate node name ${node.name}`);
   const min = [Infinity, Infinity, Infinity];
   const max = [-Infinity, -Infinity, -Infinity];
@@ -20,7 +23,8 @@ for (const node of await readAllModels()) {
   const centroid = area > 0 ? scale(weighted, 1 / area) : scale(add(min, max), 0.5);
   index[node.name] = {
     system: node.system,
-    zaName: node.zaName,
+    source: node.source,
+    sourceName: node.sourceName,
     centroid: centroid.map((v) => round(v)),
     bboxMin: min.map((v) => round(v)),
     bboxMax: max.map((v) => round(v)),
@@ -29,7 +33,7 @@ for (const node of await readAllModels()) {
 }
 
 const sorted = Object.fromEntries(Object.keys(index).sort().map((k) => [k, index[k]]));
-writeFileSync('src/domain/model-index.json', JSON.stringify(sorted, null, 1) + '\n');
+writeFileSync(MODEL_SETS[sex].index, JSON.stringify(sorted, null, 1) + '\n');
 const bySystem = {};
 for (const n of Object.values(sorted)) bySystem[n.system] = (bySystem[n.system] ?? 0) + n.triangles;
-console.log(`model-index.json: ${Object.keys(sorted).length} nodes, triangles by system`, bySystem);
+console.log(`${MODEL_SETS[sex].index}: ${Object.keys(sorted).length} nodes, triangles by system`, bySystem);
