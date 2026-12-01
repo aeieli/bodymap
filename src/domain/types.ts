@@ -19,7 +19,10 @@ export interface Region {
   anchor: Vec3;
   radius: number;
   side: Side;
-  meshes: readonly string[];
+  /** Skin-region node names in public/models/body-core.glb. */
+  skin: readonly string[];
+  /** Organ, muscle, bone and nerve node names to show under the skin; muscles live in muscles.glb. */
+  deep: readonly string[];
 }
 
 export type Pattern =

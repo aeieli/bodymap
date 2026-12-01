@@ -8,7 +8,7 @@
 
 所有内容和 3D 之间只通过 `RegionId` 连接。
 
-- `Region`：身体表面的一个部位。`anchor` 是模型坐标系里的表面点，`radius` 是高亮半径，`meshes` 是可选的肌肉、器官、神经网格名。皮肤高亮只依赖 `anchor`，不依赖模型怎么分件，换模型只改 `regions.ts` 一处。
+- `Region`：身体表面的一个部位。`anchor` 是模型坐标系里的表面点，`radius` 是高亮半径，`skin` 是对应的体表分区节点名，`deep` 是该部位下面要显示的器官、肌肉、骨骼、神经节点名。`skin`、`deep` 写在 `src/domain/region-binding.json`，`anchor`、`radius` 由脚本从模型算出写进 `src/domain/region-anchors.json`；`regions.ts` 只维护中英文名和朝向。换模型只改绑定文件再重跑脚本。
 - `PainType`：疼痛术语。`animation` 是一个按 `kind` 区分的联合类型（`steady`、`pulse`、`colic`、`radiate`、`referred`、`migrate`、`tender`、`rebound`、`lancinate`、`squeeze`、`burn`、`spread`），每种只带自己需要的字段。
 - `Disease`：疾病。引用 `RegionId[]`、`PainTypeId[]`、`VitalId[]`。
 - `Vital`：测量指标（血压、心率、血氧……），分段 `bands`，每段对应感受、部位和能测它的设备。
@@ -24,7 +24,7 @@
 **Goal**: 从开源解剖模型生成一个网页用的 GLB（皮肤、主要肌群、骨骼、主要器官、坐骨神经，节点有名字），以及可重跑的转换脚本。
 **Success Criteria**: GLB 压缩后不超过 15 MB；`regions.ts` 的每个 `anchor` 落在皮肤表面附近（脚本校验）；页脚有许可证署名。
 **Tests**: 校验脚本检查所需节点名都存在、每个 anchor 到皮肤的距离小于阈值。
-**Status**: Not Started（等 `research/3d-models.md`）
+**Status**: Complete。模型拆成 `body-core.glb`（1.88 MB）和 `muscles.glb`（2.04 MB），流程、预算和许可见 `docs/model-pipeline.md`。页脚署名留给 Stage 4。
 
 ## Stage 3: 内容数据
 **Goal**: 约 20 种疼痛术语、约 40 种常见病、约 9 项生命体征，来源于 `research/` 下的调研，转成 `src/content/` 下经 schema 校验的数据。
