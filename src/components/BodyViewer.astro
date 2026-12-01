@@ -83,8 +83,8 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
         )
       }
       {
-        controls === 'full' && pressName && (
-          <button type="button" class="tool press" data-press aria-pressed="false" aria-label={`按压${pressName}`} title={`在模型上按住${pressName}的圆圈再松开，或用这个按钮`}>
+        controls === 'full' && (
+          <button type="button" class="tool press" data-press aria-pressed="false" aria-label={`按压${pressName ?? ''}`} hidden={!pressName}>
             按压
           </button>
         )
@@ -185,7 +185,11 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
         showView();
       });
     }
-    figure.addEventListener('bodyviewer:reframed', showView);
+    // Pages that switch the pattern announce it, so the view buttons and the press button follow.
+    figure.addEventListener('bodyviewer:changed', () => {
+      showView();
+      if (pressButton) pressButton.hidden = !viewer.pressable;
+    });
     showView();
 
     for (const button of figure.querySelectorAll<HTMLButtonElement>('[data-layer]')) {
@@ -370,6 +374,10 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
 
   .tool[aria-pressed='true'] .when-paused {
     display: block;
+  }
+
+  .press[hidden] {
+    display: none;
   }
 
   .press {

@@ -305,7 +305,7 @@ const departmentClass = (id: string) => (id === 'emergency' ? 'dept emergency' :
         line.textContent = raw[index]!.line;
         const viewer = await whenViewer(figure);
         viewer.setPattern(raw[index]!.pattern);
-        figure.dispatchEvent(new CustomEvent('bodyviewer:reframed'));
+        figure.dispatchEvent(new CustomEvent('bodyviewer:changed'));
       });
     }
   } else {

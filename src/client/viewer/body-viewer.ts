@@ -283,6 +283,11 @@ export class BodyViewer implements Surface {
     return this.framing?.view ?? 'front';
   }
 
+  /** Whether the current pattern answers a press (tender, rebound), so the page offers the press button. */
+  get pressable(): boolean {
+    return this.pattern !== null && pressRegion(this.pattern) !== null;
+  }
+
   get pressed(): boolean {
     return this.input.pressing !== null;
   }

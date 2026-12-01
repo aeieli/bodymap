@@ -15,7 +15,7 @@ Props: `pattern`, `focus` (extra regions to frame), `layers` (`{skin, skeleton, 
 
 The component waits for first paint and an idle moment, then loads three.js and `body-core.glb` once the viewer comes within 400 px of the viewport. Until then it shows the Stage 4c body poster from `public/clips/manifest.json`, or a silhouette when there is no manifest. Without WebGL 2 the poster stays and a status line says the model cannot show. The toolbar holds pause, press (for tender and rebound patterns), the three views and the layers popover. The © button opens the page's single attribution popover (`CreditsPopover.astro`).
 
-Page scripts get the viewer with `whenViewer(figure)` from `src/client/viewer-ready.ts`.
+Page scripts get the viewer with `whenViewer(figure)` from `src/client/viewer-ready.ts`. A page that calls `setPattern` dispatches `bodyviewer:changed` on the figure afterwards, so the view buttons and the press button follow the new pattern.
 
 ## The BodyViewer class
 
@@ -32,7 +32,7 @@ viewer.setPaused(true);
 viewer.dispose();
 ```
 
-Read-only: `view`, `pressed`, `paused`, `currentSpots`, `getLayers()`.
+Read-only: `view`, `pressed`, `pressable`, `paused`, `currentSpots`, `getLayers()`.
 
 `onPick` fires when a pointer goes down and up within 6 px and 600 ms; the viewer raycasts the visible skin and maps the hit to a region with `regionAtPoint` in `src/domain/region-pick.ts`.
 

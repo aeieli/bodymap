@@ -176,7 +176,7 @@ const legendSource = painType.pattern.kind === 'referred';
       stops.hidden = variant.stops.length === 0;
       const viewer = await whenViewer(figure);
       viewer.setPattern(variant.pattern);
-      figure.dispatchEvent(new CustomEvent('bodyviewer:reframed'));
+      figure.dispatchEvent(new CustomEvent('bodyviewer:changed'));
     });
   }
 </script>
