@@ -1,4 +1,5 @@
 import type { RegionId } from '../../domain/types';
+import { fill } from '../../i18n/format';
 import type { Sex } from '../../domain/sex';
 import { currentSex, onSexChange } from '../sex';
 import { whenViewer } from '../viewer-ready';
@@ -10,13 +11,21 @@ interface RegionCard {
   href: string;
 }
 
+interface HeroData {
+  regions: Record<string, RegionCard>;
+  /** {name} is the region's name. */
+  tip: string;
+  missing: string;
+}
+
 const DEMO: readonly RegionId[] = ['rlq', 'chest-center', 'head', 'lower-back'];
 const DEMO_MS = 4200;
 
 const figure = document.querySelector<HTMLElement>('figure.hero-viewer');
-const cards = JSON.parse(document.getElementById('hero-regions')?.textContent ?? '{}') as Record<string, RegionCard>;
+const hero = JSON.parse(document.getElementById('hero-data')?.textContent ?? 'null') as HeroData | null;
 
-if (figure) {
+if (figure && hero) {
+  const cards = hero.regions;
   const card = figure.querySelector<HTMLAnchorElement>('[data-region-card]')!;
   const tip = figure.querySelector<HTMLElement>('[data-hover-tip]')!;
   const hint = figure.querySelector<HTMLElement>('[data-hint]')!;
@@ -58,7 +67,7 @@ if (figure) {
       viewer.setHighlight([{ region, level: 1 }]);
       show(region);
       const box = figure.querySelector('.stage')!.getBoundingClientRect();
-      tip.textContent = `${cards[region].name} · 点一下查`;
+      tip.textContent = fill(hero.tip, { name: cards[region].name });
       tip.style.transform = `translate(${x - box.left + 14}px, ${y - box.top + 14}px)`;
       tip.hidden = false;
     });
@@ -70,7 +79,7 @@ if (figure) {
         location.assign(cards[region].href);
         return;
       }
-      hint.textContent = '这个位置还没有收录，换个地方点，或者在上面输入症状';
+      hint.textContent = hero.missing;
       window.setTimeout(() => (hint.textContent = defaultHint), 2600);
     });
   });

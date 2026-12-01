@@ -1,5 +1,5 @@
 ---
-import { langParams, type Locale } from '../../i18n/locales';
+import { langParams, LOCALES, localePath, type Locale } from '../../i18n/locales';
 import { ui } from '../../i18n/ui';
 import BodyViewer from '../../components/BodyViewer.astro';
 import PainDemo from '../../components/PainDemo.astro';
@@ -18,6 +18,8 @@ export const getStaticPaths = () => langParams();
 
 const { locale } = Astro.props as { locale: Locale };
 
+const t = ui(locale);
+const to = (path: string) => localePath(locale, path);
 const content = loadContent(locale);
 const { diseases, painTypes, symptoms, vitals, index } = content;
 const byId = <T extends { id: string }>(list: readonly T[], id: string) => list.find((item) => item.id === id)!;
@@ -27,12 +29,13 @@ const heroRegions = Object.fromEntries(
   PICKABLE_REGIONS.flatMap((region) => {
     const line = (sex: Sex | null) => {
       const found = rankDiseases(forSex(diseases, sex), { region, painTypes: [], symptoms: [] }).map((r) => r.disease);
-      return found.length ? `这里不舒服，常见于${diseaseNames(found, 3).join('、')}` : '';
+      return found.length ? t.home.regionLine(diseaseNames(found, 3)) : '';
     };
     if (!line(null)) return [];
-    return [[region, { name: ui(locale).terms.regions[region], line: line(null), lines: { male: line('male'), female: line('female') }, href: `${finderHref({ region })}&step=region` }]];
+    return [[region, { name: t.terms.regions[region], line: line(null), lines: { male: line('male'), female: line('female') }, href: to(`${finderHref({ region })}&step=region`) }]];
   }),
 );
+const heroData = { regions: heroRegions, tip: t.home.tip, missing: t.home.missing };
 const firstDemo = heroRegions.rlq!;
 
 const popular = ['chest-pain', 'headache', 'rlq-pain', 'low-back-pain', 'dizziness', 'palpitations', 'joint-pain'].map((id) => byId(symptoms, id));
@@ -48,7 +51,8 @@ const commonSymptoms = symptomGroups.map((group) => ({
 }));
 
 const dictionary = ['radiating-pain', 'referred-pain', 'colic'].map((id) => byId(painTypes, id));
-const firstSentence = (text: string) => text.split('。')[0] + '。';
+const sentences = new Intl.Segmenter(LOCALES[locale].tag, { granularity: 'sentence' });
+const firstSentence = (text: string) => sentences.segment(text)[Symbol.iterator]().next().value!.segment.trim();
 
 const readings = ['blood-pressure', 'heart-rhythm', 'spo2'].map((id) => {
   const vital = byId(vitals, id);
@@ -71,34 +75,34 @@ const signs = emergencySigns.map(([id, i]) => {
 const entries = [
   {
     href: '/find/',
-    title: '按部位',
-    text: '在人体模型上点一个位置，看这里常见的不适和背后的原因',
+    title: t.terms.nav.region,
+    text: t.home.ways.region,
     icon: '<circle cx="20" cy="12" r="4" fill="none" stroke="#1E78C2" stroke-width="1.8"/><path d="M13 30V20a7 7 0 0 1 14 0v10" fill="none" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"/><circle cx="23" cy="22" r="2.4" fill="#E0582B"/>',
   },
   {
     href: '/find/?step=symptoms',
-    title: '按症状',
-    text: '组合部位、痛起来的样子和伴随症状，缩小范围，看该挂哪个科',
+    title: t.terms.nav.symptom,
+    text: t.home.ways.symptom,
     icon: '<path d="M11 14h18M11 20h12M11 26h8" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"/><circle cx="27" cy="25" r="4" fill="none" stroke="#1E78C2" stroke-width="1.8"/><path d="M30 28l2.5 2.5" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"/>',
   },
   {
     href: '/diseases/',
-    title: '按疾病',
-    text: `按身体系统、挂号科室或紧急程度浏览 ${diseases.length} 种常见病，看它通常怎么表现`,
+    title: t.terms.nav.disease,
+    text: t.home.ways.disease(diseases.length),
     icon: '<rect x="11" y="11" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"/><rect x="21" y="11" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"/><rect x="11" y="21" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"/><rect x="21" y="21" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"/>',
   },
   {
     href: '/pain/',
-    title: '疼痛词典',
-    text: `放射痛、牵涉痛、绞痛……${painTypes.length} 个术语，用三维动画看清它们的区别`,
+    title: t.terms.nav.pain,
+    text: t.home.ways.pain(painTypes.length),
     icon: '<path d="M10 22c3-6 6 6 9 0s6 6 9 0" fill="none" stroke="#E0582B" stroke-width="1.8" stroke-linecap="round"/><path d="M10 14h20" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"/>',
   },
 ];
 ---
 
 <Layout
-  title="哪里痛查什么病：点人体查症状、科室和检查"
-  description="哪里不舒服就在三维人体上点哪里，或者输入肚子疼、头晕、胸闷这样的症状，看它可能和哪些常见病有关、该挂哪个科、通常要做哪些检查；也能从一种病看它一般怎么痛。"
+  title={t.home.title}
+  description={t.home.description}
   current="home"
   jsonLd={[webSite(locale), organization(locale)]}
 >
@@ -106,41 +110,41 @@ const entries = [
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="kicker">医学常识 · 把疼痛画出来</p>
-          <h1>哪里不舒服？<span class="h1-rest"><br />先看看身体在说什么</span></h1>
+          <p class="kicker">{t.home.kicker}</p>
+          <h1>{t.home.heading.first}<span class="h1-rest"><br />{t.home.heading.rest}</span></h1>
           <p class="lede">
-            点人体上的部位，或者输入症状，查它可能和哪些疾病有关、该挂哪个科、通常要做哪些检查。也可以反过来，从一种病看它一般怎么表现。
+            {t.home.lede}
           </p>
           <form class="hero-search" role="search">
-            <Search id="hero-search" size="lg" placeholder="例如：右下腹痛、头晕、胸闷" label="输入症状" />
-            <button type="submit" class="go">查一查</button>
+            <Search id="hero-search" size="lg" placeholder={t.home.search.placeholder} label={t.home.search.label} />
+            <button type="submit" class="go">{t.home.search.button}</button>
           </form>
           <div class="popular">
-            <span>大家常查</span>
+            <span>{t.home.popular}</span>
             <div class="chips">
-              {popular.map((s) => <a class="chip" href={finderHref({ symptoms: [s.id] })}>{s.name}</a>)}
+              {popular.map((s) => <a class="chip" href={to(finderHref({ symptoms: [s.id] }))}>{s.name}</a>)}
             </div>
           </div>
         </div>
 
-        <BodyViewer class="hero-viewer" label="三维人体模型，点一个部位查这里常见的不适" pickable controls="views" sexToggle height="var(--hero-height)">
+        <BodyViewer class="hero-viewer" label={t.home.viewerLabel} pickable controls="views" sexToggle height="var(--hero-height)">
           <a class="region-card" href={firstDemo.href} data-region-card>
             <span class="region-name" data-name>{firstDemo.name}</span>
             <span class="region-line" data-line>{firstDemo.line}</span>
-            <span class="region-go">看可能的原因 →</span>
+            <span class="region-go">{t.home.regionGo}</span>
           </a>
           <p class="hover-tip" data-hover-tip hidden></p>
-          <p class="hint" data-hint>点人体上的部位，看这里常见的不适</p>
+          <p class="hint" data-hint>{t.home.hint}</p>
         </BodyViewer>
       </div>
     </section>
 
     <section class="wrap block entries">
-      <h2>四种查法</h2>
+      <h2>{t.home.waysHeading}</h2>
       <div class="entry-grid">
         {
           entries.map((entry) => (
-            <a class="card entry" href={entry.href}>
+            <a class="card entry" href={to(entry.href)}>
               <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
                 <rect width="40" height="40" rx="12" fill="#E8F3FB" />
                 <Fragment set:html={entry.icon} />
@@ -155,16 +159,16 @@ const entries = [
 
     <section class="wrap block">
       <div class="block-head">
-        <h2>常见症状</h2>
-        <a href="/symptoms/">全部症状 →</a>
+        <h2>{t.home.symptomsHeading}</h2>
+        <a href={to('/symptoms/')}>{t.home.allSymptoms}</a>
       </div>
       <div class="symptom-grid">
         {
           commonSymptoms.map(({ group, items }) => (
             <div class="symptom-col">
-              <h3>{ui(locale).terms.symptomGroups[group]}</h3>
+              <h3>{t.terms.symptomGroups[group]}</h3>
               {items.map(({ symptom, diseases: found }) => (
-                <a class="tile" href={`/symptom/${symptom.id}/`}>
+                <a class="tile" href={to(`/symptom/${symptom.id}/`)}>
                   <span class="tile-name">{symptom.name}</span>
                   <span class="tile-hint">{diseaseNames(found, 3).join(' · ')}</span>
                 </a>
@@ -177,19 +181,19 @@ const entries = [
 
     <section class="wrap block">
       <div class="block-head">
-        <h2>疼痛词典</h2>
-        <a href="/pain/">{painTypes.length} 个术语 →</a>
+        <h2>{t.terms.nav.pain}</h2>
+        <a href={to('/pain/')}>{t.home.painCount(painTypes.length)}</a>
       </div>
       <div class="dict-grid">
         {
           dictionary.map((p) => (
-            <a class="card dict" href={`/pain/${p.id}/`}>
+            <a class="card dict" href={to(`/pain/${p.id}/`)}>
               <div class="dict-art">
                 <PainDemo painType={p} width={240} />
               </div>
               <div class="dict-body">
                 <span class="dict-title">{p.name}</span>
-                <span class="dict-plain">{p.plain.card.join('，')}</span>
+                <span class="dict-plain">{t.finder.painCard(p.plain.card)}</span>
                 <span class="dict-text">{firstSentence(p.definition)}</span>
               </div>
             </a>
@@ -200,30 +204,26 @@ const entries = [
 
     <section class="wrap block">
       <div class="block-head stack">
-        <h2>身体数值</h2>
-        <p>血压高了会有什么感觉？手表能发现吗？</p>
+        <h2>{t.terms.nav.vital}</h2>
+        <p>{t.home.vitalsLede}</p>
       </div>
       <div class="reading-grid">
         {
           readings.map(({ vital, normal, off, devices }) => (
-            <a class="card reading" href={`/vital/${vital.id}/`}>
+            <a class="card reading" href={to(`/vital/${vital.id}/`)}>
               <span class="reading-label">{vital.name}</span>
               {normal && (
                 <span class="reading-value">
-                  <small>正常</small>
+                  <small>{t.terms.severity.normal}</small>
                   {normal.range}
                 </span>
               )}
               {off && (
-                <span class="reading-text">
-                  {off.label}：{off.feelings.slice(0, 4).join('、')}。
-                </span>
+                <span class="reading-text">{t.home.offReading(off.label, off.feelings.slice(0, 4))}</span>
               )}
               <span class="reading-devices">
                 {devices.map((d) => (
-                  <span class="tag">
-                    {d.name}：{d.measuresDirectly ? '直接测' : '只提示，不出数值'}
-                  </span>
+                  <span class="tag">{t.home.device(d.name, d.measuresDirectly)}</span>
                 ))}
               </span>
             </a>
@@ -240,14 +240,14 @@ const entries = [
             <path d="M18 9v12" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
             <circle cx="18" cy="26.5" r="1.8" fill="#FFFFFF" />
           </svg>
-          <h2>这些情况别查了，直接去急诊或拨打 120</h2>
+          <h2>{t.home.emergencyHeading}</h2>
         </div>
         <ul>
           {
             signs.map(({ text, disease }) => (
               <li>
                 {text}
-                <a href={`/disease/${disease.id}/`}>{shortName(disease.name)}</a>
+                <a href={to(`/disease/${disease.id}/`)}>{shortName(disease.name)}</a>
               </li>
             ))
           }
@@ -255,7 +255,7 @@ const entries = [
       </div>
     </section>
   </main>
-  <script id="hero-regions" type="application/json" set:html={JSON.stringify(heroRegions)} />
+  <script id="hero-data" type="application/json" set:html={JSON.stringify(heroData)} />
 </Layout>
 
 <script>
