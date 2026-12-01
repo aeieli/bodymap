@@ -56,8 +56,8 @@ describe('page copy', () => {
   it('say so plainly when only one disease leads to a symptom', () => {
     const rlq = zh.find((p) => p.id === 'symptom rlq-pain')!;
     expect(rlq.title).toBe('右下腹痛是怎么回事，挂什么科、做什么检查');
-    expect(rlq.description).toContain('在本站收录的常见病里主要见于急性阑尾炎');
-    expect(en.find((p) => p.id === 'symptom rlq-pain')!.description).toMatch(/mainly points to acute appendicitis/i);
+    expect(zh.find((p) => p.id === 'symptom tailbone-pain')!.description).toContain('在本站收录的常见病里主要见于尾骨痛');
+    expect(en.find((p) => p.id === 'symptom tailbone-pain')!.description).toMatch(/mainly points to tailbone pain/i);
   });
 
   it('name the disease with a phrase people search', () => {

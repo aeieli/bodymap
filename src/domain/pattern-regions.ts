@@ -17,3 +17,8 @@ export function patternRegions(pattern: Pattern): RegionId[] {
   })();
   return [...new Set(ids)];
 }
+
+/** Where the person feels the pain: a referred pattern hurts at its targets, not at the organ it comes from. */
+export function feltRegions(pattern: Pattern): RegionId[] {
+  return pattern.kind === 'referred' ? [...new Set(pattern.targets)] : patternRegions(pattern);
+}

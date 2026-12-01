@@ -43,7 +43,12 @@ export function sitePages(content: Content & { index: ContentIndex }, locale: Lo
         vitals: pick(vitals, d.vitals),
       }),
     ),
-    ...symptoms.map((s) => page('symptoms', `/symptom/${s.id}/`, { symptom: s, diseases: related(index.bySymptom.get(s.id)) })),
+    ...symptoms.map((s) => {
+      const linked = related(index.bySymptom.get(s.id));
+      // The page names pain types in its feeling groups and pain chips.
+      const shown = pick(painTypes, [...(s.painTypes ?? []), ...linked.flatMap((d) => d.pain.map((p) => p.painType))]);
+      return page('symptoms', `/symptom/${s.id}/`, { symptom: s, diseases: linked, painTypes: shown });
+    }),
     ...DEPARTMENT_IDS.map((id) => page('departments', `/department/${id}/`, { name: ui(locale).terms.departments[id], diseases: related(index.byDepartment.get(id)) })),
     ...exams.map((e) => page('exams', `/exam/${e.id}/`, { exam: e, diseases: related(index.byExam.get(e.id)) })),
     ...painTypes.map((p) => page('pain', `/pain/${p.id}/`, { painType: p, diseases: related(index.byPainType.get(p.id)) })),

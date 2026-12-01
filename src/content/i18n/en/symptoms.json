@@ -84,7 +84,6 @@
       "pain in side of back",
       "side hurts",
       "pain between ribs and hip",
-      "groin pain",
       "pain spreading to groin"
     ]
   },
@@ -150,7 +149,8 @@
       "calf pain",
       "buttock pain",
       "sciatica",
-      "pain down the leg"
+      "pain down the leg",
+      "numb outer thigh"
     ],
     "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
   },
@@ -159,8 +159,6 @@
     "aliases": [
       "joints hurt",
       "achy joints",
-      "knee pain",
-      "sore knees",
       "big toe pain"
     ],
     "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/symptoms-of-musculoskeletal-disorders/joint-pain-single-joint"
@@ -169,9 +167,7 @@
     "name": "Foot pain",
     "aliases": [
       "foot hurts",
-      "heel pain",
       "sole of foot pain",
-      "heel pain in the morning",
       "foot pain on first steps out of bed"
     ]
   },
@@ -828,7 +824,6 @@
     "aliases": [
       "hip hurts",
       "outer hip pain",
-      "groin pain",
       "hip joint pain",
       "hip pain lying on side"
     ]
@@ -848,6 +843,45 @@
       "swollen painful skin",
       "red patch on the leg",
       "red skin around a cut"
+    ]
+  },
+  "llq-pain": {
+    "name": "Lower left abdominal pain",
+    "aliases": [
+      "lower left stomach pain",
+      "pain in lower left side",
+      "left lower tummy pain",
+      "left lower abdominal pain",
+      "stomach ache"
+    ]
+  },
+  "knee-pain": {
+    "name": "Knee pain",
+    "aliases": [
+      "knee hurts",
+      "sore knees",
+      "knee joint pain",
+      "knee pain on stairs",
+      "knee pain when squatting"
+    ]
+  },
+  "heel-pain": {
+    "name": "Heel pain",
+    "aliases": [
+      "heel hurts",
+      "pain in heel",
+      "heel pain in the morning",
+      "back of heel pain",
+      "Achilles pain"
+    ]
+  },
+  "groin-pain": {
+    "name": "Groin pain",
+    "aliases": [
+      "groin hurts",
+      "pain in groin",
+      "pain where the leg meets the body",
+      "groin pain when walking"
     ]
   }
 }

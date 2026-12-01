@@ -4,7 +4,7 @@
 
 请审核医生逐条确认：每条打勾表示内容正确、适合给普通读者看；不正确的请在条目后写明改法。“需确认的说明”是编写时记录的存疑点，不在网站上显示；“立即就医信号”和“尽快就医”会原样显示在疾病页上。
 
-共 76 种疾病、78 个症状、69 项检查、26 种疼痛类型、10 项体征。
+共 76 种疾病、82 个症状、69 项检查、26 种疼痛类型、10 项体征。
 
 每种病的挂号科室、常做检查和紧急程度按国内门诊习惯填写，来源依据写在该病的“需确认的说明”里；没有写依据的，是编写时按常规做法填的，请重点核对。
 
@@ -269,11 +269,13 @@
 - [ ] exams 依据默沙东大众版：多普勒超声确诊，有时先查 D-二聚体。
 - [ ] departments：国内也常由介入科诊治；出现气短或胸痛（疑似肺栓塞）时去急诊，见 redFlags。
 - [ ] pain 程度/起病/持续：编者按常见病程估计。NHS 深静脉血栓页只说一条腿一跳一跳地痛，未写程度、起病快慢和持续时间；按几天里逐渐出现定为 gradual，程度 2–7 分，持续“几天（不到一周）”“一周以上”。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：皮肤红肿发烫。signs 已写痛处皮肤发红或颜色变深、腿肿；是蜂窝织炎最常要分开的病。
 
 **症状（会出现在症状查病的结果里）**
 
 - [ ] 腿痛：一条腿一跳一跳地痛，多在小腿
 - [ ] 腿肿：同一条腿肿，痛处皮肤发红或颜色变深
+- [ ] 皮肤红肿发烫：痛处皮肤发红或颜色变深、发热，同一条腿肿
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -751,6 +753,8 @@
 - [ ] 默沙东提到反流损伤食管后可出血（呕血、黑便），但没写就医时机，未收录。
 - [ ] exams：默沙东写症状典型时不必检查，可直接治疗；诊断不清或治疗无效时先做胃镜，再考虑食管 pH 监测。
 - [ ] pain 程度/起病/持续：依据 NHS 烧心和反酸页，烧灼感在饭后、躺下或弯腰时更明显，是反复出现的长期问题，故持续“几个小时”“一周以上”“反复一个月以上”。起病选 gradual、程度 1–6 分为编者估计：一次烧心常在饭后几十分钟内出现，也可理解为 hours，请医生确认。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：吞咽困难。seeDoctorSoon 已有“吞咽时觉得食物卡在喉咙”（NHS）。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：胸痛。signs 已写胸口正中、胸骨后烧灼感（NHS：a burning sensation in the middle of your chest）。胸痛也可能是心梗，胸痛页的急诊信号来自心梗等病，不受影响。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -759,6 +763,8 @@
 - [ ] 嗓子痛：声音嘶哑
 - [ ] 腹胀：打嗝、腹胀
 - [ ] 恶心呕吐
+- [ ] 吞咽困难：吃东西觉得卡在嗓子，要尽快看医生
+- [ ] 胸痛：胸骨后烧灼，饭后、躺下或弯腰时更明显；第一次这样痛，或同时气短、出汗、痛到手臂或下巴，先当心脏问题去急诊
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -795,6 +801,8 @@
 - [ ] 默沙东：发热、便血、体重下降、呕吐不是肠易激的常见表现，45 岁以上或有这些表现时医生会进一步检查。
 - [ ] exams：大便常规和潜血不在默沙东大众版列表中，按国内常规列入；肠镜用于 45 岁以上或有便血、消瘦等报警症状的人。
 - [ ] pain 程度/起病/持续：依据 NHS 肠易激综合征症状页，症状时好时坏，饭后加重、排便后减轻，是长期反复的病，故起病 gradual，持续“几个小时”“几天（不到一周）”“一周以上”“反复一个月以上”。程度为编者估计：抽痛 2–7 分，钝痛 1–5 分。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：左下腹痛。NHS 只写 stomach pain or cramps，没写左右；本病 regions 已含 llq。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：右下腹痛。NHS 只写 stomach pain or cramps，没写左右；本病 regions 已含 rlq。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -802,6 +810,8 @@
 - [ ] 腹胀
 - [ ] 腹泻
 - [ ] 便秘
+- [ ] 左下腹痛：肚子痛或抽痛，可在左下腹，排便后减轻
+- [ ] 右下腹痛：肚子痛或抽痛，可在右下腹，排便后减轻
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -899,6 +909,7 @@
 - [ ] regions llq、periumbilical 是任务指定，NHS 没写肚子痛的部位。
 - [ ] icd11 未填：ME05.0 是便秘症状，DD91.1 是功能性便秘；本条覆盖一般便秘，不确定用哪个。
 - [ ] 病程（整个病，pain 为空时代替疼痛条目用于按症状查的三问排序；估计值，待医生审核）：NHS 便秘页说有时要几周症状才好转，并提到经常便秘、长期便秘可引起粪便嵌塞。起病 gradual 和程度 1–6 为编者估计。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：左下腹痛。来源没写痛的部位；本病 regions 已标 llq（乙状结肠所在），按此链接，请确认。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -907,6 +918,7 @@
 - [ ] 下腹痛：肚子痛
 - [ ] 恶心呕吐：恶心
 - [ ] 突然糊涂：老人或有痴呆的人可能说不清，只表现为糊涂或行为改变
+- [ ] 左下腹痛：可伴肚子痛或胀，有时在左下腹
 
 **整个病的病程（来源没写疼痛性质，按整个病估计，待医生审核；按症状查的三问用它排序）**
 
@@ -946,6 +958,8 @@
 - [ ] exams 依据 NHS：抽血或留大便，CT 确诊并排除其他病，肠镜或乙状结肠镜看肠内。肠镜通常在急性炎症消退后做，这一点来源没写，请确认。
 - [ ] icd11 未填：不确定结肠憩室炎的编码。
 - [ ] 病程（整个病，pain 为空时代替疼痛条目用于按症状查的三问排序；估计值，待医生审核）：NHS 憩室病和憩室炎页说剧烈、持续的肚子痛，越来越重或不消退要打 111，剧烈腹痛伴呕吐、腹胀或不能排便排气要打 999。来源没写起病快慢和病程，hours 和持续时间为编者估计；程度下限 4 对应“剧烈”但放宽。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：左下腹痛。signs 已写多为左下腹痛（NHS）；“吃东西后加重”说的是憩室病，不是憩室炎，已不写。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：右下腹痛。默沙东专业版写亚洲人右侧憩室病更常见；本病下腹痛的说明仍写“少数人在右下腹”，对国内读者可能说反了，请一并确认。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -955,6 +969,8 @@
 - [ ] 腹泻
 - [ ] 腹胀
 - [ ] 呕血或黑便：肛门出血，或大便带血、黏液
+- [ ] 左下腹痛：西方人多在左下腹；发炎时痛重、不缓解，常发热
+- [ ] 右下腹痛：亚洲人的憩室炎常在右下腹；发炎时痛重、不缓解，常发热
 
 **整个病的病程（来源没写疼痛性质，按整个病估计，待医生审核；按症状查的三问用它排序）**
 
@@ -998,6 +1014,7 @@
 - [ ] regions luq 是任务指定，NIDDK 只写 upper abdomen。
 - [ ] exams：两个来源都没写检查。幽门螺杆菌检测和胃镜（排除溃疡等病变后才能诊断功能性消化不良）按国内常规列出，请确认。
 - [ ] 中文名用“功能性消化不良”。NHS 的 Indigestion 页覆盖所有消化不良，范围更大；请医生确认中文名和来源范围是否匹配。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：左上腹痛。本病 regions 已含 luq；来源写上腹痛，没写偏左偏右。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -1005,6 +1022,7 @@
 - [ ] 腹胀：吃几口就饱，或吃得不多却撑得难受；胀气、打嗝
 - [ ] 恶心呕吐：恶心
 - [ ] 烧心反酸：可同时有烧心，但烧心和消化不良是两回事
+- [ ] 左上腹痛：上腹不舒服，可偏左，多在吃喝之后
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -1053,10 +1071,14 @@
 - [ ] icd11 DD51 为腹股沟疝。
 - [ ] groin-lump 是新增症状。
 - [ ] 病程（整个病，pain 为空时代替疼痛条目用于按症状查的三问排序；估计值，待医生审核）：NHS 疝气页说大的疝看着难受但可能不痛，疼痛可能是嵌顿（绞窄）的信号；有的自己好，有的要手术。来源没写起病和病程，gradual 和持续时间为编者估计；程度 0（不痛）到 10（嵌顿）。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：腹股沟痛（新症状页）。signs 已写疝的地方痛、腿有往下坠的感觉（NHS）。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：睾丸痛。NHS 睾丸痛页把腹股沟疝列为原因之一。
 
 **症状（会出现在症状查病的结果里）**
 
 - [ ] 大腿根鼓包：大腿根鼓起一个包，咳嗽、打喷嚏或用力时变大，躺下变小
+- [ ] 腹股沟痛：大腿根鼓包处痛或发沉，用力时明显
+- [ ] 睾丸痛：疝鼓到阴囊里时，睾丸一带可痛或发沉
 
 **整个病的病程（来源没写疼痛性质，按整个病估计，待医生审核；按症状查的三问用它排序）**
 
@@ -1154,6 +1176,7 @@
 - [ ] exams 依据默沙东大众版：血淀粉酶和脂肪酶，首次发作都做腹部超声查胆石，重症做 CT。
 - [ ] departments：胆源性胰腺炎常转肝胆外科，酒精性等多在消化内科住院，请确认顺序。
 - [ ] pain 程度/起病/持续：依据 NHS 急性胰腺炎页，突然出现剧烈腹痛，持续不退，故起病 sudden，持续“几个小时”“几天（不到一周）”。程度 4–10 分：来源说剧痛，下限放宽到 4 分是编者估计（老人症状可能不典型），请医生确认。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：左上腹痛。NHS 写痛可在上腹、肚子一侧或满肚子。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -1162,6 +1185,7 @@
 - [ ] 后背痛：痛可扩散到背部
 - [ ] 恶心呕吐
 - [ ] 发热
+- [ ] 左上腹痛：突然剧痛，可在上腹一侧，持续不退
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -1257,6 +1281,12 @@
 - [ ] urgency 为 soon，departments 把急诊放第二：绞痛剧烈时多数人直接去急诊。本病 redFlags 为空，请医生考虑补充（例如绞痛同时发热寒战，或尿量明显减少）。
 - [ ] pain：绞痛和牵涉痛都画在左侧（flank-l 传到 groin），因为模型的 groin 区域在身体左侧。
 - [ ] pain 程度/起病/持续：依据 NHS 肾结石页，较大的结石会剧痛，痛时重时轻甚至暂停，结石可能要几周才排出，故程度 3–10 分，持续“几个小时”“几天（不到一周）”“一周以上”。起病 sudden 为编者按肾绞痛常见表现估计，NHS 未写起病快慢。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：左下腹痛。默沙东英文版写痛可沿腹部向下传到腹股沟。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：右下腹痛。同上；右侧输尿管结石是右下腹痛的常见鉴别。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：腹股沟痛。NHS 写痛可传到大腿根内侧（groin）。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：睾丸痛。NHS 和默沙东英文版都写痛可传到睾丸。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：尿痛。默沙东英文版写结石下行时尿急，合并感染时排尿烧灼或痛并发冷发热；NHS 结石页把高烧或发抖列为当天就医。说明里写明发烧要当天就医。
+- [ ] 2026-12 departments 末尾加了肾内科：取石在泌尿外科；反复长结石时查原因、防复发可在肾内科看。编者按国内门诊习惯填写，请确认。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -1264,6 +1294,11 @@
 - [ ] 尿频尿多：尿频
 - [ ] 尿液浑浊或带血：尿浑浊、颜色深或带血
 - [ ] 恶心呕吐
+- [ ] 左下腹痛：一侧侧腰痛，向下传到这一侧的下腹和大腿根，一阵一阵
+- [ ] 右下腹痛：一侧侧腰痛，向下传到这一侧的下腹和大腿根，一阵一阵
+- [ ] 腹股沟痛：痛从侧腰向下传到大腿根内侧
+- [ ] 睾丸痛：痛可向下传到睾丸一带
+- [ ] 尿痛：结石走到膀胱附近时可尿痛、尿急；同时发烧发冷要当天就医
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -1273,7 +1308,7 @@
 **就诊**
 
 - [ ] 紧急程度：尽快（一两天内）
-- [ ] 挂号科室（按先后）：泌尿外科、急诊科
+- [ ] 挂号科室（按先后）：泌尿外科、急诊科、肾内科
 - [ ] 常做检查（常先做的在前）：尿常规、泌尿系超声、泌尿系 CT 平扫
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
@@ -1350,12 +1385,14 @@
 - [ ] chapter 用 kidney-urinary：本站没有男性生殖章。
 - [ ] icd11 未填：不确定睾丸扭转的编码。
 - [ ] testicle-pain 是新增症状。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：腹股沟痛（新症状页）。NHS 和默沙东写痛在睾丸、可像来自肚子，没有直接写大腿根；本病 regions 已含 groin。临床上男孩常把睾丸扭转说成大腿根痛，为了不在腹股沟痛页漏掉这个急症而链接，请确认。
 
 **症状（会出现在症状查病的结果里）**
 
 - [ ] 睾丸痛：一侧睾丸突然剧痛
 - [ ] 下腹痛：可伴肚子痛
 - [ ] 恶心呕吐
+- [ ] 腹股沟痛：一侧睾丸突然剧痛，有人会说成大腿根或肚子痛
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -1540,12 +1577,14 @@
 - [ ] seeDoctorSoon 第 1 条：NHS 原文是正文“症状持续应看 GP”，不是紧急框。
 - [ ] exams 依据默沙东大众版：症状、查体和 X 光即可诊断，抽血和关节液只用于排除其他病。
 - [ ] pain 程度/起病/持续：依据 NHS 骨关节炎页，症状长期存在，时好时坏，与活动多少和天气有关，故起病 gradual，持续“一周以上”“反复一个月以上”。程度 2–7 分为编者估计。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：膝盖痛（新症状页）。与关节痛的说明相同。
 
 **症状（会出现在症状查病的结果里）**
 
 - [ ] 关节痛：膝盖痛，走路、上下楼梯和坡时明显
 - [ ] 发僵、活动受限：一段时间不动后发僵，早上僵不超过 30 分钟
 - [ ] 关节红肿：膝盖可能肿
+- [ ] 膝盖痛：膝盖痛，走路、上下楼梯和坡时明显
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -1581,12 +1620,16 @@
 - [ ] signs：“常在夜里发作”来自默沙东大众版；默沙东写最初几次发作持续 7 至 10 天，NHS 写 1 到 2 周，正文采用 NHS 数字。
 - [ ] exams：默沙东以关节液里找到尿酸盐结晶为确诊依据，血尿酸单独不能诊断；按国内就诊顺序把血尿酸放首位，请确认。departments：国内痛风在风湿免疫科和内分泌科都看，部分医院有痛风专病门诊。urgency 为 soon：指急性发作。
 - [ ] pain 程度/起病/持续：依据 NHS 痛风页，关节突然剧痛，不治疗时一次发作通常 1 到 2 周，几个月或几年后可再发，故程度 5–10 分，持续“几个小时”“几天（不到一周）”“一周以上”“反复一个月以上”。NHS 写“突然”，本条 signs 写常在夜里发作、越来越重，编者按几个小时内到最痛选 hours，请医生确认。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：膝盖痛（新症状页）。signs 已写也可在膝（NHS）。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：皮肤红肿发烫。signs 已写关节红、肿、发热（NHS）。
 
 **症状（会出现在症状查病的结果里）**
 
 - [ ] 关节痛：关节突然剧痛，常在夜里发作
 - [ ] 脚痛：最常见在大脚趾根部
 - [ ] 关节红肿：关节红、肿、发热，碰一下就很痛
+- [ ] 膝盖痛：膝盖也可突然红肿剧痛
+- [ ] 皮肤红肿发烫：关节上的皮肤红、肿、发热
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -1621,10 +1664,12 @@
 - [ ] exams 依据默沙东大众版：足部查体，有时拍 X 光。
 - [ ] departments：有足踝外科的医院可直接挂足踝外科。
 - [ ] 病程（整个病，pain 为空时代替疼痛条目用于按症状查的三问排序；估计值，待医生审核）：NHS 足底筋膜炎页说 2 周不见好、越来越重或反复出现要看全科医生，痛得严重或影响日常活动也要看。起病 gradual 和程度 2–7 为编者估计。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：脚后跟痛（新症状页）。与脚痛的说明相同。
 
 **症状（会出现在症状查病的结果里）**
 
 - [ ] 脚痛：脚跟和足弓痛，早上下床或休息后刚走路时最痛
+- [ ] 脚后跟痛：脚跟和足弓痛，早上下床或休息后刚走路时最痛
 
 **整个病的病程（来源没写疼痛性质，按整个病估计，待医生审核；按症状查的三问用它排序）**
 
@@ -1831,6 +1876,8 @@
 - [ ] pain：NHS 没有写背痛的性质，只写关节“检查时压痛”，因此只标压痛（tenderness），画在髋部。severity 3–6、onset gradual、duration weeks/months：onset 和 duration 依据症状页“几个月到几年慢慢出现，时好时坏”；severity 为编者按常见病程估计。
 - [ ] exams：诊断页写血液查炎症、HLA-B27 基因检测、X 光、MRI 或超声看脊柱和骨盆；“炎症指标”具体为血沉和 C 反应蛋白是编者补充。joint-xray 的通俗说明写的是膝、肩、脚等，这里指骨盆和骶髂关节 X 光片。
 - [ ] icd11：FA92.0（中轴型脊柱关节炎，强直性脊柱炎归在其下），请核对。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：膝盖痛（新症状页）。关节痛的说明已写髋、膝等关节痛、肿、发热（NHS）。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：脚后跟痛（新症状页）。与脚痛的说明相同。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -1842,6 +1889,8 @@
 - [ ] 胸痛：肋骨和胸骨连接处痛，深呼吸困难
 - [ ] 乏力：特别容易累
 - [ ] 眼睛红：眼睛前部发红、肿（虹膜炎）
+- [ ] 膝盖痛：膝盖可痛、肿、发热
+- [ ] 脚后跟痛：脚后跟下面或后面（跟腱）痛
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -2000,12 +2049,16 @@
 - [ ] signs 第 6 条：NHS Hip pain 写 45 岁以上，AAOS 写 50 岁以上，取 AAOS；风险因素来自 AAOS。
 - [ ] exams 依据 AAOS：查体加 X 光为主，少数需要 MRI 或 CT（未列）。
 - [ ] icd11：不确定髋关节骨关节炎的 ICD-11 编码，未填。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：膝盖痛（新症状页）。signs 已写痛可往下传到膝盖。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：腹股沟痛（新症状页）。signs 已写痛多在大腿根（腹股沟）。
 
 **症状（会出现在症状查病的结果里）**
 
 - [ ] 髋部痛：大腿根（腹股沟）或胯骨外侧痛，走路、活动时更重
 - [ ] 发僵、活动受限：坐久了或早上起来髋部发僵，穿鞋袜、上下车费劲
 - [ ] 关节痛：有时膝盖也痛，问题其实在髋关节
+- [ ] 膝盖痛：有时膝盖也痛，问题其实在髋关节
+- [ ] 腹股沟痛：大腿根（腹股沟）痛，走路、活动时更重
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -2098,12 +2151,14 @@
 - [ ] regions：NHS Heel pain 写跟腱炎的痛可延伸到脚踝和小腿，收 calf；跟腱本身多在脚跟上方，本站画在 heel。
 - [ ] exams：NHS Lanarkshire 写靠病史和查体诊断，很少需要扫描；肌骨超声列第二，供需要时用。
 - [ ] name：“跟腱炎”是常用说法，现多称跟腱病（默沙东中文题目“跟腱病”）。icd11 不确定，未填。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：脚后跟痛（新症状页）。与脚痛的说明相同。
 
 **症状（会出现在症状查病的结果里）**
 
 - [ ] 脚痛：脚后跟后面痛，早上下床头几步或久坐后刚走时最明显
 - [ ] 发僵、活动受限：跟腱在早上或休息后发僵
 - [ ] 腿痛：痛可往上到脚踝和小腿
+- [ ] 脚后跟痛：脚后跟后面痛，早上下床头几步或久坐后刚走时最明显
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -2142,6 +2197,7 @@
 - [ ] redFlags 来自 NHS 的“Call 999 or go to A&E”框；seeDoctorSoon 第 1–4 条来自 urgent GP / 111 框，第 5 条来自 See a GP 框。
 - [ ] exams：NHS 写查体，可能做超声或 MRI。下肢静脉超声是编者为排除深静脉血栓加的，请确认。新增 joint-mri。
 - [ ] departments：国内多在骨科（运动医学）；有类风湿或痛风时看风湿免疫科。icd11 不确定，未填。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：膝盖痛（新症状页）。signs 已写膝盖或腿痛、发紧（NHS）。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -2149,6 +2205,7 @@
 - [ ] 关节痛：膝盖或腿痛、发紧，走路多了更重
 - [ ] 发僵、活动受限：膝盖发僵，不好弯
 - [ ] 腿肿：囊肿破了时，小腿可能突然更痛、更肿
+- [ ] 膝盖痛：膝盖或腿痛、发紧，膝盖后面有个软包
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -2307,6 +2364,7 @@
 - [ ] regions：新增 temple，让搏动性痛画在一侧太阳穴（偏头痛常在头的一侧）。
 - [ ] exams：默沙东写没有检查能证实偏头痛，靠症状和神经系统查体；头颅 MRI 只用于新出现或与以往不同的头痛。
 - [ ] pain 程度/起病/持续：依据 NHS 偏头痛页，一跳一跳的头痛可能很重，一次通常 4 小时到 3 天，有人每周几次，故持续“几个小时”“几天（不到一周）”“反复一个月以上”。程度 3–9 分和起病 hours 为编者估计：NHS 只说头痛前几小时到两天可有疲倦等早期症状；突然出现的极剧烈头痛属 redFlags。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：天旋地转。默沙东英文版偏头痛页写先兆可包括眩晕（vertigo），有的人主要表现为眩晕。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -2315,6 +2373,7 @@
 - [ ] 看东西模糊：发作前可有先兆：眼前锯齿线或闪光
 - [ ] 手脚发麻：先兆也可以是发麻或针刺感
 - [ ] 头晕
+- [ ] 天旋地转（眩晕）：部分人的先兆或发作是天旋地转
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -2409,6 +2468,8 @@
 - [ ] regions：eye 依据“一只或两只眼睛看不清”，whole-body 依据“一侧身体无力或发麻”，均属编辑归类。
 - [ ] exams 依据默沙东大众版：立即做头颅 CT 或 MRI，同时测血糖，再做心电图等查找病因。
 - [ ] 病程（整个病，pain 为空时代替疼痛条目用于按症状查的三问排序；估计值，待医生审核）：NHS 脑卒中症状页说主要症状可能突然出现，过去 24 小时内出现过、即使已经消失也要打急救电话，故 sudden，“不到一小时”“几个小时”；“几天”为编者为来晚的人加的。程度下限 0：症状可能很快消失，痛轻绝不能降低脑卒中的排序。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：天旋地转。默沙东英文版中风页把突然头晕、失去平衡列为警示症状，并写可出现眩晕。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：吞咽困难。默沙东英文版中风页写可出现吞咽困难，并可能把食物吸进肺里。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -2421,6 +2482,8 @@
 - [ ] 头晕：头晕或摔倒
 - [ ] 头痛：剧烈头痛
 - [ ] 恶心呕吐
+- [ ] 天旋地转（眩晕）：突然天旋地转、站不稳或摔倒
+- [ ] 吞咽困难：咽东西可能变难，容易呛
 
 **整个病的病程（来源没写疼痛性质，按整个病估计，待医生审核；按症状查的三问用它排序）**
 
@@ -2798,10 +2861,11 @@
 - [ ] redFlags 和 seeDoctorSoon 为空：来源没有分诊框。signs 第 3 条“腿上没有别的症状”来自来源；请医生补充就医信号，例如腿没力气、腰痛同时腿麻（应考虑腰椎神经根受压）。
 - [ ] exams：来源写靠病史和麻木位置诊断，不需要其他检查。
 - [ ] msd 为 null：默沙东没有本病专题，只有“单神经病”总论。departments：国内多看神经内科，疼痛难控时看疼痛科。icd11 不确定，未填。
+- [ ] 2026-12 改了症状链接：原先链到“手脚发麻”（numbness），但那一页说的是手和脚，本病是大腿外侧发麻带痛，改链到“腿痛”（leg-pain），说明文字不变；腿痛加了别名“大腿外侧发麻”。请确认。
 
 **症状（会出现在症状查病的结果里）**
 
-- [ ] 手脚发麻：大腿外侧一块皮肤发麻、刺麻，又有痛感，范围用手指能画出来
+- [ ] 腿痛：大腿外侧一块皮肤发麻、刺麻，又有痛感，范围用手指能画出来
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -3387,6 +3451,7 @@
 - [ ] urgency 为 soon：NHS 建议先在家处理，12 到 24 小时不好转再看医生；编者按“同一两天内看”取 soon，请确认。
 - [ ] exams：NHS 没有写检查。乳腺超声（查有没有脓肿）是编者补充，请确认。departments：国内乳腺问题多挂普外科下的乳腺外科。
 - [ ] chapter 取 womens-health（默沙东把乳腺炎放在产后护理）。icd11：哺乳期和非哺乳期乳腺炎编码不同，没有把握，未填。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：皮肤红肿发烫。说明已写一侧乳房一块地方红、肿、发热（NHS）。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -3394,6 +3459,7 @@
 - [ ] 发热：发热，或忽冷忽热发抖
 - [ ] 全身酸痛：像感冒一样全身酸痛
 - [ ] 乏力
+- [ ] 皮肤红肿发烫：乳房一块皮肤红、肿、发热
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -3514,16 +3580,19 @@
 - [ ] 右上腹痛（疼痛）：别名 右肋下疼、右边肋骨下面疼、肝区疼、肚子疼
 - [ ] 肚脐周围痛（疼痛）：别名 肚脐疼、脐周疼、肚子疼
 - [ ] 右下腹痛（疼痛）：别名 右下边肚子疼、右小腹疼、肚子疼
+- [ ] 左下腹痛（疼痛）：别名 左下边肚子疼、左小腹疼、左下腹疼、左边小肚子疼、肚子疼
 - [ ] 下腹痛（疼痛）：别名 小肚子疼、小腹疼、肚子下面疼、肚子疼
-- [ ] 侧腰痛（疼痛）：别名 腰子疼、侧腰疼、肾区疼、腰眼疼、大腿根疼、腹股沟疼
+- [ ] 侧腰痛（疼痛）：别名 腰子疼、侧腰疼、肾区疼、腰眼疼
 - [ ] 腰痛（疼痛）：别名 腰疼、腰酸、后腰疼、腰酸背痛、闪了腰
 - [ ] 后背痛（疼痛）：别名 背疼、后背疼、肩胛骨中间疼、两肩中间疼
 - [ ] 脖子痛（疼痛）：别名 脖子疼、颈椎疼、后脖子疼、落枕
 - [ ] 肩膀痛（疼痛）：别名 肩膀疼、肩疼、肩周疼
 - [ ] 胳膊或手痛（疼痛）：别名 胳膊疼、胳膊肘疼、手腕疼、手疼、手指疼、左胳膊疼
-- [ ] 腿痛（疼痛）：别名 腿疼、大腿后面疼、小腿疼、屁股疼、坐骨神经痛
-- [ ] 关节痛（疼痛）：别名 关节疼、膝盖疼、骨节疼、大脚趾疼
-- [ ] 脚痛（疼痛）：别名 脚疼、脚后跟疼、脚底疼、早上下床脚疼
+- [ ] 腿痛（疼痛）：别名 腿疼、大腿后面疼、小腿疼、屁股疼、坐骨神经痛、大腿外侧发麻
+- [ ] 关节痛（疼痛）：别名 关节疼、骨节疼、大脚趾疼
+- [ ] 膝盖痛（疼痛）：别名 膝盖疼、膝关节痛、膝盖肿痛、上下楼膝盖疼、蹲下膝盖疼
+- [ ] 脚痛（疼痛）：别名 脚疼、脚底疼、早上下床脚疼
+- [ ] 脚后跟痛（疼痛）：别名 脚后跟疼、脚跟痛、足跟痛、早上下床脚后跟疼、跟腱疼
 - [ ] 脸痛（疼痛）：别名 脸疼、面部疼、腮帮子疼、颧骨疼
 - [ ] 一侧皮肤带状疼痛（疼痛）：别名 皮肤刺痛、皮肤烧着疼、一碰皮肤就疼、蛇缠腰、缠腰龙
 - [ ] 经期腹痛（疼痛）：别名 痛经、来月经肚子疼、大姨妈疼、例假疼
@@ -3583,7 +3652,8 @@
 - [ ] 左上腹痛（疼痛）：别名 左肋下疼、左边肋骨下面疼、左上腹疼、脾区疼、肚子疼
 - [ ] 大腿根鼓包（消化）：别名 腹股沟鼓包、腹股沟肿块、大腿根有包、疝气、小肠气
 - [ ] 睾丸痛（疼痛）：别名 蛋疼、睾丸疼、阴囊疼、下面疼、蛋蛋疼
-- [ ] 髋部痛（疼痛）：别名 胯骨疼、胯疼、髋关节疼、大腿根疼、侧躺胯疼、屁股外侧疼
+- [ ] 髋部痛（疼痛）：别名 胯骨疼、胯疼、髋关节疼、侧躺胯疼、屁股外侧疼
+- [ ] 腹股沟痛（疼痛）：别名 大腿根疼、腹股沟疼、大腿根痛、走路大腿根疼
 - [ ] 膝盖后面鼓包（手脚与关节）：别名 腿弯鼓包、腘窝有包、膝盖后面肿、腿窝有个包
 - [ ] 皮肤红肿发烫（皮肤）：别名 皮肤红肿、皮肤发烫、腿上一片红、皮肤肿痛、伤口周围红肿
 
@@ -4389,6 +4459,26 @@
 - 国家卫生健康委卫生标准网：健康体重管理相关标准（含 WS/T 428—2013《成人体重判定》）: https://wsbz.nhc.gov.cn/wsbzw/upload/news/0c786e8e45394fdb9e471f02bf48cbcc.pdf
 - NHS: Obesity: https://www.nhs.uk/conditions/obesity/
 
+## 通用就医信号
+
+本站没有收录对应疾病的疼痛类型页（扩散痛、叩击痛、游走性痛、牵拉痛、痛觉过敏、幻肢痛）显示下面这些信号，代替从疾病页汇总的信号。文字在 `src/i18n/ui/zh/doctor.ts`。
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 突然出现的剧痛，几分钟内就痛到最厉害
+- [ ] 痛的同时胸口压着闷、喘不上气、出冷汗，或者晕倒
+- [ ] 痛的同时一侧脸歪、手脚无力、说话不清，或者突然糊涂
+- [ ] 痛的同时腿突然发麻、没力气，或者大小便控制不住
+- [ ] 痛的同时发高烧、冷得发抖
+- [ ] 摔伤或撞伤后痛得厉害，那一处变形或不能动
+
+**尽快就医**
+
+- [ ] 痛了几天没有好转，或者越来越重
+- [ ] 痛的同时发烧
+- [ ] 夜里痛醒
+- [ ] 痛的地方红、肿、发烫
+
 ## English text (awaiting clinician review)
 
 The English pages show the text below, written from the Chinese above and the English sources each record lists. No clinician has reviewed it yet. Check each item against the Chinese item in the same place and against the sources; write corrections after the item. Translator notes on uncertain terms are in `docs/i18n.md`.
@@ -4564,6 +4654,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] Leg pain: Throbbing pain in one leg, usually the calf
 - [ ] Swollen legs: Swelling in the same leg; the skin over the painful area turns red or darker
+- [ ] Red, hot, swollen skin: The skin over the painful area is red or darker and warm, and the same leg swells
 
 **Signs**
 
@@ -4860,6 +4951,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Stomach ache (upper abdominal pain): Sudden, severe, knife-like pain that does not ease; leaning forward or hugging your knees makes it better
 - [ ] Side pain (flank pain): The pain can spread to both sides of the body
 - [ ] Upper back pain: The pain can spread to the back
+- [ ] Upper left belly pain: Sudden severe pain that can be on one side of the upper belly and does not let up
 
 **Signs**
 
@@ -4894,6 +4986,8 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Cough: A cough that keeps coming back
 - [ ] Sore throat: A hoarse voice
 - [ ] Bloating: Burping and bloating
+- [ ] Difficulty swallowing: Food feels stuck in the throat; see a doctor soon
+- [ ] Chest pain: Burning behind the breastbone, worse after eating, lying down or bending over; if it is new, or comes with breathlessness, sweating or pain in the arm or jaw, treat it as a heart problem and get emergency care
 
 **Signs**
 
@@ -4920,6 +5014,8 @@ The English pages show the text below, written from the Chinese above and the En
 **Symptom notes**
 
 - [ ] Lower abdominal pain: Usually in the lower belly; worse after eating and better after a bowel movement
+- [ ] Lower left abdominal pain: Belly pain or cramps, can be in the lower left; eases after a poo
+- [ ] Lower right abdominal pain: Belly pain or cramps, can be in the lower right; eases after a poo
 
 **Signs**
 
@@ -4948,6 +5044,11 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Side pain (flank pain): Waves of severe pain in the side or lower back on one side, which can spread down to the groin
 - [ ] Frequent urination: Needing to pee often
 - [ ] Cloudy or bloody urine: Cloudy, dark or bloody urine
+- [ ] Lower left abdominal pain: Pain in one side of the back, below the ribs, spreads down to that side of the lower belly and the groin, in waves
+- [ ] Lower right abdominal pain: Pain in one side of the back, below the ribs, spreads down to that side of the lower belly and the groin, in waves
+- [ ] Groin pain: The pain spreads down from the side to the inner groin
+- [ ] Testicle pain: The pain can spread down to the area around the testicles
+- [ ] Painful urination: A stone near the bladder can make peeing hurt and feel urgent; with a fever or chills, get help the same day
 
 **Signs**
 
@@ -5109,6 +5210,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Joint pain: Knee pain, noticeable when walking and going up or down stairs and slopes
 - [ ] Stiffness and limited movement: Stiff after a period of rest; morning stiffness lasts no more than 30 minutes
 - [ ] Red, swollen joints: The knee may swell
+- [ ] Knee pain: Knee pain, noticeable when walking and going up or down stairs and slopes
 
 **Signs**
 
@@ -5137,6 +5239,8 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Joint pain: Sudden severe joint pain, often starting at night
 - [ ] Foot pain: Most often at the base of the big toe
 - [ ] Red, swollen joints: The joint is red, swollen and hot, and very painful to touch
+- [ ] Knee pain: The knee can also suddenly become red, swollen and very painful
+- [ ] Red, hot, swollen skin: The skin over the joint is red, swollen and hot
 
 **Signs**
 
@@ -5162,6 +5266,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Symptom notes**
 
 - [ ] Foot pain: Pain in the heel and arch, worst when you first get out of bed in the morning or start walking after rest
+- [ ] Heel pain: Pain in the heel and arch, worst when you first get out of bed in the morning or start walking after rest
 
 **Signs**
 
@@ -5273,6 +5378,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Headache: Often a throbbing pain on one side of the head that gets worse when you move, lasting 4 hours to 3 days; light and sound are hard to bear
 - [ ] Blurred vision: An attack may start with a warning sign (aura): zigzag lines or flashing lights
 - [ ] Numbness or tingling in hands or feet: The aura can also be numbness or pins and needles
+- [ ] Room spinning (vertigo): For some people the aura or the attack is a spinning feeling
 
 **Signs**
 
@@ -5354,6 +5460,8 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Blurred vision: Blurred vision or loss of sight in one or both eyes
 - [ ] Dizziness: Dizziness or falling
 - [ ] Headache: A severe headache
+- [ ] Room spinning (vertigo): Sudden spinning, losing balance or falling
+- [ ] Difficulty swallowing: Swallowing can become hard, and food or drink may go down the wrong way
 
 **Signs**
 
@@ -5867,6 +5975,8 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Chest pain: Pain where the ribs join the breastbone; deep breaths can be hard
 - [ ] Tiredness (fatigue): Extreme tiredness
 - [ ] Red eye: The front of the eye is red and swollen (iritis)
+- [ ] Knee pain: The knee can be painful, swollen and warm
+- [ ] Heel pain: Pain under the heel or at the back of the heel (Achilles tendon)
 
 **Signs**
 
@@ -6039,6 +6149,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Breast pain: A red, swollen, hot and painful area on one breast, sometimes a wedge-shaped lump; the pain may burn
 - [ ] Fever: A high temperature, or feeling hot, cold and shivery
 - [ ] Body aches: Flu-like aches
+- [ ] Red, hot, swollen skin: A patch of skin on the breast is red, swollen and hot
 
 **Signs**
 
@@ -6173,6 +6284,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Lower abdominal pain: Tummy ache
 - [ ] Nausea and vomiting: Feeling sick
 - [ ] Sudden confusion: Older people or people with dementia may not say they are in pain; confusion or a change in behaviour may be the only sign
+- [ ] Lower left abdominal pain: Can come with belly pain or bloating, sometimes in the lower left
 
 **Signs**
 
@@ -6207,6 +6319,8 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Lower abdominal pain: Usually in the lower left belly, severe and constant; a few people feel it on the right
 - [ ] Fever: A high temperature, or feeling hot and cold with shivering
 - [ ] Vomiting blood or black stools: Bleeding from the bottom, or blood or mucus in your poo
+- [ ] Lower left abdominal pain: In Western countries usually in the lower left; when inflamed the pain is severe and constant, often with fever
+- [ ] Lower right abdominal pain: In people of Asian descent it is often in the lower right; when inflamed the pain is severe and constant, often with fever
 
 **Signs**
 
@@ -6279,6 +6393,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Bloating: Feeling full after a few bites, or uncomfortably full after a small meal; bloating and burping
 - [ ] Nausea and vomiting: Feeling sick
 - [ ] Heartburn and acid reflux: Heartburn can come with it, but heartburn and indigestion are two different problems
+- [ ] Upper left belly pain: Upper belly discomfort, can be more on the left, mostly after eating or drinking
 
 **Signs**
 
@@ -6354,6 +6469,8 @@ The English pages show the text below, written from the Chinese above and the En
 **Symptom notes**
 
 - [ ] Lump in the groin: A bulge in the groin that gets bigger when you cough, sneeze or strain, and smaller when you lie down
+- [ ] Groin pain: Pain or a heavy, dragging feeling at the groin bulge, worse when straining
+- [ ] Testicle pain: When the hernia bulges into the scrotum, the testicle area can ache or feel heavy
 
 **Signs**
 
@@ -6386,6 +6503,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] Testicle pain: Sudden, severe pain in one testicle
 - [ ] Lower abdominal pain: Tummy pain can come with it
+- [ ] Groin pain: Sudden severe pain in one testicle, which some people describe as groin or belly pain
 
 **Signs**
 
@@ -6494,6 +6612,8 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Hip pain: Pain in the groin or the outer hip, worse when walking or moving
 - [ ] Stiffness and limited movement: The hip is stiff after sitting or on waking; putting on shoes and socks or getting in and out of a car is hard
 - [ ] Joint pain: Sometimes the knee hurts too, although the problem is in the hip
+- [ ] Knee pain: Sometimes the knee hurts too, although the problem is in the hip
+- [ ] Groin pain: Pain in the groin, worse when walking or moving
 
 **Signs**
 
@@ -6568,6 +6688,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Foot pain: Pain at the back of the heel, worst on the first steps out of bed or after sitting
 - [ ] Stiffness and limited movement: The tendon is stiff in the morning or after rest
 - [ ] Leg pain: The pain can reach up into the ankle and calf
+- [ ] Heel pain: Pain at the back of the heel, worst on the first steps out of bed or after sitting
 
 **Signs**
 
@@ -6601,6 +6722,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Joint pain: Knee or leg pain and tightness, worse after walking
 - [ ] Stiffness and limited movement: The knee is stiff and hard to bend
 - [ ] Swollen legs: If the cyst bursts, the calf can suddenly get more painful and swollen
+- [ ] Knee pain: Knee pain or tightness, with a soft lump behind the knee
 
 **Signs**
 
@@ -6684,7 +6806,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Symptom notes**
 
-- [ ] Numbness or tingling in hands or feet: A patch of numb, tingling, painful skin on the outer thigh, with edges you can trace with a finger
+- [ ] Leg pain: A patch of numb, tingling, painful skin on the outer thigh, with edges you can trace with a finger
 
 **Signs**
 
@@ -7202,6 +7324,24 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Scale: Measures body weight. Divide your weight by your height in meters squared to get your BMI.
 - [ ] Tape measure: Measures waist size. Measure straight around your waist at the position described above.
 
+### General signs on pain terms without a condition
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Sudden, severe pain that reaches its worst within minutes
+- [ ] Pain with a heavy or tight chest, trouble breathing, a cold sweat, or fainting
+- [ ] Pain with a drooping face, weakness in an arm or leg, slurred speech, or sudden confusion
+- [ ] Pain with sudden numbness or weakness in the legs, or losing control of your bladder or bowels
+- [ ] Pain with a high fever and shaking chills
+- [ ] Bad pain after a fall or a blow, with the area out of shape or unable to move
+
+**See a doctor soon**
+
+- [ ] Pain that has not improved after a few days, or keeps getting worse
+- [ ] Pain with a fever
+- [ ] Pain that wakes you at night
+- [ ] The painful area is red, swollen and hot
+
 ### Symptoms
 
 - [ ] Headache: also searched as head hurts, head pain, migraine, pounding head, pressure in head, pain in temples
@@ -7210,16 +7350,19 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Upper right abdominal pain: also searched as pain under right rib cage, pain under right ribs, upper right stomach pain, liver pain, right side pain under ribs, stomach ache
 - [ ] Pain around the belly button: also searched as belly button pain, pain around navel, navel pain, middle stomach pain, tummy ache, stomach ache
 - [ ] Lower right abdominal pain: also searched as lower right stomach pain, pain in lower right side, right lower tummy pain, appendix pain, stomach ache
+- [ ] Lower left abdominal pain: also searched as lower left stomach pain, pain in lower left side, left lower tummy pain, left lower abdominal pain, stomach ache
 - [ ] Lower abdominal pain: also searched as lower stomach pain, lower tummy ache, pain below belly button, pelvic pain, stomach ache
-- [ ] Side pain (flank pain): also searched as kidney pain, pain in side of back, side hurts, pain between ribs and hip, groin pain, pain spreading to groin
+- [ ] Side pain (flank pain): also searched as kidney pain, pain in side of back, side hurts, pain between ribs and hip, pain spreading to groin
 - [ ] Lower back pain: also searched as back pain, lower back hurts, sore lower back, achy back, pulled my back, threw my back out
 - [ ] Upper back pain: also searched as back hurts, upper back ache, pain between shoulder blades, middle back pain
 - [ ] Neck pain: also searched as neck hurts, stiff neck, sore neck, pain in back of neck, crick in neck, slept wrong on neck
 - [ ] Shoulder pain: also searched as shoulder hurts, sore shoulder, frozen shoulder, pain around shoulder joint
 - [ ] Arm or hand pain: also searched as arm hurts, elbow pain, wrist pain, hand pain, finger pain, left arm pain
-- [ ] Leg pain: also searched as leg hurts, back of thigh pain, calf pain, buttock pain, sciatica, pain down the leg
-- [ ] Joint pain: also searched as joints hurt, achy joints, knee pain, sore knees, big toe pain
-- [ ] Foot pain: also searched as foot hurts, heel pain, sole of foot pain, heel pain in the morning, foot pain on first steps out of bed
+- [ ] Leg pain: also searched as leg hurts, back of thigh pain, calf pain, buttock pain, sciatica, pain down the leg, numb outer thigh
+- [ ] Joint pain: also searched as joints hurt, achy joints, big toe pain
+- [ ] Knee pain: also searched as knee hurts, sore knees, knee joint pain, knee pain on stairs, knee pain when squatting
+- [ ] Foot pain: also searched as foot hurts, sole of foot pain, foot pain on first steps out of bed
+- [ ] Heel pain: also searched as heel hurts, pain in heel, heel pain in the morning, back of heel pain, Achilles pain
 - [ ] Face pain: also searched as facial pain, face hurts, cheek pain, jaw pain, cheekbone pain
 - [ ] Painful band of skin on one side: also searched as skin tingling, burning skin, skin hurts to touch, shingles pain, painful strip of skin, pain wrapping around waist
 - [ ] Period pain: also searched as period cramps, menstrual cramps, painful periods, stomach ache during period, cramps on my period
@@ -7279,7 +7422,8 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Upper left belly pain: also searched as pain under left ribs, left upper abdominal pain, spleen pain, stomach ache
 - [ ] Lump in the groin: also searched as groin bulge, groin swelling, hernia, bump in groin
 - [ ] Testicle pain: also searched as testicular pain, sore balls, scrotum pain, pain in testicles
-- [ ] Hip pain: also searched as hip hurts, outer hip pain, groin pain, hip joint pain, hip pain lying on side
+- [ ] Hip pain: also searched as hip hurts, outer hip pain, hip joint pain, hip pain lying on side
+- [ ] Groin pain: also searched as groin hurts, pain in groin, pain where the leg meets the body, groin pain when walking
 - [ ] Lump behind the knee: also searched as swelling behind the knee, bulge behind the knee, lump at the back of the knee
 - [ ] Red, hot, swollen skin: also searched as skin red and hot, swollen painful skin, red patch on the leg, red skin around a cut
 

@@ -1,0 +1,54 @@
+---
+import { splitLocale } from '../../i18n/locales';
+import { ui } from '../../i18n/ui';
+import type { Attributed, DoctorAdvice } from '../../lib/landing';
+import SignList from './SignList.astro';
+
+interface Props {
+  advice: DoctorAdvice;
+  /** Side by side on a wide column instead of stacked in a sidebar. */
+  columns?: boolean;
+}
+const { advice, columns = false } = Astro.props;
+const t = ui(splitLocale(Astro.url.pathname).locale).doctor;
+const unattributed = (texts: readonly string[]): Attributed[] => texts.map((text) => ({ text, diseases: [] }));
+const { emergency, soon, credit } =
+  advice.kind === 'diseases'
+    ? { ...advice, credit: true }
+    : { emergency: unattributed(t.general.emergency), soon: unattributed(t.general.soon), credit: false };
+---
+
+<div class="doctor" data-doctor={advice.kind}>
+  {advice.kind === 'general' && <p class="note">{t.general.note}</p>}
+  <div class="lists" data-columns={columns ? '' : undefined}>
+    <SignList tone="emergency" title={t.emergencyTitle} signs={emergency} credit={credit} empty={t.emergencyEmpty} />
+    {soon.length > 0 && <SignList tone="soon" title={t.soonTitle} signs={soon} credit={credit} empty="" />}
+  </div>
+</div>
+
+<style>
+  .doctor {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .lists {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .lists[data-columns] {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    align-items: start;
+  }
+
+  .note {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--text);
+  }
+</style>
