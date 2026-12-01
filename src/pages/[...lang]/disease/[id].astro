@@ -2,11 +2,9 @@
 import { localePath, localizedPaths, type Locale } from '../../../i18n/locales';
 import { ui } from '../../../i18n/ui';
 import BodyViewer from '../../../components/BodyViewer.astro';
-import PainDemo from '../../../components/PainDemo.astro';
 import PageTrust from '../../../components/PageTrust.astro';
 import SourcesLine from '../../../components/SourcesLine.astro';
 import Layout from '../../../layouts/Layout.astro';
-import { finderHref } from '../../../domain/finder';
 import { patternRegions } from '../../../domain/pattern-regions';
 import { loadContent } from '../../../i18n/content';
 import type { Disease } from '../../../domain/types';
@@ -41,12 +39,17 @@ const pains = disease.pain.map(({ painType, pattern }) => {
   const type = painById.get(painType)!;
   return { type, pattern, where: regionList(patternRegions(pattern)) };
 });
-const painKinds = [...new Map(pains.map((p) => [p.type.id, p.type])).values()];
 const first = pains[0];
 const viewerLabel = first
   ? c.viewerPain(name, t.pain.card(first.type.plain.card), first.where)
   : c.viewerRegions(name, regionList(disease.regions));
-const switcher = pains.map((p) => ({ pattern: p.pattern, tag: `${p.type.plain.short} · ${p.where}`, line: c.painLine(t.pain.card(p.type.plain.card), p.type.name) }));
+const switcher = pains.map((p) => ({
+  pattern: p.pattern,
+  tag: `${p.type.plain.short} · ${p.where}`,
+  line: t.pain.card(p.type.plain.card),
+  term: t.pain.doctorsCall(p.type.name),
+  href: localePath(locale, `/pain/${p.type.id}/`),
+}));
 
 const ownVitals = vitals.filter((v) => disease.vitals.includes(v.id));
 const related = diseases
@@ -84,8 +87,6 @@ const about = medicalCondition(
         {sub && <p class="sub">{sub}</p>}
       </div>
       <div class="chips">
-        <a class="chip" href={localePath(locale, `/diseases/#${disease.chapter}`)}>{t.terms.chapters[disease.chapter]}</a>
-        {painKinds.map((p) => <a class="chip pain" href={localePath(locale, `/pain/${p.id}/`)}>{p.plain.short}</a>)}
         <span class="pill big" data-urgency={disease.urgency}>{t.terms.urgency[disease.urgency]}</span>
       </div>
     </div>
@@ -93,19 +94,21 @@ const about = medicalCondition(
 
   <main class="wrap layout">
     <div class="main-col">
-      <BodyViewer
-        class="disease-viewer"
-        pattern={first?.pattern ?? null}
-        focus={disease.regions}
-        label={viewerLabel}
-        height="var(--hero-height)"
-      >
+      <div class="viewer-wrap">
+        <BodyViewer
+          class="disease-viewer"
+          pattern={first?.pattern ?? null}
+          focus={disease.regions}
+          label={viewerLabel}
+          height="var(--hero-height)"
+        />
         <div class="caption">
           {
             first ? (
               <>
                 <span class="caption-tag" data-caption-tag>{switcher[0]!.tag}</span>
                 <span class="caption-line" data-caption-line>{switcher[0]!.line}</span>
+                <a class="caption-term" data-caption-term href={switcher[0]!.href}>{switcher[0]!.term}</a>
                 {switcher.length > 1 && (
                   <div class="switch" role="group" aria-label={c.switchPains}>
                     {pains.map((p, i) => (
@@ -124,8 +127,7 @@ const about = medicalCondition(
             )
           }
         </div>
-      </BodyViewer>
-
+      </div>
       <section>
         <h2>{c.symptoms}</h2>
         <div class="rows">
@@ -140,9 +142,6 @@ const about = medicalCondition(
                     </a>
                     {note && note !== s.name && <span class="row-note">{note}</span>}
                   </span>
-                  <a class="row-go" href={localePath(locale, finderHref({ symptoms: [s.id] }))}>
-                    {c.findBySymptom}
-                  </a>
                 </div>
               );
             })
@@ -164,27 +163,9 @@ const about = medicalCondition(
       }
 
       {
-        painKinds.length > 0 && (
+        ownVitals.length > 0 && (
           <section>
-            <h2>{c.painKinds}</h2>
-            <div class="pain-cards">
-              {painKinds.map((p) => (
-                <a class="pain-card" href={localePath(locale, `/pain/${p.id}/`)}>
-                  <PainDemo painType={p} width={168} />
-                  <span class="pain-plain">{t.pain.card(p.plain.card)}</span>
-                  <span class="pain-term">{t.pain.doctorsCall(p.name)}</span>
-                  <span class="pain-def">{t.pain.firstSentence(p.definition)}</span>
-                </a>
-              ))}
-            </div>
-          </section>
-        )
-      }
-
-      <section>
-        <h2>{c.devices}</h2>
-        {
-          ownVitals.length > 0 ? (
+            <h2>{c.devices}</h2>
             <div class="devices">
               {ownVitals.map((v) => {
                 const direct = v.devices.filter((d) => d.measuresDirectly);
@@ -199,11 +180,9 @@ const about = medicalCondition(
                 );
               })}
             </div>
-          ) : (
-            <p class="device-none">{c.noDevice}</p>
-          )
-        }
-      </section>
+          </section>
+        )
+      }
 
       {
         (disease.msd.consumer || disease.msd.professional) && (
@@ -321,14 +300,15 @@ const about = medicalCondition(
   import { whenViewer } from '../../../client/viewer-ready';
   import type { Pattern, RegionId } from '../../../domain/types';
 
-  type Switch = { pattern: Pattern; tag: string; line: string };
+  type Switch = { pattern: Pattern; tag: string; line: string; term: string; href: string };
   const raw = JSON.parse(document.getElementById('disease-pains')!.textContent!) as Switch[] | { highlight: RegionId[] };
   const figure = document.querySelector<HTMLElement>('figure.disease-viewer')!;
 
   if (Array.isArray(raw)) {
-    const buttons = [...figure.querySelectorAll<HTMLButtonElement>('[data-pain-index]')];
-    const tag = figure.querySelector('[data-caption-tag]')!;
-    const line = figure.querySelector('[data-caption-line]')!;
+    const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-pain-index]')];
+    const tag = document.querySelector('[data-caption-tag]')!;
+    const line = document.querySelector('[data-caption-line]')!;
+    const term = document.querySelector<HTMLAnchorElement>('[data-caption-term]')!;
     let current = 0;
     for (const button of buttons) {
       button.addEventListener('click', async () => {
@@ -338,6 +318,8 @@ const about = medicalCondition(
         for (const b of buttons) b.setAttribute('aria-pressed', String(b === button));
         tag.textContent = raw[index]!.tag;
         line.textContent = raw[index]!.line;
+        term.textContent = raw[index]!.term;
+        term.href = raw[index]!.href;
         const viewer = await whenViewer(figure);
         viewer.setPattern(raw[index]!.pattern);
         figure.dispatchEvent(new CustomEvent('bodyviewer:changed'));
@@ -374,7 +356,7 @@ const about = medicalCondition(
 
   .title-row {
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-start;
     align-items: flex-end;
     gap: 16px;
     flex-wrap: wrap;
@@ -407,19 +389,6 @@ const about = medicalCondition(
     align-items: center;
   }
 
-  .chip {
-    font-size: 13px;
-    padding: 6px 12px;
-    border-radius: 999px;
-    background: var(--tag);
-    color: var(--text);
-  }
-
-  .chip.pain {
-    background: var(--pain-wash);
-    color: var(--soon-ink);
-  }
-
   .pill.big {
     font-size: 13px;
     padding: 6px 12px;
@@ -448,6 +417,10 @@ const about = medicalCondition(
     overflow: hidden;
   }
 
+  .viewer-wrap {
+    position: relative;
+  }
+
   .caption {
     position: absolute;
     left: 20px;
@@ -472,6 +445,10 @@ const about = medicalCondition(
     font-size: 14px;
     line-height: 1.65;
     color: var(--text);
+  }
+
+  .caption-term {
+    font-size: 12px;
   }
 
   .switch {
@@ -553,12 +530,6 @@ const about = medicalCondition(
     color: var(--muted);
   }
 
-  .row-go {
-    flex: none;
-    font-size: 13px;
-    padding: 8px 0;
-  }
-
   .signs {
     margin: 0;
     padding-left: 20px;
@@ -568,44 +539,6 @@ const about = medicalCondition(
     font-size: 15px;
     line-height: 1.75;
     color: var(--text);
-  }
-
-  .pain-cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 16px;
-  }
-
-  .pain-card {
-    padding: 20px;
-    border-radius: 16px;
-    border: 1px solid var(--line);
-    color: var(--ink);
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    transition: border-color 150ms var(--ease-out);
-  }
-
-  .pain-card:hover {
-    border-color: var(--hover-line);
-    color: var(--ink);
-  }
-
-  .pain-plain {
-    font-size: 17px;
-    font-weight: 600;
-  }
-
-  .pain-term {
-    font-size: 12px;
-    color: var(--muted);
-  }
-
-  .pain-def {
-    font-size: 14px;
-    line-height: 1.7;
-    color: var(--text-2);
   }
 
   .devices {
@@ -647,16 +580,6 @@ const about = medicalCondition(
   .device-go {
     font-size: 13px;
     color: var(--link);
-  }
-
-  .device-none {
-    margin: 0;
-    padding: 20px;
-    border-radius: 16px;
-    background: var(--wash);
-    font-size: 15px;
-    line-height: 1.75;
-    color: var(--text);
   }
 
   .reads {
@@ -863,9 +786,19 @@ const about = medicalCondition(
   @media (max-width: 960px) {
     .layout {
       --hero-height: 440px;
-      grid-template-columns: minmax(0, 1fr);
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+    /* Which doctor, which tests and when to call for help come right after the body, before the reading. */
+    .main-col {
+      display: contents;
+    }
+    .viewer-wrap {
+      order: -2;
     }
     .side {
+      order: -1;
       position: static;
     }
   }
@@ -884,22 +817,21 @@ const about = medicalCondition(
     .main-col :global(.disease-viewer) {
       border-radius: 18px;
     }
+    /* On a phone the caption would cover the body it describes, so it sits below it. */
     .caption {
-      left: 10px;
-      right: 10px;
-      top: 10px;
+      position: static;
       max-width: none;
-      padding: 10px 12px;
-      gap: 4px;
+      margin-top: 10px;
+      padding: 0 4px;
+      gap: 6px;
+      background: none;
+      border: 0;
     }
     .caption-line {
       font-size: 13px;
     }
     .row {
       padding: 14px 16px;
-    }
-    .row-go {
-      display: none;
     }
     h2 {
       font-size: 19px;

@@ -4,11 +4,10 @@ import { ui } from '../../../i18n/ui';
 import BodyViewer from '../../../components/BodyViewer.astro';
 import PainDemo from '../../../components/PainDemo.astro';
 import Layout from '../../../layouts/Layout.astro';
-import { finderHref, symptomsAt, type FinderDisease } from '../../../domain/finder';
+import { finderHref, type FinderDisease } from '../../../domain/finder';
 import { REGION_GROUPS, regionsForView } from '../../../domain/finder-regions';
 import { REGIONS } from '../../../domain/regions';
 import { loadContent } from '../../../i18n/content';
-import { forSex } from '../../../domain/sex';
 import { loadClipManifest } from '../../../lib/clips';
 import { shortName } from '../../../lib/names';
 import { posterPoint } from '../../../lib/poster';
@@ -33,7 +32,6 @@ const starters = symptomOrder.slice(0, 10);
 const regionIds = REGION_GROUPS.flatMap((g) => g.regions);
 // The static list is the front view's; with scripts the list follows the side the 3D body shows.
 const regionList = regionsForView('front', 'male');
-const REGION_SYMPTOMS_SHOWN = 8;
 
 const slim: FinderDisease[] = diseases.map(({ id, name, sex, regions, urgency, pain, symptoms: own }) => ({
   id,
@@ -50,12 +48,6 @@ const finderData = {
   painTypes: Object.fromEntries(pickable.map((p) => [p.id, f.painCard(p.plain.card)])),
   symptoms: Object.fromEntries(symptomOrder.map((s) => [s.id, s.name])),
   symptomOrder: symptomOrder.map((s) => s.id),
-  regionSymptoms: Object.fromEntries(
-    ([null, 'male', 'female'] as const).map((sex) => [
-      sex ?? 'all',
-      Object.fromEntries(regionIds.map((id) => [id, symptomsAt(id, symptoms, forSex(slim, sex), REGION_SYMPTOMS_SHOWN)])),
-    ]),
-  ),
   departments: Object.fromEntries(diseases.map((d) => [d.id, d.departments.slice(0, 2).map((dep) => t.terms.departments[dep]).join(' · ')])),
   urgency: t.terms.urgency,
   facingHeading: t.terms.facingHeading,
@@ -67,7 +59,6 @@ const results = diseases.map((disease) => {
   const painTags = [...new Set(disease.pain.map((p) => p.painType))].map((id) => ({ id, label: painById.get(id)!.plain.short }));
   const symptomTags = disease.symptoms
     .map((s) => symptomById.get(s.symptom)!)
-    .filter((s) => s.group !== 'pain')
     .map((s) => ({ id: s.id, label: s.name }));
   return {
     disease,
@@ -202,17 +193,15 @@ const posters = manifest?.body ?? null;
             <section class="region-panel" data-region-panel aria-labelledby="region-panel-title" hidden>
               <div class="sheet-grip" aria-hidden="true"></div>
               <div class="rp-head">
-                <h3 id="region-panel-title"><span data-rp-name></span>{f.region.panelHeading}</h3>
+                <h3 id="region-panel-title" data-rp-name></h3>
                 <button type="button" class="change" data-browse>{f.region.browse}</button>
               </div>
-              <div class="chip-row rp-symptoms" data-rp-symptoms></div>
               <div class="rp-diseases">
                 <h4>{f.region.diseases}<span class="rp-count" data-rp-count></span></h4>
                 <ol data-rp-list></ol>
               </div>
               <div class="rp-actions">
                 <button type="button" class="primary" data-rp-next>{f.region.nextPain}</button>
-                <button type="button" class="secondary" data-show-results>{f.region.showResults}</button>
               </div>
             </section>
           </div>
@@ -224,8 +213,7 @@ const posters = manifest?.body ?? null;
           </div>
         </div>
         <div class="actions" data-region-actions>
-          <button type="button" class="primary" data-next disabled>{f.client.next}</button>
-          <button type="button" class="secondary" data-skip>{f.region.skip}</button>
+          <button type="button" class="secondary" data-next>{f.client.skip.region}</button>
         </div>
       </section>
 
@@ -249,9 +237,9 @@ const posters = manifest?.body ?? null;
             ))
           }
         </div>
+        <button type="button" class="more" data-more-pain aria-expanded="false" hidden></button>
         <div class="actions">
-          <button type="button" class="primary" data-next>{f.client.next}</button>
-          <button type="button" class="secondary" data-skip>{f.pain.skip}</button>
+          <button type="button" class="secondary" data-next>{f.client.skip.pain}</button>
         </div>
       </section>
 
@@ -271,8 +259,7 @@ const posters = manifest?.body ?? null;
         </div>
         <button type="button" class="more" data-more aria-expanded="false">{f.symptoms.more}</button>
         <div class="actions">
-          <button type="button" class="primary" data-next>{f.client.seeResults}</button>
-          <button type="button" class="secondary" data-skip>{f.symptoms.skip}</button>
+          <button type="button" class="secondary" data-next>{f.client.skip.symptoms}</button>
         </div>
       </section>
 
@@ -775,21 +762,6 @@ const posters = manifest?.body ?? null;
     border-color: var(--hover-line);
   }
 
-  .rp-symptoms :global(a) {
-    display: inline-flex;
-    align-items: center;
-    min-height: 40px;
-    padding: 6px 14px;
-    border-radius: 999px;
-    background: var(--tint-2);
-    color: var(--link-strong);
-    font-size: 14px;
-    transition: background-color 150ms var(--ease-out);
-  }
-
-  .rp-symptoms :global(a):hover {
-    background: var(--tint);
-  }
 
   .rp-diseases {
     display: flex;
@@ -993,7 +965,8 @@ const posters = manifest?.body ?? null;
     color: var(--link);
   }
 
-  .more[hidden] {
+  .more[hidden],
+  .pain-card[hidden] {
     display: none;
   }
 
@@ -1123,13 +1096,19 @@ const posters = manifest?.body ?? null;
     border-color: var(--hover-line);
   }
 
-  .result-head,
-  .result-foot {
+  .result-head {
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 12px;
     flex-wrap: wrap;
+  }
+
+  .result-foot {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: 12px;
   }
 
   .result-title {
@@ -1234,8 +1213,14 @@ const posters = manifest?.body ?? null;
       border-bottom: 1px solid var(--line);
       gap: 4px;
     }
+    /* The stepper says where you are; the page title would only take sticky space on a phone. */
     h1 {
-      font-size: 16px;
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
     }
     .rail-note {
       display: none;
@@ -1302,7 +1287,7 @@ const posters = manifest?.body ?? null;
     }
     h2 {
       font-size: 20px;
-      scroll-margin-top: 140px;
+      scroll-margin-top: 176px;
     }
     .num {
       width: 26px;
@@ -1418,16 +1403,6 @@ const posters = manifest?.body ?? null;
     }
     .rp-head h3 {
       font-size: 18px;
-    }
-    .rp-symptoms {
-      flex-wrap: nowrap;
-      overflow-x: auto;
-      margin: 0 -16px;
-      padding: 0 16px;
-      scrollbar-width: none;
-    }
-    .rp-symptoms :global(a) {
-      flex: none;
     }
     .rp-diseases :global(li) {
       padding: 8px 0;

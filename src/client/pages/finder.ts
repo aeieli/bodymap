@@ -5,7 +5,7 @@ import { regionsFor } from '../../domain/models';
 import { searchTarget, type SearchEntry } from '../../domain/search';
 import type { RegionId, Urgency } from '../../domain/types';
 import type { PosterPoint } from '../../lib/poster';
-import { forSex, sexParam, type Sex } from '../../domain/sex';
+import { forSex, sexParam } from '../../domain/sex';
 import { currentSex, onSexChange } from '../sex';
 import { whenViewer } from '../viewer-ready';
 import type { BodyViewer } from '../viewer/body-viewer';
@@ -19,8 +19,6 @@ interface FinderData {
   painTypes: Record<string, string>;
   symptoms: Record<string, string>;
   symptomOrder: string[];
-  /** Keyed by the chosen sex, or 'all' before a choice. */
-  regionSymptoms: Record<Sex | 'all', Record<string, string[]>>;
   departments: Record<string, string>;
   urgency: Record<Urgency, string>;
   facingHeading: Record<Facing, string>;
@@ -44,6 +42,7 @@ const tip = $<HTMLElement>('[data-hover-tip]');
 const announce = $<HTMLElement>('[data-announce]');
 const list = $<HTMLElement>('[data-results]');
 const more = $<HTMLButtonElement>('[data-more]');
+const morePains = $<HTMLButtonElement>('[data-more-pain]');
 const panels = new Map($$<HTMLElement>('[data-panel]').map((el) => [el.dataset.panel as Step, el]));
 const rails = new Map($$<HTMLElement>('[data-rail]').map((el) => [el.dataset.rail as Step, el]));
 const articles = new Map($$<HTMLElement>('[data-disease]').map((el) => [el.dataset.disease!, el]));
@@ -63,6 +62,7 @@ const params = new URLSearchParams(target ? target.slice(target.indexOf('?') + 1
 const stepParam = params.get('step');
 let state: FlowState = initialFlow(parseFinderQuery(params, known), isStep(stepParam) ? stepParam : null);
 let showAllSymptoms = false;
+let showAllPains = false;
 let viewer: BodyViewer | null = null;
 let hovered: RegionId | null = null;
 let facing: Facing = 'front';
@@ -139,7 +139,6 @@ function renderRegion() {
   for (const chip of $$<HTMLElement>('[data-region]')) chip.setAttribute('aria-current', String(chip.dataset.region === state.region));
   picked.textContent = state.region ? fill(t.picked, { name: name(state.region) }) : t.pickPrompt;
   picked.dataset.on = String(Boolean(state.region));
-  $<HTMLButtonElement>('[data-next]', panels.get('region')!).disabled = !state.region;
   const showPanel = state.region !== null && state.regionList === 'closed';
   regionList.hidden = showPanel;
   regionPanel.hidden = !showPanel;
@@ -151,15 +150,6 @@ function renderRegion() {
 
 function fillRegionPanel(region: RegionId) {
   $<HTMLElement>('[data-rp-name]').textContent = name(region);
-  const symptoms = $<HTMLElement>('[data-rp-symptoms]');
-  symptoms.replaceChildren(
-    ...(data.regionSymptoms[currentSex() ?? 'all'][region] ?? []).map((id) => {
-      const link = document.createElement('a');
-      link.href = href(`/symptom/${id}/`);
-      link.textContent = data.symptoms[id] ?? id;
-      return link;
-    }),
-  );
   const found = rankDiseases(diseasesForSex(), { region, painTypes: [], symptoms: [] });
   $<HTMLElement>('[data-rp-count]').textContent = found.length ? fill(t.regionCount, { n: found.length }) : '';
   $<HTMLElement>('[data-rp-list]').replaceChildren(
@@ -227,8 +217,32 @@ function pickRegion(region: RegionId | null) {
   viewer.pulse(region);
 }
 
+// Kinds of pain the conditions at the chosen region have, most shared first; every kind before a region is picked.
+function offeredPains(region: RegionId | null): string[] {
+  const order = Object.keys(data.painTypes);
+  if (!region) return order;
+  const counts = new Map<string, number>();
+  for (const d of diseasesForSex()) {
+    if (!d.regions.includes(region)) continue;
+    for (const id of new Set(d.pain.map((p) => p.painType))) counts.set(id, (counts.get(id) ?? 0) + 1);
+  }
+  return order.filter((id) => counts.has(id)).sort((a, b) => counts.get(b)! - counts.get(a)!);
+}
+
 function renderPain() {
-  for (const card of $$<HTMLButtonElement>('[data-pain]')) card.setAttribute('aria-pressed', String(state.painTypes.includes(card.dataset.pain!)));
+  const cards = new Map($$<HTMLButtonElement>('[data-pain]').map((card) => [card.dataset.pain!, card]));
+  const offered = offeredPains(state.region);
+  const rest = [...cards.keys()].filter((id) => !offered.includes(id));
+  const grid = cards.values().next().value?.parentElement;
+  for (const id of [...offered, ...rest]) grid?.append(cards.get(id)!);
+  for (const [id, card] of cards) {
+    card.setAttribute('aria-pressed', String(state.painTypes.includes(id)));
+    card.hidden = !showAllPains && rest.includes(id) && !state.painTypes.includes(id);
+  }
+  const folded = rest.filter((id) => !state.painTypes.includes(id)).length;
+  morePains.hidden = rest.length === 0 || (!showAllPains && folded === 0);
+  morePains.textContent = showAllPains ? t.less : fill(t.otherPains, { n: folded });
+  morePains.setAttribute('aria-expanded', String(showAllPains));
 }
 
 function renderSymptoms() {
@@ -256,7 +270,7 @@ function renderResults() {
     const article = articles.get(disease.id)!;
     article.hidden = false;
     list.append(article);
-    $<HTMLElement>('[data-match]', article).textContent = picks ? fill(t.matches, { n: matches }) : '';
+    $<HTMLElement>('[data-match]', article).textContent = picks && matches > 0 ? fill(t.matches, { n: matches }) : '';
     for (const tag of $$<HTMLElement>('[data-tag-pain]', article)) tag.dataset.on = String(painTypes.includes(tag.dataset.tagPain!));
     for (const tag of $$<HTMLElement>('[data-tag-symptom]', article)) tag.dataset.on = String(symptoms.includes(tag.dataset.tagSymptom!));
   }
@@ -267,11 +281,20 @@ function renderResults() {
   $<HTMLElement>('[data-heading]').textContent = state.region ? fill(t.headingAt, { name: name(state.region) }) : t.headingPicked;
 }
 
+// One forward button per step: it skips while nothing is picked there and moves on with the picks once something is.
 function renderActions() {
   const backToResults = state.furthest === 'results' && state.step !== 'results';
+  const picked: Record<Step, boolean> = {
+    region: state.region !== null,
+    pain: state.painTypes.length > 0,
+    symptoms: state.symptoms.length > 0,
+    results: false,
+  };
   for (const [step, panel] of panels) {
     const next = panel.querySelector<HTMLButtonElement>('[data-next]');
-    if (next) next.textContent = backToResults || step === 'symptoms' ? t.seeResults : t.next;
+    if (!next || step === 'results') continue;
+    next.textContent = !picked[step] ? t.skip[step] : backToResults || step === 'symptoms' ? t.seeResults : t.next;
+    next.className = picked[step] ? 'primary' : 'secondary';
   }
 }
 
@@ -303,16 +326,20 @@ function dispatch(action: FlowAction) {
 function arrive() {
   const heading = $<HTMLElement>('h2', panels.get(state.step)!);
   heading.focus({ preventScroll: true });
-  heading.scrollIntoView({ block: 'nearest', behavior: still.matches ? 'auto' : 'smooth' });
-  if (main.getBoundingClientRect().top < 0) main.scrollIntoView({ block: 'start', behavior: still.matches ? 'auto' : 'smooth' });
+  // scroll-margin-top clears the sticky header (and the stepper on phones); scroll only when the heading is hidden.
+  const top = heading.getBoundingClientRect().top;
+  if (top < parseFloat(getComputedStyle(heading).scrollMarginTop) || top > innerHeight * 0.6) {
+    heading.scrollIntoView({ block: 'start', behavior: still.matches ? 'auto' : 'smooth' });
+  }
   announce.textContent = t.stepTitle[state.step];
 }
 
 for (const chip of $$<HTMLAnchorElement>('[data-region]')) {
   chip.addEventListener('click', (event) => {
     event.preventDefault();
+    // Tapping the picked place again takes the pick back.
     const region = chip.dataset.region as RegionId;
-    pickRegion(region);
+    pickRegion(region === state.region ? null : region);
   });
 }
 $<HTMLButtonElement>('[data-browse]').addEventListener('click', () => {
@@ -320,18 +347,20 @@ $<HTMLButtonElement>('[data-browse]').addEventListener('click', () => {
   $<HTMLElement>('[data-region].region-chip[aria-current="true"]', regionList)?.focus({ preventScroll: true });
 });
 $<HTMLButtonElement>('[data-rp-next]').addEventListener('click', () => dispatch({ type: 'next' }));
-$<HTMLButtonElement>('[data-show-results]').addEventListener('click', () => dispatch({ type: 'showResults' }));
 figure.addEventListener('bodyviewer:facing', (event) => turnList((event as CustomEvent<Facing>).detail));
 for (const card of $$<HTMLButtonElement>('[data-pain]')) card.addEventListener('click', () => dispatch({ type: 'togglePain', id: card.dataset.pain! }));
 for (const chip of $$<HTMLButtonElement>('[data-symptom]')) chip.addEventListener('click', () => dispatch({ type: 'toggleSymptom', id: chip.dataset.symptom! }));
 for (const button of $$<HTMLButtonElement>('[data-next]')) button.addEventListener('click', () => dispatch({ type: 'next' }));
-for (const button of $$<HTMLButtonElement>('[data-skip]')) button.addEventListener('click', () => dispatch({ type: 'skip' }));
 for (const button of $$<HTMLButtonElement>('[data-edit]')) button.addEventListener('click', () => dispatch({ type: 'edit', step: button.dataset.edit as Step }));
 $<HTMLButtonElement>('[data-restart]').addEventListener('click', () => {
   state = initialFlow({ region: null, painTypes: [], symptoms: [] });
   history.pushState({ flow: state }, '', flowUrl(state));
   render();
   arrive();
+});
+morePains.addEventListener('click', () => {
+  showAllPains = !showAllPains;
+  renderPain();
 });
 more.addEventListener('click', () => {
   showAllSymptoms = !showAllSymptoms;

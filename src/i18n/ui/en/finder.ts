@@ -14,20 +14,16 @@ export const finder: Dict['finder'] = {
   region: {
     lede: 'Tap the spot that bothers you. You can turn the body and switch between front and back, or pick the place by name.',
     viewerLabel: '3D body model. Tap to choose the spot that bothers you',
-    panelHeading: ': common problems',
     browse: 'Pick another place',
     diseases: 'Conditions that may be linked',
     nextPain: 'Next: how does it hurt?',
-    showResults: 'Skip to possible conditions',
     starters: 'Or start from a common symptom',
-    skip: 'Not sure where, skip',
   },
   pain: {
     lede: 'Watch the animations and pick the closest. You can pick more than one.',
     term: (name) => `Doctors call it “${name}”`,
-    skip: 'Not sure, skip',
   },
-  symptoms: { label: 'Other symptoms', more: 'More symptoms', skip: 'None, show results' },
+  symptoms: { label: 'Other symptoms', more: 'More symptoms' },
   results: {
     heading: 'These may be linked',
     order: 'Sorted by how well they match what you picked · For information only, not a diagnosis',
@@ -70,6 +66,8 @@ export const finder: Dict['finder'] = {
     headingAt: '{name}: possible causes',
     headingPicked: 'Conditions linked to what you picked',
     next: 'Next',
+    skip: { region: 'Not sure where, skip', pain: 'Not sure, skip', symptoms: 'None, show results' },
+    otherPains: 'Other kinds of pain ({n})',
     seeResults: 'See results',
   },
 };

@@ -15,21 +15,16 @@ export const finder = {
   region: {
     lede: '在人体上点一下不舒服的地方，可以转动、换正面背面；也可以直接选部位名称。',
     viewerLabel: '三维人体模型，点一下选择不舒服的部位',
-    /** After the region's name: 右下腹常见的不适. */
-    panelHeading: '常见的不适',
     browse: '换个部位',
     diseases: '可能有关的病',
     nextPain: '下一步：怎么个痛法',
-    showResults: '直接看可能的病',
     starters: '也可以从常见症状开始',
-    skip: '说不清部位，跳过',
   },
   pain: {
     lede: '看动画，选最像的，可以多选。',
     term: (name: string) => `医生会叫它“${name}”`,
-    skip: '说不清，跳过',
   },
-  symptoms: { label: '伴随的情况', more: '更多情况', skip: '没有，直接看结果' },
+  symptoms: { label: '伴随的情况', more: '更多情况' },
   results: {
     heading: '可能和这些有关',
     order: '按和你的描述的符合程度排序 · 仅供了解，不是诊断',
@@ -54,9 +49,9 @@ export const finder = {
     symptomJoin: '、',
     pickPrompt: '点身体上的部位',
     picked: '已选：{name}',
-    pickMissing: '这里还没有收录，换个位置点，或者从右边选',
+    pickMissing: '这里还没有收录，换个位置点，或者从部位列表里选',
     /** {text} is what the reader searched for. */
-    notFound: '没找到“{text}”，在身上点一下哪里不舒服，或者从右边选',
+    notFound: '没找到“{text}”，在身上点一下哪里不舒服，或者从部位列表里选',
     tip: '{name} · 点一下选它',
     regionCount: ' · 共 {n} 种',
     more: '更多情况（{n}）',
@@ -69,6 +64,10 @@ export const finder = {
     headingAt: '{name}不舒服，可能和这些有关',
     headingPicked: '和你选的情况有关的病',
     next: '下一步',
+    /** The forward button while nothing is picked on that step. */
+    skip: { region: '说不清部位，跳过', pain: '说不清，跳过', symptoms: '没有，直接看结果' },
+    /** The pain step's fold for kinds no condition at the chosen place has. */
+    otherPains: '其他痛法（{n}）',
     seeResults: '看结果',
   },
 };
