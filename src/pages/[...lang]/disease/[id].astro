@@ -2,6 +2,7 @@
 import { localePath, localizedPaths, type Locale } from '../../../i18n/locales';
 import { ui } from '../../../i18n/ui';
 import BodyViewer from '../../../components/BodyViewer.astro';
+import Crumbs from '../../../components/Crumbs.astro';
 import PageTrust from '../../../components/PageTrust.astro';
 import SourcesLine from '../../../components/SourcesLine.astro';
 import Layout from '../../../layouts/Layout.astro';
@@ -61,7 +62,8 @@ const related = diseases
   .map((x) => x.d);
 const departmentClass = (id: string) => (id === 'emergency' ? 'dept emergency' : 'dept');
 const crumbs = [
-  { name: t.site.links.diseases, path: '/diseases/' },
+  { name: t.terms.nav.disease, path: '/diseases/' },
+  { name: t.terms.chapters[disease.chapter], path: `/diseases/#${disease.chapter}` },
   { name, path: `/disease/${disease.id}/` },
 ];
 const about = medicalCondition(
@@ -78,9 +80,7 @@ const about = medicalCondition(
   schema={{ type: 'MedicalWebPage', about, sources: disease.sources }}
   ogImage={ogImage('disease', disease.id)}>
   <div class="wrap top">
-    <nav aria-label={t.site.crumbs} class="crumbs">
-      <a href={localePath(locale, '/diseases/')}>{t.terms.nav.disease}</a><span aria-hidden="true">/</span><a href={localePath(locale, `/diseases/#${disease.chapter}`)}>{t.terms.chapters[disease.chapter]}</a><span aria-hidden="true">/</span><span>{name}</span>
-    </nav>
+    <Crumbs trail={crumbs} includeHome />
     <div class="title-row">
       <div class="title">
         <h1>{name}</h1>
@@ -336,22 +336,6 @@ const about = medicalCondition(
     display: flex;
     flex-direction: column;
     gap: 18px;
-  }
-
-  .crumbs {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
-    font-size: 13px;
-    color: var(--muted);
-  }
-
-  .crumbs a {
-    color: var(--muted);
-  }
-
-  .crumbs span:last-child {
-    color: var(--ink);
   }
 
   .title-row {

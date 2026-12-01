@@ -9,6 +9,7 @@ import { loadContent } from '../../../i18n/content';
 import type { Vital } from '../../../domain/types';
 import { shortName } from '../../../lib/names';
 import { seo } from '../../../lib/seo';
+import { vitalAbout } from '../../../lib/structured-data';
 
 export function getStaticPaths() {
   return localizedPaths((locale) => loadContent(locale).vitals.map((vital) => ({ params: { id: vital.id }, props: { vital } })));
@@ -35,7 +36,7 @@ const bands = vital.bands.map((b) => ({
 <Layout title={seo(locale).vitalTitle(vital)} description={seo(locale).vitalDescription(vital)} current="vital"
   type="article"
   crumbs={[{ name: t.terms.nav.vital, path: '/vitals/' }, { name: vital.name, path: `/vital/${vital.id}/` }]}
-  schema={{ type: 'MedicalWebPage', sources: vital.sources }}
+  schema={{ type: 'MedicalWebPage', about: vitalAbout(vital, locale), sources: vital.sources }}
 >
   <main class="wrap layout">
     <header class="head">

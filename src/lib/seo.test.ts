@@ -4,7 +4,8 @@ import { loadContent } from '../i18n/content';
 import { ENABLED_LOCALES, LOCALES, type Locale } from '../i18n/locales';
 import { departmentLanding, examLanding, symptomLanding } from './landing';
 import { shortName } from './names';
-import { clipDescription, seo, textLength as len } from './seo';
+import { descriptionFrom } from '../i18n/seo/text';
+import { seo, textLength as len } from './seo';
 
 function pagesFor(locale: Locale) {
   const content = loadContent(locale);
@@ -47,11 +48,61 @@ describe.each(ENABLED_LOCALES)('%s page titles and descriptions', (locale) => {
     expect(new Set(pages.map((p) => p.title)).size).toBe(pages.length);
     expect(new Set(pages.map((p) => p.description)).size).toBe(pages.length);
   });
+
+  it('ends descriptions with a complete sentence', () => {
+    for (const page of pages) {
+      expect(page.description, page.id).toMatch(locale === 'zh' ? /[。！？]$/ : /[.!?]$/);
+    }
+  });
 });
 
 describe('page copy', () => {
   const zh = pagesFor('zh');
   const en = pagesFor('en');
+
+  it('keeps pain card fragments out of English descriptions', () => {
+    for (const page of en) {
+      expect(page.description, page.id).not.toMatch(/\bThe pain (?:[A-Z]|press\b)/);
+    }
+  });
+
+  it('uses one conjunction in the cardiology condition list', () => {
+    const text = en.find((p) => p.id === 'department cardiology')!.description;
+    const listSentence = text.split(/[.!?]/).find((sentence) => /heart attack/i.test(sentence))!;
+    expect(listSentence).toBeDefined();
+    expect(listSentence.match(/ and /g)?.length ?? 0).toBeLessThanOrEqual(1);
+  });
+
+  it('does not repeat headache in the symptom part of the tension-type headache title', () => {
+    for (const [pages, word] of [[en, /\bheadache\b/i], [zh, /头痛/]] as const) {
+      const title = pages.find((p) => p.id === 'tension-headache')!.title;
+      expect(title.split(/[:：]/)[1] ?? '').not.toMatch(word);
+    }
+  });
+
+  it('keeps searchable exam and disease aliases in English titles', () => {
+    const aliases = {
+      'exam gastroscopy': '(upper endoscopy)',
+      'exam blood-routine': '(CBC)',
+      'exam bone-density-scan': '(DEXA)',
+      'exam ctpa': '(CTPA)',
+      'exam positional-test': '(Dix-Hallpike test)',
+      'lumbar-disc-herniation': '(sciatica)',
+    };
+    for (const [id, alias] of Object.entries(aliases)) {
+      expect(en.find((p) => p.id === id)!.title, id).toContain(alias);
+    }
+  });
+
+  it('includes an everyday alias in English symptom descriptions', () => {
+    expect(en.find((p) => p.id === 'symptom chest-pain')!.description).toContain('chest hurts');
+  });
+
+  it('uses doctor names in English department titles where they fit', () => {
+    for (const [id, doctor] of Object.entries({ cardiology: 'a cardiologist', gastroenterology: 'a gastroenterologist', neurology: 'a neurologist', ent: 'an ENT doctor', 'fever-clinic': 'the fever clinic' })) {
+      expect(en.find((p) => p.id === `department ${id}`)!.title).toContain(`What does ${doctor} treat?`);
+    }
+  });
 
   it('say so plainly when only one disease leads to a symptom', () => {
     const rlq = zh.find((p) => p.id === 'symptom rlq-pain')!;
@@ -61,18 +112,15 @@ describe('page copy', () => {
   });
 
   it('name the disease with a phrase people search', () => {
-    expect(zh.find((p) => p.id === 'kidney-stone')!.title).toBe('肾结石：侧腰痛一阵一阵，挂什么科、做什么检查');
-    expect(en.find((p) => p.id === 'kidney-stone')!.title).toMatch(/^Kidney stones: .*which doctor and what tests$/);
+    expect(zh.find((p) => p.id === 'kidney-stone')!.title).toBe('肾结石（肾绞痛）：侧腰痛一阵一阵，挂什么科、做什么检查');
+    expect(en.find((p) => p.id === 'kidney-stone')!.title).toMatch(/^Kidney stones (\(renal colic\))?: .*which doctor and what tests$/);
   });
 
-  it('clip a long description at a full stop when one fits', () => {
-    const long = `${'这是第一句话'.repeat(14)}。${'第二句'.repeat(20)}。`;
-    const clipped = clipDescription(long, 'zh');
-    expect(clipped.endsWith('。')).toBe(true);
-    expect(len(clipped)).toBeLessThanOrEqual(LOCALES.zh.description.max);
-    const english = clipDescription(`${'A short sentence here. '.repeat(6)}${'and then a very long tail '.repeat(10)}`, 'en');
-    expect(english.endsWith('here.')).toBe(true);
-    expect(len(english)).toBeLessThanOrEqual(LOCALES.en.description.max);
+  it('selects shorter sentences when longer copy would exceed the limit', () => {
+    const lead = 'A short sentence here. '.repeat(5).trimEnd();
+    const shorter = 'A short detail fits.';
+    const english = descriptionFrom('en', [lead], ['A much longer detail. '.repeat(4), shorter]);
+    expect(english).toBe(`${lead} ${shorter}`);
   });
 });
 

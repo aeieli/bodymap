@@ -1,20 +1,22 @@
 ---
 import { localePath, splitLocale } from '../i18n/locales';
 import { ui } from '../i18n/ui';
-import type { Crumb } from '../lib/structured-data';
+import { trailFromHome, type Crumb } from '../lib/structured-data';
 
 interface Props {
   /** The same trail Layout turns into the BreadcrumbList, in language-neutral paths; the last item is this page. */
   trail: readonly Crumb[];
+  includeHome?: boolean;
 }
-const { trail } = Astro.props;
-const last = trail.length - 1;
+const { trail, includeHome = false } = Astro.props;
 const { locale } = splitLocale(Astro.url.pathname);
+const items = includeHome ? trailFromHome(trail, locale) : trail;
+const last = items.length - 1;
 ---
 
 <nav aria-label={ui(locale).site.crumbs} class="crumbs">
   {
-    trail.map((crumb, i) => (
+    items.map((crumb, i) => (
       <>
         {i > 0 && <span aria-hidden="true">/</span>}
         {i === last ? <span aria-current="page">{crumb.name}</span> : <a href={localePath(locale, crumb.path)}>{crumb.name}</a>}

@@ -2,14 +2,22 @@ import { LOCALES, type Locale } from '../locales';
 
 export const textLength = (text: string) => [...text].length;
 
-const SENTENCE_END = /[。！？]|[.!?](?=\s|$)/g;
-
-/** Clips a description to the length search results show, ending on a full stop where one fits. */
-export function clipDescription(text: string, locale: Locale): string {
+/** Choose a lead and add the first fitting sentence from each group, in editorial order. */
+export function descriptionFrom(
+  locale: Locale,
+  leads: readonly string[],
+  ...details: readonly (readonly string[])[]
+): string {
   const { min, max } = LOCALES[locale].description;
-  if (textLength(text) <= max) return text;
-  const head = [...text].slice(0, max).join('');
-  const ends = [...head.matchAll(SENTENCE_END)].map((m) => m.index + 1);
-  const stop = ends.at(-1) ?? 0;
-  return textLength(head.slice(0, stop)) >= min ? head.slice(0, stop).trimEnd() : `${[...head].slice(0, max - 1).join('').trimEnd()}…`;
+  const separator = locale === 'zh' ? '' : ' ';
+  for (const lead of leads) {
+    if (textLength(lead) > max) continue;
+    let description = lead;
+    for (const group of details) {
+      const sentence = group.find((candidate) => textLength(description + separator + candidate) <= max);
+      if (sentence) description += separator + sentence;
+    }
+    if (textLength(description) >= min) return description;
+  }
+  throw new Error(`No ${locale} description fits the search limits for "${leads[0]}"`);
 }

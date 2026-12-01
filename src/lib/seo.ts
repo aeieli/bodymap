@@ -3,7 +3,7 @@ import { en } from '../i18n/seo/en';
 import type { SeoCopy } from '../i18n/seo/types';
 import { zh } from '../i18n/seo/zh';
 
-export { clipDescription, textLength } from '../i18n/seo/text';
+export { textLength } from '../i18n/seo/text';
 
 const COPY: Partial<Record<Locale, SeoCopy>> = { en, zh };
 

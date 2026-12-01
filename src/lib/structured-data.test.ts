@@ -13,6 +13,7 @@ import {
   medicalTest,
   organization,
   SITE,
+  vitalAbout,
   webPage,
   webSite,
   type PageFacts,
@@ -62,6 +63,9 @@ const MedicalTest = z.strictObject({
   relevantSpecialty: z.array(specialty).min(1).optional(),
 });
 
+const Pain = z.strictObject({ '@type': typed('MedicalSymptom'), name, url: siteUrl, description: name });
+const Vital = refTo('MedicalEntity');
+
 const WebPage = z.strictObject({
   '@type': z.enum(['WebPage', 'CollectionPage', 'AboutPage', 'MedicalWebPage']),
   '@id': siteUrl.endsWith('#webpage'),
@@ -76,9 +80,9 @@ const WebPage = z.strictObject({
   lastReviewed: date.optional(),
   reviewedBy: z.strictObject({ '@type': typed('Person'), name, jobTitle: name }).optional(),
   specialty: specialty.optional(),
-  about: z.union([MedicalCondition, MedicalSymptom, MedicalTest, z.array(refTo('MedicalCondition')).min(1)]).optional(),
+  about: z.union([MedicalCondition, MedicalSymptom, MedicalTest, Pain, Vital, z.array(refTo('MedicalCondition')).min(1)]).optional(),
   citation: z.array(z.strictObject({ '@type': typed('CreativeWork'), name, url: z.url({ protocol: /^https$/ }) })).min(1).optional(),
-});
+}).refine((page) => page['@type'] !== 'MedicalWebPage' || page.about !== undefined, 'MedicalWebPage identifies its subject');
 
 const BreadcrumbList = z.strictObject({
   '@type': typed('BreadcrumbList'),
@@ -94,6 +98,9 @@ const Organization = z.strictObject({
   '@type': typed('Organization'),
   '@id': z.literal(`${SITE}/#organization`),
   name,
+  alternateName: name,
+  description: name,
+  sameAs: z.tuple([z.literal('https://github.com/aeieli/bodymap'), z.literal('https://safafish.com/')]),
   url: z.literal(`${SITE}/`),
   logo: siteUrl,
   email: z.email(),
@@ -105,6 +112,9 @@ const WebSite = z.strictObject({
   '@id': siteUrl.endsWith('/#website'),
   url: z.enum(HOMES),
   name,
+  alternateName: Organization.shape.alternateName,
+  description: Organization.shape.description,
+  sameAs: Organization.shape.sameAs,
   inLanguage: z.enum(['en', 'zh-CN']),
   publisher: z.strictObject({ '@id': z.literal(`${SITE}/#organization`) }),
   potentialAction: z.strictObject({
@@ -153,6 +163,20 @@ describe.each(ENABLED_LOCALES)('%s structured data', (locale) => {
     Graph.parse(graph([webPage(facts(path), { type: 'MedicalWebPage', about }), crumbs(path)]));
   });
 
+  it.each(content.painTypes)('describes pain $id as a MedicalWebPage about its pain type', (pain) => {
+    const path = `/pain/${pain.id}/`;
+    const page = webPage(facts(path), { type: 'MedicalWebPage', sources: pain.sources });
+    Graph.parse(graph([page, crumbs(path)]));
+    expect(Pain.parse(page.about)).toMatchObject({ name: pain.name, description: pain.definition, url: page.url });
+  });
+
+  it.each(content.vitals)('describes vital $id as a MedicalWebPage about its health measure', (vital) => {
+    const path = `/vital/${vital.id}/`;
+    const page = webPage(facts(path), { type: 'MedicalWebPage', about: vitalAbout(vital, locale), sources: vital.sources });
+    Graph.parse(graph([page, crumbs(path)]));
+    expect(Vital.parse(page.about)).toMatchObject({ name: vital.name, url: page.url });
+  });
+
   it.each([...DEPARTMENT_IDS])('describes department %s as a MedicalWebPage with its specialty', (id) => {
     const path = `/department/${id}/`;
     const about = departmentAbout(id, departmentLanding(id, content, locale).diseases.map((x) => x.disease), locale);
@@ -160,9 +184,12 @@ describe.each(ENABLED_LOCALES)('%s structured data', (locale) => {
   });
 
   it('adds lastReviewed and reviewedBy only when a clinician reviewed the page', () => {
-    const unreviewed = webPage(facts('/disease/gout/'), { type: 'MedicalWebPage' });
+    const path = '/disease/gout/';
+    const disease = content.diseases.find((d) => d.id === 'gout')!;
+    const schema = { type: 'MedicalWebPage', ...departmentAbout('rheumatology', [disease], locale) } as const;
+    const unreviewed = WebPage.parse(webPage(facts(path), schema));
     expect(unreviewed).not.toHaveProperty('lastReviewed');
-    const reviewed = webPage({ ...facts('/disease/gout/'), review: { path: '/disease/gout/', name: '王医生', credential: '主治医师', date: '2026-12-20' } }, { type: 'MedicalWebPage' });
+    const reviewed = webPage({ ...facts(path), review: { path, name: '王医生', credential: '主治医师', date: '2026-12-20' } }, schema);
     expect(WebPage.parse(reviewed)).toMatchObject({ lastReviewed: '2026-12-20', reviewedBy: { name: '王医生' } });
   });
 

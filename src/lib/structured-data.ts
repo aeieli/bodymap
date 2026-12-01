@@ -1,5 +1,6 @@
 import type { DepartmentId } from '../domain/departments';
-import type { Disease, Exam, RegionId, Source, Symptom } from '../domain/types';
+import type { Disease, Exam, RegionId, Source, Symptom, Vital } from '../domain/types';
+import { loadContent } from '../i18n/content';
 import { LOCALES, localePath, type Locale } from '../i18n/locales';
 import { ui } from '../i18n/ui';
 import { aliasName, shortName } from './names';
@@ -54,11 +55,22 @@ export function specialties(ids: readonly DepartmentId[]): string[] {
   return [...new Set(ids.flatMap((id) => (SPECIALTY[id] ? [`https://schema.org/${SPECIALTY[id]}`] : [])))];
 }
 
+function siteIdentity(locale: Locale) {
+  return {
+    name: LOCALES[locale].siteName,
+    alternateName: `Safafish ${LOCALES[locale].siteName}`,
+    description: locale === 'zh'
+      ? '身体信号图鉴是 Safafish 的互动健康科普网站，用三维人体解释症状、疼痛和常见检查。'
+      : 'BodyMap is Safafish’s interactive 3D guide to symptoms, pain, and common medical tests.',
+    sameAs: ['https://github.com/aeieli/bodymap', 'https://safafish.com/'],
+  };
+}
+
 export function organization(locale: Locale): JsonLdNode {
   return {
     '@type': 'Organization',
     '@id': ORGANIZATION_ID,
-    name: LOCALES[locale].siteName,
+    ...siteIdentity(locale),
     url: `${SITE}/`,
     logo: `${SITE}/icon-300.png`,
     email: CONTACT_EMAIL,
@@ -71,7 +83,7 @@ export function webSite(locale: Locale): JsonLdNode {
     '@type': 'WebSite',
     '@id': websiteId(locale),
     url: pageUrl('/', locale),
-    name: LOCALES[locale].siteName,
+    ...siteIdentity(locale),
     inLanguage: LOCALES[locale].tag,
     publisher: ref(ORGANIZATION_ID),
     potentialAction: {
@@ -82,9 +94,13 @@ export function webSite(locale: Locale): JsonLdNode {
   };
 }
 
+export function trailFromHome(trail: readonly Crumb[], locale: Locale): readonly Crumb[] {
+  return [{ name: ui(locale).site.home, path: '/' }, ...trail];
+}
+
 /** The trail after the home page, in language-neutral paths; the list always starts at the home page. */
 export function breadcrumbList(path: string, trail: readonly Crumb[], locale: Locale): JsonLdNode {
-  const items = [{ name: ui(locale).site.home, path: '/' }, ...trail];
+  const items = trailFromHome(trail, locale);
   return {
     '@type': 'BreadcrumbList',
     '@id': `${pageUrl(path, locale)}#breadcrumb`,
@@ -116,6 +132,10 @@ export interface PageFacts {
 export function webPage(facts: PageFacts, schema: PageSchema): JsonLdNode {
   const { path, locale, title, description, hasBreadcrumb, dateModified, review } = facts;
   const url = pageUrl(path, locale);
+  // Pain routes supply their sources through Layout. Resolve the subject from the same localized content.
+  const painId = schema.type === 'MedicalWebPage' && !schema.about ? /^\/pain\/([^/]+)\/$/.exec(path)?.[1] : undefined;
+  const pain = painId ? loadContent(locale).painTypes.find((item) => item.id === painId) : undefined;
+  const about = schema.about ?? (pain ? { '@type': 'MedicalSymptom', name: pain.name, description: pain.definition, url } : undefined);
   return {
     '@type': schema.type,
     '@id': `${url}#webpage`,
@@ -130,9 +150,13 @@ export function webPage(facts: PageFacts, schema: PageSchema): JsonLdNode {
     // lastReviewed means a clinician checked the page; it appears only once someone has.
     ...(review ? { lastReviewed: review.date, reviewedBy: { '@type': 'Person', name: review.name, jobTitle: review.credential } } : {}),
     ...(schema.specialty ? { specialty: schema.specialty } : {}),
-    ...(schema.about ? { about: schema.about } : {}),
+    ...(about ? { about } : {}),
     ...(schema.sources?.length ? { citation: schema.sources.map((s) => ({ '@type': 'CreativeWork', name: s.title, url: s.url })) } : {}),
   };
+}
+
+export function vitalAbout(vital: Vital, locale: Locale): JsonLdNode {
+  return { '@type': 'MedicalEntity', name: vital.name, url: pageUrl(`/vital/${vital.id}/`, locale) };
 }
 
 const conditionRef = (d: Disease, locale: Locale): JsonLdNode => ({ '@type': 'MedicalCondition', name: shortName(d.name), url: pageUrl(`/disease/${d.id}/`, locale) });
