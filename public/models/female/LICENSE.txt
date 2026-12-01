@@ -1,0 +1,67 @@
+female/body-core.glb 和 female/muscles.glb 的许可与署名
+=====================================================
+
+这两个文件由下面两个来源合成，整体以 CC BY-SA 4.0 发布：
+https://creativecommons.org/licenses/by-sa/4.0/
+其中来自 HRA 的部分原为 CC BY 4.0，可以并入 CC BY-SA 4.0 的改编作品；
+来自 Z-Anatomy 的部分要求改编作品使用 CC BY-SA 4.0。
+
+本站的程序代码和中文文字是独立作品，不在此许可范围内。
+
+一、女性体表、骨盆和盆腔、泌尿器官：Human Reference Atlas（HRA）
+- 3D Reference Organs, Female (VH_F), HuBMAP / Human Reference Atlas,
+  licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+  作者：Kristen Browne, Heidi Schlehlein
+  项目负责人：Katy Börner；资助：National Institutes of Health, Award OT2OD026671
+  整体引用：Kristen Browne, Heidi Schlehlein, Bruce W. Herr II, Ellen Quardokus,
+  Andreas Bueckle, Katy Börner. HuBMAP CCF 3D Reference Object Library.
+  https://humanatlas.io/3d-reference-library
+- 用到的参考器官（版本页面）：
+  skin-female v1.5            https://purl.humanatlas.io/ref-organ/skin-female/v1.5
+  pelvis-female v1.3          https://purl.humanatlas.io/ref-organ/pelvis-female/v1.3
+  uterus-female v1.2          https://purl.humanatlas.io/ref-organ/uterus-female/v1.2
+  ovary-female-left v1.3      https://purl.humanatlas.io/ref-organ/ovary-female-left/v1.3
+  ovary-female-right v1.3     https://purl.humanatlas.io/ref-organ/ovary-female-right/v1.3
+  fallopian-tube-female-left v1.2   https://purl.humanatlas.io/ref-organ/fallopian-tube-female-left/v1.2
+  fallopian-tube-female-right v1.2  https://purl.humanatlas.io/ref-organ/fallopian-tube-female-right/v1.2
+  urinary-bladder-female v1.2 https://purl.humanatlas.io/ref-organ/urinary-bladder-female/v1.2
+  kidney-female-left v1.3     https://purl.humanatlas.io/ref-organ/kidney-female-left/v1.3
+  kidney-female-right v1.3    https://purl.humanatlas.io/ref-organ/kidney-female-right/v1.3
+  ureter-female-left v1.2     https://purl.humanatlas.io/ref-organ/ureter-female-left/v1.2
+  ureter-female-right v1.2    https://purl.humanatlas.io/ref-organ/ureter-female-right/v1.2
+  另外只作定位参考、没有放进文件的：intervertebral-disk-female v1.0、knee-female-left/right v1.3、
+  lung-female v1.4、heart-female v1.3、liver-female v1.2、sternum-female v1.0、
+  manubrium-female v1.0、spleen-female v1.3、trachea-female v1.1。
+- 这些参考器官由 Visible Human Female 数据制作。
+  Courtesy of the U.S. National Library of Medicine.
+  美国国家医学图书馆没有认可本站或本站的产品。
+
+二、骨骼、其余器官、神经、肌肉：Z-Anatomy（男性模型，经形变放进上述女性体表）
+- "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0"
+  https://github.com/Z-Anatomy/Models-of-human-anatomy
+  作者：Gauthier Kervyn（设计、3D、解剖）、Marcin Zielinski（Blender 插件）、
+        Kousaku Okubo（原始模型 BodyParts3D）
+- "BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan"
+  （Z-Anatomy 要求的原文署名）
+  BodyParts3D, © The Database Center for Life Science licensed under
+  CC Attribution 4.0 International（DBCLS 官方当前署名）
+  https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+  Mitsuhashi N, et al. BodyParts3D: 3D structure database for anatomical concepts.
+  Nucleic Acids Res. 2009;37:D782-5. https://doi.org/10.1093/nar/gkn613
+
+本站所做修改：
+- HRA：女性体表减面到约 4 万三角面；髂骨、坐骨、耻骨的骨皮质合并成左右髋骨，
+  取骶骨、尾骨；子宫取前壁、后壁、宫底和宫颈合并；输卵管各段合并；膀胱取底和顶；
+  肾取被膜；去掉骨松质、子宫和肾的内部分区；合并重复顶点；按器官减面；
+  坐标平移到脚底 y=0、骶骨在中线上。
+- Z-Anatomy：只保留骨骼（髋骨、骶骨、尾骨除外）、部分内脏器官（肾、输尿管、膀胱除外）、
+  部分周围神经和肌肉；去掉文字标签、肌肉附着点标记、滑囊、筋膜、腱鞘和韧带；
+  神经曲线转为网格；按系统减面；再用一个经过约 700 对定位点（脊椎间盘、骨盆、股骨、
+  胫骨、胸骨、肺、心、肝、脾、肾、头、手、足和四肢、躯干体表）的薄板样条，
+  从男性体形变到女性体内；形变后仍露出女性体表的顶点移到体表内 3 毫米。
+- 节点改名为 ASCII 标识，原名保存在 glTF extras（Z-Anatomy 为 za_name，HRA 为
+  source_name），extras.source 注明来源；坐标为 glTF Y 轴向上、单位米；Draco 压缩。
+未使用 Z-Anatomy 中的内耳（CC BY-NC-SA）及中耳听小骨和鼓膜、脑（Brainder /
+White matter）、外生殖器和 Wikipedia 定义文本。
+
+软件：three.js（MIT）、Draco 解码器（Apache-2.0）
