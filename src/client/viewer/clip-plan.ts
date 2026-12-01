@@ -3,7 +3,8 @@ import type { HotSpot, PainType, Pattern, PatternKind, PointerInput, RegionId } 
 import { PRESS_RESPONSE, type ScriptedFrame } from './body-viewer';
 import type { ViewName } from './framing';
 import type { Layers } from './layers';
-import { MIGRATE_HOLD_SEC, patternRegions, playbackTime, pressRegion } from './playback';
+import { patternRegions } from '../../domain/pattern-regions';
+import { MIGRATE_HOLD_SEC, playbackTime, pressRegion } from './playback';
 import { stepSpring } from './spring';
 
 export const CLIP_FPS = 24;
