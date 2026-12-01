@@ -1,6 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { MODELS, regionsFor, type ModelSex } from './models';
+import { PICKABLE_REGIONS, regionAtPoint } from './region-pick';
 import { REGIONS } from './regions';
 import { REGION_IDS } from './types';
 
@@ -53,5 +54,22 @@ describe('MODELS', () => {
     expect(y('chest-center')).toBeGreaterThan(y('periumbilical'));
     expect(y('periumbilical')).toBeGreaterThan(y('suprapubic'));
     expect(y('knee')).toBeGreaterThan(y('ankle-foot'));
+  });
+
+  // The female body is 5 cm shorter with a lower, wider pelvis; male anchors there would glow and frame beside her body.
+  it('places the pelvic regions on the female body, not where the male anchors are', () => {
+    const female = regionsFor('female');
+    const male = regionsFor('male');
+    for (const id of ['suprapubic', 'rlq', 'llq', 'groin', 'buttock'] as const) {
+      const [a, b] = [female[id].anchor, male[id].anchor];
+      expect(Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]), id).toBeGreaterThan(0.03);
+    }
+  });
+
+  it('picks the lower belly regions from clicks on the one-piece female skin', () => {
+    const female = regionsFor('female');
+    for (const id of ['rlq', 'llq', 'suprapubic', 'periumbilical', 'groin'] as const) {
+      expect(regionAtPoint(female[id].anchor, 'skin', female, PICKABLE_REGIONS)).toBe(id);
+    }
   });
 });

@@ -65,3 +65,10 @@
 **Goal**: 用同一套 3D 引擎离线渲染每种疼痛的循环短片（WebM/MP4 + 海报帧）和人体海报图，供卡片、缩略图和首屏占位使用。
 **Success Criteria**: 一条命令重新生成全部片段；每段不超过 200 KB；清单文件被 schema 校验。
 **Status**: Complete（`npm run clips:build`，说明见 `docs/clips.md`）
+
+## Stage 6: 三维细节打磨
+**Goal**: 女性模型真正接入查看器；发光只落在自己的身体分段上；全身视图里高亮够大够亮；男性模型也不显示外生殖器；搜索里的症状结果先进症状页；重新渲染全部预渲染图。
+**Success Criteria**: 选“女”后热点、取景、按压点、点选部位都落在女性身体上，切换不留空白帧、不泄漏显存；侧腰发光不再点亮手臂；首页和查询第一步的全身视图里每个高亮半径不小于约 20 CSS px；`check:model` 断言两个模型都没有外生殖器节点；`npm test`、`npm run check`、`npm run check:model`、`npm run build`、`npm run check:pages` 通过；Chrome 里截图验收。
+**Tests**: 两个性别的部位都解析、盆腔部位锚点男女不同、女性一体皮肤上点选下腹部位；分段规则对代表节点的判定、侧腰热点的遮罩不含手臂；最小屏幕半径的纯函数；`check:model` 的外生殖器反例；搜索结果链接。
+**Status**: In Progress。
+- 6.1 女性模型接入：查看器、hub、点选和 `evaluate()` 用 `regionsFor(sex)` 和 `MODELS[sex]`；去掉“女性模型制作中”；切换时旧画面淡出；没有查看器显示的身体把几何体移出显存。Complete。

@@ -1,16 +1,11 @@
 import * as THREE from 'three';
 import { DRACOLoader } from 'three/examples/jsm/loaders/DRACOLoader.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { MODELS } from '../../domain/models';
 import type { Sex } from '../../domain/sex';
 
 export type System = 'skin' | 'skeleton' | 'organ' | 'nerve' | 'muscle';
 export type Asset = 'core' | 'muscles';
-
-// The female files arrive from a separate model pipeline under public/models/female/ with the same file names.
-const ASSET_URL: Readonly<Record<Sex, Record<Asset, string>>> = {
-  male: { core: '/models/body-core.glb', muscles: '/models/muscles.glb' },
-  female: { core: '/models/female/body-core.glb', muscles: '/models/female/muscles.glb' },
-};
 
 /** A mesh as loaded: the geometry is uploaded once and shared by every viewer's own Mesh. */
 export interface Part {
@@ -48,6 +43,8 @@ class Hub {
   private readonly loader: GLTFLoader;
   private readonly draco: DRACOLoader;
   private readonly assets = new Map<string, Promise<Part[]>>();
+  /** How many viewers show each body; a body nobody shows gives its GPU buffers back. */
+  private readonly users: Record<Sex, number> = { male: 0, female: 0 };
   private readonly surfaces = new Set<Surface>();
   private lastMs: number | null = null;
 
@@ -63,11 +60,13 @@ class Hub {
     document.addEventListener('visibilitychange', this.onVisibility);
   }
 
-  load(asset: Asset, sex: Sex = 'male'): Promise<Part[]> {
+  load(asset: Asset, sex: Sex): Promise<Part[]> {
     const key = `${sex}:${asset}`;
     let parts = this.assets.get(key);
     if (!parts) {
-      parts = this.loader.loadAsync(ASSET_URL[sex][asset]).then((gltf) => {
+      const url = MODELS[sex][asset];
+      if (!url) return Promise.resolve([]);
+      parts = this.loader.loadAsync(url).then((gltf) => {
         const found: Part[] = [];
         gltf.scene.traverse((object) => {
           if (object instanceof THREE.Mesh) {
@@ -79,6 +78,25 @@ class Hub {
       this.assets.set(key, parts);
     }
     return parts;
+  }
+
+  /** Records that a viewer now shows this body. */
+  acquire(sex: Sex): void {
+    this.users[sex]++;
+  }
+
+  /**
+   * Records that a viewer stopped showing this body. When no viewer shows it, its geometry leaves the GPU; the parsed
+   * arrays stay cached, so switching back re-uploads them without another download or Draco decode.
+   */
+  release(sex: Sex): void {
+    this.users[sex]--;
+    if (this.users[sex] > 0) return;
+    for (const asset of ['core', 'muscles'] as const) {
+      void this.assets.get(`${sex}:${asset}`)?.then((list) => {
+        if (this.users[sex] === 0) list.forEach((part) => part.geometry.dispose());
+      });
+    }
   }
 
   add(surface: Surface): void {

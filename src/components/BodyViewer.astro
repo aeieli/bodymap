@@ -4,8 +4,6 @@ import { DEFAULT_LAYERS, type Layers } from '../client/viewer/layers';
 import { pressRegion } from '../client/viewer/playback';
 import { REGIONS } from '../domain/regions';
 import type { Pattern, RegionId } from '../domain/types';
-import { existsSync } from 'node:fs';
-import { join } from 'node:path';
 import { loadClipManifest } from '../lib/clips';
 import CreditsButton from './site/CreditsButton.astro';
 
@@ -40,8 +38,6 @@ const {
   sexToggle = false,
   class: className,
 } = Astro.props;
-// A model counts as available only when its files are in the build, so a missing model never costs a failed request.
-const sexes = ['male', ...(existsSync(join(process.cwd(), 'public', 'models', 'female', 'body-core.glb')) ? ['female'] : [])];
 const initialLayers = { ...DEFAULT_LAYERS, ...layers };
 const pressId = pattern ? pressRegion(pattern) : null;
 const pressName = pressId ? REGIONS[pressId].zh : null;
@@ -59,7 +55,7 @@ const layerNames = [
   ['nerves', '神经'],
   ['muscles', '肌肉'],
 ] as const;
-const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pickable, sexes });
+const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pickable });
 ---
 
 <figure class:list={['body-viewer', className]} data-body-viewer data-state="idle" data-config={config} data-pickable={pickable ? 'true' : undefined}>
@@ -135,9 +131,6 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
           <button type="button" data-sex="female" aria-pressed="false">
             女
           </button>
-          <span class="sex-note" data-sex-note hidden>
-            女性模型制作中
-          </span>
         </div>
       )
     }
@@ -165,7 +158,7 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
   import type { BodyViewerOptions, ViewName } from '../client/viewer/body-viewer';
   import type { Layers } from '../client/viewer/layers';
 
-  type Config = Required<Pick<BodyViewerOptions, 'pattern' | 'focus' | 'sexes'>> & { layers: Layers; view?: ViewName; pickable: boolean };
+  type Config = Required<Pick<BodyViewerOptions, 'pattern' | 'focus'>> & { layers: Layers; view?: ViewName; pickable: boolean };
 
   function unavailable(figure: HTMLElement, message: string) {
     figure.dataset.state = 'fallback';
@@ -195,6 +188,7 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
     try {
       await viewer.mount(canvas, {
         ...config,
+        sex: currentSex() ?? 'male',
         onPressChange: showPress,
         ...(config.pickable
           ? {
@@ -242,15 +236,9 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
       pauseButton.setAttribute('aria-label', viewer.paused ? '播放动画' : '暂停动画');
     });
 
-    const toggle = figure.querySelector<HTMLElement>('[data-sex-toggle]');
-    if (toggle) {
-      const note = toggle.querySelector<HTMLElement>('[data-sex-note]')!;
-      const follow = async (sex: Sex | null) => {
-        const shown = await viewer.setSex(sex ?? 'male');
-        note.hidden = shown || sex !== 'female';
-      };
-      onSexChange((sex) => void follow(sex));
-      void follow(currentSex());
+    if (figure.querySelector('[data-sex-toggle]')) {
+      onSexChange((sex) => void viewer.setSex(sex ?? 'male'));
+      void viewer.setSex(currentSex() ?? 'male');
     }
 
     status.textContent = '';
@@ -530,23 +518,6 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
     background: var(--tint);
     color: var(--link-strong);
     font-weight: 600;
-  }
-
-  .sex-note {
-    position: absolute;
-    top: calc(100% + 6px);
-    right: 0;
-    padding: 4px 8px;
-    border-radius: 8px;
-    background: rgb(255 255 255 / 0.94);
-    border: 1px solid var(--line);
-    font-size: 12px;
-    color: var(--muted);
-    white-space: nowrap;
-  }
-
-  .sex-note[hidden] {
-    display: none;
   }
 
   .layers {

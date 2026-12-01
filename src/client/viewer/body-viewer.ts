@@ -1,9 +1,9 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { evaluate, REBOUND_DECAY_SEC, type RegionMap } from '../../domain/evaluate';
+import { regionsFor } from '../../domain/models';
 import { PICKABLE_REGIONS, regionAtPoint } from '../../domain/region-pick';
 import type { Sex } from '../../domain/sex';
-import { REGIONS } from '../../domain/regions';
 import type { HotSpot, Pattern, PointerInput, Region, RegionId, Vec3 } from '../../domain/types';
 import { frameRegions, MAX_DISTANCE, MIN_DISTANCE, type Framing, type ViewName } from './framing';
 import { addGlow, createGlowUniforms, setGlowHues, writeSpots, type GlowUniforms } from './glow-shader';
@@ -20,7 +20,6 @@ export { webglAvailable } from './hub';
 export { DEFAULT_LAYERS, type Layers } from './layers';
 export type { Theme } from './palette';
 
-
 export interface BodyViewerOptions {
   pattern?: Pattern | null;
   /** Regions to frame when there is no pattern, or extra regions to frame with it. */
@@ -30,13 +29,12 @@ export interface BodyViewerOptions {
   view?: ViewName;
   /** 'auto' follows the OS setting, but only on pages whose color-scheme allows dark. */
   theme?: Theme | 'auto';
-  regions?: RegionMap;
+  /** The body to show first; setSex() switches it later. */
+  sex?: Sex;
   /** Called when the press state changes, from the pointer or from press()/release(). */
   onPressChange?: (pressed: boolean) => void;
   /** Makes a click on the skin choose a region; called with null when the click lands on no region. */
   onPick?: (region: RegionId | null) => void;
-  /** The sexes whose model files exist; a choice outside this list keeps the male model. */
-  sexes?: readonly Sex[];
   /** Called as the pointer moves over the body, with the region under it and the pointer's client position. */
   onHover?: (region: RegionId | null, clientX: number, clientY: number) => void;
 }
@@ -65,6 +63,8 @@ const REBOUND_ACTIVE_SEC = 2 * REBOUND_DECAY_SEC;
 // A pointer that moves less than this between down and up, and lifts within CLICK_MS, clicked instead of orbiting.
 const CLICK_SLOP_PX = 6;
 const CLICK_MS = 600;
+const SEX_FADE_MS = 320;
+const REGIONS_OF: Readonly<Record<Sex, RegionMap>> = { male: regionsFor('male'), female: regionsFor('female') };
 
 interface CameraSprings {
   x: Spring;
@@ -116,7 +116,7 @@ export class BodyViewer implements Surface {
 
   private canvas: HTMLCanvasElement | null = null;
   private context: CanvasRenderingContext2D | null = null;
-  private regions: RegionMap = REGIONS;
+  private regions: RegionMap = REGIONS_OF.male;
   private readonly scene = new THREE.Scene();
   private readonly camera = new THREE.PerspectiveCamera(FOV, 1, 0.02, 20);
   private controls: OrbitControls | null = null;
@@ -166,12 +166,16 @@ export class BodyViewer implements Surface {
   private onPressChange: (pressed: boolean) => void = () => {};
   private onPick: ((region: RegionId | null) => void) | null = null;
   private onHover: ((region: RegionId | null, clientX: number, clientY: number) => void) | null = null;
+  private highlights: readonly Highlight[] = [];
   private highlightSpots: HotSpot[] = [];
   private userPaused = false;
   private pointerDown: { x: number; y: number; ms: number } | null = null;
   private hoverFrame = 0;
-  private sexes: readonly Sex[] = ['male'];
+  /** The body asked for; the one in the scene is shownSex, which lags behind while the new body loads. */
   private modelSex: Sex = 'male';
+  private shownSex: Sex | null = null;
+  /** The previous body's last frame, drawn over the new one with falling opacity after a sex switch. */
+  private fade: { frame: HTMLCanvasElement; startMs: number } | null = null;
   private readonly cleanups: (() => void)[] = [];
 
   /** Resolves once body-core.glb is in and the first frame is drawn. Throws if WebGL is unavailable. */
@@ -179,7 +183,8 @@ export class BodyViewer implements Surface {
     const hub = getHub();
     this.canvas = canvas;
     this.context = canvas.getContext('2d', { alpha: false });
-    this.regions = options.regions ?? REGIONS;
+    this.modelSex = options.sex ?? 'male';
+    this.regions = REGIONS_OF[this.modelSex];
     this.themeOption = options.theme ?? 'auto';
     this.fixedView = options.view ?? null;
     this.layers = { ...DEFAULT_LAYERS, ...options.layers };
@@ -188,7 +193,6 @@ export class BodyViewer implements Surface {
     if (options.onPressChange) this.onPressChange = options.onPressChange;
     this.onPick = options.onPick ?? null;
     this.onHover = options.onHover ?? null;
-    this.sexes = options.sexes ?? ['male'];
 
     this.buildScene();
     this.listen(canvas);
@@ -197,8 +201,17 @@ export class BodyViewer implements Surface {
     this.patternChanged();
     this.resize();
 
-    const parts = await hub.load('core', this.modelSex);
-    if (this.disposed) return;
+    // setSex() before the first body is in only records the choice; load whichever body is wanted once loading ends.
+    let sex: Sex;
+    let parts: readonly Part[];
+    do {
+      sex = this.modelSex;
+      parts = await hub.load('core', sex);
+      if (this.disposed) return;
+    } while (sex !== this.modelSex);
+    if (this.regions !== REGIONS_OF[sex]) this.useRegionsOf(sex);
+    hub.acquire(sex);
+    this.shownSex = sex;
     this.addParts(parts);
     this.applyVisibility();
     this.ensureMuscles();
@@ -238,31 +251,61 @@ export class BodyViewer implements Surface {
 
   /** Lights these regions steadily on top of the pain pattern; an empty list clears them. */
   setHighlight(highlights: readonly Highlight[]): void {
-    this.highlightSpots = highlights.flatMap(({ region, level }) =>
-      evaluate({ kind: 'steady', region, level, breatheSec: 1 }, this.regions, 0, { pressing: null, releasedAtSec: null }),
-    );
+    this.highlights = highlights;
+    this.highlightSpots = this.evaluateHighlights();
     this.markDirty();
   }
 
   /**
-   * Shows the model for this sex. Resolves true once that model is drawn, or false when its files are not available and
-   * the male model stays.
+   * Shows this sex's body, keeping the pattern, the view side and the layers. The old body stays on screen until the
+   * new one is loaded, then fades out over it. Resolves once the new body is in the scene or a newer choice replaced it.
    */
-  async setSex(sex: Sex): Promise<boolean> {
-    const target: Sex = this.sexes.includes(sex) ? sex : 'male';
-    if (target === this.modelSex) return target === sex;
-    this.modelSex = target;
-    if (!this.mounted) return target === sex;
-    const parts = await getHub().load('core', target);
-    if (this.disposed || this.modelSex !== target) return target === sex;
+  async setSex(sex: Sex): Promise<void> {
+    if (sex === this.modelSex) return;
+    this.modelSex = sex;
+    if (!this.mounted) return;
+    const hub = getHub();
+    const parts = await hub.load('core', sex);
+    // A newer choice, or the same body already shown after a quick back-and-forth, supersedes this load.
+    if (this.disposed || this.modelSex !== sex || this.shownSex === sex) return;
+    this.startFade();
+    if (this.shownSex) hub.release(this.shownSex);
+    hub.acquire(sex);
+    this.shownSex = sex;
     for (const mesh of this.meshes.values()) this.scene.remove(mesh);
     this.meshes.clear();
     this.musclesLoaded = null;
+    this.useRegionsOf(sex);
     this.addParts(parts);
     this.applyVisibility();
     this.ensureMuscles();
     this.markDirty();
-    return true;
+  }
+
+  /** Moves the pattern, highlights, press marker and framing onto this body's anchors, keeping the view side. */
+  private useRegionsOf(sex: Sex): void {
+    this.regions = REGIONS_OF[sex];
+    this.highlightSpots = this.evaluateHighlights();
+    const view = this.fixedView ?? this.framing?.view;
+    this.stills = this.pattern ? stillSpots(this.pattern, this.regions) : [];
+    const id = this.pattern ? pressRegion(this.pattern) : null;
+    if (id) this.placePress(new THREE.Vector3(...this.regions[id].anchor), outward(this.regions[id].anchor));
+    this.reframe(this.mounted, view);
+  }
+
+  private evaluateHighlights(): HotSpot[] {
+    return this.highlights.flatMap(({ region, level }) =>
+      evaluate({ kind: 'steady', region, level, breatheSec: 1 }, this.regions, 0, { pressing: null, releasedAtSec: null }),
+    );
+  }
+
+  private startFade(): void {
+    if (this.reducedMotion || !this.canvas || this.visibleRatio === 0) return;
+    const frame = this.fade?.frame ?? document.createElement('canvas');
+    frame.width = this.canvas.width;
+    frame.height = this.canvas.height;
+    frame.getContext('2d')!.drawImage(this.canvas, 0, 0);
+    this.fade = { frame, startMs: performance.now() };
   }
 
   /** Holds the pain pattern on its still frame, as reduced motion does, until unpaused. */
@@ -365,6 +408,7 @@ export class BodyViewer implements Surface {
   dispose(): void {
     if (this.disposed) return;
     this.disposed = true;
+    if (this.shownSex) getHub().release(this.shownSex);
     if (this.mounted) getHub().remove(this);
     for (const cleanup of this.cleanups) cleanup();
     this.controls?.dispose();
@@ -396,6 +440,7 @@ export class BodyViewer implements Surface {
       changed = true;
     }
     if (this.controls?.update()) changed = true;
+    if (this.fade) changed = true;
     if (this.camera.position.y < FLOOR_CLEARANCE) {
       this.camera.position.y = FLOOR_CLEARANCE;
       this.camera.lookAt(this.controls!.target);
@@ -414,8 +459,18 @@ export class BodyViewer implements Surface {
   }
 
   draw(renderer: THREE.WebGLRenderer): void {
-    if (!this.context) return;
-    drawInto(renderer, this.scene, this.camera, this.context, this.pixelWidth, this.pixelHeight);
+    const context = this.context;
+    if (!context) return;
+    drawInto(renderer, this.scene, this.camera, context, this.pixelWidth, this.pixelHeight);
+    if (!this.fade) return;
+    const left = 1 - (performance.now() - this.fade.startMs) / SEX_FADE_MS;
+    if (left <= 0) {
+      this.fade = null;
+      return;
+    }
+    context.globalAlpha = left * left;
+    context.drawImage(this.fade.frame, 0, 0, this.pixelWidth, this.pixelHeight);
+    context.globalAlpha = 1;
   }
 
   /** Whether the pattern changes on its own right now; a still or idle press pattern needs no frames. */
@@ -484,8 +539,8 @@ export class BodyViewer implements Surface {
     return [...ids].map((id) => this.regions[id]);
   }
 
-  private reframe(animate: boolean): void {
-    this.framing = frameRegions(this.focusRegions(), this.camera.aspect, FOV, this.fixedView ?? undefined);
+  private reframe(animate: boolean, view: ViewName | undefined = this.fixedView ?? undefined): void {
+    this.framing = frameRegions(this.focusRegions(), this.camera.aspect, FOV, view);
     this.userMoved = false;
     const current = this.currentCamera();
     const { target, azimuth, polar, distance } = this.framing;
@@ -682,13 +737,14 @@ export class BodyViewer implements Surface {
   }
 
   private ensureMuscles(): void {
-    if (this.musclesLoaded || this.meshes.size === 0) return;
+    const sex = this.shownSex;
+    if (this.musclesLoaded || !sex) return;
     const deepMissing = this.focusRegions().some((region) => region.deep.some((name) => !this.meshes.has(name)));
     if (!this.layers.muscles && !deepMissing) return;
     this.musclesLoaded = getHub()
-      .load('muscles', this.modelSex)
+      .load('muscles', sex)
       .then((parts) => {
-        if (this.disposed) return;
+        if (this.disposed || this.shownSex !== sex) return;
         this.addParts(parts);
         this.applyVisibility();
         this.markDirty();

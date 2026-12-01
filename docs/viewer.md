@@ -11,7 +11,7 @@ import BodyViewer from '../components/BodyViewer.astro';
 <BodyViewer pattern={painType.pattern} label="放射痛的三维演示" />
 ```
 
-Props: `pattern`, `focus` (extra regions to frame), `layers` (`{skin, skeleton, organs, nerves, muscles}`), `view` (`front`, `back` or `side`), `height` (CSS length), `label` (canvas text alternative, required), `pickable` (a click on the skin dispatches `bodyviewer:pick` with a `RegionId` or `null`, and pointer movement dispatches `bodyviewer:hover`), `controls` (`full` or `views`), `sexToggle` (the 男 / 女 switch, shared across pages through `src/client/sex.ts`: URL `sex=m|f`, then localStorage). Children render over the canvas, for captions and cards.
+Props: `pattern`, `focus` (extra regions to frame), `layers` (`{skin, skeleton, organs, nerves, muscles}`), `view` (`front`, `back` or `side`), `height` (CSS length), `label` (canvas text alternative, required), `pickable` (a click on the skin dispatches `bodyviewer:pick` with a `RegionId` or `null`, and pointer movement dispatches `bodyviewer:hover`), `controls` (`full` or `views`), `sexToggle` (the 男 / 女 switch, shared across pages through `src/client/sex.ts`: URL `sex=m|f`, then localStorage; a viewer with the switch shows the chosen body, the others show the male body). Children render over the canvas, for captions and cards.
 
 The component waits for first paint and an idle moment, then loads three.js and `body-core.glb` once the viewer comes within 400 px of the viewport. Until then it shows the Stage 4c body poster from `public/clips/manifest.json`, or a silhouette when there is no manifest. Without WebGL 2 the poster stays and a status line says the model cannot show. The toolbar holds pause, press (for tender and rebound patterns), the three views and the layers popover. The © button opens the page's single attribution popover (`CreditsPopover.astro`).
 
@@ -21,7 +21,7 @@ Page scripts get the viewer with `whenViewer(figure)` from `src/client/viewer-re
 
 ```ts
 const viewer = new BodyViewer();
-await viewer.mount(canvas, { pattern, focus, layers, view, theme, onPressChange, onPick, onHover });
+await viewer.mount(canvas, { pattern, focus, layers, view, theme, sex, onPressChange, onPick, onHover });
 viewer.setPattern(pattern | null);
 viewer.focus(regionIds);
 viewer.setLayers({ nerves: true });
@@ -29,7 +29,7 @@ viewer.setView('back');
 viewer.press(); viewer.release();   // the keyboard path for tender and rebound
 viewer.setHighlight([{ region: 'rlq', level: 0.6 }]);  // steady light on top of the pattern
 viewer.setPaused(true);
-await viewer.setSex('female');   // false while public/models/female/ is missing; the male model stays
+await viewer.setSex('female');   // resolves once the female body replaced the male one
 viewer.dispose();
 ```
 
@@ -43,6 +43,7 @@ Read-only: `view`, `pressed`, `pressable`, `paused`, `currentSpots`, `getLayers(
 - **Glow.** `glow-shader.ts` adds 16 spot uniforms to the skin, nerve and organ materials through `onBeforeCompile`. Each fragment tints toward the spot's hue by world-space distance: a Gaussian for `glow`, a thin band at the radius for `ring`. Because the glow uses distance, a spot on the back of the thigh also lights the sciatic nerve under it.
 - **Referred pain.** The `sourceMesh` organ is drawn after the see-through layers, opaque, and its colour follows the strongest `source` spot.
 - **Camera.** `framing.ts` picks the view from the regions' sides and fits their anchors and radii. Critically damped springs (`spring.ts`) move the camera. A new focus starts from the current camera position and velocity.
+- **Two bodies.** `sex` picks the body at mount and `setSex()` switches it. The viewer takes that body's files from `MODELS[sex]` and its anchors, radii and bound nodes from `regionsFor(sex)` (`src/domain/models.ts`), so hot spots, framing, the press target and click-to-region all follow the body on screen. A switch keeps the pattern, the view side and the layers. The old body stays until the new one is loaded, then its last frame fades out over the new one for 320 ms (no fade with reduced motion). The hub counts the viewers showing each body; when none shows one, its geometry leaves the GPU and the parsed arrays stay cached, so switching back costs an upload, not a download.
 - **Pausing.** The loop stops when nothing changed for 30 frames, when the tab is hidden, and for viewers outside the viewport.
 
 ## Palette
