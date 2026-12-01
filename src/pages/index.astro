@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { CHAPTER_IDS, CHAPTER_ZH } from '../domain/chapters';
 import { loadContent } from '../domain/schema';
 
 const { painTypes, diseases, vitals } = loadContent();
@@ -15,9 +16,16 @@ const { painTypes, diseases, vitals } = loadContent();
   </ul>
 
   <h2>常见疾病</h2>
-  <ul>
-    {diseases.map((d) => <li><a href={`/disease/${d.id}/`}>{d.zh}</a>（{d.system}）</li>)}
-  </ul>
+  {
+    CHAPTER_IDS.filter((c) => diseases.some((d) => d.chapter === c)).map((chapter) => (
+      <>
+        <h3>{CHAPTER_ZH[chapter]}</h3>
+        <ul>
+          {diseases.filter((d) => d.chapter === chapter).map((d) => <li><a href={`/disease/${d.id}/`}>{d.zh}</a></li>)}
+        </ul>
+      </>
+    ))
+  }
 
   <h2>体征</h2>
   <ul>

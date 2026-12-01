@@ -3,9 +3,17 @@
     "id": "lumbar-disc-herniation",
     "zh": "腰椎间盘突出症",
     "en": "Lumbar disc herniation",
-    "system": "骨骼肌肉与神经",
-    "regions": ["lower-back", "buttock", "thigh-back", "calf", "ankle-foot"],
-    "painTypes": ["radiating-pain"],
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "lower-back",
+      "buttock",
+      "thigh-back",
+      "calf",
+      "ankle-foot"
+    ],
+    "painTypes": [
+      "radiating-pain"
+    ],
     "vitals": [],
     "signs": [
       "痛多在一侧的臀部和腿后侧，常延伸到脚和脚趾",
@@ -20,21 +28,36 @@
       "排尿困难、尿不出来或控制不住小便",
       "感觉不到便意或控制不住大便"
     ],
+    "seeDoctorSoon": [],
     "sources": [
-      { "title": "NHS: Sciatica", "url": "https://www.nhs.uk/conditions/sciatica/" },
+      {
+        "title": "NHS: Sciatica",
+        "url": "https://www.nhs.uk/conditions/sciatica/"
+      },
       {
         "title": "Murphy DR et al. Pain patterns and descriptions in patients with radicular pain: Does the pain necessarily follow a specific dermatome? (2009)",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2753622/"
       }
-    ]
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    },
+    "review": []
   },
   {
     "id": "kidney-stone",
     "zh": "肾结石（肾绞痛）",
     "en": "Kidney stone (renal colic)",
-    "system": "泌尿系统",
-    "regions": ["flank-l", "llq", "groin"],
-    "painTypes": ["colic"],
+    "chapter": "kidney-urinary",
+    "regions": [
+      "flank-l",
+      "llq",
+      "groin"
+    ],
+    "painTypes": [
+      "colic"
+    ],
     "vitals": [],
     "signs": [
       "痛多从一侧腰部或侧腹开始，向前下方传到腹股沟，男性可到睾丸",
@@ -46,18 +69,35 @@
       "疼痛剧烈难忍",
       "发热，或一阵冷一阵热、寒战"
     ],
+    "seeDoctorSoon": [],
     "sources": [
-      { "title": "NHS: Kidney stones, symptoms", "url": "https://www.nhs.uk/conditions/kidney-stones/symptoms/" },
-      { "title": "StatPearls: Acute Renal Colic", "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK431091/" }
-    ]
+      {
+        "title": "NHS: Kidney stones, symptoms",
+        "url": "https://www.nhs.uk/conditions/kidney-stones/symptoms/"
+      },
+      {
+        "title": "StatPearls: Acute Renal Colic",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK431091/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    },
+    "review": []
   },
   {
     "id": "appendicitis",
     "zh": "急性阑尾炎",
     "en": "Acute appendicitis",
-    "system": "消化系统",
-    "regions": ["periumbilical", "rlq"],
-    "painTypes": ["rebound-tenderness"],
+    "chapter": "digestive",
+    "regions": [
+      "periumbilical",
+      "rlq"
+    ],
+    "painTypes": [
+      "rebound-tenderness"
+    ],
     "vitals": [],
     "signs": [
       "痛常先出现在肚脐周围，几小时后转到右下腹并加重",
@@ -69,9 +109,21 @@
       "腹痛剧烈",
       "意识模糊、皮肤发花或比平时苍白、呼吸困难（可能是脓毒症）"
     ],
+    "seeDoctorSoon": [],
     "sources": [
-      { "title": "NHS: Appendicitis", "url": "https://www.nhs.uk/conditions/appendicitis/" },
-      { "title": "Wikipedia: Blumberg's sign", "url": "https://en.wikipedia.org/wiki/Blumberg%27s_sign" }
-    ]
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      },
+      {
+        "title": "Wikipedia: Blumberg's sign",
+        "url": "https://en.wikipedia.org/wiki/Blumberg%27s_sign"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    },
+    "review": []
   }
 ]

@@ -1,3 +1,5 @@
+import type { ChapterId } from './chapters';
+
 export type Vec3 = readonly [number, number, number];
 
 export const REGION_IDS = [
@@ -43,6 +45,11 @@ export interface Source {
   url: string;
 }
 
+export interface PainVariant {
+  label: string;
+  pattern: Pattern;
+}
+
 export interface PainType {
   id: string;
   zh: string;
@@ -51,7 +58,16 @@ export interface PainType {
   mechanism: string;
   examples: readonly string[];
   pattern: Pattern;
+  // When present, lists every presentation; `pattern` is one of them and is shown first.
+  variants?: readonly PainVariant[];
   sources: readonly Source[];
+  // Internal notes for the clinician reviewer; never rendered.
+  review: readonly string[];
+}
+
+export interface MsdLinks {
+  consumer: string | null;
+  professional: string | null;
 }
 
 export interface Disease {
@@ -59,13 +75,18 @@ export interface Disease {
   zh: string;
   en: string;
   icd11?: string;
-  system: string;
+  chapter: ChapterId;
   regions: readonly RegionId[];
   painTypes: readonly string[];
   vitals: readonly string[];
   signs: readonly string[];
+  // Call 120 or go to the emergency department now.
   redFlags: readonly string[];
+  // See a doctor soon (same or next day), not an emergency.
+  seeDoctorSoon: readonly string[];
   sources: readonly Source[];
+  msd: MsdLinks;
+  review: readonly string[];
 }
 
 export interface DeviceSupport {
@@ -88,9 +109,13 @@ export interface Vital {
   zh: string;
   en: string;
   unit: string;
+  // The one scale `bands` follow; other scales go in `notes` so bands never mix standards.
+  standard: string;
   bands: readonly VitalBand[];
+  notes: readonly string[];
   devices: readonly DeviceSupport[];
   sources: readonly Source[];
+  review: readonly string[];
 }
 
 export interface PointerInput {

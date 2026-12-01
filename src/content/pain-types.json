@@ -5,19 +5,32 @@
     "en": "Radiating pain",
     "definition": "疼痛从一处出发，顺着神经的走向传到远处，像沿着一条线延伸。腰椎间盘突出压到神经根时，痛会从腰臀部一路传到大腿后侧、小腿，甚至脚和脚趾。",
     "mechanism": "神经根在椎管或椎间孔里受压、受到炎症物质刺激后会异常放电，大脑把这些信号当成来自这条神经所管的整片区域，所以痛出现在远离受压点的地方。一项 169 例的研究发现，这种痛多数并不严格贴合教科书上的皮节图，S1 神经根受累时最常按皮节分布。",
-    "examples": ["坐骨神经痛（腰椎间盘突出压迫神经根）", "椎管狭窄引起的腿痛"],
+    "examples": [
+      "坐骨神经痛（腰椎间盘突出压迫神经根）",
+      "椎管狭窄引起的腿痛"
+    ],
     "pattern": {
       "kind": "radiate",
-      "path": ["lower-back", "buttock", "thigh-back", "calf", "ankle-foot"],
+      "path": [
+        "lower-back",
+        "buttock",
+        "thigh-back",
+        "calf",
+        "ankle-foot"
+      ],
       "travelSec": 2.4
     },
     "sources": [
-      { "title": "NHS: Sciatica", "url": "https://www.nhs.uk/conditions/sciatica/" },
+      {
+        "title": "NHS: Sciatica",
+        "url": "https://www.nhs.uk/conditions/sciatica/"
+      },
       {
         "title": "Murphy DR et al. Pain patterns and descriptions in patients with radicular pain: Does the pain necessarily follow a specific dermatome? (2009)",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2753622/"
       }
-    ]
+    ],
+    "review": []
   },
   {
     "id": "colic",
@@ -25,12 +38,27 @@
     "en": "Colicky pain",
     "definition": "一阵一阵发作的剧痛：每一阵从轻到重升到顶点，再慢慢退下去，缓一会儿又来。肾结石卡在输尿管里引起的肾绞痛最典型。",
     "mechanism": "结石堵住尿路后，堵点上方的尿液排不下去，肾盂和输尿管被撑胀，输尿管的平滑肌为把结石推下去而加强蠕动。每一次收缩都牵拉管壁上的牵张感受器，形成一阵尖锐的绞痛；肾包膜被撑开则带来持续的钝痛作为背景。",
-    "examples": ["肾结石、输尿管结石引起的肾绞痛", "胆道结石引起的胆绞痛"],
-    "pattern": { "kind": "colic", "region": "flank-l", "periodSec": 8, "restRatio": 0.25 },
+    "examples": [
+      "肾结石、输尿管结石引起的肾绞痛",
+      "胆道结石引起的胆绞痛"
+    ],
+    "pattern": {
+      "kind": "colic",
+      "region": "flank-l",
+      "periodSec": 8,
+      "restRatio": 0.25
+    },
     "sources": [
-      { "title": "StatPearls: Acute Renal Colic", "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK431091/" },
-      { "title": "NHS: Kidney stones, symptoms", "url": "https://www.nhs.uk/conditions/kidney-stones/symptoms/" }
-    ]
+      {
+        "title": "StatPearls: Acute Renal Colic",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK431091/"
+      },
+      {
+        "title": "NHS: Kidney stones, symptoms",
+        "url": "https://www.nhs.uk/conditions/kidney-stones/symptoms/"
+      }
+    ],
+    "review": []
   },
   {
     "id": "rebound-tenderness",
@@ -38,11 +66,24 @@
     "en": "Rebound tenderness",
     "definition": "医生把手慢慢压进腹部，再突然松开，松手那一下比按着的时候更痛，叫反跳痛。按着就痛叫压痛，两者不是一回事。",
     "mechanism": "腹壁内面衬着一层腹膜（壁层腹膜），它发炎时对牵拉和移动特别敏感。突然松手时腹壁回弹，带着发炎的腹膜一起动，所以痛在松手时最明显。反跳痛提示腹膜受到刺激，常见于急性阑尾炎等情况；但没有反跳痛并不能排除阑尾炎。",
-    "examples": ["急性阑尾炎", "腹膜炎"],
-    "pattern": { "kind": "rebound", "region": "rlq" },
+    "examples": [
+      "急性阑尾炎",
+      "腹膜炎"
+    ],
+    "pattern": {
+      "kind": "rebound",
+      "region": "rlq"
+    },
     "sources": [
-      { "title": "Wikipedia: Blumberg's sign", "url": "https://en.wikipedia.org/wiki/Blumberg%27s_sign" },
-      { "title": "NHS: Appendicitis", "url": "https://www.nhs.uk/conditions/appendicitis/" }
-    ]
+      {
+        "title": "Wikipedia: Blumberg's sign",
+        "url": "https://en.wikipedia.org/wiki/Blumberg%27s_sign"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ],
+    "review": []
   }
 ]

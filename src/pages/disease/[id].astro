@@ -2,6 +2,7 @@
 import BodyCanvas from '../../components/BodyCanvas.astro';
 import Sources from '../../components/Sources.astro';
 import Layout from '../../layouts/Layout.astro';
+import { CHAPTER_ZH } from '../../domain/chapters';
 import { REGIONS } from '../../domain/regions';
 import { loadContent } from '../../domain/schema';
 import type { Disease, Pattern } from '../../domain/types';
@@ -27,7 +28,7 @@ const interactive = painTypes.some((p) => p.pattern.kind === 'tender' || p.patte
 
 <Layout title={disease.zh} description={disease.signs.join('；')}>
   <h1>{disease.zh}<small>（{disease.en}）</small></h1>
-  <p>所属系统：{disease.system}。涉及部位：{disease.regions.map((r) => REGIONS[r].zh).join('、')}。</p>
+  <p>所属章节：{CHAPTER_ZH[disease.chapter]}。涉及部位：{disease.regions.map((r) => REGIONS[r].zh).join('、')}。</p>
   <BodyCanvas patterns={patterns} label={`${disease.zh}的疼痛部位演示`} interactive={interactive} />
   {
     painTypes.length > 0 && (
@@ -52,6 +53,24 @@ const interactive = painTypes.some((p) => p.pattern.kind === 'tender' || p.patte
       </>
     )
   }
+  {
+    disease.seeDoctorSoon.length > 0 && (
+      <>
+        <h2>出现这些情况请尽快就医</h2>
+        <ul>{disease.seeDoctorSoon.map((s) => <li>{s}</li>)}</ul>
+      </>
+    )
+  }
   {vitals.length > 0 && <p>相关体征：{vitals.map((v) => v.zh).join('、')}</p>}
+  {
+    (disease.msd.consumer || disease.msd.professional) && (
+      <p>
+        延伸阅读（默沙东诊疗手册）：
+        {disease.msd.consumer && <a href={disease.msd.consumer} rel="noopener" target="_blank">大众版</a>}
+        {disease.msd.consumer && disease.msd.professional && '、'}
+        {disease.msd.professional && <a href={disease.msd.professional} rel="noopener" target="_blank">专业版</a>}
+      </p>
+    )
+  }
   <Sources sources={disease.sources} />
 </Layout>

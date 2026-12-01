@@ -4,43 +4,65 @@
     "zh": "血压",
     "en": "Blood pressure",
     "unit": "mmHg",
+    "standard": "美国心脏协会血压分级",
     "bands": [
       {
         "label": "正常（美国心脏协会分级）",
         "range": "收缩压 < 120 且舒张压 < 80",
         "severity": "normal",
-        "feelings": ["通常没有感觉"],
+        "feelings": [
+          "通常没有感觉"
+        ],
         "regions": []
       },
       {
         "label": "血压偏高",
         "range": "收缩压 120–129 且舒张压 < 80",
         "severity": "elevated",
-        "feelings": ["通常没有感觉"],
+        "feelings": [
+          "通常没有感觉"
+        ],
         "regions": []
       },
       {
         "label": "高血压 1 期",
         "range": "收缩压 130–139 或舒张压 80–89",
         "severity": "high",
-        "feelings": ["通常没有感觉"],
+        "feelings": [
+          "通常没有感觉"
+        ],
         "regions": []
       },
       {
         "label": "高血压 2 期",
         "range": "收缩压 ≥ 140 或舒张压 ≥ 90",
         "severity": "high",
-        "feelings": ["通常没有感觉"],
+        "feelings": [
+          "通常没有感觉"
+        ],
         "regions": []
       },
       {
         "label": "高血压急症",
         "range": "收缩压 > 180 和/或舒张压 > 120，并伴有症状",
         "severity": "critical",
-        "feelings": ["胸痛", "气短", "背痛", "麻木或无力", "视物改变", "说话困难"],
-        "regions": ["chest-center", "upper-back", "eye", "whole-body"]
+        "feelings": [
+          "胸痛",
+          "气短",
+          "背痛",
+          "麻木或无力",
+          "视物改变",
+          "说话困难"
+        ],
+        "regions": [
+          "chest-center",
+          "upper-back",
+          "eye",
+          "whole-body"
+        ]
       }
     ],
+    "notes": [],
     "devices": [
       {
         "name": "Apple Watch",
@@ -60,14 +82,19 @@
         "title": "American Heart Association: Understanding Blood Pressure Readings",
         "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings"
       },
-      { "title": "Apple Support: Hypertension notifications on your Apple Watch", "url": "https://support.apple.com/117296" }
-    ]
+      {
+        "title": "Apple Support: Hypertension notifications on your Apple Watch",
+        "url": "https://support.apple.com/117296"
+      }
+    ],
+    "review": []
   },
   {
     "id": "heart-rate",
     "zh": "心率",
     "en": "Heart rate",
     "unit": "次/分",
+    "standard": "成人静息心率",
     "bands": [
       {
         "label": "训练有素的运动员",
@@ -81,7 +108,10 @@
         "range": "静息 60–100",
         "severity": "normal",
         "feelings": [],
-        "regions": ["wrist-hand-l", "throat"]
+        "regions": [
+          "wrist-hand-l",
+          "throat"
+        ]
       },
       {
         "label": "静息心率持续偏快",
@@ -98,6 +128,7 @@
         "regions": []
       }
     ],
+    "notes": [],
     "devices": [
       {
         "name": "手指摸脉",
@@ -119,8 +150,15 @@
       }
     ],
     "sources": [
-      { "title": "MedlinePlus: Pulse", "url": "https://medlineplus.gov/ency/article/003399.htm" },
-      { "title": "Apple Support: Heart health notifications on your Apple Watch", "url": "https://support.apple.com/en-us/120276" }
-    ]
+      {
+        "title": "MedlinePlus: Pulse",
+        "url": "https://medlineplus.gov/ency/article/003399.htm"
+      },
+      {
+        "title": "Apple Support: Heart health notifications on your Apple Watch",
+        "url": "https://support.apple.com/en-us/120276"
+      }
+    ],
+    "review": []
   }
 ]

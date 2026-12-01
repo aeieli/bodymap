@@ -2,6 +2,7 @@ import { z } from 'zod';
 import diseasesJson from '../content/diseases.json';
 import painTypesJson from '../content/pain-types.json';
 import vitalsJson from '../content/vitals.json';
+import { CHAPTER_IDS } from './chapters';
 import { LANCINATE_FLASH_SEC } from './evaluate';
 import { REGION_IDS, type Disease, type PainType, type Pattern, type Vital } from './types';
 
@@ -11,6 +12,10 @@ const seconds = z.number().positive();
 
 export const RegionIdSchema = z.enum(REGION_IDS, {
   error: (issue) => `Unknown RegionId ${JSON.stringify(issue.input)}`,
+});
+
+export const ChapterIdSchema = z.enum(CHAPTER_IDS, {
+  error: (issue) => `Unknown chapter id ${JSON.stringify(issue.input)}`,
 });
 
 const SourceSchema = z.object({
@@ -43,29 +48,46 @@ export const PatternSchema: z.ZodType<Pattern> = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('spread'), region: RegionIdSchema, periodSec: seconds, maxRadius: z.number().positive() }),
 ]);
 
-export const PainTypeSchema: z.ZodType<PainType> = z.object({
-  id,
-  zh: text,
-  en: text,
-  definition: text,
-  mechanism: text,
-  examples: z.array(text),
-  pattern: PatternSchema,
-  sources: z.array(SourceSchema).min(1),
-});
+export const PainTypeSchema: z.ZodType<PainType> = z
+  .object({
+    id,
+    zh: text,
+    en: text,
+    definition: text,
+    mechanism: text,
+    examples: z.array(text),
+    pattern: PatternSchema,
+    variants: z.array(z.object({ label: text, pattern: PatternSchema })).min(2).optional(),
+    sources: z.array(SourceSchema).min(1),
+    review: z.array(text),
+  })
+  .superRefine((painType, ctx) => {
+    const shown = JSON.stringify(painType.pattern);
+    if (painType.variants && !painType.variants.some((v) => JSON.stringify(v.pattern) === shown)) {
+      ctx.addIssue({ code: 'custom', path: ['pattern'], message: 'pattern must be one of the variants so it has a label' });
+    }
+  });
+
+function msdUrl(edition: 'home' | 'professional') {
+  const prefix = `https://www.msdmanuals.cn/${edition}/`;
+  return z.url({ protocol: /^https$/ }).startsWith(prefix, { error: `MSD link must start with ${prefix}` }).nullable();
+}
 
 export const DiseaseSchema: z.ZodType<Disease> = z.object({
   id,
   zh: text,
   en: text,
   icd11: text.optional(),
-  system: text,
+  chapter: ChapterIdSchema,
   regions: z.array(RegionIdSchema).min(1),
   painTypes: z.array(id),
   vitals: z.array(id),
   signs: z.array(text).min(1),
   redFlags: z.array(text),
+  seeDoctorSoon: z.array(text),
   sources: z.array(SourceSchema).min(1),
+  msd: z.object({ consumer: msdUrl('home'), professional: msdUrl('professional') }),
+  review: z.array(text),
 });
 
 export const VitalSchema: z.ZodType<Vital> = z.object({
@@ -73,6 +95,7 @@ export const VitalSchema: z.ZodType<Vital> = z.object({
   zh: text,
   en: text,
   unit: text,
+  standard: text,
   bands: z
     .array(
       z.object({
@@ -84,10 +107,12 @@ export const VitalSchema: z.ZodType<Vital> = z.object({
       }),
     )
     .min(1),
+  notes: z.array(text),
   devices: z.array(
     z.object({ name: text, feature: text, measuresDirectly: z.boolean(), notes: text }),
   ),
   sources: z.array(SourceSchema).min(1),
+  review: z.array(text),
 });
 
 export interface Content {

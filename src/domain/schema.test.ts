@@ -9,20 +9,31 @@ const painType = {
   mechanism: '神经根受压。',
   examples: ['坐骨神经痛'],
   pattern: { kind: 'radiate', path: ['lower-back', 'buttock', 'calf'], travelSec: 2 },
+  variants: [
+    { label: '腰椎', pattern: { kind: 'radiate', path: ['lower-back', 'buttock', 'calf'], travelSec: 2 } },
+    { label: '颈椎', pattern: { kind: 'radiate', path: ['neck', 'shoulder-l', 'arm-l-inner'], travelSec: 2 } },
+  ],
   sources: [{ title: 'NHS: Sciatica', url: 'https://www.nhs.uk/conditions/sciatica/' }],
+  review: [],
 };
 
 const disease = {
   id: 'lumbar-disc-herniation',
   zh: '腰椎间盘突出症',
   en: 'Lumbar disc herniation',
-  system: '骨骼肌肉与神经',
+  chapter: 'bones-joints-muscles',
   regions: ['lower-back', 'thigh-back'],
   painTypes: ['radiating-pain'],
   vitals: ['heart-rate'],
   signs: ['腿痛重于腰痛'],
   redFlags: ['会阴部发麻'],
+  seeDoctorSoon: ['疼痛六周不缓解'],
   sources: [{ title: 'NHS: Sciatica', url: 'https://www.nhs.uk/conditions/sciatica/' }],
+  msd: {
+    consumer: 'https://www.msdmanuals.cn/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disk',
+    professional: null as string | null,
+  },
+  review: ['确认红旗征'],
 };
 
 const vital = {
@@ -30,6 +41,9 @@ const vital = {
   zh: '心率',
   en: 'Heart rate',
   unit: '次/分',
+  standard: '《诊断学》成人静息心率',
+  notes: [],
+  review: [],
   bands: [{ label: '正常', range: '60–100', severity: 'normal', feelings: [], regions: ['wrist-hand-l'] }],
   devices: [{ name: 'Apple Watch', feature: '心率', measuresDirectly: true, notes: '光学传感器' }],
   sources: [{ title: 'MedlinePlus: Pulse', url: 'https://medlineplus.gov/ency/article/003399.htm' }],
@@ -75,6 +89,27 @@ describe('parseContent', () => {
     const raw = fixture();
     raw.painTypes[0]!.pattern.path = ['lower-back'];
     expect(() => parseContent(raw)).toThrow(/painTypes\[0\]\.pattern\.path/);
+  });
+
+  it('rejects a disease in a chapter that is not in the registry', () => {
+    const raw = fixture();
+    raw.diseases[0]!.chapter = 'dermatology';
+    expect(() => parseContent(raw)).toThrow(/Unknown chapter id "dermatology"[\s\S]*diseases\[0\]\.chapter/);
+  });
+
+  it('rejects an MSD link outside its msdmanuals.cn edition', () => {
+    const professionalAsConsumer = fixture();
+    professionalAsConsumer.diseases[0]!.msd.consumer = 'https://www.msdmanuals.cn/professional/neurologic-disorders/x/y';
+    expect(() => parseContent(professionalAsConsumer)).toThrow(/diseases\[0\]\.msd\.consumer/);
+    const otherSite = fixture();
+    otherSite.diseases[0]!.msd.professional = 'https://www.msdmanuals.com/professional/neurologic-disorders/x/y';
+    expect(() => parseContent(otherSite)).toThrow(/diseases\[0\]\.msd\.professional/);
+  });
+
+  it('rejects a pain pattern that is not one of its labelled variants', () => {
+    const raw = fixture();
+    raw.painTypes[0]!.pattern = { kind: 'radiate', path: ['lower-back', 'calf'], travelSec: 2 };
+    expect(() => parseContent(raw)).toThrow(/one of the variants[\s\S]*painTypes\[0\]\.pattern/);
   });
 
   it('rejects duplicate ids and non-https sources', () => {
