@@ -1,1 +1,35 @@
-export const disease = {};
+// A condition's page: what it feels like, what home devices show, and where to go in a hospital.
+export const disease = {
+  /** Body parts in running text, where only the first starts a sentence. */
+  places: (names: readonly string[]) => names.join('、'),
+  alsoCalled: (alias: string) => `也叫${alias}`,
+  viewerPain: (name: string, card: string, where: string) => `三维人体：${name}的痛，${card}，在${where}`,
+  viewerRegions: (name: string, where: string) => `三维人体：${name}常涉及的部位，${where}`,
+  /** The caption under the body: the pain in everyday words, then the doctor's term. */
+  painLine: (card: string, term: string) => `${card}。医生叫它“${term}”。`,
+  switchPains: '切换这种病的几种痛',
+  regionsTag: '常涉及的部位',
+  regionsLine: (where: string) => `${where}。这个病通常不以疼痛为主。`,
+  symptoms: '常见症状',
+  findBySymptom: '按这个症状查 →',
+  signs: '还要知道',
+  painKinds: '这种痛是什么样的',
+  devices: '手表和家用设备能看到什么',
+  measuresDirectly: (devices: string) => `直接测：${devices}`,
+  hintsOnly: (devices: string) => `只提示、不确诊：${devices}`,
+  vitalBands: '看数值怎么分段 →',
+  noDevice: '没有在家能直接测出这个病的设备，确诊要靠医生检查。',
+  reading: '想读得更深',
+  msdConsumer: '默沙东诊疗手册 · 大众版',
+  msdConsumerNote: '写给普通读者',
+  msdProfessional: '默沙东诊疗手册 · 专业版',
+  msdProfessionalNote: '诊断标准、鉴别、治疗',
+  hospital: '去医院怎么挂号',
+  departments: '挂号科室',
+  /** Emergency listed after the usual department, for when the pain is bad. */
+  severePain: (department: string) => `痛得厉害 · ${department}`,
+  exams: '医生通常会安排',
+  redFlags: '出现这些，马上拨打 120 或去急诊',
+  seeDoctorSoon: '出现这些，当天或第二天看医生',
+  related: '同一部位的其他病',
+};

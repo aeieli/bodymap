@@ -1,5 +1,5 @@
 ---
-import { localizedPaths, type Locale } from '../../../i18n/locales';
+import { localePath, localizedPaths, type Locale } from '../../../i18n/locales';
 import { ui } from '../../../i18n/ui';
 import BodyViewer from '../../../components/BodyViewer.astro';
 import PainDemo from '../../../components/PainDemo.astro';
@@ -29,10 +29,13 @@ const { painTypes, symptoms, exams, vitals, diseases } = loadContent(locale);
 const painById = new Map(painTypes.map((p) => [p.id, p]));
 const symptomById = new Map(symptoms.map((s) => [s.id, s]));
 const examById = new Map(exams.map((e) => [e.id, e]));
+const t = ui(locale);
+const c = t.disease;
 
 const name = shortName(disease.name);
 const alias = aliasName(disease.name);
-const regionList = (ids: readonly string[]) => [...new Set(ids)].map((id) => ui(locale).terms.regions[id as Disease['regions'][number]]).join('、');
+const regionList = (ids: readonly Disease['regions'][number][]) => c.places([...new Set(ids)].map((id) => t.terms.regions[id]));
+const sub = [locale !== 'en' && disease.en, alias && c.alsoCalled(alias)].filter(Boolean).join(' · ');
 
 const pains = disease.pain.map(({ painType, pattern }) => {
   const type = painById.get(painType)!;
@@ -41,9 +44,9 @@ const pains = disease.pain.map(({ painType, pattern }) => {
 const painKinds = [...new Map(pains.map((p) => [p.type.id, p.type])).values()];
 const first = pains[0];
 const viewerLabel = first
-  ? `三维人体：${name}的痛，${first.type.plain.card.join('，')}，在${first.where}`
-  : `三维人体：${name}常涉及的部位，${regionList(disease.regions)}`;
-const switcher = pains.map((p) => ({ pattern: p.pattern, tag: `${p.type.plain.short} · ${p.where}`, line: `${p.type.plain.card.join('，')}。医生叫它“${p.type.name}”。` }));
+  ? c.viewerPain(name, t.pain.card(first.type.plain.card), first.where)
+  : c.viewerRegions(name, regionList(disease.regions));
+const switcher = pains.map((p) => ({ pattern: p.pattern, tag: `${p.type.plain.short} · ${p.where}`, line: c.painLine(t.pain.card(p.type.plain.card), p.type.name) }));
 
 const ownVitals = vitals.filter((v) => disease.vitals.includes(v.id));
 const related = diseases
@@ -55,7 +58,7 @@ const related = diseases
   .map((x) => x.d);
 const departmentClass = (id: string) => (id === 'emergency' ? 'dept emergency' : 'dept');
 const crumbs = [
-  { name: '常见病', path: '/diseases/' },
+  { name: t.site.links.diseases, path: '/diseases/' },
   { name, path: `/disease/${disease.id}/` },
 ];
 const about = medicalCondition(
@@ -72,18 +75,18 @@ const about = medicalCondition(
   schema={{ type: 'MedicalWebPage', about, sources: disease.sources }}
   ogImage={ogImage('disease', disease.id)}>
   <div class="wrap top">
-    <nav aria-label="位置" class="crumbs">
-      <a href="/diseases/">按疾病</a><span aria-hidden="true">/</span><a href={`/diseases/#${disease.chapter}`}>{ui(locale).terms.chapters[disease.chapter]}</a><span aria-hidden="true">/</span><span>{name}</span>
+    <nav aria-label={t.site.crumbs} class="crumbs">
+      <a href={localePath(locale, '/diseases/')}>{t.terms.nav.disease}</a><span aria-hidden="true">/</span><a href={localePath(locale, `/diseases/#${disease.chapter}`)}>{t.terms.chapters[disease.chapter]}</a><span aria-hidden="true">/</span><span>{name}</span>
     </nav>
     <div class="title-row">
       <div class="title">
         <h1>{name}</h1>
-        <p class="sub">{disease.en}{alias && ` · 也叫${alias}`}</p>
+        {sub && <p class="sub">{sub}</p>}
       </div>
       <div class="chips">
-        <a class="chip" href={`/diseases/#${disease.chapter}`}>{ui(locale).terms.chapters[disease.chapter]}</a>
-        {painKinds.map((p) => <a class="chip pain" href={`/pain/${p.id}/`}>{p.plain.short}</a>)}
-        <span class="pill big" data-urgency={disease.urgency}>{ui(locale).terms.urgency[disease.urgency]}</span>
+        <a class="chip" href={localePath(locale, `/diseases/#${disease.chapter}`)}>{t.terms.chapters[disease.chapter]}</a>
+        {painKinds.map((p) => <a class="chip pain" href={localePath(locale, `/pain/${p.id}/`)}>{p.plain.short}</a>)}
+        <span class="pill big" data-urgency={disease.urgency}>{t.terms.urgency[disease.urgency]}</span>
       </div>
     </div>
   </div>
@@ -104,10 +107,10 @@ const about = medicalCondition(
                 <span class="caption-tag" data-caption-tag>{switcher[0]!.tag}</span>
                 <span class="caption-line" data-caption-line>{switcher[0]!.line}</span>
                 {switcher.length > 1 && (
-                  <div class="switch" role="group" aria-label="切换这种病的几种痛">
-                    {switcher.map((s, i) => (
+                  <div class="switch" role="group" aria-label={c.switchPains}>
+                    {pains.map((p, i) => (
                       <button type="button" data-pain-index={i} aria-pressed={i === 0 ? 'true' : 'false'}>
-                        {s.tag.split(' · ')[0]}
+                        {p.type.plain.short}
                       </button>
                     ))}
                   </div>
@@ -115,8 +118,8 @@ const about = medicalCondition(
               </>
             ) : (
               <>
-                <span class="caption-tag">常涉及的部位</span>
-                <span class="caption-line">{regionList(disease.regions)}。这个病通常不以疼痛为主。</span>
+                <span class="caption-tag">{c.regionsTag}</span>
+                <span class="caption-line">{c.regionsLine(regionList(disease.regions))}</span>
               </>
             )
           }
@@ -124,7 +127,7 @@ const about = medicalCondition(
       </BodyViewer>
 
       <section>
-        <h2>常见症状</h2>
+        <h2>{c.symptoms}</h2>
         <div class="rows">
           {
             disease.symptoms.map(({ symptom, note }) => {
@@ -132,13 +135,13 @@ const about = medicalCondition(
               return (
                 <div class="row">
                   <span class="row-text">
-                    <a class="row-title" href={`/symptom/${s.id}/`}>
+                    <a class="row-title" href={localePath(locale, `/symptom/${s.id}/`)}>
                       {s.name}
                     </a>
                     {note && note !== s.name && <span class="row-note">{note}</span>}
                   </span>
-                  <a class="row-go" href={finderHref({ symptoms: [s.id] })}>
-                    按这个症状查 →
+                  <a class="row-go" href={localePath(locale, finderHref({ symptoms: [s.id] }))}>
+                    {c.findBySymptom}
                   </a>
                 </div>
               );
@@ -150,7 +153,7 @@ const about = medicalCondition(
       {
         disease.signs.length > 0 && (
           <section>
-            <h2>还要知道</h2>
+            <h2>{c.signs}</h2>
             <ul class="signs">
               {disease.signs.map((s) => (
                 <li>{s}</li>
@@ -163,14 +166,14 @@ const about = medicalCondition(
       {
         painKinds.length > 0 && (
           <section>
-            <h2>这种痛是什么样的</h2>
+            <h2>{c.painKinds}</h2>
             <div class="pain-cards">
               {painKinds.map((p) => (
-                <a class="pain-card" href={`/pain/${p.id}/`}>
+                <a class="pain-card" href={localePath(locale, `/pain/${p.id}/`)}>
                   <PainDemo painType={p} width={168} />
-                  <span class="pain-plain">{p.plain.card.join('，')}</span>
-                  <span class="pain-term">医生叫它“{p.name}”</span>
-                  <span class="pain-def">{p.definition.split('。')[0]}。</span>
+                  <span class="pain-plain">{t.pain.card(p.plain.card)}</span>
+                  <span class="pain-term">{t.pain.doctorsCall(p.name)}</span>
+                  <span class="pain-def">{t.pain.firstSentence(p.definition)}</span>
                 </a>
               ))}
             </div>
@@ -179,7 +182,7 @@ const about = medicalCondition(
       }
 
       <section>
-        <h2>手表和家用设备能看到什么</h2>
+        <h2>{c.devices}</h2>
         {
           ownVitals.length > 0 ? (
             <div class="devices">
@@ -187,17 +190,17 @@ const about = medicalCondition(
                 const direct = v.devices.filter((d) => d.measuresDirectly);
                 const flags = v.devices.filter((d) => !d.measuresDirectly);
                 return (
-                  <a class="device" href={`/vital/${v.id}/`}>
+                  <a class="device" href={localePath(locale, `/vital/${v.id}/`)}>
                     <span class="device-name">{v.name}</span>
-                    {direct.length > 0 && <span class="device-line">直接测：{[...new Set(direct.map((d) => d.name))].join('、')}</span>}
-                    {flags.length > 0 && <span class="device-line muted">只提示、不确诊：{[...new Set(flags.map((d) => d.name))].join('、')}</span>}
-                    <span class="device-go">看数值怎么分段 →</span>
+                    {direct.length > 0 && <span class="device-line">{c.measuresDirectly(t.vital.list([...new Set(direct.map((d) => d.name))]))}</span>}
+                    {flags.length > 0 && <span class="device-line muted">{c.hintsOnly(t.vital.list([...new Set(flags.map((d) => d.name))]))}</span>}
+                    <span class="device-go">{c.vitalBands}</span>
                   </a>
                 );
               })}
             </div>
           ) : (
-            <p class="device-none">没有在家能直接测出这个病的设备，确诊要靠医生检查。</p>
+            <p class="device-none">{c.noDevice}</p>
           )
         }
       </section>
@@ -205,13 +208,13 @@ const about = medicalCondition(
       {
         (disease.msd.consumer || disease.msd.professional) && (
           <section>
-            <h2>想读得更深</h2>
+            <h2>{c.reading}</h2>
             <div class="reads">
               {disease.msd.consumer && (
                 <a class="read" href={disease.msd.consumer} rel="noopener" target="_blank">
                   <span>
-                    <span class="read-title">默沙东诊疗手册 · 大众版</span>
-                    <span class="read-note">写给普通读者</span>
+                    <span class="read-title">{c.msdConsumer}</span>
+                    <span class="read-note">{c.msdConsumerNote}</span>
                   </span>
                   <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
                 </a>
@@ -219,8 +222,8 @@ const about = medicalCondition(
               {disease.msd.professional && (
                 <a class="read" href={disease.msd.professional} rel="noopener" target="_blank">
                   <span>
-                    <span class="read-title">默沙东诊疗手册 · 专业版</span>
-                    <span class="read-note">诊断标准、鉴别、治疗</span>
+                    <span class="read-title">{c.msdProfessional}</span>
+                    <span class="read-note">{c.msdProfessionalNote}</span>
                   </span>
                   <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
                 </a>
@@ -237,21 +240,21 @@ const about = medicalCondition(
 
     <aside class="side">
       <div class="panel">
-        <h2>去医院怎么挂号</h2>
+        <h2>{c.hospital}</h2>
         <div class="side-block">
-          <span class="side-label">挂号科室</span>
+          <span class="side-label">{c.departments}</span>
           <div class="depts">
             {
               disease.departments.map((d, i) => (
-                <a class={departmentClass(d)} href={`/department/${d}/`}>
-                  {d === 'emergency' && i > 0 ? `痛得厉害 · ${ui(locale).terms.departments[d]}` : ui(locale).terms.departments[d]}
+                <a class={departmentClass(d)} href={localePath(locale, `/department/${d}/`)}>
+                  {d === 'emergency' && i > 0 ? c.severePain(t.terms.departments[d]) : t.terms.departments[d]}
                 </a>
               ))
             }
           </div>
         </div>
         <div class="side-block">
-          <span class="side-label">医生通常会安排</span>
+          <span class="side-label">{c.exams}</span>
           <ol class="exams">
             {
               disease.exams.map((id, i) => {
@@ -260,7 +263,7 @@ const about = medicalCondition(
                   <li>
                     <span class="step">{i + 1}</span>
                     <span class="exam">
-                      <a class="exam-name" href={`/exam/${exam.id}/`}>
+                      <a class="exam-name" href={localePath(locale, `/exam/${exam.id}/`)}>
                         {exam.name}
                       </a>
                       <span class="exam-plain">{exam.plain}</span>
@@ -276,7 +279,7 @@ const about = medicalCondition(
       {
         disease.redFlags.length > 0 && (
           <div class="flags">
-            <h2>出现这些，马上拨打 120 或去急诊</h2>
+            <h2>{c.redFlags}</h2>
             <ul>
               {disease.redFlags.map((f) => (
                 <li>{f}</li>
@@ -289,7 +292,7 @@ const about = medicalCondition(
       {
         disease.seeDoctorSoon.length > 0 && (
           <div class="soon">
-            <h2>出现这些，当天或第二天看医生</h2>
+            <h2>{c.seeDoctorSoon}</h2>
             <ul>
               {disease.seeDoctorSoon.map((f) => (
                 <li>{f}</li>
@@ -302,9 +305,9 @@ const about = medicalCondition(
       {
         related.length > 0 && (
           <div class="related">
-            <span class="side-label">同一部位的其他病</span>
+            <span class="side-label">{c.related}</span>
             {related.map((d) => (
-              <a href={`/disease/${d.id}/`}>{shortName(d.name)}</a>
+              <a href={localePath(locale, `/disease/${d.id}/`)}>{shortName(d.name)}</a>
             ))}
           </div>
         )
