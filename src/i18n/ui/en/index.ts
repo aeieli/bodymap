@@ -1,5 +1,15 @@
 import type { Dict } from '../types';
+import { about } from './about';
+import { credits } from './credits';
+import { directory } from './directory';
+import { disease } from './disease';
+import { finder } from './finder';
+import { home } from './home';
+import { landing } from './landing';
+import { pain } from './pain';
 import { site } from './site';
 import { terms } from './terms';
+import { viewer } from './viewer';
+import { vital } from './vital';
 
-export const en: Dict = { terms, site };
+export const en: Dict = { terms, site, home, finder, viewer, disease, pain, vital, landing, directory, about, credits };
