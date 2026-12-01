@@ -1,5 +1,5 @@
 ---
-import { langParams, type Locale } from '../../i18n/locales';
+import { langParams, localePath, type Locale } from '../../i18n/locales';
 import { ui } from '../../i18n/ui';
 import Layout from '../../layouts/Layout.astro';
 import { loadContent } from '../../i18n/content';
@@ -10,19 +10,21 @@ export const getStaticPaths = () => langParams();
 const { locale } = Astro.props as { locale: Locale };
 
 const { vitals } = loadContent(locale);
+const t = ui(locale);
+const copy = t.vital.index;
 ---
 
 <Layout
-  title="身体数值：血压、心率、血氧多少算正常"
-  description="血压、心率、血氧、体温、血糖等身体数值多少算正常、怎么分段，偏高偏低时身上会有什么感觉；家里的血压计、血氧仪和智能手表哪些能直接测，哪些只能提示。"
+  title={copy.title}
+  description={copy.description}
   current="vital"
-  crumbs={[{ name: '身体数值', path: '/vitals/' }]}
+  crumbs={[{ name: t.terms.nav.vital, path: '/vitals/' }]}
   schema={{ type: 'CollectionPage' }}
 >
   <main class="wrap page">
     <header class="head">
-      <h1>身体数值</h1>
-      <p>血压高了会有什么感觉？手表能发现吗？每项数值按一个标准分段，中国指南优先；其他标准写在备注里，不混用。</p>
+      <h1>{t.terms.nav.vital}</h1>
+      <p>{copy.lede}</p>
     </header>
     <div class="grid">
       {
@@ -31,29 +33,29 @@ const { vitals } = loadContent(locale);
           const flags = [...new Set(v.devices.filter((d) => !d.measuresDirectly).map((d) => d.name))].filter((n) => !direct.includes(n));
           const normal = normalBand(v.bands);
           return (
-            <a class="card" href={`/vital/${v.id}/`}>
+            <a class="card" href={localePath(locale, `/vital/${v.id}/`)}>
               <span class="label">
                 {v.name}
-                <span class="unit">{v.unit.split('；')[0]}</span>
+                <span class="unit">{t.vital.shortUnit(v.unit)}</span>
               </span>
               {normal && (
                 <span class="value">
-                  <small>正常</small>
+                  <small>{t.terms.severity.normal}</small>
                   {normal.range}
                 </span>
               )}
-              <span class="bands" aria-label={`${v.bands.length} 个分段`}>
+              <span class="bands" aria-label={copy.bandCount(v.bands.length)}>
                 {v.bands.map((b) => (
-                  <span class="band" data-severity={b.severity} title={`${b.label}：${b.range}`}>
+                  <span class="band" data-severity={b.severity} title={copy.bandTitle(b.label, b.range)}>
                     <span class="visually-hidden">
-                      {b.label}（{ui(locale).terms.severity[b.severity]}）
+                      {copy.bandHidden(b.label, t.terms.severity[b.severity])}
                     </span>
                   </span>
                 ))}
               </span>
               <span class="devices">
-                {direct.length > 0 && <span class="tag">直接测：{direct.join('、')}</span>}
-                {flags.length > 0 && <span class="tag quiet">只提示：{flags.join('、')}</span>}
+                {direct.length > 0 && <span class="tag">{t.vital.measuresDirectly(t.vital.list(direct))}</span>}
+                {flags.length > 0 && <span class="tag quiet">{t.vital.hintOnly(t.vital.list(flags))}</span>}
               </span>
             </a>
           );

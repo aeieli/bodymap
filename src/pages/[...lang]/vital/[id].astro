@@ -1,5 +1,5 @@
 ---
-import { localizedPaths, type Locale } from '../../../i18n/locales';
+import { localePath, localizedPaths, type Locale } from '../../../i18n/locales';
 import { ui } from '../../../i18n/ui';
 import BodyViewer from '../../../components/BodyViewer.astro';
 import PageTrust from '../../../components/PageTrust.astro';
@@ -21,39 +21,44 @@ interface Props {
 
 const { vital, locale } = Astro.props;
 const { diseases } = loadContent(locale);
+const t = ui(locale);
+const p = t.vital.page;
 const related = diseases.filter((d) => d.vitals.includes(vital.id));
 // Open on the first band people feel, since a band with no feelings lights nothing on the body.
 const start = Math.max(0, vital.bands.findIndex((b) => b.regions.length > 0));
-const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map((id) => ui(locale).terms.regions[id]).join('、') }));
+const bands = vital.bands.map((b) => ({
+  regions: b.regions,
+  where: b.regions.length > 0 ? p.feltIn(t.vital.phrases(b.regions.map((id) => t.terms.regions[id]))) : p.nothingFelt,
+}));
 ---
 
 <Layout title={seo(locale).vitalTitle(vital)} description={seo(locale).vitalDescription(vital)} current="vital"
   type="article"
-  crumbs={[{ name: '身体数值', path: '/vitals/' }, { name: vital.name, path: `/vital/${vital.id}/` }]}
+  crumbs={[{ name: t.terms.nav.vital, path: '/vitals/' }, { name: vital.name, path: `/vital/${vital.id}/` }]}
   schema={{ type: 'MedicalWebPage', sources: vital.sources }}
 >
   <main class="wrap layout">
     <header class="head">
-      <nav aria-label="位置" class="crumbs"><a href="/vitals/">身体数值</a><span aria-hidden="true">/</span><span>{vital.name}</span></nav>
-      <h1>{vital.name} <span class="en">{vital.en}</span></h1>
-      <p class="unit">单位：{vital.unit}</p>
+      <nav aria-label={t.site.crumbs} class="crumbs"><a href={localePath(locale, '/vitals/')}>{t.terms.nav.vital}</a><span aria-hidden="true">/</span><span>{vital.name}</span></nav>
+      <h1>{vital.name} {locale !== 'en' && <span class="en">{vital.en}</span>}</h1>
+      <p class="unit">{p.unit(vital.unit)}</p>
       <p class="standard">{vital.standard}</p>
     </header>
 
     <div class="main-col">
 
       <section>
-        <h2>分段，以及每段会有什么感觉</h2>
-        <div class="bands" role="radiogroup" aria-label="选一个分段，在人体上看感觉出现在哪里">
+        <h2>{p.bands}</h2>
+        <div class="bands" role="radiogroup" aria-label={p.bandsLabel}>
           {
             vital.bands.map((band, i) => (
               <button type="button" role="radio" class="band" data-band={i} data-severity={band.severity} aria-checked={i === start ? 'true' : 'false'}>
                 <span class="band-top">
                   <span class="band-label">{band.label}</span>
-                  <span class="sev">{ui(locale).terms.severity[band.severity]}</span>
+                  <span class="sev">{t.terms.severity[band.severity]}</span>
                 </span>
                 <span class="band-range">{band.range}</span>
-                <span class="band-feel">{band.feelings.join('、')}</span>
+                <span class="band-feel">{t.vital.feelings(band.feelings)}</span>
               </button>
             ))
           }
@@ -61,15 +66,15 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
       </section>
 
       <section>
-        <h2>用什么测</h2>
+        <h2>{p.devices}</h2>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th scope="col">设备</th>
-                <th scope="col">能做什么</th>
-                <th scope="col">读数</th>
-                <th scope="col">要注意</th>
+                <th scope="col">{p.device}</th>
+                <th scope="col">{p.feature}</th>
+                <th scope="col">{p.reading}</th>
+                <th scope="col">{p.caution}</th>
               </tr>
             </thead>
             <tbody>
@@ -79,7 +84,7 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
                     <th scope="row">{d.name}</th>
                     <td>{d.feature}</td>
                     <td>
-                      <span class:list={['tag', { direct: d.measuresDirectly }]}>{d.measuresDirectly ? '直接测' : '只提示'}</span>
+                      <span class:list={['tag', { direct: d.measuresDirectly }]}>{d.measuresDirectly ? p.direct : p.hint}</span>
                     </td>
                     <td class="notes">{d.notes}</td>
                   </tr>
@@ -93,7 +98,7 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
       {
         vital.notes.length > 0 && (
           <section>
-            <h2>还要知道</h2>
+            <h2>{p.notes}</h2>
             <ul class="list">
               {vital.notes.map((n) => (
                 <li>{n}</li>
@@ -106,10 +111,10 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
       {
         related.length > 0 && (
           <section>
-            <h2>和它有关的病</h2>
+            <h2>{p.related}</h2>
             <div class="links">
               {related.map((d) => (
-                <a href={`/disease/${d.id}/`}>{shortName(d.name)}</a>
+                <a href={localePath(locale, `/disease/${d.id}/`)}>{shortName(d.name)}</a>
               ))}
             </div>
           </section>
@@ -121,8 +126,8 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
     </div>
 
     <aside class="side">
-      <BodyViewer class="vital-viewer" label={`三维人体：${vital.name}在所选分段时感觉出现的部位`} controls="views" height="var(--viewer-height)">
-        <p class="where" data-where aria-live="polite">{bands[start]!.where ? `感觉出现在：${bands[start]!.where}` : '这个范围通常没有感觉'}</p>
+      <BodyViewer class="vital-viewer" label={p.viewerLabel(vital.name)} controls="views" height="var(--viewer-height)">
+        <p class="where" data-where aria-live="polite">{bands[start]!.where}</p>
       </BodyViewer>
     </aside>
   </main>
@@ -144,7 +149,7 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
 
   const show = async () => {
     const band = bands[current]!;
-    where.textContent = band.where ? `感觉出现在：${band.where}` : '这个范围通常没有感觉';
+    where.textContent = band.where;
     for (const b of buttons) b.setAttribute('aria-checked', String(Number(b.dataset.band) === current));
     const viewer = await whenViewer(figure);
     viewer.setHighlight(band.regions.map((region) => ({ region, level: region === 'whole-body' ? 0.25 : 0.85 })));
