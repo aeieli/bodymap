@@ -1,0 +1,32 @@
+body-core.glb 和 muscles.glb 的许可与署名
+==========================================
+
+这两个文件改编自 Z-Anatomy，以 CC BY-SA 4.0 发布：
+https://creativecommons.org/licenses/by-sa/4.0/
+
+本站的程序代码和中文文字是独立作品，不在此许可范围内。
+
+3D 模型
+- "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0"
+  https://github.com/Z-Anatomy/Models-of-human-anatomy
+  作者：Gauthier Kervyn（设计、3D、解剖）、Marcin Zielinski（Blender 插件）、
+        Kousaku Okubo（原始模型 BodyParts3D）
+- "BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan"
+  （Z-Anatomy 要求的原文署名）
+  BodyParts3D, © The Database Center for Life Science licensed under
+  CC Attribution 4.0 International（DBCLS 官方当前署名）
+  https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+  Mitsuhashi N, et al. BodyParts3D: 3D structure database for anatomical concepts.
+  Nucleic Acids Res. 2009;37:D782-5. https://doi.org/10.1093/nar/gkn613
+
+本站所做修改：只保留体表分区、骨骼、肌肉、部分内脏器官和部分周围神经；
+去掉文字标签、肌肉附着点标记、毛发、滑囊、筋膜、腱鞘和韧带；关闭细分，
+体表分区去掉加厚层，只留一层表面；神经曲线转为网格；按系统减面（肌肉 20%，
+躯干与背部肌肉 30%，骨骼 30%，体表与器官 60%，神经 50%）；节点改名为 ASCII
+标识，原名保存在 glTF extras.za_name；坐标转为 glTF Y 轴向上、脚底在 y=0、
+单位为米；拆成 body-core.glb（体表、骨骼、器官、神经）和 muscles.glb（肌肉）
+两个文件；Draco 压缩。
+未使用 Z-Anatomy 中的内耳（CC BY-NC-SA）及中耳听小骨和鼓膜、脑（Brainder /
+White matter）和 Wikipedia 定义文本。
+
+软件：three.js（MIT）、Draco 解码器（Apache-2.0）
