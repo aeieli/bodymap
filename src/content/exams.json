@@ -390,5 +390,61 @@
     "plain": "经腹部或阴道做超声，看子宫和卵巢有没有肌瘤、囊肿或子宫内膜异位。",
     "invasive": false,
     "radiation": false
+  },
+  {
+    "id": "esr-crp",
+    "name": "血沉和 C 反应蛋白",
+    "plain": "抽一管血，看身体里有没有炎症；数值高说明有炎症，但看不出是哪里、什么原因。",
+    "invasive": false,
+    "radiation": false
+  },
+  {
+    "id": "hla-b27",
+    "name": "HLA-B27 基因检测",
+    "plain": "抽血查一种和强直性脊柱炎有关的基因；多数患者是阳性，但阳性不等于得病，阴性也不能完全排除。",
+    "invasive": false,
+    "radiation": false
+  },
+  {
+    "id": "sacroiliac-mri",
+    "name": "骶髂关节 MRI",
+    "plain": "用磁场成像看骨盆后面和脊柱相连的关节（骶髂关节）有没有发炎，比 X 光片更早看出变化。",
+    "invasive": false,
+    "radiation": false
+  },
+  {
+    "id": "bone-density-scan",
+    "name": "骨密度检查（双能 X 线）",
+    "plain": "躺着让仪器扫过腰椎和髋部，几分钟测出骨头的密度，判断有没有骨质疏松；辐射很少。",
+    "invasive": false,
+    "radiation": true
+  },
+  {
+    "id": "ctpa",
+    "name": "肺动脉 CTA",
+    "plain": "静脉打入造影剂后做 CT，看肺里的动脉有没有被血块堵住。",
+    "invasive": false,
+    "radiation": true
+  },
+  {
+    "id": "lumbar-puncture",
+    "name": "腰椎穿刺",
+    "plain": "侧躺弯腰，用细针从腰部两节脊椎之间进去，抽出少量包着脑和脊髓的液体（脑脊液）化验，看有没有出血或感染。",
+    "invasive": true,
+    "radiation": false
+  },
+  {
+    "id": "head-cta",
+    "name": "头颈部 CTA",
+    "plain": "静脉打入造影剂后做 CT，看脑和脖子里的血管有没有鼓包（动脉瘤）、变窄或长得不正常。",
+    "invasive": false,
+    "radiation": true
+  },
+  {
+    "id": "breast-ultrasound",
+    "name": "乳腺超声",
+    "plain": "用超声看乳房里有没有肿块、积液或脓肿，没有辐射。",
+    "invasive": false,
+    "radiation": false
   }
 ]

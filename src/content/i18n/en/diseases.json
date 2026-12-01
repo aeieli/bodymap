@@ -1781,5 +1781,360 @@
       "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea",
       "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea-osa"
     }
+  },
+  "back-muscle-strain": {
+    "name": "Upper and middle back muscle strain",
+    "symptomNotes": {
+      "upper-back-pain": "Pain between the shoulder blades or in the middle of the back, often with stiffness",
+      "stiffness": "A stiff back with tight or spasming muscles"
+    },
+    "signs": [
+      "Back pain is very common; one common cause is an injury such as a pulled muscle",
+      "There may be stiffness, muscle spasms or swelling in the back",
+      "Often there is no clear cause; it usually gets better on its own within a few weeks, but can last longer or keep coming back"
+    ],
+    "redFlags": [
+      "Back pain with pain, tingling, weakness or numbness in both legs",
+      "No feeling around the genitals or anus",
+      "Changes in peeing or bowel habits, such as difficulty peeing, or wetting or soiling yourself",
+      "Changed feeling in the penis or vagina during sex, or suddenly being unable to get an erection or reach orgasm",
+      "Back pain together with chest pain",
+      "Back pain that starts after a serious accident, such as a car crash"
+    ],
+    "seeDoctorSoon": [
+      "Back pain with a fever, feeling hot and shivery, or feeling generally unwell",
+      "Back pain that is sudden and severe, or gets worse quickly",
+      "Pain at the top of the back between the shoulders: pain in this place should be checked by a doctor for causes other than muscle",
+      "Unexplained weight loss, a lump on your back, or a change in the shape of your back",
+      "Pain that does not ease with rest or is worse at night; pain that is worse when you sneeze, cough or have a bowel movement",
+      "No better after a few weeks of home care, or the pain stops you doing everyday things"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "ankylosing-spondylitis": {
+    "name": "Ankylosing spondylitis (axial spondyloarthritis)",
+    "symptomNotes": {
+      "low-back-pain": "Worse in the morning and at night and may wake you; eases with exercise, not with rest",
+      "stiffness": "A stiff back, worst in the morning",
+      "leg-pain": "Pain around the buttocks",
+      "foot-pain": "Pain under the heel or at the back of the heel (Achilles tendon)",
+      "joint-pain": "Pain, swelling and warmth in joints such as the hips and knees, painful to move",
+      "chest-pain": "Pain where the ribs join the breastbone; deep breaths can be hard",
+      "fatigue": "Extreme tiredness",
+      "red-eye": "The front of the eye is red and swollen (iritis)"
+    },
+    "signs": [
+      "It usually starts between the ages of 18 and 40",
+      "Symptoms usually develop slowly over months or years and may come and go; for some people they improve, for others they get worse",
+      "Back pain and stiffness are the main symptoms; it can also affect joints such as the hips and knees, and places where tendons attach to bone, such as the heel and the front of the chest",
+      "Iritis, psoriasis or inflammatory bowel disease often occur alongside it",
+      "The cause is not known; it is linked to a gene variant called HLA-B27",
+      "In severe cases the spine can fuse and stiffen, and osteoporosis and spinal fractures can follow"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Back pain and stiffness that do not go away, or keep coming back, especially if worse in the morning and better with exercise"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Ankylosing spondylitis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
+      },
+      {
+        "title": "NHS: Ankylosing spondylitis – Symptoms",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/"
+      },
+      {
+        "title": "NHS: Ankylosing spondylitis – Diagnosis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/diagnosis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/ankylosing-spondylitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/ankylosing-spondylitis"
+    }
+  },
+  "osteoporotic-vertebral-fracture": {
+    "name": "Osteoporotic spinal fracture (vertebral compression fracture)",
+    "symptomNotes": {
+      "upper-back-pain": "Pain in the middle of the back that does not improve after a few weeks",
+      "low-back-pain": "Back pain that does not improve after a few weeks"
+    },
+    "signs": [
+      "Osteoporosis makes bones fragile, so a minor fall or injury can break one; this is often the first sign of osteoporosis",
+      "Small breaks in the bones of the spine can cause back pain, a curved or hunched back, and getting shorter",
+      "Many people with osteoporosis have no symptoms",
+      "More likely in older people, women after the menopause, people whose parent had osteoporosis, people taking steroid tablets for a long time, smokers, heavy drinkers, and people who are underweight or low in calcium or vitamin D"
+    ],
+    "redFlags": [
+      "Severe pain after a fall or injury",
+      "Back pain with pain, tingling, weakness or numbness in both legs, or changes in peeing or bowel habits"
+    ],
+    "seeDoctorSoon": [
+      "A recent fall or injury, and the pain is not getting better",
+      "Back pain that is not getting better after a few weeks",
+      "Your spine has become curved, your posture hunched, or you have got shorter"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Osteoporosis",
+        "url": "https://www.nhs.uk/conditions/osteoporosis/"
+      },
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/fractures/compression-fractures-of-the-spine",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/vertebral-compression-fractures"
+    }
+  },
+  "intercostal-neuralgia": {
+    "name": "Intercostal neuralgia",
+    "symptomNotes": {
+      "skin-band-pain": "Pain in a band that wraps around the chest or belly along a rib",
+      "chest-pain": "Pain in the chest wall on one side, worse when you cough, sneeze or breathe",
+      "upper-back-pain": "The pain can be felt in the back or the shoulder blade",
+      "numbness": "Numbness or tingling in the painful patch of skin"
+    },
+    "signs": [
+      "Pain from an injured or irritated nerve between the ribs, often in a band around the chest or belly",
+      "The pain can be sharp, aching, burning, stabbing or spreading along the rib; it can be constant or come and go",
+      "Coughing, sneezing, jumping and breathing make it worse",
+      "Common causes: chest surgery, shingles, injury, a chest drain or breast surgery; pregnancy, a trapped nerve, infection or inflammation can also cause it",
+      "The pain can last long after the original cause has healed"
+    ],
+    "redFlags": [
+      "Pain in the chest or upper back with sudden difficulty breathing, a very fast heartbeat, or fainting: this may be a blood clot in the lung (pulmonary embolism)"
+    ],
+    "seeDoctorSoon": [
+      "Chest pain for the first time: have a doctor rule out heart and lung problems first",
+      "A patch of rash or blisters on the painful side: this may be shingles, and the sooner it is seen the better"
+    ],
+    "sources": [
+      {
+        "title": "WebMD: What to Know About Intercostal Neuralgia",
+        "url": "https://www.webmd.com/pain-management/what-to-know-intercostal-neuralgia"
+      },
+      {
+        "title": "NHS: Pulmonary embolism",
+        "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "torticollis": {
+    "name": "Acute stiff neck (acute torticollis)",
+    "symptomNotes": {
+      "neck-pain": "Neck pain; turning the head is hard",
+      "stiffness": "A stiff neck; the head may tilt to one side",
+      "headache": "Sometimes with a headache"
+    },
+    "signs": [
+      "Neck muscles go into spasm or cramp, causing pain and stiffness; the head may be pulled to one side",
+      "Common causes: the neck getting stuck in an awkward position during sleep, sitting awkwardly for a long time (for example on a flight), or a minor strain of a neck muscle",
+      "It is common in young people and is usually not linked to an earlier neck injury",
+      "It usually gets better within 7 to 10 days"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "A fever, or also a sore throat, trouble swallowing or more drooling than usual",
+      "Trouble breathing",
+      "Changes in vision",
+      "Changes in feeling or movement in the arms or legs, such as numbness, pins and needles, a cold arm or weakness",
+      "Pain that gets worse, or is no better after 7 to 10 days",
+      "Painkillers do not help"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Neck pain",
+        "url": "https://www.nhs.uk/conditions/neck-pain/"
+      },
+      {
+        "title": "healthdirect (Australia): Torticollis",
+        "url": "https://www.healthdirect.gov.au/torticollis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/neck-pain",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/overview-of-neck-and-back-pain"
+    }
+  },
+  "coccydynia": {
+    "name": "Tailbone pain (coccydynia)",
+    "symptomNotes": {
+      "tailbone-pain": "Pain and tenderness at the base of the spine, just above the buttocks; worse when sitting, sitting down or standing up, bending forward and pooing"
+    },
+    "signs": [
+      "The pain is usually dull and achy, with occasional sharp pains",
+      "Sitting, sitting down or standing up, bending forward and pooing make it worse; it can make sleep and daily life hard",
+      "Common causes: pregnancy and childbirth, a fall onto the tailbone, long periods of driving or cycling, poor posture, being overweight or underweight, and a joint that is too loose or too stiff; sometimes no cause is found",
+      "It may get better after a few weeks, but sometimes lasts longer"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "No better after a few weeks of home care",
+      "The pain affects your daily life",
+      "A high temperature together with tailbone pain and pain somewhere else, such as the tummy or lower back"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tailbone (coccyx) pain",
+        "url": "https://www.nhs.uk/conditions/tailbone-coccyx-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/coccyx-disorders/coccygeal-area-pain"
+    }
+  },
+  "pulmonary-embolism": {
+    "name": "Pulmonary embolism",
+    "symptomNotes": {
+      "shortness-of-breath": "Sudden difficulty breathing",
+      "chest-pain": "Worse when you breathe in",
+      "upper-back-pain": "Upper back pain",
+      "cough": "Coughing up blood",
+      "palpitations": "A very fast heartbeat",
+      "leg-swelling": "Pain and swelling in one leg (usually the calf), with red, blue or darker skin: signs of a blood clot in the leg"
+    },
+    "signs": [
+      "It usually happens when a blood clot from the leg (deep vein thrombosis) breaks off and blocks a blood vessel in the lungs",
+      "People in hospital for other conditions, and people sitting still on a plane, train or car journey of 4 hours or more, are more likely to get a clot in the leg",
+      "Most people recover fully when it is found and treated early; treatment is with anticoagulant medicine for at least 3 months"
+    ],
+    "redFlags": [
+      "Sudden difficulty breathing",
+      "Pain in the chest or upper back",
+      "A very fast heartbeat",
+      "Someone has passed out"
+    ],
+    "seeDoctorSoon": [
+      "Coughing up blood"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pulmonary embolism",
+        "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pulmonary-embolism/pulmonary-embolism-pe",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/pulmonary-embolism/pulmonary-embolism-pe"
+    }
+  },
+  "mastitis": {
+    "name": "Mastitis",
+    "symptomNotes": {
+      "breast-pain": "A red, swollen, hot and painful area on one breast, sometimes a wedge-shaped lump; the pain may burn",
+      "fever": "A high temperature, or feeling hot, cold and shivery",
+      "body-aches": "Flu-like aches"
+    },
+    "signs": [
+      "It is most common in women who are breastfeeding, usually from a build-up of milk; women who are not breastfeeding, and men, can also get it",
+      "It usually affects one breast, and symptoms often come on quickly",
+      "Redness can be harder to see on black or brown skin",
+      "The nipple may leak a white or blood-streaked fluid",
+      "Smoking, a damaged nipple (piercing or eczema), breast implants, a weakened immune system such as from diabetes, and shaving or plucking hair around the nipple raise the risk"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "You feel very unwell",
+      "Symptoms get worse quickly",
+      "Not starting to get better 12 to 24 hours after treating it at home",
+      "Not starting to get better 48 hours after starting antibiotics",
+      "You have mastitis and are not breastfeeding"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Mastitis",
+        "url": "https://www.nhs.uk/conditions/mastitis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/postpartum-care/mastitis",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/mastitis"
+    }
+  },
+  "breast-pain": {
+    "name": "Breast pain",
+    "symptomNotes": {
+      "breast-pain": "A heavy, dull or aching pain in one or both breasts, sometimes spreading to the armpit"
+    },
+    "signs": [
+      "Breast pain linked to periods starts up to 2 weeks before a period, gets worse and goes away when the period ends; it often affects both breasts and can spread to the armpit",
+      "Other causes: a sprain or strain in the neck, shoulder or back felt as breast pain; the contraceptive pill, hormone replacement therapy and some antidepressants; mastitis or a breast abscess; pregnancy; hormone changes at the menopause; a badly fitting bra",
+      "Breast pain on its own is unlikely to be a sign of breast cancer"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Breast pain with a very high temperature, or feeling hot, cold and shivery",
+      "Part of the breast is hot, swollen or has changed colour (red or darker)",
+      "A lump, swelling, a change in the nipple, or dimpled skin on the breast",
+      "The pain is not getting better, or painkillers do not help",
+      "A family history of breast cancer",
+      "The pain is new or different from before"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Breast pain",
+        "url": "https://www.nhs.uk/conditions/breast-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/breast-disorders/breast-pain",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/breast-disorders/mastalgia-breast-pain"
+    }
+  },
+  "subarachnoid-haemorrhage": {
+    "name": "Subarachnoid haemorrhage",
+    "symptomNotes": {
+      "headache": "A sudden, extremely severe headache that does not ease (thunderclap headache)",
+      "neck-pain": "Neck pain",
+      "stiffness": "A stiff neck",
+      "confusion": "Confusion or drowsiness",
+      "facial-droop": "One side of the face is weak or drooping; cannot smile",
+      "slurred-speech": "Difficulty speaking or finding words",
+      "weakness": "Weakness in one arm or one side of the body",
+      "blurred-vision": "Blurred vision or loss of sight in one or both eyes"
+    },
+    "signs": [
+      "A rare type of stroke: a blood vessel on the surface of the brain bleeds into the space around the brain, which can be life-threatening",
+      "The most common cause is a burst brain aneurysm (a bulge in a blood vessel wall); a severe head injury or a fault in how the brain's blood vessels formed can also cause it; a family history of aneurysms makes it more likely",
+      "It can happen at any time, but is more likely while coughing, straining on the toilet, lifting something heavy or during sex",
+      "There may also be sensitivity to light, a seizure or uncontrolled shaking",
+      "Recovery can take months or years, and some people are left with lasting physical or mental problems"
+    ],
+    "redFlags": [
+      "A sudden, extremely painful headache that does not go away",
+      "One side of the face is weak or drooping, or the person cannot smile",
+      "Weakness or numbness in one arm or one side of the body, or cannot lift both arms and keep them up",
+      "Difficulty speaking, confusion, or trouble finding words",
+      "Blurred vision or loss of sight in one or both eyes"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Subarachnoid haemorrhage",
+        "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/subarachnoid-hemorrhage",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage"
+    }
   }
 }

@@ -52,12 +52,32 @@ const TERMS = {
   conjunctivitis: ['结膜炎', '感染性结膜炎'],
   dysmenorrhea: ['痛经'],
   'obstructive-sleep-apnoea': ['阻塞性睡眠呼吸暂停'],
+  'osteoporotic-vertebral-fracture': ['脊柱压缩性骨折', '椎体压缩性骨折'],
+  coccydynia: ['尾骨区域疼痛'],
+  'breast-pain': ['乳腺痛'],
+  gastroenteritis: ['胃肠炎概述'],
+  'ruptured-spleen': ['脾损伤'],
+  'greater-trochanteric-pain': ['黏液囊炎', '滑囊炎'],
 };
 
 // Eye-checked corrections: topic URL, or null when no topic in that edition fits.
 const PINNED = {
   // MSD has no frozen-shoulder topic; the scorer's best consumer hit is the generic "关节" page.
   'frozen-shoulder': { consumer: null, professional: null },
+  // No topic on upper or middle back muscle strain; the scorer's best hit is the generic "肌肉" page.
+  'back-muscle-strain': { consumer: null, professional: null },
+  // No intercostal neuralgia topic; the scorer's best hit is the generic "神经" page.
+  'intercostal-neuralgia': { consumer: null, professional: null },
+  // No acute torticollis topic. 先天性斜颈 and 颈部肌张力障碍 are other diseases; the neck pain pages cover it.
+  torticollis: {
+    consumer: 'https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Low-Back-and-Neck-Pain/Neck-Pain',
+    professional:
+      'https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Neck-and-Back-Pain/Overview-of-Neck-and-Back-Pain',
+  },
+  // The professional edition has no gastroenteritis overview; the term's "概述" otherwise matches an unrelated overview.
+  gastroenteritis: { professional: null },
+  // MSD has no meralgia paraesthetica topic; the scorer's best hit is the generic "神经" page.
+  'meralgia-paraesthetica': { consumer: null, professional: null },
   // Non-specific low back pain has no professional topic of its own; the overview covers it.
   'low-back-strain': {
     professional:

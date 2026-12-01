@@ -774,5 +774,25 @@
       "waking in the middle of the night"
     ],
     "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+  },
+  "breast-pain": {
+    "name": "Breast pain",
+    "aliases": [
+      "sore breasts",
+      "tender breasts",
+      "breast tenderness",
+      "swollen breast",
+      "painful breast"
+    ],
+    "msd": "https://www.msdmanuals.com/home/women-s-health-issues/breast-disorders/breast-pain"
+  },
+  "tailbone-pain": {
+    "name": "Tailbone pain",
+    "aliases": [
+      "coccyx pain",
+      "sore tailbone",
+      "pain when sitting on tailbone",
+      "bottom of spine pain"
+    ]
   }
 }

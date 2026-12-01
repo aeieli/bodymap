@@ -4,7 +4,7 @@
 
 请审核医生逐条确认：每条打勾表示内容正确、适合给普通读者看；不正确的请在条目后写明改法。“需确认的说明”是编写时记录的存疑点，不在网站上显示；“立即就医信号”和“尽快就医”会原样显示在疾病页上。
 
-共 47 种疾病、70 个症状、56 项检查、26 种疼痛类型、10 项体征。
+共 57 种疾病、72 个症状、64 项检查、26 种疼痛类型、10 项体征。
 
 每种病的挂号科室、常做检查和紧急程度按国内门诊习惯填写，来源依据写在该病的“需确认的说明”里；没有写依据的，是编写时按常规做法填的，请重点核对。
 
@@ -477,6 +477,52 @@
 
 - NHS: Chronic obstructive pulmonary disease (COPD): https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/
 - 默沙东诊疗手册大众版：慢性阻塞性肺疾病: https://www.msdmanuals.cn/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd
+
+### 肺栓塞（`pulmonary-embolism`）
+
+**需确认的说明**
+
+- [ ] redFlags 为 NHS 肺栓塞页 999 / A&E 框四条原样分开列出；seeDoctorSoon 为 urgent GP / 111 框的“咳血”。同一框的“其他让你担心的症状”太泛，未列。
+- [ ] pain：NHS 只写“吸气时更痛的胸痛”。本站刺痛（stabbing-pain）定义的例子是胸膜炎“吸气、咳嗽时胸痛”，据此归为刺痛，属编辑分类，请确认。severity 4–8 为编者估计；onset sudden 依据“突然呼吸困难”；duration 为编者估计（发病到求助通常在几天内）。
+- [ ] regions：calf 依据 NHS“腿或手臂痛、肿，多在小腿”，是深静脉血栓的表现。
+- [ ] exams：NHS 只写去医院做进一步检查，没有写名称。D-二聚体、肺动脉 CTA、心电图、胸片、下肢静脉超声是编者按常规诊疗补充，请确认。NICE CKS 本次拒绝访问。
+- [ ] departments：急诊后多由呼吸与危重症医学科收治，属编者判断。vitals：heart-rate 依据“心跳很快”。
+- [ ] icd11：BB00 肺血栓栓塞，请核对。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 气短：突然喘不上气
+- [ ] 胸痛：吸气时更痛
+- [ ] 后背痛：上背痛
+- [ ] 咳嗽：咳血
+- [ ] 心慌：心跳很快
+- [ ] 晕倒
+- [ ] 腿肿：一条腿（多在小腿）痛、肿，皮肤发红、发青或发暗：腿上有血块的表现
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 刺痛：痛的程度 4–8 分；几秒到几分钟内到最痛；不到一小时、几个小时、1–3 天
+
+**就诊**
+
+- [ ] 紧急程度：立即（拨打 120 或去急诊）
+- [ ] 挂号科室（按先后）：急诊科、呼吸内科
+- [ ] 常做检查（常先做的在前）：D-二聚体、肺动脉 CTA、心电图、胸片、下肢静脉超声
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 突然喘不上气
+- [ ] 胸口或上背痛
+- [ ] 心跳很快
+- [ ] 有人晕倒
+
+**尽快就医**
+
+- [ ] 咳血
+
+**来源**
+
+- NHS: Pulmonary embolism: https://www.nhs.uk/conditions/pulmonary-embolism/
 
 ## 3. 消化道
 
@@ -1294,6 +1340,214 @@
 
 - NHS: Costochondritis: https://www.nhs.uk/conditions/costochondritis/
 
+### 背部肌肉劳损（上背和背中间）（`back-muscle-strain`）
+
+**需确认的说明**
+
+- [ ] NHS 没有单独的上背或背中间肌肉劳损页，本条依据 NHS 背痛总页（以下腰背痛为主）。regions 只取上背、肩胛、背中间，与 low-back-strain（下腰部）分开。
+- [ ] NHS 背痛页把“痛在上背部两肩之间而不是下腰部”列为 See a GP 的理由，即这个位置的痛不宜直接当作肌肉劳损。已写进 seeDoctorSoon 第 3 条。请医生确认上背、背中间的单纯肌肉痛是否适合作为独立条目，以及是否应把 urgency 提到 soon。
+- [ ] redFlags 为 NHS 背痛页 999 框全部六条（措辞按上背改写，例如“腰痛”改为“背痛”）。seeDoctorSoon 前两条为 NHS urgent GP / 111，后四条为 NHS See a GP。
+- [ ] pain：留空。NHS 只写痛、发僵、肌肉痉挛和肿，没有写疼痛性质，按 low-back-strain 的先例不标疼痛类型，因此也没有 severity、onset、duration。若补疼痛类型，编者估计为酸痛（aching-pain），程度 3–6，几小时内出现（hours），持续 days、weeks。
+- [ ] icd11：没有把握的编码，未填。
+- [ ] msd：默沙东没有上背肌肉劳损的专题，consumer 和 professional 都留空（match-msd.mjs PINNED）。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 后背痛：两侧肩胛骨之间或背中间痛，常伴发僵
+- [ ] 发僵、活动受限：背部发僵，肌肉发紧或抽紧
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：骨科、康复医学科、疼痛科
+- [ ] 常做检查（常先做的在前）：医生查体
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 背痛同时两条腿都痛、刺麻、无力或发麻
+- [ ] 生殖器或肛门周围没有感觉
+- [ ] 大小便出现变化，比如排尿困难，或尿裤子、拉裤子
+- [ ] 性生活时阴茎或阴道的感觉变了，或突然不能勃起、不能达到高潮
+- [ ] 背痛同时胸痛
+- [ ] 严重事故（如车祸）之后出现的背痛
+
+**尽快就医**
+
+- [ ] 背痛同时发热、忽冷忽热发抖或全身不舒服
+- [ ] 背痛突然剧烈，或很快加重
+- [ ] 痛在两侧肩胛骨之间的上背部：这个位置的痛要请医生看看，排除肌肉以外的原因
+- [ ] 体重不明原因下降，背上有肿块或背的形状变了
+- [ ] 休息不缓解，或夜里更重；打喷嚏、咳嗽、排便时更痛
+- [ ] 在家处理几周仍不好，或痛得影响日常生活
+
+**来源**
+
+- NHS: Back pain: https://www.nhs.uk/conditions/back-pain/
+
+### 强直性脊柱炎（`ankylosing-spondylitis`）
+
+**需确认的说明**
+
+- [ ] NHS 强直性脊柱炎三页都没有 999、urgent GP / 111 或 See a GP 框，只写有持续症状时看全科医生，再转风湿科。seeDoctorSoon 唯一一条据此写成；redFlags 为空。
+- [ ] NHS 症状页列了虹膜炎（眼睛前部红、肿），但没有说多快要看医生。急性虹膜炎通常需要当天看眼科，请医生考虑是否补一条 seeDoctorSoon 或 redFlags，需另找来源。
+- [ ] regions：mid-back 是任务要求，NHS 只写 back pain，没有写高度，属编辑归类。sacrum 依据诊断页“骶髂关节炎”。buttock 依据“屁股周围痛”。heel 依据“脚跟下面、跟腱”。hip、knee 依据“髋、膝等关节炎”。chest-center 依据“肋骨与胸骨连接处”。
+- [ ] pain：NHS 没有写背痛的性质，只写关节“检查时压痛”，因此只标压痛（tenderness），画在髋部。severity 3–6、onset gradual、duration weeks/months：onset 和 duration 依据症状页“几个月到几年慢慢出现，时好时坏”；severity 为编者按常见病程估计。
+- [ ] exams：诊断页写血液查炎症、HLA-B27 基因检测、X 光、MRI 或超声看脊柱和骨盆；“炎症指标”具体为血沉和 C 反应蛋白是编者补充。joint-xray 的通俗说明写的是膝、肩、脚等，这里指骨盆和骶髂关节 X 光片。
+- [ ] icd11：FA92.0（中轴型脊柱关节炎，强直性脊柱炎归在其下），请核对。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 腰痛：早上和夜里更重，可能半夜痛醒；活动后减轻，休息不减轻甚至更重
+- [ ] 发僵、活动受限：背部发僵，早上最明显
+- [ ] 腿痛：屁股周围痛
+- [ ] 脚痛：脚后跟下面或后面（跟腱）痛
+- [ ] 关节痛：髋、膝等关节痛、肿、发热，活动时痛
+- [ ] 胸痛：肋骨和胸骨连接处痛，深呼吸困难
+- [ ] 乏力：特别容易累
+- [ ] 眼睛红：眼睛前部发红、肿（虹膜炎）
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 压痛：痛的程度 3–6 分；几天以上慢慢出现；一周以上、一个月以上反复
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：风湿免疫科、骨科
+- [ ] 常做检查（常先做的在前）：医生查体、血沉和 C 反应蛋白、HLA-B27 基因检测、关节 X 光片、骶髂关节 MRI
+
+**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+
+**尽快就医**
+
+- [ ] 背痛和发僵一直不好，或时好时坏反复出现，尤其是早上重、活动后减轻
+
+**来源**
+
+- NHS: Ankylosing spondylitis: https://www.nhs.uk/conditions/ankylosing-spondylitis/
+- NHS: Ankylosing spondylitis – Symptoms: https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/
+- NHS: Ankylosing spondylitis – Diagnosis: https://www.nhs.uk/conditions/ankylosing-spondylitis/diagnosis/
+
+### 骨质疏松性椎体骨折（`osteoporotic-vertebral-fracture`）
+
+**需确认的说明**
+
+- [ ] 来源是 NHS 骨质疏松总页，它对脊柱骨折只写了几句（轻微摔倒后骨折、背痛、驼背、变矮）。若要更具体的椎体骨折内容，可补英国皇家骨质疏松学会（theros.org.uk）的脊柱骨折页，本次未读取。
+- [ ] redFlags 第 1 条为 NHS 骨质疏松页 999 框；第 2 条取自 NHS 背痛页 999 框（双腿症状、大小便变化），是编者认为椎体骨折压迫神经时适用的条目，请确认。seeDoctorSoon 第 1 条为骨质疏松页 urgent GP / 111，后两条为 See a GP。
+- [ ] urgency 为 soon：编者判断。疑似骨折需要拍片，但 NHS 只有在摔伤后剧痛时才写 999。
+- [ ] pain：留空。NHS 只写背痛，没有写性质、起病快慢和程度，因此没有 severity、onset、duration。编者估计：常在轻微受伤或弯腰后突然出现（sudden），程度 4–8，持续 weeks、months；请医生确认后再补。
+- [ ] exams：NHS 写全科医生会评估风险并可能转去做骨密度检查（DEXA）。spine-xray 是编者补充，用来确认骨折；它的通俗说明写的是颈椎或腰椎，这里也包括胸椎。
+- [ ] icd11：没有把握的编码，未填。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 后背痛：背中间痛，几周都不见好
+- [ ] 腰痛：腰背痛，几周都不见好
+
+**就诊**
+
+- [ ] 紧急程度：尽快（一两天内）
+- [ ] 挂号科室（按先后）：骨科、脊柱外科、内分泌科
+- [ ] 常做检查（常先做的在前）：颈椎或腰椎 X 光片、骨密度检查（双能 X 线）
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 摔倒或受伤后痛得很厉害
+- [ ] 背痛同时两条腿都痛、刺麻、无力或发麻，或大小便出现变化
+
+**尽快就医**
+
+- [ ] 最近摔倒或受过伤，痛一直不见好
+- [ ] 背痛几周都不见好
+- [ ] 背变弯、驼背，或个子变矮
+
+**来源**
+
+- NHS: Osteoporosis: https://www.nhs.uk/conditions/osteoporosis/
+- NHS: Back pain: https://www.nhs.uk/conditions/back-pain/
+
+### 落枕（急性斜颈）（`torticollis`）
+
+**需确认的说明**
+
+- [ ] 来源：NHS 颈痛页没有写落枕或斜颈的名称，只写“睡觉时脖子卡在别扭的位置”是原因之一。主要内容依据澳大利亚政府健康网站 healthdirect 的 Torticollis 页。NICE CKS 急性斜颈页（403）和 patient.info（403）本次都无法访问。
+- [ ] regions：scapula 和 occiput 是任务要求。healthdirect 写落枕“可引起头痛”，可勉强支持 occiput；本次读到的来源都没有写痛会传到肩胛骨，scapula 没有来源，请医生确认或删除。
+- [ ] seeDoctorSoon：前四条来自 healthdirect“可能是更严重原因、需要尽快就医”的列表（发热、流口水、嗓子痛、呼吸困难、吞咽困难、视力变化、四肢感觉或活动变化），“发凉”来自 NHS See a GP 框的“胳膊发凉”；后两条为 healthdirect see a doctor 和 NHS See a GP。redFlags 为空：两个来源都没有把这些列为 999 / 000。呼吸困难放在 seeDoctorSoon 偏轻，请医生考虑是否升为 redFlags。
+- [ ] pain：healthdirect 写“肌肉痉挛或抽筋”，标为痉挛痛（cramping-pain）。severity 3–6 为编者估计；onset hours 依据“睡觉姿势别扭后出现”，属编者推断；duration 依据“7 到 10 天内好转”。
+- [ ] exams：两个来源都没有写检查，只标查体。icd11：没有把握的编码，未填。
+- [ ] msd：中文为默沙东“颈痛”和“颈痛和背痛概述”（match-msd.mjs PINNED），没有落枕专题；先天性斜颈和颈部肌张力障碍是别的病，不能用。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 脖子痛：脖子痛，转头受限
+- [ ] 发僵、活动受限：脖子发僵，头有时歪向一侧
+- [ ] 头痛：有时伴头痛
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 痉挛痛：痛的程度 3–6 分；几个小时里越来越重；几个小时、1–3 天、一周以上
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：骨科、康复医学科、疼痛科
+- [ ] 常做检查（常先做的在前）：医生查体
+
+**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+
+**尽快就医**
+
+- [ ] 发热，或同时嗓子痛、吞咽困难、流口水比平时多
+- [ ] 呼吸困难
+- [ ] 看东西有变化
+- [ ] 手臂或腿的感觉或活动有变化，比如发麻、刺麻、发凉或无力
+- [ ] 越来越痛，或 7 到 10 天仍不见好
+- [ ] 止痛药不管用
+
+**来源**
+
+- NHS: Neck pain: https://www.nhs.uk/conditions/neck-pain/
+- healthdirect (Australia): Torticollis: https://www.healthdirect.gov.au/torticollis
+
+### 尾骨痛（`coccydynia`）
+
+**需确认的说明**
+
+- [ ] NHS 页地址是 /conditions/tailbone-coccyx-pain/（/conditions/coccydynia/ 返回 404）。
+- [ ] redFlags 为空：NHS 页只有 See a GP 框，三条 seeDoctorSoon 都来自这个框。
+- [ ] pain：NHS 写“通常是钝痛、酸痛，偶尔有尖锐的痛”和“压痛”。钝痛标 dull-pain；偶尔的尖痛按本站定义（来得快去得快、一下一下）标 stabbing-pain，没有用 sharp-pain（锐痛是持续的），请确认。severity、onset 为编者按常见病程估计；duration 依据“几周后可能好转，有时持续更久”。
+- [ ] regions：buttock 依据“屁股上方”，属编辑归类。
+- [ ] exams：NHS 没有写检查，只标查体。icd11：没有把握的编码，未填。
+- [ ] msd：默沙东大众版没有尾骨痛专题，consumer 留空；professional 由 match-msd.mjs 填。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 尾巴骨痛：脊柱最下端、屁股上方痛，按着也痛；坐着、起坐、弯腰和大便时更痛
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 钝痛：痛的程度 2–6 分；几天以上慢慢出现；1–3 天、一周以上、一个月以上反复
+- [ ] 刺痛：痛的程度 4–7 分；几天以上慢慢出现；1–3 天、一周以上、一个月以上反复
+- [ ] 压痛：痛的程度 2–6 分；几天以上慢慢出现；1–3 天、一周以上、一个月以上反复
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：骨科、疼痛科、康复医学科
+- [ ] 常做检查（常先做的在前）：医生查体
+
+**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+
+**尽快就医**
+
+- [ ] 在家处理几周仍不好
+- [ ] 痛得影响日常生活
+- [ ] 发高烧，同时尾骨痛和肚子、腰等别的地方痛
+
+**来源**
+
+- NHS: Tailbone (coccyx) pain: https://www.nhs.uk/conditions/tailbone-coccyx-pain/
+
 ## 7. 脑、脊髓和神经
 
 ### 偏头痛（`migraine`）
@@ -1626,6 +1880,95 @@
 
 - NHS: Bell's palsy: https://www.nhs.uk/conditions/bells-palsy/
 - 默沙东诊疗手册大众版：贝尔氏麻痹: https://www.msdmanuals.cn/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy
+
+### 肋间神经痛（`intercostal-neuralgia`）
+
+**需确认的说明**
+
+- [ ] 来源：NHS 没有肋间神经痛页。改用 WebMD“What to Know About Intercostal Neuralgia”（Carol DerSarkissian, MD 审核，2025-07-20）。StatPearls（NCBI Bookshelf）和 statpearls.com 本次都拒绝访问，没有引用。WebMD 不属于国家卫生机构，来源强度较弱，请医生核对全部内容。
+- [ ] redFlags：WebMD 没有急症框。唯一一条取自 NHS 肺栓塞页 999 框（胸口或上背痛、突然呼吸困难、心跳很快、晕倒），用于和肺栓塞区分。NHS 背痛页 999 框有“背痛同时胸痛”，本病本身就是胸背痛，照搬会让每个病例都成急诊，未采用，请确认。
+- [ ] seeDoctorSoon 第 1 条（首次胸痛先排除心肺问题）是编者补充，没有来源，参照 costochondritis 的处理。第 2 条依据 WebMD“怀疑带状疱疹时尽快看医生”。
+- [ ] urgency 为 soon、departments、exams（查体、心电图）都是编者判断：胸痛要先排除心脏问题。WebMD 没有写检查。
+- [ ] pain：WebMD 写痛为 sharp、aching、radiating、burning、stabbing，五种各标一条。radiating 画成从背中间传到左胸。severity、onset、duration 为编者按常见病程估计；WebMD 只写“可以持续或间歇，原发病好后仍可能持续很久”。
+- [ ] regions：scapula 依据 WebMD“可以牵涉到肩胛骨、背部或腹股沟”；groin 未加。
+- [ ] icd11：没有把握的编码，未填。msd：默沙东没有对应专题，留空。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 一侧皮肤带状疼痛：沿肋骨绕胸或腹部一圈的带状痛
+- [ ] 胸痛：一侧胸壁痛，咳嗽、打喷嚏、呼吸时更痛
+- [ ] 后背痛：痛可以出现在背部或肩胛骨
+- [ ] 手脚发麻：痛的那片皮肤发麻或刺麻
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 锐痛：痛的程度 4–8 分；几天以上慢慢出现；1–3 天、一周以上、一个月以上反复
+- [ ] 刺痛：痛的程度 4–8 分；几天以上慢慢出现；1–3 天、一周以上、一个月以上反复
+- [ ] 烧灼痛：痛的程度 3–7 分；几天以上慢慢出现；一周以上、一个月以上反复
+- [ ] 酸痛：痛的程度 2–5 分；几天以上慢慢出现；一周以上、一个月以上反复
+- [ ] 放射痛：痛的程度 4–8 分；几天以上慢慢出现；1–3 天、一周以上、一个月以上反复
+
+**就诊**
+
+- [ ] 紧急程度：尽快（一两天内）
+- [ ] 挂号科室（按先后）：神经内科、疼痛科
+- [ ] 常做检查（常先做的在前）：医生查体、心电图
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 胸口或上背痛，同时突然喘不上气、心跳很快或晕倒：可能是肺栓塞
+
+**尽快就医**
+
+- [ ] 第一次出现的胸痛，先请医生排除心脏和肺的问题
+- [ ] 痛的那一侧皮肤出现成片的红疹或水疱：可能是带状疱疹，越早看越好
+
+**来源**
+
+- WebMD: What to Know About Intercostal Neuralgia: https://www.webmd.com/pain-management/what-to-know-intercostal-neuralgia
+- NHS: Pulmonary embolism: https://www.nhs.uk/conditions/pulmonary-embolism/
+
+### 蛛网膜下腔出血（`subarachnoid-haemorrhage`）
+
+**需确认的说明**
+
+- [ ] redFlags 为 NHS 页 999 框全部五条。NHS 页没有 urgent GP 或 See a GP 框，seeDoctorSoon 为空。
+- [ ] pain：留空。NHS 写“突然、极其剧烈、不缓解的头痛”，但没有写疼痛性质（跳痛、压迫样等），本站没有对应“雷击样头痛”的疼痛类型，因此没有 severity、onset、duration。按来源应为 severity 9–10、onset sudden、duration minutes/hours。这是全站结构问题：病程字段只能挂在疼痛类型下，来源只写痛多重、多快而不写痛法的病就丢了病程。请总负责人决定。
+- [ ] exams：NHS 页没有写检查名称。头颅 CT、腰椎穿刺、头颈部 CTA 是编者按常规诊疗补充，请确认。NHS 写的弹簧圈栓塞是经大腿根动脉做的治疗，不是检查。
+- [ ] departments：国内多由神经外科处理，但本站科室列表没有神经外科，第二科室用神经内科，请确认。
+- [ ] regions：occiput、neck 依据“脖子痛或发僵”和头痛，NHS 没有写头痛的具体位置。
+- [ ] icd11：8B01 蛛网膜下腔出血，请核对。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 头痛：突然出现、极其剧烈、一直不缓解的头痛（雷击样头痛）
+- [ ] 脖子痛：脖子痛
+- [ ] 发僵、活动受限：脖子发僵
+- [ ] 恶心呕吐
+- [ ] 突然糊涂：糊涂，或昏昏欲睡
+- [ ] 晕倒
+- [ ] 一侧脸歪或不能动：一侧脸无力、下垂，笑不起来
+- [ ] 说话不清：说话困难，找不到词
+- [ ] 手脚无力：一只手臂或一侧身体无力
+- [ ] 看东西模糊：一只或两只眼睛看不清或看不见
+
+**就诊**
+
+- [ ] 紧急程度：立即（拨打 120 或去急诊）
+- [ ] 挂号科室（按先后）：急诊科、神经内科
+- [ ] 常做检查（常先做的在前）：头颅 CT、腰椎穿刺、头颈部 CTA
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 突然头痛，痛得极其厉害，一直不缓解
+- [ ] 一侧脸无力、下垂，或笑不起来
+- [ ] 一只手臂或一侧身体无力、发麻，或两只手臂不能都抬起并保持住
+- [ ] 说话困难、糊涂，或想不出词
+- [ ] 一只或两只眼睛看东西模糊或看不见
+
+**来源**
+
+- NHS: Subarachnoid haemorrhage: https://www.nhs.uk/conditions/subarachnoid-haemorrhage/
 
 ## 8. 激素和代谢
 
@@ -2061,6 +2404,89 @@
 - NHS: Period pain: https://www.nhs.uk/conditions/period-pain/
 - 默沙东诊疗手册大众版：痛经: https://www.msdmanuals.cn/home/Women-s-Health-Issues/Menstrual-Disorders-and-Abnormal-Uterine-Bleeding/Menstrual-Cramps
 
+### 乳腺炎（`mastitis`）
+
+**需确认的说明**
+
+- [ ] sex 未设：NHS 写不哺乳的女性和男性也会得。
+- [ ] seeDoctorSoon 前两条为 NHS urgent GP / 111，后三条为 See a GP。redFlags 为空，NHS 页没有 999 框。
+- [ ] pain：NHS 写“烧灼样乳房痛，可以一直痛或只在喂奶时痛”，标 burning-pain。onset hours 依据“症状常来得很快”；severity 和 duration 为编者估计。
+- [ ] urgency 为 soon：NHS 建议先在家处理，12 到 24 小时不好转再看医生；编者按“同一两天内看”取 soon，请确认。
+- [ ] exams：NHS 没有写检查。乳腺超声（查有没有脓肿）是编者补充，请确认。departments：国内乳腺问题多挂普外科下的乳腺外科。
+- [ ] chapter 取 womens-health（默沙东把乳腺炎放在产后护理）。icd11：哺乳期和非哺乳期乳腺炎编码不同，没有把握，未填。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 乳房痛：一侧乳房一块地方红、肿、发热、痛，可摸到楔形硬块；痛可能是烧灼样
+- [ ] 发热：发热，或忽冷忽热发抖
+- [ ] 全身酸痛：像感冒一样全身酸痛
+- [ ] 乏力
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 烧灼痛：痛的程度 3–7 分；几个小时里越来越重；几个小时、1–3 天
+
+**就诊**
+
+- [ ] 紧急程度：尽快（一两天内）
+- [ ] 挂号科室（按先后）：普外科
+- [ ] 常做检查（常先做的在前）：医生查体、乳腺超声
+
+**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+
+**尽快就医**
+
+- [ ] 觉得非常不舒服
+- [ ] 症状很快加重
+- [ ] 在家处理 12 到 24 小时仍没有开始好转
+- [ ] 用抗生素 48 小时仍没有开始好转
+- [ ] 不在哺乳期却得了乳腺炎
+
+**来源**
+
+- NHS: Mastitis: https://www.nhs.uk/conditions/mastitis/
+
+### 乳房疼痛（`breast-pain`）
+
+**需确认的说明**
+
+- [ ] sex 未设：NHS 乳房疼痛页没有说只有女性会有。和月经有关的痛只发生在女性，但颈肩背拉伤、药物等原因男女都有。请医生确认。
+- [ ] NHS 页没有用“周期性 / 非周期性”这两个词；signs 第 1 条写和月经有关的痛，第 2 条列其他原因，对应这两类。
+- [ ] seeDoctorSoon 前两条为 NHS urgent GP / 111，后四条为 See a GP（“担心”一条太泛，未列）。redFlags 为空，NHS 页没有 999 框。
+- [ ] pain：NHS 写和月经有关的痛“钝痛、发沉或酸痛”，标 dull-pain 和 aching-pain。onset gradual、duration 依据“月经前最多 2 周开始、月经后消失、按月反复”；severity 为编者估计。腋下没有对应部位，只写在 signs。
+- [ ] exams：NHS 没有写检查。乳腺超声是编者补充（有肿块时常做），请确认。departments 同乳腺炎。
+- [ ] icd11：没有把握的编码，未填。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 乳房痛：一侧或两侧乳房发沉、发胀或酸痛，可延伸到腋下
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 钝痛：痛的程度 2–6 分；几天以上慢慢出现；1–3 天、一周以上、一个月以上反复
+- [ ] 酸痛：痛的程度 2–5 分；几天以上慢慢出现；1–3 天、一周以上、一个月以上反复
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：普外科
+- [ ] 常做检查（常先做的在前）：医生查体、乳腺超声
+
+**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+
+**尽快就医**
+
+- [ ] 乳房痛同时发高烧，或忽冷忽热发抖
+- [ ] 乳房某处发热、肿，或颜色变了（发红或发暗）
+- [ ] 乳房有肿块、肿胀，乳头有变化，或皮肤凹陷
+- [ ] 痛不见好，或止痛药不管用
+- [ ] 家里有人得过乳腺癌
+- [ ] 痛是新出现的，或和以往不一样
+
+**来源**
+
+- NHS: Breast pain: https://www.nhs.uk/conditions/breast-pain/
+
 ## 13. 睡眠
 
 ### 阻塞性睡眠呼吸暂停（`obstructive-sleep-apnoea`）
@@ -2174,6 +2600,8 @@
 - [ ] 打鼾、睡觉憋气（睡眠）：别名 打呼噜、呼噜大、憋醒、呛醒、睡着不喘气
 - [ ] 白天犯困（睡眠）：别名 嗜睡、白天想睡、打瞌睡、睡不醒
 - [ ] 睡不好（睡眠）：别名 失眠、睡不着、夜里醒、夜里疼醒、半夜醒
+- [ ] 乳房痛（疼痛）：别名 乳房疼、乳房胀痛、乳腺痛、奶疼、乳房红肿
+- [ ] 尾巴骨痛（疼痛）：别名 尾骨痛、尾椎痛、坐着尾巴骨疼、屁股尖痛
 
 ## 检查项目
 
@@ -2235,6 +2663,14 @@
 - [ ] 鼻内镜：把一根细镜子伸进鼻腔，看鼻窦开口有没有脓液和堵塞。（有创：是；有辐射：否）
 - [ ] 鼻窦 CT：用 CT 看鼻窦里有没有积液和堵塞，多用于久治不好或要手术时。（有创：否；有辐射：是）
 - [ ] 妇科超声：经腹部或阴道做超声，看子宫和卵巢有没有肌瘤、囊肿或子宫内膜异位。（有创：否；有辐射：否）
+- [ ] 血沉和 C 反应蛋白：抽一管血，看身体里有没有炎症；数值高说明有炎症，但看不出是哪里、什么原因。（有创：否；有辐射：否）
+- [ ] HLA-B27 基因检测：抽血查一种和强直性脊柱炎有关的基因；多数患者是阳性，但阳性不等于得病，阴性也不能完全排除。（有创：否；有辐射：否）
+- [ ] 骶髂关节 MRI：用磁场成像看骨盆后面和脊柱相连的关节（骶髂关节）有没有发炎，比 X 光片更早看出变化。（有创：否；有辐射：否）
+- [ ] 骨密度检查（双能 X 线）：躺着让仪器扫过腰椎和髋部，几分钟测出骨头的密度，判断有没有骨质疏松；辐射很少。（有创：否；有辐射：是）
+- [ ] 肺动脉 CTA：静脉打入造影剂后做 CT，看肺里的动脉有没有被血块堵住。（有创：否；有辐射：是）
+- [ ] 腰椎穿刺：侧躺弯腰，用细针从腰部两节脊椎之间进去，抽出少量包着脑和脊髓的液体（脑脊液）化验，看有没有出血或感染。（有创：是；有辐射：否）
+- [ ] 头颈部 CTA：静脉打入造影剂后做 CT，看脑和脖子里的血管有没有鼓包（动脉瘤）、变窄或长得不正常。（有创：否；有辐射：是）
+- [ ] 乳腺超声：用超声看乳房里有没有肿块、积液或脓肿，没有辐射。（有创：否；有辐射：否）
 
 ## 疼痛类型
 
@@ -4395,6 +4831,304 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Sleep apnoea: https://www.nhs.uk/conditions/sleep-apnoea/
 - MSD Manual Consumer Version: Sleep Apnea: https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea
 
+### Upper and middle back muscle strain (`back-muscle-strain`)
+
+**Symptom notes**
+
+- [ ] Upper back pain: Pain between the shoulder blades or in the middle of the back, often with stiffness
+- [ ] Stiffness and limited movement: A stiff back with tight or spasming muscles
+
+**Signs**
+
+- [ ] Back pain is very common; one common cause is an injury such as a pulled muscle
+- [ ] There may be stiffness, muscle spasms or swelling in the back
+- [ ] Often there is no clear cause; it usually gets better on its own within a few weeks, but can last longer or keep coming back
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Back pain with pain, tingling, weakness or numbness in both legs
+- [ ] No feeling around the genitals or anus
+- [ ] Changes in peeing or bowel habits, such as difficulty peeing, or wetting or soiling yourself
+- [ ] Changed feeling in the penis or vagina during sex, or suddenly being unable to get an erection or reach orgasm
+- [ ] Back pain together with chest pain
+- [ ] Back pain that starts after a serious accident, such as a car crash
+
+**See a doctor soon**
+
+- [ ] Back pain with a fever, feeling hot and shivery, or feeling generally unwell
+- [ ] Back pain that is sudden and severe, or gets worse quickly
+- [ ] Pain at the top of the back between the shoulders: pain in this place should be checked by a doctor for causes other than muscle
+- [ ] Unexplained weight loss, a lump on your back, or a change in the shape of your back
+- [ ] Pain that does not ease with rest or is worse at night; pain that is worse when you sneeze, cough or have a bowel movement
+- [ ] No better after a few weeks of home care, or the pain stops you doing everyday things
+
+**Sources**
+
+- NHS: Back pain: https://www.nhs.uk/conditions/back-pain/
+
+### Ankylosing spondylitis (axial spondyloarthritis) (`ankylosing-spondylitis`)
+
+**Symptom notes**
+
+- [ ] Lower back pain: Worse in the morning and at night and may wake you; eases with exercise, not with rest
+- [ ] Stiffness and limited movement: A stiff back, worst in the morning
+- [ ] Leg pain: Pain around the buttocks
+- [ ] Foot pain: Pain under the heel or at the back of the heel (Achilles tendon)
+- [ ] Joint pain: Pain, swelling and warmth in joints such as the hips and knees, painful to move
+- [ ] Chest pain: Pain where the ribs join the breastbone; deep breaths can be hard
+- [ ] Tiredness (fatigue): Extreme tiredness
+- [ ] Red eye: The front of the eye is red and swollen (iritis)
+
+**Signs**
+
+- [ ] It usually starts between the ages of 18 and 40
+- [ ] Symptoms usually develop slowly over months or years and may come and go; for some people they improve, for others they get worse
+- [ ] Back pain and stiffness are the main symptoms; it can also affect joints such as the hips and knees, and places where tendons attach to bone, such as the heel and the front of the chest
+- [ ] Iritis, psoriasis or inflammatory bowel disease often occur alongside it
+- [ ] The cause is not known; it is linked to a gene variant called HLA-B27
+- [ ] In severe cases the spine can fuse and stiffen, and osteoporosis and spinal fractures can follow
+
+**See a doctor soon**
+
+- [ ] Back pain and stiffness that do not go away, or keep coming back, especially if worse in the morning and better with exercise
+
+**Sources**
+
+- NHS: Ankylosing spondylitis: https://www.nhs.uk/conditions/ankylosing-spondylitis/
+- NHS: Ankylosing spondylitis – Symptoms: https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/
+- NHS: Ankylosing spondylitis – Diagnosis: https://www.nhs.uk/conditions/ankylosing-spondylitis/diagnosis/
+
+### Osteoporotic spinal fracture (vertebral compression fracture) (`osteoporotic-vertebral-fracture`)
+
+**Symptom notes**
+
+- [ ] Upper back pain: Pain in the middle of the back that does not improve after a few weeks
+- [ ] Lower back pain: Back pain that does not improve after a few weeks
+
+**Signs**
+
+- [ ] Osteoporosis makes bones fragile, so a minor fall or injury can break one; this is often the first sign of osteoporosis
+- [ ] Small breaks in the bones of the spine can cause back pain, a curved or hunched back, and getting shorter
+- [ ] Many people with osteoporosis have no symptoms
+- [ ] More likely in older people, women after the menopause, people whose parent had osteoporosis, people taking steroid tablets for a long time, smokers, heavy drinkers, and people who are underweight or low in calcium or vitamin D
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Severe pain after a fall or injury
+- [ ] Back pain with pain, tingling, weakness or numbness in both legs, or changes in peeing or bowel habits
+
+**See a doctor soon**
+
+- [ ] A recent fall or injury, and the pain is not getting better
+- [ ] Back pain that is not getting better after a few weeks
+- [ ] Your spine has become curved, your posture hunched, or you have got shorter
+
+**Sources**
+
+- NHS: Osteoporosis: https://www.nhs.uk/conditions/osteoporosis/
+- NHS: Back pain: https://www.nhs.uk/conditions/back-pain/
+
+### Intercostal neuralgia (`intercostal-neuralgia`)
+
+**Symptom notes**
+
+- [ ] Painful band of skin on one side: Pain in a band that wraps around the chest or belly along a rib
+- [ ] Chest pain: Pain in the chest wall on one side, worse when you cough, sneeze or breathe
+- [ ] Upper back pain: The pain can be felt in the back or the shoulder blade
+- [ ] Numbness or tingling in hands or feet: Numbness or tingling in the painful patch of skin
+
+**Signs**
+
+- [ ] Pain from an injured or irritated nerve between the ribs, often in a band around the chest or belly
+- [ ] The pain can be sharp, aching, burning, stabbing or spreading along the rib; it can be constant or come and go
+- [ ] Coughing, sneezing, jumping and breathing make it worse
+- [ ] Common causes: chest surgery, shingles, injury, a chest drain or breast surgery; pregnancy, a trapped nerve, infection or inflammation can also cause it
+- [ ] The pain can last long after the original cause has healed
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Pain in the chest or upper back with sudden difficulty breathing, a very fast heartbeat, or fainting: this may be a blood clot in the lung (pulmonary embolism)
+
+**See a doctor soon**
+
+- [ ] Chest pain for the first time: have a doctor rule out heart and lung problems first
+- [ ] A patch of rash or blisters on the painful side: this may be shingles, and the sooner it is seen the better
+
+**Sources**
+
+- WebMD: What to Know About Intercostal Neuralgia: https://www.webmd.com/pain-management/what-to-know-intercostal-neuralgia
+- NHS: Pulmonary embolism: https://www.nhs.uk/conditions/pulmonary-embolism/
+
+### Acute stiff neck (acute torticollis) (`torticollis`)
+
+**Symptom notes**
+
+- [ ] Neck pain: Neck pain; turning the head is hard
+- [ ] Stiffness and limited movement: A stiff neck; the head may tilt to one side
+- [ ] Headache: Sometimes with a headache
+
+**Signs**
+
+- [ ] Neck muscles go into spasm or cramp, causing pain and stiffness; the head may be pulled to one side
+- [ ] Common causes: the neck getting stuck in an awkward position during sleep, sitting awkwardly for a long time (for example on a flight), or a minor strain of a neck muscle
+- [ ] It is common in young people and is usually not linked to an earlier neck injury
+- [ ] It usually gets better within 7 to 10 days
+
+**See a doctor soon**
+
+- [ ] A fever, or also a sore throat, trouble swallowing or more drooling than usual
+- [ ] Trouble breathing
+- [ ] Changes in vision
+- [ ] Changes in feeling or movement in the arms or legs, such as numbness, pins and needles, a cold arm or weakness
+- [ ] Pain that gets worse, or is no better after 7 to 10 days
+- [ ] Painkillers do not help
+
+**Sources**
+
+- NHS: Neck pain: https://www.nhs.uk/conditions/neck-pain/
+- healthdirect (Australia): Torticollis: https://www.healthdirect.gov.au/torticollis
+
+### Tailbone pain (coccydynia) (`coccydynia`)
+
+**Symptom notes**
+
+- [ ] Tailbone pain: Pain and tenderness at the base of the spine, just above the buttocks; worse when sitting, sitting down or standing up, bending forward and pooing
+
+**Signs**
+
+- [ ] The pain is usually dull and achy, with occasional sharp pains
+- [ ] Sitting, sitting down or standing up, bending forward and pooing make it worse; it can make sleep and daily life hard
+- [ ] Common causes: pregnancy and childbirth, a fall onto the tailbone, long periods of driving or cycling, poor posture, being overweight or underweight, and a joint that is too loose or too stiff; sometimes no cause is found
+- [ ] It may get better after a few weeks, but sometimes lasts longer
+
+**See a doctor soon**
+
+- [ ] No better after a few weeks of home care
+- [ ] The pain affects your daily life
+- [ ] A high temperature together with tailbone pain and pain somewhere else, such as the tummy or lower back
+
+**Sources**
+
+- NHS: Tailbone (coccyx) pain: https://www.nhs.uk/conditions/tailbone-coccyx-pain/
+
+### Pulmonary embolism (`pulmonary-embolism`)
+
+**Symptom notes**
+
+- [ ] Shortness of breath: Sudden difficulty breathing
+- [ ] Chest pain: Worse when you breathe in
+- [ ] Upper back pain: Upper back pain
+- [ ] Cough: Coughing up blood
+- [ ] Heart palpitations: A very fast heartbeat
+- [ ] Swollen legs: Pain and swelling in one leg (usually the calf), with red, blue or darker skin: signs of a blood clot in the leg
+
+**Signs**
+
+- [ ] It usually happens when a blood clot from the leg (deep vein thrombosis) breaks off and blocks a blood vessel in the lungs
+- [ ] People in hospital for other conditions, and people sitting still on a plane, train or car journey of 4 hours or more, are more likely to get a clot in the leg
+- [ ] Most people recover fully when it is found and treated early; treatment is with anticoagulant medicine for at least 3 months
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Sudden difficulty breathing
+- [ ] Pain in the chest or upper back
+- [ ] A very fast heartbeat
+- [ ] Someone has passed out
+
+**See a doctor soon**
+
+- [ ] Coughing up blood
+
+**Sources**
+
+- NHS: Pulmonary embolism: https://www.nhs.uk/conditions/pulmonary-embolism/
+
+### Mastitis (`mastitis`)
+
+**Symptom notes**
+
+- [ ] Breast pain: A red, swollen, hot and painful area on one breast, sometimes a wedge-shaped lump; the pain may burn
+- [ ] Fever: A high temperature, or feeling hot, cold and shivery
+- [ ] Body aches: Flu-like aches
+
+**Signs**
+
+- [ ] It is most common in women who are breastfeeding, usually from a build-up of milk; women who are not breastfeeding, and men, can also get it
+- [ ] It usually affects one breast, and symptoms often come on quickly
+- [ ] Redness can be harder to see on black or brown skin
+- [ ] The nipple may leak a white or blood-streaked fluid
+- [ ] Smoking, a damaged nipple (piercing or eczema), breast implants, a weakened immune system such as from diabetes, and shaving or plucking hair around the nipple raise the risk
+
+**See a doctor soon**
+
+- [ ] You feel very unwell
+- [ ] Symptoms get worse quickly
+- [ ] Not starting to get better 12 to 24 hours after treating it at home
+- [ ] Not starting to get better 48 hours after starting antibiotics
+- [ ] You have mastitis and are not breastfeeding
+
+**Sources**
+
+- NHS: Mastitis: https://www.nhs.uk/conditions/mastitis/
+
+### Breast pain (`breast-pain`)
+
+**Symptom notes**
+
+- [ ] Breast pain: A heavy, dull or aching pain in one or both breasts, sometimes spreading to the armpit
+
+**Signs**
+
+- [ ] Breast pain linked to periods starts up to 2 weeks before a period, gets worse and goes away when the period ends; it often affects both breasts and can spread to the armpit
+- [ ] Other causes: a sprain or strain in the neck, shoulder or back felt as breast pain; the contraceptive pill, hormone replacement therapy and some antidepressants; mastitis or a breast abscess; pregnancy; hormone changes at the menopause; a badly fitting bra
+- [ ] Breast pain on its own is unlikely to be a sign of breast cancer
+
+**See a doctor soon**
+
+- [ ] Breast pain with a very high temperature, or feeling hot, cold and shivery
+- [ ] Part of the breast is hot, swollen or has changed colour (red or darker)
+- [ ] A lump, swelling, a change in the nipple, or dimpled skin on the breast
+- [ ] The pain is not getting better, or painkillers do not help
+- [ ] A family history of breast cancer
+- [ ] The pain is new or different from before
+
+**Sources**
+
+- NHS: Breast pain: https://www.nhs.uk/conditions/breast-pain/
+
+### Subarachnoid haemorrhage (`subarachnoid-haemorrhage`)
+
+**Symptom notes**
+
+- [ ] Headache: A sudden, extremely severe headache that does not ease (thunderclap headache)
+- [ ] Neck pain: Neck pain
+- [ ] Stiffness and limited movement: A stiff neck
+- [ ] Sudden confusion: Confusion or drowsiness
+- [ ] Face drooping on one side: One side of the face is weak or drooping; cannot smile
+- [ ] Slurred speech: Difficulty speaking or finding words
+- [ ] Weak arms or legs: Weakness in one arm or one side of the body
+- [ ] Blurred vision: Blurred vision or loss of sight in one or both eyes
+
+**Signs**
+
+- [ ] A rare type of stroke: a blood vessel on the surface of the brain bleeds into the space around the brain, which can be life-threatening
+- [ ] The most common cause is a burst brain aneurysm (a bulge in a blood vessel wall); a severe head injury or a fault in how the brain's blood vessels formed can also cause it; a family history of aneurysms makes it more likely
+- [ ] It can happen at any time, but is more likely while coughing, straining on the toilet, lifting something heavy or during sex
+- [ ] There may also be sensitivity to light, a seizure or uncontrolled shaking
+- [ ] Recovery can take months or years, and some people are left with lasting physical or mental problems
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] A sudden, extremely painful headache that does not go away
+- [ ] One side of the face is weak or drooping, or the person cannot smile
+- [ ] Weakness or numbness in one arm or one side of the body, or cannot lift both arms and keep them up
+- [ ] Difficulty speaking, confusion, or trouble finding words
+- [ ] Blurred vision or loss of sight in one or both eyes
+
+**Sources**
+
+- NHS: Subarachnoid haemorrhage: https://www.nhs.uk/conditions/subarachnoid-haemorrhage/
+
 ### Pain types
 
 #### Radiating pain (`radiating-pain`)
@@ -4910,6 +5644,8 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Snoring and pauses in breathing during sleep: also searched as loud snoring, snore, waking up gasping, waking up choking, stop breathing while asleep
 - [ ] Daytime sleepiness: also searched as always sleepy, sleepy during the day, dozing off, can't stay awake, can't wake up
 - [ ] Poor sleep: also searched as insomnia, can't sleep, trouble falling asleep, waking up at night, pain wakes me up at night, waking in the middle of the night
+- [ ] Breast pain: also searched as sore breasts, tender breasts, breast tenderness, swollen breast, painful breast
+- [ ] Tailbone pain: also searched as coccyx pain, sore tailbone, pain when sitting on tailbone, bottom of spine pain
 
 ### Medical tests
 
@@ -4969,3 +5705,11 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Nasal endoscopy: A thin scope is passed into your nose to see whether the openings of the sinuses have pus in them or are blocked.
 - [ ] Sinus CT scan: A CT scan that shows whether the sinuses hold fluid or are blocked. It is mostly used when treatment has not worked for a long time or when surgery is planned.
 - [ ] Pelvic ultrasound: An ultrasound scan done through the abdomen or the vagina, to look at the uterus and ovaries for fibroids, cysts or endometriosis.
+- [ ] ESR and C-reactive protein: A blood test that shows whether there is inflammation in the body. High values mean inflammation, but not where it is or what causes it.
+- [ ] HLA-B27 gene test: A blood test for a gene linked to ankylosing spondylitis. Most people with the condition have it, but having it does not mean you have the condition, and not having it does not fully rule it out.
+- [ ] Sacroiliac joint MRI: A magnetic scan of the joints where the back of the pelvis meets the spine, to look for inflammation. It shows changes earlier than an X-ray.
+- [ ] Bone density scan (DEXA): You lie still while a machine passes over your lower spine and hip. It measures how dense your bones are in a few minutes, to check for osteoporosis. The radiation dose is very low.
+- [ ] CT pulmonary angiogram (CTPA): A CT scan after a dye is injected into a vein, to see whether a blood clot is blocking an artery in the lungs.
+- [ ] Lumbar puncture: You lie on your side and curl up. A thin needle goes in between two bones in the lower back to take a small amount of the fluid around the brain and spinal cord, which is tested for blood or infection.
+- [ ] CT angiogram of the head and neck: A CT scan after a dye is injected into a vein, to look at the blood vessels in the brain and neck for a bulge (aneurysm), narrowing or abnormal vessels.
+- [ ] Breast ultrasound: An ultrasound scan of the breast to look for a lump, fluid or an abscess. It uses no radiation.

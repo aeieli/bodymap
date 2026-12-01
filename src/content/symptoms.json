@@ -1207,5 +1207,45 @@
       "head"
     ],
     "msd": "https://www.msdmanuals.cn/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+  },
+  {
+    "id": "breast-pain",
+    "name": "乳房痛",
+    "aliases": [
+      "乳房疼",
+      "乳房胀痛",
+      "乳腺痛",
+      "奶疼",
+      "乳房红肿"
+    ],
+    "group": "pain",
+    "regions": [
+      "breast"
+    ],
+    "painTypes": [
+      "dull-pain",
+      "aching-pain",
+      "burning-pain"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/Women-s-Health-Issues/Breast-Disorders/Breast-Pain"
+  },
+  {
+    "id": "tailbone-pain",
+    "name": "尾巴骨痛",
+    "aliases": [
+      "尾骨痛",
+      "尾椎痛",
+      "坐着尾巴骨疼",
+      "屁股尖痛"
+    ],
+    "group": "pain",
+    "regions": [
+      "sacrum"
+    ],
+    "painTypes": [
+      "dull-pain",
+      "stabbing-pain",
+      "tenderness"
+    ]
   }
 ]
