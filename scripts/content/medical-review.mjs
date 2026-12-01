@@ -48,6 +48,8 @@ function painTypeSection(painType) {
   return [
     `### ${painType.zh}（\`${painType.id}\`）`,
     '',
+    `大白话（查询页给普通人看的说法，请确认没有说错）：${painType.plain.short}；卡片两行：${painType.plain.card.join(' / ')}`,
+    '',
     ...block('需确认的说明', checklist(painType.review)),
     ...(painType.review.length === 0 ? ['需确认的说明：无。请通读定义和机制。', ''] : []),
     ...block('来源', sourceLines(painType.sources)),

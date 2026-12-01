@@ -54,10 +54,21 @@ export interface PainVariant {
   pattern: Pattern;
 }
 
+// Everyday words for a pain type, for lookup flows where the medical term must not be the first thing people read.
+export interface PainPlain {
+  // A tag-sized phrase: 一阵一阵.
+  short: string;
+  // The two lines on a finder card: 一阵一阵 / 紧了又松.
+  card: readonly [string, string];
+}
+
 export interface PainType {
   id: string;
   zh: string;
   en: string;
+  plain: PainPlain;
+  // Position in the symptom finder's card grid, for the pain types a layperson can recognise in themselves.
+  pickable?: number;
   definition: string;
   mechanism: string;
   examples: readonly string[];

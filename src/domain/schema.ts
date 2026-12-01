@@ -8,6 +8,7 @@ import { CHAPTER_IDS } from './chapters';
 import { indexContent, type ContentIndex } from './content-index';
 import { DEPARTMENT_IDS } from './departments';
 import { LANCINATE_FLASH_SEC } from './evaluate';
+import { confusableWith, PAIN_GROUPS } from './pain-groups';
 import { patternRegions } from './pattern-regions';
 import {
   REGION_IDS,
@@ -63,11 +64,18 @@ export const PatternSchema: z.ZodType<Pattern> = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('spread'), region: RegionIdSchema, periodSec: seconds, maxRadius: z.number().positive() }),
 ]);
 
+// Lengths keep a finder card to two short lines and a tag to one word group.
+export const PLAIN_SHORT_MAX = 6;
+export const PLAIN_LINE_MAX = 8;
+const plainText = (max: number) => text.max(max, { error: `plain words must be at most ${max} characters` });
+
 export const PainTypeSchema: z.ZodType<PainType> = z
   .object({
     id,
     zh: text,
     en: text,
+    plain: z.object({ short: plainText(PLAIN_SHORT_MAX), card: z.tuple([plainText(PLAIN_LINE_MAX), plainText(PLAIN_LINE_MAX)]) }),
+    pickable: z.number().int().positive().optional(),
     definition: text,
     mechanism: text,
     examples: z.array(text),
@@ -77,6 +85,16 @@ export const PainTypeSchema: z.ZodType<PainType> = z
     review: z.array(text),
   })
   .superRefine((painType, ctx) => {
+    const { short, card } = painType.plain;
+    [short, ...card].forEach((words, i) => {
+      if (words.includes(painType.zh)) {
+        ctx.addIssue({
+          code: 'custom',
+          path: ['plain', ...(i === 0 ? ['short'] : ['card', i - 1])],
+          message: `plain words must not use the term "${painType.zh}" they explain`,
+        });
+      }
+    });
     const shown = JSON.stringify(painType.pattern);
     if (painType.variants && !painType.variants.some((v) => JSON.stringify(v.pattern) === shown)) {
       ctx.addIssue({ code: 'custom', path: ['pattern'], message: 'pattern must be one of the variants so it has a label' });
@@ -210,6 +228,25 @@ export const ContentSchema: z.ZodType<Content> = z
     reportDuplicateIds(content.exams, 'exams', ctx);
     reportDuplicateIds(content.diseases, 'diseases', ctx);
     reportDuplicateIds(content.vitals, 'vitals', ctx);
+    const pickSlots = new Map<number, string>();
+    content.painTypes.forEach((painType, index) => {
+      if (painType.pickable === undefined) return;
+      const taken = pickSlots.get(painType.pickable);
+      if (taken) {
+        ctx.addIssue({ code: 'custom', path: ['painTypes', index, 'pickable'], message: `pickable ${painType.pickable} is already "${taken}"` });
+      }
+      pickSlots.set(painType.pickable, painType.id);
+    });
+    const grouped: readonly string[] = PAIN_GROUPS.flatMap((g) => g.painTypes);
+    content.painTypes.forEach((painType, index) => {
+      const groups = grouped.filter((ref) => ref === painType.id).length;
+      if (groups !== 1) {
+        ctx.addIssue({ code: 'custom', path: ['painTypes', index, 'id'], message: `"${painType.id}" is in ${groups} pain groups, not exactly one` });
+      }
+      if (confusableWith(painType.id).length === 0) {
+        ctx.addIssue({ code: 'custom', path: ['painTypes', index, 'id'], message: `"${painType.id}" has nothing to compare with in CONFUSABLE_SETS` });
+      }
+    });
     const painKinds = new Map(
       content.painTypes.map((p) => [p.id, new Set([p.pattern.kind, ...(p.variants ?? []).map((v) => v.pattern.kind)])]),
     );

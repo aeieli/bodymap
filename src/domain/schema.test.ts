@@ -7,6 +7,8 @@ const painType = {
   id: 'radiating-pain',
   zh: '放射痛',
   en: 'Radiating pain',
+  plain: { short: '往远处传', card: ['从一处开始', '顺着往下传'] } as { short: string; card: string[] },
+  pickable: 2 as number | undefined,
   definition: '疼痛沿神经传到远处。',
   mechanism: '神经根受压。',
   examples: ['坐骨神经痛'],
@@ -88,6 +90,35 @@ describe('parseContent', () => {
     expect(content.diseases[0]?.pain[0]?.pattern).toEqual(disease.pain[0]?.pattern);
     expect(content.symptoms[0]?.group).toBe('疼痛');
     expect(content.vitals[0]?.bands[0]?.severity).toBe('normal');
+  });
+
+  it('rejects plain words that lean on the medical term they explain', () => {
+    const raw = fixture();
+    raw.painTypes[0]!.plain.card[1] = '这就是放射痛';
+    expect(() => parseContent(raw)).toThrow(/must not use the term "放射痛"[\s\S]*painTypes\[0\]\.plain\.card\[1\]/);
+  });
+
+  it('rejects plain words too long for a finder card or a tag', () => {
+    const card = fixture();
+    card.painTypes[0]!.plain.card[0] = '从腰部开始一直往下传到脚';
+    expect(() => parseContent(card)).toThrow(/at most 8 characters[\s\S]*painTypes\[0\]\.plain\.card\[0\]/);
+    const tag = fixture();
+    tag.painTypes[0]!.plain.short = '顺着神经往下传';
+    expect(() => parseContent(tag)).toThrow(/at most 6 characters[\s\S]*painTypes\[0\]\.plain\.short/);
+  });
+
+  it('rejects two pain types that claim the same finder slot', () => {
+    const raw = fixture();
+    raw.painTypes.push({ ...structuredClone(painType), id: 'referred-pain', zh: '牵涉痛', variants: undefined, pickable: 2 });
+    expect(() => parseContent(raw)).toThrow(/pickable 2 is already "radiating-pain"/);
+  });
+
+  it('rejects a pain type the dictionary does not list in exactly one group', () => {
+    const raw = fixture();
+    raw.painTypes[0]!.id = 'itchy-pain';
+    raw.diseases[0]!.pain[0]!.painType = 'itchy-pain';
+    raw.symptoms[0]!.painTypes = ['itchy-pain'];
+    expect(() => parseContent(raw)).toThrow(/"itchy-pain" is in 0 pain groups/);
   });
 
   it('rejects an unknown RegionId in a disease and names it', () => {
