@@ -3,6 +3,7 @@ import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { evaluate, REBOUND_DECAY_SEC, type RegionMap } from '../../domain/evaluate';
 import { regionsFor } from '../../domain/models';
 import { PICKABLE_REGIONS, regionAtPoint } from '../../domain/region-pick';
+import { outerSkinHit } from './skin-hit';
 import type { Sex } from '../../domain/sex';
 import type { HotSpot, Pattern, PointerInput, Region, RegionId, Vec3 } from '../../domain/types';
 import type { Facing } from '../../domain/finder-regions';
@@ -860,29 +861,24 @@ export class BodyViewer implements Surface {
   private hitPressRegion(event: PointerEvent): { point: THREE.Vector3; normal: THREE.Vector3 } | null {
     const id = this.pattern ? pressRegion(this.pattern) : null;
     if (!id || !this.canvas) return null;
-    const box = this.canvas.getBoundingClientRect();
-    const pointer = new THREE.Vector2(((event.clientX - box.left) / box.width) * 2 - 1, -((event.clientY - box.top) / box.height) * 2 + 1);
-    const raycaster = new THREE.Raycaster();
-    raycaster.setFromCamera(pointer, this.camera);
-    const skin = [...this.meshes.values()].filter((mesh) => mesh.userData.system === 'skin');
-    const hit = raycaster.intersectObjects(skin, false)[0];
+    const hit = this.skinHitAt(event.clientX, event.clientY, false);
     if (!hit?.face) return null;
     const region = this.regions[id];
     if (hit.point.distanceTo(new THREE.Vector3(...region.anchor)) > Math.max(region.radius * HIT_SLACK, MIN_HIT_RADIUS)) return null;
-    const normal = hit.face.normal.clone();
-    if (normal.dot(raycaster.ray.direction) > 0) normal.negate();
-    return { point: hit.point, normal };
+    return { point: hit.point, normal: hit.face.normal.clone().transformDirection(hit.object.matrixWorld) };
+  }
+
+  private skinHitAt(clientX: number, clientY: number, visibleOnly: boolean): THREE.Intersection | null {
+    if (!this.canvas) return null;
+    const box = this.canvas.getBoundingClientRect();
+    const ndc = new THREE.Vector2(((clientX - box.left) / box.width) * 2 - 1, -((clientY - box.top) / box.height) * 2 + 1);
+    const skin = [...this.meshes.values()].filter((mesh) => mesh.userData.system === 'skin' && (!visibleOnly || mesh.visible));
+    return outerSkinHit(this.camera, skin, ndc, new THREE.Vector2(2 / box.width, 2 / box.height));
   }
 
   /** The region under a client position on the skin, from the regions a click may choose. */
   private regionAt(clientX: number, clientY: number): RegionId | null {
-    if (!this.canvas) return null;
-    const box = this.canvas.getBoundingClientRect();
-    const pointer = new THREE.Vector2(((clientX - box.left) / box.width) * 2 - 1, -((clientY - box.top) / box.height) * 2 + 1);
-    const raycaster = new THREE.Raycaster();
-    raycaster.setFromCamera(pointer, this.camera);
-    const skin = [...this.meshes.values()].filter((mesh) => mesh.userData.system === 'skin' && mesh.visible);
-    const hit = raycaster.intersectObjects(skin, false)[0];
+    const hit = this.skinHitAt(clientX, clientY, true);
     if (!hit) return null;
     return regionAtPoint([hit.point.x, hit.point.y, hit.point.z], hit.object.name, this.regions, PICKABLE_REGIONS);
   }
