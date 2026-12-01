@@ -56,4 +56,4 @@
 ## Stage 4c: 预渲染 3D 动画片段
 **Goal**: 用同一套 3D 引擎离线渲染每种疼痛的循环短片（WebM/MP4 + 海报帧）和人体海报图，供卡片、缩略图和首屏占位使用。
 **Success Criteria**: 一条命令重新生成全部片段；每段不超过 200 KB；清单文件被 schema 校验。
-**Status**: In Progress
+**Status**: Complete（`npm run clips:build`，说明见 `docs/clips.md`）
