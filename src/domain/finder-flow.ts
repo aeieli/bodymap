@@ -1,0 +1,82 @@
+import { EMPTY_QUERY, type FinderQuery } from './finder';
+import type { RegionId } from './types';
+
+// The symptom finder as a step flow: where it hurts, how it hurts, what else is going on, then results.
+export const STEPS = ['region', 'pain', 'symptoms', 'results'] as const;
+export type Step = (typeof STEPS)[number];
+
+export interface FlowState extends FinderQuery {
+  step: Step;
+  /** The furthest step reached; editing an earlier step returns here. */
+  furthest: Step;
+}
+
+export type FlowAction =
+  /** `offered` is the symptom list for the new region, so picks that no longer apply are dropped. */
+  | { type: 'pickRegion'; region: RegionId | null; offered: readonly string[] }
+  | { type: 'togglePain'; id: string }
+  | { type: 'toggleSymptom'; id: string }
+  | { type: 'next' }
+  /** "说不清，跳过": clears the current step's picks, then moves on. */
+  | { type: 'skip' }
+  | { type: 'edit'; step: Step };
+
+export type StepStatus = 'done' | 'active' | 'upcoming';
+
+export const stepIndex = (step: Step): number => STEPS.indexOf(step);
+const later = (a: Step, b: Step): Step => (stepIndex(a) >= stepIndex(b) ? a : b);
+const toggle = (list: readonly string[], id: string) => (list.includes(id) ? list.filter((x) => x !== id) : [...list, id]);
+
+export function isStep(value: string | null): value is Step {
+  return value !== null && (STEPS as readonly string[]).includes(value);
+}
+
+/**
+ * The state a finder URL opens on. An explicit step opens that step; picks without a step (a link from a disease page
+ * or the home page) open on the results with every step done; nothing opens step 1.
+ */
+export function initialFlow(query: FinderQuery, step: Step | null = null): FlowState {
+  const picked = query.region !== null || query.painTypes.length > 0 || query.symptoms.length > 0;
+  const opening: Step = step ?? (picked ? 'results' : 'region');
+  return { ...query, step: opening, furthest: picked && !step ? 'results' : opening };
+}
+
+function advance(state: FlowState): FlowState {
+  const following = STEPS[Math.min(stepIndex(state.step) + 1, STEPS.length - 1)]!;
+  const step = stepIndex(state.furthest) > stepIndex(state.step) ? state.furthest : following;
+  return { ...state, step, furthest: later(state.furthest, step) };
+}
+
+export function flowReducer(state: FlowState, action: FlowAction): FlowState {
+  switch (action.type) {
+    case 'pickRegion': {
+      const offered = new Set(action.offered);
+      return { ...state, region: action.region, symptoms: state.symptoms.filter((id) => offered.has(id)) };
+    }
+    case 'togglePain':
+      return { ...state, painTypes: toggle(state.painTypes, action.id) };
+    case 'toggleSymptom':
+      return { ...state, symptoms: toggle(state.symptoms, action.id) };
+    case 'next':
+      return advance(state);
+    case 'skip': {
+      const cleared: Partial<Record<Step, Partial<FinderQuery>>> = {
+        region: { region: EMPTY_QUERY.region },
+        pain: { painTypes: [] },
+        symptoms: { symptoms: [] },
+      };
+      return advance({ ...state, ...cleared[state.step] });
+    }
+    case 'edit':
+      return stepIndex(action.step) <= stepIndex(state.furthest) ? { ...state, step: action.step } : state;
+  }
+}
+
+export function stepStatus(state: FlowState, step: Step): StepStatus {
+  if (step === state.step) return 'active';
+  return stepIndex(step) <= stepIndex(state.furthest) ? 'done' : 'upcoming';
+}
+
+export function hasPicks(state: FinderQuery): boolean {
+  return state.region !== null || state.painTypes.length > 0 || state.symptoms.length > 0;
+}
