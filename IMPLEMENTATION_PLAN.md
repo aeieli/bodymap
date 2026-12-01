@@ -18,7 +18,7 @@
 **Goal**: Astro 项目、内容 schema、`evaluate()`、Cloudflare 部署配置。
 **Success Criteria**: `npm run build` 产出 `dist/`；`npm test` 通过；`wrangler.jsonc` 指向 `bodymap.safafish.com`，未部署。
 **Tests**: 每种 `kind` 至少一条行为测试（放射痛的峰值随时间沿路径移动；绞痛强度有周期；反跳痛在松开时强度高于按下时；牵涉痛同时点亮源器官和远处皮肤）。schema 拒绝引用不存在的 `RegionId`。
-**Status**: Not Started
+**Status**: Complete
 
 ## Stage 2: 3D 模型管线
 **Goal**: 从开源解剖模型生成一个网页用的 GLB（皮肤、主要肌群、骨骼、主要器官、坐骨神经，节点有名字），以及可重跑的转换脚本。
