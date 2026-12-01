@@ -1,4 +1,5 @@
 ---
+import { splitLocale } from '../i18n/locales';
 import { ui } from '../i18n/ui';
 import type { ViewName } from '../client/viewer/framing';
 import { DEFAULT_LAYERS, type Layers } from '../client/viewer/layers';
@@ -38,27 +39,19 @@ const {
   sexToggle = false,
   class: className,
 } = Astro.props;
+const t = ui(splitLocale(Astro.url.pathname).locale);
 const initialLayers = { ...DEFAULT_LAYERS, ...layers };
 const pressId = pattern ? pressRegion(pattern) : null;
-const pressName = pressId ? ui('zh').terms.regions[pressId] : null;
+const pressName = pressId ? t.terms.regions[pressId] : null;
 const moving = pattern !== null && pressId === null;
 const poster = loadClipManifest()?.body[view ?? 'front'] ?? null;
-const views = [
-  ['front', '正面'],
-  ['back', '背面'],
-  ['side', '侧面'],
-] as const;
-const layerNames = [
-  ['skin', '皮肤'],
-  ['skeleton', '骨骼'],
-  ['organs', '器官'],
-  ['nerves', '神经'],
-  ['muscles', '肌肉'],
-] as const;
+const views = ['front', 'back', 'side'] as const;
+const layerNames = ['skin', 'skeleton', 'organs', 'nerves', 'muscles'] as const;
 const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pickable });
+const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.release, pause: t.viewer.pause, play: t.viewer.play, noWebgl: t.viewer.noWebgl, loadFailed: t.viewer.loadFailed });
 ---
 
-<figure class:list={['body-viewer', className]} data-body-viewer data-state="idle" data-config={config} data-pickable={pickable ? 'true' : undefined}>
+<figure class:list={['body-viewer', className]} data-body-viewer data-state="idle" data-config={config} data-strings={strings} data-pickable={pickable ? 'true' : undefined}>
   <div class="stage" style={`--stage-height: ${height}`}>
     <div class="floor" aria-hidden="true"></div>
     <div class="placeholder" aria-hidden="true">
@@ -82,10 +75,10 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
     <p class="status" role="status" aria-live="polite"></p>
     <slot />
 
-    <div class="toolbar controls" role="toolbar" aria-label="三维人体控制">
+    <div class="toolbar controls" role="toolbar" aria-label={t.viewer.toolbar}>
       {
         controls === 'full' && moving && (
-          <button type="button" class="tool" data-pause aria-pressed="false" aria-label="暂停动画">
+          <button type="button" class="tool" data-pause aria-pressed="false" aria-label={t.viewer.pause}>
             <svg class="when-playing" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M8 6v12M16 6v12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
             </svg>
@@ -97,23 +90,23 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
       }
       {
         controls === 'full' && (
-          <button type="button" class="tool press" data-press aria-pressed="false" aria-label={`按压${pressName ?? ''}`} hidden={!pressName}>
-            按压
+          <button type="button" class="tool press" data-press aria-pressed="false" aria-label={pressName ? t.viewer.pressLabel(pressName) : t.viewer.press} hidden={!pressName}>
+            {t.viewer.press}
           </button>
         )
       }
-      <div class="views" role="group" aria-label="视角">
+      <div class="views" role="group" aria-label={t.viewer.views.label}>
         {
-          views.map(([name, zh]) => (
+          views.map((name) => (
             <button type="button" data-view={name} aria-pressed="false">
-              {zh}
+              {t.viewer.views[name]}
             </button>
           ))
         }
       </div>
       {
         controls === 'full' && (
-          <button type="button" class="tool" data-layers-button aria-label="图层：皮肤、骨骼、器官、神经、肌肉">
+          <button type="button" class="tool" data-layers-button aria-label={t.viewer.layers.button}>
             <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M12 4l8 4-8 4-8-4 8-4zM4 12l8 4 8-4M4 16l8 4 8-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
             </svg>
@@ -124,12 +117,12 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
     <CreditsButton class="viewer-credit" />
     {
       sexToggle && (
-        <div class="sex" role="group" aria-label="人体模型的性别" data-sex-toggle>
+        <div class="sex" role="group" aria-label={t.viewer.sex} data-sex-toggle>
           <button type="button" data-sex="male" aria-pressed="false">
-            男
+            {t.terms.sex.male}
           </button>
           <button type="button" data-sex="female" aria-pressed="false">
-            女
+            {t.terms.sex.female}
           </button>
         </div>
       )
@@ -138,11 +131,11 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
 
   {
     controls === 'full' && (
-      <div class="layers" popover data-layers-panel role="group" aria-label="显示的图层">
-        {layerNames.map(([layer, name]) => (
+      <div class="layers" popover data-layers-panel role="group" aria-label={t.viewer.layers.panel}>
+        {layerNames.map((layer) => (
           <button type="button" data-layer={layer} aria-pressed={initialLayers[layer] ? 'true' : 'false'}>
             <span class="check" aria-hidden="true" />
-            {name}
+            {t.viewer.layers.names[layer]}
           </button>
         ))}
       </div>
@@ -162,6 +155,14 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
   const VIEW_OF_FACING: Readonly<Record<Facing, ViewName>> = { front: 'front', back: 'back', left: 'side', right: 'side' };
 
   type Config = Required<Pick<BodyViewerOptions, 'pattern' | 'focus'>> & { layers: Layers; view?: ViewName; pickable: boolean };
+  interface Strings {
+    press: string;
+    release: string;
+    pause: string;
+    play: string;
+    noWebgl: string;
+    loadFailed: string;
+  }
 
   function unavailable(figure: HTMLElement, message: string) {
     figure.dataset.state = 'fallback';
@@ -170,6 +171,7 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
 
   async function start(figure: HTMLElement) {
     const config = JSON.parse(figure.dataset.config!) as Config;
+    const strings = JSON.parse(figure.dataset.strings!) as Strings;
     const canvas = figure.querySelector<HTMLCanvasElement>('canvas.gl')!;
     const status = figure.querySelector('.status')!;
     const pressButton = figure.querySelector<HTMLButtonElement>('[data-press]');
@@ -178,14 +180,14 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
 
     const { BodyViewer, webglAvailable } = await import('../client/viewer/body-viewer');
     if (!webglAvailable()) {
-      unavailable(figure, '这台设备显示不了三维模型。');
+      unavailable(figure, strings.noWebgl);
       return;
     }
     const viewer = new BodyViewer();
     const showPress = (pressed: boolean) => {
       if (!pressButton) return;
       pressButton.setAttribute('aria-pressed', String(pressed));
-      pressButton.textContent = pressed ? '松开' : '按压';
+      pressButton.textContent = pressed ? strings.release : strings.press;
     };
     const emit = (type: string, detail: unknown) => figure.dispatchEvent(new CustomEvent(type, { detail, bubbles: true }));
     try {
@@ -206,7 +208,7 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
       });
     } catch (error) {
       viewer.dispose();
-      unavailable(figure, '三维模型没有载入成功，刷新页面再试一次。');
+      unavailable(figure, strings.loadFailed);
       throw error;
     }
 
@@ -243,7 +245,7 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
     pauseButton?.addEventListener('click', () => {
       viewer.setPaused(!viewer.paused);
       pauseButton.setAttribute('aria-pressed', String(viewer.paused));
-      pauseButton.setAttribute('aria-label', viewer.paused ? '播放动画' : '暂停动画');
+      pauseButton.setAttribute('aria-label', viewer.paused ? strings.play : strings.pause);
     });
 
     if (figure.querySelector('[data-sex-toggle]')) {
