@@ -1,5 +1,5 @@
 ---
-import { langParams, type Locale } from '../../../i18n/locales';
+import { langParams, localePath, type Locale } from '../../../i18n/locales';
 import { ui } from '../../../i18n/ui';
 import BodyViewer from '../../../components/BodyViewer.astro';
 import PainDemo from '../../../components/PainDemo.astro';
@@ -17,6 +17,9 @@ export const getStaticPaths = () => langParams();
 
 const { locale } = Astro.props as { locale: Locale };
 
+const t = ui(locale);
+const f = t.finder;
+const to = (path: string) => localePath(locale, path);
 const { diseases, painTypes, symptoms, exams, index } = loadContent(locale);
 const manifest = loadClipManifest();
 const pickable = painTypes.filter((p) => p.pickable !== undefined).sort((a, b) => a.pickable! - b.pickable!);
@@ -43,8 +46,8 @@ const slim: FinderDisease[] = diseases.map(({ id, name, sex, regions, urgency, p
 }));
 const finderData = {
   diseases: slim,
-  regions: Object.fromEntries(regionIds.map((id) => [id, { name: ui(locale).terms.regions[id], poster: posterPoint(REGIONS[id]) }])),
-  painTypes: Object.fromEntries(pickable.map((p) => [p.id, p.plain.card.join('，')])),
+  regions: Object.fromEntries(regionIds.map((id) => [id, { name: t.terms.regions[id], poster: posterPoint(REGIONS[id]) }])),
+  painTypes: Object.fromEntries(pickable.map((p) => [p.id, f.painCard(p.plain.card)])),
   symptoms: Object.fromEntries(symptomOrder.map((s) => [s.id, s.name])),
   symptomOrder: symptomOrder.map((s) => s.id),
   regionSymptoms: Object.fromEntries(
@@ -53,10 +56,11 @@ const finderData = {
       Object.fromEntries(regionIds.map((id) => [id, symptomsAt(id, symptoms, forSex(slim, sex), REGION_SYMPTOMS_SHOWN)])),
     ]),
   ),
-  departments: Object.fromEntries(diseases.map((d) => [d.id, d.departments.slice(0, 2).map((dep) => ui(locale).terms.departments[dep]).join(' · ')])),
-  urgency: ui(locale).terms.urgency,
-  facingHeading: ui(locale).terms.facingHeading,
-  otherHeading: ui(locale).terms.otherHeading,
+  departments: Object.fromEntries(diseases.map((d) => [d.id, d.departments.slice(0, 2).map((dep) => t.terms.departments[dep]).join(' · ')])),
+  urgency: t.terms.urgency,
+  facingHeading: t.terms.facingHeading,
+  otherHeading: t.terms.otherHeading,
+  strings: f.client,
 };
 
 const results = diseases.map((disease) => {
@@ -67,9 +71,9 @@ const results = diseases.map((disease) => {
     .map((s) => ({ id: s.id, label: s.name }));
   return {
     disease,
-    why: disease.signs.slice(0, 2).join('；') + '。',
-    departments: disease.departments.slice(0, 2).map((d) => ui(locale).terms.departments[d]).join(' · '),
-    exams: disease.exams.slice(0, 3).map((id) => examById.get(id)!.name).join('、'),
+    why: f.why(disease.signs.slice(0, 2)),
+    departments: disease.departments.slice(0, 2).map((d) => t.terms.departments[d]).join(' · '),
+    exams: f.exams(disease.exams.slice(0, 3).map((id) => examById.get(id)!.name)),
     painTags,
     symptomTags,
   };
@@ -79,20 +83,20 @@ const posters = manifest?.body ?? null;
 ---
 
 <Layout
-  title="按症状查病：哪里痛、怎么痛，可能是什么病"
-  description="在三维人体上点哪里不舒服，再从动画里选最像你的痛法和伴随的情况，比如一阵一阵地痛、往下传、发烧、恶心，看可能和哪些常见病有关、该挂哪个科、通常做哪些检查。"
+  title={f.title}
+  description={f.description}
   current="symptom"
-  crumbs={[{ name: '按症状查病', path: '/find/' }]}
+  crumbs={[{ name: f.name, path: '/find/' }]}
 >
   <main class="wrap finder" data-step="region">
-    <aside class="rail" aria-label="查询步骤">
-      <h1>按症状查病</h1>
-      <p class="rail-note">四步查一查，仅供了解，不是诊断</p>
+    <aside class="rail" aria-label={f.railLabel}>
+      <h1>{f.name}</h1>
+      <p class="rail-note">{f.railNote}</p>
       <ol class="stepper">
         <li data-rail="region" data-status="active">
           <span class="dot" aria-hidden="true"><span class="num">1</span></span>
           <div class="rail-body">
-            <span class="rail-title">哪里不舒服</span>
+            <span class="rail-title">{f.steps.region}</span>
             <div class="summary" data-summary hidden>
               {
                 posters && (
@@ -106,12 +110,12 @@ const posters = manifest?.body ?? null;
               <span class="summary-text" data-summary-text></span>
             </div>
           </div>
-          <button type="button" class="edit" data-edit="region">修改<span class="visually-hidden">：哪里不舒服</span></button>
+          <button type="button" class="edit" data-edit="region">{f.edit}<span class="visually-hidden">{f.editWhich(f.steps.region)}</span></button>
         </li>
         <li data-rail="pain" data-status="upcoming">
           <span class="dot" aria-hidden="true"><span class="num">2</span></span>
           <div class="rail-body">
-            <span class="rail-title">哪个最像你的痛</span>
+            <span class="rail-title">{f.steps.pain}</span>
             <div class="summary" data-summary hidden>
               <span class="mini-clips" aria-hidden="true">
                 {
@@ -129,24 +133,24 @@ const posters = manifest?.body ?? null;
               <span class="summary-text" data-summary-text></span>
             </div>
           </div>
-          <button type="button" class="edit" data-edit="pain">修改<span class="visually-hidden">：哪个最像你的痛</span></button>
+          <button type="button" class="edit" data-edit="pain">{f.edit}<span class="visually-hidden">{f.editWhich(f.steps.pain)}</span></button>
         </li>
         <li data-rail="symptoms" data-status="upcoming">
           <span class="dot" aria-hidden="true"><span class="num">3</span></span>
           <div class="rail-body">
-            <span class="rail-title">还有这些情况吗</span>
+            <span class="rail-title">{f.steps.symptoms}</span>
             <div class="summary" data-summary hidden>
               <span class="summary-text" data-summary-text></span>
             </div>
           </div>
-          <button type="button" class="edit" data-edit="symptoms">修改<span class="visually-hidden">：还有这些情况吗</span></button>
+          <button type="button" class="edit" data-edit="symptoms">{f.edit}<span class="visually-hidden">{f.editWhich(f.steps.symptoms)}</span></button>
         </li>
         <li data-rail="results" data-status="upcoming">
           <span class="dot" aria-hidden="true"><span class="num">4</span></span>
           <div class="rail-body">
-            <span class="rail-title">可能的病</span>
+            <span class="rail-title">{f.steps.results}</span>
           </div>
-          <button type="button" class="edit" data-edit="results">查看<span class="visually-hidden">：可能的病</span></button>
+          <button type="button" class="edit" data-edit="results">{f.view}<span class="visually-hidden">{f.editWhich(f.steps.results)}</span></button>
         </li>
       </ol>
     </aside>
@@ -156,27 +160,27 @@ const posters = manifest?.body ?? null;
 
       <section class="panel" data-panel="region" aria-labelledby="panel-region">
         <div class="panel-head">
-          <h2 id="panel-region" tabindex="-1"><span class="num">1</span>哪里不舒服</h2>
-          <p>在人体上点一下不舒服的地方，可以转动、换正面背面；也可以直接选部位名称。</p>
+          <h2 id="panel-region" tabindex="-1"><span class="num">1</span>{f.steps.region}</h2>
+          <p>{f.region.lede}</p>
         </div>
         <div class="region-layout">
-          <BodyViewer class="finder-viewer" label="三维人体模型，点一下选择不舒服的部位" pickable controls="views" sexToggle height="var(--viewer-height)">
-            <p class="picked" data-picked aria-live="polite">点身体上的部位</p>
+          <BodyViewer class="finder-viewer" label={f.region.viewerLabel} pickable controls="views" sexToggle height="var(--viewer-height)">
+            <p class="picked" data-picked aria-live="polite">{f.client.pickPrompt}</p>
             <p class="hover-tip" data-hover-tip hidden></p>
           </BodyViewer>
           <div class="region-side">
             <div class="region-list" data-region-list>
-              <p class="list-heading" data-list-heading>{ui(locale).terms.facingHeading[regionList.facing]}</p>
+              <p class="list-heading" data-list-heading>{t.terms.facingHeading[regionList.facing]}</p>
               {
                 REGION_GROUPS.map((group) => {
                   const shown = regionList.groups.find((g) => g.id === group.id)?.regions ?? [];
                   return (
                     <div class="region-group" data-group={group.id} hidden={shown.length === 0}>
-                      <h3>{ui(locale).terms.regionGroups[group.id]}</h3>
+                      <h3>{t.terms.regionGroups[group.id]}</h3>
                       <div class="chip-row">
                         {shown.map((id) => (
-                          <a class="region-chip" href={finderHref({ region: id })} data-region={id}>
-                            {ui(locale).terms.regions[id]}
+                          <a class="region-chip" href={to(finderHref({ region: id }))} data-region={id}>
+                            {t.terms.regions[id]}
                           </a>
                         ))}
                       </div>
@@ -185,11 +189,11 @@ const posters = manifest?.body ?? null;
                 })
               }
               <div class="region-group other" data-other>
-                <h3 data-other-heading>{ui(locale).terms.otherHeading[regionList.facing]}</h3>
+                <h3 data-other-heading>{t.terms.otherHeading[regionList.facing]}</h3>
                 <div class="chip-row">
                   {regionList.other.map((id) => (
-                    <a class="region-chip" href={finderHref({ region: id })} data-region={id}>
-                      {ui(locale).terms.regions[id]}
+                    <a class="region-chip" href={to(finderHref({ region: id }))} data-region={id}>
+                      {t.terms.regions[id]}
                     </a>
                   ))}
                 </div>
@@ -198,37 +202,37 @@ const posters = manifest?.body ?? null;
             <section class="region-panel" data-region-panel aria-labelledby="region-panel-title" hidden>
               <div class="sheet-grip" aria-hidden="true"></div>
               <div class="rp-head">
-                <h3 id="region-panel-title"><span data-rp-name></span>常见的不适</h3>
-                <button type="button" class="change" data-browse>换个部位</button>
+                <h3 id="region-panel-title"><span data-rp-name></span>{f.region.panelHeading}</h3>
+                <button type="button" class="change" data-browse>{f.region.browse}</button>
               </div>
               <div class="chip-row rp-symptoms" data-rp-symptoms></div>
               <div class="rp-diseases">
-                <h4>可能有关的病<span class="rp-count" data-rp-count></span></h4>
+                <h4>{f.region.diseases}<span class="rp-count" data-rp-count></span></h4>
                 <ol data-rp-list></ol>
               </div>
               <div class="rp-actions">
-                <button type="button" class="primary" data-rp-next>下一步：怎么个痛法</button>
-                <button type="button" class="secondary" data-show-results>直接看可能的病</button>
+                <button type="button" class="primary" data-rp-next>{f.region.nextPain}</button>
+                <button type="button" class="secondary" data-show-results>{f.region.showResults}</button>
               </div>
             </section>
           </div>
         </div>
         <div class="starters">
-          <h3>也可以从常见症状开始</h3>
+          <h3>{f.region.starters}</h3>
           <div class="chip-row">
-            {starters.map((s) => <a href={finderHref({ symptoms: [s.id] })}>{s.name}</a>)}
+            {starters.map((s) => <a href={to(finderHref({ symptoms: [s.id] }))}>{s.name}</a>)}
           </div>
         </div>
         <div class="actions" data-region-actions>
-          <button type="button" class="primary" data-next disabled>下一步</button>
-          <button type="button" class="secondary" data-skip>说不清部位，跳过</button>
+          <button type="button" class="primary" data-next disabled>{f.client.next}</button>
+          <button type="button" class="secondary" data-skip>{f.region.skip}</button>
         </div>
       </section>
 
       <section class="panel" data-panel="pain" aria-labelledby="panel-pain" hidden>
         <div class="panel-head">
-          <h2 id="panel-pain" tabindex="-1"><span class="num">2</span>哪个最像你的痛</h2>
-          <p>看动画，选最像的，可以多选。</p>
+          <h2 id="panel-pain" tabindex="-1"><span class="num">2</span>{f.steps.pain}</h2>
+          <p>{f.pain.lede}</p>
         </div>
         <div class="pain-grid">
           {
@@ -240,23 +244,23 @@ const posters = manifest?.body ?? null;
                   <br />
                   {p.plain.card[1]}
                 </span>
-                <span class="pain-term">医生会叫它“{p.name}”</span>
+                <span class="pain-term">{f.pain.term(p.name)}</span>
               </button>
             ))
           }
         </div>
         <div class="actions">
-          <button type="button" class="primary" data-next>下一步</button>
-          <button type="button" class="secondary" data-skip>说不清，跳过</button>
+          <button type="button" class="primary" data-next>{f.client.next}</button>
+          <button type="button" class="secondary" data-skip>{f.pain.skip}</button>
         </div>
       </section>
 
       <section class="panel" data-panel="symptoms" aria-labelledby="panel-symptoms" hidden>
         <div class="panel-head">
-          <h2 id="panel-symptoms" tabindex="-1"><span class="num">3</span>还有这些情况吗</h2>
-          <p data-symptom-note>常见的伴随情况，可以多选。</p>
+          <h2 id="panel-symptoms" tabindex="-1"><span class="num">3</span>{f.steps.symptoms}</h2>
+          <p data-symptom-note>{f.client.symptomNote}</p>
         </div>
-        <div class="chip-row symptom-chips" role="group" aria-label="伴随的情况">
+        <div class="chip-row symptom-chips" role="group" aria-label={f.symptoms.label}>
           {
             symptomOrder.map((s) => (
               <button type="button" class="symptom-chip" data-symptom={s.id} aria-pressed="false">
@@ -265,17 +269,17 @@ const posters = manifest?.body ?? null;
             ))
           }
         </div>
-        <button type="button" class="more" data-more aria-expanded="false">更多情况</button>
+        <button type="button" class="more" data-more aria-expanded="false">{f.symptoms.more}</button>
         <div class="actions">
-          <button type="button" class="primary" data-next>看结果</button>
-          <button type="button" class="secondary" data-skip>没有，直接看结果</button>
+          <button type="button" class="primary" data-next>{f.client.seeResults}</button>
+          <button type="button" class="secondary" data-skip>{f.symptoms.skip}</button>
         </div>
       </section>
 
       <section class="panel" data-panel="results" aria-labelledby="panel-results" hidden>
         <div class="results-head">
-          <h2 id="panel-results" tabindex="-1" data-heading>可能和这些有关</h2>
-          <span>按和你的描述的符合程度排序 · 仅供了解，不是诊断</span>
+          <h2 id="panel-results" tabindex="-1" data-heading>{f.results.heading}</h2>
+          <span>{f.results.order}</span>
         </div>
 
         <div class="alarm" role="note" data-alarm hidden>
@@ -284,12 +288,12 @@ const posters = manifest?.body ?? null;
             <path d="M10 5.5v6" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path>
             <circle cx="10" cy="14.4" r="1.1" fill="#FFFFFF"></circle>
           </svg>
-          <span>如果痛得剧烈、持续不缓解，或者出冷汗、晕倒、呼吸困难，不用往下看，直接去急诊或拨打 120。</span>
+          <span>{f.results.alarm}</span>
         </div>
 
         <div class="notice" data-notice hidden>
           <p data-notice-text></p>
-          <button type="button" class="secondary" data-edit="region">从部位重新选</button>
+          <button type="button" class="secondary" data-edit="region">{f.results.restartRegion}</button>
         </div>
 
         <div class="result-list" data-results>
@@ -300,7 +304,7 @@ const posters = manifest?.body ?? null;
                   <div class="result-title">
                     <h3>{shortName(disease.name)}</h3>
                     <span class="pill" data-urgency={disease.urgency}>
-                      {ui(locale).terms.urgency[disease.urgency]}
+                      {t.terms.urgency[disease.urgency]}
                     </span>
                   </div>
                   <span class="match" data-match />
@@ -312,7 +316,7 @@ const posters = manifest?.body ?? null;
                       <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M4 20V9l8-5 8 5v11H4z M10 20v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
                       </svg>
-                      挂号科室
+                      {f.results.departments}
                     </span>
                     <span class="fact-dept">{departments}</span>
                   </div>
@@ -321,7 +325,7 @@ const posters = manifest?.body ?? null;
                       <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
                       </svg>
-                      常做检查
+                      {f.results.exams}
                     </span>
                     <span class="fact-exams">{examText}</span>
                   </div>
@@ -339,8 +343,8 @@ const posters = manifest?.body ?? null;
                       </span>
                     ))}
                   </div>
-                  <a class="go" href={`/disease/${disease.id}/`}>
-                    看这个病<span class="visually-hidden">：{shortName(disease.name)}</span> →
+                  <a class="go" href={to(`/disease/${disease.id}/`)}>
+                    {f.results.go}<span class="visually-hidden">{f.results.goWhich(shortName(disease.name))}</span> →
                   </a>
                 </div>
               </article>
@@ -348,7 +352,7 @@ const posters = manifest?.body ?? null;
           }
         </div>
         <div class="actions">
-          <button type="button" class="secondary" data-restart>重新查</button>
+          <button type="button" class="secondary" data-restart>{f.results.restart}</button>
         </div>
       </section>
     </div>
