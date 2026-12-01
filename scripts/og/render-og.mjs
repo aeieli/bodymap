@@ -1,6 +1,6 @@
-// Renders the 1200x630 share cards (one per disease, one per symptom, and the site card) with the live 3D viewer,
+// Renders 1200x630 share cards per language (one per disease, one per symptom, and the site card) with the live 3D viewer,
 // through /dev/og/ in headless Chrome, and the icon set from public/favicon.svg.
-// Usage: npm run og:build [-- --only disease/gout,symptom/headache --out dir]
+// Usage: npm run og:build [-- --only en/disease/gout,symptom/headache --out dir]
 import { mkdir, mkdtemp, readFile, rename, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
@@ -33,8 +33,8 @@ async function renderCards(browser, origin, out, scratch) {
   let total = 0;
   for (const key of only ?? keys) {
     await page.evaluate((k) => window.og.show(k), key);
-    const png = join(scratch, `${key.replace('/', '-')}.png`);
-    const scaled = join(scratch, `${key.replace('/', '-')}-1x.png`);
+    const png = join(scratch, 'card.png');
+    const scaled = join(scratch, 'card-1x.png');
     await page.screenshot({ path: png });
     run(MAGICK, [png, '-filter', 'Lanczos', '-resize', '1200x630!', '-strip', scaled]);
     const file = join(out, `${key}.webp`);

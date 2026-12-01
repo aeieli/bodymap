@@ -27,12 +27,12 @@ const kind = painType.id === 'distending-pain' ? 'swell' : painType.id === 'tear
       muted
       loop
       playsinline
-      preload="metadata"
+      preload="none"
       aria-hidden="true"
       data-pain-clip
     >
-      <source src={clip.webm} type="video/webm" />
-      <source src={clip.mp4} type="video/mp4" />
+      <source data-src={clip.webm} type="video/webm" />
+      <source data-src={clip.mp4} type="video/mp4" />
     </video>
   ) : (
     <svg class:list={['pain-demo', className]} width={width} height={height} viewBox="0 0 120 56" aria-hidden="true" data-kind={kind}>
@@ -133,8 +133,17 @@ const kind = painType.id === 'distending-pain' ? 'swell' : painType.id === 'tear
   const clips = [...document.querySelectorAll<HTMLVideoElement>('video[data-pain-clip]')];
   const onScreen = new Set<HTMLVideoElement>();
   const sync = (clip: HTMLVideoElement) => {
-    if (!still.matches && onScreen.has(clip)) void clip.play().catch(() => {});
-    else clip.pause();
+    if (still.matches || !onScreen.has(clip)) {
+      clip.pause();
+      return;
+    }
+    const sources = clip.querySelectorAll<HTMLSourceElement>('source[data-src]');
+    for (const source of sources) {
+      source.src = source.dataset.src!;
+      delete source.dataset.src;
+    }
+    if (sources.length) clip.load();
+    void clip.play().catch(() => {});
   };
   if (clips.length) {
     const seen = new IntersectionObserver((entries) => {

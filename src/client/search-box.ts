@@ -4,6 +4,7 @@ import { gradeBloodPressure, parseBloodPressure } from '../lib/blood-pressure';
 
 // Layout writes the search box's strings for the page's language into #search-strings.
 interface SearchStrings {
+  indexUrl: string;
   kinds: Record<SearchKind, string>;
   empty: string;
   /** label is a template with {reading} and {band}; bands are the blood pressure page's band labels in order. */
@@ -20,10 +21,16 @@ interface Hit {
 const strings = JSON.parse(document.getElementById('search-strings')?.textContent ?? '{}') as SearchStrings;
 
 let entries: SearchEntry[] | null = null;
+let pendingIndex: Promise<SearchEntry[]> | null = null;
 
-function index(): SearchEntry[] {
-  entries ??= JSON.parse(document.getElementById('search-index')?.textContent ?? '[]') as SearchEntry[];
-  return entries;
+function loadIndex(): Promise<SearchEntry[]> {
+  return pendingIndex ??= fetch(strings.indexUrl)
+    .then(async (response) => {
+      if (!response.ok) throw new Error(`Search index returned ${response.status}`);
+      entries = (await response.json()) as SearchEntry[];
+      return entries;
+    })
+    .finally(() => { pendingIndex = null; });
 }
 
 const hitOf = (entry: SearchEntry): Hit => ({ label: entry.label, kind: strings.kinds[entry.kind], hint: entry.hint, href: entry.href });
@@ -73,6 +80,7 @@ export function mountSearch(root: HTMLElement): void {
   const form = root.closest('form');
   let results: Hit[] = [];
   let active = -1;
+  let revision = 0;
 
   const setActive = (next: number) => {
     active = next;
@@ -83,17 +91,27 @@ export function mountSearch(root: HTMLElement): void {
   };
 
   const close = () => {
+    revision++;
+    results = [];
     list.hidden = true;
     input.setAttribute('aria-expanded', 'false');
     setActive(-1);
   };
 
-  const render = () => {
+  const render = async () => {
     const text = input.value.trim();
+    if (!text) {
+      close();
+      return;
+    }
+    const current = ++revision;
+    const index = entries ?? await loadIndex().catch(() => null);
+    if (current !== revision) return;
+
     const reading = readingHit(text);
-    results = [...(reading ? [reading] : []), ...search(index(), text).map(hitOf)];
+    if (!index && !reading) return;
+    results = [...(reading ? [reading] : []), ...search(index ?? [], text).map(hitOf)];
     list.replaceChildren();
-    if (!text) return close();
     if (results.length === 0) {
       const empty = document.createElement('li');
       empty.className = 'empty';
@@ -108,32 +126,36 @@ export function mountSearch(root: HTMLElement): void {
     setActive(results.length ? 0 : -1);
   };
 
-  const go = () => {
+  const go = async () => {
+    if (!results.length) {
+      const next = revision + 1;
+      await render();
+      if (next !== revision) return;
+    }
     const target = results[Math.max(active, 0)];
     if (target) location.assign(target.href);
   };
 
-  input.addEventListener('input', render);
-  input.addEventListener('focus', () => input.value.trim() && render());
+  input.addEventListener('input', () => void render());
+  input.addEventListener('focus', () => { if (input.value.trim()) void render(); });
   input.addEventListener('keydown', (event) => {
     if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
-      if (list.hidden) render();
+      if (list.hidden) void render();
       if (!results.length) return;
       event.preventDefault();
       const step = event.key === 'ArrowDown' ? 1 : -1;
       setActive((active + step + results.length) % results.length);
-    } else if (event.key === 'Escape' && !list.hidden) {
-      event.preventDefault();
+    } else if (event.key === 'Escape') {
+      if (!list.hidden) event.preventDefault();
       close();
     } else if (event.key === 'Enter' && !form) {
       event.preventDefault();
-      go();
+      void go();
     }
   });
   form?.addEventListener('submit', (event) => {
     event.preventDefault();
-    if (!results.length) render();
-    go();
+    void go();
   });
   list.addEventListener('pointerdown', (event) => event.preventDefault());
   root.addEventListener('focusout', (event) => {

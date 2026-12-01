@@ -83,7 +83,7 @@ The page then shows the reviewer instead of the "not yet reviewed" line, and its
 
 ### Share images and icons
 
-Every disease and symptom page has a 1200×630 share card in `public/og/`, rendered by the same 3D viewer as the pages: the body framed on the page's regions with the title in large type. Other pages use `public/og/site.webp`. Cards are WebP, 21 to 42 KB each (3.8 MB for all 118), under the 120 KB budget in `src/lib/og.ts`.
+Each language has 1200×630 disease and symptom share cards rendered by the site's 3D viewer. The cards show a body framed around the relevant regions, with the title in large type. English cards live in `public/og/en/`. Chinese cards keep their existing paths in `public/og/`. Other pages use their language's `site.webp`. Until the English cards have been generated, English pages fall back to existing Chinese cards. Every WebP must fit the 120 KB budget in `src/lib/og.ts`.
 
 `public/favicon.ico` (16, 32, and 48 px), `public/favicon.svg`, `public/apple-touch-icon.png` (180 px), and `public/icon-300.png` (300 px, for WeChat and the `Organization` logo) come from the same run.
 
@@ -93,7 +93,7 @@ To rebuild them after a content change or a change to `src/pages/dev/og.astro`, 
 npm run og:build
 ```
 
-The script builds the site, serves it on a free port, draws each card on `/dev/og/` in headless Chrome at 2×, scales it down, and replaces `public/og/` only when every card fits the budget. A full run takes about a minute. `scripts/og/og.test.ts` fails when a disease or symptom has no card or a card is too large. It does not notice a card whose text is out of date, so rerun the script whenever names, symptoms, or departments change.
+The script builds the site, serves it on a free port, draws each card on `/dev/og/` in headless Chrome at 2×, scales it down, and replaces `public/og/` only when every card fits the budget. Run the site build again after generating cards so the new files and share URLs are included in `dist/`. `scripts/og/og.test.ts` requires the site card and every disease and symptom card in both languages. Rerun the renderer whenever names, symptoms, or departments change to keep the text current.
 
 WeChat ignores `og:image` for links pasted into a chat. It uses the image in some other places, such as link cards from the official account editor.
 

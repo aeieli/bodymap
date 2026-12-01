@@ -1,5 +1,6 @@
 ---
 import { alternates, LOCALES, splitLocale } from '../i18n/locales';
+import { localizeOgImage } from '../lib/og';
 import { fullTitle } from '../lib/seo';
 import { verificationTags } from '../lib/verification';
 
@@ -17,11 +18,11 @@ interface Props {
   withAlternates?: boolean;
 }
 
-const { title, description, ogImage = '/og/site.webp', jsonLd, noindex = false, type = 'website', withAlternates = true } = Astro.props;
+const { title, description, ogImage, jsonLd, noindex = false, type = 'website', withAlternates = true } = Astro.props;
 const { locale, path } = splitLocale(Astro.url.pathname);
 const info = LOCALES[locale];
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
-const image = new URL(ogImage, Astro.site).href;
+const image = new URL(localizeOgImage(locale, ogImage), Astro.site).href;
 const pageTitle = fullTitle(title, locale);
 const versions = withAlternates ? alternates(path).map((a) => ({ hreflang: a.hreflang, href: new URL(a.path, Astro.site).href })) : [];
 const otherOg = withAlternates ? Object.values(LOCALES).filter((l) => l.enabled && l.code !== locale) : [];

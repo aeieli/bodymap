@@ -2,10 +2,11 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '../../src/i18n/content';
-import { OG_BUDGET } from '../../src/lib/og';
+import { ENABLED_LOCALES } from '../../src/i18n/locales';
+import { OG_BUDGET, ogCardKey } from '../../src/lib/og';
 
 const PUBLIC = join(import.meta.dirname, '../../public');
-const content = loadContent('zh');
+const OG = join(PUBLIC, 'og');
 
 /** Width and height of a lossy WebP, from its VP8 frame header. */
 function webpSize(file: string): [number, number] {
@@ -15,19 +16,22 @@ function webpSize(file: string): [number, number] {
 }
 
 describe('public/og share cards; rerun npm run og:build after a content change', () => {
-  const expected = [
-    'site.webp',
-    ...content.diseases.map((d) => `disease/${d.id}.webp`),
-    ...content.symptoms.map((s) => `symptom/${s.id}.webp`),
-  ];
+  const expected = ENABLED_LOCALES.flatMap((locale) => {
+    const content = loadContent(locale);
+    const keys = ['site', ...content.diseases.map((d) => `disease/${d.id}`), ...content.symptoms.map((s) => `symptom/${s.id}`)];
+    return keys.map((key) => `${ogCardKey(locale, key)}.webp`);
+  });
 
-  it('has one card per disease and symptom and nothing else', () => {
-    const present = ['site.webp', ...['disease', 'symptom'].flatMap((kind) => readdirSync(join(PUBLIC, 'og', kind)).map((f) => `${kind}/${f}`))];
-    expect(present.sort()).toEqual([...expected].sort());
+  it('has no extra files', () => {
+    const dirs = readdirSync(OG, { recursive: true, withFileTypes: true });
+    const present = dirs.filter((entry) => !entry.isDirectory()).map((entry) => join(entry.parentPath, entry.name).slice(OG.length + 1));
+    const expectedFiles = new Set(expected);
+    expect(present.filter((file) => !expectedFiles.has(file))).toEqual([]);
   });
 
   it.each(expected)('%s is 1200x630 and within budget', (file) => {
-    const path = join(PUBLIC, 'og', file);
+    const path = join(OG, file);
+    expect(existsSync(path), `Missing share card: ${file}`).toBe(true);
     expect(webpSize(path)).toEqual([1200, 630]);
     expect(statSync(path).size).toBeLessThanOrEqual(OG_BUDGET);
   });
