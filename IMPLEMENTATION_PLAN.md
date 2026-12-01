@@ -116,12 +116,12 @@
 - 新部位（初定）：肩胛部、背中段（肩胛下）、脊柱正中、骶尾部、膝后（腘窝）、大腿前侧、小腿前侧（胫前）、前臂、乳房、髋部。男性模型绑定已有皮肤分区，女性模型按锚点。
 - 新增约 20 种病，优先背部本身的痛（肌肉劳损/肌筋膜痛、强直性脊柱炎、骨质疏松椎体骨折、肋间神经痛、落枕、尾骨痛、肺栓塞等）和左上腹、太阳穴、后脑勺、足跟、腹股沟等单薄部位；中文和英文同时写。
 **Tests**: 每个部位至少 2 种病；点选测试覆盖新部位（两种性别、正背面）；内容 schema 与覆盖率测试。
-**Status**: In Progress（数据部分在分支 `stage8-data`）。
+**Status**: Complete（数据在分支 `stage8-data`，界面在分支 `finder-course`）。
 - 新部位 9 个：`breast` 乳房、`scapula` 肩胛骨、`mid-back` 背中间（肩胛骨下面）、`forearm` 小臂、`sacrum` 尾巴骨（骶尾部）、`hip` 胯骨外侧、`thigh-front` 大腿前面、`knee-back` 膝盖后面（腿弯）、`shin` 小腿前面。男性模型各绑一块原来没用的体表分区，锚点和女性锚点用原有脚本生成，绑定表见 `docs/model-pipeline.md`。
 - 脊柱正中不单设部位：Z-Anatomy 的 `vertebral_region` 是从肩胛顶到骶骨顶的一条窄带，一个部位只有一个锚点，单设会让颈、胸、腰的毛病都亮在背中间。这条带改为上背、背中间、下背三个部位共用的 `pick` 带，点在哪个高度就选哪个部位；以前点到带的两端会选成后脖子和尾巴骨。
 - 新部位自动进入按症状查第 1 步的部位分组（`REGION_GROUPS`），中英文名称在 `terms.ts`。后背痛、腿痛、胳膊或手痛、手脚发麻、关节痛这几个症状加上了对应的新部位。
 - 新增 29 种病（中英文同写，待医生审核，已进 `docs/medical-review.md`）。背部：`back-muscle-strain`、`ankylosing-spondylitis`、`osteoporotic-vertebral-fracture`、`intercostal-neuralgia`、`torticollis`、`coccydynia`。胸和乳房：`pulmonary-embolism`、`mastitis`、`breast-pain`。头：`subarachnoid-haemorrhage`、`cluster-headache`、`giant-cell-arteritis`。肚子和大腿根：`gastroenteritis`、`constipation`、`diverticulitis`、`ruptured-spleen`、`functional-dyspepsia`、`acute-hepatitis`、`inguinal-hernia`、`testicular-torsion`。腿、手臂和皮肤：`hip-osteoarthritis`、`greater-trochanteric-pain`、`achilles-tendinopathy`、`bakers-cyst`、`hamstring-injury`、`shin-splints`、`meralgia-paraesthetica`、`repetitive-strain-injury`、`cellulitis`。新增 8 个症状、13 项检查和 `skin`（皮肤）章节。每个部位至少 2 种病（`content-index.test.ts`）。
-- 共 76 种病。22 种病的 `pain` 为空（来源没写疼痛性质），它们没有程度、起病方式、持续时间，三问不影响它们的排序；其中蛛网膜下腔出血、骨质疏松性椎体骨折、背部肌肉劳损的估计值写在各自的审核说明里。是否把这三项挪到疾病层级，待定。
+- 共 76 种病。22 种病的 `pain` 为空（来源没写疼痛性质），改用疾病层级的 `course`（见下文“疾病层级的病程”）。
 
 ### Stage 8 追加：疼痛程度、起病方式、持续时间
 
@@ -130,7 +130,7 @@
 **界面**（日常说法在前，术语只作小字）：
 - 有多痛：0–10 滑杆，三段按影响生活描述。0–3「还能正常做事，只是分心」；4–6「影响干活和睡觉」；7–10「什么都做不了，坐不住也躺不住」。不用 Wong-Baker 表情（有版权）；要表情就自己画。三维动画的亮度和脉动幅度跟随所选程度。
 - 怎么开始的：几秒到几分钟内就到最痛 / 几个小时里越来越重 / 几天以上慢慢出现。
-- 痛了多久：不到一小时 / 几个小时 / 1–3 天 / 一周以上 / 一个月以上反复。
+- 痛了多久：不到一小时 / 几个小时 / 几天（不到一周） / 一周以上 / 一个月以上反复。
 
 **内容字段**（每个疾病的 pain 条目）：`severity: { min, max }`（典型 0–10 范围）、`onset: 'sudden' | 'hours' | 'gradual'`、`duration: (分档 id)[]`。中文和英文与 Stage 8 新增疾病一起写，之后由 Stage 9 翻译。
 
@@ -141,10 +141,10 @@
 
 **Tests**：排序吻合加分、不吻合不排除；跳过时结果与现在一致；急诊提示的触发与不触发；程度低时紧急程度不变；schema 要求每个疾病 pain 条目都有这三个字段；浏览器实测这一步在手机和桌面、两种语言下可用且能返回修改。
 
-**Status**：数据和纯函数完成（分支 `stage8-data`），界面未做。
+**Status**：Complete（数据和纯函数在分支 `stage8-data`，界面在分支 `finder-course`）。
 
 已有的（`src/domain`）：
-- `types.ts`：`ONSETS`（`sudden` `hours` `gradual`）、`DURATIONS`（`minutes` 不到一小时、`hours` 几个小时、`days` 1–3 天、`weeks` 一周以上、`months` 一个月以上反复）、`PAIN_LEVEL_MAX`、`PainCourse`；每个 `DiseasePain` 都带 `severity`、`onset`、`duration`，schema 必填。
+- `types.ts`：`ONSETS`（`sudden` `hours` `gradual`）、`DURATIONS`（`minutes` 不到一小时、`hours` 几个小时、`days` 几天（不到一周，原为 1–3 天，3 天到一周没有档可选）、`weeks` 一周以上、`months` 一个月以上反复）、`PAIN_LEVEL_MAX`、`PainCourse`；每个 `DiseasePain` 都带 `severity`、`onset`、`duration`，schema 必填。
 - `finder.ts`：`FinderQuery` 多了可选的 `level`（0–10）、`onset`、`duration`，跳过就不写这个键。`rankDiseases` 的结果多了 `course`（每问 `match` / `mismatch` / `null`）和 `score`（每个匹配 10 分，每问吻合 +3、不吻合 −3）。三问只调整顺序，不增减结果；全部跳过时顺序与以前完全相同；低于急症典型范围的程度不算不吻合。比较时优先用用户选的疼痛类型对应的条目。网址参数是 `level=`、`onset=`、`dur=`，`parseFinderQuery` 丢掉不在刻度上的值，`finderHref` 写回。
 - `pain-course.ts`：`painLevelBand(level)` 给出滑杆三段（`mild` 0–3、`moderate` 4–6、`severe` 7–10）；`emergencyNotice({ region, level, onset }, diseases)` 在「几分钟内到最痛 + 7 分以上」且部位属于头颈、胸、背腰、肚子四组时返回 `{ area, diseases }`（该区域的急症病，按性别过滤后传入），否则 `null`；没选部位时也会弹，`area` 为 `null`。
 - 文案：`terms.painLevel`、`terms.onset`、`terms.duration`（中英文）。
@@ -155,6 +155,21 @@
 - 滑杆 0–10，显示 `painLevelBand` 对应的说法；三维动画亮度和脉动幅度随程度变化。
 - 每次三问变化都调用 `emergencyNotice`，有结果就在结果上方显示急诊提示（拨打 120 / 急诊），列出 `diseases` 的链接；提示不受排序影响。
 - 结果卡片可以用 `course` 标出「和你说的痛法相符」。
+
+界面（分支 `finder-course`）：
+- 流程五步：部位、痛法、程度与病程（`course`）、伴随情况、结果。`finder-flow.ts` 加了 `setLevel`、`pickOnset`、`pickDuration`；再点已选的一项或点“说不清”就取消，跳过清掉三问；跳过的答案是不存在的键，不进网址也不进排序。左侧步骤条和手机横条都能回到这一步修改，手机横条会滚到当前一步。
+- 有多痛：0–10 滑杆，没答时不显示圆点，下方三段说法，所选一段高亮；键盘方向键、拖动、点横条都能选。旁边的三维人体只亮所选部位，亮度和呼吸快慢由 `courseGlow(region, level)` 决定（0 分 0.25 亮度、4 秒一呼吸，10 分全亮、1.4 秒），没选部位时不显示人体。
+- 急诊提示：`emergencyNotice` 有结果时，在“怎么开始的”下面和结果列表上方各显示一块，列出该区域的急症并链接到疾病页，说明现在去急诊或拨打急救电话；不弹窗，不挡操作。出现时读屏会读一遍。提示出现时结果上方原来的通用红色提醒不再重复。
+- 结果卡片：吻合的程度、起病、持续时间作为高亮标签显示，“符合你选的 n 项”把它们算进去；不吻合的只影响排序，不显示，任何结果都不会因三问被隐藏。
+- `find/index.astro` 的精简疾病数据带上每条 `pain` 的病程和疾病层级的 `course`；`FinderDisease` 里这些字段改为必填，漏传会类型报错。
+- “已选：部位名”在电脑上给右上角的男/女切换留出位置、长名字换行；手机上底部面板标题已写部位名，人体上的这个标签在面板打开时隐藏。
+
+疾病层级的病程：
+- `Disease.course`（`severity`、`onset`、`duration`），schema 要求 `pain` 为空时必须有、`pain` 不空时不能有，校验规则与疼痛条目相同。排序时，有疼痛条目用条目，没有就用 `course`。
+- 22 种病按各自列出的英文来源（NHS 各病页、AHA 高血压危象页，共 24 页）填写，范围放宽，未写的部分为编者估计；每条病的审核说明写了依据，`docs/medical-review.md` 每条病下有“整个病的病程（估计值，待医生审核）”。蛛网膜下腔出血 5–10 分、突然、不到一小时/几个小时/几天；骨质疏松性椎体骨折 2–9 分、突然、几个小时起；背部肌肉劳损 2–8 分、几个小时里加重。
+- 待医生确认：面瘫起病按 NHS“几天里出现”选了 gradual（临床上常是几小时）；脑卒中、高血压、2 型糖尿病、疝气的程度范围是 0–10（来源说可能没有症状，也可能很重），这样程度一项对它们总是吻合。
+
+浏览器实测（Chrome，playwright，1440 和 390，中英文）：下背 + 往远处传 + 6 分 + 慢慢出现 + 一周以上，结果首位腰椎间盘突出症，卡片标出三项吻合；头 + 9 分 + 突然，问题页和结果页都出现急诊提示（心梗、脑卒中、急性闭角型青光眼、蛛网膜下腔出血）；三问全部跳过时结果与只带部位和痛法的网址完全相同；从结果回到这一步改答案再回到结果；无控制台错误，无横向滚动。
 
 ## Stage 9: 法、西、德、日、韩
 **Goal**: 在 Stage 7 骨架上加 `fr` `es` `de` `ja` `ko` 五种语言的界面词典和内容覆盖文件，OG 分享图按语言渲染。
