@@ -3,9 +3,9 @@
 # metres, y up, +z front, +x the body's left.
 #
 # Each landmark is measured the same way on both bodies (the centroid and axis extremes of a matching bone or organ, a
-# point on a spine disc, a skin sample on the head, arms or feet), so the spline moves each male structure to where the
-# female body has its counterpart. Landmarks sit on bones and organs rather than on the trunk's skin, because the
-# female body carries more fat than the male one and the skeleton should not swell with it.
+# point on a spine disc, a skin sample on the head, limbs, hands or feet), so the spline moves each male structure to
+# where the female body has its counterpart. Trunk skin landmarks sit only on the sides and back: the female body
+# carries more fat in front, and the ribs and organs should not move forward with it.
 import re
 import numpy as np
 
@@ -14,10 +14,14 @@ ORD = ["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eight
 DISC = "Intervertebral disc "
 
 
-def around(p, axis, sign, slack=0.003):
-    """Mean of the points within `slack` of the extreme of p along an axis."""
-    v = p[:, axis] * sign
+def around_dir(p, d, slack=0.003):
+    """Mean of the points within `slack` of the extreme of p in direction d."""
+    v = p @ d
     return p[v >= v.max() - slack].mean(axis=0)
+
+
+def around(p, axis, sign, slack=0.003):
+    return around_dir(p, np.eye(3)[axis] * sign, slack)
 
 
 def extremes(p):
@@ -57,11 +61,6 @@ def head_points(skin):
         s = slab(skin, 1, top - d - 0.004, top - d + 0.004)
         out.append(s[np.abs(s[:, 0]) < 0.07].mean(axis=0))
     return out
-
-
-def around_dir(p, d, slack=0.003):
-    v = p @ d
-    return p[v >= v.max() - slack].mean(axis=0)
 
 
 def foot_points(skin, side):

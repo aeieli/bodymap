@@ -163,7 +163,7 @@ npm run model:previews:female
 
 The run takes about a minute. A second run leaves `git status` clean.
 
-`npm run model:previews:female` renders `docs/img/female/*.png` with Blender's workbench renderer. Look at them after a change to the fit.
+`npm run model:previews:female` renders `docs/img/female/*.png` with Blender's workbench renderer. Look at them after a change to the fit. The PNGs are not byte-identical between runs, so commit them only when the model changed.
 
 ### Outputs
 
