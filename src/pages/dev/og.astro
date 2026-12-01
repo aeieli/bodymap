@@ -1,18 +1,22 @@
 ---
 import { ui } from '../../i18n/ui';
 // Renders one 1200x630 share card at a time for scripts/og/render-og.mjs; not linked from the site.
-// window.og.show(key) draws the card for 'site', 'disease/<id>' or 'symptom/<id>'. Open /dev/og/?card=<key> to look.
+// Open /dev/og/?card=<key> to preview a card. English keys start with en/.
 import { clipPlan } from '../../client/viewer/clip-plan';
 import { patternRegions } from '../../domain/pattern-regions';
 import { REGIONS } from '../../domain/regions';
 import { loadContent } from '../../i18n/content';
+import { ENABLED_LOCALES, LOCALES } from '../../i18n/locales';
 import type { Pattern, RegionId } from '../../domain/types';
 import { symptomLanding } from '../../lib/landing';
 import { shortName } from '../../lib/names';
+import { ogCardKey } from '../../lib/og';
 import { seo } from '../../lib/seo';
 
 interface Card {
-  /** Pieces the title may wrap between, so a line never breaks inside a word. */
+  lang: string;
+  brand: string;
+  /** Title segments that wrap as a unit on Chinese cards. */
   title: string[];
   lines: string[];
   urgent: string | null;
@@ -22,34 +26,59 @@ interface Card {
   t: number;
 }
 
-const content = loadContent('zh');
-const symptomById = new Map(content.symptoms.map((s) => [s.id, s]));
-const join = (list: readonly string[], n: number) => list.slice(0, n).join('、') + (list.length > n ? '等' : '');
-const cards: Record<string, Card> = {
-  site: { title: ['哪里不舒服？', '先看看身体在说什么'], lines: ['点人体查症状、挂号科室和检查'], urgent: null, regions: [], pattern: null, t: 0 },
-};
-for (const d of content.diseases) {
-  const pattern = d.pain[0]?.pattern ?? null;
-  cards[`disease/${d.id}`] = {
-    title: [shortName(d.name)],
-    lines: [`常见：${join(d.symptoms.map((s) => symptomById.get(s.symptom)!.name), 3)}`, `挂号：${d.departments.map((id) => ui('zh').terms.departments[id]).join(' → ')}`],
-    urgent: d.urgency === 'emergency' ? ui('zh').terms.urgency.emergency : null,
-    regions: pattern ? patternRegions(pattern) : [...d.regions],
-    pattern,
-    t: pattern ? clipPlan(pattern, REGIONS).posterSec : 0,
-  };
-}
-for (const s of content.symptoms) {
-  const page = symptomLanding(s, content, 'zh');
-  const names = page.diseases.map((d) => shortName(d.name));
-  cards[`symptom/${s.id}`] = {
-    title: [s.name, seo('zh').symptomHeading(s).slice(s.name.length)],
-    lines: [`可能和${join(names, 3)}有关`, `挂号：${join(page.departments.map((t) => ui('zh').terms.departments[t.item.id]), 2)}`],
-    urgent: page.diseases.some((d) => d.urgency === 'emergency') ? '有的情况要马上急诊' : null,
-    regions: [...s.regions],
+const cards: Record<string, Card> = {};
+for (const locale of ENABLED_LOCALES) {
+  const content = loadContent(locale);
+  const { terms } = ui(locale);
+  const chinese = locale === 'zh';
+  const identity = { lang: LOCALES[locale].tag, brand: LOCALES[locale].siteName };
+  const symptomById = new Map(content.symptoms.map((s) => [s.id, s]));
+  const join = (list: readonly string[], n: number) =>
+    list.slice(0, n).join(chinese ? '、' : ', ') + (list.length > n ? (chinese ? '等' : ' and others') : '');
+  const departments = (names: string) => chinese ? `挂号：${names}` : `Specialties: ${names}`;
+  cards[ogCardKey(locale, 'site')] = {
+    ...identity,
+    title: chinese ? ['哪里不舒服？', '先看看身体在说什么'] : ['What is your body telling you?'],
+    lines: [chinese ? '点人体查症状、挂号科室和检查' : 'Explore symptoms, medical specialties, and tests on a 3D body.'],
+    urgent: null,
+    regions: [],
     pattern: null,
     t: 0,
   };
+  for (const d of content.diseases) {
+    const pattern = d.pain[0]?.pattern ?? null;
+    const symptoms = join(d.symptoms.map(({ symptom }) => symptomById.get(symptom)!.name), 3);
+    cards[ogCardKey(locale, `disease/${d.id}`)] = {
+      ...identity,
+      title: [shortName(d.name)],
+      lines: [
+        chinese ? `常见：${symptoms}` : `Common symptoms: ${symptoms}`,
+        departments(d.departments.map((id) => terms.departments[id]).join(' → ')),
+      ],
+      urgent: d.urgency === 'emergency' ? terms.urgency.emergency : null,
+      regions: pattern ? patternRegions(pattern) : [...d.regions],
+      pattern,
+      t: pattern ? clipPlan(pattern, REGIONS).posterSec : 0,
+    };
+  }
+  for (const s of content.symptoms) {
+    const page = symptomLanding(s, content, locale);
+    const causes = join(page.diseases.map((d) => shortName(d.name)), 3);
+    const heading = seo(locale).symptomHeading(s);
+    const urgent = chinese ? '有的情况要马上急诊' : 'Some causes need emergency care';
+    cards[ogCardKey(locale, `symptom/${s.id}`)] = {
+      ...identity,
+      title: chinese ? [s.name, heading.slice(s.name.length)] : [heading],
+      lines: [
+        chinese ? `可能和${causes}有关` : `Possible causes: ${causes}`,
+        departments(join(page.departments.map(({ item }) => terms.departments[item.id]), 2)),
+      ],
+      urgent: page.diseases.some((d) => d.urgency === 'emergency') ? urgent : null,
+      regions: [...s.regions],
+      pattern: null,
+      t: 0,
+    };
+  }
 }
 ---
 
@@ -68,7 +97,7 @@ for (const s of content.symptoms) {
             <circle cx="15" cy="15" r="14" fill="#E8F3FB"></circle>
             <path d="M5 16h5l2.5-6 4 11 3-8 1.5 3H25" fill="none" stroke="#2B8FD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
           </svg>
-          <span>身体信号图鉴</span>
+          <span data-brand>身体信号图鉴</span>
         </div>
         <div class="main">
           <p class="urgent" data-urgent hidden></p>
@@ -88,6 +117,8 @@ for (const s of content.symptoms) {
       import type { Pattern, RegionId } from '../../domain/types';
 
       interface Card {
+        lang: string;
+        brand: string;
         title: string[];
         lines: string[];
         urgent: string | null;
@@ -98,6 +129,7 @@ for (const s of content.symptoms) {
 
       const cards = JSON.parse(document.body.dataset.cards!) as Record<string, Card>;
       const canvas = document.querySelector('canvas')!;
+      const brand = document.querySelector<HTMLElement>('[data-brand]')!;
       const title = document.querySelector<HTMLElement>('[data-title]')!;
       const lines = [...document.querySelectorAll<HTMLElement>('[data-line]')];
       const urgent = document.querySelector<HTMLElement>('[data-urgent]')!;
@@ -116,6 +148,8 @@ for (const s of content.symptoms) {
         async function show(key: string) {
           const card = cards[key];
           if (!card) throw new Error(`No card ${key}`);
+          document.documentElement.lang = card.lang;
+          brand.textContent = card.brand;
           title.replaceChildren(
             ...card.title.map((part) => {
               const span = document.createElement('span');
@@ -206,6 +240,27 @@ for (const s of content.symptoms) {
 
       h1 :global(span) {
         display: inline-block;
+      }
+
+      html[lang='en'] {
+        font-family: system-ui, sans-serif;
+      }
+
+      html[lang='en'] body {
+        font-family: inherit;
+      }
+
+      html[lang='en'] h1 {
+        font-size: 56px;
+        text-wrap: balance;
+      }
+
+      html[lang='en'] h1 :global(span) {
+        display: inline;
+      }
+
+      html[lang='en'] .line {
+        font-size: 25px;
       }
 
       .line {

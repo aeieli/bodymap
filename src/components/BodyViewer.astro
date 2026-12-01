@@ -39,7 +39,10 @@ const {
   sexToggle = false,
   class: className,
 } = Astro.props;
-const t = ui(splitLocale(Astro.url.pathname).locale);
+const { locale, path } = splitLocale(Astro.url.pathname);
+const t = ui(locale);
+// The finder also has a viewer in a hidden follow-up step.
+const priorityPoster = !path.startsWith('/dev/') && (path !== '/find/' || pickable);
 const initialLayers = { ...DEFAULT_LAYERS, ...layers };
 const pressId = pattern ? pressRegion(pattern) : null;
 const pressName = pressId ? t.terms.regions[pressId] : null;
@@ -57,7 +60,7 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     <div class="placeholder" aria-hidden="true">
       {
         poster ? (
-          <img src={poster.webp} width={poster.width} height={poster.height} alt="" decoding="async" />
+          <img src={poster.webp} width={poster.width} height={poster.height} alt="" decoding="async" fetchpriority={priorityPoster ? 'high' : undefined} />
         ) : (
           <svg viewBox="0 0 120 300" preserveAspectRatio="xMidYMid meet">
             <ellipse cx="60" cy="22" rx="15" ry="18" />
