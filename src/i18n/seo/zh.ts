@@ -40,10 +40,13 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   const examNames = disease.exams.slice(0, 3).map((id) => exams.get(id)!.name);
   const facts = disease.signs.map((sign) => `${sign.split('。')[0]}。`);
   const emergency = disease.urgency === 'emergency';
+  const emergencyAction = disease.id === 'subarachnoid-haemorrhage'
+    ? '怀疑脑卒中（包括蛛网膜下腔出血）时，请立即拨打 120。'
+    : `怀疑${name}时，请立即拨打 120。`;
   const lead = `${name}常见的症状有${signs.join('、')}。`;
   const tests = [`常用检查包括${examNames.join('、')}。`, `常用检查包括${examNames[0]}。`];
   return describe(
-    [emergency ? `怀疑${name}时，请立即拨打 120。${lead}` : lead],
+    [emergency ? `${emergencyAction}${lead}` : lead],
     facts,
     tests,
     emergency ? [] : [`就诊可挂${departments}。`],
@@ -117,12 +120,19 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
   if (symptom.id === 'gi-bleeding') {
     return '消化性溃疡出血时可能出现呕血或黑便，出现其中一种就要立即去急诊。憩室炎也可能引起肛门出血或大便带血，页面介绍这些情况还会伴随哪些症状，以及医生可能安排的检查。';
   }
+  if (symptom.id === 'chest-pain') {
+    return '胸痛可能是肺栓塞、心梗或主动脉夹层引起的。胸痛突然发作或一直不缓解，请立即拨打 120。页面还列出了需要马上就医的其他危险信号，以及医生可能安排的检查。';
+  }
   const cause = diseases.length === 1
     ? `${symptom.name}在本站收录的常见病里主要见于${names(diseases, 1)}。`
     : `${symptom.name}可能和${names(diseases, 3)}${more(diseases, 3)}有关。`;
   const leading = diseases[0]!;
   if (leading.urgency === 'emergency') {
-    const action = symptom.id === 'slurred-speech' ? '突然说话含糊时，请立即拨打 120。' : `怀疑${shortName(leading.name)}时，请立即拨打 120。`;
+    const action = symptom.id === 'slurred-speech'
+      ? '突然说话含糊时，请立即拨打 120。'
+      : diseases.slice(0, 3).filter((d) => d.urgency === 'emergency').length > 1
+      ? '出现这种症状时，如有任何危险信号，请立即拨打 120。'
+      : `怀疑${shortName(leading.name)}时，请立即拨打 120。`;
     return describe([`${cause}${action}`],
       ['页面列出了需要急救的危险信号。'], ['还有医生可能安排的检查，以及症状可能出现的位置。']);
   }

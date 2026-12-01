@@ -192,15 +192,19 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
   if (symptom.id === 'gi-bleeding') {
     return 'Vomiting blood or passing black stools can signal a bleeding ulcer. Get emergency care right away. Diverticulitis can cause blood in the stool.';
   }
-  const subjects = symptom.id === 'chest-pain' ? [`${name} (when your chest hurts)`, name] : [name];
+  if (symptom.id === 'chest-pain') {
+    return 'If your chest hurts suddenly or the pain lasts, get emergency care right away. Chest pain can signal a heart attack, aortic dissection or pulmonary embolism.';
+  }
   const causes = examples(diseases, 2);
-  const leads = subjects.flatMap((subject) => causes.map((cause) =>
+  const leads = causes.map((cause) =>
     diseases.length === 1 && lower(name) === cause
       ? `This guide to ${lower(name)} explains how it can feel and what doctors check.`
-      : `${upper(subject)} can occur with ${cause}.`));
+      : `${upper(name)} can occur with ${cause}.`);
   if (diseases[0]?.urgency === 'emergency') {
     const action = symptom.id === 'slurred-speech'
       ? 'Get emergency care right away for sudden slurred speech.'
+      : diseases[1]?.urgency === 'emergency'
+      ? 'Get emergency care right away for any warning signs.'
       : `Get emergency care right away if you suspect ${conditionName(diseases[0]!)}.`;
     return describe(leads.map((lead) => `${lead} ${action}`),
       ['See the warning signs and what doctors check.']);
