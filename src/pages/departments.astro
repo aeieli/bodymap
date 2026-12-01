@@ -1,0 +1,29 @@
+---
+import IndexGroup from '../components/landing/IndexGroup.astro';
+import IndexPage from '../components/landing/IndexPage.astro';
+import Layout from '../layouts/Layout.astro';
+import { DEPARTMENT_IDS, DEPARTMENT_ZH } from '../domain/departments';
+import { loadContent } from '../domain/schema';
+import { byUrgency } from '../lib/landing';
+import { shortName } from '../lib/names';
+
+const { index } = loadContent();
+const crumbs = [{ name: '挂号科室', path: '/departments/' }];
+const entries = DEPARTMENT_IDS.map((id) => {
+  const diseases = byUrgency(index.byDepartment.get(id) ?? []);
+  const shown = diseases.slice(0, 3).map((d) => shortName(d.zh)).join('、');
+  return { href: `/department/${id}/`, label: DEPARTMENT_ZH[id], hint: `${diseases.length} 种病：${shown}${diseases.length > 3 ? ' 等' : ''}` };
+});
+---
+
+<Layout
+  title={`挂号科室：${DEPARTMENT_IDS.length} 个科室各看什么病`}
+  description={`不知道挂哪个科？急诊科、心血管内科、消化内科、神经内科、骨科等 ${DEPARTMENT_IDS.length} 个门诊科室，各自常看哪些病、这些病有哪些症状、常做哪些检查，以及哪些情况别等门诊、直接去急诊。`}
+  current="disease"
+  crumbs={crumbs}
+  schema={{ type: 'CollectionPage' }}
+>
+  <IndexPage crumbs={crumbs} heading="挂号科室" lede="按国内医院挂号时的科室名称排列。一种病常有几个科能看，每个科的页面都写清它是首选还是也可以挂。">
+    <IndexGroup entries={entries} />
+  </IndexPage>
+</Layout>

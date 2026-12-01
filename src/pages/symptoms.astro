@@ -1,0 +1,34 @@
+---
+import IndexGroup from '../components/landing/IndexGroup.astro';
+import IndexPage from '../components/landing/IndexPage.astro';
+import Layout from '../layouts/Layout.astro';
+import { loadContent } from '../domain/schema';
+import { SYMPTOM_GROUPS } from '../domain/types';
+import { byUrgency } from '../lib/landing';
+import { shortName } from '../lib/names';
+
+const { symptoms, index } = loadContent();
+const crumbs = [{ name: '症状', path: '/symptoms/' }];
+const groups = SYMPTOM_GROUPS.map((group) => ({
+  group,
+  entries: symptoms
+    .filter((s) => s.group === group)
+    .map((s) => {
+      const diseases = byUrgency(index.bySymptom.get(s.id) ?? []);
+      const shown = diseases.slice(0, 3).map((d) => shortName(d.zh)).join('、');
+      return { href: `/symptom/${s.id}/`, label: s.zh, hint: diseases.length > 3 ? `${shown} 等 ${diseases.length} 种病` : shown };
+    }),
+})).filter((g) => g.entries.length > 0);
+---
+
+<Layout
+  title={`常见症状：${symptoms.length} 个症状可能是什么病、挂什么科`}
+  description={`头痛、胸痛、肚子疼、头晕、咳嗽等 ${symptoms.length} 个常见症状，按疼痛、消化、呼吸与心跳等分组。每个症状都写清可能和哪些病有关、什么时候要马上去急诊、挂哪个科、一般做哪些检查。`}
+  current="symptom"
+  crumbs={crumbs}
+  schema={{ type: 'CollectionPage' }}
+>
+  <IndexPage crumbs={crumbs} heading="常见症状" lede={`${symptoms.length} 个常见症状，用平常说的话命名。点开一个，看它可能和哪些病有关、挂什么科、做什么检查，以及哪些情况要马上去急诊。`}>
+    {groups.map(({ group, entries }) => <IndexGroup title={group} entries={entries} />)}
+  </IndexPage>
+</Layout>

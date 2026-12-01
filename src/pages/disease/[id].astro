@@ -1,6 +1,7 @@
 ---
 import BodyViewer from '../../components/BodyViewer.astro';
 import PainDemo from '../../components/PainDemo.astro';
+import PageTrust from '../../components/PageTrust.astro';
 import SourcesLine from '../../components/SourcesLine.astro';
 import Layout from '../../layouts/Layout.astro';
 import { CHAPTER_ZH } from '../../domain/chapters';
@@ -12,6 +13,8 @@ import { loadContent } from '../../domain/schema';
 import type { Disease } from '../../domain/types';
 import { aliasName, shortName } from '../../lib/names';
 import { diseaseDescription, diseaseTitle } from '../../lib/seo';
+import { ogImage } from '../../lib/og';
+import { medicalCondition } from '../../lib/structured-data';
 import { URGENCY_PLAIN } from '../../lib/urgency';
 
 export function getStaticPaths() {
@@ -52,9 +55,22 @@ const related = diseases
   .slice(0, 3)
   .map((x) => x.d);
 const departmentClass = (id: string) => (id === 'emergency' ? 'dept emergency' : 'dept');
+const crumbs = [
+  { name: '常见病', path: '/diseases/' },
+  { name, path: `/disease/${disease.id}/` },
+];
+const about = medicalCondition(
+  disease,
+  disease.symptoms.map((s) => symptomById.get(s.symptom)!),
+  disease.exams.map((id) => examById.get(id)!),
+);
 ---
 
-<Layout title={diseaseTitle(disease, symptomById, painById)} description={diseaseDescription(disease, symptomById, examById, painById)} current="disease" type="article">
+<Layout title={diseaseTitle(disease, symptomById, painById)} description={diseaseDescription(disease, symptomById, examById, painById)} current="disease"
+  type="article"
+  crumbs={crumbs}
+  schema={{ type: 'MedicalWebPage', about, sources: disease.sources }}
+  ogImage={ogImage('disease', disease.id)}>
   <div class="wrap top">
     <nav aria-label="位置" class="crumbs">
       <a href="/diseases/">按疾病</a><span aria-hidden="true">/</span><a href={`/diseases/#${disease.chapter}`}>{CHAPTER_ZH[disease.chapter]}</a><span aria-hidden="true">/</span><span>{name}</span>
@@ -114,13 +130,17 @@ const departmentClass = (id: string) => (id === 'emergency' ? 'dept emergency' :
             disease.symptoms.map(({ symptom, note }) => {
               const s = symptomById.get(symptom)!;
               return (
-                <a class="row" href={finderHref({ symptoms: [s.id] })}>
+                <div class="row">
                   <span class="row-text">
-                    <span class="row-title">{s.zh}</span>
+                    <a class="row-title" href={`/symptom/${s.id}/`}>
+                      {s.zh}
+                    </a>
                     {note && note !== s.zh && <span class="row-note">{note}</span>}
                   </span>
-                  <span class="row-go">查这个症状 →</span>
-                </a>
+                  <a class="row-go" href={finderHref({ symptoms: [s.id] })}>
+                    按这个症状查 →
+                  </a>
+                </div>
               );
             })
           }
@@ -209,7 +229,10 @@ const departmentClass = (id: string) => (id === 'emergency' ? 'dept emergency' :
           </section>
         )
       }
-      <SourcesLine sources={disease.sources} anchor={`disease-${disease.id}`} />
+      <div class="footnotes">
+        <SourcesLine sources={disease.sources} anchor={`disease-${disease.id}`} />
+        <PageTrust />
+      </div>
     </div>
 
     <aside class="side">
@@ -218,7 +241,13 @@ const departmentClass = (id: string) => (id === 'emergency' ? 'dept emergency' :
         <div class="side-block">
           <span class="side-label">挂号科室</span>
           <div class="depts">
-            {disease.departments.map((d, i) => <span class={departmentClass(d)}>{d === 'emergency' && i > 0 ? `痛得厉害 · ${DEPARTMENT_ZH[d]}` : DEPARTMENT_ZH[d]}</span>)}
+            {
+              disease.departments.map((d, i) => (
+                <a class={departmentClass(d)} href={`/department/${d}/`}>
+                  {d === 'emergency' && i > 0 ? `痛得厉害 · ${DEPARTMENT_ZH[d]}` : DEPARTMENT_ZH[d]}
+                </a>
+              ))
+            }
           </div>
         </div>
         <div class="side-block">
@@ -231,7 +260,9 @@ const departmentClass = (id: string) => (id === 'emergency' ? 'dept emergency' :
                   <li>
                     <span class="step">{i + 1}</span>
                     <span class="exam">
-                      <span class="exam-name">{exam.zh}</span>
+                      <a class="exam-name" href={`/exam/${exam.id}/`}>
+                        {exam.zh}
+                      </a>
                       <span class="exam-plain">{exam.plain}</span>
                     </span>
                   </li>
@@ -496,9 +527,10 @@ const departmentClass = (id: string) => (id === 'emergency' ? 'dept emergency' :
     border-bottom: 0;
   }
 
-  .row:hover {
-    background: var(--row-hover);
-    color: var(--ink);
+  .footnotes {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
   }
 
   .row-text {
@@ -508,6 +540,7 @@ const departmentClass = (id: string) => (id === 'emergency' ? 'dept emergency' :
   }
 
   .row-title {
+    align-self: flex-start;
     font-size: 16px;
     font-weight: 600;
   }
@@ -520,7 +553,7 @@ const departmentClass = (id: string) => (id === 'emergency' ? 'dept emergency' :
   .row-go {
     flex: none;
     font-size: 13px;
-    color: var(--link);
+    padding: 8px 0;
   }
 
   .signs {
@@ -714,6 +747,11 @@ const departmentClass = (id: string) => (id === 'emergency' ? 'dept emergency' :
     color: var(--link-strong);
   }
 
+  .dept:hover {
+    background: var(--tint-2);
+    color: var(--link-strong);
+  }
+
   .dept.emergency {
     background: var(--red-wash);
     color: var(--red-ink);
@@ -753,6 +791,7 @@ const departmentClass = (id: string) => (id === 'emergency' ? 'dept emergency' :
   }
 
   .exam-name {
+    align-self: flex-start;
     font-size: 15px;
     font-weight: 600;
   }

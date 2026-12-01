@@ -1,0 +1,39 @@
+---
+interface Props {
+  title: string;
+  /** One line under the heading. */
+  note?: string;
+}
+const { title, note } = Astro.props;
+---
+
+<div class="panel">
+  <h2>{title}</h2>
+  {note && <p class="note">{note}</p>}
+  <slot />
+</div>
+
+<style>
+  .panel {
+    border: 1px solid var(--line-2);
+    border-radius: 20px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    background: #ffffff;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  .note {
+    margin: -6px 0 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+</style>

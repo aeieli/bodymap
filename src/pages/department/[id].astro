@@ -1,0 +1,143 @@
+---
+import PageTrust from '../../components/PageTrust.astro';
+import Block from '../../components/landing/Block.astro';
+import ChipLinks from '../../components/landing/ChipLinks.astro';
+import DerivedSources from '../../components/landing/DerivedSources.astro';
+import DiseaseRows from '../../components/landing/DiseaseRows.astro';
+import LandingShell from '../../components/landing/LandingShell.astro';
+import LinkList from '../../components/landing/LinkList.astro';
+import Panel from '../../components/landing/Panel.astro';
+import SignList from '../../components/landing/SignList.astro';
+import Layout from '../../layouts/Layout.astro';
+import { DEPARTMENT_IDS, DEPARTMENT_ZH, type DepartmentId } from '../../domain/departments';
+import { loadContent } from '../../domain/schema';
+import type { Disease } from '../../domain/types';
+import { departmentLanding, type DepartmentRole } from '../../lib/landing';
+import { shortName } from '../../lib/names';
+import { departmentDescription, departmentHeading, departmentTitle } from '../../lib/seo';
+import { departmentAbout } from '../../lib/structured-data';
+
+export function getStaticPaths() {
+  return DEPARTMENT_IDS.map((id) => ({ params: { id } }));
+}
+
+const id = Astro.params.id as DepartmentId;
+const content = loadContent();
+const page = departmentLanding(id, content);
+const diseases = page.diseases.map((x) => x.disease);
+const name = DEPARTMENT_ZH[id];
+const total = content.diseases.length;
+const symptomById = new Map(content.symptoms.map((s) => [s.id, s]));
+const names = (list: readonly Disease[]) => list.map((d) => shortName(d.zh)).join('、');
+const isEmergency = id === 'emergency';
+
+const crumbs = [
+  { name: '挂号科室', path: '/departments/' },
+  { name, path: `/department/${id}/` },
+];
+
+const ROLE: Readonly<Record<DepartmentRole, string>> = {
+  first: '先挂这个科',
+  'after-emergency': '急诊处理后的专科',
+  alternative: '也可以挂',
+  'when-severe': '痛得厉害时来急诊',
+};
+const firsts = page.diseases.filter((x) => x.role === 'first').length;
+const lede =
+  diseases.length === 1
+    ? `本站收录的 ${total} 种常见病里，只有${names(diseases)}写明要挂${name}。别的病也可能在这个科看，本站还没有收录。`
+    : `本站收录的 ${total} 种常见病里，有 ${diseases.length} 种可以挂${name}，其中 ${firsts} 种首选这个科。`;
+
+const rows = page.diseases.map(({ disease, role }) => ({
+  disease,
+  tag: ROLE[role],
+  note: disease.symptoms
+    .slice(0, 4)
+    .map((s) => symptomById.get(s.symptom)!.zh)
+    .join('、'),
+  details: [`挂号顺序：${disease.departments.map((d) => DEPARTMENT_ZH[d]).join(' → ')}`],
+}));
+
+const usedFor = (examId: string) => diseases.filter((d) => d.exams.includes(examId));
+const examItems = page.exams.slice(0, 10).map(({ item }) => ({ href: `/exam/${item.id}/`, label: item.zh, meta: `用于查${names(usedFor(item.id))}` }));
+const alongside = page.alongside.map(({ item, count }) => ({
+  href: `/department/${item.id}/`,
+  label: DEPARTMENT_ZH[item.id],
+  meta: names(diseases.filter((d) => d.departments.includes(item.id))),
+  count: `${count} 种`,
+}));
+---
+
+<Layout
+  title={departmentTitle(id)}
+  description={departmentDescription(id, diseases, page.symptoms.map((t) => t.item), page.exams.map((t) => t.item))}
+  current="disease"
+  type="article"
+  crumbs={crumbs}
+  schema={{ type: 'MedicalWebPage', ...departmentAbout(id, diseases) }}
+>
+  <LandingShell crumbs={crumbs} heading={departmentHeading(id)}>
+    <p class="lede" slot="lede">{lede}</p>
+
+    <Block title={`${name}常看的病`} intro="每种病旁边写着它和这个科的关系：先挂这里，还是别的科之外也可以来。小字是这种病常见的表现。">
+      <DiseaseRows rows={rows} />
+    </Block>
+
+    <Block title="这些病常见的症状" intro={`点开一个症状，看它还可能和哪些病有关、该挂哪个科。`}>
+      <ChipLinks items={page.symptoms.map(({ item }) => ({ href: `/symptom/${item.id}/`, label: item.zh }))} />
+    </Block>
+
+    <Block title="常做的检查" intro="按用到它的病的多少排，每项写明是查哪种病的。">
+      <LinkList items={examItems} />
+    </Block>
+
+    <div class="footnotes" data-foot>
+      <DerivedSources diseases={diseases} />
+      <PageTrust />
+    </div>
+
+    <Fragment slot="aside">
+      <SignList
+        tone="emergency"
+        title={isEmergency ? '出现这些，马上拨打 120' : '出现这些，别等门诊，直接去急诊'}
+        signs={page.emergency}
+        empty={`这些病在本站没有列出要立刻拨打 120 的信号。症状突然加重，或者你觉得不对劲，仍然可以直接去急诊。`}
+      />
+      {
+        alongside.length > 0 && (
+          <Panel title="这些病也常在这些科看" note="一种病常有几个科能看，按共有的病多少排">
+            <LinkList items={alongside} />
+          </Panel>
+        )
+      }
+      {
+        !isEmergency && (
+          <a class="side-link" href="/department/emergency/">
+            急诊科看什么病
+          </a>
+        )
+      }
+    </Fragment>
+  </LandingShell>
+</Layout>
+
+<style>
+  .lede {
+    margin: 0;
+    max-width: 70ch;
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--text);
+  }
+
+  .footnotes {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .side-link {
+    font-size: 15px;
+    padding: 6px 0;
+  }
+</style>

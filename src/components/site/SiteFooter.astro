@@ -1,12 +1,23 @@
 ---
 import CreditsButton from './CreditsButton.astro';
+
+const LINKS = [
+  { href: '/symptoms/', zh: '常见症状' },
+  { href: '/departments/', zh: '挂号科室' },
+  { href: '/exams/', zh: '医院检查' },
+  { href: '/diseases/', zh: '常见病' },
+  { href: '/about/', zh: '关于本站' },
+  { href: '/credits/', zh: '内容来源' },
+];
 ---
 
 <footer class="site-footer">
   <div class="wrap row">
     <span>本站为医学科普，不能代替医生诊断。出现急症信号请拨打 120。</span>
     <div class="end">
-      <a href="/credits/">内容来源</a>
+      <nav aria-label="页脚导航" class="links">
+        {LINKS.map((link) => <a href={link.href}>{link.zh}</a>)}
+      </nav>
       <CreditsButton />
     </div>
   </div>
@@ -37,8 +48,18 @@ import CreditsButton from './CreditsButton.astro';
     gap: 16px;
   }
 
-  .end a {
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 16px;
+  }
+
+  .links a {
     color: var(--muted);
     padding: 12px 0;
+  }
+
+  .links a:hover {
+    color: var(--link-strong);
   }
 </style>

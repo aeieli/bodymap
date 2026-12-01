@@ -1,0 +1,269 @@
+---
+import BodyViewer from '../../components/BodyViewer.astro';
+import PageTrust from '../../components/PageTrust.astro';
+import Block from '../../components/landing/Block.astro';
+import ChipLinks from '../../components/landing/ChipLinks.astro';
+import DerivedSources from '../../components/landing/DerivedSources.astro';
+import DiseaseRows from '../../components/landing/DiseaseRows.astro';
+import LandingShell from '../../components/landing/LandingShell.astro';
+import LinkList from '../../components/landing/LinkList.astro';
+import Panel from '../../components/landing/Panel.astro';
+import SignList from '../../components/landing/SignList.astro';
+import Layout from '../../layouts/Layout.astro';
+import { DEPARTMENT_ZH } from '../../domain/departments';
+import { finderHref } from '../../domain/finder';
+import { regionName } from '../../domain/finder-regions';
+import { PICKABLE_REGIONS } from '../../domain/region-pick';
+import { loadContent } from '../../domain/schema';
+import type { Disease, Symptom } from '../../domain/types';
+import { symptomLanding, symptomNote } from '../../lib/landing';
+import { shortName } from '../../lib/names';
+import { ogImage } from '../../lib/og';
+import { symptomDescription, symptomHeading, symptomTitle } from '../../lib/seo';
+import { medicalSymptom } from '../../lib/structured-data';
+
+export function getStaticPaths() {
+  return loadContent().symptoms.map((symptom) => ({ params: { id: symptom.id }, props: { symptom } }));
+}
+
+interface Props {
+  symptom: Symptom;
+}
+
+const { symptom } = Astro.props;
+const content = loadContent();
+const page = symptomLanding(symptom, content);
+const { diseases } = page;
+const total = content.diseases.length;
+const examById = new Map(content.exams.map((e) => [e.id, e]));
+const painById = new Map(content.painTypes.map((p) => [p.id, p]));
+const names = (list: readonly Disease[]) => list.map((d) => shortName(d.zh)).join('、');
+const departmentIds = page.departments.map((t) => t.item.id);
+
+const heading = symptomHeading(symptom);
+const crumbs = [
+  { name: '症状', path: '/symptoms/' },
+  { name: symptom.zh, path: `/symptom/${symptom.id}/` },
+];
+const aliases = symptom.aliases.filter((a) => a !== symptom.zh);
+const where = symptom.regions.map(regionName).join('、');
+const intro =
+  diseases.length === 1
+    ? `本站收录的 ${total} 种常见病里，只有${names(diseases)}把${symptom.zh}列为常见表现。别的病也可能引起${symptom.zh}，本站还没有收录，不能据此排除。`
+    : `本站收录的 ${total} 种常见病里，有 ${diseases.length} 种会出现${symptom.zh}。可能要急诊的排在前面，同样紧急的按名称排。`;
+
+const urgent = diseases.filter((d) => d.urgency === 'emergency');
+const answer =
+  (diseases.length === 1
+    ? `在本站收录的常见病里，${symptom.zh}主要见于${names(diseases)}。`
+    : `${symptom.zh}可能和${names(diseases.slice(0, 3))}${diseases.length > 3 ? `等 ${diseases.length} 种病` : ''}有关。`) +
+  (urgent.length ? `其中${names(urgent)}可能要立即急诊。` : '');
+
+const rows = diseases.map((d) => ({
+  disease: d,
+  note: symptomNote(d, symptom.id),
+  details: [`挂号：${d.departments.map((id) => DEPARTMENT_ZH[id]).join('、')}`, `常做：${d.exams.slice(0, 3).map((id) => examById.get(id)!.zh).join('、')}`],
+}));
+
+const usedFor = (examId: string) => diseases.filter((d) => d.exams.includes(examId));
+const examItems = page.exams.map(({ item }) => ({
+  href: `/exam/${item.id}/`,
+  label: item.zh,
+  meta: `用于查${names(usedFor(item.id))}。${item.plain}`,
+}));
+const departmentItems = page.departments.map(({ item, count }) => ({
+  href: `/department/${item.id}/`,
+  label: DEPARTMENT_ZH[item.id],
+  meta: names(diseases.filter((d) => d.departments.includes(item.id))),
+  count: diseases.length > 1 ? `${count} 种` : undefined,
+}));
+const painChips = (symptom.painTypes ?? []).map((id) => painById.get(id)!).map((p) => ({ href: `/pain/${p.id}/`, label: `${p.plain.card.join('，')}（${p.zh}）` }));
+
+// The finder narrows by region too, but only when the symptom sits in one place someone can point at.
+const onlyRegion = symptom.regions.length === 1 && PICKABLE_REGIONS.includes(symptom.regions[0]!) ? symptom.regions[0]! : null;
+const finder = finderHref({ symptoms: [symptom.id], region: onlyRegion });
+const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
+---
+
+<Layout
+  title={symptomTitle(symptom)}
+  description={symptomDescription(symptom, diseases, departmentIds)}
+  current="symptom"
+  type="article"
+  crumbs={crumbs}
+  schema={{ type: 'MedicalWebPage', about: medicalSymptom(symptom, departmentIds) }}
+  ogImage={ogImage('symptom', symptom.id)}
+>
+  <LandingShell crumbs={crumbs} heading={heading} asideFirst>
+    <Fragment slot="lede">
+      {aliases.length > 0 && <p class="aliases">也有人说：{aliases.join('、')}</p>}
+      <p class="lede">{answer}</p>
+    </Fragment>
+
+    <BodyViewer class="symptom-viewer" focus={symptom.regions} label={`三维人体：${symptom.zh}的位置，在${where}`} height="var(--viewer-height)" controls="views">
+      <div class="caption">
+        <span class="caption-tag">在身上的位置</span>
+        <span class="caption-line">{where}</span>
+      </div>
+    </BodyViewer>
+
+    <Block title="可能和哪些病有关" intro={intro}>
+      <DiseaseRows rows={rows} />
+    </Block>
+
+    <Block
+      title="一般做哪些检查"
+      intro={diseases.length === 1 ? `下面是${names(diseases)}常做的检查，常先做的在前。` : '按用到它的病的多少排；每项写明它是查哪种病的。具体做哪项由医生看过后决定。'}
+    >
+      <LinkList items={examItems} />
+    </Block>
+
+    {
+      painChips.length > 0 && (
+        <Block title="痛起来可能是这些样子" intro="点开看三维动画，比一比哪种最像你的痛。">
+          <ChipLinks items={painChips} />
+        </Block>
+      )
+    }
+
+    {
+      page.nearby.length > 0 && (
+        <Block title="常和它一起出现的情况" intro={`这些病除了${symptom.zh}，还常有下面这些情况，出现得多的在前。`}>
+          <ChipLinks items={page.nearby.slice(0, 12).map(({ item }) => ({ href: `/symptom/${item.id}/`, label: item.zh }))} />
+        </Block>
+      )
+    }
+
+    <div class="footnotes" data-foot>
+      <DerivedSources diseases={diseases} />
+      <PageTrust />
+    </div>
+
+    <Fragment slot="aside">
+      <SignList
+        tone="emergency"
+        title="什么时候要马上去急诊"
+        signs={page.emergency}
+        empty={`本站收录的这几种病没有列出要立刻拨打 120 的信号。如果${symptom.zh}突然变得很重，或者你觉得不对劲，仍然可以直接去急诊。`}
+      />
+      <Panel title="挂什么科" note={diseases.length > 1 ? '按能看这些病的多少排' : `${names(diseases)}通常按这个顺序挂号`}>
+        <LinkList items={departmentItems} ordered />
+      </Panel>
+      <a class="cta" href={finder}>
+        <span class="cta-title">在症状查询里继续缩小范围</span>
+        <span class="cta-note">加上痛起来的样子和别的不舒服，看哪种病更像</span>
+      </a>
+      {
+        page.soon.length > 0 && (
+          <div data-late>
+            <SignList tone="soon" title="出现这些，当天或第二天看医生" signs={page.soon} empty="" />
+          </div>
+        )
+      }
+    </Fragment>
+  </LandingShell>
+  <script id="symptom-highlight" type="application/json" set:html={JSON.stringify(highlight)} />
+</Layout>
+
+<script>
+  import { whenViewer } from '../../client/viewer-ready';
+  import type { RegionId } from '../../domain/types';
+
+  const highlight = JSON.parse(document.getElementById('symptom-highlight')!.textContent!) as { region: RegionId; level: number }[];
+  const figure = document.querySelector<HTMLElement>('figure.symptom-viewer')!;
+  void whenViewer(figure).then((viewer) => viewer.setHighlight(highlight));
+</script>
+
+<style>
+  .aliases {
+    margin: 0;
+    font-size: 15px;
+    color: var(--muted);
+  }
+
+  .lede {
+    margin: 0;
+    max-width: 70ch;
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--text);
+  }
+
+  :global(.symptom-viewer) {
+    --viewer-height: 420px;
+    border-radius: 24px;
+    border: 1px solid var(--line);
+    overflow: hidden;
+  }
+
+  .caption {
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px 16px;
+    background: rgb(255 255 255 / 0.94);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+
+  .caption-tag {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--pain-ink);
+  }
+
+  .caption-line {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--ink);
+  }
+
+  .footnotes {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .cta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 18px 20px;
+    border-radius: 16px;
+    background: var(--accent);
+    color: #ffffff;
+    transition: background-color 150ms var(--ease-out);
+  }
+
+  .cta:hover {
+    background: var(--link-strong);
+    color: #ffffff;
+  }
+
+  .cta-title {
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .cta-note {
+    font-size: 13px;
+    line-height: 1.6;
+    color: rgb(255 255 255 / 0.88);
+  }
+
+  @media (max-width: 600px) {
+    :global(.symptom-viewer) {
+      --viewer-height: 340px;
+      border-radius: 18px;
+    }
+    .caption {
+      left: 10px;
+      top: 10px;
+      padding: 10px 12px;
+    }
+  }
+</style>

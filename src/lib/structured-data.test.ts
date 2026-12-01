@@ -165,7 +165,7 @@ describe('structured data', () => {
   });
 
   it('rejects a breadcrumb that skips the home page', () => {
-    const list = crumbs('/symptom/headache/') as { itemListElement: unknown[] };
+    const list = BreadcrumbList.parse(crumbs('/symptom/headache/'));
     expect(() => BreadcrumbList.parse({ ...list, itemListElement: list.itemListElement.slice(1) })).toThrow();
   });
 });

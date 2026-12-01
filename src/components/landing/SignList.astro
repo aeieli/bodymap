@@ -1,0 +1,88 @@
+---
+import type { Attributed } from '../../lib/landing';
+import { shortName } from '../../lib/names';
+
+interface Props {
+  tone: 'emergency' | 'soon';
+  title: string;
+  signs: readonly Attributed[];
+  /** Said instead of a list when none of the diseases gives a sign. */
+  empty: string;
+  /** Names which disease each sign comes from; off when the page is about one disease's signs only. */
+  credit?: boolean;
+}
+const { tone, title, signs, empty, credit = true } = Astro.props;
+---
+
+<div class="signs" data-tone={tone}>
+  <h2>{title}</h2>
+  {
+    signs.length ? (
+      <ul>
+        {signs.map((sign) => (
+          <li>
+            {sign.text}
+            {credit && <span class="from">（{sign.diseases.map((d) => shortName(d.zh)).join('、')}）</span>}
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p>{empty}</p>
+    )
+  }
+</div>
+
+<style>
+  .signs {
+    border-radius: 20px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  [data-tone='emergency'] {
+    background: var(--red-wash);
+    color: var(--red-text);
+  }
+
+  [data-tone='soon'] {
+    background: #fff6ee;
+    color: #5a2a0a;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  [data-tone='emergency'] h2 {
+    color: var(--red-ink);
+  }
+
+  [data-tone='soon'] h2 {
+    color: var(--soon-ink);
+  }
+
+  ul {
+    margin: 0;
+    padding: 0 0 0 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .from {
+    font-size: 12px;
+    opacity: 0.85;
+  }
+</style>

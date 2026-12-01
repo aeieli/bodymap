@@ -12,6 +12,8 @@ const byId = new Map(painTypes.map((p) => [p.id, p]));
   title="疼痛词典：放射痛、绞痛、牵涉痛是什么样的痛"
   description={`医生说的放射痛、牵涉痛、绞痛、反跳痛到底是什么感觉？${painTypes.length} 个疼痛术语，每个都用三维人体动画和一句大白话说清楚它是什么样、为什么会这样、常见于哪些病。`}
   current="pain"
+  crumbs={[{ name: '疼痛词典', path: '/pain/' }]}
+  schema={{ type: 'CollectionPage' }}
 >
   <main class="wrap page">
     <header class="head">

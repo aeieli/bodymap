@@ -1,0 +1,159 @@
+---
+import Crumbs from '../components/Crumbs.astro';
+import Layout from '../layouts/Layout.astro';
+import { DEPARTMENT_IDS } from '../domain/departments';
+import { loadContent } from '../domain/schema';
+import { REVIEWS } from '../lib/reviews';
+import { CONTACT_EMAIL } from '../lib/structured-data';
+
+const { diseases, symptoms, exams, painTypes, vitals } = loadContent();
+const crumbs = [{ name: '关于本站', path: '/about/' }];
+const reviewed = REVIEWS.size;
+---
+
+<Layout
+  title="关于本站：谁在做、内容怎么写、免责声明"
+  description="身体信号图鉴由 Safafish 制作，是不能代替诊断的医学科普网站。这里说明内容来自哪些来源、怎样转述和核对、医生审核到了哪一步、哪些事不能靠本站判断，以及发现错误时怎么联系我们。"
+  crumbs={crumbs}
+  schema={{ type: 'AboutPage' }}
+>
+  <main class="wrap page">
+    <header class="head">
+      <Crumbs trail={crumbs} />
+      <h1>关于身体信号图鉴</h1>
+      <p>
+        身体信号图鉴把疼痛和别的不舒服画在三维人体上，帮你看懂它可能和哪些常见病有关、该挂哪个科、医生一般会安排哪些检查，以及哪些情况要马上去急诊。它是医学科普，不能代替医生诊断。
+      </p>
+    </header>
+
+    <section class="block">
+      <h2>谁在做</h2>
+      <p>
+        本站由 <a href="https://safafish.com/" rel="noopener">Safafish</a> 制作和维护，网址是 bodymap.safafish.com。目前收录 {diseases.length} 种常见病、{symptoms.length} 个症状、{DEPARTMENT_IDS.length} 个挂号科室、{exams.length} 项检查、{painTypes.length} 个疼痛术语和 {vitals.length} 项身体数值。
+      </p>
+    </section>
+
+    <section class="block" id="method">
+      <h2>内容是怎么写的</h2>
+      <ol class="steps">
+        <li>
+          <strong>先找来源。</strong>每种病、每个疼痛术语和每项数值都依据公开的医学资料，主要是英国国家医疗服务体系（NHS）的健康页面和默沙东诊疗手册大众版，少数来自美国心脏协会和 MedlinePlus。每页底部列出它用到的来源，<a href="/credits/">全部来源</a>集中在一页。
+        </li>
+        <li>
+          <strong>用自己的话转述。</strong>文字是本站根据来源重新写的，用平常说的话，医学名词只放在后面作补充。我们用脚本把中文内容和它引用的中文来源逐句对照，连续 16 个字以上相同的句子会被找出来重写。
+        </li>
+        <li>
+          <strong>按国内的就医习惯整理。</strong>挂号科室用国内医院挂号时的名称，按先挂哪个科排列；常做的检查按医生通常的先后排列；每种病标出紧急程度：可能要立即急诊、一两天内看医生、普通门诊。
+        </li>
+        <li>
+          <strong>症状、科室和检查页从疾病页汇总。</strong>“胸痛是怎么回事”这类页面列出的病、科室、检查和急症信号，都来自本站的疾病页，并写明每条出自哪种病，不另外编写。
+        </li>
+        <li>
+          <strong>只在内容变了时更新日期。</strong>每页的“最后更新”是这一页用到的内容最后一次改动的日期，改版面不算。
+        </li>
+      </ol>
+    </section>
+
+    <section class="block" id="review">
+      <h2>医生审核</h2>
+      <p>
+        所有内容都整理成一份给医生的审核清单：每种病的症状、挂号科室、检查顺序、紧急程度、要马上打 120 的信号和要尽快看医生的情况，逐条打勾或写明改法。编写时拿不准的地方也记在清单里，请医生重点核对。
+      </p>
+      <p>
+        {
+          reviewed === 0
+            ? '目前还没有医生完成审核，所以每页都写着“本页内容尚待医生审核”。审核完成的页面会写明审核医生的姓名、职称和审核日期。'
+            : `目前有 ${reviewed} 个页面经过医生审核，这些页面写明了审核医生的姓名、职称和审核日期；其他页面写着“本页内容尚待医生审核”。`
+        }
+      </p>
+    </section>
+
+    <section class="block" id="disclaimer">
+      <h2>免责声明</h2>
+      <ul class="plain">
+        <li>本站内容是医学科普，帮你了解常见病的一般情况，不能用来给自己诊断，也不能代替医生面诊。</li>
+        <li>同一个症状可能来自很多病，本站只收录了一部分常见病。没在本站找到的病，不代表可以排除。</li>
+        <li>出现急症信号，或者你觉得情况严重，请马上拨打 120 或去最近的急诊，不要先上网查。</li>
+        <li>用药、检查和治疗请听医生的安排。家里的血压计、血氧仪和手表读数只能作参考。</li>
+      </ul>
+    </section>
+
+    <section class="block" id="contact">
+      <h2>联系我们</h2>
+      <p>
+        发现内容有错，或者有看不懂的地方，请写信到 <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>，写上页面网址和你看到的问题。我们不回答个人病情咨询，身体不舒服请去医院。
+      </p>
+    </section>
+
+    <section class="block">
+      <h2>三维人体模型</h2>
+      <p>页面上的三维人体改编自开源解剖模型 Z-Anatomy 和 BodyParts3D。许可和署名见<a href="/credits/">版权与内容来源</a>。</p>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  .page {
+    padding-top: 28px;
+    padding-bottom: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .head {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 40px;
+    line-height: 1.2;
+  }
+
+  .head p,
+  .block p {
+    margin: 0;
+    max-width: 46em;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--text);
+  }
+
+  .block {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    scroll-margin-top: 88px;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 22px;
+  }
+
+  .steps,
+  .plain {
+    margin: 0;
+    padding-left: 22px;
+    max-width: 46em;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--text);
+  }
+
+  strong {
+    color: var(--ink);
+  }
+
+  @media (max-width: 600px) {
+    h1 {
+      font-size: 30px;
+    }
+  }
+</style>

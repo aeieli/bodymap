@@ -1,0 +1,32 @@
+---
+import type { Disease } from '../../domain/types';
+import { shortName } from '../../lib/names';
+import { publishers } from '../../lib/sources';
+
+interface Props {
+  /** The diseases this page's content comes from. */
+  diseases: readonly Disease[];
+}
+const { diseases } = Astro.props;
+const names = publishers(diseases.flatMap((d) => d.sources));
+---
+
+<p class="derived">
+  本页汇总自{diseases.length === 1 ? '' : `这 ${diseases.length} 个`}疾病页：{
+    diseases.map((d, i) => (
+      <>
+        {i > 0 && '、'}
+        <a href={`/credits/#disease-${d.id}`}>{shortName(d.zh)}的参考来源</a>
+      </>
+    ))
+  }。来源包括{names.join('、')}。
+</p>
+
+<style>
+  .derived {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--muted);
+  }
+</style>

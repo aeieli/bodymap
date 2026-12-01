@@ -38,6 +38,10 @@ const { current } = Astro.props;
     <nav aria-label="主导航（菜单）">
       <a href="/">首页</a>
       {NAV.map((item) => <a href={item.href} aria-current={item.section === current ? 'page' : undefined}>{item.zh}</a>)}
+      <a href="/symptoms/">常见症状</a>
+      <a href="/departments/">挂号科室</a>
+      <a href="/exams/">医院检查</a>
+      <a href="/about/">关于本站</a>
       <a href="/credits/">内容来源</a>
     </nav>
   </div>

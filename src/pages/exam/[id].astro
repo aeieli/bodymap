@@ -1,0 +1,170 @@
+---
+import PageTrust from '../../components/PageTrust.astro';
+import Block from '../../components/landing/Block.astro';
+import ChipLinks from '../../components/landing/ChipLinks.astro';
+import DerivedSources from '../../components/landing/DerivedSources.astro';
+import DiseaseRows from '../../components/landing/DiseaseRows.astro';
+import LandingShell from '../../components/landing/LandingShell.astro';
+import LinkList from '../../components/landing/LinkList.astro';
+import Panel from '../../components/landing/Panel.astro';
+import Layout from '../../layouts/Layout.astro';
+import { DEPARTMENT_ZH } from '../../domain/departments';
+import { loadContent } from '../../domain/schema';
+import type { Disease, Exam } from '../../domain/types';
+import { examLanding } from '../../lib/landing';
+import { shortName } from '../../lib/names';
+import { examDescription, examHeading, examTitle } from '../../lib/seo';
+import { medicalTest } from '../../lib/structured-data';
+
+export function getStaticPaths() {
+  return loadContent().exams.map((exam) => ({ params: { id: exam.id }, props: { exam } }));
+}
+
+interface Props {
+  exam: Exam;
+}
+
+const { exam } = Astro.props;
+const content = loadContent();
+const page = examLanding(exam, content);
+const diseases = page.diseases.map((x) => x.disease);
+const total = content.diseases.length;
+const symptomById = new Map(content.symptoms.map((s) => [s.id, s]));
+const names = (list: readonly Disease[]) => list.map((d) => shortName(d.zh)).join('、');
+const departmentIds = page.departments.map((t) => t.item.id);
+
+const crumbs = [
+  { name: '检查', path: '/exams/' },
+  { name: exam.zh, path: `/exam/${exam.id}/` },
+];
+
+// Two facts every exam records; written as what the person will notice, not as yes/no flags.
+const facts = [
+  exam.invasive
+    ? { label: '要进入身体', text: '要把器械放进身体里，比如内镜、导管或穿刺针。医生会事先讲清楚怎么准备、有什么风险。' }
+    : { label: '不进入身体', text: '不用把器械放进身体里。抽血、贴电极、在皮肤上涂凝胶都不算。' },
+  exam.radiation
+    ? { label: '有少量辐射', text: '会接受少量射线。怀孕或可能怀孕，检查前先告诉医生。' }
+    : { label: '没有辐射', text: '这项检查不用射线（X 线、CT 或核素）。' },
+];
+
+const firsts = page.diseases.filter((x) => x.first).length;
+const coverage =
+  diseases.length === 1
+    ? `本站收录的 ${total} 种常见病里，只有${names(diseases)}把它列为常做的检查。它也用来查别的病，本站还没有收录。`
+    : `本站收录的 ${total} 种常见病里，有 ${diseases.length} 种常做这项检查${firsts ? `，其中 ${firsts} 种通常先做它` : ''}。`;
+
+const rows = page.diseases.map(({ disease, first }) => ({
+  disease,
+  tag: first ? '通常先做这项' : undefined,
+  note: disease.symptoms
+    .slice(0, 4)
+    .map((s) => symptomById.get(s.symptom)!.zh)
+    .join('、'),
+  details: [`同一种病还常做：${disease.exams.filter((e) => e !== exam.id).map((e) => content.exams.find((x) => x.id === e)!.zh).join('、') || '无'}`],
+}));
+
+const departments = page.departments.map(({ item, count }) => ({
+  href: `/department/${item.id}/`,
+  label: DEPARTMENT_ZH[item.id],
+  meta: names(diseases.filter((d) => d.departments.includes(item.id))),
+  count: diseases.length > 1 ? `${count} 种` : undefined,
+}));
+const usedWith = (examId: string) => diseases.filter((d) => d.exams.includes(examId));
+const alongside = page.alongside.slice(0, 8).map(({ item }) => ({ href: `/exam/${item.id}/`, label: item.zh, meta: `查${names(usedWith(item.id))}时一起做` }));
+---
+
+<Layout
+  title={examTitle(exam)}
+  description={examDescription(exam, diseases, departmentIds)}
+  current="disease"
+  type="article"
+  crumbs={crumbs}
+  schema={{ type: 'MedicalWebPage', about: medicalTest(exam, diseases, departmentIds) }}
+>
+  <LandingShell crumbs={crumbs} heading={examHeading(exam)}>
+    <p class="lede" slot="lede">{exam.plain}</p>
+
+    <ul class="facts">
+      {
+        facts.map((fact) => (
+          <li>
+            <span class="fact-label">{fact.label}</span>
+            <span class="fact-text">{fact.text}</span>
+          </li>
+        ))
+      }
+    </ul>
+
+    <Block title="用来查哪些病" intro={coverage}>
+      <DiseaseRows rows={rows} />
+    </Block>
+
+    <Block title="这些病常见的症状" intro="有这些情况、医生怀疑上面的病时，可能会开这项检查。">
+      <ChipLinks items={page.symptoms.map(({ item }) => ({ href: `/symptom/${item.id}/`, label: item.zh }))} />
+    </Block>
+
+    <div class="footnotes" data-foot>
+      <DerivedSources diseases={diseases} />
+      <PageTrust />
+    </div>
+
+    <Fragment slot="aside">
+      <Panel title="在哪些科开" note={diseases.length > 1 ? '按会开这项检查的病的多少排' : undefined}>
+        <LinkList items={departments} />
+      </Panel>
+      {
+        alongside.length > 0 && (
+          <Panel title="常和它一起做的检查">
+            <LinkList items={alongside} />
+          </Panel>
+        )
+      }
+    </Fragment>
+  </LandingShell>
+</Layout>
+
+<style>
+  .lede {
+    margin: 0;
+    max-width: 70ch;
+    font-size: 17px;
+    line-height: 1.75;
+    color: var(--text);
+  }
+
+  .facts {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px;
+  }
+
+  .facts li {
+    padding: 18px 20px;
+    border-radius: 16px;
+    background: var(--wash);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .fact-label {
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .fact-text {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--text);
+  }
+
+  .footnotes {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+</style>

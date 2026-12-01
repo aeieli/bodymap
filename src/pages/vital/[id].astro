@@ -1,5 +1,6 @@
 ---
 import BodyViewer from '../../components/BodyViewer.astro';
+import PageTrust from '../../components/PageTrust.astro';
 import SourcesLine from '../../components/SourcesLine.astro';
 import Layout from '../../layouts/Layout.astro';
 import { regionName } from '../../domain/finder-regions';
@@ -25,7 +26,11 @@ const start = Math.max(0, vital.bands.findIndex((b) => b.regions.length > 0));
 const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map(regionName).join('、') }));
 ---
 
-<Layout title={vitalTitle(vital)} description={vitalDescription(vital)} current="vital" type="article">
+<Layout title={vitalTitle(vital)} description={vitalDescription(vital)} current="vital"
+  type="article"
+  crumbs={[{ name: '身体数值', path: '/vitals/' }, { name: vital.zh, path: `/vital/${vital.id}/` }]}
+  schema={{ type: 'MedicalWebPage', sources: vital.sources }}
+>
   <main class="wrap layout">
     <header class="head">
       <nav aria-label="位置" class="crumbs"><a href="/vitals/">身体数值</a><span aria-hidden="true">/</span><span>{vital.zh}</span></nav>
@@ -111,6 +116,7 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
       }
 
       <SourcesLine sources={vital.sources} anchor={`vital-${vital.id}`} />
+      <PageTrust />
     </div>
 
     <aside class="side">

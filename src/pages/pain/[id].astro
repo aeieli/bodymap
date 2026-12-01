@@ -1,6 +1,7 @@
 ---
 import BodyViewer from '../../components/BodyViewer.astro';
 import PainNav from '../../components/PainNav.astro';
+import PageTrust from '../../components/PageTrust.astro';
 import SourcesLine from '../../components/SourcesLine.astro';
 import Layout from '../../layouts/Layout.astro';
 import { regionName } from '../../domain/finder-regions';
@@ -46,7 +47,11 @@ const hint: Partial<Record<Pattern['kind'], string>> = {
 const legendSource = painType.pattern.kind === 'referred';
 ---
 
-<Layout title={painTitle(painType)} description={painDescription(painType, diseases.map((d) => shortName(d.zh)))} current="pain" type="article">
+<Layout title={painTitle(painType)} description={painDescription(painType, diseases.map((d) => shortName(d.zh)))} current="pain"
+  type="article"
+  crumbs={[{ name: '疼痛词典', path: '/pain/' }, { name: painType.zh, path: `/pain/${painType.id}/` }]}
+  schema={{ type: 'MedicalWebPage', sources: painType.sources }}
+>
   <main class="wrap layout">
     <div class="nav-col">
       <PainNav painTypes={painTypes} current={painType.id} />
@@ -156,6 +161,7 @@ const legendSource = painType.pattern.kind === 'referred';
       </section>
 
       <SourcesLine sources={painType.sources} anchor={`pain-${painType.id}`} />
+      <PageTrust />
     </article>
   </main>
   <script id="pain-variants" type="application/json" set:html={JSON.stringify(variants)} />

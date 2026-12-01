@@ -11,6 +11,7 @@ import { loadContent } from '../domain/schema';
 import type { SymptomGroup } from '../domain/types';
 import { shortName, withoutAside } from '../lib/names';
 import { normalBand } from '../lib/severity';
+import { organization, webSite } from '../lib/structured-data';
 
 const content = loadContent();
 const { diseases, painTypes, symptoms, vitals, index } = content;
@@ -94,6 +95,7 @@ const entries = [
   title="哪里痛查什么病：点人体查症状、科室和检查"
   description="哪里不舒服就在三维人体上点哪里，或者输入肚子疼、头晕、胸闷这样的症状，看它可能和哪些常见病有关、该挂哪个科、通常要做哪些检查；也能从一种病看它一般怎么痛。"
   current="home"
+  jsonLd={[webSite(), organization()]}
 >
   <main>
     <section class="hero">
@@ -149,7 +151,7 @@ const entries = [
     <section class="wrap block">
       <div class="block-head">
         <h2>常见症状</h2>
-        <a href="/find/?step=symptoms">全部症状 →</a>
+        <a href="/symptoms/">全部症状 →</a>
       </div>
       <div class="symptom-grid">
         {
@@ -157,7 +159,7 @@ const entries = [
             <div class="symptom-col">
               <h3>{group}</h3>
               {items.map(({ symptom, diseases: found }) => (
-                <a class="tile" href={finderHref({ symptoms: [symptom.id] })}>
+                <a class="tile" href={`/symptom/${symptom.id}/`}>
                   <span class="tile-name">{symptom.zh}</span>
                   <span class="tile-hint">{diseaseNames(found, 3).join(' · ')}</span>
                 </a>

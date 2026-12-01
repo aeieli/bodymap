@@ -1,0 +1,43 @@
+---
+interface Props {
+  title: string;
+  /** One line under the heading that says what the list is and how complete it is. */
+  intro?: string;
+  id?: string;
+}
+const { title, intro, id } = Astro.props;
+---
+
+<section class="block" id={id}>
+  <h2>{title}</h2>
+  {intro && <p class="intro">{intro}</p>}
+  <slot />
+</section>
+
+<style>
+  .block {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  .intro {
+    margin: -4px 0 0;
+    max-width: 70ch;
+    font-size: 15px;
+    line-height: 1.75;
+    color: var(--text);
+  }
+
+  @media (max-width: 600px) {
+    h2 {
+      font-size: 19px;
+    }
+  }
+</style>

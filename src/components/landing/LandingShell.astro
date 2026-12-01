@@ -1,0 +1,117 @@
+---
+import Crumbs from '../Crumbs.astro';
+import type { Crumb } from '../../lib/structured-data';
+
+// The frame of the symptom, department and exam pages: trail, heading, a main column and a side column that drops
+// below the main column on narrow screens.
+interface Props {
+  crumbs: readonly Crumb[];
+  heading: string;
+  /** On one-column screens, show the side column first: for pages whose side column answers the search itself. */
+  asideFirst?: boolean;
+}
+const { crumbs, heading, asideFirst = false } = Astro.props;
+---
+
+<div class="wrap top">
+  <Crumbs trail={crumbs} />
+  <div class="title">
+    <h1>{heading}</h1>
+    <slot name="lede" />
+  </div>
+</div>
+<main class="wrap layout" data-aside-first={asideFirst ? 'true' : undefined}>
+  <div class="main-col">
+    <slot />
+  </div>
+  <aside class="side">
+    <slot name="aside" />
+  </aside>
+</main>
+
+<style>
+  .top {
+    padding-top: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .title {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 780px;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 40px;
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  .layout {
+    padding-top: 28px;
+    padding-bottom: 72px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 380px);
+    gap: 32px;
+    align-items: start;
+  }
+
+  .main-col {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .side {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: sticky;
+    top: 88px;
+  }
+
+  @media (max-width: 960px) {
+    .layout {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .side {
+      position: static;
+    }
+    /* Both columns' blocks join the page grid so the side column's answers can sit above the main column. Blocks
+       marked data-late follow the main column, and the main column's data-foot block comes last. */
+    [data-aside-first] {
+      gap: 32px;
+    }
+    [data-aside-first] .side,
+    [data-aside-first] .main-col {
+      display: contents;
+    }
+    [data-aside-first] .side > :global(*) {
+      order: -1;
+    }
+    [data-aside-first] .side > :global([data-late]) {
+      order: 1;
+    }
+    [data-aside-first] .main-col > :global([data-foot]) {
+      order: 2;
+    }
+  }
+
+  @media (max-width: 600px) {
+    h1 {
+      font-size: 30px;
+    }
+    .layout {
+      gap: 24px;
+    }
+    .main-col {
+      gap: 32px;
+    }
+  }
+</style>

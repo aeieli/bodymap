@@ -1,0 +1,57 @@
+---
+import Crumbs from '../Crumbs.astro';
+import type { Crumb } from '../../lib/structured-data';
+
+// The frame of the symptom, department and exam directories.
+interface Props {
+  crumbs: readonly Crumb[];
+  heading: string;
+  lede: string;
+}
+const { crumbs, heading, lede } = Astro.props;
+---
+
+<main class="wrap page">
+  <header class="head">
+    <Crumbs trail={crumbs} />
+    <h1>{heading}</h1>
+    <p>{lede}</p>
+  </header>
+  <slot />
+</main>
+
+<style>
+  .page {
+    padding-top: 28px;
+    padding-bottom: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .head {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 760px;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 40px;
+    line-height: 1.2;
+  }
+
+  p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--text);
+  }
+
+  @media (max-width: 600px) {
+    h1 {
+      font-size: 30px;
+    }
+  }
+</style>

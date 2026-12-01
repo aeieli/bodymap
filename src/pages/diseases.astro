@@ -81,6 +81,8 @@ const searchTerms = (d: Disease) => normalise([d.zh, d.en, ...d.symptoms.map((s)
   title={`常见病目录：按科室、痛法、紧急程度查 ${diseases.length} 种病`}
   description={`${diseases.length} 种家庭常见病，可以按身体系统、挂号科室、痛起来的样子、紧急程度和在家用血压计、手表能测什么来找，每种病都写清常见症状、挂什么科、做什么检查。`}
   current="disease"
+  crumbs={[{ name: '常见病', path: '/diseases/' }]}
+  schema={{ type: 'CollectionPage' }}
 >
   <section class="intro">
     <div class="wrap intro-inner">

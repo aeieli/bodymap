@@ -64,6 +64,7 @@ const posters = manifest?.body ?? null;
   title="按症状查病：哪里痛、怎么痛，可能是什么病"
   description="在三维人体上点哪里不舒服，再从动画里选最像你的痛法和伴随的情况，比如一阵一阵地痛、往下传、发烧、恶心，看可能和哪些常见病有关、该挂哪个科、通常做哪些检查。"
   current="symptom"
+  crumbs={[{ name: '按症状查病', path: '/find/' }]}
 >
   <main class="wrap finder" data-step="region">
     <aside class="rail" aria-label="查询步骤">

@@ -1,0 +1,98 @@
+---
+import type { Disease } from '../../domain/types';
+import { shortName } from '../../lib/names';
+import { URGENCY_PLAIN } from '../../lib/urgency';
+
+export interface DiseaseRow {
+  disease: Disease;
+  /** A short label for how this page relates to the disease: 首选这个科, 通常第一项检查. */
+  tag?: string;
+  /** The disease's own words about the page's subject. */
+  note?: string | null;
+  /** Plain facts, one line each, such as where to register and what is checked. */
+  details?: readonly string[];
+}
+
+interface Props {
+  rows: readonly DiseaseRow[];
+}
+const { rows } = Astro.props;
+---
+
+<ul class="rows">
+  {
+    rows.map(({ disease, tag, note, details = [] }) => (
+      <li class="row">
+        <div class="head">
+          <a class="name" href={`/disease/${disease.id}/`}>
+            {shortName(disease.zh)}
+          </a>
+          <span class="pill" data-urgency={disease.urgency}>
+            {URGENCY_PLAIN[disease.urgency]}
+          </span>
+          {tag && <span class="tag">{tag}</span>}
+        </div>
+        {note && <p class="note">{note}</p>}
+        {details.map((line) => (
+          <p class="detail">{line}</p>
+        ))}
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .rows {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .row {
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--tag);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .row:last-child {
+    border-bottom: 0;
+  }
+
+  .head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 10px;
+  }
+
+  .name {
+    font-size: 17px;
+    font-weight: 600;
+    padding: 2px 0;
+  }
+
+  .note {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--text);
+  }
+
+  .detail {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--muted);
+  }
+
+  @media (max-width: 600px) {
+    .row {
+      padding: 14px 16px;
+    }
+  }
+</style>
