@@ -1,0 +1,29 @@
+---
+import type { Source } from '../domain/types';
+import { publishers } from '../lib/sources';
+
+interface Props {
+  sources: readonly Source[];
+  anchor: string;
+}
+const { sources, anchor } = Astro.props;
+const names = publishers(sources);
+const shown = names.slice(0, 4);
+---
+
+<p class="sources-line">
+  本页参考：{shown.join('、')}{names.length > shown.length && ` 等 ${names.length} 个来源`}。<a href={`/credits/#${anchor}`}>查看来源</a>
+</p>
+
+<style>
+  .sources-line {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--muted);
+  }
+
+  a {
+    margin-left: 4px;
+  }
+</style>
