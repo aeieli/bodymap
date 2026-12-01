@@ -185,6 +185,26 @@ describe('parseContent', () => {
     expect(failure(raw)).toMatch(/Symptom "hiccups" is not used by any disease[\s\S]*symptoms\[1\]\.id/);
   });
 
+  it("rejects a link to a pain at one place the disease's regions leave out, but not to a symptom that is no pain", () => {
+    const pain = fixture();
+    pain.diseases[0]!.regions = ['lower-back'];
+    pain.diseases[0]!.pain = [];
+    Object.assign(pain.diseases[0]!, { course });
+    expect(failure(pain)).toMatch(/"leg-pain" is only at "thigh-back", which is not one of the disease's regions[\s\S]*diseases\[0\]\.symptoms\[0\]\.symptom/);
+    const general = fixture();
+    general.symptoms[0] = { ...symptom, group: 'general', regions: ['calf'] };
+    expect(failure(general)).toBe('');
+  });
+
+  it('accepts a symptom safety note with red flags and sources, and rejects one without red flags', () => {
+    const raw = fixture();
+    const safety = { redFlags: ['可能怀孕又一侧下腹痛：马上去急诊'], sources: painType.sources, review: [] };
+    Object.assign(raw.symptoms[0]!, { safety });
+    expect(parseContent(raw).symptoms[0]?.safety?.redFlags).toEqual(safety.redFlags);
+    Object.assign(raw.symptoms[0]!, { safety: { ...safety, redFlags: [] } });
+    expect(failure(raw)).toContain('safety');
+  });
+
   it("rejects disease pain drawn outside the disease's own regions", () => {
     const radiate = fixture();
     radiate.diseases[0]!.pain[0]!.pattern.path = ['lower-back', 'buttock', 'thigh-back'];

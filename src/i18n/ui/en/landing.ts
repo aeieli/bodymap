@@ -63,6 +63,7 @@ export const landing: Dict['landing'] = {
     ctaTitle: 'Narrow it down in the symptom checker',
     ctaNote: 'Add how the pain feels and anything else that bothers you, and see which condition fits best',
     soonTitle: 'See a doctor today or tomorrow if you notice',
+    safetySources: 'The emergency signs that name no condition are about causes this site does not cover yet. Sources: ',
   },
   department: {
     role: {

@@ -122,6 +122,7 @@ export const SymptomSchema: z.ZodType<Symptom> = z.object({
   regions: z.array(RegionIdSchema).min(1),
   painTypes: z.array(id).min(1).optional(),
   msd: msdUrl('home').unwrap().optional(),
+  safety: z.object({ redFlags: z.array(text).min(1), sources: z.array(SourceSchema).min(1), review: z.array(text) }).optional(),
 });
 
 export const ExamSchema: z.ZodType<Exam> = z.object({
@@ -313,6 +314,20 @@ export const ContentSchema: z.ZodType<Content> = z
       });
       disease.vitals.forEach((ref, i) => {
         if (!vitalIds.has(ref)) unknown(['diseases', index, 'vitals', i], 'vital', ref);
+      });
+    });
+    // A pain that sits in one place opens the finder narrowed to that place, which drops every disease without it.
+    const onlyRegion = new Map(content.symptoms.filter((s) => s.group === 'pain' && s.regions.length === 1).map((s) => [s.id, s.regions[0]!]));
+    content.diseases.forEach((disease, index) => {
+      disease.symptoms.forEach(({ symptom }, i) => {
+        const region = onlyRegion.get(symptom);
+        if (region && !disease.regions.includes(region)) {
+          ctx.addIssue({
+            code: 'custom',
+            path: ['diseases', index, 'symptoms', i, 'symptom'],
+            message: `"${symptom}" is only at "${region}", which is not one of the disease's regions`,
+          });
+        }
       });
     });
     const used = new Set(content.diseases.flatMap((d) => d.symptoms.map((s) => s.symptom)));

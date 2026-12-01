@@ -26,7 +26,12 @@ const DiseaseOverlay = z.strictObject({
   sources,
   msd: z.strictObject({ consumer: https.nullable(), professional: https.nullable() }),
 });
-const SymptomOverlay = z.strictObject({ name: text, aliases: texts.min(1), msd: https.nullable().optional() });
+const SymptomOverlay = z.strictObject({
+  name: text,
+  aliases: texts.min(1),
+  msd: https.nullable().optional(),
+  safety: z.strictObject({ redFlags: texts, sources }).optional(),
+});
 const ExamOverlay = z.strictObject({ name: text, plain: text });
 const PainTypeOverlay = z.strictObject({
   name: text,
@@ -131,8 +136,19 @@ function localizeDisease(d: Disease, o: Overlay<'diseases'>, where: string, loca
 function localizeSymptom(s: Symptom, o: Overlay<'symptoms'>, where: string, locale: Locale, problems: Problems): Symptom {
   if ((s.msd !== undefined) !== (o.msd !== undefined)) problems.add(where, s.msd ? 'msd is missing (null leaves the link out)' : 'msd has no source link to translate');
   checkLinks(where, locale, [o.msd], problems);
-  const { msd: _source, ...rest } = s;
-  return { ...rest, name: o.name, aliases: o.aliases, ...(o.msd ? { msd: o.msd } : {}) };
+  if ((s.safety !== undefined) !== (o.safety !== undefined)) problems.add(where, 'safety must be given exactly when the source has it');
+  if (s.safety && o.safety) {
+    problems.sameLength(where, 'safety.redFlags', o.safety.redFlags, s.safety.redFlags);
+    checkLinks(where, locale, linkUrls(o.safety.sources), problems);
+  }
+  const { msd: _source, safety, ...rest } = s;
+  return {
+    ...rest,
+    name: o.name,
+    aliases: o.aliases,
+    ...(o.msd ? { msd: o.msd } : {}),
+    ...(safety && o.safety ? { safety: { ...safety, redFlags: o.safety.redFlags, sources: o.safety.sources } } : {}),
+  };
 }
 
 function localizePainType(p: PainType, o: Overlay<'pain-types'>, where: string, locale: Locale, problems: Problems): PainType {

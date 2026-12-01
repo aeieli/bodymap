@@ -60,12 +60,12 @@
       "Using nitroglycerin: the first dose does not work, you take a second dose 5 minutes later, and you still have symptoms 5 minutes after the second dose",
       "Sudden chest pain or discomfort that does not go away and feels like squeezing, pressure, burning or indigestion",
       "Chest pain that spreads to your left or right arm, neck, jaw, shoulder, upper belly or back",
-      "Chest pain with sweating, nausea, lightheadedness or shortness of breath"
+      "Chest pain with sweating, nausea, lightheadedness or shortness of breath",
+      "You have been diagnosed with angina, but attacks are worse, more frequent or longer than before, or come on while you are resting"
     ],
     "seeDoctorSoon": [
       "You think you might have angina",
-      "Chest pain or other angina symptoms that come and go",
-      "You have been diagnosed with angina, but attacks are worse, more frequent or longer than before, or come on while you are resting"
+      "Chest pain or other angina symptoms that come and go"
     ],
     "sources": [
       {
@@ -79,6 +79,10 @@
       {
         "title": "MSD Manual Consumer Version: Angina in Coronary Artery Disease",
         "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina"
+      },
+      {
+        "title": "American Heart Association: Angina (chest pain)",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/angina-chest-pain"
       }
     ],
     "msd": {
@@ -107,13 +111,12 @@
       "Chest pain that spreads to the arms, neck or jaw",
       "Severe difficulty breathing: gasping, choking, or unable to speak",
       "Lips or skin that are pale, blue or gray",
-      "The person collapses, cannot be woken, or is not responding normally; if they are not breathing normally, start CPR right away"
-    ],
-    "seeDoctorSoon": [
+      "The person collapses, cannot be woken, or is not responding normally; if they are not breathing normally, start CPR right away",
       "Suddenly more breathless than usual",
       "Chest pain with nausea or vomiting",
       "Chest pain with a heartbeat that feels very fast, very slow, skipping or fluttering"
     ],
+    "seeDoctorSoon": [],
     "sources": [
       {
         "title": "NHS: Heart attack symptoms",
@@ -122,6 +125,10 @@
       {
         "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Myocardial Infarction; Unstable Angina)",
         "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      },
+      {
+        "title": "American Heart Association: Warning signs of a heart attack",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
       }
     ],
     "msd": {
@@ -493,12 +500,11 @@
     "redFlags": [
       "Severe belly pain, including pain that eases for a while and then spreads across the whole belly and hurts with any movement (the appendix may have burst)",
       "Confusion, or skin that is blotchy or paler than usual (possible sepsis)",
-      "Difficulty breathing"
-    ],
-    "seeDoctorSoon": [
+      "Difficulty breathing",
       "Belly pain that slowly gets worse or does not go away",
       "Belly pain that moves to the lower right side"
     ],
+    "seeDoctorSoon": [],
     "sources": [
       {
         "title": "NHS: Appendicitis",
@@ -576,12 +582,11 @@
       "Sudden severe belly pain that spreads to your back",
       "Sudden severe belly pain with bloating that does not go away or keeps coming back",
       "Sudden severe belly pain with a very fast heartbeat or difficulty breathing",
-      "Sudden severe belly pain with bluish, bruise-like skin around the belly button, on the sides of the body, or on the upper outer thighs"
-    ],
-    "seeDoctorSoon": [
+      "Sudden severe belly pain with bluish, bruise-like skin around the belly button, on the sides of the body, or on the upper outer thighs",
       "Sudden severe belly pain that does not go away or keeps coming back",
       "Sudden severe belly pain with a fever, or feeling hot and cold with shivering"
     ],
+    "seeDoctorSoon": [],
     "sources": [
       {
         "title": "NHS: Acute pancreatitis",
@@ -590,6 +595,10 @@
       {
         "title": "MSD Manual Consumer Version: Acute Pancreatitis",
         "url": "https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis"
+      },
+      {
+        "title": "MedlinePlus: Acute pancreatitis",
+        "url": "https://medlineplus.gov/ency/article/000287.htm"
       }
     ],
     "msd": {
@@ -682,7 +691,7 @@
       "rlq-pain": "Pain in one side of the back, below the ribs, spreads down to that side of the lower belly and the groin, in waves",
       "groin-pain": "The pain spreads down from the side to the inner groin",
       "testicle-pain": "The pain can spread down to the area around the testicles",
-      "painful-urination": "A stone near the bladder can make peeing hurt and feel urgent; with a fever or chills, get help the same day"
+      "painful-urination": "A stone near the bladder can make peeing hurt and feel urgent; with a fever or chills, go to the emergency department now"
     },
     "signs": [
       "The pain usually starts in the side of the belly or the lower back on one side, between the ribs and the hip",
@@ -691,11 +700,11 @@
       "Needing to pee often; cloudy, dark or bloody urine",
       "Nausea, vomiting"
     ],
-    "redFlags": [],
-    "seeDoctorSoon": [
+    "redFlags": [
       "Extremely bad pain",
-      "A fever, or feeling hot and cold with shivering"
+      "A fever, or feeling hot and cold with shivering: a blocked kidney that is also infected needs treatment straight away"
     ],
+    "seeDoctorSoon": [],
     "sources": [
       {
         "title": "NHS: Kidney stones",
@@ -708,6 +717,10 @@
       {
         "title": "MSD Manual Consumer Version: Kidney Stones (Renal Colic)",
         "url": "https://www.msdmanuals.com/home/urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract"
+      },
+      {
+        "title": "European Association of Urology: Urolithiasis guidelines",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
       }
     ],
     "msd": {
@@ -890,10 +903,11 @@
       "Symptoms can come and go, depending on how active you are and even on the weather",
       "More common with age; women, people with obesity, people who have injured the joint, and people with a family history of it are at higher risk"
     ],
-    "redFlags": [],
+    "redFlags": [
+      "Sudden severe pain in one joint, with swelling around it, a change in skin color and difficulty moving it, or joint pain with a fever or feeling hot and cold with shivering: this may be a joint infection (septic arthritis)"
+    ],
     "seeDoctorSoon": [
-      "Osteoarthritis symptoms that do not go away",
-      "Sudden severe pain in one joint, with swelling around it, a change in skin color and difficulty moving it, or joint pain with a fever or feeling hot and cold with shivering: this may be a joint infection (septic arthritis), so see a doctor as soon as possible"
+      "Osteoarthritis symptoms that do not go away"
     ],
     "sources": [
       {
@@ -934,11 +948,12 @@
       "Without treatment, an attack usually lasts 1 to 2 weeks",
       "An illness with a fever, drinking too much alcohol, overeating, dehydration, a joint injury and some medicines can trigger an attack"
     ],
-    "redFlags": [],
-    "seeDoctorSoon": [
-      "You have gout symptoms for the first time",
+    "redFlags": [
       "Joint pain and swelling that are getting worse, together with a high fever or feeling hot and cold with shivering, or nausea and being unable to eat: this may be an infection inside the joint",
       "A temperature above 38.3°C, chills, or serious symptoms such as weakness, vomiting, a rash or shortness of breath"
+    ],
+    "seeDoctorSoon": [
+      "You have gout symptoms for the first time"
     ],
     "sources": [
       {
@@ -948,6 +963,10 @@
       {
         "title": "MSD Manual Consumer Version: Gout",
         "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
       }
     ],
     "msd": {
@@ -1096,7 +1115,7 @@
       "headache": "Often a throbbing pain on one side of the head that gets worse when you move, lasting 4 hours to 3 days; light and sound are hard to bear",
       "blurred-vision": "An attack may start with a warning sign (aura): zigzag lines or flashing lights",
       "numbness": "The aura can also be numbness or pins and needles",
-      "vertigo": "For some people the aura or the attack is a spinning feeling"
+      "vertigo": "Some people have spinning attacks linked to migraine (vestibular migraine). These are usually not an aura; spinning is part of the aura only in a rarer type of migraine"
     },
     "signs": [
       "A throbbing headache, which may be severe, often on one side of the head and worse when you move",
@@ -1132,6 +1151,10 @@
       {
         "title": "MSD Manual Consumer Version: Migraine",
         "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/migraines"
+      },
+      {
+        "title": "International Headache Society: ICHD-3 A1.6.6 Vestibular migraine",
+        "url": "https://ichd-3.org/appendix/a1-migraine/a1-6-episodic-syndromes-that-may-be-associated-with-migraine/a1-6-6-vestibular-migraine/"
       }
     ],
     "msd": {
@@ -1160,10 +1183,11 @@
       "Loss of sight",
       "Drowsiness or confusion",
       "A high fever with signs of meningitis, such as a stiff neck or a rash that does not fade when you press a glass against it",
-      "A headache with a red white of the eye"
+      "A headache with a red white of the eye",
+      "A severe headache with numbness or weakness in an arm or leg"
     ],
     "seeDoctorSoon": [
-      "A severe headache with jaw pain when eating, blurred or double vision, a tender scalp, or numbness or weakness in the arms or legs",
+      "A severe headache with jaw pain when eating, blurred or double vision, or a tender scalp",
       "Headaches several times a week, or severe headaches, that painkillers and relaxing do not help",
       "Throbbing pain on one side of the head or in the forehead, or headaches with nausea, vomiting, or sensitivity to light and sound: this may be migraine or another type of headache"
     ],
@@ -1179,6 +1203,10 @@
       {
         "title": "MSD Manual Consumer Version: Tension-Type Headaches",
         "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches"
+      },
+      {
+        "title": "CDC: Signs and symptoms of stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
       }
     ],
     "msd": {
@@ -1210,7 +1238,8 @@
       "One side of the face droops and the person cannot smile",
       "The person cannot lift both arms and keep them there",
       "Slurred or garbled speech",
-      "Stroke signs at any time in the past 24 hours: call emergency services even if they have gone"
+      "Stroke signs at any time in the past 24 hours: call emergency services even if they have gone",
+      "Sudden loss of balance, or being unable to stand or walk steadily"
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -1221,6 +1250,10 @@
       {
         "title": "MSD Manual Consumer Version: Stroke",
         "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke"
+      },
+      {
+        "title": "CDC: Signs and symptoms of stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
       }
     ],
     "msd": {
@@ -1969,10 +2002,11 @@
       "It is common in young people and is usually not linked to an earlier neck injury",
       "It usually gets better within 7 to 10 days"
     ],
-    "redFlags": [],
-    "seeDoctorSoon": [
+    "redFlags": [
       "A fever, or also a sore throat, trouble swallowing or more drooling than usual",
-      "Trouble breathing",
+      "Trouble breathing"
+    ],
+    "seeDoctorSoon": [
       "Changes in vision",
       "Changes in feeling or movement in the arms or legs, such as numbness, pins and needles, a cold arm or weakness",
       "Pain that gets worse, or is no better after 7 to 10 days",
@@ -2354,8 +2388,7 @@
       "epigastric-pain": "Pain, burning or discomfort in the upper belly, usually after eating or drinking",
       "bloating": "Feeling full after a few bites, or uncomfortably full after a small meal; bloating and burping",
       "nausea-vomiting": "Feeling sick",
-      "heartburn": "Heartburn can come with it, but heartburn and indigestion are two different problems",
-      "luq-pain": "Upper belly discomfort, can be more on the left, mostly after eating or drinking"
+      "heartburn": "Heartburn can come with it, but heartburn and indigestion are two different problems"
     },
     "signs": [
       "Pain, burning or discomfort in the upper belly; feeling full too soon or uncomfortably full after eating; bloating, feeling sick and burping",
@@ -2463,15 +2496,15 @@
       "A large hernia may look uncomfortable but may not hurt",
       "The usual treatment is surgery to repair it; a hernia that causes no symptoms is sometimes watched first"
     ],
-    "redFlags": [],
-    "seeDoctorSoon": [
-      "Pain in or around the hernia",
-      "A bloated tummy",
-      "Feeling or being sick",
+    "redFlags": [
+      "The hernia suddenly becomes very painful or tender, the bulge suddenly gets bigger or turns red, or it no longer goes back in when it used to (the hernia may be stuck)",
+      "A hernia with a bloated tummy, feeling or being sick, or being unable to poo",
+      "A hernia with a high temperature, or feeling hot and cold with shivering",
       "Vomiting blood, or vomit that looks like coffee grounds",
-      "Being unable to poo",
-      "A high temperature, or feeling hot and cold with shivering",
       "Sudden confusion"
+    ],
+    "seeDoctorSoon": [
+      "Pain in or around the hernia, when it did not come on suddenly or severely and the bulge still goes back in"
     ],
     "sources": [
       {
@@ -2481,6 +2514,10 @@
       {
         "title": "MSD Manual Consumer Version: Inguinal Hernia",
         "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia"
+      },
+      {
+        "title": "NIDDK: Inguinal hernia",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia"
       }
     ],
     "msd": {
@@ -2548,13 +2585,13 @@
     ],
     "redFlags": [
       "A drooping eyelid on one side for the first time",
-      "The pupil of one eye smaller than the other for the first time"
+      "The pupil of one eye smaller than the other for the first time",
+      "A severe headache with numbness or weakness in the arms or legs"
     ],
     "seeDoctorSoon": [
       "A severe headache with jaw pain when eating",
       "A severe headache with blurred or double vision",
       "A severe headache with a sore scalp",
-      "A severe headache with numbness or weakness in the arms or legs",
       "Headaches that keep coming back and painkillers do not help",
       "You have been diagnosed but the headaches are getting worse, lasting longer, or your usual treatment is not working"
     ],
@@ -2566,6 +2603,10 @@
       {
         "title": "MSD Manual Consumer Version: Cluster Headaches",
         "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches"
+      },
+      {
+        "title": "CDC: Signs and symptoms of stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
       }
     ],
     "msd": {
@@ -2637,12 +2678,12 @@
     "redFlags": [
       "Severe hip pain after a fall or injury",
       "You cannot walk or put weight on your leg",
-      "Tingling or loss of feeling in your hip or leg after an injury"
+      "Tingling or loss of feeling in your hip or leg after an injury",
+      "Hip pain with a high temperature, feeling hot and shivery, or feeling generally unwell"
     ],
     "seeDoctorSoon": [
       "Severe hip pain that started suddenly, without a fall or injury",
       "The hip is swollen or feels hot, or the skin around it has changed colour",
-      "Hip pain with a high temperature, feeling hot and shivery, or feeling generally unwell",
       "Hip pain that stops normal activities or affects sleep, keeps getting worse or coming back, or is no better after 2 weeks of home care",
       "Hip stiffness lasting more than 30 minutes after waking up"
     ],
@@ -2662,6 +2703,10 @@
       {
         "title": "MSD Manual Consumer Version: Osteoarthritis (OA)",
         "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
       }
     ],
     "msd": {
@@ -2686,11 +2731,11 @@
     "redFlags": [
       "Severe hip pain after a fall or injury",
       "You cannot walk or put weight on your leg",
-      "Tingling or loss of feeling in your hip or leg after an injury"
+      "Tingling or loss of feeling in your hip or leg after an injury",
+      "Hip pain with a high temperature, or feeling hot, cold or shivery"
     ],
     "seeDoctorSoon": [
       "The hip is swollen or feels hot, or the skin around it has changed colour",
-      "Hip pain with a high temperature, or feeling hot, cold or shivery",
       "You cannot move the joint, or the pain is very severe, sharp or shooting",
       "No better, or getting worse, after 1 to 2 weeks of looking after it yourself"
     ],
@@ -2710,6 +2755,10 @@
       {
         "title": "MSD Manual Consumer Version: Bursitis",
         "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
       }
     ],
     "msd": {
@@ -2733,10 +2782,11 @@
       "Most common between 30 and 50, and more common in men; more likely after a sudden increase in activity, and with being overweight, diabetes, inflammatory arthritis such as rheumatoid arthritis, long-term steroid tablets, some fluoroquinolone antibiotics, smoking, or very flat, hard shoes",
       "Most people improve within 6 months of following the advice; some take up to a year"
     ],
-    "redFlags": [],
-    "seeDoctorSoon": [
+    "redFlags": [
       "You heard a snap or pop when you were injured and had sudden severe pain at the back of the heel or calf (the tendon may have torn)",
-      "You cannot walk, stand on your toes or climb stairs",
+      "You cannot walk, stand on your toes or climb stairs"
+    ],
+    "seeDoctorSoon": [
       "Swelling and bruising in the calf and ankle",
       "The pain makes you feel faint, dizzy or sick",
       "No better after 2 weeks of home treatment, or getting worse",

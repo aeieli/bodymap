@@ -61,7 +61,7 @@
 
 **需确认的说明**
 
-- [ ] redFlags：研究稿“发作比以往更频繁、更久，或在静息时出现（可能是不稳定型心绞痛）”在 NHS 页属于 111 紧急建议而不是 999，已移到 seeDoctorSoon；NHS 页没有“不稳定型心绞痛”一词，已去掉。医生可能认为静息发作应列为急症，请确认。
+- [ ] 2026-12 安全修订：“已确诊心绞痛，但发作比以前更重、更频繁、更久，或休息时也发作”从 seeDoctorSoon 移到 redFlags。NHS 放在 111；美国心脏协会写不稳定型心绞痛可能需要急诊治疗以防心梗。按急症列出，请医生确认。
 - [ ] redFlags 第 2 条（第二次用药后 5 分钟仍有症状）出自 NHS 心绞痛治疗子页，已加为来源。NHS 写的是 GTN（硝酸甘油喷剂或片剂），国内常用舌下含服硝酸甘油片，用法以医嘱为准。
 - [ ] pain 为编辑归类：crushing-pain 对应 NHS “tightness, squeezing or pressure”，dull-pain 对应 “like a dull ache”，radiating-pain 对应 999 框里的 “spreads to your left or right arm, neck, jaw, shoulder, stomach or back”。
 - [ ] regions：去掉研究稿的 chest-l（来源只写 chest）；加 shoulder-r 和 arm-r（来源写 shoulders 和 left or right arm）。来源写 neck；本站 neck 区域是颈后，心脏牵涉的颈部痛在颈前，改用 throat（颈前）区域，请确认。epigastrium 和 upper-back 只出自 999 框的扩散部位。
@@ -100,25 +100,26 @@
 - [ ] 突然胸痛或胸口不适一直不消失，感觉像挤压、压迫、烧灼或消化不良
 - [ ] 胸痛扩散到左臂或右臂、颈部、下巴、肩膀、上腹或背部
 - [ ] 胸痛同时出汗、恶心、头晕眼花或气短
+- [ ] 已确诊心绞痛，但发作比以前更重、更频繁、持续更久，或在休息时也发作
 
 **尽快就医**
 
 - [ ] 怀疑自己有心绞痛
 - [ ] 胸痛或其他心绞痛症状时有时无
-- [ ] 已确诊心绞痛，但发作比以前更重、更频繁、持续更久，或在休息时也发作
 
 **来源**
 
 - NHS: Angina: https://www.nhs.uk/conditions/angina/
 - NHS: Angina treatment: https://www.nhs.uk/conditions/angina/treatment/
 - 默沙东诊疗手册大众版：冠心病心绞痛: https://www.msdmanuals.cn/home/Heart-and-Blood-Vessel-Disorders/Coronary-Artery-Disease/Stable-Angina
+- 美国心脏协会：心绞痛: https://www.heart.org/en/health-topics/heart-attack/angina-chest-pain
 
 ### 急性心肌梗死（心脏病发作）（`myocardial-infarction`）
 
 **需确认的说明**
 
 - [ ] redFlags：按 NHS 心脏病发作症状页的 999 框重写。研究稿“胸痛伴大汗、气短、晕厥或面色苍白发灰”拆成来源写法（严重呼吸困难；嘴唇或皮肤苍白、发青、发灰；晕倒无反应）。
-- [ ] seeDoctorSoon：NHS 把“胸痛同时恶心呕吐”和“胸痛同时心跳异常”放在 111 紧急建议而不是 999。医生可能认为胸痛伴呕吐应列为急症，请确认。
+- [ ] 2026-12 安全修订：原 seeDoctorSoon 三条（突然比平时更喘；胸痛同时恶心或呕吐；胸痛同时心跳异常）移到 redFlags。NHS 把后两条放在 111，但美国心脏协会把恶心、心跳快或不齐、气短都列为心脏病发作的警示信号，要求立即拨打急救电话。心梗页不该让人等到第二天。
 - [ ] pain：删去研究稿的 referred-pain，来源只写“扩散/放射”，没有区分牵涉痛。burning-pain 是对 NHS “indigestion-like… a burning feeling in your chest” 的归类；crushing-pain 对应 “crushing or squeezing”。
 - [ ] regions：去掉 chest-l（来源写胸部正中）。epigastrium 依据默沙东“少数表现为腹痛，可能被误认为消化不良”。来源写 neck；本站 neck 区域是颈后，心脏牵涉的颈部痛在颈前，改用 throat（颈前）区域，请确认。
 - [ ] signs 第 5 条：默沙东写糖尿病患者也属于更可能无胸痛的人群，未写进正文以保持简短，医生可考虑加回。
@@ -126,6 +127,7 @@
 - [ ] pain：来源只写痛“扩散到”手臂、颈、下巴、背。按本站定义归为牵涉痛（心脏→左肩、左臂内侧、下颌），替换了 radiating-pain。请确认。
 - [ ] exams 依据默沙东大众版：心电图最先做，同时抽血查肌钙蛋白并复查，再按需做超声心动图和冠脉造影。
 - [ ] pain 程度/起病/持续：依据 NHS 心脏病发作症状页（挤压样胸痛，可传到手臂、颈部、下巴；有的像消化不良、胸口烧灼），起病 sudden，持续“不到一小时”“几个小时”。程度 2–10 分为编者估计：NHS 未给分值；老人和糖尿病患者心梗可能只有轻微不适，故下限放到 2 分，不按“剧痛”收窄。
+- [ ] 2026-12 安全修订：burning-pain 的动画位置从上腹（epigastrium）改到胸口正中（chest-center）：所依据的 NHS 原文是“胸口烧灼”（a burning feeling in your chest）。画在上腹时，胸痛页按感觉分组的“像火烧的胸痛”一组漏掉了心梗，只剩反流和肋间神经痛，正是读者区分烧心和心梗的时候。regions 仍保留 epigastrium（默沙东：少数表现为腹痛）。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -157,9 +159,6 @@
 - [ ] 呼吸非常困难：大口喘气、像被噎住，或说不出话
 - [ ] 嘴唇或皮肤苍白、发青或发灰
 - [ ] 病人晕倒、叫不醒或反应不正常；没有正常呼吸时立即开始心肺复苏
-
-**尽快就医**
-
 - [ ] 突然比平时更喘
 - [ ] 胸痛同时恶心或呕吐
 - [ ] 胸痛同时感到心跳很快、很慢、漏跳或扑腾
@@ -168,6 +167,7 @@
 
 - NHS: Heart attack symptoms: https://www.nhs.uk/conditions/heart-attack/symptoms/
 - 默沙东诊疗手册大众版：急性冠脉综合征（心脏病发作；心肌梗死；不稳定型心绞痛）: https://www.msdmanuals.cn/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction
+- 美国心脏协会：心脏病发作的警示信号: https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack
 
 ### 心房颤动（房颤）（`atrial-fibrillation`）
 
@@ -698,7 +698,7 @@
 
 - [ ] pain 反跳痛：研究稿未核实，NHS 页面没有。已由默沙东大众版支持，原文意思是医生按压右下腹有触痛，松手后疼痛急剧增加。这是医生查体时的体征，读者自己通常无法判断。
 - [ ] redFlags 第 1 条：NHS 999 列表写的是“腹部剧痛”；“痛一度减轻后变成满肚子剧痛”来自同一页面对阑尾破裂的描述，两者合并成一条。
-- [ ] seeDoctorSoon 两条来自 NHS 紧急预约全科医生或 111 的条目。
+- [ ] 2026-12 安全修订：seeDoctorSoon 两条（腹痛逐渐加重或一直不消；腹痛转移到右下腹）移到 redFlags，seeDoctorSoon 现为空。NHS 放在 urgent GP / 111；本站把阑尾炎定为急症，疑似阑尾炎要当天到医院检查，国内一般直接看急诊外科。请医生确认。
 - [ ] 默沙东指出有典型症状的人不到一半，老人和孕妇的痛和压痛常不明显。
 - [ ] exams 依据默沙东大众版：先查腹部，拿不准时做 CT 或超声（儿童优先超声），白细胞常升高但不能确诊。
 - [ ] pain 程度/起病/持续：依据 NHS 阑尾炎页，痛从肚脐周围开始，几个小时后移到右下腹并加重，故起病 hours，持续“几个小时”“几天（不到一周）”。程度 3–10 分：痛会越来越重，但孕妇、小孩和老人的痛可能较轻，下限 3 分为编者估计。
@@ -731,9 +731,6 @@
 - [ ] 腹部剧痛，包括痛一度减轻后又变成满肚子剧痛、一动就痛（阑尾可能已破裂）
 - [ ] 意识混乱，皮肤发花或比平时苍白（可能是败血症）
 - [ ] 呼吸困难
-
-**尽快就医**
-
 - [ ] 腹痛逐渐加重，或一直不消
 - [ ] 腹痛转移到右下腹
 
@@ -954,7 +951,7 @@
 
 - [ ] redFlags 来自 NHS Call 999 / A&E 框；seeDoctorSoon 来自 Urgent: urgent GP / 111 框。
 - [ ] urgency soon：典型的憩室炎（持续腹痛加发热）落在 NHS urgent GP / 111 框里。departments 急诊放第三，国内急性腹痛发热多数人直接去急诊。
-- [ ] regions 只用 llq。NHS 写少数人痛在右侧；东亚人群右侧结肠憩室较多，右侧憩室炎容易和阑尾炎混淆。加 rlq 会让右下腹的症状排序和 rlq-pain 的页面文案（finder.test、seo.test 固定为只见于阑尾炎）改变，留给医生决定是否加 rlq 和右下腹痛
+- [ ] 2026-12 安全修订：regions 加 rlq：本病已链接右下腹痛（默沙东专业版：亚洲人右侧憩室病更常见）。不加时，在三维人体上点右下腹会把憩室炎筛掉。
 - [ ] exams 依据 NHS：抽血或留大便，CT 确诊并排除其他病，肠镜或乙状结肠镜看肠内。肠镜通常在急性炎症消退后做，这一点来源没写，请确认。
 - [ ] icd11 未填：不确定结肠憩室炎的编码。
 - [ ] 病程（整个病，pain 为空时代替疼痛条目用于按症状查的三问排序；估计值，待医生审核）：NHS 憩室病和憩室炎页说剧烈、持续的肚子痛，越来越重或不消退要打 111，剧烈腹痛伴呕吐、腹胀或不能排便排气要打 999。来源没写起病快慢和病程，hours 和持续时间为编者估计；程度下限 4 对应“剧烈”但放宽。
@@ -1011,10 +1008,9 @@
 - [ ] redFlags 来自 NIDDK“立即就医”列表（胸、下巴、脖子或手臂痛，呼吸困难，呕血，柏油样黑便，持续剧烈腹痛）。NIDDK 写的是 see a doctor right away，没有写打急救电话；列为 redFlags 是编辑判断。
 - [ ] seeDoctorSoon 来自 NHS Non-urgent: See a GP 列表和 NIDDK 其余“立即就医”条目（吞咽痛、频繁呕吐、消瘦或没胃口、长期腹胀、黄疸）。NHS 页没有 999 或 111 框。
 - [ ] pain 烧灼痛依据 NIDDK“上腹烧灼感”；程度、起病、持续时间为编者按常见病程估计（饭后发作几小时，反复几周到几个月）。
-- [ ] regions luq 是任务指定，NIDDK 只写 upper abdomen。
+- [ ] 2026-12 安全修订：删除左上腹痛的症状链接和 luq 区域。NIDDK 只写上腹痛，罗马 IV 标准把功能性消化不良的痛和烧灼定在上腹正中，没有偏左的依据；把它列为左上腹痛的原因，给了读者来源不支持的定位。
 - [ ] exams：两个来源都没写检查。幽门螺杆菌检测和胃镜（排除溃疡等病变后才能诊断功能性消化不良）按国内常规列出，请确认。
 - [ ] 中文名用“功能性消化不良”。NHS 的 Indigestion 页覆盖所有消化不良，范围更大；请医生确认中文名和来源范围是否匹配。
-- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：左上腹痛。本病 regions 已含 luq；来源写上腹痛，没写偏左偏右。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -1022,7 +1018,6 @@
 - [ ] 腹胀：吃几口就饱，或吃得不多却撑得难受；胀气、打嗝
 - [ ] 恶心呕吐：恶心
 - [ ] 烧心反酸：可同时有烧心，但烧心和消化不良是两回事
-- [ ] 左上腹痛：上腹不舒服，可偏左，多在吃喝之后
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -1064,7 +1059,7 @@
 **需确认的说明**
 
 - [ ] 来源是 NHS Hernia 总页的腹股沟疝部分。先抓的 NHS Inguinal hernia repair 页只讲手术，未引用。
-- [ ] seeDoctorSoon 来自 NHS Urgent: 111 框（有疝，同时痛、腹胀、恶心呕吐、呕血、便秘、发热、突然糊涂）。页面没有 999 框。国内把嵌顿疝或绞窄疝（鼓包变硬、推不回去、剧痛、呕吐）当急诊处理，NHS 这一页只放在 111。医生如认为应列为 redFlags 并改 urgency，需要一个写明急诊的来源。“呕血”放在 111 档是照 NHS 原样，请确认。
+- [ ] 2026-12 安全修订：seeDoctorSoon 原七条（疝的地方痛、腹胀、恶心呕吐、呕血、排不出大便、发热、突然糊涂）改写：卡住的疝单列为 redFlags 第 1 条；腹胀、恶心呕吐、排不出大便合为第 2 条，发热第 3 条，呕血第 4 条，突然糊涂第 5 条。依据 NIDDK 腹股沟疝页：鼓包突然变大、推不回去、发热、发红、突然剧痛或压痛、肠梗阻表现（腹痛、腹胀、恶心、呕吐）是疝卡住或绞窄的表现，要立即就医，绞窄疝会危及生命。seeDoctorSoon 只留“不是突然剧痛、还能推回去”的疝痛。urgency 仍为 routine：没有并发症的疝是普通门诊。
 - [ ] pain 留空：NHS 只写疝的地方痛和腿发沉下坠，没有描述疼痛性质。
 - [ ] exams：NHS 只写全科医生可能转诊做检查，没写是什么检查。腹股沟疝多数靠查体诊断，只列查体；如需超声，请医生补充。
 - [ ] sex 未设：女性也会得腹股沟疝。NHS 页没写哪些人更容易得。
@@ -1090,22 +1085,23 @@
 - [ ] 挂号科室（按先后）：普外科
 - [ ] 常做检查（常先做的在前）：医生查体
 
-**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 疝的地方突然很痛或一碰就痛，鼓包突然变大、发红，或以前能推回去、现在推不回去（疝可能卡住了）
+- [ ] 有疝，同时肚子胀、恶心或呕吐，或排不出大便
+- [ ] 有疝，同时发热，或一阵冷一阵热、发抖
+- [ ] 呕血，或吐出像咖啡渣的东西
+- [ ] 突然糊涂
 
 **尽快就医**
 
-- [ ] 疝的地方或周围痛
-- [ ] 肚子胀
-- [ ] 恶心或呕吐
-- [ ] 呕血，或吐出像咖啡渣的东西
-- [ ] 排不出大便
-- [ ] 发热，或一阵冷一阵热、发抖
-- [ ] 突然糊涂
+- [ ] 疝的地方或周围痛，但不是突然剧痛，鼓包也还能推回去
 
 **来源**
 
 - NHS: Hernia: https://www.nhs.uk/conditions/hernia/
 - 默沙东诊疗手册大众版：腹股沟疝: https://www.msdmanuals.cn/home/Digestive-Disorders/Gastrointestinal-Emergencies/Inguinal-Hernia
+- 美国国立糖尿病、消化和肾脏疾病研究所：腹股沟疝: https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia
 
 ## 4. 肝、胆和胰
 
@@ -1168,7 +1164,7 @@
 **需确认的说明**
 
 - [ ] pain 新增 sharp-pain：研究稿认为没有对应词，只标了放射痛；本站 sharp-pain 定义为“锐痛（刀割样痛）”，正好对应 NHS sharp or knife-like。
-- [ ] regions 删除 luq：NHS 写“肚子一侧”，没说左侧。
+- [ ] 2026-12 安全修订：regions 加回 luq：本病已链接左上腹痛，MedlinePlus 急性胰腺炎页写主要的痛在上腹偏左或正中。不加时，在三维人体上点左上腹会把急性胰腺炎筛掉。
 - [ ] regions upper-back：NHS 写 back，没分上背和下背，归为 upper-back 是编辑分类。
 - [ ] vitals heart-rate：心跳快是 NHS 999 条件之一；body-temperature：发热是 NHS 紧急预约或 111 的条件。
 - [ ] 只开了 NHS 一个来源；默沙东大众版急性胰腺炎页未打开。
@@ -1177,6 +1173,7 @@
 - [ ] departments：胆源性胰腺炎常转肝胆外科，酒精性等多在消化内科住院，请确认顺序。
 - [ ] pain 程度/起病/持续：依据 NHS 急性胰腺炎页，突然出现剧烈腹痛，持续不退，故起病 sudden，持续“几个小时”“几天（不到一周）”。程度 4–10 分：来源说剧痛，下限放宽到 4 分是编者估计（老人症状可能不典型），请医生确认。
 - [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：左上腹痛。NHS 写痛可在上腹、肚子一侧或满肚子。
+- [ ] 2026-12 安全修订：seeDoctorSoon 两条（突然剧烈腹痛一直不消或反复；突然剧烈腹痛伴发热或发冷发抖）移到 redFlags。NHS 放在 urgent GP / 111；本站把急性胰腺炎定为急症，突然剧烈腹痛不消、伴发热时不应等到第二天，属编辑判断，请医生确认。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -1204,9 +1201,6 @@
 - [ ] 突然剧烈腹痛，伴腹胀一直不消或反复出现
 - [ ] 突然剧烈腹痛，伴心跳很快或呼吸困难
 - [ ] 突然剧烈腹痛，肚脐周围、腰部或大腿外上侧皮肤发青，像淤青
-
-**尽快就医**
-
 - [ ] 突然剧烈腹痛，一直不消或反复发作
 - [ ] 突然剧烈腹痛，伴发热，或一阵冷一阵热、发抖
 
@@ -1214,6 +1208,7 @@
 
 - NHS: Acute pancreatitis: https://www.nhs.uk/conditions/acute-pancreatitis/
 - 默沙东诊疗手册大众版：急性胰腺炎: https://www.msdmanuals.cn/home/Digestive-Disorders/Pancreatitis/Acute-Pancreatitis
+- MedlinePlus：急性胰腺炎: https://medlineplus.gov/ency/article/000287.htm
 
 ### 急性病毒性肝炎（甲肝、乙肝等）（`acute-hepatitis`）
 
@@ -1272,21 +1267,22 @@
 
 **需确认的说明**
 
-- [ ] 研究稿 redFlags 两条（剧痛难忍、发热寒战）移到 seeDoctorSoon：NHS 列为紧急预约全科医生或 111，没有 999 条目。临床上结石合并感染发热可能需要急诊，请医生确认是否应升为急症信号；升级需要一个写明急诊的来源。
+- [ ] 2026-12 安全修订：seeDoctorSoon 两条（痛得非常厉害；发热或发冷发抖）移到 redFlags，seeDoctorSoon 现为空。欧洲泌尿外科学会指南写结石堵住的肾合并尿路感染是泌尿科急症，常需紧急引流。NHS 把这两条放在 111；“痛得非常厉害”一并升为急症是编辑判断（多数人肾绞痛剧烈时直接去急诊）。
 - [ ] signs 血尿：研究稿未核实，NHS 页面没有。已由默沙东大众版小知识页“尿色深或血尿”支持。
 - [ ] pain colic：NHS 写痛 come and go，剧痛和较轻的痛交替；默沙东写“非常严重，并且反复发作”。归为绞痛是编辑分类。
 - [ ] 默沙东尿路结石主页面（/home/kidney-and-urinary-tract-disorders/stones-in-the-urinary-tract/...）本次访问返回 404，改用小知识页。
 - [ ] pain：来源写痛从腰侧向下传到腹股沟。按本站定义归为牵涉痛（肾和输尿管→下腹、腹股沟），替换了 radiating-pain。请确认。
 - [ ] exams 依据默沙东大众版：尿液分析，CT 最准，超声无辐射可替代。
-- [ ] urgency 为 soon，departments 把急诊放第二：绞痛剧烈时多数人直接去急诊。本病 redFlags 为空，请医生考虑补充（例如绞痛同时发热寒战，或尿量明显减少）。
 - [ ] pain：绞痛和牵涉痛都画在左侧（flank-l 传到 groin），因为模型的 groin 区域在身体左侧。
 - [ ] pain 程度/起病/持续：依据 NHS 肾结石页，较大的结石会剧痛，痛时重时轻甚至暂停，结石可能要几周才排出，故程度 3–10 分，持续“几个小时”“几天（不到一周）”“一周以上”。起病 sudden 为编者按肾绞痛常见表现估计，NHS 未写起病快慢。
 - [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：左下腹痛。默沙东英文版写痛可沿腹部向下传到腹股沟。
 - [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：右下腹痛。同上；右侧输尿管结石是右下腹痛的常见鉴别。
 - [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：腹股沟痛。NHS 写痛可传到大腿根内侧（groin）。
 - [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：睾丸痛。NHS 和默沙东英文版都写痛可传到睾丸。
-- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：尿痛。默沙东英文版写结石下行时尿急，合并感染时排尿烧灼或痛并发冷发热；NHS 结石页把高烧或发抖列为当天就医。说明里写明发烧要当天就医。
+- [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：尿痛。默沙东英文版写结石下行时尿急，合并感染时排尿烧灼或痛并发冷发热；NHS 结石页把高烧或发抖列为当天就医。说明里原写“发烧要当天就医”；2026-12 安全修订改为“发烧发冷要马上去急诊”，与 redFlags 一致。
 - [ ] 2026-12 departments 末尾加了肾内科：取石在泌尿外科；反复长结石时查原因、防复发可在肾内科看。编者按国内门诊习惯填写，请确认。
+- [ ] 2026-12 安全修订：urgency 仍为 soon，departments 把急诊放第二：典型肾绞痛先止痛、再查结石；剧痛或发热按 redFlags 去急诊。
+- [ ] 2026-12 安全修订：regions 加 llq、rlq：本病已链接左下腹痛、右下腹痛（输尿管结石的痛从侧腰传到同侧下腹）。不加时，在三维人体上点左下腹或右下腹会把肾结石筛掉。动画仍画在左侧侧腰，未改。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -1298,7 +1294,7 @@
 - [ ] 右下腹痛：一侧侧腰痛，向下传到这一侧的下腹和大腿根，一阵一阵
 - [ ] 腹股沟痛：痛从侧腰向下传到大腿根内侧
 - [ ] 睾丸痛：痛可向下传到睾丸一带
-- [ ] 尿痛：结石走到膀胱附近时可尿痛、尿急；同时发烧发冷要当天就医
+- [ ] 尿痛：结石走到膀胱附近时可尿痛、尿急；同时发烧发冷要马上去急诊
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -1311,18 +1307,17 @@
 - [ ] 挂号科室（按先后）：泌尿外科、急诊科、肾内科
 - [ ] 常做检查（常先做的在前）：尿常规、泌尿系超声、泌尿系 CT 平扫
 
-**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
-
-**尽快就医**
+**立即就医信号（拨打 120 或去急诊）**
 
 - [ ] 痛得非常厉害
-- [ ] 发热，或一阵冷一阵热、发抖
+- [ ] 发热，或一阵冷一阵热、发抖：结石堵住又合并感染，要马上处理
 
 **来源**
 
 - NHS: Kidney stones: https://www.nhs.uk/conditions/kidney-stones/
 - 默沙东诊疗手册大众版：小知识：尿路结石（肾结石）: https://www.msdmanuals.cn/home/quick-facts-kidney-and-urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract-kidney-stones
 - 默沙东诊疗手册大众版：肾结石（肾绞痛）: https://www.msdmanuals.cn/home/Urinary-Tract-Disorders/Stones-in-the-Urinary-Tract/Stones-in-the-Urinary-Tract
+- 欧洲泌尿外科学会：尿石症指南: https://uroweb.org/guidelines/urolithiasis/chapter/guidelines
 
 ### 尿路感染（膀胱炎、肾盂肾炎）（`uti`）
 
@@ -1571,7 +1566,7 @@
 
 **需确认的说明**
 
-- [ ] redFlags：原研究“关节突然红、肿、热并伴发热”是编者补充，骨关节炎两页 NHS 均无急症框，已删除。NHS 化脓性关节炎页把这组表现列为 urgent GP / 111（不是 999），因此改放 seeDoctorSoon，并注明是关节感染而非骨关节炎本身。
+- [ ] 2026-12 安全修订：关节感染一条从 seeDoctorSoon 移到 redFlags，去掉“要尽快就医”。NHS 化脓性关节炎页写怀疑关节感染要紧急就医（urgent GP / 111），没有写 999。关节感染耽误几天会毁坏关节，伴发冷发抖时还可能是败血症，按急症列出是编辑判断，请医生确认。
 - [ ] pain：原研究“酸痛”已删除，来源未描述；保留“压痛”，对应 NHS 症状页 joint tenderness。
 - [ ] signs：原研究“多见于 45 岁以上”和“用得越多越痛”已删除，NHS 两页均未给出年龄界限，只说风险随年龄增加；痛与活动的关系改为 NHS 原意“时好时坏，与活动量和天气有关”以及“膝盖走路时最痛”。
 - [ ] seeDoctorSoon 第 1 条：NHS 原文是正文“症状持续应看 GP”，不是紧急框。
@@ -1596,12 +1591,13 @@
 - [ ] 挂号科室（按先后）：骨科、风湿免疫科、康复医学科
 - [ ] 常做检查（常先做的在前）：医生查体、关节 X 光片
 
-**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 一个关节突然剧痛，关节周围肿、皮肤颜色变了、难以活动，或关节痛同时发烧、忽冷忽热发抖：可能是关节感染（化脓性关节炎）
 
 **尽快就医**
 
 - [ ] 骨关节炎的症状持续存在
-- [ ] 一个关节突然剧痛，关节周围肿、皮肤颜色变了、难以活动，或关节痛同时发烧、忽冷忽热发抖：可能是关节感染（化脓性关节炎），要尽快就医
 
 **来源**
 
@@ -1615,7 +1611,7 @@
 **需确认的说明**
 
 - [ ] redFlags：原研究把“高热或寒战（可能是关节感染）”列为急症信号，NHS 痛风页没有 999/急诊框，原文属于 urgent GP / 111，已移到 seeDoctorSoon。
-- [ ] seeDoctorSoon 第 3 条：默沙东大众版原文为“应致电医生或前往急诊科”，介于尽快就医与急诊之间，编辑放在 seeDoctorSoon，请医生决定是否升为 redFlags。
+- [ ] 2026-12 安全修订：seeDoctorSoon 第 2、3 条（关节越来越痛越肿并发高烧或发冷发抖；体温超过 38.3°C、寒战等）移到 redFlags；默沙东原文为“致电医生或前往急诊科”。NHS 化脓性关节炎页写怀疑关节感染要紧急就医（urgent GP / 111），没有写 999。关节感染耽误几天会毁坏关节，伴发冷发抖时还可能是败血症，按急症列出是编辑判断，请医生确认。
 - [ ] pain：“压痛”是对默沙东“活动或触到关节时疼痛更难忍受”的归类。
 - [ ] signs：“常在夜里发作”来自默沙东大众版；默沙东写最初几次发作持续 7 至 10 天，NHS 写 1 到 2 周，正文采用 NHS 数字。
 - [ ] exams：默沙东以关节液里找到尿酸盐结晶为确诊依据，血尿酸单独不能诊断；按国内就诊顺序把血尿酸放首位，请确认。departments：国内痛风在风湿免疫科和内分泌科都看，部分医院有痛风专病门诊。urgency 为 soon：指急性发作。
@@ -1641,18 +1637,20 @@
 - [ ] 挂号科室（按先后）：风湿免疫科、内分泌科
 - [ ] 常做检查（常先做的在前）：血尿酸、关节穿刺抽液、肌骨超声、关节 X 光片
 
-**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 关节痛和肿越来越重，同时发高烧或忽冷忽热发抖，或恶心、吃不下东西：可能是关节内感染
+- [ ] 体温超过 38.3°C、寒战，或出现虚弱、呕吐、皮疹、气短等严重症状
 
 **尽快就医**
 
 - [ ] 第一次出现痛风症状
-- [ ] 关节痛和肿越来越重，同时发高烧或忽冷忽热发抖，或恶心、吃不下东西：可能是关节内感染
-- [ ] 体温超过 38.3°C、寒战，或出现虚弱、呕吐、皮疹、气短等严重症状
 
 **来源**
 
 - NHS: Gout: https://www.nhs.uk/conditions/gout/
 - 默沙东诊疗手册大众版：痛风: https://www.msdmanuals.cn/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout
+- NHS: Septic arthritis: https://www.nhs.uk/conditions/septic-arthritis/
 
 ### 足底筋膜炎（`plantar-fasciitis`）
 
@@ -1962,7 +1960,7 @@
 
 - [ ] 来源：NHS 颈痛页没有写落枕或斜颈的名称，只写“睡觉时脖子卡在别扭的位置”是原因之一。主要内容依据澳大利亚政府健康网站 healthdirect 的 Torticollis 页。NICE CKS 急性斜颈页（403）和 patient.info（403）本次都无法访问。
 - [ ] regions：scapula 和 occiput 是任务要求。healthdirect 写落枕“可引起头痛”，可勉强支持 occiput；本次读到的来源都没有写痛会传到肩胛骨，scapula 没有来源，请医生确认或删除。
-- [ ] seeDoctorSoon：前四条来自 healthdirect“可能是更严重原因、需要尽快就医”的列表（发热、流口水、嗓子痛、呼吸困难、吞咽困难、视力变化、四肢感觉或活动变化），“发凉”来自 NHS See a GP 框的“胳膊发凉”；后两条为 healthdirect see a doctor 和 NHS See a GP。redFlags 为空：两个来源都没有把这些列为 999 / 000。呼吸困难放在 seeDoctorSoon 偏轻，请医生考虑是否升为 redFlags。
+- [ ] 2026-12 安全修订：seeDoctorSoon 前两条（发热，或同时嗓子痛、吞咽困难、流口水；呼吸困难）移到 redFlags。healthdirect 写这些要尽快就医，没有写 000；脖子发硬伴发热要排除脑膜炎，吞咽困难、流口水伴发热可能是颈部深处感染，会压到气道，呼吸困难本身就是急症。升级是编辑判断，请医生确认。
 - [ ] pain：healthdirect 写“肌肉痉挛或抽筋”，标为痉挛痛（cramping-pain）。severity 3–6 为编者估计；onset hours 依据“睡觉姿势别扭后出现”，属编者推断；duration 依据“7 到 10 天内好转”。
 - [ ] exams：两个来源都没有写检查，只标查体。icd11：没有把握的编码，未填。
 - [ ] msd：中文为默沙东“颈痛”和“颈痛和背痛概述”（match-msd.mjs PINNED），没有落枕专题；先天性斜颈和颈部肌张力障碍是别的病，不能用。
@@ -1983,12 +1981,13 @@
 - [ ] 挂号科室（按先后）：骨科、康复医学科、疼痛科
 - [ ] 常做检查（常先做的在前）：医生查体
 
-**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
-
-**尽快就医**
+**立即就医信号（拨打 120 或去急诊）**
 
 - [ ] 发热，或同时嗓子痛、吞咽困难、流口水比平时多
 - [ ] 呼吸困难
+
+**尽快就医**
+
 - [ ] 看东西有变化
 - [ ] 手臂或腿的感觉或活动有变化，比如发麻、刺麻、发凉或无力
 - [ ] 越来越痛，或 7 到 10 天仍不见好
@@ -2051,6 +2050,7 @@
 - [ ] icd11：不确定髋关节骨关节炎的 ICD-11 编码，未填。
 - [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：膝盖痛（新症状页）。signs 已写痛可往下传到膝盖。
 - [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：腹股沟痛（新症状页）。signs 已写痛多在大腿根（腹股沟）。
+- [ ] 2026-12 安全修订：“髋痛同时发热、忽冷忽热发抖或全身不舒服”从 seeDoctorSoon 移到 redFlags。NHS Hip pain 放在 111。NHS 化脓性关节炎页写怀疑关节感染要紧急就医（urgent GP / 111），没有写 999。关节感染耽误几天会毁坏关节，伴发冷发抖时还可能是败血症，按急症列出是编辑判断，请医生确认。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -2075,12 +2075,12 @@
 - [ ] 摔倒或受伤后髋部剧痛
 - [ ] 腿不能走路，或不能承重
 - [ ] 受伤后髋部或腿发麻、刺麻或没有感觉
+- [ ] 髋痛同时发热、忽冷忽热发抖或全身不舒服
 
 **尽快就医**
 
 - [ ] 没有摔倒或受伤，髋部却突然剧痛
 - [ ] 髋部肿起来、摸着发烫，或周围皮肤颜色变了
-- [ ] 髋痛同时发热、忽冷忽热发抖或全身不舒服
 - [ ] 髋痛影响日常活动或睡觉，越来越重或反复出现，或在家处理 2 周仍不见好
 - [ ] 早上起床后髋部发僵超过 30 分钟
 
@@ -2090,6 +2090,7 @@
 - NHS: Osteoarthritis symptoms: https://www.nhs.uk/conditions/osteoarthritis/symptoms/
 - AAOS OrthoInfo: Osteoarthritis of the Hip: https://www.orthoinfo.org/en/diseases--conditions/osteoarthritis-of-the-hip/
 - 默沙东诊疗手册大众版：骨关节炎: https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Joint-Disorders/Osteoarthritis-OA
+- NHS: Septic arthritis: https://www.nhs.uk/conditions/septic-arthritis/
 
 ### 大转子疼痛综合征（髋外侧滑囊炎）（`greater-trochanteric-pain`）
 
@@ -2102,6 +2103,7 @@
 - [ ] redFlags 来自 NHS Hip pain 的 999 框（针对外伤和骨折）。seeDoctorSoon 第 1 条来自 NHS Hip pain 的 urgent GP / 111 框；第 2–4 条来自 NHS Bursitis 的 See a GP 框（提示滑囊感染等）。
 - [ ] exams：NHS Bursitis 写查体，有时抽液、验血或做扫描；NHS Lanarkshire 未写诊断方法。肌骨超声为编者按国内常用做法补充，请确认。
 - [ ] icd11：不确定编码，未填。NICE CKS 本病页抓取时返回 403，未使用。
+- [ ] 2026-12 安全修订：“髋痛同时发热，或忽冷忽热发抖”从 seeDoctorSoon 移到 redFlags。NHS Hip pain 放在 111。NHS 化脓性关节炎页写怀疑关节感染要紧急就医（urgent GP / 111），没有写 999。关节感染耽误几天会毁坏关节，伴发冷发抖时还可能是败血症，按急症列出是编辑判断，请医生确认。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -2125,11 +2127,11 @@
 - [ ] 摔倒或受伤后髋部剧痛
 - [ ] 腿不能走路，或不能承重
 - [ ] 受伤后髋部或腿发麻、刺麻或没有感觉
+- [ ] 髋痛同时发热，或忽冷忽热发抖
 
 **尽快就医**
 
 - [ ] 髋部肿起来、摸着发烫，或周围皮肤颜色变了
-- [ ] 髋痛同时发热，或忽冷忽热发抖
 - [ ] 髋部动不了，或关节剧痛，像刀割或过电一样
 - [ ] 自己处理 1 到 2 周仍不好，或越来越重
 
@@ -2139,13 +2141,14 @@
 - NHS: Bursitis: https://www.nhs.uk/conditions/bursitis/
 - NHS Lanarkshire: Greater Trochanteric Pain Syndrome (GTPS): https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/greater-trochanteric-pain-syndrome/
 - 默沙东诊疗手册大众版：黏液囊炎: https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Muscle-Bursa-and-Tendon-Disorders/Bursitis
+- NHS: Septic arthritis: https://www.nhs.uk/conditions/septic-arthritis/
 
 ### 跟腱炎（跟腱病）（`achilles-tendinopathy`）
 
 **需确认的说明**
 
 - [ ] 来源：nhs.uk 的跟腱病页（/conditions/achilles-tendinopathy/）抓取时返回 404，改用 NHS Heel pain 和 NHS Lanarkshire 的跟腱病页。
-- [ ] seeDoctorSoon 第 1–4 条来自 NHS Heel pain 的 urgent 111 框（该框同时针对足跟骨折）；NHS Lanarkshire 对疑似跟腱断裂写“打 111 或尽快去急诊”。按 NHS 主站定为 seeDoctorSoon；是否把疑似跟腱断裂升为 redFlags 请医生决定。第 5–6 条来自 Heel pain 的 See a GP 框。
+- [ ] 2026-12 安全修订：seeDoctorSoon 第 1、2 条（受伤时听到“啪”一声后剧痛；走不了路、踮不起脚或上不了楼梯）移到 redFlags。NHS Heel pain 把这些放在 111（提示足跟骨折或踝骨折），NHS Lanarkshire 对疑似跟腱断裂写打 111 或尽快去急诊。跟腱断裂和骨折要当天评估，按急症列出是编辑判断。其余 111 条（小腿和脚踝肿、青；痛得头晕想吐）仍在 seeDoctorSoon。
 - [ ] pain：NHS Lanarkshire 写跟腱发热、压痛 → 压痛，画在 heel。来源未写疼痛性质，未加刺痛、酸痛。
 - [ ] pain 病程：onset gradual 依据 NHS Lanarkshire“gradual onset”；duration weeks/months 依据“6 个月到一年好转”；severity 2–5 为编者按常见病程估计。
 - [ ] regions：NHS Heel pain 写跟腱炎的痛可延伸到脚踝和小腿，收 calf；跟腱本身多在脚跟上方，本站画在 heel。
@@ -2170,12 +2173,13 @@
 - [ ] 挂号科室（按先后）：骨科、康复医学科
 - [ ] 常做检查（常先做的在前）：医生查体、肌骨超声
 
-**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
-
-**尽快就医**
+**立即就医信号（拨打 120 或去急诊）**
 
 - [ ] 受伤时听到“啪”的一声，脚后跟或小腿后面突然剧痛（可能是跟腱断了）
 - [ ] 走不了路、踮不起脚，或上不了楼梯
+
+**尽快就医**
+
 - [ ] 小腿和脚踝又肿又青
 - [ ] 痛得头晕、想吐或快要晕倒
 - [ ] 在家处理 2 周仍不见好，或越来越重
@@ -2365,6 +2369,7 @@
 - [ ] exams：默沙东写没有检查能证实偏头痛，靠症状和神经系统查体；头颅 MRI 只用于新出现或与以往不同的头痛。
 - [ ] pain 程度/起病/持续：依据 NHS 偏头痛页，一跳一跳的头痛可能很重，一次通常 4 小时到 3 天，有人每周几次，故持续“几个小时”“几天（不到一周）”“反复一个月以上”。程度 3–9 分和起病 hours 为编者估计：NHS 只说头痛前几小时到两天可有疲倦等早期症状；突然出现的极剧烈头痛属 redFlags。
 - [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：天旋地转。默沙东英文版偏头痛页写先兆可包括眩晕（vertigo），有的人主要表现为眩晕。
+- [ ] 2026-12 安全修订：天旋地转的说明改写：原文“部分人的先兆或发作是天旋地转”把前庭性偏头痛说成先兆。国际头痛协会 ICHD-3 把前庭性偏头痛单列，其眩晕发作一般不属于先兆；眩晕作为先兆只见于脑干先兆偏头痛。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -2373,7 +2378,7 @@
 - [ ] 看东西模糊：发作前可有先兆：眼前锯齿线或闪光
 - [ ] 手脚发麻：先兆也可以是发麻或针刺感
 - [ ] 头晕
-- [ ] 天旋地转（眩晕）：部分人的先兆或发作是天旋地转
+- [ ] 天旋地转（眩晕）：有的人会反复天旋地转，和偏头痛有关（前庭性偏头痛）；这种眩晕一般不算先兆，只有少见的一类偏头痛会以眩晕作先兆
 
 **疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
 
@@ -2408,6 +2413,7 @@
 - NHS: Migraine: https://www.nhs.uk/conditions/migraine/
 - NHS: Meningitis: https://www.nhs.uk/conditions/meningitis/
 - 默沙东诊疗手册大众版：偏头痛: https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Headaches/Migraines
+- 国际头痛协会：ICHD-3 A1.6.6 前庭性偏头痛: https://ichd-3.org/appendix/a1-migraine/a1-6-episodic-syndromes-that-may-be-associated-with-migraine/a1-6-6-vestibular-migraine/
 
 ### 紧张型头痛（`tension-headache`）
 
@@ -2420,6 +2426,7 @@
 - [ ] redFlags：“脖子发硬、按压不褪色的皮疹”取自 NHS 脑膜炎页。
 - [ ] exams：默沙东写没有特异检查，依据头痛描述和查体诊断。
 - [ ] pain 程度/起病/持续：依据 NHS 紧张型头痛页，一般还能照常做事，每次至少 30 分钟，有时几天，一周几次要看医生，故程度 1–5 分，持续“不到一小时”“几个小时”“几天（不到一周）”“反复一个月以上”。起病 hours 为编者估计，NHS 未写。
+- [ ] 2026-12 安全修订：seeDoctorSoon 第 1 条拆开：“剧烈头痛同时手脚发麻或无力”移到 redFlags，其余（吃东西下巴痛、视物模糊或重影、头皮触痛）留在 seeDoctorSoon。NHS 头痛页把这几项都放在 111；美国疾控中心把突然手脚发麻或无力列为脑卒中征兆，要求立即拨打急救电话。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -2447,10 +2454,11 @@
 - [ ] 嗜睡或意识混乱
 - [ ] 高烧，同时有脑膜炎表现，比如脖子发硬、身上出现用玻璃杯按压也不褪色的皮疹
 - [ ] 头痛同时眼白发红
+- [ ] 剧烈头痛，同时手脚发麻或无力
 
 **尽快就医**
 
-- [ ] 剧烈头痛，同时吃东西时下巴痛、视物模糊或重影、头皮触痛，或手脚发麻无力
+- [ ] 剧烈头痛，同时吃东西时下巴痛、视物模糊或重影，或头皮触痛
 - [ ] 一周头痛几次或很重，吃止痛药、放松都不管用
 - [ ] 痛在头的一侧或前额且一跳一跳，或伴恶心呕吐、怕光怕声：可能是偏头痛等其他类型的头痛
 
@@ -2459,6 +2467,7 @@
 - NHS: Tension headaches: https://www.nhs.uk/conditions/tension-headaches/
 - NHS: Meningitis: https://www.nhs.uk/conditions/meningitis/
 - 默沙东诊疗手册大众版：紧张型头痛: https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Headaches/Tension-Type-Headaches
+- 美国疾控中心：脑卒中的征兆和症状: https://www.cdc.gov/stroke/signs-symptoms/index.html
 
 ### 脑卒中（中风）（`stroke`）
 
@@ -2470,6 +2479,7 @@
 - [ ] 病程（整个病，pain 为空时代替疼痛条目用于按症状查的三问排序；估计值，待医生审核）：NHS 脑卒中症状页说主要症状可能突然出现，过去 24 小时内出现过、即使已经消失也要打急救电话，故 sudden，“不到一小时”“几个小时”；“几天”为编者为来晚的人加的。程度下限 0：症状可能很快消失，痛轻绝不能降低脑卒中的排序。
 - [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：天旋地转。默沙东英文版中风页把突然头晕、失去平衡列为警示症状，并写可出现眩晕。
 - [ ] 2026-12 SEO 补充的症状链接（编者判断，待医生确认）：吞咽困难。默沙东英文版中风页写可出现吞咽困难，并可能把食物吸进肺里。
+- [ ] 2026-12 安全修订：redFlags 加“突然站不稳、走路不稳，或失去平衡”：美国疾控中心的脑卒中征兆第一条是突然走路困难、头晕、失去平衡或协调。原来的 FAST 三条只讲脸、手臂、说话，脸和说话正常、只是突然站不稳的人会漏看。
 
 **症状（会出现在症状查病的结果里）**
 
@@ -2501,11 +2511,13 @@
 - [ ] 两只手臂不能都抬起并保持住
 - [ ] 说话含糊不清或语无伦次
 - [ ] 过去 24 小时内出现过卒中表现，即使现在已经消失，也要拨打 120
+- [ ] 突然站不稳、走路不稳，或失去平衡
 
 **来源**
 
 - NHS: Stroke symptoms: https://www.nhs.uk/conditions/stroke/symptoms/
 - 默沙东诊疗手册大众版：脑卒中（中风）: https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Stroke/Overview-of-Stroke
+- 美国疾控中心：脑卒中的征兆和症状: https://www.cdc.gov/stroke/signs-symptoms/index.html
 
 ### 三叉神经痛（`trigeminal-neuralgia`）
 
@@ -2804,7 +2816,7 @@
 **需确认的说明**
 
 - [ ] redFlags 来自 NHS Call 999 / A&E 框：第一次出现一侧眼皮下垂或瞳孔变小，即使已经确诊丛集性头痛。
-- [ ] seeDoctorSoon 前四条来自 NHS urgent GP / 111 框（页面说这些可能是颞动脉炎），后两条来自 Non-urgent: See a GP 框。
+- [ ] 2026-12 安全修订：“剧烈头痛，同时手脚发麻或无力”从 seeDoctorSoon 移到 redFlags。NHS 放在 111；美国疾控中心把突然手脚发麻或无力列为脑卒中征兆，要求立即拨打急救电话。
 - [ ] pain：NHS 写“尖锐、烧灼或钻透样”的痛，归为锐痛和烧灼痛，都画在眼部。“钻透样”没有对应类型，未单列。程度 8-10 为编者估计（NHS 写痛到坐立不安）；起病突然依据“说来就来”；持续时间依据“每次 15 分钟到 3 小时，持续几周到几个月”。
 - [ ] eye-irritation 的症状名是“眼睛痒、干或流泪”，这里只取流泪。眼皮下垂没有合适的现有症状（facial-droop 是面瘫），只写在 signs。
 - [ ] exams：NHS 写没有专门检查，靠问诊；可能转诊做脑部扫描排除其他病。
@@ -2835,13 +2847,13 @@
 
 - [ ] 第一次出现一侧眼皮下垂
 - [ ] 第一次出现一侧瞳孔比另一侧小
+- [ ] 剧烈头痛，同时手脚发麻或无力
 
 **尽快就医**
 
 - [ ] 剧烈头痛，同时吃东西时下巴痛
 - [ ] 剧烈头痛，同时看东西模糊或重影
 - [ ] 剧烈头痛，同时头皮一碰就痛
-- [ ] 剧烈头痛，同时手脚发麻或无力
 - [ ] 头痛反复发作，普通止痛药没用
 - [ ] 已经确诊，但发作越来越重、越来越长，或平时的治疗不管用了
 
@@ -2849,6 +2861,7 @@
 
 - NHS: Cluster headaches: https://www.nhs.uk/conditions/cluster-headaches/
 - 默沙东诊疗手册大众版：丛集性头痛: https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Headaches/Cluster-Headaches
+- 美国疾控中心：脑卒中的征兆和症状: https://www.cdc.gov/stroke/signs-symptoms/index.html
 
 ### 股外侧皮神经卡压（感觉异常性股痛）（`meralgia-paraesthetica`）
 
@@ -3656,6 +3669,86 @@
 - [ ] 腹股沟痛（疼痛）：别名 大腿根疼、腹股沟疼、大腿根痛、走路大腿根疼
 - [ ] 膝盖后面鼓包（手脚与关节）：别名 腿弯鼓包、腘窝有包、膝盖后面肿、腿窝有个包
 - [ ] 皮肤红肿发烫（皮肤）：别名 皮肤红肿、皮肤发烫、腿上一片红、皮肤肿痛、伤口周围红肿
+
+### 症状页自带的急诊信号
+
+这些信号针对本站没有收录的病，写在症状上（`safety`），排在症状页急诊信号的最前面，不标病名。
+
+#### 右下腹痛（`rlq-pain`）
+
+**需确认的说明**
+
+- [ ] 2026-12 安全修订：本站没有宫外孕和卵巢扭转这两种病，下腹痛的症状页只从已收录的肠道和泌尿病汇总急诊信号，漏掉了这两种急症，所以写在症状上。
+- [ ] 第 1 条：NHS 异位妊娠页写一侧下腹痛、阴道出血、肩尖痛等，可能怀孕时联系全科医生或 111（即使验孕不是阳性）；突然剧痛伴头晕、晕倒、脸色苍白可能是输卵管破裂，打 999。healthdirect 写肚子痛又可能怀孕时去急诊。本站统一写“马上去急诊”，比 NHS 的 111 更急，是编辑判断，请医生确认。
+- [ ] 第 2 条：healthdirect 卵巢扭转页写卵巢扭转是急症，突然剧烈下腹或盆腔痛、尤其伴恶心呕吐时打 000 或直接去急诊。
+- [ ] 加在左下腹痛、右下腹痛、下腹痛和经期腹痛四个症状上：宫外孕的出血和痛容易被当成来月经。
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 可能怀孕了（哪怕还没测或没确定），又出现一侧下腹痛，尤其同时阴道出血、头晕或晕倒：马上去急诊，可能是宫外孕（异位妊娠）
+- [ ] 一侧下腹突然剧痛并且呕吐：可能是卵巢拧转了（卵巢扭转），也要马上去急诊
+
+**来源**
+
+- NHS：异位妊娠: https://www.nhs.uk/conditions/ectopic-pregnancy/
+- healthdirect：卵巢扭转: https://www.healthdirect.gov.au/ovarian-torsion
+
+#### 左下腹痛（`llq-pain`）
+
+**需确认的说明**
+
+- [ ] 2026-12 安全修订：本站没有宫外孕和卵巢扭转这两种病，下腹痛的症状页只从已收录的肠道和泌尿病汇总急诊信号，漏掉了这两种急症，所以写在症状上。
+- [ ] 第 1 条：NHS 异位妊娠页写一侧下腹痛、阴道出血、肩尖痛等，可能怀孕时联系全科医生或 111（即使验孕不是阳性）；突然剧痛伴头晕、晕倒、脸色苍白可能是输卵管破裂，打 999。healthdirect 写肚子痛又可能怀孕时去急诊。本站统一写“马上去急诊”，比 NHS 的 111 更急，是编辑判断，请医生确认。
+- [ ] 第 2 条：healthdirect 卵巢扭转页写卵巢扭转是急症，突然剧烈下腹或盆腔痛、尤其伴恶心呕吐时打 000 或直接去急诊。
+- [ ] 加在左下腹痛、右下腹痛、下腹痛和经期腹痛四个症状上：宫外孕的出血和痛容易被当成来月经。
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 可能怀孕了（哪怕还没测或没确定），又出现一侧下腹痛，尤其同时阴道出血、头晕或晕倒：马上去急诊，可能是宫外孕（异位妊娠）
+- [ ] 一侧下腹突然剧痛并且呕吐：可能是卵巢拧转了（卵巢扭转），也要马上去急诊
+
+**来源**
+
+- NHS：异位妊娠: https://www.nhs.uk/conditions/ectopic-pregnancy/
+- healthdirect：卵巢扭转: https://www.healthdirect.gov.au/ovarian-torsion
+
+#### 下腹痛（`lower-abdominal-pain`）
+
+**需确认的说明**
+
+- [ ] 2026-12 安全修订：本站没有宫外孕和卵巢扭转这两种病，下腹痛的症状页只从已收录的肠道和泌尿病汇总急诊信号，漏掉了这两种急症，所以写在症状上。
+- [ ] 第 1 条：NHS 异位妊娠页写一侧下腹痛、阴道出血、肩尖痛等，可能怀孕时联系全科医生或 111（即使验孕不是阳性）；突然剧痛伴头晕、晕倒、脸色苍白可能是输卵管破裂，打 999。healthdirect 写肚子痛又可能怀孕时去急诊。本站统一写“马上去急诊”，比 NHS 的 111 更急，是编辑判断，请医生确认。
+- [ ] 第 2 条：healthdirect 卵巢扭转页写卵巢扭转是急症，突然剧烈下腹或盆腔痛、尤其伴恶心呕吐时打 000 或直接去急诊。
+- [ ] 加在左下腹痛、右下腹痛、下腹痛和经期腹痛四个症状上：宫外孕的出血和痛容易被当成来月经。
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 可能怀孕了（哪怕还没测或没确定），又出现一侧下腹痛，尤其同时阴道出血、头晕或晕倒：马上去急诊，可能是宫外孕（异位妊娠）
+- [ ] 一侧下腹突然剧痛并且呕吐：可能是卵巢拧转了（卵巢扭转），也要马上去急诊
+
+**来源**
+
+- NHS：异位妊娠: https://www.nhs.uk/conditions/ectopic-pregnancy/
+- healthdirect：卵巢扭转: https://www.healthdirect.gov.au/ovarian-torsion
+
+#### 经期腹痛（`menstrual-pain`）
+
+**需确认的说明**
+
+- [ ] 2026-12 安全修订：本站没有宫外孕和卵巢扭转这两种病，下腹痛的症状页只从已收录的肠道和泌尿病汇总急诊信号，漏掉了这两种急症，所以写在症状上。
+- [ ] 第 1 条：NHS 异位妊娠页写一侧下腹痛、阴道出血、肩尖痛等，可能怀孕时联系全科医生或 111（即使验孕不是阳性）；突然剧痛伴头晕、晕倒、脸色苍白可能是输卵管破裂，打 999。healthdirect 写肚子痛又可能怀孕时去急诊。本站统一写“马上去急诊”，比 NHS 的 111 更急，是编辑判断，请医生确认。
+- [ ] 第 2 条：healthdirect 卵巢扭转页写卵巢扭转是急症，突然剧烈下腹或盆腔痛、尤其伴恶心呕吐时打 000 或直接去急诊。
+- [ ] 加在左下腹痛、右下腹痛、下腹痛和经期腹痛四个症状上：宫外孕的出血和痛容易被当成来月经。
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 可能怀孕了（哪怕还没测或没确定），又出现一侧下腹痛，尤其同时阴道出血、头晕或晕倒：马上去急诊，可能是宫外孕（异位妊娠）
+- [ ] 一侧下腹突然剧痛并且呕吐：可能是卵巢拧转了（卵巢扭转），也要马上去急诊
+
+**来源**
+
+- NHS：异位妊娠: https://www.nhs.uk/conditions/ectopic-pregnancy/
+- healthdirect：卵巢扭转: https://www.healthdirect.gov.au/ovarian-torsion
 
 ## 检查项目
 
@@ -4468,7 +4561,8 @@
 - [ ] 突然出现的剧痛，几分钟内就痛到最厉害
 - [ ] 痛的同时胸口压着闷、喘不上气、出冷汗，或者晕倒
 - [ ] 痛的同时一侧脸歪、手脚无力、说话不清，或者突然糊涂
-- [ ] 痛的同时腿突然发麻、没力气，或者大小便控制不住
+- [ ] 痛的同时腿突然发麻、没力气
+- [ ] 痛的同时下身（外阴、肛门周围）发麻，新出现排尿费劲、尿不出来，或者大小便控制不住
 - [ ] 痛的同时发高烧、冷得发抖
 - [ ] 摔伤或撞伤后痛得厉害，那一处变形或不能动
 
@@ -4477,7 +4571,7 @@
 - [ ] 痛了几天没有好转，或者越来越重
 - [ ] 痛的同时发烧
 - [ ] 夜里痛醒
-- [ ] 痛的地方红、肿、发烫
+- [ ] 痛的地方皮肤红、肿、发烫；红的范围在扩大，或者同时发烧，要当天就去看医生
 
 ## English text (awaiting clinician review)
 
@@ -4539,18 +4633,19 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Sudden chest pain or discomfort that does not go away and feels like squeezing, pressure, burning or indigestion
 - [ ] Chest pain that spreads to your left or right arm, neck, jaw, shoulder, upper belly or back
 - [ ] Chest pain with sweating, nausea, lightheadedness or shortness of breath
+- [ ] You have been diagnosed with angina, but attacks are worse, more frequent or longer than before, or come on while you are resting
 
 **See a doctor soon**
 
 - [ ] You think you might have angina
 - [ ] Chest pain or other angina symptoms that come and go
-- [ ] You have been diagnosed with angina, but attacks are worse, more frequent or longer than before, or come on while you are resting
 
 **Sources**
 
 - NHS: Angina: https://www.nhs.uk/conditions/angina/
 - NHS: Angina treatment: https://www.nhs.uk/conditions/angina/treatment/
 - MSD Manual Consumer Version: Angina in Coronary Artery Disease: https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina
+- American Heart Association: Angina (chest pain): https://www.heart.org/en/health-topics/heart-attack/angina-chest-pain
 
 ### Heart attack (acute myocardial infarction) (`myocardial-infarction`)
 
@@ -4577,9 +4672,6 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Severe difficulty breathing: gasping, choking, or unable to speak
 - [ ] Lips or skin that are pale, blue or gray
 - [ ] The person collapses, cannot be woken, or is not responding normally; if they are not breathing normally, start CPR right away
-
-**See a doctor soon**
-
 - [ ] Suddenly more breathless than usual
 - [ ] Chest pain with nausea or vomiting
 - [ ] Chest pain with a heartbeat that feels very fast, very slow, skipping or fluttering
@@ -4588,6 +4680,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - NHS: Heart attack symptoms: https://www.nhs.uk/conditions/heart-attack/symptoms/
 - MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Myocardial Infarction; Unstable Angina): https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction
+- American Heart Association: Warning signs of a heart attack: https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack
 
 ### Atrial fibrillation (AFib) (`atrial-fibrillation`)
 
@@ -4899,9 +4992,6 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Severe belly pain, including pain that eases for a while and then spreads across the whole belly and hurts with any movement (the appendix may have burst)
 - [ ] Confusion, or skin that is blotchy or paler than usual (possible sepsis)
 - [ ] Difficulty breathing
-
-**See a doctor soon**
-
 - [ ] Belly pain that slowly gets worse or does not go away
 - [ ] Belly pain that moves to the lower right side
 
@@ -4967,9 +5057,6 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Sudden severe belly pain with bloating that does not go away or keeps coming back
 - [ ] Sudden severe belly pain with a very fast heartbeat or difficulty breathing
 - [ ] Sudden severe belly pain with bluish, bruise-like skin around the belly button, on the sides of the body, or on the upper outer thighs
-
-**See a doctor soon**
-
 - [ ] Sudden severe belly pain that does not go away or keeps coming back
 - [ ] Sudden severe belly pain with a fever, or feeling hot and cold with shivering
 
@@ -4977,6 +5064,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - NHS: Acute pancreatitis: https://www.nhs.uk/conditions/acute-pancreatitis/
 - MSD Manual Consumer Version: Acute Pancreatitis: https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis
+- MedlinePlus: Acute pancreatitis: https://medlineplus.gov/ency/article/000287.htm
 
 ### Gastroesophageal reflux disease (heartburn, acid reflux) (`gerd`)
 
@@ -5048,7 +5136,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Lower right abdominal pain: Pain in one side of the back, below the ribs, spreads down to that side of the lower belly and the groin, in waves
 - [ ] Groin pain: The pain spreads down from the side to the inner groin
 - [ ] Testicle pain: The pain can spread down to the area around the testicles
-- [ ] Painful urination: A stone near the bladder can make peeing hurt and feel urgent; with a fever or chills, get help the same day
+- [ ] Painful urination: A stone near the bladder can make peeing hurt and feel urgent; with a fever or chills, go to the emergency department now
 
 **Signs**
 
@@ -5058,16 +5146,17 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Needing to pee often; cloudy, dark or bloody urine
 - [ ] Nausea, vomiting
 
-**See a doctor soon**
+**Get help now (call emergency services or go to the emergency department)**
 
 - [ ] Extremely bad pain
-- [ ] A fever, or feeling hot and cold with shivering
+- [ ] A fever, or feeling hot and cold with shivering: a blocked kidney that is also infected needs treatment straight away
 
 **Sources**
 
 - NHS: Kidney stones: https://www.nhs.uk/conditions/kidney-stones/
 - MSD Manual Consumer Version: Quick Facts: Stones in the Urinary Tract (Kidney Stones): https://www.msdmanuals.com/home/quick-facts-kidney-and-urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract-kidney-stones
 - MSD Manual Consumer Version: Kidney Stones (Renal Colic): https://www.msdmanuals.com/home/urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract
+- European Association of Urology: Urolithiasis guidelines: https://uroweb.org/guidelines/urolithiasis/chapter/guidelines
 
 ### Urinary tract infection (cystitis, pyelonephritis) (`uti`)
 
@@ -5220,10 +5309,13 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Symptoms can come and go, depending on how active you are and even on the weather
 - [ ] More common with age; women, people with obesity, people who have injured the joint, and people with a family history of it are at higher risk
 
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Sudden severe pain in one joint, with swelling around it, a change in skin color and difficulty moving it, or joint pain with a fever or feeling hot and cold with shivering: this may be a joint infection (septic arthritis)
+
 **See a doctor soon**
 
 - [ ] Osteoarthritis symptoms that do not go away
-- [ ] Sudden severe pain in one joint, with swelling around it, a change in skin color and difficulty moving it, or joint pain with a fever or feeling hot and cold with shivering: this may be a joint infection (septic arthritis), so see a doctor as soon as possible
 
 **Sources**
 
@@ -5250,16 +5342,20 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Without treatment, an attack usually lasts 1 to 2 weeks
 - [ ] An illness with a fever, drinking too much alcohol, overeating, dehydration, a joint injury and some medicines can trigger an attack
 
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Joint pain and swelling that are getting worse, together with a high fever or feeling hot and cold with shivering, or nausea and being unable to eat: this may be an infection inside the joint
+- [ ] A temperature above 38.3°C, chills, or serious symptoms such as weakness, vomiting, a rash or shortness of breath
+
 **See a doctor soon**
 
 - [ ] You have gout symptoms for the first time
-- [ ] Joint pain and swelling that are getting worse, together with a high fever or feeling hot and cold with shivering, or nausea and being unable to eat: this may be an infection inside the joint
-- [ ] A temperature above 38.3°C, chills, or serious symptoms such as weakness, vomiting, a rash or shortness of breath
 
 **Sources**
 
 - NHS: Gout: https://www.nhs.uk/conditions/gout/
 - MSD Manual Consumer Version: Gout: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout
+- NHS: Septic arthritis: https://www.nhs.uk/conditions/septic-arthritis/
 
 ### Plantar fasciitis (`plantar-fasciitis`)
 
@@ -5378,7 +5474,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Headache: Often a throbbing pain on one side of the head that gets worse when you move, lasting 4 hours to 3 days; light and sound are hard to bear
 - [ ] Blurred vision: An attack may start with a warning sign (aura): zigzag lines or flashing lights
 - [ ] Numbness or tingling in hands or feet: The aura can also be numbness or pins and needles
-- [ ] Room spinning (vertigo): For some people the aura or the attack is a spinning feeling
+- [ ] Room spinning (vertigo): Some people have spinning attacks linked to migraine (vestibular migraine). These are usually not an aura; spinning is part of the aura only in a rarer type of migraine
 
 **Signs**
 
@@ -5410,6 +5506,7 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Migraine: https://www.nhs.uk/conditions/migraine/
 - NHS: Meningitis: https://www.nhs.uk/conditions/meningitis/
 - MSD Manual Consumer Version: Migraine: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/migraines
+- International Headache Society: ICHD-3 A1.6.6 Vestibular migraine: https://ichd-3.org/appendix/a1-migraine/a1-6-episodic-syndromes-that-may-be-associated-with-migraine/a1-6-6-vestibular-migraine/
 
 ### Tension-type headache (`tension-headache`)
 
@@ -5436,10 +5533,11 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Drowsiness or confusion
 - [ ] A high fever with signs of meningitis, such as a stiff neck or a rash that does not fade when you press a glass against it
 - [ ] A headache with a red white of the eye
+- [ ] A severe headache with numbness or weakness in an arm or leg
 
 **See a doctor soon**
 
-- [ ] A severe headache with jaw pain when eating, blurred or double vision, a tender scalp, or numbness or weakness in the arms or legs
+- [ ] A severe headache with jaw pain when eating, blurred or double vision, or a tender scalp
 - [ ] Headaches several times a week, or severe headaches, that painkillers and relaxing do not help
 - [ ] Throbbing pain on one side of the head or in the forehead, or headaches with nausea, vomiting, or sensitivity to light and sound: this may be migraine or another type of headache
 
@@ -5448,6 +5546,7 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Tension headaches: https://www.nhs.uk/conditions/tension-headaches/
 - NHS: Meningitis: https://www.nhs.uk/conditions/meningitis/
 - MSD Manual Consumer Version: Tension-Type Headaches: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches
+- CDC: Signs and symptoms of stroke: https://www.cdc.gov/stroke/signs-symptoms/index.html
 
 ### Stroke (`stroke`)
 
@@ -5477,11 +5576,13 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] The person cannot lift both arms and keep them there
 - [ ] Slurred or garbled speech
 - [ ] Stroke signs at any time in the past 24 hours: call emergency services even if they have gone
+- [ ] Sudden loss of balance, or being unable to stand or walk steadily
 
 **Sources**
 
 - NHS: Stroke symptoms: https://www.nhs.uk/conditions/stroke/symptoms/
 - MSD Manual Consumer Version: Stroke: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke
+- CDC: Signs and symptoms of stroke: https://www.cdc.gov/stroke/signs-symptoms/index.html
 
 ### Trigeminal neuralgia (`trigeminal-neuralgia`)
 
@@ -6073,10 +6174,13 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] It is common in young people and is usually not linked to an earlier neck injury
 - [ ] It usually gets better within 7 to 10 days
 
-**See a doctor soon**
+**Get help now (call emergency services or go to the emergency department)**
 
 - [ ] A fever, or also a sore throat, trouble swallowing or more drooling than usual
 - [ ] Trouble breathing
+
+**See a doctor soon**
+
 - [ ] Changes in vision
 - [ ] Changes in feeling or movement in the arms or legs, such as numbness, pins and needles, a cold arm or weakness
 - [ ] Pain that gets worse, or is no better after 7 to 10 days
@@ -6393,7 +6497,6 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Bloating: Feeling full after a few bites, or uncomfortably full after a small meal; bloating and burping
 - [ ] Nausea and vomiting: Feeling sick
 - [ ] Heartburn and acid reflux: Heartburn can come with it, but heartburn and indigestion are two different problems
-- [ ] Upper left belly pain: Upper belly discomfort, can be more on the left, mostly after eating or drinking
 
 **Signs**
 
@@ -6482,20 +6585,23 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] A large hernia may look uncomfortable but may not hurt
 - [ ] The usual treatment is surgery to repair it; a hernia that causes no symptoms is sometimes watched first
 
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] The hernia suddenly becomes very painful or tender, the bulge suddenly gets bigger or turns red, or it no longer goes back in when it used to (the hernia may be stuck)
+- [ ] A hernia with a bloated tummy, feeling or being sick, or being unable to poo
+- [ ] A hernia with a high temperature, or feeling hot and cold with shivering
+- [ ] Vomiting blood, or vomit that looks like coffee grounds
+- [ ] Sudden confusion
+
 **See a doctor soon**
 
-- [ ] Pain in or around the hernia
-- [ ] A bloated tummy
-- [ ] Feeling or being sick
-- [ ] Vomiting blood, or vomit that looks like coffee grounds
-- [ ] Being unable to poo
-- [ ] A high temperature, or feeling hot and cold with shivering
-- [ ] Sudden confusion
+- [ ] Pain in or around the hernia, when it did not come on suddenly or severely and the bulge still goes back in
 
 **Sources**
 
 - NHS: Hernia: https://www.nhs.uk/conditions/hernia/
 - MSD Manual Consumer Version: Inguinal Hernia: https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia
+- NIDDK: Inguinal hernia: https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia
 
 ### Testicular torsion (`testicular-torsion`)
 
@@ -6555,13 +6661,13 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] A drooping eyelid on one side for the first time
 - [ ] The pupil of one eye smaller than the other for the first time
+- [ ] A severe headache with numbness or weakness in the arms or legs
 
 **See a doctor soon**
 
 - [ ] A severe headache with jaw pain when eating
 - [ ] A severe headache with blurred or double vision
 - [ ] A severe headache with a sore scalp
-- [ ] A severe headache with numbness or weakness in the arms or legs
 - [ ] Headaches that keep coming back and painkillers do not help
 - [ ] You have been diagnosed but the headaches are getting worse, lasting longer, or your usual treatment is not working
 
@@ -6569,6 +6675,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - NHS: Cluster headaches: https://www.nhs.uk/conditions/cluster-headaches/
 - MSD Manual Consumer Version: Cluster Headaches: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches
+- CDC: Signs and symptoms of stroke: https://www.cdc.gov/stroke/signs-symptoms/index.html
 
 ### Giant cell arteritis (temporal arteritis) (`giant-cell-arteritis`)
 
@@ -6629,12 +6736,12 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Severe hip pain after a fall or injury
 - [ ] You cannot walk or put weight on your leg
 - [ ] Tingling or loss of feeling in your hip or leg after an injury
+- [ ] Hip pain with a high temperature, feeling hot and shivery, or feeling generally unwell
 
 **See a doctor soon**
 
 - [ ] Severe hip pain that started suddenly, without a fall or injury
 - [ ] The hip is swollen or feels hot, or the skin around it has changed colour
-- [ ] Hip pain with a high temperature, feeling hot and shivery, or feeling generally unwell
 - [ ] Hip pain that stops normal activities or affects sleep, keeps getting worse or coming back, or is no better after 2 weeks of home care
 - [ ] Hip stiffness lasting more than 30 minutes after waking up
 
@@ -6644,6 +6751,7 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Osteoarthritis symptoms: https://www.nhs.uk/conditions/osteoarthritis/symptoms/
 - AAOS OrthoInfo: Osteoarthritis of the Hip: https://www.orthoinfo.org/en/diseases--conditions/osteoarthritis-of-the-hip/
 - MSD Manual Consumer Version: Osteoarthritis (OA): https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa
+- NHS: Septic arthritis: https://www.nhs.uk/conditions/septic-arthritis/
 
 ### Greater trochanteric pain syndrome (outer hip pain) (`greater-trochanteric-pain`)
 
@@ -6666,11 +6774,11 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Severe hip pain after a fall or injury
 - [ ] You cannot walk or put weight on your leg
 - [ ] Tingling or loss of feeling in your hip or leg after an injury
+- [ ] Hip pain with a high temperature, or feeling hot, cold or shivery
 
 **See a doctor soon**
 
 - [ ] The hip is swollen or feels hot, or the skin around it has changed colour
-- [ ] Hip pain with a high temperature, or feeling hot, cold or shivery
 - [ ] You cannot move the joint, or the pain is very severe, sharp or shooting
 - [ ] No better, or getting worse, after 1 to 2 weeks of looking after it yourself
 
@@ -6680,6 +6788,7 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Bursitis: https://www.nhs.uk/conditions/bursitis/
 - NHS Lanarkshire: Greater Trochanteric Pain Syndrome (GTPS): https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/greater-trochanteric-pain-syndrome/
 - MSD Manual Consumer Version: Bursitis: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis
+- NHS: Septic arthritis: https://www.nhs.uk/conditions/septic-arthritis/
 
 ### Achilles tendinopathy (`achilles-tendinopathy`)
 
@@ -6699,10 +6808,13 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Most common between 30 and 50, and more common in men; more likely after a sudden increase in activity, and with being overweight, diabetes, inflammatory arthritis such as rheumatoid arthritis, long-term steroid tablets, some fluoroquinolone antibiotics, smoking, or very flat, hard shoes
 - [ ] Most people improve within 6 months of following the advice; some take up to a year
 
-**See a doctor soon**
+**Get help now (call emergency services or go to the emergency department)**
 
 - [ ] You heard a snap or pop when you were injured and had sudden severe pain at the back of the heel or calf (the tendon may have torn)
 - [ ] You cannot walk, stand on your toes or climb stairs
+
+**See a doctor soon**
+
 - [ ] Swelling and bruising in the calf and ankle
 - [ ] The pain makes you feel faint, dizzy or sick
 - [ ] No better after 2 weeks of home treatment, or getting worse
@@ -7331,7 +7443,8 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Sudden, severe pain that reaches its worst within minutes
 - [ ] Pain with a heavy or tight chest, trouble breathing, a cold sweat, or fainting
 - [ ] Pain with a drooping face, weakness in an arm or leg, slurred speech, or sudden confusion
-- [ ] Pain with sudden numbness or weakness in the legs, or losing control of your bladder or bowels
+- [ ] Pain with sudden numbness or weakness in the legs
+- [ ] Pain with numbness around your genitals or bottom, new trouble starting to pee or not being able to pee, or losing control of your bladder or bowels
 - [ ] Pain with a high fever and shaking chills
 - [ ] Bad pain after a fall or a blow, with the area out of shape or unable to move
 
@@ -7340,7 +7453,7 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Pain that has not improved after a few days, or keeps getting worse
 - [ ] Pain with a fever
 - [ ] Pain that wakes you at night
-- [ ] The painful area is red, swollen and hot
+- [ ] The painful skin is red, hot and swollen; if the redness is spreading, or you also have a fever, see a doctor today
 
 ### Symptoms
 
@@ -7426,6 +7539,54 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Groin pain: also searched as groin hurts, pain in groin, pain where the leg meets the body, groin pain when walking
 - [ ] Lump behind the knee: also searched as swelling behind the knee, bulge behind the knee, lump at the back of the knee
 - [ ] Red, hot, swollen skin: also searched as skin red and hot, swollen painful skin, red patch on the leg, red skin around a cut
+
+#### Lower right abdominal pain: emergency signs for causes this site does not cover (`rlq-pain`)
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] You might be pregnant (even if you have not done a test or are not sure) and have pain low down on one side of your belly, especially with vaginal bleeding, dizziness or fainting: go to the emergency department now. It can be a pregnancy growing outside the womb (ectopic pregnancy)
+- [ ] Sudden, severe pain low down on one side of your belly with vomiting: it can be a twisted ovary (ovarian torsion), which is also an emergency. Go to the emergency department now
+
+**Sources**
+
+- NHS: Ectopic pregnancy: https://www.nhs.uk/conditions/ectopic-pregnancy/
+- healthdirect: Ovarian torsion: https://www.healthdirect.gov.au/ovarian-torsion
+
+#### Lower left abdominal pain: emergency signs for causes this site does not cover (`llq-pain`)
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] You might be pregnant (even if you have not done a test or are not sure) and have pain low down on one side of your belly, especially with vaginal bleeding, dizziness or fainting: go to the emergency department now. It can be a pregnancy growing outside the womb (ectopic pregnancy)
+- [ ] Sudden, severe pain low down on one side of your belly with vomiting: it can be a twisted ovary (ovarian torsion), which is also an emergency. Go to the emergency department now
+
+**Sources**
+
+- NHS: Ectopic pregnancy: https://www.nhs.uk/conditions/ectopic-pregnancy/
+- healthdirect: Ovarian torsion: https://www.healthdirect.gov.au/ovarian-torsion
+
+#### Lower abdominal pain: emergency signs for causes this site does not cover (`lower-abdominal-pain`)
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] You might be pregnant (even if you have not done a test or are not sure) and have pain low down on one side of your belly, especially with vaginal bleeding, dizziness or fainting: go to the emergency department now. It can be a pregnancy growing outside the womb (ectopic pregnancy)
+- [ ] Sudden, severe pain low down on one side of your belly with vomiting: it can be a twisted ovary (ovarian torsion), which is also an emergency. Go to the emergency department now
+
+**Sources**
+
+- NHS: Ectopic pregnancy: https://www.nhs.uk/conditions/ectopic-pregnancy/
+- healthdirect: Ovarian torsion: https://www.healthdirect.gov.au/ovarian-torsion
+
+#### Period pain: emergency signs for causes this site does not cover (`menstrual-pain`)
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] You might be pregnant (even if you have not done a test or are not sure) and have pain low down on one side of your belly, especially with vaginal bleeding, dizziness or fainting: go to the emergency department now. It can be a pregnancy growing outside the womb (ectopic pregnancy)
+- [ ] Sudden, severe pain low down on one side of your belly with vomiting: it can be a twisted ovary (ovarian torsion), which is also an emergency. Go to the emergency department now
+
+**Sources**
+
+- NHS: Ectopic pregnancy: https://www.nhs.uk/conditions/ectopic-pregnancy/
+- healthdirect: Ovarian torsion: https://www.healthdirect.gov.au/ovarian-torsion
 
 ### Medical tests
 

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '../i18n/content';
+import { ENABLED_LOCALES } from '../i18n/locales';
 import { byFeeling, departmentLanding, departmentRole, doctorAdvice, examLanding, mergeSigns, symptomLanding, tally } from './landing';
 
 const content = loadContent('zh');
@@ -109,7 +110,7 @@ describe('byFeeling', () => {
 
   it('groups chest pain causes by how the pain feels in the chest', () => {
     expect(groupOf('chest-pain', 'crushing-pain')).toEqual(expect.arrayContaining(['angina', 'myocardial-infarction']));
-    expect(groupOf('chest-pain', 'burning-pain')).toContain('gerd');
+    expect(groupOf('chest-pain', 'burning-pain')).toEqual(expect.arrayContaining(['gerd', 'myocardial-infarction']));
     expect(groupOf('chest-pain', 'sharp-pain')).toContain('costochondritis');
   });
 
@@ -143,5 +144,23 @@ describe('byFeeling', () => {
       const groups = feelings(s.id);
       if (groups.length > 0) expect(groups.length).toBeGreaterThanOrEqual(2);
     }
+  });
+});
+
+describe('symptom safety notes', () => {
+  it('put the pregnancy and twisted-ovary signs first in the emergency list of one-sided lower belly pain, in every language', () => {
+    for (const locale of ENABLED_LOCALES) {
+      const localized = loadContent(locale);
+      for (const id of ['llq-pain', 'rlq-pain']) {
+        const s = localized.symptoms.find((x) => x.id === id)!;
+        const own = s.safety?.redFlags ?? [];
+        expect(own.length, `${locale} ${id}`).toBe(2);
+        const emergency = symptomLanding(s, localized, locale).emergency;
+        expect(emergency.slice(0, own.length)).toEqual(own.map((text) => ({ text, diseases: [] })));
+      }
+    }
+    expect(symptom('llq-pain').safety!.redFlags.join()).toMatch(/宫外孕.*卵巢/);
+    const en = loadContent('en').symptoms.find((x) => x.id === 'rlq-pain')!;
+    expect(en.safety!.redFlags.join()).toMatch(/pregnant.*emergency department now.*twisted ovary/s);
   });
 });

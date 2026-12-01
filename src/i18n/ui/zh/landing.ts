@@ -59,6 +59,7 @@ export const landing = {
     ctaTitle: '在症状查询里继续缩小范围',
     ctaNote: '加上痛起来的样子和别的不舒服，看哪种病更像',
     soonTitle: '出现这些，当天或第二天看医生',
+    safetySources: '急诊信号里没有标病名的几条，说的是本站还没有收录的病，依据：',
   },
   department: {
     role: {

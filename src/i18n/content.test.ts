@@ -49,6 +49,18 @@ describe('localized content', () => {
     expect(() => localize(base, 'en', overlays)).toThrow(/en\/diseases\/hypertension: redFlags has 2 items, the source has 3/);
   });
 
+  it('translates a symptom safety note sign for sign, and only where the source has one', () => {
+    const missing = english();
+    delete missing.symptoms['llq-pain']!.safety;
+    expect(() => localize(base, 'en', missing)).toThrow(/en\/symptoms\/llq-pain: safety must be given exactly when the source has it/);
+    const short = english();
+    (short.symptoms['rlq-pain']!.safety as { redFlags: string[] }).redFlags.pop();
+    expect(() => localize(base, 'en', short)).toThrow(/en\/symptoms\/rlq-pain: safety\.redFlags has 1 items, the source has 2/);
+    const en = loadContent('en').symptoms.find((s) => s.id === 'llq-pain')!;
+    expect(en.safety!.sources.map((s) => s.title)).toEqual(['NHS: Ectopic pregnancy', 'healthdirect: Ovarian torsion']);
+    expect(en.safety!.review).toEqual(base.symptoms.find((s) => s.id === 'llq-pain')!.safety!.review);
+  });
+
   it('rejects a Chinese MSD link in another language', () => {
     const overlays = english();
     (overlays.diseases.hypertension!.msd as Record<string, string>).consumer = 'https://www.msdmanuals.cn/home/x';

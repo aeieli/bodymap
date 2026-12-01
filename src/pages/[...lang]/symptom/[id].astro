@@ -78,8 +78,10 @@ const departmentItems = page.departments.map(({ item, count }) => ({
 }));
 const painChips = (symptom.painTypes ?? []).map((id) => painById.get(id)!).map((p) => ({ href: `/pain/${p.id}/`, label: t.painChip(p.plain.card, p.name) }));
 
-// The finder narrows by region too, but only when the symptom sits in one place someone can point at.
-const onlyRegion = symptom.regions.length === 1 && PICKABLE_REGIONS.includes(symptom.regions[0]!) ? symptom.regions[0]! : null;
+// The finder narrows by region too, but only for a pain that sits in one place someone can point at: the region filter
+// drops every disease without that region, and a symptom such as nausea is not felt where its diseases are.
+const onlyRegion =
+  symptom.group === 'pain' && symptom.regions.length === 1 && PICKABLE_REGIONS.includes(symptom.regions[0]!) ? symptom.regions[0]! : null;
 const finder = localePath(locale, finderHref({ symptoms: [symptom.id], region: onlyRegion }));
 const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
 ---
@@ -143,6 +145,19 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
 
     <div class="footnotes" data-foot>
       <DerivedSources diseases={diseases} />
+      {
+        symptom.safety && (
+          <p class="safety-sources">
+            {t.safetySources}
+            {symptom.safety.sources.map((source, i) => (
+              <>
+                {landing.linkSep(i, symptom.safety!.sources.length)}
+                <a href={source.url} rel="noopener">{source.title}</a>
+              </>
+            ))}
+          </p>
+        )
+      }
       <PageTrust />
     </div>
 
@@ -234,6 +249,13 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
     display: flex;
     flex-direction: column;
     gap: 8px;
+  }
+
+  .safety-sources {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--muted);
   }
 
   .cta {
