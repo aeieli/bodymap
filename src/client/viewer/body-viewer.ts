@@ -187,6 +187,8 @@ export class BodyViewer implements Surface {
   private highlightSpots: HotSpot[] = [];
   /** A steady pattern's level, gliding to the new level when only the level or the breathing rate changed. */
   private readonly steadyLevel = spring(0);
+  /** How far a newly chosen pattern's light has come up; it fades in rather than switching on. */
+  private readonly patternLight = spring(1);
   /** Camera angles during a drag, for the release velocity; the spin that carries on after the finger lifts. */
   private dragSamples: { ms: number; theta: number; phi: number }[] | null = null;
   private spin: { theta: number; phi: number } | null = null;
@@ -250,6 +252,7 @@ export class BodyViewer implements Surface {
     this.usedAtMs = performance.now();
     if (this.retune(pattern)) return;
     this.pattern = pattern;
+    if (!this.reducedMotion && this.visibleRatio > 0) Object.assign(this.patternLight, spring(0));
     this.fixedView = null;
     this.patternChanged();
     this.applyVisibility();
@@ -546,6 +549,11 @@ export class BodyViewer implements Surface {
     if (this.controls?.update()) changed = true;
     if (this.dragSamples) this.sampleDrag();
     if (this.stepLights(dt)) changed = true;
+    if (this.patternLight.value < 1) {
+      stepSpring(this.patternLight, 1, dt, SPRING.light);
+      if (1 - this.patternLight.value < LIGHT_EPSILON) Object.assign(this.patternLight, spring(1));
+      changed = true;
+    }
     if (this.pattern?.kind === 'steady' && this.steadyLevel.value !== this.pattern.level) {
       stepSpring(this.steadyLevel, this.pattern.level, dt, SPRING.light);
       if (Math.abs(this.steadyLevel.value - this.pattern.level) < LIGHT_EPSILON) Object.assign(this.steadyLevel, spring(this.pattern.level));
@@ -623,6 +631,8 @@ export class BodyViewer implements Surface {
     } else {
       this.spots = this.stills;
     }
+    const light = this.patternLight.value;
+    if (light < 1) this.spots = this.spots.map((spot) => ({ ...spot, intensity: spot.intensity * light }));
     if (this.highlightSpots.length > 0) this.spots = [...this.spots, ...this.highlightSpots];
     const pulse = this.pulseSpot();
     if (pulse) this.spots = [...this.spots, pulse];
