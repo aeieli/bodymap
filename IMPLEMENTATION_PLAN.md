@@ -44,9 +44,11 @@
 **Tests**: 浏览器验收截图。
 **Status**: In Progress。4a 三维查看器已完成：`src/client/viewer/`、`src/components/BodyViewer.astro`、`/dev/pain-gallery/`，说明见 `docs/viewer.md`。页面尚未接入。
 
-## Stage 5: 部署准备
-**Goal**: 部署说明、sitemap、robots、免责声明。真正部署和绑定域名需要用户确认。
-**Status**: Not Started
+## Stage 5: 搜索引擎收录
+**Goal**: 让百度、Google、Bing、搜狗、360 都能收录：按搜索问法建的症状、科室、检查页，结构化数据，sitemap 和 robots，分享图，信任信息，构建后检查。真正部署、注册站长平台和推送需要用户操作。
+**Success Criteria**: `npm test`、`npm run check`、`npm run build`、`npm run check:pages` 通过；静态 HTML 含正文和 JSON-LD；每个公开页面在 sitemap 里、离首页不超过三次点击。
+**Tests**: 落地页数据（`src/lib/landing.test.ts`）、标题描述长度与唯一性、JSON-LD 形状、sitemap、lastmod、`check:pages` 每条规则的反例（`scripts/seo/site-rules.test.ts`）、分享图尺寸和大小、百度推送的节流与停止条件。
+**Status**: Complete。70 个症状页、23 个科室页、56 个检查页和三个目录页、关于本站页；共 242 个公开网址。说明和上线后要做的事见 `docs/seo.md`，页面截图在 `docs/img/seo/`。
 
 ## Stage 4b: 真实页面
 **Goal**: 按 `docs/design/*.dc.html`（Claude Design 画布 https://claude.ai/artifact/7SooUadXHiC2G9mZPwNzdz 的导出）实现首页、按症状查、疾病页、疼痛词典、目录、身体数值页。设计稿里所有 2D 人体剪影都换成 three.js 实时渲染的 3D 模型。查询流程只用大白话和动画，医学术语只作小字。版权收进 © 图标弹层。

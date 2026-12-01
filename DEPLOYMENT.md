@@ -39,6 +39,6 @@ npx wrangler deploy
 
 - `wrangler.jsonc` sets the Worker name, the assets directory, and the custom domain. `not_found_handling: "404-page"` serves `dist/404.html` with status 404 for unknown paths.
 - `public/_headers` marks the hashed files under `/_astro/` as immutable for one year. HTML pages keep Cloudflare's default revalidation, so a new deploy is visible at once.
-- `public/robots.txt` allows all crawlers.
+- `public/robots.txt` allows all crawlers except on `/dev/` and names the sitemap index. `docs/seo.md` describes the sitemaps and the search engine setup.
 
 Astro copies everything in `public/` into `dist/` unchanged.
