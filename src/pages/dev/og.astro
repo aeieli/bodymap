@@ -40,7 +40,7 @@ for (const d of content.diseases) {
   };
 }
 for (const s of content.symptoms) {
-  const page = symptomLanding(s, content);
+  const page = symptomLanding(s, content, 'zh');
   const names = page.diseases.map((d) => shortName(d.name));
   cards[`symptom/${s.id}`] = {
     title: [s.name, seo('zh').symptomHeading(s).slice(s.name.length)],

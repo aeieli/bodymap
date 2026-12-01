@@ -1,15 +1,19 @@
 ---
+import { localePath, splitLocale } from '../../i18n/locales';
+
 interface Props {
+  /** `href` is a language-neutral path. */
   items: readonly { href: string; label: string }[];
 }
 const { items } = Astro.props;
+const { locale } = splitLocale(Astro.url.pathname);
 ---
 
 <ul class="chips">
   {
     items.map((item) => (
       <li>
-        <a href={item.href}>{item.label}</a>
+        <a href={localePath(locale, item.href)}>{item.label}</a>
       </li>
     ))
   }

@@ -1,4 +1,6 @@
 ---
+import { splitLocale } from '../../i18n/locales';
+import { ui } from '../../i18n/ui';
 import type { Attributed } from '../../lib/landing';
 import { shortName } from '../../lib/names';
 
@@ -17,6 +19,7 @@ const { tone, title, signs, empty, credit = true } = Astro.props;
 const SHOWN = 6;
 const shown = signs.length > SHOWN + 2 ? signs.slice(0, SHOWN) : signs;
 const folded = signs.slice(shown.length);
+const t = ui(splitLocale(Astro.url.pathname).locale).landing.signs;
 ---
 
 <div class="signs" data-tone={tone}>
@@ -28,18 +31,18 @@ const folded = signs.slice(shown.length);
           {shown.map((sign) => (
             <li>
               {sign.text}
-              {credit && <span class="from">（{sign.diseases.map((d) => shortName(d.name)).join('、')}）</span>}
+              {credit && <span class="from">{t.from(sign.diseases.map((d) => shortName(d.name)))}</span>}
             </li>
           ))}
         </ul>
         {folded.length > 0 && (
           <details>
-            <summary>还有 {folded.length} 条</summary>
+            <summary>{t.more(folded.length)}</summary>
             <ul>
               {folded.map((sign) => (
                 <li>
                   {sign.text}
-                  {credit && <span class="from">（{sign.diseases.map((d) => shortName(d.name)).join('、')}）</span>}
+                  {credit && <span class="from">{t.from(sign.diseases.map((d) => shortName(d.name)))}</span>}
                 </li>
               ))}
             </ul>

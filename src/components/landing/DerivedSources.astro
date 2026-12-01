@@ -1,5 +1,7 @@
 ---
 import type { Disease } from '../../domain/types';
+import { localePath, splitLocale } from '../../i18n/locales';
+import { ui } from '../../i18n/ui';
 import { shortName } from '../../lib/names';
 import { publishers } from '../../lib/sources';
 
@@ -9,17 +11,19 @@ interface Props {
 }
 const { diseases } = Astro.props;
 const names = publishers(diseases.flatMap((d) => d.sources));
+const { locale } = splitLocale(Astro.url.pathname);
+const t = ui(locale).landing;
 ---
 
 <p class="derived">
-  本页汇总自{diseases.length === 1 ? '' : `这 ${diseases.length} 个`}疾病页：{
+  {t.derived.before(diseases.length)}{
     diseases.map((d, i) => (
       <>
-        {i > 0 && '、'}
-        <a href={`/credits/#disease-${d.id}`}>{shortName(d.name)}的参考来源</a>
+        {t.linkSep(i, diseases.length)}
+        <a href={localePath(locale, `/credits/#disease-${d.id}`)}>{t.derived.link(shortName(d.name))}</a>
       </>
     ))
-  }。来源包括{names.join('、')}。
+  }{t.derived.after(names)}
 </p>
 
 <style>

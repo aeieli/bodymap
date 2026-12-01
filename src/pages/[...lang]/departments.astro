@@ -14,22 +14,24 @@ export const getStaticPaths = () => langParams();
 const { locale } = Astro.props as { locale: Locale };
 
 const { index } = loadContent(locale);
-const crumbs = [{ name: '挂号科室', path: '/departments/' }];
+const { terms, site, directory } = ui(locale);
+const t = directory.departments;
+const crumbs = [{ name: site.links.departments, path: '/departments/' }];
 const entries = DEPARTMENT_IDS.map((id) => {
-  const diseases = byUrgency(index.byDepartment.get(id) ?? []);
-  const shown = diseases.slice(0, 3).map((d) => shortName(d.name)).join('、');
-  return { href: `/department/${id}/`, label: ui(locale).terms.departments[id], hint: `${diseases.length} 种病：${shown}${diseases.length > 3 ? ' 等' : ''}` };
+  const diseases = byUrgency(index.byDepartment.get(id) ?? [], locale);
+  const shown = diseases.slice(0, 3).map((d) => shortName(d.name));
+  return { href: `/department/${id}/`, label: terms.departments[id], hint: t.hint(shown, diseases.length) };
 });
 ---
 
 <Layout
-  title={`挂号科室：${DEPARTMENT_IDS.length} 个科室各看什么病`}
-  description={`不知道挂哪个科？急诊科、心血管内科、消化内科、神经内科、骨科等 ${DEPARTMENT_IDS.length} 个门诊科室，各自常看哪些病、这些病有哪些症状、常做哪些检查，以及哪些情况别等门诊、直接去急诊。`}
+  title={t.title(DEPARTMENT_IDS.length)}
+  description={t.description(DEPARTMENT_IDS.length)}
   current="disease"
   crumbs={crumbs}
   schema={{ type: 'CollectionPage' }}
 >
-  <IndexPage crumbs={crumbs} heading="挂号科室" lede="按国内医院挂号时的科室名称排列。一种病常有几个科能看，每个科的页面都写清它是首选还是也可以挂。">
+  <IndexPage crumbs={crumbs} heading={site.links.departments} lede={t.lede}>
     <IndexGroup entries={entries} />
   </IndexPage>
 </Layout>

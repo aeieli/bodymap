@@ -1,4 +1,5 @@
 ---
+import { localePath, splitLocale } from '../../i18n/locales';
 import { ui } from '../../i18n/ui';
 import type { Disease } from '../../domain/types';
 import { shortName } from '../../lib/names';
@@ -17,6 +18,7 @@ interface Props {
   rows: readonly DiseaseRow[];
 }
 const { rows } = Astro.props;
+const { locale } = splitLocale(Astro.url.pathname);
 ---
 
 <ul class="rows">
@@ -24,11 +26,11 @@ const { rows } = Astro.props;
     rows.map(({ disease, tag, note, details = [] }) => (
       <li class="row">
         <div class="head">
-          <a class="name" href={`/disease/${disease.id}/`}>
+          <a class="name" href={localePath(locale, `/disease/${disease.id}/`)}>
             {shortName(disease.name)}
           </a>
           <span class="pill" data-urgency={disease.urgency}>
-            {ui('zh').terms.urgency[disease.urgency]}
+            {ui(locale).terms.urgency[disease.urgency]}
           </span>
           {tag && <span class="tag">{tag}</span>}
         </div>

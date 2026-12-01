@@ -139,7 +139,7 @@ describe.each(ENABLED_LOCALES)('%s structured data', (locale) => {
   });
 
   it.each(content.symptoms)('describes symptom $id as a MedicalWebPage about a MedicalSymptom', (symptom) => {
-    const page = symptomLanding(symptom, content);
+    const page = symptomLanding(symptom, content, locale);
     const path = `/symptom/${symptom.id}/`;
     const about = medicalSymptom(symptom, page.departments.map((t) => t.item.id), locale);
     Graph.parse(graph([webPage(facts(path), { type: 'MedicalWebPage', about }), crumbs(path)]));
@@ -147,7 +147,7 @@ describe.each(ENABLED_LOCALES)('%s structured data', (locale) => {
   });
 
   it.each(content.exams)('describes exam $id as a MedicalWebPage about a MedicalTest', (exam) => {
-    const page = examLanding(exam, content);
+    const page = examLanding(exam, content, locale);
     const path = `/exam/${exam.id}/`;
     const about = medicalTest(exam, page.diseases.map((x) => x.disease), page.departments.map((t) => t.item.id), locale);
     Graph.parse(graph([webPage(facts(path), { type: 'MedicalWebPage', about }), crumbs(path)]));
@@ -155,7 +155,7 @@ describe.each(ENABLED_LOCALES)('%s structured data', (locale) => {
 
   it.each([...DEPARTMENT_IDS])('describes department %s as a MedicalWebPage with its specialty', (id) => {
     const path = `/department/${id}/`;
-    const about = departmentAbout(id, departmentLanding(id, content).diseases.map((x) => x.disease), locale);
+    const about = departmentAbout(id, departmentLanding(id, content, locale).diseases.map((x) => x.disease), locale);
     Graph.parse(graph([webPage(facts(path), { type: 'MedicalWebPage', ...about }), crumbs(path)]));
   });
 

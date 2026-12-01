@@ -1,5 +1,6 @@
 ---
 import { langParams, type Locale } from '../../i18n/locales';
+import { ui } from '../../i18n/ui';
 import IndexGroup from '../../components/landing/IndexGroup.astro';
 import IndexPage from '../../components/landing/IndexPage.astro';
 import Layout from '../../layouts/Layout.astro';
@@ -10,23 +11,25 @@ export const getStaticPaths = () => langParams();
 const { locale } = Astro.props as { locale: Locale };
 
 const { exams } = loadContent(locale);
-const crumbs = [{ name: '检查', path: '/exams/' }];
+const { landing, directory } = ui(locale);
+const t = directory.exams;
+const crumbs = [{ name: landing.exam.crumb, path: '/exams/' }];
 const entries = exams.map((e) => ({
   href: `/exam/${e.id}/`,
   label: e.name,
   hint: e.plain,
-  tags: [...(e.invasive ? ['要进入身体'] : []), ...(e.radiation ? ['有辐射'] : [])],
+  tags: [...(e.invasive ? [t.invasive] : []), ...(e.radiation ? [t.radiation] : [])],
 }));
 ---
 
 <Layout
-  title={`医院常做的检查：${exams.length} 项检查各查什么`}
-  description={`血常规、心电图、胸片、腹部超声、胃镜、CT 和核磁共振等 ${exams.length} 项常见检查，用大白话说清每项是怎么做的、是查什么的、要不要进入身体、有没有辐射，常用来查哪些病。`}
+  title={t.title(exams.length)}
+  description={t.description(exams.length)}
   current="disease"
   crumbs={crumbs}
   schema={{ type: 'CollectionPage' }}
 >
-  <IndexPage crumbs={crumbs} heading="医院常做的检查" lede="每项检查用一句话说清怎么做、看什么。标着“要进入身体”的需要把器械放进身体里，标着“有辐射”的会接受少量射线。">
+  <IndexPage crumbs={crumbs} heading={t.heading} lede={t.lede}>
     <IndexGroup entries={entries} />
   </IndexPage>
 </Layout>

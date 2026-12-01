@@ -18,16 +18,16 @@ function pagesFor(locale: Locale) {
     ...painTypes.map((p) => ({ id: p.id, title: copy.painTitle(p), description: copy.painDescription(p, (index.byPainType.get(p.id) ?? []).map((d) => shortName(d.name))) })),
     ...vitals.map((v) => ({ id: v.id, title: copy.vitalTitle(v), description: copy.vitalDescription(v) })),
     ...symptoms.map((s) => {
-      const page = symptomLanding(s, content);
+      const page = symptomLanding(s, content, locale);
       return { id: `symptom ${s.id}`, title: copy.symptomTitle(s), description: copy.symptomDescription(s, page.diseases, page.departments.map((t) => t.item.id)) };
     }),
     ...DEPARTMENT_IDS.map((id) => {
-      const page = departmentLanding(id, content);
+      const page = departmentLanding(id, content, locale);
       const description = copy.departmentDescription(id, page.diseases.map((x) => x.disease), page.symptoms.map((t) => t.item), page.exams.map((t) => t.item));
       return { id: `department ${id}`, title: copy.departmentTitle(id), description };
     }),
     ...exams.map((e) => {
-      const page = examLanding(e, content);
+      const page = examLanding(e, content, locale);
       return { id: `exam ${e.id}`, title: copy.examTitle(e), description: copy.examDescription(e, page.diseases.map((x) => x.disease), page.departments.map((t) => t.item.id)) };
     }),
   ];

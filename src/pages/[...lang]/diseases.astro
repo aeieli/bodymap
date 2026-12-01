@@ -1,5 +1,5 @@
 ---
-import { langParams, type Locale } from '../../i18n/locales';
+import { langParams, localePath, type Locale } from '../../i18n/locales';
 import { ui } from '../../i18n/ui';
 import Layout from '../../layouts/Layout.astro';
 import { CHAPTER_IDS } from '../../domain/chapters';
@@ -14,6 +14,8 @@ export const getStaticPaths = () => langParams();
 const { locale } = Astro.props as { locale: Locale };
 
 const { diseases, painTypes, vitals, index } = loadContent(locale);
+const { terms, site, landing, directory } = ui(locale);
+const t = directory.diseases;
 
 interface Group {
   id: string;
@@ -26,54 +28,54 @@ interface Group {
 const tabs: { id: string; label: string; hint: string; groups: Group[] }[] = [
   {
     id: 'system',
-    label: '身体系统',
-    hint: `按器官系统分 ${CHAPTER_IDS.length} 类，和默沙东诊疗手册大众版的章节一致`,
-    groups: CHAPTER_IDS.map((id) => ({ id, title: ui(locale).terms.chapters[id], items: diseases.filter((d) => d.chapter === id) })),
+    label: t.system.label,
+    hint: t.system.hint(CHAPTER_IDS.length),
+    groups: CHAPTER_IDS.map((id) => ({ id, title: terms.chapters[id], items: diseases.filter((d) => d.chapter === id) })),
   },
   {
     id: 'department',
-    label: '挂号科室',
-    hint: '先想好挂哪个科；一种病可能在几个科都能看，痛得厉害或有急症信号直接挂急诊',
+    label: t.department.label,
+    hint: t.department.hint,
     groups: DEPARTMENT_IDS.map((id) => ({
       id: `department-${id}`,
-      title: ui(locale).terms.departments[id],
-      note: id === 'emergency' ? '这些病先到急诊，再由急诊分到专科' : undefined,
+      title: terms.departments[id],
+      note: id === 'emergency' ? t.department.emergencyNote : undefined,
       items: index.byDepartment.get(id) ?? [],
     })),
   },
   {
     id: 'pain',
-    label: '痛起来的样子',
-    hint: '按痛起来的样子找；点小字的名称可以看动画',
+    label: t.pain.label,
+    hint: t.pain.hint,
     groups: [...painTypes]
       .sort((a, b) => (a.pickable ?? 99) - (b.pickable ?? 99))
       .map((p) => ({
         id: `pain-${p.id}`,
-        title: p.plain.card.join('，'),
-        term: { label: `医生叫它“${p.name}”`, href: `/pain/${p.id}/` },
+        title: t.pain.card(p.plain.card),
+        term: { label: t.pain.term(p.name), href: `/pain/${p.id}/` },
         items: index.byPainType.get(p.id) ?? [],
       })),
   },
   {
     id: 'urgency',
-    label: '紧急程度',
-    hint: '同一种病轻重不同，去处也不同；以每个病页上的急症信号为准',
+    label: t.urgency.label,
+    hint: t.urgency.hint,
     groups: URGENCIES.map((u) => ({
       id: `urgency-${u}`,
-      title: ui(locale).terms.urgencyGroup[u],
-      note: u === 'emergency' ? '出现急症信号时拨打 120 或直接去急诊' : undefined,
+      title: terms.urgencyGroup[u],
+      note: u === 'emergency' ? t.urgency.emergencyNote : undefined,
       items: diseases.filter((d) => d.urgency === u),
     })),
   },
   {
     id: 'device',
-    label: '在家能测',
-    hint: '家用设备或手表能发现线索的病；设备读数不能代替诊断',
+    label: t.device.label,
+    hint: t.device.hint,
     groups: vitals.map((v) => {
       const direct = [...new Set(v.devices.filter((d) => d.measuresDirectly).map((d) => d.name))];
       const flags = [...new Set(v.devices.filter((d) => !d.measuresDirectly).map((d) => d.name))];
-      const note = [direct.length ? `直接测：${direct.join('、')}` : '', flags.length ? `只提示：${flags.join('、')}` : ''].filter(Boolean).join('；');
-      return { id: `device-${v.id}`, title: v.name, term: { label: '看数值怎么分段', href: `/vital/${v.id}/` }, note, items: diseases.filter((d) => d.vitals.includes(v.id)) };
+      const note = t.device.note(direct, flags);
+      return { id: `device-${v.id}`, title: v.name, term: { label: t.device.term, href: `/vital/${v.id}/` }, note, items: diseases.filter((d) => d.vitals.includes(v.id)) };
     }),
   },
 ];
@@ -83,29 +85,29 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
 ---
 
 <Layout
-  title={`常见病目录：按科室、痛法、紧急程度查 ${diseases.length} 种病`}
-  description={`${diseases.length} 种家庭常见病，可以按身体系统、挂号科室、痛起来的样子、紧急程度和在家用血压计、手表能测什么来找，每种病都写清常见症状、挂什么科、做什么检查。`}
+  title={t.title(diseases.length)}
+  description={t.description(diseases.length)}
   current="disease"
-  crumbs={[{ name: '常见病', path: '/diseases/' }]}
+  crumbs={[{ name: site.links.diseases, path: '/diseases/' }]}
   schema={{ type: 'CollectionPage' }}
 >
   <section class="intro">
     <div class="wrap intro-inner">
       <div class="intro-row">
         <div class="intro-text">
-          <h1>常见病目录</h1>
-          <p>{diseases.length} 种家庭常见病，换一个角度找</p>
+          <h1>{t.heading}</h1>
+          <p>{t.lede(diseases.length)}</p>
         </div>
         <label class="filter">
           <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
             <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle>
             <path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
           </svg>
-          <span class="visually-hidden">在目录中筛选</span>
-          <input type="search" placeholder="病名或一个症状，如 胸痛" data-filter autocomplete="off" />
+          <span class="visually-hidden">{t.filter}</span>
+          <input type="search" placeholder={t.placeholder} data-filter autocomplete="off" />
         </label>
       </div>
-      <div role="tablist" aria-label="分类方式" class="tabs">
+      <div role="tablist" aria-label={t.tabs} class="tabs">
         {
           tabs.map((tab, i) => (
             <button type="button" role="tab" id={`tab-${tab.id}`} aria-controls={`panel-${tab.id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} data-tab={tab.id}>
@@ -125,12 +127,12 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
             <span>{tab.hint}</span>
             <span class="legend-dot">
               <span class="emergency-dot" />
-              有要立即拨打 120 的信号
+              {t.legend}
             </span>
             <span class="sex-filter" data-sex-filter hidden>
               <span data-sex-filter-text />
               <button type="button" data-sex-clear>
-                显示全部
+                {t.showAll}
               </button>
             </span>
           </div>
@@ -140,20 +142,20 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
                 <div class="group-head">
                   <h2>{group.title}</h2>
                   <span class="count" data-count>
-                    {group.items.length} 种
+                    {landing.count(group.items.length)}
                   </span>
                 </div>
                 {group.term && (
-                  <a class="term" href={group.term.href}>
+                  <a class="term" href={localePath(locale, group.term.href)}>
                     {group.term.label}
                   </a>
                 )}
                 {group.note && <p class="note">{group.note}</p>}
                 <div class="items">
                   {group.items.map((d) => (
-                    <a class="item" href={`/disease/${d.id}/`} data-terms={searchTerms(d)} data-sex={d.sex}>
+                    <a class="item" href={localePath(locale, `/disease/${d.id}/`)} data-terms={searchTerms(d)} data-sex={d.sex}>
                       {shortName(d.name)}
-                      {d.redFlags.length > 0 && <span class="emergency-dot" role="img" aria-label="有急症信号" />}
+                      {d.redFlags.length > 0 && <span class="emergency-dot" role="img" aria-label={t.redFlags} />}
                     </a>
                   ))}
                 </div>
@@ -161,17 +163,30 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
             ))}
           </div>
           <p class="none" data-none hidden>
-            没有对得上的病。换个说法，或者去<a href="/find/">按症状查</a>。
+            {t.noneBefore}<a href={localePath(locale, '/find/')}>{t.noneLink}</a>{t.noneAfter}
           </p>
         </div>
       ))
     }
   </main>
+  <script id="directory-strings" type="application/json" set:html={JSON.stringify({ ...t.client, sex: terms.sex })} />
 </Layout>
 
 <script>
   import { chooseSex, currentSex, onSexChange } from '../../client/sex';
   import { normalise } from '../../domain/search';
+  import type { Sex } from '../../domain/sex';
+  import { fill } from '../../i18n/format';
+
+  // The page writes its strings for the filter into #directory-strings.
+  interface Strings {
+    count: string;
+    countOne: string;
+    hidden: string;
+    hiddenOne: string;
+    sex: Record<Sex, string>;
+  }
+  const strings = JSON.parse(document.getElementById('directory-strings')!.textContent!) as Strings;
 
   const tabs = [...document.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
   const panels = [...document.querySelectorAll<HTMLElement>('[data-panel]')];
@@ -207,7 +222,9 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
     const hiddenBySex = sex ? new Set([...document.querySelectorAll<HTMLElement>('[data-sex]')].filter((el) => el.dataset.sex !== sex).map((el) => el.getAttribute('href'))).size : 0;
     for (const note of document.querySelectorAll<HTMLElement>('[data-sex-filter]')) {
       note.hidden = hiddenBySex === 0;
-      note.querySelector('[data-sex-filter-text]')!.textContent = `按你选的“${sex === 'female' ? '女' : '男'}”隐藏了 ${hiddenBySex} 种病`;
+      note.querySelector('[data-sex-filter-text]')!.textContent = sex
+        ? fill(hiddenBySex === 1 ? strings.hiddenOne : strings.hidden, { sex: strings.sex[sex], n: hiddenBySex })
+        : '';
     }
     for (const panel of panels) {
       let shown = 0;
@@ -220,7 +237,7 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
           if (match) count++;
         }
         group.hidden = count === 0;
-        group.querySelector('[data-count]')!.textContent = `${count} 种`;
+        group.querySelector('[data-count]')!.textContent = fill(count === 1 ? strings.countOne : strings.count, { n: count });
         shown += count;
       }
       panel.querySelector<HTMLElement>('[data-none]')!.hidden = shown > 0;

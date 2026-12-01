@@ -1,5 +1,8 @@
 ---
+import { localePath, splitLocale } from '../../i18n/locales';
+
 export interface IndexEntry {
+  /** A language-neutral path. */
   href: string;
   label: string;
   /** One quiet line under the label. */
@@ -13,6 +16,7 @@ interface Props {
   entries: readonly IndexEntry[];
 }
 const { title, entries } = Astro.props;
+const { locale } = splitLocale(Astro.url.pathname);
 ---
 
 <section class="group">
@@ -21,7 +25,7 @@ const { title, entries } = Astro.props;
     {
       entries.map((entry) => (
         <li>
-          <a href={entry.href} class="entry">
+          <a href={localePath(locale, entry.href)} class="entry">
             <span class="label">
               {entry.label}
               {entry.tags?.map((tag) => (

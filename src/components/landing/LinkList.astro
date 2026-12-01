@@ -1,5 +1,8 @@
 ---
+import { localePath, splitLocale } from '../../i18n/locales';
+
 export interface LinkItem {
+  /** A language-neutral path. */
   href: string;
   label: string;
   /** One quiet line under the label. */
@@ -15,6 +18,7 @@ interface Props {
 }
 const { items, ordered = false } = Astro.props;
 const Tag = ordered ? 'ol' : 'ul';
+const { locale } = splitLocale(Astro.url.pathname);
 ---
 
 <Tag class="links">
@@ -23,7 +27,7 @@ const Tag = ordered ? 'ol' : 'ul';
       <li>
         {ordered && <span class="rank">{i + 1}</span>}
         <span class="body">
-          <a href={item.href}>{item.label}</a>
+          <a href={localePath(locale, item.href)}>{item.label}</a>
           {item.meta && <span class="meta">{item.meta}</span>}
         </span>
         {item.count && <span class="count">{item.count}</span>}

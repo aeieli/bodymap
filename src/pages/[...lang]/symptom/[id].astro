@@ -1,5 +1,5 @@
 ---
-import { localizedPaths, type Locale } from '../../../i18n/locales';
+import { localePath, localizedPaths, type Locale } from '../../../i18n/locales';
 import { ui } from '../../../i18n/ui';
 import BodyViewer from '../../../components/BodyViewer.astro';
 import PageTrust from '../../../components/PageTrust.astro';
@@ -33,56 +33,53 @@ interface Props {
 
 const { symptom, locale } = Astro.props;
 const content = loadContent(locale);
-const page = symptomLanding(symptom, content);
+const page = symptomLanding(symptom, content, locale);
 const { diseases } = page;
 const total = content.diseases.length;
 const examById = new Map(content.exams.map((e) => [e.id, e]));
 const painById = new Map(content.painTypes.map((p) => [p.id, p]));
-const names = (list: readonly Disease[]) => list.map((d) => shortName(d.name)).join('、');
-const departmentIds = page.departments.map((t) => t.item.id);
+const { terms, landing } = ui(locale);
+const t = landing.symptom;
+const names = (list: readonly Disease[]) => list.map((d) => shortName(d.name));
+const departmentIds = page.departments.map((x) => x.item.id);
 
 const heading = seo(locale).symptomHeading(symptom);
 const crumbs = [
-  { name: '症状', path: '/symptoms/' },
+  { name: t.crumb, path: '/symptoms/' },
   { name: symptom.name, path: `/symptom/${symptom.id}/` },
 ];
 const aliases = symptom.aliases.filter((a) => a !== symptom.name);
-const where = symptom.regions.map((id) => ui(locale).terms.regions[id]).join('、');
-const intro =
-  diseases.length === 1
-    ? `本站收录的 ${total} 种常见病里，只有${names(diseases)}把${symptom.name}列为常见表现。别的病也可能引起${symptom.name}，本站还没有收录，不能据此排除。`
-    : `本站收录的 ${total} 种常见病里，有 ${diseases.length} 种会出现${symptom.name}。可能要急诊的排在前面，同样紧急的按名称排。`;
+const where = landing.list(symptom.regions.map((id) => terms.regions[id]));
+const intro = diseases.length === 1 ? t.introOne(total, symptom.name, names(diseases)) : t.introMany(total, symptom.name, diseases.length);
 
 const urgent = diseases.filter((d) => d.urgency === 'emergency');
 const answer =
-  (diseases.length === 1
-    ? `在本站收录的常见病里，${symptom.name}主要见于${names(diseases)}。`
-    : `${symptom.name}可能和${names(diseases.slice(0, 3))}${diseases.length > 3 ? `等 ${diseases.length} 种病` : ''}有关。`) +
-  (urgent.length ? `其中${names(urgent)}可能要立即急诊。` : '');
+  (diseases.length === 1 ? t.answerOne(symptom.name, names(diseases)) : t.answerMany(symptom.name, names(diseases.slice(0, 3)), diseases.length)) +
+  (urgent.length ? t.answerUrgent(names(urgent)) : '');
 
 const rows = diseases.map((d) => ({
   disease: d,
   note: symptomNote(d, symptom.id),
-  details: [`挂号：${d.departments.map((id) => ui(locale).terms.departments[id]).join('、')}`, `常做：${d.exams.slice(0, 3).map((id) => examById.get(id)!.name).join('、')}`],
+  details: [t.departments(d.departments.map((id) => terms.departments[id])), t.exams(d.exams.slice(0, 3).map((id) => examById.get(id)!.name))],
 }));
 
 const usedFor = (examId: string) => diseases.filter((d) => d.exams.includes(examId));
 const examItems = page.exams.map(({ item }) => ({
   href: `/exam/${item.id}/`,
   label: item.name,
-  meta: `用于查${names(usedFor(item.id))}。${item.plain}`,
+  meta: t.examMeta(names(usedFor(item.id)), item.plain),
 }));
 const departmentItems = page.departments.map(({ item, count }) => ({
   href: `/department/${item.id}/`,
-  label: ui(locale).terms.departments[item.id],
-  meta: names(diseases.filter((d) => d.departments.includes(item.id))),
-  count: diseases.length > 1 ? `${count} 种` : undefined,
+  label: terms.departments[item.id],
+  meta: landing.list(names(diseases.filter((d) => d.departments.includes(item.id)))),
+  count: diseases.length > 1 ? landing.count(count) : undefined,
 }));
-const painChips = (symptom.painTypes ?? []).map((id) => painById.get(id)!).map((p) => ({ href: `/pain/${p.id}/`, label: `${p.plain.card.join('，')}（${p.name}）` }));
+const painChips = (symptom.painTypes ?? []).map((id) => painById.get(id)!).map((p) => ({ href: `/pain/${p.id}/`, label: t.painChip(p.plain.card, p.name) }));
 
 // The finder narrows by region too, but only when the symptom sits in one place someone can point at.
 const onlyRegion = symptom.regions.length === 1 && PICKABLE_REGIONS.includes(symptom.regions[0]!) ? symptom.regions[0]! : null;
-const finder = finderHref({ symptoms: [symptom.id], region: onlyRegion });
+const finder = localePath(locale, finderHref({ symptoms: [symptom.id], region: onlyRegion }));
 const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
 ---
 
@@ -97,31 +94,31 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
 >
   <LandingShell crumbs={crumbs} heading={heading} asideFirst>
     <Fragment slot="lede">
-      {aliases.length > 0 && <p class="aliases">也有人说：{aliases.join('、')}</p>}
+      {aliases.length > 0 && <p class="aliases">{t.aliases(aliases)}</p>}
       <p class="lede">{answer}</p>
     </Fragment>
 
-    <BodyViewer class="symptom-viewer" focus={symptom.regions} label={`三维人体：${symptom.name}的位置，在${where}`} height="var(--viewer-height)" controls="views">
+    <BodyViewer class="symptom-viewer" focus={symptom.regions} label={t.viewer(symptom.name, where)} height="var(--viewer-height)" controls="views">
       <div class="caption">
-        <span class="caption-tag">在身上的位置</span>
+        <span class="caption-tag">{t.where}</span>
         <span class="caption-line">{where}</span>
       </div>
     </BodyViewer>
 
-    <Block title="可能和哪些病有关" intro={intro}>
+    <Block title={t.diseasesTitle} intro={intro}>
       <DiseaseRows rows={rows} />
     </Block>
 
     <Block
-      title="一般做哪些检查"
-      intro={diseases.length === 1 ? `下面是${names(diseases)}常做的检查，常先做的在前。` : '按用到它的病的多少排；每项写明它是查哪种病的。具体做哪项由医生看过后决定。'}
+      title={t.examsTitle}
+      intro={diseases.length === 1 ? t.examsOne(names(diseases)) : t.examsMany}
     >
       <LinkList items={examItems} />
     </Block>
 
     {
       painChips.length > 0 && (
-        <Block title="痛起来可能是这些样子" intro="点开看三维动画，比一比哪种最像你的痛。">
+        <Block title={t.painTitle} intro={t.painIntro}>
           <ChipLinks items={painChips} />
         </Block>
       )
@@ -129,7 +126,7 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
 
     {
       page.nearby.length > 0 && (
-        <Block title="常和它一起出现的情况" intro={`这些病除了${symptom.name}，还常有下面这些情况，出现得多的在前。`}>
+        <Block title={t.nearbyTitle} intro={t.nearbyIntro(symptom.name)}>
           <ChipLinks items={page.nearby.slice(0, 12).map(({ item }) => ({ href: `/symptom/${item.id}/`, label: item.name }))} />
         </Block>
       )
@@ -143,22 +140,22 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
     <Fragment slot="aside">
       <SignList
         tone="emergency"
-        title="什么时候要马上去急诊"
+        title={t.emergencyTitle}
         signs={page.emergency}
         credit={diseases.length > 1}
-        empty={`本站收录的这几种病没有列出要立刻拨打 120 的信号。如果${symptom.name}突然变得很重，或者你觉得不对劲，仍然可以直接去急诊。`}
+        empty={t.emergencyEmpty(symptom.name)}
       />
-      <Panel title="挂什么科" note={diseases.length > 1 ? '按能看这些病的多少排' : `${names(diseases)}通常按这个顺序挂号`}>
+      <Panel title={t.departmentsTitle} note={diseases.length > 1 ? t.departmentsMany : t.departmentsOne(names(diseases))}>
         <LinkList items={departmentItems} ordered />
       </Panel>
       <a class="cta" href={finder}>
-        <span class="cta-title">在症状查询里继续缩小范围</span>
-        <span class="cta-note">加上痛起来的样子和别的不舒服，看哪种病更像</span>
+        <span class="cta-title">{t.ctaTitle}</span>
+        <span class="cta-note">{t.ctaNote}</span>
       </a>
       {
         page.soon.length > 0 && (
           <div data-late>
-            <SignList tone="soon" title="出现这些，当天或第二天看医生" signs={page.soon} empty="" credit={diseases.length > 1} />
+            <SignList tone="soon" title={t.soonTitle} signs={page.soon} empty="" credit={diseases.length > 1} />
           </div>
         )
       }

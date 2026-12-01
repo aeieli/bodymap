@@ -42,7 +42,7 @@ describe('departmentRole', () => {
 
 describe('landing pages', () => {
   it('put emergencies first and rank departments by how many of the diseases list them', () => {
-    const page = symptomLanding(symptom('chest-pain'), content);
+    const page = symptomLanding(symptom('chest-pain'), content, 'zh');
     expect(page.diseases[0]!.urgency).toBe('emergency');
     const counts = page.departments.map((t) => t.count);
     expect(counts).toEqual([...counts].sort((a, b) => b - a));
@@ -50,7 +50,7 @@ describe('landing pages', () => {
   });
 
   it('credit every emergency sign on a symptom page to a disease that has the symptom', () => {
-    const page = symptomLanding(symptom('chest-pain'), content);
+    const page = symptomLanding(symptom('chest-pain'), content, 'zh');
     for (const sign of page.emergency) {
       for (const d of sign.diseases) {
         expect(d.redFlags).toContain(sign.text);
@@ -60,20 +60,20 @@ describe('landing pages', () => {
   });
 
   it('never list the page symptom among the symptoms seen with it', () => {
-    expect(symptomLanding(symptom('headache'), content).nearby.some((t) => t.item.id === 'headache')).toBe(false);
+    expect(symptomLanding(symptom('headache'), content, 'zh').nearby.some((t) => t.item.id === 'headache')).toBe(false);
   });
 
   it('cover every disease a department or exam is listed for', () => {
-    expect(departmentLanding('urology', content).diseases.map((x) => x.disease.id).sort()).toEqual(
+    expect(departmentLanding('urology', content, 'zh').diseases.map((x) => x.disease.id).sort()).toEqual(
       content.diseases.filter((d) => d.departments.includes('urology')).map((d) => d.id).sort(),
     );
-    const ecg = examLanding(exam('ecg'), content);
+    const ecg = examLanding(exam('ecg'), content, 'zh');
     expect(ecg.diseases.length).toBe(content.diseases.filter((d) => d.exams.includes('ecg')).length);
     expect(ecg.alongside.some((t) => t.item.id === 'ecg')).toBe(false);
   });
 
   it('mark the diseases that do an exam first', () => {
-    const page = examLanding(exam('office-bp'), content);
+    const page = examLanding(exam('office-bp'), content, 'zh');
     expect(page.diseases.find((x) => x.disease.id === 'hypertension')!.first).toBe(true);
   });
 });

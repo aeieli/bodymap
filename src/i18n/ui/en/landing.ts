@@ -1,3 +1,119 @@
+import { shortName } from '../../../lib/names';
 import type { Dict } from '../types';
 
-export const landing: Dict['landing'] = {};
+const list = (items: readonly string[], joiner = 'and') =>
+  items.length <= 1 ? (items[0] ?? '') : `${items.slice(0, -1).join(', ')} ${joiner} ${items.at(-1)}`;
+// "Chest pain" reads "chest pain" mid-sentence; "ECG", "AFib" and "Bell's palsy" keep their capitals.
+const lower = (text: string) => (/^[A-Z][a-z]/.test(text) && !/^[A-Z][a-z]*'s\b/.test(text) ? text[0]!.toLowerCase() + text.slice(1) : text);
+const inText = (name: string) => lower(shortName(name));
+const names = (items: readonly string[]) => list(items.map(inText));
+const conditions = (n: number) => (n === 1 ? '1 condition' : `${n} conditions`);
+
+export const landing: Dict['landing'] = {
+  list,
+  linkSep: (i: number, n: number) => (i === 0 ? '' : i === n - 1 ? ' and ' : ', '),
+  count: conditions,
+  signs: {
+    more: (n: number) => `${n} more`,
+    from: (items: readonly string[]) => ` (${list(items)})`,
+  },
+  derived: {
+    before: (n: number) => (n === 1 ? 'This page draws on one condition page: ' : `This page draws on these ${n} condition pages: `),
+    link: (name: string) => `sources for ${inText(name)}`,
+    after: (publishers: readonly string[]) => `. Sources include ${list(publishers)}.`,
+  },
+  usedFor: (items: readonly string[]) => `Used to check for ${names(items)}`,
+  symptomsTitle: 'Common symptoms of these conditions',
+  symptom: {
+    crumb: 'Symptoms',
+    aliases: (aliases: readonly string[]) => `Also called: ${list(aliases)}`,
+    answerOne: (symptom: string, items: readonly string[]) => `Among the common conditions on this site, ${inText(symptom)} is mainly seen in ${names(items)}.`,
+    answerMany: (symptom: string, shown: readonly string[], total: number) =>
+      `${shortName(symptom)} may be linked to ${list([...shown.map(inText), ...(total > shown.length ? [`${total - shown.length} other conditions`] : [])])}.`,
+    answerUrgent: (items: readonly string[]) => ` Of these, ${names(items)} may need emergency care right away.`,
+    viewer: (symptom: string, where: string) => `3D body showing where ${inText(symptom)} is felt: ${where}`,
+    where: 'Where on the body',
+    diseasesTitle: 'Conditions it may be linked to',
+    introOne: (total: number, symptom: string, items: readonly string[]) =>
+      `Of the ${total} common conditions on this site, only ${names(items)} lists ${inText(symptom)} as a common sign. Other conditions we have not covered yet can also cause it, so this does not rule them out.`,
+    introMany: (total: number, symptom: string, n: number) =>
+      `${n} of the ${total} common conditions on this site can cause ${inText(symptom)}. Those that may need emergency care come first; conditions equally urgent are sorted by name.`,
+    departments: (items: readonly string[]) => `Departments: ${list(items)}`,
+    exams: (items: readonly string[]) => `Common tests: ${list(items)}`,
+    examsTitle: 'Usual tests',
+    examsOne: (items: readonly string[]) => `These are the usual tests for ${names(items)}, the ones usually done first at the top.`,
+    examsMany: 'Sorted by how many of these conditions use the test. Each one says which condition it checks for. A doctor decides which you need after seeing you.',
+    examMeta: (items: readonly string[], plain: string) => `Used to check for ${names(items)}. ${plain}`,
+    painChip: (card: readonly string[], name: string) => `${card.join(', ')} (${name})`,
+    painTitle: 'What the pain may feel like',
+    painIntro: 'Open one to watch a 3D animation and see which is most like your pain.',
+    nearbyTitle: 'Often comes with',
+    nearbyIntro: (symptom: string) => `Besides ${inText(symptom)}, these conditions often bring the following. The most common come first.`,
+    emergencyTitle: 'When to get emergency care now',
+    emergencyEmpty: (_symptom: string) =>
+      `None of these conditions on this site lists a sign that means calling emergency services right away. If it suddenly gets much worse, or something feels wrong, you can still go straight to the emergency department.`,
+    departmentsTitle: 'Which department to see',
+    departmentsMany: 'Sorted by how many of these conditions each one sees',
+    departmentsOne: (items: readonly string[]) => `The usual order for ${names(items)}`,
+    ctaTitle: 'Narrow it down in the symptom checker',
+    ctaNote: 'Add how the pain feels and anything else that bothers you, and see which condition fits best',
+    soonTitle: 'See a doctor today or tomorrow if you notice',
+  },
+  department: {
+    role: {
+      first: 'Go here first',
+      'after-emergency': 'Specialist after emergency care',
+      alternative: 'Also an option',
+      'when-severe': 'Come here if the pain is severe',
+    },
+    ledeOne: (total: number, items: readonly string[], _department: string) =>
+      `Of the ${total} common conditions on this site, only ${names(items)} says to come to this department. It sees other conditions too that we have not covered yet.`,
+    ledeMany: (total: number, n: number, firsts: number, _department: string) =>
+      `${n} of the ${total} common conditions on this site can be seen in this department, and for ${firsts} of them it is the first choice.`,
+    order: (departments: readonly string[]) => `Order to try: ${departments.join(' → ')}`,
+    diseasesTitle: (department: string) => `${department}: common conditions`,
+    diseasesIntro:
+      'Next to each condition is how it relates to this department: go here first, or come here as well as to another department. The small text lists its common signs.',
+    symptomsIntro: 'Open a symptom to see which other conditions it may be linked to and which department to see.',
+    examsTitle: 'Common tests',
+    examsIntro: 'Sorted by how many of these conditions use the test. Each one says which condition it checks for.',
+    emergencyTitle: 'Call emergency services right away for these',
+    skipClinicTitle: 'Skip the clinic and go to the emergency department for these',
+    emergencyEmpty:
+      'On this site, these conditions list no sign that means calling emergency services right away. If symptoms suddenly get worse, or something feels wrong, you can still go straight to the emergency department.',
+    alongsideTitle: 'Other departments that see these conditions',
+    alongsideNote: 'A condition can often be seen in several departments. Sorted by how many conditions they share.',
+    emergencyLink: 'What the emergency department sees',
+  },
+  exam: {
+    crumb: 'Tests',
+    invasive: {
+      label: 'Goes inside the body',
+      text: 'An instrument goes inside your body, such as a scope, a catheter or a needle. Your doctor will explain beforehand how to prepare and what the risks are.',
+    },
+    noninvasive: {
+      label: 'Nothing goes inside the body',
+      text: 'No instrument goes inside your body. Drawing blood, sticking on electrodes and putting gel on the skin do not count.',
+    },
+    radiation: {
+      label: 'Small dose of radiation',
+      text: 'You get a small dose of radiation. If you are or might be pregnant, tell your doctor before the test.',
+    },
+    noRadiation: {
+      label: 'No radiation',
+      text: 'This test does not use radiation (X-rays, CT or radioactive tracers).',
+    },
+    coverageOne: (total: number, items: readonly string[]) =>
+      `Of the ${total} common conditions on this site, only ${names(items)} lists it as a usual test. It is also used for other conditions we have not covered yet.`,
+    coverageMany: (total: number, n: number, firsts: number) =>
+      `${n} of the ${total} common conditions on this site often use this test${firsts ? `, and for ${firsts} of them it is usually the first one` : ''}.`,
+    first: 'Usually the first test',
+    others: (items: readonly string[]) => `Other usual tests: ${list(items) || 'none'}`,
+    alongsideMeta: (items: readonly string[]) => `Done with it when checking for ${names(items)}`,
+    diseasesTitle: 'What it checks for',
+    symptomsIntro: 'If you have these and a doctor suspects one of the conditions above, they may order this test.',
+    departmentsTitle: 'Departments that order it',
+    departmentsNote: 'Sorted by how many of these conditions they order it for',
+    alongsideTitle: 'Tests often done with it',
+  },
+};

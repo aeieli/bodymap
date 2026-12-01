@@ -1,6 +1,7 @@
 import type { ContentIndex } from '../domain/content-index';
 import { DEPARTMENT_IDS, type DepartmentId } from '../domain/departments';
 import type { Content } from '../domain/schema';
+import { LOCALES, type Locale } from '../i18n/locales';
 import { URGENCIES, type Disease, type Exam, type Symptom } from '../domain/types';
 
 // What the symptom, department and exam landing pages show, derived from the diseases that reference each one.
@@ -20,10 +21,10 @@ export interface Attributed {
 type Indexed = Pick<Content, 'symptoms' | 'exams' | 'diseases'> & { index: ContentIndex };
 
 const URGENCY_RANK = new Map(URGENCIES.map((u, i) => [u, i]));
-const byName = new Intl.Collator('zh-Hans-CN');
 
-/** Emergency first, then soon, then routine; equal urgency by Chinese name, so the order never shuffles. */
-export function byUrgency(diseases: readonly Disease[]): Disease[] {
+/** Emergency first, then soon, then routine; equal urgency by name in the page's language, so the order never shuffles. */
+export function byUrgency(diseases: readonly Disease[], locale: Locale): Disease[] {
+  const byName = new Intl.Collator(LOCALES[locale].tag);
   return [...diseases].sort((a, b) => URGENCY_RANK.get(a.urgency)! - URGENCY_RANK.get(b.urgency)! || byName.compare(a.name, b.name));
 }
 
@@ -62,8 +63,8 @@ export interface SymptomLanding {
   nearby: Tally<Symptom>[];
 }
 
-export function symptomLanding(symptom: Symptom, content: Indexed): SymptomLanding {
-  const diseases = byUrgency(content.index.bySymptom.get(symptom.id) ?? []);
+export function symptomLanding(symptom: Symptom, content: Indexed, locale: Locale): SymptomLanding {
+  const diseases = byUrgency(content.index.bySymptom.get(symptom.id) ?? [], locale);
   return {
     diseases,
     departments: tally(diseases, (d) => d.departments, DEPARTMENTS),
@@ -100,8 +101,8 @@ export interface DepartmentLanding {
   alongside: Tally<Department>[];
 }
 
-export function departmentLanding(id: DepartmentId, content: Indexed): DepartmentLanding {
-  const diseases = byUrgency(content.index.byDepartment.get(id) ?? []);
+export function departmentLanding(id: DepartmentId, content: Indexed, locale: Locale): DepartmentLanding {
+  const diseases = byUrgency(content.index.byDepartment.get(id) ?? [], locale);
   return {
     diseases: diseases.map((disease) => ({ disease, role: departmentRole(disease, id) })),
     symptoms: tally(diseases, (d) => d.symptoms.map((s) => s.symptom), content.symptoms),
@@ -120,8 +121,8 @@ export interface ExamLanding {
   alongside: Tally<Exam>[];
 }
 
-export function examLanding(exam: Exam, content: Indexed): ExamLanding {
-  const diseases = byUrgency(content.index.byExam.get(exam.id) ?? []);
+export function examLanding(exam: Exam, content: Indexed, locale: Locale): ExamLanding {
+  const diseases = byUrgency(content.index.byExam.get(exam.id) ?? [], locale);
   return {
     diseases: diseases.map((disease) => ({ disease, first: disease.exams[0] === exam.id })),
     symptoms: tally(diseases, (d) => d.symptoms.map((s) => s.symptom), content.symptoms),

@@ -1,5 +1,5 @@
 ---
-import { localizedPaths, type Locale } from '../../../i18n/locales';
+import { localePath, localizedPaths, type Locale } from '../../../i18n/locales';
 import { ui } from '../../../i18n/ui';
 import PageTrust from '../../../components/PageTrust.astro';
 import Block from '../../../components/landing/Block.astro';
@@ -14,7 +14,7 @@ import Layout from '../../../layouts/Layout.astro';
 import { DEPARTMENT_IDS, type DepartmentId } from '../../../domain/departments';
 import { loadContent } from '../../../i18n/content';
 import type { Disease } from '../../../domain/types';
-import { departmentLanding, type DepartmentRole } from '../../../lib/landing';
+import { departmentLanding } from '../../../lib/landing';
 import { shortName } from '../../../lib/names';
 import { seo } from '../../../lib/seo';
 import { departmentAbout } from '../../../lib/structured-data';
@@ -26,48 +26,38 @@ export function getStaticPaths() {
 const id = Astro.params.id as DepartmentId;
 const { locale } = Astro.props as { locale: Locale };
 const content = loadContent(locale);
-const page = departmentLanding(id, content);
+const page = departmentLanding(id, content, locale);
 const diseases = page.diseases.map((x) => x.disease);
-const name = ui(locale).terms.departments[id];
+const { terms, landing, site } = ui(locale);
+const t = landing.department;
+const name = terms.departments[id];
 const total = content.diseases.length;
 const symptomById = new Map(content.symptoms.map((s) => [s.id, s]));
-const names = (list: readonly Disease[]) => list.map((d) => shortName(d.name)).join('、');
+const names = (list: readonly Disease[]) => list.map((d) => shortName(d.name));
 const isEmergency = id === 'emergency';
 
 const crumbs = [
-  { name: '挂号科室', path: '/departments/' },
+  { name: site.links.departments, path: '/departments/' },
   { name, path: `/department/${id}/` },
 ];
 
-const ROLE: Readonly<Record<DepartmentRole, string>> = {
-  first: '先挂这个科',
-  'after-emergency': '急诊处理后的专科',
-  alternative: '也可以挂',
-  'when-severe': '痛得厉害时来急诊',
-};
 const firsts = page.diseases.filter((x) => x.role === 'first').length;
-const lede =
-  diseases.length === 1
-    ? `本站收录的 ${total} 种常见病里，只有${names(diseases)}写明要挂${name}。别的病也可能在这个科看，本站还没有收录。`
-    : `本站收录的 ${total} 种常见病里，有 ${diseases.length} 种可以挂${name}，其中 ${firsts} 种首选这个科。`;
+const lede = diseases.length === 1 ? t.ledeOne(total, names(diseases), name) : t.ledeMany(total, diseases.length, firsts, name);
 
 const rows = page.diseases.map(({ disease, role }) => ({
   disease,
-  tag: ROLE[role],
-  note: disease.symptoms
-    .slice(0, 4)
-    .map((s) => symptomById.get(s.symptom)!.name)
-    .join('、'),
-  details: [`挂号顺序：${disease.departments.map((d) => ui(locale).terms.departments[d]).join(' → ')}`],
+  tag: t.role[role],
+  note: landing.list(disease.symptoms.slice(0, 4).map((s) => symptomById.get(s.symptom)!.name)),
+  details: [t.order(disease.departments.map((d) => terms.departments[d]))],
 }));
 
 const usedFor = (examId: string) => diseases.filter((d) => d.exams.includes(examId));
-const examItems = page.exams.slice(0, 10).map(({ item }) => ({ href: `/exam/${item.id}/`, label: item.name, meta: `用于查${names(usedFor(item.id))}` }));
+const examItems = page.exams.slice(0, 10).map(({ item }) => ({ href: `/exam/${item.id}/`, label: item.name, meta: landing.usedFor(names(usedFor(item.id))) }));
 const alongside = page.alongside.map(({ item, count }) => ({
   href: `/department/${item.id}/`,
-  label: ui(locale).terms.departments[item.id],
-  meta: names(diseases.filter((d) => d.departments.includes(item.id))),
-  count: `${count} 种`,
+  label: terms.departments[item.id],
+  meta: landing.list(names(diseases.filter((d) => d.departments.includes(item.id)))),
+  count: landing.count(count),
 }));
 ---
 
@@ -82,15 +72,15 @@ const alongside = page.alongside.map(({ item, count }) => ({
   <LandingShell crumbs={crumbs} heading={seo(locale).departmentHeading(id)}>
     <p class="lede" slot="lede">{lede}</p>
 
-    <Block title={`${name}常看的病`} intro="每种病旁边写着它和这个科的关系：先挂这里，还是别的科之外也可以来。小字是这种病常见的表现。">
+    <Block title={t.diseasesTitle(name)} intro={t.diseasesIntro}>
       <DiseaseRows rows={rows} />
     </Block>
 
-    <Block title="这些病常见的症状" intro={`点开一个症状，看它还可能和哪些病有关、该挂哪个科。`}>
+    <Block title={landing.symptomsTitle} intro={t.symptomsIntro}>
       <ChipLinks items={page.symptoms.map(({ item }) => ({ href: `/symptom/${item.id}/`, label: item.name }))} />
     </Block>
 
-    <Block title="常做的检查" intro="按用到它的病的多少排，每项写明是查哪种病的。">
+    <Block title={t.examsTitle} intro={t.examsIntro}>
       <LinkList items={examItems} />
     </Block>
 
@@ -102,22 +92,22 @@ const alongside = page.alongside.map(({ item, count }) => ({
     <Fragment slot="aside">
       <SignList
         tone="emergency"
-        title={isEmergency ? '出现这些，马上拨打 120' : '出现这些，别等门诊，直接去急诊'}
+        title={isEmergency ? t.emergencyTitle : t.skipClinicTitle}
         signs={page.emergency}
         credit={diseases.length > 1}
-        empty={`这些病在本站没有列出要立刻拨打 120 的信号。症状突然加重，或者你觉得不对劲，仍然可以直接去急诊。`}
+        empty={t.emergencyEmpty}
       />
       {
         alongside.length > 0 && (
-          <Panel title="这些病也常在这些科看" note="一种病常有几个科能看，按共有的病多少排">
+          <Panel title={t.alongsideTitle} note={t.alongsideNote}>
             <LinkList items={alongside} />
           </Panel>
         )
       }
       {
         !isEmergency && (
-          <a class="side-link" href="/department/emergency/">
-            急诊科看什么病
+          <a class="side-link" href={localePath(locale, '/department/emergency/')}>
+            {t.emergencyLink}
           </a>
         )
       }
