@@ -55,7 +55,22 @@ function summarize(name, m, from, to, hz) {
 
 const browser = await chromium.launch({ channel: 'chrome', headless: !headed, args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'] });
 
-async function scenario(name, { width = 1440, height = 900, path, ready, act, windowMs = 1200 }) {
+// A cheap fingerprint of a canvas's pixels, to prove a 3D change was drawn and not only computed.
+const canvasPrint = (page, selector) =>
+  page.evaluate((selector) => {
+    const canvas = document.querySelector(selector);
+    if (!canvas) return null;
+    const data = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data;
+    let sum = 0;
+    for (let i = 0; i < data.length; i += 4 * 97) sum = (sum * 31 + data[i] + data[i + 1] * 3 + data[i + 2] * 7) % 1e9;
+    return sum;
+  }, selector);
+
+/**
+ * `expect` names what the action must have done on screen and checks it after the window, so a smooth frame count for an
+ * action that did nothing is reported as a failure. `canvas` names a viewer canvas that must look different afterwards.
+ */
+async function scenario(name, { width = 1440, height = 900, path, ready, act, windowMs = 1200, expect, canvas }) {
   const phone = width < 600;
   const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 2, isMobile: phone, hasTouch: phone, locale: 'zh-CN' });
   const page = await context.newPage();
@@ -69,13 +84,16 @@ async function scenario(name, { width = 1440, height = 900, path, ready, act, wi
   const cdp = await context.newCDPSession(page);
   if (throttle > 1) await cdp.send('Emulation.setCPUThrottlingRate', { rate: throttle });
   const hz = displayHz;
+  const before = canvas ? await canvasPrint(page, canvas) : null;
   const from = await page.evaluate(() => performance.now());
   await act(page);
   await page.waitForTimeout(windowMs);
   const to = await page.evaluate(() => performance.now());
   const result = summarize(name, await page.evaluate(() => window.__motion), from, to, hz);
+  const drawn = canvas ? (await canvasPrint(page, canvas)) !== before : true;
+  const done = (expect ? await page.evaluate(expect) : true) && drawn;
   await context.close();
-  return { ...result, hz, errors: errors.length };
+  return { ...result, hz, errors: errors.length, done };
 }
 
 // The display's refresh rate, from an empty page, so a busy page under test cannot make its own budget look larger.
@@ -100,6 +118,8 @@ results.push(
     path: '/zh/find/',
     ready: READY,
     act: (page) => page.locator('a.region-chip[data-region="lower-back"]').click(),
+    canvas: 'figure.finder-viewer canvas.gl',
+    expect: () => !document.querySelector('[data-region-panel]').hidden,
   }),
 );
 results.push(
@@ -107,6 +127,8 @@ results.push(
     path: '/zh/find/',
     ready: READY,
     act: (page) => page.locator('figure.finder-viewer [data-view="back"]').click(),
+    canvas: 'figure.finder-viewer canvas.gl',
+    expect: () => document.querySelector('figure.finder-viewer [data-view="back"]').getAttribute('aria-pressed') === 'true',
   }),
 );
 results.push(
@@ -115,6 +137,7 @@ results.push(
     ready: '[data-panel="pain"]:not([hidden])',
     act: (page) => page.locator('[data-panel="pain"] [data-next]').click(),
     windowMs: 1800,
+    expect: () => document.querySelector('figure.course-viewer').dataset.state === 'ready' && !document.querySelector('[data-panel="course"]').hidden,
   }),
 );
 results.push(
@@ -131,6 +154,8 @@ results.push(
       }
       await page.mouse.up();
     },
+    canvas: 'figure.course-viewer canvas.gl',
+    expect: () => document.querySelector('[data-level]').dataset.unset === 'false',
   }),
 );
 results.push(
@@ -138,6 +163,7 @@ results.push(
     path: '/zh/find/?region=lower-back&step=symptoms',
     ready: '[data-panel="symptoms"]:not([hidden])',
     act: (page) => page.locator('[data-panel="symptoms"] [data-next]').click(),
+    expect: () => !document.querySelector('[data-panel="results"]').hidden && document.querySelectorAll('[data-disease]:not([hidden])').length > 0,
   }),
 );
 results.push(
@@ -147,6 +173,7 @@ results.push(
     path: '/zh/find/',
     ready: READY,
     act: (page) => page.locator('a.region-chip[data-region="chest-center"]').click(),
+    expect: () => document.querySelector('.finder').dataset.regionSheet === 'true',
   }),
 );
 results.push(
@@ -164,6 +191,7 @@ results.push(
       }
       await page.mouse.up();
     },
+    canvas: 'figure.finder-viewer canvas.gl',
   }),
 );
 results.push(
@@ -174,7 +202,6 @@ results.push(
     ready: '.finder[data-region-sheet="true"]',
     act: async (page) => {
       const grip = await page.locator('.sheet-grip').boundingBox();
-      if (!grip) return;
       const x = grip.x + grip.width / 2;
       await page.mouse.move(x, grip.y + 2);
       await page.mouse.down();
@@ -184,10 +211,11 @@ results.push(
       }
       await page.mouse.up();
     },
+    expect: () => document.querySelector('.finder').dataset.regionSheet === 'false',
   }),
 );
 results.push(
-  await scenario('disease page: long scroll past the 3D body', {
+  await scenario('disease page: scroll to the bottom past the 3D body', {
     path: '/zh/disease/angina/',
     ready: 'figure[data-body-viewer][data-state="ready"]',
     act: async (page) => {
@@ -197,16 +225,19 @@ results.push(
       }
     },
     windowMs: 1500,
+    expect: () => scrollY + innerHeight >= document.documentElement.scrollHeight - 2,
   }),
 );
 results.push(
-  await scenario('home: open the language menu, then the © popover', {
+  await scenario('home: open and close the language menu', {
     path: '/zh/',
     act: async (page) => {
       await page.locator('#header-lang').evaluate((el) => el.previousElementSibling?.click());
       await page.waitForTimeout(400);
+      if (!(await page.locator('#header-lang').evaluate((el) => el.matches(':popover-open')))) throw new Error('the language menu did not open');
       await page.keyboard.press('Escape');
     },
+    expect: () => !document.querySelector('#header-lang').matches(':popover-open'),
   }),
 );
 await browser.close();
