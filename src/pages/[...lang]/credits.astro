@@ -1,5 +1,6 @@
 ---
-import { langParams, type Locale } from '../../i18n/locales';
+import { langParams, localePath, type Locale } from '../../i18n/locales';
+import { ui } from '../../i18n/ui';
 import Layout from '../../layouts/Layout.astro';
 import { loadContent } from '../../i18n/content';
 import type { Source } from '../../domain/types';
@@ -10,31 +11,32 @@ export const getStaticPaths = () => langParams();
 const { locale } = Astro.props as { locale: Locale };
 
 const { painTypes, diseases, vitals } = loadContent(locale);
+const { site, terms, credits: t } = ui(locale);
+// The anchors are linked from every disease, pain and vital page's sources line; keep them stable.
 const sections: { title: string; entries: { anchor: string; name: string; href: string; sources: readonly Source[] }[] }[] = [
-  { title: '疾病', entries: diseases.map((d) => ({ anchor: `disease-${d.id}`, name: shortName(d.name), href: `/disease/${d.id}/`, sources: d.sources })) },
-  { title: '疼痛词典', entries: painTypes.map((p) => ({ anchor: `pain-${p.id}`, name: p.name, href: `/pain/${p.id}/`, sources: p.sources })) },
-  { title: '身体数值', entries: vitals.map((v) => ({ anchor: `vital-${v.id}`, name: v.name, href: `/vital/${v.id}/`, sources: v.sources })) },
+  { title: t.diseases, entries: diseases.map((d) => ({ anchor: `disease-${d.id}`, name: shortName(d.name), href: `/disease/${d.id}/`, sources: d.sources })) },
+  { title: terms.nav.pain, entries: painTypes.map((p) => ({ anchor: `pain-${p.id}`, name: p.name, href: `/pain/${p.id}/`, sources: p.sources })) },
+  { title: terms.nav.vital, entries: vitals.map((v) => ({ anchor: `vital-${v.id}`, name: v.name, href: `/vital/${v.id}/`, sources: v.sources })) },
 ];
 ---
 
-<Layout crumbs={[{ name: '版权与内容来源', path: '/credits/' }]} title="版权与内容来源" description="身体信号图鉴的三维人体模型来自 Z-Anatomy 和 BodyParts3D，这里列出许可与署名全文，以及每个疾病、疼痛术语和身体数值页面所参考的 NHS、默沙东诊疗手册等来源。">
+<Layout crumbs={[{ name: t.title, path: '/credits/' }]} title={t.title} description={t.description}>
   <main class="wrap page">
     <header class="head">
-      <h1>版权与内容来源</h1>
-      <p>本站为医学科普，不能代替医生诊断。文字是本站根据下面的来源转述整理的，未经医生逐条审核前，请以医生的意见为准。</p>
+      <h1>{t.title}</h1>
+      <p>{t.intro}</p>
     </header>
 
     <section class="block">
-      <h2>三维人体模型</h2>
+      <h2>{site.credits.modelHeading}</h2>
       <p>
-        页面上的三维人体和动画片段改编自 <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy" rel="noopener">Z-Anatomy</a>（The libre
-        3D atlas of anatomy，作者 Gauthier Kervyn、Marcin Zielinski、Kousaku Okubo），以
-        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a> 发布。原始几何数据来自 BodyParts3D, © The Database
-        Center for Life Science（<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html" rel="noopener">CC BY 4.0</a>）；Mitsuhashi N, et al. Nucleic
-        Acids Res. 2009;37:D782-5。
+        {t.model.before}<a href="https://github.com/Z-Anatomy/Models-of-human-anatomy" rel="noopener">Z-Anatomy</a>{t.model.authors}<a
+          href="https://creativecommons.org/licenses/by-sa/4.0/"
+          rel="noopener">CC BY-SA 4.0</a
+        >{t.model.geometry}<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html" rel="noopener">CC BY 4.0</a>{t.model.citation}
       </p>
-      <p>本站只保留体表分区、骨骼、肌肉、部分内脏和周围神经，做了减面、坐标转换和压缩；疼痛动画片段由同一模型离线渲染。改编后的模型文件同样以 CC BY-SA 4.0 发布。</p>
-      <p><a href="/models/LICENSE.txt">许可与署名全文</a> · 软件：three.js（MIT）、Draco 解码器（Apache-2.0）</p>
+      <p>{t.adapted}</p>
+      <p><a href="/models/LICENSE.txt">{t.license}</a> · {t.software}</p>
     </section>
 
     {
@@ -45,7 +47,7 @@ const sections: { title: string; entries: { anchor: string; name: string; href: 
             {section.entries.map((entry) => (
               <div class="entry" id={entry.anchor}>
                 <h3>
-                  <a href={entry.href}>{entry.name}</a>
+                  <a href={localePath(locale, entry.href)}>{entry.name}</a>
                 </h3>
                 <ul>
                   {entry.sources.map((s) => (
