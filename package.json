@@ -1,6 +1,7 @@
 {
   "name": "bodymap",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE.md",
   "type": "module",
   "engines": {
     "node": ">=22.23.4"
