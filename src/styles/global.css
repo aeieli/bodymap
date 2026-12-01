@@ -262,11 +262,16 @@ input::placeholder {
   view-transition-name: tab-bar;
 }
 
-::view-transition-group(*),
 ::view-transition-old(*),
 ::view-transition-new(*) {
   animation-duration: var(--dur-fast);
   animation-timing-function: var(--ease-out);
+}
+
+/* If the header sits lower on the new page (a language bar above it), it is there at once rather than sliding down. */
+::view-transition-group(site-header),
+::view-transition-group(tab-bar) {
+  animation: none;
 }
 
 /* Less motion: nothing slides, scales or loops; colour and opacity changes stay, because they still say what changed. */

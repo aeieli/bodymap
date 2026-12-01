@@ -25,7 +25,12 @@ for (const link of document.querySelectorAll<HTMLAnchorElement>('a[data-lang]'))
 const bar = document.querySelector<HTMLElement>('.lang-bar');
 const offered = localeOfTag(bar?.dataset.offer);
 if (bar && offered) {
-  bar.querySelector('a')!.addEventListener('click', () => remember(offered));
+  const link = bar.querySelector('a')!;
+  link.addEventListener('click', () => {
+    remember(offered);
+    // The finder keeps its state in the address, which may have changed since the bar was made.
+    link.href = `${link.pathname}${location.search}${location.hash}`;
+  });
   bar.querySelector('button')!.addEventListener('click', () => {
     remember(current);
     close(bar);
@@ -34,6 +39,8 @@ if (bar && offered) {
 
 // The bar fades and the page closes the gap it leaves, instead of jumping up by its height.
 function close(bar: HTMLElement): void {
+  if (bar.dataset.closing) return;
+  bar.dataset.closing = 'true';
   if (reducedMotion()) {
     bar.remove();
     return;

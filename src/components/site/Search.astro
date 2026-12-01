@@ -128,9 +128,14 @@ const { id, placeholder, size = 'sm', label = t.site.search.label } = Astro.prop
     color: var(--ink);
   }
 
-  [role='listbox'] :global([aria-selected='true'] a),
-  [role='listbox'] :global(a:hover) {
+  [role='listbox'] :global([aria-selected='true'] a) {
     background: var(--row-hover);
+  }
+
+  @media (hover: hover) {
+    [role='listbox'] :global(a:hover) {
+      background: var(--row-hover);
+    }
   }
 
   [role='listbox'] :global(.main) {
