@@ -14,7 +14,7 @@ interface Props {
 }
 
 const { painType } = Astro.props;
-const related = loadContent().diseases.filter((d) => d.painTypes.includes(painType.id));
+const related = loadContent().diseases.filter((d) => d.pain.some((p) => p.painType === painType.id));
 const interactive = painType.pattern.kind === 'tender' || painType.pattern.kind === 'rebound';
 ---
 

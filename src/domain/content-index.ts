@@ -24,6 +24,6 @@ export function indexContent(content: Content): ContentIndex {
     bySymptom: group(content.symptoms.map((s) => s.id), diseases, (d) => d.symptoms.map((s) => s.symptom)),
     byDepartment: group(DEPARTMENT_IDS, diseases, (d) => d.departments),
     byExam: group(content.exams.map((e) => e.id), diseases, (d) => d.exams),
-    byPainType: group(content.painTypes.map((p) => p.id), diseases, (d) => d.painTypes),
+    byPainType: group(content.painTypes.map((p) => p.id), diseases, (d) => d.pain.map((p) => p.painType)),
   };
 }

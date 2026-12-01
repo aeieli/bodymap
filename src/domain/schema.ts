@@ -1,5 +1,4 @@
 import { z } from 'zod';
-import { patternRegions } from '../client/viewer/playback';
 import diseasesJson from '../content/diseases.json';
 import examsJson from '../content/exams.json';
 import painTypesJson from '../content/pain-types.json';
@@ -9,6 +8,7 @@ import { CHAPTER_IDS } from './chapters';
 import { indexContent, type ContentIndex } from './content-index';
 import { DEPARTMENT_IDS } from './departments';
 import { LANCINATE_FLASH_SEC } from './evaluate';
+import { patternRegions } from './pattern-regions';
 import {
   REGION_IDS,
   SYMPTOM_GROUPS,
@@ -151,8 +151,7 @@ export const DiseaseSchema: z.ZodType<Disease> = z
         }
       }
     });
-  })
-  .transform((disease) => ({ ...disease, painTypes: [...new Set(disease.pain.map((p) => p.painType))] }));
+  });
 
 export const VitalSchema: z.ZodType<Vital> = z.object({
   id,

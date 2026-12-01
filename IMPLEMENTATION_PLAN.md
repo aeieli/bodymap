@@ -36,7 +36,7 @@
 **Goal**: 双向查询的数据：从症状查可能的病、挂哪个科、常做哪些检查；从病查它的症状。疾病自带画在自己部位上的疼痛动画。
 **Success Criteria**: `src/content/symptoms.json`、`src/content/exams.json`、`src/domain/departments.ts` 经 schema 校验；每种病至少一个症状、一个科室、一项检查；`loadContent().index` 提供症状、科室、检查、疼痛类型到疾病的反查。
 **Tests**: 未知的症状、科室、检查 id 被拒；没有病使用的症状被拒；疾病疼痛动画只用该病自己的部位；疼痛动画的种类与疼痛类型一致；`urgency` 为 emergency 当且仅当急诊排第一，且必须有 redFlags；反查索引与疾病引用一一对应。
-**Status**: Complete。70 个症状、23 个科室、56 项检查。疾病的 `pain` 取代存储的 `painTypes`；加载时仍从 `pain` 推出 `painTypes`，供 Stage 4 之前写的页面使用，页面改用 `pain` 后删除。`signs` 保留，放诱因、病程、易患人群等不属于症状的内容。
+**Status**: Complete。70 个症状、23 个科室、56 项检查。疾病的 `pain` 取代存储的 `painTypes`；页面直接读 `pain`；`patternRegions` 移到 `src/domain/pattern-regions.ts`。`signs` 保留，放诱因、病程、易患人群等不属于症状的内容。
 
 ## Stage 4: 页面与视觉
 **Goal**: 首页（人体 + 部位点选）、疼痛类型页（动画演示）、疾病页（部位、疼痛动画、识别要点、急症信号）、体征页（数值 → 感受 → 设备）。白、天蓝医疗配色，移动端可用，`prefers-reduced-motion` 降级。

@@ -17,7 +17,7 @@ interface Props {
 
 const { disease } = Astro.props;
 const content = loadContent();
-const painTypes = content.painTypes.filter((p) => disease.painTypes.includes(p.id));
+const painTypes = content.painTypes.filter((p) => disease.pain.some((own) => own.painType === p.id));
 const vitals = content.vitals.filter((v) => disease.vitals.includes(v.id));
 const patterns: Pattern[] = [
   ...disease.regions.map((region): Pattern => ({ kind: 'steady', region, level: 0.3, breatheSec: 4 })),

@@ -1,24 +1,6 @@
 import { evaluate, type RegionMap } from '../../domain/evaluate';
 import type { HotSpot, Pattern, PointerInput, RegionId } from '../../domain/types';
 
-/** Every region a pattern touches, in the order it names them, without repeats. */
-export function patternRegions(pattern: Pattern): RegionId[] {
-  const ids: RegionId[] = (() => {
-    switch (pattern.kind) {
-      case 'radiate':
-      case 'lancinate':
-        return [...pattern.path];
-      case 'referred':
-        return [pattern.source, ...pattern.targets];
-      case 'migrate':
-        return [pattern.from, pattern.to];
-      default:
-        return [pattern.region];
-    }
-  })();
-  return [...new Set(ids)];
-}
-
 /** The region a press drives, for the two kinds whose pain answers a press. */
 export function pressRegion(pattern: Pattern): RegionId | null {
   return pattern.kind === 'tender' || pattern.kind === 'rebound' ? pattern.region : null;

@@ -9,7 +9,8 @@ import { createPackedSpots, packHotSpots, peakIntensity } from './hot-spots';
 import { drawInto, getHub, type Part, type Surface, type System } from './hub';
 import { DEFAULT_LAYERS, LAYER_OF, type Layers } from './layers';
 import { organTint, THEMES, type Theme, type ThemeColors } from './palette';
-import { patternRegions, playbackTime, pressRegion, stillSpots } from './playback';
+import { patternRegions } from '../../domain/pattern-regions';
+import { playbackTime, pressRegion, stillSpots } from './playback';
 import { nearestAngle, stepSpring, type Spring } from './spring';
 
 export type { ViewName } from './framing';

@@ -125,8 +125,6 @@ export interface Disease {
   // Free-text detail that is not a symptom: triggers, course, who gets it.
   signs: readonly string[];
   pain: readonly DiseasePain[];
-  // Derived from `pain` when content loads, for pages written before `pain` existed.
-  painTypes: readonly string[];
   vitals: readonly string[];
   urgency: Urgency;
   // Outpatient departments in the order to try; 'emergency' first exactly when urgency is 'emergency'.
