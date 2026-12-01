@@ -14,6 +14,7 @@ export const viewer = {
   release: '松开',
   pause: '暂停动画',
   play: '播放动画',
+  loading: '正在载入人体模型…',
   noWebgl: '这台设备显示不了三维模型。',
   loadFailed: '三维模型没有载入成功，刷新页面再试一次。',
 };
