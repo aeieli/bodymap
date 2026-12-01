@@ -33,13 +33,14 @@ const regionIds = REGION_GROUPS.flatMap((g) => g.regions);
 // The static list is the front view's; with scripts the list follows the side the 3D body shows.
 const regionList = regionsForView('front', 'male');
 
-const slim: FinderDisease[] = diseases.map(({ id, name, sex, regions, urgency, pain, symptoms: own }) => ({
+const slim: FinderDisease[] = diseases.map(({ id, name, sex, regions, urgency, pain, course, symptoms: own }) => ({
   id,
   name,
   ...(sex ? { sex } : {}),
   regions,
   urgency,
-  pain: pain.map((p) => ({ painType: p.painType })),
+  pain: pain.map(({ painType, severity, onset, duration }) => ({ painType, severity, onset, duration })),
+  ...(course ? { course } : {}),
   symptoms: own.map((s) => ({ symptom: s.symptom })),
 }));
 const finderData = {

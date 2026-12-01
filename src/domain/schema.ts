@@ -134,9 +134,7 @@ export const ExamSchema: z.ZodType<Exam> = z.object({
 
 const painLevel = z.number().int().min(0).max(PAIN_LEVEL_MAX);
 
-export const DiseasePainSchema: z.ZodType<DiseasePain> = z.object({
-  painType: id,
-  pattern: PatternSchema,
+const PainCourseShape = {
   severity: z
     .object({ min: painLevel, max: painLevel })
     .superRefine(({ min, max }, ctx) => {
@@ -150,7 +148,9 @@ export const DiseasePainSchema: z.ZodType<DiseasePain> = z.object({
       const repeated = buckets.find((bucket, i) => buckets.indexOf(bucket) !== i);
       if (repeated) ctx.addIssue({ code: 'custom', message: `duration "${repeated}" is listed twice` });
     }),
-});
+};
+
+export const DiseasePainSchema: z.ZodType<DiseasePain> = z.object({ painType: id, pattern: PatternSchema, ...PainCourseShape });
 
 export const DiseaseSchema: z.ZodType<Disease> = z
   .object({
@@ -164,6 +164,7 @@ export const DiseaseSchema: z.ZodType<Disease> = z
     symptoms: z.array(z.object({ symptom: id, note: text.optional() })).min(1),
     signs: z.array(text),
     pain: z.array(DiseasePainSchema),
+    course: z.object(PainCourseShape).optional(),
     vitals: z.array(id),
     urgency: z.enum(URGENCIES),
     departments: z.array(DepartmentIdSchema).min(1),
@@ -185,6 +186,12 @@ export const DiseaseSchema: z.ZodType<Disease> = z
     }
     if (disease.urgency === 'emergency' && disease.redFlags.length === 0) {
       ctx.addIssue({ code: 'custom', path: ['redFlags'], message: 'an emergency disease needs red flags' });
+    }
+    if (disease.pain.length === 0 && !disease.course) {
+      ctx.addIssue({ code: 'custom', path: ['course'], message: 'a disease without pain entries needs a course (severity, onset, duration)' });
+    }
+    if (disease.pain.length > 0 && disease.course) {
+      ctx.addIssue({ code: 'custom', path: ['course'], message: 'the course belongs on the pain entries when the disease has them' });
     }
     const own = new Set(disease.regions);
     disease.pain.forEach(({ pattern }, i) => {

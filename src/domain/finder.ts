@@ -2,11 +2,12 @@ import { courseFit, isDuration, isOnset, isPainLevel, type CourseAnswer, type Co
 import { REGION_IDS, URGENCIES, type Disease, type PainCourse, type RegionId } from './types';
 
 /**
- * The part of a disease the finder reads, so the browser bundle can carry a slim copy. A pain entry without its course
- * (severity, onset, duration) leaves the level, onset and duration answers out of that disease's order.
+ * The part of a disease the finder reads, so the browser bundle can carry a slim copy. Each pain entry keeps its course
+ * (severity, onset, duration), and a disease without pain entries keeps its disease-level course, so the level, onset
+ * and duration answers can reorder every disease.
  */
-export type FinderDisease = Pick<Disease, 'id' | 'name' | 'regions' | 'urgency' | 'sex'> & {
-  pain: readonly ({ painType: string } & Partial<PainCourse>)[];
+export type FinderDisease = Pick<Disease, 'id' | 'name' | 'regions' | 'urgency' | 'sex' | 'course'> & {
+  pain: readonly ({ painType: string } & PainCourse)[];
   symptoms: readonly { symptom: string }[];
 };
 
@@ -39,14 +40,14 @@ const byName = new Intl.Collator('zh-Hans-CN');
 export const MATCH_POINTS = 10;
 export const COURSE_POINTS = 3;
 
-const hasCourse = (p: { painType: string } & Partial<PainCourse>): p is { painType: string } & PainCourse =>
-  p.severity !== undefined && p.onset !== undefined && p.duration !== undefined;
-
-/** The course of the pain entries the picked pain types name, or of all of them when none was picked or none fits. */
-function courseOf(disease: FinderDisease, picked: readonly string[]): PainCourse[] {
-  const all = disease.pain.filter(hasCourse);
-  const named = all.filter((p) => picked.includes(p.painType));
-  return named.length > 0 ? named : all;
+/**
+ * The course of the pain entries the picked pain types name, or of all of them when none was picked or none fits; the
+ * disease-level course when the disease has no pain entries.
+ */
+function courseOf(disease: FinderDisease, picked: readonly string[]): readonly PainCourse[] {
+  if (disease.pain.length === 0) return disease.course ? [disease.course] : [];
+  const named = disease.pain.filter((p) => picked.includes(p.painType));
+  return named.length > 0 ? named : disease.pain;
 }
 
 /**

@@ -123,7 +123,7 @@ export type Urgency = (typeof URGENCIES)[number];
 export const ONSETS = ['sudden', 'hours', 'gradual'] as const;
 export type Onset = (typeof ONSETS)[number];
 
-// How long the pain has lasted so far. 'minutes': under an hour. 'hours': a few hours. 'days': one to three days.
+// How long the pain has lasted so far. 'minutes': under an hour. 'hours': a few hours. 'days': a day up to a week.
 // 'weeks': over a week. 'months': coming back, or never quite gone, for over a month.
 export const DURATIONS = ['minutes', 'hours', 'days', 'weeks', 'months'] as const;
 export type Duration = (typeof DURATIONS)[number];
@@ -164,6 +164,9 @@ export interface Disease {
   // Free-text detail that is not a symptom: triggers, course, who gets it.
   signs: readonly string[];
   pain: readonly DiseasePain[];
+  // The course of the disease as a whole, present exactly when `pain` is empty (sources that say how bad and how fast
+  // but not what kind of pain), so level, onset and duration answers still reorder it.
+  course?: PainCourse;
   vitals: readonly string[];
   urgency: Urgency;
   // Outpatient departments in the order to try; 'emergency' first exactly when urgency is 'emergency'.

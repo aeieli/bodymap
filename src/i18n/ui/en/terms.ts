@@ -160,7 +160,7 @@ export const terms: Dict['terms'] = {
   duration: {
     minutes: 'Less than an hour',
     hours: 'A few hours',
-    days: '1 to 3 days',
+    days: 'A few days (under a week)',
     weeks: 'More than a week',
     months: 'Coming back for more than a month',
   },

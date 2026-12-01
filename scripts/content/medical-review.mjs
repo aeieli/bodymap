@@ -13,8 +13,6 @@ const root = fileURLToPath(new URL('../../', import.meta.url));
 export const OUTPUT = `${root}docs/medical-review.md`;
 
 const URGENCY_ZH = { emergency: '立即（拨打 120 或去急诊）', soon: '尽快（一两天内）', routine: '普通门诊' };
-const ONSET_ZH = { sudden: '几秒到几分钟内到最痛', hours: '几个小时里越来越重', gradual: '几天以上慢慢出现' };
-const DURATION_ZH = { minutes: '不到一小时', hours: '几个小时', days: '1–3 天', weeks: '一周以上', months: '一个月以上反复' };
 const yesNo = (value) => (value ? '是' : '否');
 
 const checklist = (items) => items.map((item) => `- [ ] ${item}`);
@@ -24,10 +22,9 @@ function block(heading, lines) {
   return lines.length === 0 ? [] : [`**${heading}**`, '', ...lines, ''];
 }
 
-function painCourseLine(pain, painTypeZh) {
-  const { min, max } = pain.severity;
+function courseText({ severity: { min, max }, onset, duration }) {
   const level = min === max ? `${min}` : `${min}–${max}`;
-  return `${painTypeZh.get(pain.painType)}：痛的程度 ${level} 分；${ONSET_ZH[pain.onset]}；${pain.duration.map((d) => DURATION_ZH[d]).join('、')}`;
+  return `痛的程度 ${level} 分；${terms.onset[onset]}；${duration.map((d) => terms.duration[d]).join('、')}`;
 }
 
 function diseaseSection(disease, symptomZh, examZh, painTypeZh) {
@@ -36,7 +33,11 @@ function diseaseSection(disease, symptomZh, examZh, painTypeZh) {
     '',
     ...block('需确认的说明', checklist(disease.review)),
     ...block('症状（会出现在症状查病的结果里）', checklist(disease.symptoms.map((s) => (s.note ? `${symptomZh.get(s.symptom)}：${s.note}` : symptomZh.get(s.symptom))))),
-    ...block('疼痛（程度按 0–10 分；怎么开始的；痛了多久）', checklist(disease.pain.map((p) => painCourseLine(p, painTypeZh)))),
+    ...block('疼痛（程度按 0–10 分；怎么开始的；痛了多久）', checklist(disease.pain.map((p) => `${painTypeZh.get(p.painType)}：${courseText(p)}`))),
+    ...block(
+      '整个病的病程（来源没写疼痛性质，按整个病估计，待医生审核；按症状查的三问用它排序）',
+      disease.course ? checklist([`估计值：${courseText(disease.course)}`]) : [],
+    ),
     ...block(
       '就诊',
       checklist([

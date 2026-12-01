@@ -9,7 +9,8 @@ const disease = (id: string, name: string, urgency: FinderDisease['urgency'], re
   name,
   urgency,
   regions,
-  pain: pain.map((painType) => ({ painType })),
+  // The widest course fits every answer the same way, so these fixtures rank by picks alone.
+  pain: pain.map((painType) => ({ painType, severity: { min: 0, max: 10 }, onset: 'gradual', duration: ['minutes', 'hours', 'days', 'weeks', 'months'] })),
   symptoms: symptoms.map((symptom) => ({ symptom })),
 });
 
@@ -93,9 +94,29 @@ describe('rankDiseases with level, onset and duration', () => {
     expect([sharp?.course.onset, aching?.course.onset]).toEqual(['mismatch', 'match']);
   });
 
-  it('ignores the answers for a slim copy without the course', () => {
-    const [result] = rankDiseases([migraine], { region: 'head', painTypes: [], symptoms: [], level: 9, onset: 'sudden', duration: 'hours' });
+  it('uses the disease-level course when the disease has no pain entries', () => {
+    const bleed: FinderDisease = { ...disease('bleed', '蛛网膜下腔出血', 'emergency', ['head'], [], ['headache']), course: { severity: { min: 7, max: 10 }, onset: 'sudden', duration: ['minutes', 'hours'] } };
+    const tension: FinderDisease = { ...disease('tension', '紧张型头痛', 'routine', ['head'], [], ['headache']), course: { severity: { min: 1, max: 5 }, onset: 'hours', duration: ['hours', 'days', 'months'] } };
+    const query = { region: 'head' as const, painTypes: [], symptoms: ['headache'] };
+    expect(ids(rankDiseases([tension, bleed], { ...query, level: 2, onset: 'hours', duration: 'months' }))).toEqual(['tension', 'bleed']);
+    const sudden = rankDiseases([tension, bleed], { ...query, level: 9, onset: 'sudden', duration: 'minutes' });
+    expect(ids(sudden)).toEqual(['bleed', 'tension']);
+    expect(sudden[0]).toMatchObject({ course: { level: 'match', onset: 'match', duration: 'match' } });
+  });
+
+  it('ignores the answers for a disease with neither pain entries nor a course', () => {
+    const bare: FinderDisease = { ...migraine, pain: [] };
+    const [result] = rankDiseases([bare], { region: 'head', painTypes: [], symptoms: [], level: 9, onset: 'sudden', duration: 'hours' });
     expect(result).toMatchObject({ course: { level: null, onset: null, duration: null }, score: 0 });
+  });
+
+  it('gives every disease in the content a course to compare with', () => {
+    const { diseases } = loadContent('zh');
+    const answers = { level: 10, onset: 'gradual', duration: 'weeks' } as const;
+    for (const d of diseases) {
+      const [result] = rankDiseases([d], { region: d.regions[0]!, painTypes: [], symptoms: [], ...answers });
+      expect(Object.values(result!.course), d.id).not.toContain(null);
+    }
   });
 
   it('never lets a low level lower an emergency', () => {
