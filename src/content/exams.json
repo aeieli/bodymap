@@ -474,5 +474,12 @@
     "plain": "局部麻醉后，从太阳穴处切下一小段动脉，在显微镜下看有没有发炎。",
     "invasive": true,
     "radiation": false
+  },
+  {
+    "id": "joint-mri",
+    "name": "关节 MRI",
+    "plain": "用磁场成像看关节里的软骨、韧带，以及关节周围的积液和囊肿；没有辐射，但时间较长。",
+    "invasive": false,
+    "radiation": false
   }
 ]

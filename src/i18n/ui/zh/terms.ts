@@ -117,6 +117,7 @@ export const terms = {
     blood: '血液',
     'ear-nose-throat': '耳鼻喉',
     eye: '眼',
+    skin: '皮肤',
     'womens-health': '女性健康',
     sleep: '睡眠',
   } satisfies Record<ChapterId, string> as Record<ChapterId, string>,

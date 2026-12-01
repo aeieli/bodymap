@@ -1293,5 +1293,61 @@
       "groin"
     ],
     "msd": "https://www.msdmanuals.cn/home/Men-s-Health-Issues/Men-s-Health-Symptoms/Scrotal-Pain"
+  },
+  {
+    "id": "hip-pain",
+    "name": "髋部痛",
+    "aliases": [
+      "胯骨疼",
+      "胯疼",
+      "髋关节疼",
+      "大腿根疼",
+      "侧躺胯疼",
+      "屁股外侧疼"
+    ],
+    "group": "pain",
+    "regions": [
+      "hip",
+      "groin"
+    ],
+    "painTypes": [
+      "radiating-pain",
+      "aching-pain",
+      "tenderness"
+    ]
+  },
+  {
+    "id": "knee-back-lump",
+    "name": "膝盖后面鼓包",
+    "aliases": [
+      "腿弯鼓包",
+      "腘窝有包",
+      "膝盖后面肿",
+      "腿窝有个包"
+    ],
+    "group": "limbs-joints",
+    "regions": [
+      "knee-back"
+    ]
+  },
+  {
+    "id": "red-swollen-skin",
+    "name": "皮肤红肿发烫",
+    "aliases": [
+      "皮肤红肿",
+      "皮肤发烫",
+      "腿上一片红",
+      "皮肤肿痛",
+      "伤口周围红肿"
+    ],
+    "group": "skin",
+    "regions": [
+      "shin",
+      "ankle-foot",
+      "forearm"
+    ],
+    "painTypes": [
+      "tenderness"
+    ]
   }
 ]

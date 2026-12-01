@@ -6959,5 +6959,930 @@
       "chapter 用 heart-vessels：这是血管炎。",
       "icd11 未填：不确定巨细胞动脉炎的编码（可能是 4A44.2），请确认。"
     ]
+  },
+  {
+    "id": "hip-osteoarthritis",
+    "name": "髋关节骨关节炎",
+    "en": "Hip osteoarthritis",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "hip",
+      "groin",
+      "buttock",
+      "thigh-front",
+      "knee"
+    ],
+    "symptoms": [
+      {
+        "symptom": "hip-pain",
+        "note": "大腿根（腹股沟）或胯骨外侧痛，走路、活动时更重"
+      },
+      {
+        "symptom": "stiffness",
+        "note": "坐久了或早上起来髋部发僵，穿鞋袜、上下车费劲"
+      },
+      {
+        "symptom": "joint-pain",
+        "note": "有时膝盖也痛，问题其实在髋关节"
+      }
+    ],
+    "signs": [
+      "痛多在大腿根（腹股沟）或胯骨外侧，也可往下传到大腿、屁股或膝盖",
+      "多是慢慢开始、越来越重；走路和活动时更痛，重了以后休息和夜里也会痛",
+      "坐久了或早上起床后髋部发僵，穿鞋袜、上下车变得费劲",
+      "活动时髋部可能有摩擦声，或像被卡住；髋部能活动的范围变小，走路可能一瘸一拐",
+      "症状时轻时重，可能随活动多少和天气变化",
+      "多见于 50 岁以上；超重、髋部受过伤、家里有人得过、天生髋关节发育不良的人更容易得"
+    ],
+    "pain": [
+      {
+        "painType": "radiating-pain",
+        "pattern": {
+          "kind": "radiate",
+          "path": [
+            "groin",
+            "thigh-front",
+            "knee"
+          ],
+          "travelSec": 1.5
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rheumatology",
+      "rehabilitation"
+    ],
+    "exams": [
+      "physical-exam",
+      "joint-xray"
+    ],
+    "redFlags": [
+      "摔倒或受伤后髋部剧痛",
+      "腿不能走路，或不能承重",
+      "受伤后髋部或腿发麻、刺麻或没有感觉"
+    ],
+    "seeDoctorSoon": [
+      "没有摔倒或受伤，髋部却突然剧痛",
+      "髋部肿起来、摸着发烫，或周围皮肤颜色变了",
+      "髋痛同时发热、忽冷忽热发抖或全身不舒服",
+      "髋痛影响日常活动或睡觉，越来越重或反复出现，或在家处理 2 周仍不见好",
+      "早上起床后髋部发僵超过 30 分钟"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      },
+      {
+        "title": "AAOS OrthoInfo: Osteoarthritis of the Hip",
+        "url": "https://www.orthoinfo.org/en/diseases--conditions/osteoarthritis-of-the-hip/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：骨关节炎",
+        "url": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Joint-Disorders/Osteoarthritis-OA"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Joint-Disorders/Osteoarthritis-OA",
+      "professional": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Joint-Disorders/Osteoarthritis-OA"
+    },
+    "review": [
+      "regions：NHS 骨关节炎症状页写髋关节骨关节炎的痛多在腹股沟或髋外侧；AAOS 写最常在腹股沟或大腿，可传到屁股或膝盖。据此收 groin、hip、buttock、thigh-front、knee。本站大腿只有前后两区，“大腿”映射为 thigh-front 属编辑归类。",
+      "pain：AAOS 用 radiates 描述，归为放射痛，画成腹股沟→大腿前→膝盖。临床上髋关节病引起的膝痛也常称牵涉痛，请确认用 radiating-pain 还是 referred-pain（后者需要髋关节的网格名）。来源未写疼痛性质，未加酸痛、钝痛。",
+      "pain 病程：severity 2–6 为编者按常见病程估计；onset gradual、duration weeks/months 依据 AAOS“慢慢开始、逐渐加重（也可突然开始）”和 NHS“症状时有时无，重者持续”。",
+      "redFlags 来自 NHS Hip pain 的“Call 999 or go to A&E”框，针对髋部骨折等外伤，不是骨关节炎本身。seeDoctorSoon 前三条来自同页“urgent GP / 111”框（提示关节感染等），后两条来自“See a GP”框。",
+      "signs 第 6 条：NHS Hip pain 写 45 岁以上，AAOS 写 50 岁以上，取 AAOS；风险因素来自 AAOS。",
+      "exams 依据 AAOS：查体加 X 光为主，少数需要 MRI 或 CT（未列）。",
+      "icd11：不确定髋关节骨关节炎的 ICD-11 编码，未填。"
+    ]
+  },
+  {
+    "id": "greater-trochanteric-pain",
+    "name": "大转子疼痛综合征（髋外侧滑囊炎）",
+    "en": "Greater trochanteric pain syndrome",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "hip",
+      "thigh-front",
+      "buttock"
+    ],
+    "symptoms": [
+      {
+        "symptom": "hip-pain",
+        "note": "胯骨外侧痛，侧躺压着、上楼、久站久坐后更重"
+      },
+      {
+        "symptom": "poor-sleep",
+        "note": "侧躺压着痛的一侧会痛，影响睡觉"
+      }
+    ],
+    "signs": [
+      "痛在胯骨外侧，也可以到大腿外侧或屁股",
+      "侧躺压着痛的一侧、走路、上楼、单腿久站、久坐或坐着站起来、跷二郎腿时容易痛",
+      "痛处一按就痛，平时多是发酸的钝痛",
+      "以前叫“转子滑囊炎”；现在认为多数是胯骨外侧附着的臀部肌腱反复劳损（臀肌腱病）引起",
+      "好转很慢，通常要 6 到 9 个月，有时更久；中间反复加重时，一般 6 周左右能缓下来",
+      "多见于 40 到 60 岁，女性约是男性的 4 倍；有腰痛、髋或膝骨关节炎、超重、活动量突然加大、常坐低矮椅子的人更容易得"
+    ],
+    "pain": [
+      {
+        "painType": "aching-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "hip",
+          "level": 0.45,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "hip"
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "radiating-pain",
+        "pattern": {
+          "kind": "radiate",
+          "path": [
+            "hip",
+            "thigh-front"
+          ],
+          "travelSec": 1.5
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rehabilitation",
+      "pain-management"
+    ],
+    "exams": [
+      "physical-exam",
+      "msk-ultrasound"
+    ],
+    "redFlags": [
+      "摔倒或受伤后髋部剧痛",
+      "腿不能走路，或不能承重",
+      "受伤后髋部或腿发麻、刺麻或没有感觉"
+    ],
+    "seeDoctorSoon": [
+      "髋部肿起来、摸着发烫，或周围皮肤颜色变了",
+      "髋痛同时发热，或忽冷忽热发抖",
+      "髋部动不了，或关节剧痛，像刀割或过电一样",
+      "自己处理 1 到 2 周仍不好，或越来越重"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Bursitis",
+        "url": "https://www.nhs.uk/conditions/bursitis/"
+      },
+      {
+        "title": "NHS Lanarkshire: Greater Trochanteric Pain Syndrome (GTPS)",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/greater-trochanteric-pain-syndrome/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：黏液囊炎",
+        "url": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Muscle-Bursa-and-Tendon-Disorders/Bursitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Muscle-Bursa-and-Tendon-Disorders/Bursitis",
+      "professional": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Bursa-Muscle-and-Tendon-Disorders/Bursitis"
+    },
+    "review": [
+      "name：按主管给定的中文名。NHS Lanarkshire 写它旧称 trochanteric bursitis，现多认为是臀肌腱病；括号里保留“滑囊炎”便于检索，请确认。",
+      "regions：NHS Lanarkshire 写髋外侧、大腿外侧或屁股。本站没有大腿外侧区，映射为 thigh-front，属编辑归类。",
+      "pain：NHS Bursitis 写 dull, achy pain → 酸痛；按压加重 → 压痛；NHS Hip pain 写滑囊炎的痛可传到大腿 → 放射痛。NHS Bursitis 是一般滑囊炎页，不专指大转子。",
+      "pain 病程：onset gradual、duration weeks/months 依据 NHS Lanarkshire“通常 6 到 9 个月好转”；severity 2–6 为编者按常见病程估计。",
+      "redFlags 来自 NHS Hip pain 的 999 框（针对外伤和骨折）。seeDoctorSoon 第 1 条来自 NHS Hip pain 的 urgent GP / 111 框；第 2–4 条来自 NHS Bursitis 的 See a GP 框（提示滑囊感染等）。",
+      "exams：NHS Bursitis 写查体，有时抽液、验血或做扫描；NHS Lanarkshire 未写诊断方法。肌骨超声为编者按国内常用做法补充，请确认。",
+      "icd11：不确定编码，未填。NICE CKS 本病页抓取时返回 403，未使用。"
+    ]
+  },
+  {
+    "id": "achilles-tendinopathy",
+    "name": "跟腱炎（跟腱病）",
+    "en": "Achilles tendinopathy",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "heel",
+      "calf"
+    ],
+    "symptoms": [
+      {
+        "symptom": "foot-pain",
+        "note": "脚后跟后面痛，早上下床头几步或久坐后刚走时最明显"
+      },
+      {
+        "symptom": "stiffness",
+        "note": "跟腱在早上或休息后发僵"
+      },
+      {
+        "symptom": "leg-pain",
+        "note": "痛可往上到脚踝和小腿"
+      }
+    ],
+    "signs": [
+      "痛在脚后跟后面那根粗的肌腱（跟腱）上：多在脚跟上方 2 到 6 厘米处，也可在跟腱连着脚跟骨的地方",
+      "一般慢慢出现；早上下床头几步或久坐后刚走时，脚后跟后面又痛又僵",
+      "跟腱摸着发热、按着痛，看着可能变粗或肿；动脚踝时可能有咔嗒感",
+      "有的人运动时痛，有的人运动后或走路负重时更痛",
+      "多见于 30 到 50 岁，男性多些；运动量突然加大、超重、糖尿病、类风湿等炎症性关节病、长期口服激素、用过某些喹诺酮类抗生素、吸烟、鞋子太平太硬的人更容易得",
+      "多数人按建议处理后 6 个月内好转，有的要一年"
+    ],
+    "pain": [
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "heel"
+        },
+        "severity": {
+          "min": 2,
+          "max": 5
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rehabilitation"
+    ],
+    "exams": [
+      "physical-exam",
+      "msk-ultrasound"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "受伤时听到“啪”的一声，脚后跟或小腿后面突然剧痛（可能是跟腱断了）",
+      "走不了路、踮不起脚，或上不了楼梯",
+      "小腿和脚踝又肿又青",
+      "痛得头晕、想吐或快要晕倒",
+      "在家处理 2 周仍不见好，或越来越重",
+      "脚有刺麻感或发麻；或有糖尿病，同时脚跟痛"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Heel pain",
+        "url": "https://www.nhs.uk/conditions/heel-pain/"
+      },
+      {
+        "title": "NHS Lanarkshire: Achilles Tendinopathy",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/achilles-tendinopathy/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：跟腱病",
+        "url": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Foot-and-Ankle-Problems/Achilles-Tendinopathy"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Foot-and-Ankle-Problems/Achilles-Tendinopathy",
+      "professional": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Foot-and-Ankle-Disorders/Achilles-Tendinopathy"
+    },
+    "review": [
+      "来源：nhs.uk 的跟腱病页（/conditions/achilles-tendinopathy/）抓取时返回 404，改用 NHS Heel pain 和 NHS Lanarkshire 的跟腱病页。",
+      "seeDoctorSoon 第 1–4 条来自 NHS Heel pain 的 urgent 111 框（该框同时针对足跟骨折）；NHS Lanarkshire 对疑似跟腱断裂写“打 111 或尽快去急诊”。按 NHS 主站定为 seeDoctorSoon；是否把疑似跟腱断裂升为 redFlags 请医生决定。第 5–6 条来自 Heel pain 的 See a GP 框。",
+      "pain：NHS Lanarkshire 写跟腱发热、压痛 → 压痛，画在 heel。来源未写疼痛性质，未加刺痛、酸痛。",
+      "pain 病程：onset gradual 依据 NHS Lanarkshire“gradual onset”；duration weeks/months 依据“6 个月到一年好转”；severity 2–5 为编者按常见病程估计。",
+      "regions：NHS Heel pain 写跟腱炎的痛可延伸到脚踝和小腿，收 calf；跟腱本身多在脚跟上方，本站画在 heel。",
+      "exams：NHS Lanarkshire 写靠病史和查体诊断，很少需要扫描；肌骨超声列第二，供需要时用。",
+      "name：“跟腱炎”是常用说法，现多称跟腱病（默沙东中文题目“跟腱病”）。icd11 不确定，未填。"
+    ]
+  },
+  {
+    "id": "bakers-cyst",
+    "name": "腘窝囊肿（贝克囊肿）",
+    "en": "Baker's cyst (popliteal cyst)",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "knee-back",
+      "calf",
+      "knee"
+    ],
+    "symptoms": [
+      {
+        "symptom": "knee-back-lump",
+        "note": "膝盖后面一个软包，站着时更明显"
+      },
+      {
+        "symptom": "joint-pain",
+        "note": "膝盖或腿痛、发紧，走路多了更重"
+      },
+      {
+        "symptom": "stiffness",
+        "note": "膝盖发僵，不好弯"
+      },
+      {
+        "symptom": "leg-swelling",
+        "note": "囊肿破了时，小腿可能突然更痛、更肿"
+      }
+    ],
+    "signs": [
+      "膝盖后面（腿弯）鼓起一个软包，里面是液体，站着时更明显",
+      "膝盖或腿痛、发紧、发僵或发酸，膝盖不好弯，可能有咔嗒声；走路多了更重",
+      "成人多是膝关节本身有病引起，比如膝盖受过伤、骨关节炎、类风湿关节炎或痛风；多见于 35 到 70 岁",
+      "囊肿破了以后，腿痛腿肿会比平时重，要过几周才消。小腿突然更痛更肿、皮肤发红或颜色变深、摸着发热，这和下肢深静脉血栓（腿里长了血块）很像，自己分不清，需要医生检查",
+      "有的会自己消失，或在膝关节的病治好后变小；完全好转可能要几个月到几年"
+    ],
+    "pain": [
+      {
+        "painType": "aching-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "knee-back",
+          "level": 0.4,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 1,
+          "max": 4
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rheumatology"
+    ],
+    "exams": [
+      "physical-exam",
+      "msk-ultrasound",
+      "leg-vein-ultrasound",
+      "joint-mri"
+    ],
+    "redFlags": [
+      "腿痛腿肿的同时出现气短或胸痛：可能是腿里的血块到了肺部（肺栓塞），会危及生命"
+    ],
+    "seeDoctorSoon": [
+      "腿痛或腿肿突然加重",
+      "腿肿、发青，皮肤摸着发热",
+      "腿上皮肤发红或颜色变深（深色皮肤不易看出）",
+      "腿肿的地方变硬或变软",
+      "身上摸到一个包，不知道是什么"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Baker's cyst",
+        "url": "https://www.nhs.uk/conditions/bakers-cyst/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：腘窝囊肿",
+        "url": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Muscle-Bursa-and-Tendon-Disorders/Baker-Cysts"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Muscle-Bursa-and-Tendon-Disorders/Baker-Cysts",
+      "professional": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Bursa-Muscle-and-Tendon-Disorders/Popliteal-Cysts"
+    },
+    "review": [
+      "signs 第 4 条（与下肢深静脉血栓相像）：NHS 在 urgent 框里写这些症状可能是囊肿破裂，也可能是 DVT，需要评估；NHS 没写液体流到小腿，本条也没写。",
+      "regions：NHS 写 knee or leg pain，收 knee；calf 对应囊肿破裂后的小腿症状。",
+      "pain：NHS 列 aching → 酸痛，画在 knee-back。severity 1–4、onset gradual、duration weeks/months 为编者按常见病程估计；破裂时会更痛，未单列条目。",
+      "redFlags 来自 NHS 的“Call 999 or go to A&E”框；seeDoctorSoon 第 1–4 条来自 urgent GP / 111 框，第 5 条来自 See a GP 框。",
+      "exams：NHS 写查体，可能做超声或 MRI。下肢静脉超声是编者为排除深静脉血栓加的，请确认。新增 joint-mri。",
+      "departments：国内多在骨科（运动医学）；有类风湿或痛风时看风湿免疫科。icd11 不确定，未填。"
+    ]
+  },
+  {
+    "id": "hamstring-injury",
+    "name": "腘绳肌拉伤",
+    "en": "Hamstring injury",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "thigh-back",
+      "knee-back"
+    ],
+    "symptoms": [
+      {
+        "symptom": "leg-pain",
+        "note": "运动中大腿后面突然一阵锐痛"
+      },
+      {
+        "symptom": "leg-swelling",
+        "note": "几小时内大腿后面肿起、发青"
+      }
+    ],
+    "signs": [
+      "运动或比赛时大腿后面突然锐痛；伤得重时会感到“啪”的一下或听到响声",
+      "大腿后面按着痛，几小时内肿起来、出现淤青",
+      "受伤的腿站不住，走路困难",
+      "轻的几天内好转，重的要几周到几个月；做了手术要几个月",
+      "体能差、肌肉疲劳、运动前不热身时更容易拉伤"
+    ],
+    "pain": [
+      {
+        "painType": "sharp-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "thigh-back",
+          "level": 1,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 3,
+          "max": 8
+        },
+        "onset": "sudden",
+        "duration": [
+          "hours",
+          "days",
+          "weeks"
+        ]
+      },
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "thigh-back"
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "sudden",
+        "duration": [
+          "hours",
+          "days",
+          "weeks"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rehabilitation"
+    ],
+    "exams": [
+      "physical-exam",
+      "msk-ultrasound"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "痛得很厉害，或越来越痛",
+      "肿或淤青范围很大，或越来越大",
+      "受伤的腿一站一走就痛",
+      "腿很僵，活动困难",
+      "自己处理后不见好",
+      "发高烧，或忽冷忽热发抖"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hamstring injury",
+        "url": "https://www.nhs.uk/conditions/hamstring-injury/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：股后肌损伤",
+        "url": "https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Sports-Injuries/Hamstring-Injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Sports-Injuries/Hamstring-Injury",
+      "professional": null
+    },
+    "review": [
+      "regions：knee-back 为主管指定。NHS 只写大腿后面；腘绳肌腱经膝盖后方附着，痛有时在腿弯，属解剖推断，请确认。pain 只画在 thigh-back。",
+      "pain：NHS 写 sharp pain → 锐痛，tenderness → 压痛。severity 为编者按常见病程估计（轻伤 3–4，重伤可到 8）；onset sudden 依据“运动中突然开始”；duration 依据“轻的几天好，重的几周到几个月”。",
+      "seeDoctorSoon 来自 NHS 的 111 框（页面唯一的分诊框）；NHS 没有 999 条目，redFlags 为空。",
+      "exams：NHS 未写检查。肌骨超声为编者补充，重者可能需要 MRI，请确认。",
+      "name：“腘绳肌”是术语，默沙东中文用“股后肌损伤”；可考虑改名为“大腿后侧拉伤（腘绳肌拉伤）”。icd11 不确定，未填。"
+    ]
+  },
+  {
+    "id": "shin-splints",
+    "name": "胫骨骨膜炎（胫骨内侧应力综合征）",
+    "en": "Shin splints (medial tibial stress syndrome)",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "shin"
+    ],
+    "symptoms": [
+      {
+        "symptom": "leg-pain",
+        "note": "小腿前面胫骨一带痛，按着也痛，多在跑步等运动后出现"
+      }
+    ],
+    "signs": [
+      "小腿前面（胫骨一带）痛，按着也痛",
+      "多在跑步、跳跃这类运动后出现，是腿部负担过重引起的",
+      "停了一段时间突然开始运动、在硬地面上跑跳、跑步姿势不对时更容易得",
+      "通常几周内好转；养伤期间改做游泳、瑜伽这类轻运动，好了以后再一步步恢复原来的运动量"
+    ],
+    "pain": [
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "shin"
+        },
+        "severity": {
+          "min": 2,
+          "max": 5
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rehabilitation"
+    ],
+    "exams": [
+      "physical-exam"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "痛得很厉害",
+      "小腿前面受过伤",
+      "自己处理后仍越来越痛，或一直不好"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Shin splints",
+        "url": "https://www.nhs.uk/conditions/shin-splints/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：胫纤维炎",
+        "url": "https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Sports-Injuries/Shin-Splints"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Sports-Injuries/Shin-Splints",
+      "professional": "https://www.msdmanuals.cn/professional/Injuries-Poisoning/Sports-Injury/Shin-Splints"
+    },
+    "review": [
+      "name：俗称“胫骨骨膜炎”放在前面便于检索，医学名在括号里。默沙东大众版中文题目“胫纤维炎”，专业版“胫骨骨膜炎”。",
+      "pain：NHS 写 pain and tenderness → 压痛；未写疼痛性质。onset gradual、severity 2–5 为编者按常见病程估计；duration days/weeks 依据 NHS“通常几周内好转”。",
+      "seeDoctorSoon 第 1–2 条来自 NHS 的 111 框，第 3 条来自 See a GP 框。NHS 页没提应力性骨折和骨筋膜室综合征，未收；请医生考虑是否补充相应的就医信号。",
+      "exams：NHS 写查体和问症状即可诊断。icd11 不确定，未填。"
+    ]
+  },
+  {
+    "id": "meralgia-paraesthetica",
+    "name": "股外侧皮神经卡压（感觉异常性股痛）",
+    "en": "Meralgia paraesthetica",
+    "chapter": "brain-nerves",
+    "regions": [
+      "thigh-front"
+    ],
+    "symptoms": [
+      {
+        "symptom": "numbness",
+        "note": "大腿外侧一块皮肤发麻、刺麻，又有痛感，范围用手指能画出来"
+      }
+    ],
+    "signs": [
+      "大腿外侧一块皮肤发麻，同时有痛感；范围清楚，自己用手指能画出边界",
+      "同一块皮肤有针扎样的刺麻，可能很难受",
+      "腿上没有别的症状",
+      "管大腿外侧皮肤感觉的一条神经（股外侧皮神经）在大腿根处被压住引起；最常见的原因是最近体重增加或怀孕",
+      "是良性的病，多数不需要特别治疗；症状可能持续一段时间，痛得厉害时医生可以开药"
+    ],
+    "pain": [
+      {
+        "painType": "neuropathic-pain",
+        "pattern": {
+          "kind": "burn",
+          "region": "thigh-front",
+          "flicker": 0.9
+        },
+        "severity": {
+          "min": 1,
+          "max": 5
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "neurology",
+      "pain-management"
+    ],
+    "exams": [
+      "physical-exam"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS Borders Right Decisions: Meralgia paraesthetica",
+        "url": "https://rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/neurology/nerve-entrapment-syndromes/meralgia-paraesthetica"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    },
+    "review": [
+      "来源：nhs.uk 没有本病的病情页。改用 NHS Borders（苏格兰）Right Decisions 转诊工具包的本病页，面向医生，内容很少。patient.info 和 Mayo Clinic 的本病页抓取时返回 403，未使用。",
+      "regions：来源写大腿外侧；本站没有大腿外侧区，映射为 thigh-front，属编辑归类。",
+      "pain：来源写 painful patch of numbness 和 pins and needles → 神经病理性痛（又烧又麻）。来源未写烧灼感，请确认是否合适。",
+      "pain 病程：来源只写症状可能持续；severity 1–5、onset gradual、duration weeks/months 为编者按常见病程估计。",
+      "redFlags 和 seeDoctorSoon 为空：来源没有分诊框。signs 第 3 条“腿上没有别的症状”来自来源；请医生补充就医信号，例如腿没力气、腰痛同时腿麻（应考虑腰椎神经根受压）。",
+      "exams：来源写靠病史和麻木位置诊断，不需要其他检查。",
+      "msd 为 null：默沙东没有本病专题，只有“单神经病”总论。departments：国内多看神经内科，疼痛难控时看疼痛科。icd11 不确定，未填。"
+    ]
+  },
+  {
+    "id": "repetitive-strain-injury",
+    "name": "重复性劳损",
+    "en": "Repetitive strain injury (RSI)",
+    "chapter": "bones-joints-muscles",
+    "regions": [
+      "forearm",
+      "wrist-hand-l",
+      "wrist-hand-r",
+      "elbow",
+      "shoulder-l",
+      "shoulder-r"
+    ],
+    "symptoms": [
+      {
+        "symptom": "arm-hand-pain",
+        "note": "肩、肘、小臂、手腕或手指痛，烧灼样、发酸或一跳一跳地痛"
+      },
+      {
+        "symptom": "stiffness",
+        "note": "发僵"
+      },
+      {
+        "symptom": "numbness",
+        "note": "刺麻、针扎感或发麻"
+      },
+      {
+        "symptom": "weakness",
+        "note": "没力气"
+      }
+    ],
+    "signs": [
+      "身体某处反复做同样的动作后出现疼痛，常见在肩、肘、小臂、手腕、手和手指",
+      "一般慢慢出现；痛可以是烧灼样、发酸或一跳一跳的，还可能发僵、没力气、刺麻、发麻、抽筋或肿",
+      "常见于理发、装修刷漆、打字、流水线工作、打网球羽毛球或高尔夫、工作姿势不好、常用手持电动工具的人；但重复用力不一定都会得，年龄等多种因素都有关系",
+      "多数会自己好转；休息不要超过几天，以免更僵、更没力气，可以和单位商量调整工作方式或时间"
+    ],
+    "pain": [
+      {
+        "painType": "burning-pain",
+        "pattern": {
+          "kind": "burn",
+          "region": "forearm",
+          "flicker": 0.6
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "aching-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "forearm",
+          "level": 0.45,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "throbbing-pain",
+        "pattern": {
+          "kind": "pulse",
+          "region": "wrist-hand-r",
+          "bpm": 75
+        },
+        "severity": {
+          "min": 2,
+          "max": 6
+        },
+        "onset": "gradual",
+        "duration": [
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "orthopedics",
+      "rehabilitation",
+      "pain-management"
+    ],
+    "exams": [
+      "physical-exam"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "症状一直不消失，或越来越重"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Repetitive strain injury (RSI)",
+        "url": "https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    },
+    "review": [
+      "NHS 只有“See a GP”一个分诊框，seeDoctorSoon 唯一一条来自它；没有 999 或 111 条目，redFlags 为空。",
+      "pain：NHS 写 burning, aching or throbbing → 烧灼痛、酸痛、搏动性痛三条。画在小臂和右手腕，属编辑选择。",
+      "pain 病程：onset gradual 依据 NHS“通常慢慢开始”；severity 2–6、duration weeks/months 为编者按常见病程估计，NHS 没写持续多久。",
+      "regions：NHS 列了肩、肘、小臂、手腕、手和手指，收 shoulder-l/r。",
+      "这是一个笼统的说法，包括腕管综合征、网球肘、腱鞘炎等具体病；本站已有 carpal-tunnel-syndrome 和 tennis-elbow。请确认是否保留为独立条目。",
+      "exams：NHS 没写检查。msd 为 null：默沙东没有对应专题。ICD-11 没有单一对应编码，未填。"
+    ]
+  },
+  {
+    "id": "cellulitis",
+    "name": "蜂窝织炎",
+    "en": "Cellulitis",
+    "chapter": "skin",
+    "regions": [
+      "shin",
+      "ankle-foot",
+      "forearm",
+      "wrist-hand-l",
+      "wrist-hand-r",
+      "whole-body"
+    ],
+    "symptoms": [
+      {
+        "symptom": "red-swollen-skin",
+        "note": "一片皮肤又痛、又热、又肿，按着痛，多在小腿"
+      },
+      {
+        "symptom": "fever",
+        "note": "发热、发冷"
+      },
+      {
+        "symptom": "rash-blisters",
+        "note": "红肿的皮肤上可能起水疱"
+      }
+    ],
+    "signs": [
+      "一片皮肤又痛、又热、又肿，按着痛；多数发红，深色皮肤不易看出",
+      "最常见在小腿，也可在手、手指或脚（脚趾附近，尤其有脚气时）；眼睛周围少见但很严重",
+      "可能起水疱；人也可能像得了流感一样不舒服，发热、发冷，附近的淋巴结肿痛",
+      "是细菌从皮肤破口进去引起的，破口可能是咬伤、割伤或皮肤干裂，可能小到看不见；不会传染给别人",
+      "手脚血液循环差（比如超重）、行动不便、免疫力低（比如化疗、糖尿病）、有淋巴水肿、注射毒品、有手术伤口、以前得过的人更容易得",
+      "需要用抗生素；开始用药后头 48 小时症状可能更重，之后好转，多数 7 到 10 天痊愈。不治疗时感染可能扩散到血液、肌肉和骨头"
+    ],
+    "pain": [
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "shin"
+        },
+        "severity": {
+          "min": 3,
+          "max": 7
+        },
+        "onset": "hours",
+        "duration": [
+          "hours",
+          "days",
+          "weeks"
+        ]
+      }
+    ],
+    "vitals": [
+      "body-temperature",
+      "heart-rate",
+      "respiratory-rate"
+    ],
+    "urgency": "soon",
+    "departments": [
+      "dermatology",
+      "general-surgery"
+    ],
+    "exams": [
+      "physical-exam",
+      "blood-routine"
+    ],
+    "redFlags": [
+      "发高烧，或忽冷忽热发抖",
+      "心跳快或呼吸快",
+      "皮肤上出现紫色斑块（深色皮肤不易看出）",
+      "头晕或快要晕倒",
+      "糊涂，认不清人或地方",
+      "皮肤湿冷、发白",
+      "叫不醒或失去意识"
+    ],
+    "seeDoctorSoon": [
+      "一片皮肤又痛、又热、又肿",
+      "用抗生素 2 到 3 天仍不见好"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cellulitis",
+        "url": "https://www.nhs.uk/conditions/cellulitis/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：蜂窝组织炎",
+        "url": "https://www.msdmanuals.cn/home/Infections/Bacterial-Skin-Infections/Cellulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Infections/Bacterial-Skin-Infections/Cellulitis",
+      "professional": "https://www.msdmanuals.cn/professional/Infectious-Diseases/Bacterial-Skin-Infections/Cellulitis"
+    },
+    "review": [
+      "chapter：现有章节没有皮肤或感染类，新增 skin（皮肤）章节。默沙东大众版把蜂窝织炎放在“感染 > 皮肤细菌感染”。请主管决定用 skin、infections，还是并入现有章节。",
+      "regions：NHS 写最常见在小腿，也有手和脚。forearm 为主管指定，NHS 没有单独提前臂（只在风险因素里提到手臂循环差），请确认。whole-body 对应发热和全身不适。",
+      "pain：NHS 写 painful, hot, swollen, tender → 压痛，画在 shin。severity 3–7、onset hours 为编者按常见病程估计；duration 依据 NHS“多数 7 到 10 天痊愈”。",
+      "redFlags 来自 NHS 的“Call 999 or go to A&E”框（得了蜂窝织炎又出现这些情况，提示可能脓毒症）。seeDoctorSoon 第 1 条来自 urgent GP / 111 框，第 2 条来自 NHS“用抗生素 2–3 天不好联系全科医生”。",
+      "departments：国内轻症多看皮肤科，有脓肿要切开时看普外科；出现 redFlags 去急诊。",
+      "exams：NHS 未写检查，靠看和摸诊断；血常规为编者补充，请确认。",
+      "vitals：体温对应发热；心率、呼吸频率对应 999 框的“心跳快或呼吸快”。icd11 不确定，未填。"
+    ]
   }
 ]

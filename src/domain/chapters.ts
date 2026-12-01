@@ -11,6 +11,7 @@ export const CHAPTER_IDS = [
   'blood',
   'ear-nose-throat',
   'eye',
+  'skin',
   'womens-health',
   'sleep',
 ] as const;

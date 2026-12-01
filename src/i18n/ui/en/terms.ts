@@ -109,6 +109,7 @@ export const terms: Dict['terms'] = {
     blood: 'Blood',
     'ear-nose-throat': 'Ear, nose and throat',
     eye: 'Eyes',
+    skin: 'Skin',
     'womens-health': "Women's health",
     sleep: 'Sleep',
   },

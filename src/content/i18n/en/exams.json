@@ -270,5 +270,9 @@
   "temporal-artery-biopsy": {
     "name": "Temporal artery biopsy",
     "plain": "Under local anaesthetic, a small piece of the artery at the temple is removed and checked under a microscope for inflammation."
+  },
+  "joint-mri": {
+    "name": "Joint MRI",
+    "plain": "An MRI scan of a joint that shows the cartilage, the ligaments, and any fluid or cyst around the joint. No radiation, but it takes longer than an X-ray."
   }
 }

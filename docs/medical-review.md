@@ -4,7 +4,7 @@
 
 请审核医生逐条确认：每条打勾表示内容正确、适合给普通读者看；不正确的请在条目后写明改法。“需确认的说明”是编写时记录的存疑点，不在网站上显示；“立即就医信号”和“尽快就医”会原样显示在疾病页上。
 
-共 67 种疾病、75 个症状、68 项检查、26 种疼痛类型、10 项体征。
+共 76 种疾病、78 个症状、69 项检查、26 种疼痛类型、10 项体征。
 
 每种病的挂号科室、常做检查和紧急程度按国内门诊习惯填写，来源依据写在该病的“需确认的说明”里；没有写依据的，是编写时按常规做法填的，请重点核对。
 
@@ -1933,6 +1933,312 @@
 
 - NHS: Tailbone (coccyx) pain: https://www.nhs.uk/conditions/tailbone-coccyx-pain/
 
+### 髋关节骨关节炎（`hip-osteoarthritis`）
+
+**需确认的说明**
+
+- [ ] regions：NHS 骨关节炎症状页写髋关节骨关节炎的痛多在腹股沟或髋外侧；AAOS 写最常在腹股沟或大腿，可传到屁股或膝盖。据此收 groin、hip、buttock、thigh-front、knee。本站大腿只有前后两区，“大腿”映射为 thigh-front 属编辑归类。
+- [ ] pain：AAOS 用 radiates 描述，归为放射痛，画成腹股沟→大腿前→膝盖。临床上髋关节病引起的膝痛也常称牵涉痛，请确认用 radiating-pain 还是 referred-pain（后者需要髋关节的网格名）。来源未写疼痛性质，未加酸痛、钝痛。
+- [ ] pain 病程：severity 2–6 为编者按常见病程估计；onset gradual、duration weeks/months 依据 AAOS“慢慢开始、逐渐加重（也可突然开始）”和 NHS“症状时有时无，重者持续”。
+- [ ] redFlags 来自 NHS Hip pain 的“Call 999 or go to A&E”框，针对髋部骨折等外伤，不是骨关节炎本身。seeDoctorSoon 前三条来自同页“urgent GP / 111”框（提示关节感染等），后两条来自“See a GP”框。
+- [ ] signs 第 6 条：NHS Hip pain 写 45 岁以上，AAOS 写 50 岁以上，取 AAOS；风险因素来自 AAOS。
+- [ ] exams 依据 AAOS：查体加 X 光为主，少数需要 MRI 或 CT（未列）。
+- [ ] icd11：不确定髋关节骨关节炎的 ICD-11 编码，未填。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 髋部痛：大腿根（腹股沟）或胯骨外侧痛，走路、活动时更重
+- [ ] 发僵、活动受限：坐久了或早上起来髋部发僵，穿鞋袜、上下车费劲
+- [ ] 关节痛：有时膝盖也痛，问题其实在髋关节
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 放射痛：痛的程度 2–6 分；几天以上慢慢出现；一周以上、一个月以上反复
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：骨科、风湿免疫科、康复医学科
+- [ ] 常做检查（常先做的在前）：医生查体、关节 X 光片
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 摔倒或受伤后髋部剧痛
+- [ ] 腿不能走路，或不能承重
+- [ ] 受伤后髋部或腿发麻、刺麻或没有感觉
+
+**尽快就医**
+
+- [ ] 没有摔倒或受伤，髋部却突然剧痛
+- [ ] 髋部肿起来、摸着发烫，或周围皮肤颜色变了
+- [ ] 髋痛同时发热、忽冷忽热发抖或全身不舒服
+- [ ] 髋痛影响日常活动或睡觉，越来越重或反复出现，或在家处理 2 周仍不见好
+- [ ] 早上起床后髋部发僵超过 30 分钟
+
+**来源**
+
+- NHS: Hip pain in adults: https://www.nhs.uk/conditions/hip-pain/
+- NHS: Osteoarthritis symptoms: https://www.nhs.uk/conditions/osteoarthritis/symptoms/
+- AAOS OrthoInfo: Osteoarthritis of the Hip: https://www.orthoinfo.org/en/diseases--conditions/osteoarthritis-of-the-hip/
+- 默沙东诊疗手册大众版：骨关节炎: https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Joint-Disorders/Osteoarthritis-OA
+
+### 大转子疼痛综合征（髋外侧滑囊炎）（`greater-trochanteric-pain`）
+
+**需确认的说明**
+
+- [ ] name：按主管给定的中文名。NHS Lanarkshire 写它旧称 trochanteric bursitis，现多认为是臀肌腱病；括号里保留“滑囊炎”便于检索，请确认。
+- [ ] regions：NHS Lanarkshire 写髋外侧、大腿外侧或屁股。本站没有大腿外侧区，映射为 thigh-front，属编辑归类。
+- [ ] pain：NHS Bursitis 写 dull, achy pain → 酸痛；按压加重 → 压痛；NHS Hip pain 写滑囊炎的痛可传到大腿 → 放射痛。NHS Bursitis 是一般滑囊炎页，不专指大转子。
+- [ ] pain 病程：onset gradual、duration weeks/months 依据 NHS Lanarkshire“通常 6 到 9 个月好转”；severity 2–6 为编者按常见病程估计。
+- [ ] redFlags 来自 NHS Hip pain 的 999 框（针对外伤和骨折）。seeDoctorSoon 第 1 条来自 NHS Hip pain 的 urgent GP / 111 框；第 2–4 条来自 NHS Bursitis 的 See a GP 框（提示滑囊感染等）。
+- [ ] exams：NHS Bursitis 写查体，有时抽液、验血或做扫描；NHS Lanarkshire 未写诊断方法。肌骨超声为编者按国内常用做法补充，请确认。
+- [ ] icd11：不确定编码，未填。NICE CKS 本病页抓取时返回 403，未使用。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 髋部痛：胯骨外侧痛，侧躺压着、上楼、久站久坐后更重
+- [ ] 睡不好：侧躺压着痛的一侧会痛，影响睡觉
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 酸痛：痛的程度 2–6 分；几天以上慢慢出现；一周以上、一个月以上反复
+- [ ] 压痛：痛的程度 2–6 分；几天以上慢慢出现；一周以上、一个月以上反复
+- [ ] 放射痛：痛的程度 2–6 分；几天以上慢慢出现；一周以上、一个月以上反复
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：骨科、康复医学科、疼痛科
+- [ ] 常做检查（常先做的在前）：医生查体、肌骨超声
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 摔倒或受伤后髋部剧痛
+- [ ] 腿不能走路，或不能承重
+- [ ] 受伤后髋部或腿发麻、刺麻或没有感觉
+
+**尽快就医**
+
+- [ ] 髋部肿起来、摸着发烫，或周围皮肤颜色变了
+- [ ] 髋痛同时发热，或忽冷忽热发抖
+- [ ] 髋部动不了，或关节剧痛，像刀割或过电一样
+- [ ] 自己处理 1 到 2 周仍不好，或越来越重
+
+**来源**
+
+- NHS: Hip pain in adults: https://www.nhs.uk/conditions/hip-pain/
+- NHS: Bursitis: https://www.nhs.uk/conditions/bursitis/
+- NHS Lanarkshire: Greater Trochanteric Pain Syndrome (GTPS): https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/greater-trochanteric-pain-syndrome/
+- 默沙东诊疗手册大众版：黏液囊炎: https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Muscle-Bursa-and-Tendon-Disorders/Bursitis
+
+### 跟腱炎（跟腱病）（`achilles-tendinopathy`）
+
+**需确认的说明**
+
+- [ ] 来源：nhs.uk 的跟腱病页（/conditions/achilles-tendinopathy/）抓取时返回 404，改用 NHS Heel pain 和 NHS Lanarkshire 的跟腱病页。
+- [ ] seeDoctorSoon 第 1–4 条来自 NHS Heel pain 的 urgent 111 框（该框同时针对足跟骨折）；NHS Lanarkshire 对疑似跟腱断裂写“打 111 或尽快去急诊”。按 NHS 主站定为 seeDoctorSoon；是否把疑似跟腱断裂升为 redFlags 请医生决定。第 5–6 条来自 Heel pain 的 See a GP 框。
+- [ ] pain：NHS Lanarkshire 写跟腱发热、压痛 → 压痛，画在 heel。来源未写疼痛性质，未加刺痛、酸痛。
+- [ ] pain 病程：onset gradual 依据 NHS Lanarkshire“gradual onset”；duration weeks/months 依据“6 个月到一年好转”；severity 2–5 为编者按常见病程估计。
+- [ ] regions：NHS Heel pain 写跟腱炎的痛可延伸到脚踝和小腿，收 calf；跟腱本身多在脚跟上方，本站画在 heel。
+- [ ] exams：NHS Lanarkshire 写靠病史和查体诊断，很少需要扫描；肌骨超声列第二，供需要时用。
+- [ ] name：“跟腱炎”是常用说法，现多称跟腱病（默沙东中文题目“跟腱病”）。icd11 不确定，未填。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 脚痛：脚后跟后面痛，早上下床头几步或久坐后刚走时最明显
+- [ ] 发僵、活动受限：跟腱在早上或休息后发僵
+- [ ] 腿痛：痛可往上到脚踝和小腿
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 压痛：痛的程度 2–5 分；几天以上慢慢出现；一周以上、一个月以上反复
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：骨科、康复医学科
+- [ ] 常做检查（常先做的在前）：医生查体、肌骨超声
+
+**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+
+**尽快就医**
+
+- [ ] 受伤时听到“啪”的一声，脚后跟或小腿后面突然剧痛（可能是跟腱断了）
+- [ ] 走不了路、踮不起脚，或上不了楼梯
+- [ ] 小腿和脚踝又肿又青
+- [ ] 痛得头晕、想吐或快要晕倒
+- [ ] 在家处理 2 周仍不见好，或越来越重
+- [ ] 脚有刺麻感或发麻；或有糖尿病，同时脚跟痛
+
+**来源**
+
+- NHS: Heel pain: https://www.nhs.uk/conditions/heel-pain/
+- NHS Lanarkshire: Achilles Tendinopathy: https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/achilles-tendinopathy/
+- 默沙东诊疗手册大众版：跟腱病: https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Foot-and-Ankle-Problems/Achilles-Tendinopathy
+
+### 腘窝囊肿（贝克囊肿）（`bakers-cyst`）
+
+**需确认的说明**
+
+- [ ] signs 第 4 条（与下肢深静脉血栓相像）：NHS 在 urgent 框里写这些症状可能是囊肿破裂，也可能是 DVT，需要评估；NHS 没写液体流到小腿，本条也没写。
+- [ ] regions：NHS 写 knee or leg pain，收 knee；calf 对应囊肿破裂后的小腿症状。
+- [ ] pain：NHS 列 aching → 酸痛，画在 knee-back。severity 1–4、onset gradual、duration weeks/months 为编者按常见病程估计；破裂时会更痛，未单列条目。
+- [ ] redFlags 来自 NHS 的“Call 999 or go to A&E”框；seeDoctorSoon 第 1–4 条来自 urgent GP / 111 框，第 5 条来自 See a GP 框。
+- [ ] exams：NHS 写查体，可能做超声或 MRI。下肢静脉超声是编者为排除深静脉血栓加的，请确认。新增 joint-mri。
+- [ ] departments：国内多在骨科（运动医学）；有类风湿或痛风时看风湿免疫科。icd11 不确定，未填。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 膝盖后面鼓包：膝盖后面一个软包，站着时更明显
+- [ ] 关节痛：膝盖或腿痛、发紧，走路多了更重
+- [ ] 发僵、活动受限：膝盖发僵，不好弯
+- [ ] 腿肿：囊肿破了时，小腿可能突然更痛、更肿
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 酸痛：痛的程度 1–4 分；几天以上慢慢出现；一周以上、一个月以上反复
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：骨科、风湿免疫科
+- [ ] 常做检查（常先做的在前）：医生查体、肌骨超声、下肢静脉超声、关节 MRI
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 腿痛腿肿的同时出现气短或胸痛：可能是腿里的血块到了肺部（肺栓塞），会危及生命
+
+**尽快就医**
+
+- [ ] 腿痛或腿肿突然加重
+- [ ] 腿肿、发青，皮肤摸着发热
+- [ ] 腿上皮肤发红或颜色变深（深色皮肤不易看出）
+- [ ] 腿肿的地方变硬或变软
+- [ ] 身上摸到一个包，不知道是什么
+
+**来源**
+
+- NHS: Baker's cyst: https://www.nhs.uk/conditions/bakers-cyst/
+- 默沙东诊疗手册大众版：腘窝囊肿: https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Muscle-Bursa-and-Tendon-Disorders/Baker-Cysts
+
+### 腘绳肌拉伤（`hamstring-injury`）
+
+**需确认的说明**
+
+- [ ] regions：knee-back 为主管指定。NHS 只写大腿后面；腘绳肌腱经膝盖后方附着，痛有时在腿弯，属解剖推断，请确认。pain 只画在 thigh-back。
+- [ ] pain：NHS 写 sharp pain → 锐痛，tenderness → 压痛。severity 为编者按常见病程估计（轻伤 3–4，重伤可到 8）；onset sudden 依据“运动中突然开始”；duration 依据“轻的几天好，重的几周到几个月”。
+- [ ] seeDoctorSoon 来自 NHS 的 111 框（页面唯一的分诊框）；NHS 没有 999 条目，redFlags 为空。
+- [ ] exams：NHS 未写检查。肌骨超声为编者补充，重者可能需要 MRI，请确认。
+- [ ] name：“腘绳肌”是术语，默沙东中文用“股后肌损伤”；可考虑改名为“大腿后侧拉伤（腘绳肌拉伤）”。icd11 不确定，未填。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 腿痛：运动中大腿后面突然一阵锐痛
+- [ ] 腿肿：几小时内大腿后面肿起、发青
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 锐痛：痛的程度 3–8 分；几秒到几分钟内到最痛；几个小时、1–3 天、一周以上
+- [ ] 压痛：痛的程度 2–6 分；几秒到几分钟内到最痛；几个小时、1–3 天、一周以上
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：骨科、康复医学科
+- [ ] 常做检查（常先做的在前）：医生查体、肌骨超声
+
+**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+
+**尽快就医**
+
+- [ ] 痛得很厉害，或越来越痛
+- [ ] 肿或淤青范围很大，或越来越大
+- [ ] 受伤的腿一站一走就痛
+- [ ] 腿很僵，活动困难
+- [ ] 自己处理后不见好
+- [ ] 发高烧，或忽冷忽热发抖
+
+**来源**
+
+- NHS: Hamstring injury: https://www.nhs.uk/conditions/hamstring-injury/
+- 默沙东诊疗手册大众版：股后肌损伤: https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Sports-Injuries/Hamstring-Injury
+
+### 胫骨骨膜炎（胫骨内侧应力综合征）（`shin-splints`）
+
+**需确认的说明**
+
+- [ ] name：俗称“胫骨骨膜炎”放在前面便于检索，医学名在括号里。默沙东大众版中文题目“胫纤维炎”，专业版“胫骨骨膜炎”。
+- [ ] pain：NHS 写 pain and tenderness → 压痛；未写疼痛性质。onset gradual、severity 2–5 为编者按常见病程估计；duration days/weeks 依据 NHS“通常几周内好转”。
+- [ ] seeDoctorSoon 第 1–2 条来自 NHS 的 111 框，第 3 条来自 See a GP 框。NHS 页没提应力性骨折和骨筋膜室综合征，未收；请医生考虑是否补充相应的就医信号。
+- [ ] exams：NHS 写查体和问症状即可诊断。icd11 不确定，未填。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 腿痛：小腿前面胫骨一带痛，按着也痛，多在跑步等运动后出现
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 压痛：痛的程度 2–5 分；几天以上慢慢出现；1–3 天、一周以上
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：骨科、康复医学科
+- [ ] 常做检查（常先做的在前）：医生查体
+
+**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+
+**尽快就医**
+
+- [ ] 痛得很厉害
+- [ ] 小腿前面受过伤
+- [ ] 自己处理后仍越来越痛，或一直不好
+
+**来源**
+
+- NHS: Shin splints: https://www.nhs.uk/conditions/shin-splints/
+- 默沙东诊疗手册大众版：胫纤维炎: https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Sports-Injuries/Shin-Splints
+
+### 重复性劳损（`repetitive-strain-injury`）
+
+**需确认的说明**
+
+- [ ] NHS 只有“See a GP”一个分诊框，seeDoctorSoon 唯一一条来自它；没有 999 或 111 条目，redFlags 为空。
+- [ ] pain：NHS 写 burning, aching or throbbing → 烧灼痛、酸痛、搏动性痛三条。画在小臂和右手腕，属编辑选择。
+- [ ] pain 病程：onset gradual 依据 NHS“通常慢慢开始”；severity 2–6、duration weeks/months 为编者按常见病程估计，NHS 没写持续多久。
+- [ ] regions：NHS 列了肩、肘、小臂、手腕、手和手指，收 shoulder-l/r。
+- [ ] 这是一个笼统的说法，包括腕管综合征、网球肘、腱鞘炎等具体病；本站已有 carpal-tunnel-syndrome 和 tennis-elbow。请确认是否保留为独立条目。
+- [ ] exams：NHS 没写检查。msd 为 null：默沙东没有对应专题。ICD-11 没有单一对应编码，未填。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 胳膊或手痛：肩、肘、小臂、手腕或手指痛，烧灼样、发酸或一跳一跳地痛
+- [ ] 发僵、活动受限：发僵
+- [ ] 手脚发麻：刺麻、针扎感或发麻
+- [ ] 手脚无力：没力气
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 烧灼痛：痛的程度 2–6 分；几天以上慢慢出现；一周以上、一个月以上反复
+- [ ] 酸痛：痛的程度 2–6 分；几天以上慢慢出现；一周以上、一个月以上反复
+- [ ] 搏动性痛：痛的程度 2–6 分；几天以上慢慢出现；一周以上、一个月以上反复
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：骨科、康复医学科、疼痛科
+- [ ] 常做检查（常先做的在前）：医生查体
+
+**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+
+**尽快就医**
+
+- [ ] 症状一直不消失，或越来越重
+
+**来源**
+
+- NHS: Repetitive strain injury (RSI): https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/
+
 ## 7. 脑、脊髓和神经
 
 ### 偏头痛（`migraine`）
@@ -2406,6 +2712,38 @@
 - NHS: Cluster headaches: https://www.nhs.uk/conditions/cluster-headaches/
 - 默沙东诊疗手册大众版：丛集性头痛: https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Headaches/Cluster-Headaches
 
+### 股外侧皮神经卡压（感觉异常性股痛）（`meralgia-paraesthetica`）
+
+**需确认的说明**
+
+- [ ] 来源：nhs.uk 没有本病的病情页。改用 NHS Borders（苏格兰）Right Decisions 转诊工具包的本病页，面向医生，内容很少。patient.info 和 Mayo Clinic 的本病页抓取时返回 403，未使用。
+- [ ] regions：来源写大腿外侧；本站没有大腿外侧区，映射为 thigh-front，属编辑归类。
+- [ ] pain：来源写 painful patch of numbness 和 pins and needles → 神经病理性痛（又烧又麻）。来源未写烧灼感，请确认是否合适。
+- [ ] pain 病程：来源只写症状可能持续；severity 1–5、onset gradual、duration weeks/months 为编者按常见病程估计。
+- [ ] redFlags 和 seeDoctorSoon 为空：来源没有分诊框。signs 第 3 条“腿上没有别的症状”来自来源；请医生补充就医信号，例如腿没力气、腰痛同时腿麻（应考虑腰椎神经根受压）。
+- [ ] exams：来源写靠病史和麻木位置诊断，不需要其他检查。
+- [ ] msd 为 null：默沙东没有本病专题，只有“单神经病”总论。departments：国内多看神经内科，疼痛难控时看疼痛科。icd11 不确定，未填。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 手脚发麻：大腿外侧一块皮肤发麻、刺麻，又有痛感，范围用手指能画出来
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 神经病理性痛：痛的程度 1–5 分；几天以上慢慢出现；一周以上、一个月以上反复
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：神经内科、疼痛科
+- [ ] 常做检查（常先做的在前）：医生查体
+
+**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+
+**来源**
+
+- NHS Borders Right Decisions: Meralgia paraesthetica: https://rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/neurology/nerve-entrapment-syndromes/meralgia-paraesthetica
+
 ## 8. 激素和代谢
 
 ### 2 型糖尿病（`type-2-diabetes`）
@@ -2842,7 +3180,57 @@
 - NHS: Conjunctivitis: https://www.nhs.uk/conditions/conjunctivitis/
 - 默沙东诊疗手册大众版：结膜炎（红眼病）: https://www.msdmanuals.cn/home/Eye-Disorders/Conjunctival-and-Scleral-Disorders/Infectious-Conjunctivitis
 
-## 12. 女性健康
+## 12. 皮肤
+
+### 蜂窝织炎（`cellulitis`）
+
+**需确认的说明**
+
+- [ ] chapter：现有章节没有皮肤或感染类，新增 skin（皮肤）章节。默沙东大众版把蜂窝织炎放在“感染 > 皮肤细菌感染”。请主管决定用 skin、infections，还是并入现有章节。
+- [ ] regions：NHS 写最常见在小腿，也有手和脚。forearm 为主管指定，NHS 没有单独提前臂（只在风险因素里提到手臂循环差），请确认。whole-body 对应发热和全身不适。
+- [ ] pain：NHS 写 painful, hot, swollen, tender → 压痛，画在 shin。severity 3–7、onset hours 为编者按常见病程估计；duration 依据 NHS“多数 7 到 10 天痊愈”。
+- [ ] redFlags 来自 NHS 的“Call 999 or go to A&E”框（得了蜂窝织炎又出现这些情况，提示可能脓毒症）。seeDoctorSoon 第 1 条来自 urgent GP / 111 框，第 2 条来自 NHS“用抗生素 2–3 天不好联系全科医生”。
+- [ ] departments：国内轻症多看皮肤科，有脓肿要切开时看普外科；出现 redFlags 去急诊。
+- [ ] exams：NHS 未写检查，靠看和摸诊断；血常规为编者补充，请确认。
+- [ ] vitals：体温对应发热；心率、呼吸频率对应 999 框的“心跳快或呼吸快”。icd11 不确定，未填。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 皮肤红肿发烫：一片皮肤又痛、又热、又肿，按着痛，多在小腿
+- [ ] 发热：发热、发冷
+- [ ] 皮疹和水疱：红肿的皮肤上可能起水疱
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 压痛：痛的程度 3–7 分；几个小时里越来越重；几个小时、1–3 天、一周以上
+
+**就诊**
+
+- [ ] 紧急程度：尽快（一两天内）
+- [ ] 挂号科室（按先后）：皮肤科、普外科
+- [ ] 常做检查（常先做的在前）：医生查体、血常规
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 发高烧，或忽冷忽热发抖
+- [ ] 心跳快或呼吸快
+- [ ] 皮肤上出现紫色斑块（深色皮肤不易看出）
+- [ ] 头晕或快要晕倒
+- [ ] 糊涂，认不清人或地方
+- [ ] 皮肤湿冷、发白
+- [ ] 叫不醒或失去意识
+
+**尽快就医**
+
+- [ ] 一片皮肤又痛、又热、又肿
+- [ ] 用抗生素 2 到 3 天仍不见好
+
+**来源**
+
+- NHS: Cellulitis: https://www.nhs.uk/conditions/cellulitis/
+- 默沙东诊疗手册大众版：蜂窝组织炎: https://www.msdmanuals.cn/home/Infections/Bacterial-Skin-Infections/Cellulitis
+
+## 13. 女性健康
 
 ### 痛经（`dysmenorrhea`）
 
@@ -2972,7 +3360,7 @@
 
 - NHS: Breast pain: https://www.nhs.uk/conditions/breast-pain/
 
-## 13. 睡眠
+## 14. 睡眠
 
 ### 阻塞性睡眠呼吸暂停（`obstructive-sleep-apnoea`）
 
@@ -3090,6 +3478,9 @@
 - [ ] 左上腹痛（疼痛）：别名 左肋下疼、左边肋骨下面疼、左上腹疼、脾区疼、肚子疼
 - [ ] 大腿根鼓包（消化）：别名 腹股沟鼓包、腹股沟肿块、大腿根有包、疝气、小肠气
 - [ ] 睾丸痛（疼痛）：别名 蛋疼、睾丸疼、阴囊疼、下面疼、蛋蛋疼
+- [ ] 髋部痛（疼痛）：别名 胯骨疼、胯疼、髋关节疼、大腿根疼、侧躺胯疼、屁股外侧疼
+- [ ] 膝盖后面鼓包（手脚与关节）：别名 腿弯鼓包、腘窝有包、膝盖后面肿、腿窝有个包
+- [ ] 皮肤红肿发烫（皮肤）：别名 皮肤红肿、皮肤发烫、腿上一片红、皮肤肿痛、伤口周围红肿
 
 ## 检查项目
 
@@ -3163,6 +3554,7 @@
 - [ ] 阴囊超声：用超声看睾丸和阴囊，查血流有没有被阻断，有没有积液或肿块。（有创：否；有辐射：否）
 - [ ] 颞动脉超声：用超声看太阳穴处的动脉，动脉壁发炎时会增厚。（有创：否；有辐射：否）
 - [ ] 颞动脉活检：局部麻醉后，从太阳穴处切下一小段动脉，在显微镜下看有没有发炎。（有创：是；有辐射：否）
+- [ ] 关节 MRI：用磁场成像看关节里的软骨、韧带，以及关节周围的积液和囊肿；没有辐射，但时间较长。（有创：否；有辐射：否）
 
 ## 疼痛类型
 
@@ -5990,6 +6382,278 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Cluster headaches: https://www.nhs.uk/conditions/cluster-headaches/
 - MSD Manual Consumer Version: Giant Cell Arteritis: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis
 
+### Hip osteoarthritis (`hip-osteoarthritis`)
+
+**Symptom notes**
+
+- [ ] Hip pain: Pain in the groin or the outer hip, worse when walking or moving
+- [ ] Stiffness and limited movement: The hip is stiff after sitting or on waking; putting on shoes and socks or getting in and out of a car is hard
+- [ ] Joint pain: Sometimes the knee hurts too, although the problem is in the hip
+
+**Signs**
+
+- [ ] Pain is usually in the groin or the outer hip, and can spread down to the thigh, buttock or knee
+- [ ] It usually starts slowly and gets worse over time; it hurts more when you walk or move, and later can hurt at rest and at night
+- [ ] The hip is stiff after sitting for a while or on waking, so putting on shoes and socks or getting in and out of a car becomes hard
+- [ ] The hip may grind or catch when it moves; it moves less far than before, and you may limp
+- [ ] Symptoms come and go, and can change with how active you are and with the weather
+- [ ] Most common over the age of 50; more likely if you are overweight, have injured the hip before, have family members with it, or were born with a badly formed hip joint (hip dysplasia)
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Severe hip pain after a fall or injury
+- [ ] You cannot walk or put weight on your leg
+- [ ] Tingling or loss of feeling in your hip or leg after an injury
+
+**See a doctor soon**
+
+- [ ] Severe hip pain that started suddenly, without a fall or injury
+- [ ] The hip is swollen or feels hot, or the skin around it has changed colour
+- [ ] Hip pain with a high temperature, feeling hot and shivery, or feeling generally unwell
+- [ ] Hip pain that stops normal activities or affects sleep, keeps getting worse or coming back, or is no better after 2 weeks of home care
+- [ ] Hip stiffness lasting more than 30 minutes after waking up
+
+**Sources**
+
+- NHS: Hip pain in adults: https://www.nhs.uk/conditions/hip-pain/
+- NHS: Osteoarthritis symptoms: https://www.nhs.uk/conditions/osteoarthritis/symptoms/
+- AAOS OrthoInfo: Osteoarthritis of the Hip: https://www.orthoinfo.org/en/diseases--conditions/osteoarthritis-of-the-hip/
+- MSD Manual Consumer Version: Osteoarthritis (OA): https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa
+
+### Greater trochanteric pain syndrome (outer hip pain) (`greater-trochanteric-pain`)
+
+**Symptom notes**
+
+- [ ] Hip pain: Pain on the outside of the hip, worse when lying on that side, climbing stairs, or after standing or sitting for long
+- [ ] Poor sleep: Lying on the painful side hurts and disturbs sleep
+
+**Signs**
+
+- [ ] Pain on the outside of the hip, which can also be felt on the outer thigh or in the buttock
+- [ ] Lying on the painful side, walking, climbing stairs, standing on one leg for long, sitting for long, standing up from a chair or crossing your legs can bring it on
+- [ ] The sore spot hurts when pressed; the pain is usually a dull ache
+- [ ] It used to be called trochanteric bursitis; it is now thought to come mostly from repeated strain on the buttock tendons that attach to the outer hip bone (gluteal tendinopathy)
+- [ ] It improves slowly, usually over 6 to 9 months and sometimes longer; flare-ups along the way usually settle in about 6 weeks
+- [ ] Most common between 40 and 60, and about 4 times more common in women; more likely with low back pain, hip or knee osteoarthritis, being overweight, a sudden increase in activity, or sitting in low chairs
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Severe hip pain after a fall or injury
+- [ ] You cannot walk or put weight on your leg
+- [ ] Tingling or loss of feeling in your hip or leg after an injury
+
+**See a doctor soon**
+
+- [ ] The hip is swollen or feels hot, or the skin around it has changed colour
+- [ ] Hip pain with a high temperature, or feeling hot, cold or shivery
+- [ ] You cannot move the joint, or the pain is very severe, sharp or shooting
+- [ ] No better, or getting worse, after 1 to 2 weeks of looking after it yourself
+
+**Sources**
+
+- NHS: Hip pain in adults: https://www.nhs.uk/conditions/hip-pain/
+- NHS: Bursitis: https://www.nhs.uk/conditions/bursitis/
+- NHS Lanarkshire: Greater Trochanteric Pain Syndrome (GTPS): https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/greater-trochanteric-pain-syndrome/
+- MSD Manual Consumer Version: Bursitis: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis
+
+### Achilles tendinopathy (`achilles-tendinopathy`)
+
+**Symptom notes**
+
+- [ ] Foot pain: Pain at the back of the heel, worst on the first steps out of bed or after sitting
+- [ ] Stiffness and limited movement: The tendon is stiff in the morning or after rest
+- [ ] Leg pain: The pain can reach up into the ankle and calf
+
+**Signs**
+
+- [ ] Pain in the thick tendon at the back of the ankle (the Achilles tendon), usually 2 to 6 cm above the heel, or where the tendon attaches to the heel bone
+- [ ] It usually comes on gradually; the back of the heel is painful and stiff on the first steps after getting up or after rest
+- [ ] The tendon can feel warm and tender and may look swollen or thickened; it may click when you move the ankle
+- [ ] Some people feel pain during exercise, others afterwards or when walking and carrying weight
+- [ ] Most common between 30 and 50, and more common in men; more likely after a sudden increase in activity, and with being overweight, diabetes, inflammatory arthritis such as rheumatoid arthritis, long-term steroid tablets, some fluoroquinolone antibiotics, smoking, or very flat, hard shoes
+- [ ] Most people improve within 6 months of following the advice; some take up to a year
+
+**See a doctor soon**
+
+- [ ] You heard a snap or pop when you were injured and had sudden severe pain at the back of the heel or calf (the tendon may have torn)
+- [ ] You cannot walk, stand on your toes or climb stairs
+- [ ] Swelling and bruising in the calf and ankle
+- [ ] The pain makes you feel faint, dizzy or sick
+- [ ] No better after 2 weeks of home treatment, or getting worse
+- [ ] Tingling or numbness in the foot; or heel pain when you have diabetes
+
+**Sources**
+
+- NHS: Heel pain: https://www.nhs.uk/conditions/heel-pain/
+- NHS Lanarkshire: Achilles Tendinopathy: https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/achilles-tendinopathy/
+- MSD Manual Consumer Version: Achilles Tendinopathy: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy
+
+### Baker's cyst (popliteal cyst) (`bakers-cyst`)
+
+**Symptom notes**
+
+- [ ] Lump behind the knee: A soft lump behind the knee, easier to see when standing
+- [ ] Joint pain: Knee or leg pain and tightness, worse after walking
+- [ ] Stiffness and limited movement: The knee is stiff and hard to bend
+- [ ] Swollen legs: If the cyst bursts, the calf can suddenly get more painful and swollen
+
+**Signs**
+
+- [ ] A soft, fluid-filled lump behind the knee, easier to see when you stand
+- [ ] Knee or leg pain, tightness, stiffness or aching; the knee is hard to bend and may click; worse after walking
+- [ ] In adults it usually comes from another knee problem, such as a knee injury, osteoarthritis, rheumatoid arthritis or gout; most common between 35 and 70
+- [ ] If the cyst bursts, leg pain and swelling are worse than usual for a few weeks. Sudden worse pain and swelling in the calf, with red or darker skin that feels warm, looks very like a blood clot in the leg (deep vein thrombosis); only a doctor can tell them apart
+- [ ] It may go away by itself, or shrink once the knee problem is treated; full recovery can take months to years
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Shortness of breath or chest pain along with leg pain and swelling: a clot may have reached your lungs (pulmonary embolism), which can be life-threatening
+
+**See a doctor soon**
+
+- [ ] Pain or swelling in your leg that suddenly gets worse
+- [ ] Swelling, bruising and warm skin on your leg
+- [ ] Red or darker skin on your leg (harder to see on brown or black skin)
+- [ ] Swelling in your leg that gets harder or softer
+- [ ] A lump anywhere on your body and you do not know what it is
+
+**Sources**
+
+- NHS: Baker's cyst: https://www.nhs.uk/conditions/bakers-cyst/
+- MSD Manual Consumer Version: Baker Cysts: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/baker-cysts
+
+### Hamstring injury (`hamstring-injury`)
+
+**Symptom notes**
+
+- [ ] Leg pain: Sudden sharp pain at the back of the thigh during exercise
+- [ ] Swollen legs: Swelling and bruising at the back of the thigh within a few hours
+
+**Signs**
+
+- [ ] Sudden sharp pain at the back of the thigh during exercise or sport; with a bad injury you may feel a snap or hear a pop
+- [ ] The back of the thigh is tender, and swelling and bruising appear within a few hours
+- [ ] It is hard to stand or walk on the injured leg
+- [ ] Mild injuries get better in a few days; bad ones take weeks or months, and several months after surgery
+- [ ] More likely when you are not fit, your muscles are tired, or you skip the warm-up
+
+**See a doctor soon**
+
+- [ ] It is very painful, or the pain is getting worse
+- [ ] There is a lot of swelling or bruising, or it is getting worse
+- [ ] It hurts to stand or walk on the injured leg
+- [ ] Your leg feels very stiff or is hard to move
+- [ ] It is not getting better after treating it yourself
+- [ ] A very high temperature, or feeling hot and shivery
+
+**Sources**
+
+- NHS: Hamstring injury: https://www.nhs.uk/conditions/hamstring-injury/
+- MSD Manual Consumer Version: Hamstring Injury: https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/hamstring-injury
+
+### Shin splints (medial tibial stress syndrome) (`shin-splints`)
+
+**Symptom notes**
+
+- [ ] Leg pain: Pain along the front of the lower leg that is tender to touch, usually after running or similar exercise
+
+**Signs**
+
+- [ ] Pain along the front of the lower leg (the shin bone), which is tender to touch
+- [ ] It usually follows exercise such as running or jumping, when too much strain is put on the leg
+- [ ] More likely when you start exercising after a break, run or jump on hard ground, or run with poor technique
+- [ ] It usually gets better within a few weeks; switch to gentle exercise such as swimming or yoga while it heals, then build back up slowly
+
+**See a doctor soon**
+
+- [ ] The pain is severe
+- [ ] You have injured your shin
+- [ ] The pain is getting worse or not getting better after trying things yourself
+
+**Sources**
+
+- NHS: Shin splints: https://www.nhs.uk/conditions/shin-splints/
+- MSD Manual Consumer Version: Shin Splints: https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/shin-splints
+
+### Meralgia paraesthetica (trapped thigh nerve) (`meralgia-paraesthetica`)
+
+**Symptom notes**
+
+- [ ] Numbness or tingling in hands or feet: A patch of numb, tingling, painful skin on the outer thigh, with edges you can trace with a finger
+
+**Signs**
+
+- [ ] A painful patch of numbness on the outer thigh, with clear edges you can outline with a finger
+- [ ] Pins and needles in the same patch, which can be very uncomfortable
+- [ ] No other symptoms in the legs
+- [ ] A nerve that carries feeling from the skin of the outer thigh (the lateral cutaneous nerve of the thigh) is squeezed, usually in the groin; recent weight gain and pregnancy are the most common causes
+- [ ] It is harmless and most people need no treatment; it can last a while, and a doctor can suggest tablets if the pain is troublesome
+
+**Sources**
+
+- NHS Borders Right Decisions: Meralgia paraesthetica: https://rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/neurology/nerve-entrapment-syndromes/meralgia-paraesthetica
+
+### Repetitive strain injury (RSI) (`repetitive-strain-injury`)
+
+**Symptom notes**
+
+- [ ] Arm or hand pain: Pain in the shoulder, elbow, forearm, wrist or fingers that can burn, ache or throb
+- [ ] Stiffness and limited movement: Stiffness
+- [ ] Numbness or tingling in hands or feet: Tingling, pins and needles, or numbness
+- [ ] Weak arms or legs: Weakness
+
+**Signs**
+
+- [ ] Pain after moving one part of the body the same way again and again; common in the shoulders, elbows, forearms, wrists, hands and fingers
+- [ ] It usually starts gradually; the pain can burn, ache or throb, and there may be stiffness, weakness, tingling, numbness, cramps or swelling
+- [ ] Linked to work and sport such as hairdressing, decorating, typing, assembly-line work, racket sports or golf, poor posture at work, and hand-held power tools; repetitive work does not always cause it, and age and other things play a part
+- [ ] Most people get better without treatment; do not rest the painful part for more than a few days, as it can get stiffer and weaker, and ask your employer about changing how or how long you work
+
+**See a doctor soon**
+
+- [ ] Symptoms are not going away or are getting worse
+
+**Sources**
+
+- NHS: Repetitive strain injury (RSI): https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/
+
+### Cellulitis (`cellulitis`)
+
+**Symptom notes**
+
+- [ ] Red, hot, swollen skin: A patch of skin that is painful, hot, swollen and tender, usually on the lower leg
+- [ ] Fever: A high temperature or chills
+- [ ] Rash and blisters: The swollen skin may blister
+
+**Signs**
+
+- [ ] A patch of skin that is painful, hot, swollen and tender; it usually looks red, which is harder to see on brown or black skin
+- [ ] Most common on the lower legs; also on the hands, fingers or feet (near the toes, especially with athlete's foot); around the eye it is rare but very serious
+- [ ] The skin may blister; you may feel unwell as if you had flu, with a fever or chills and swollen, painful glands
+- [ ] Bacteria get into the deeper skin through a break, such as a bite, a cut or cracked dry skin, which may be too small to notice; it does not spread to other people
+- [ ] More likely with poor circulation in the arms or legs (for example from being overweight), difficulty moving around, a weak immune system (for example from chemotherapy or diabetes), lymphoedema, injecting drugs, a surgical wound, or cellulitis before
+- [ ] It needs antibiotics; symptoms can get worse in the first 48 hours of treatment and then improve, and most people recover in 7 to 10 days. Untreated, the infection can spread to the blood, muscles and bones
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] A very high temperature, or feeling hot, cold or shivery
+- [ ] A fast heartbeat or fast breathing
+- [ ] Purple patches on the skin (harder to see on brown or black skin)
+- [ ] Feeling dizzy or faint
+- [ ] Confusion or not knowing where you are
+- [ ] Cold, clammy or pale skin
+- [ ] Not responding, or passing out
+
+**See a doctor soon**
+
+- [ ] A patch of skin that is painful, hot and swollen
+- [ ] No better 2 to 3 days after starting antibiotics
+
+**Sources**
+
+- NHS: Cellulitis: https://www.nhs.uk/conditions/cellulitis/
+- MSD Manual Consumer Version: Cellulitis: https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis
+
 ### Pain types
 
 #### Radiating pain (`radiating-pain`)
@@ -6510,6 +7174,9 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Upper left belly pain: also searched as pain under left ribs, left upper abdominal pain, spleen pain, stomach ache
 - [ ] Lump in the groin: also searched as groin bulge, groin swelling, hernia, bump in groin
 - [ ] Testicle pain: also searched as testicular pain, sore balls, scrotum pain, pain in testicles
+- [ ] Hip pain: also searched as hip hurts, outer hip pain, groin pain, hip joint pain, hip pain lying on side
+- [ ] Lump behind the knee: also searched as swelling behind the knee, bulge behind the knee, lump at the back of the knee
+- [ ] Red, hot, swollen skin: also searched as skin red and hot, swollen painful skin, red patch on the leg, red skin around a cut
 
 ### Medical tests
 
@@ -6581,3 +7248,4 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Scrotal ultrasound: An ultrasound scan of the testicles and scrotum to check blood flow and look for fluid or lumps.
 - [ ] Temporal artery ultrasound: An ultrasound scan of the arteries at the temples; an inflamed artery wall looks thicker.
 - [ ] Temporal artery biopsy: Under local anaesthetic, a small piece of the artery at the temple is removed and checked under a microscope for inflammation.
+- [ ] Joint MRI: An MRI scan of a joint that shows the cartilage, the ligaments, and any fluid or cyst around the joint. No radiation, but it takes longer than an X-ray.

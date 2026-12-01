@@ -2588,5 +2588,352 @@
       "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis",
       "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/giant-cell-arteritis"
     }
+  },
+  "hip-osteoarthritis": {
+    "name": "Hip osteoarthritis",
+    "symptomNotes": {
+      "hip-pain": "Pain in the groin or the outer hip, worse when walking or moving",
+      "stiffness": "The hip is stiff after sitting or on waking; putting on shoes and socks or getting in and out of a car is hard",
+      "joint-pain": "Sometimes the knee hurts too, although the problem is in the hip"
+    },
+    "signs": [
+      "Pain is usually in the groin or the outer hip, and can spread down to the thigh, buttock or knee",
+      "It usually starts slowly and gets worse over time; it hurts more when you walk or move, and later can hurt at rest and at night",
+      "The hip is stiff after sitting for a while or on waking, so putting on shoes and socks or getting in and out of a car becomes hard",
+      "The hip may grind or catch when it moves; it moves less far than before, and you may limp",
+      "Symptoms come and go, and can change with how active you are and with the weather",
+      "Most common over the age of 50; more likely if you are overweight, have injured the hip before, have family members with it, or were born with a badly formed hip joint (hip dysplasia)"
+    ],
+    "redFlags": [
+      "Severe hip pain after a fall or injury",
+      "You cannot walk or put weight on your leg",
+      "Tingling or loss of feeling in your hip or leg after an injury"
+    ],
+    "seeDoctorSoon": [
+      "Severe hip pain that started suddenly, without a fall or injury",
+      "The hip is swollen or feels hot, or the skin around it has changed colour",
+      "Hip pain with a high temperature, feeling hot and shivery, or feeling generally unwell",
+      "Hip pain that stops normal activities or affects sleep, keeps getting worse or coming back, or is no better after 2 weeks of home care",
+      "Hip stiffness lasting more than 30 minutes after waking up"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      },
+      {
+        "title": "AAOS OrthoInfo: Osteoarthritis of the Hip",
+        "url": "https://www.orthoinfo.org/en/diseases--conditions/osteoarthritis-of-the-hip/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Osteoarthritis (OA)",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa"
+    }
+  },
+  "greater-trochanteric-pain": {
+    "name": "Greater trochanteric pain syndrome (outer hip pain)",
+    "symptomNotes": {
+      "hip-pain": "Pain on the outside of the hip, worse when lying on that side, climbing stairs, or after standing or sitting for long",
+      "poor-sleep": "Lying on the painful side hurts and disturbs sleep"
+    },
+    "signs": [
+      "Pain on the outside of the hip, which can also be felt on the outer thigh or in the buttock",
+      "Lying on the painful side, walking, climbing stairs, standing on one leg for long, sitting for long, standing up from a chair or crossing your legs can bring it on",
+      "The sore spot hurts when pressed; the pain is usually a dull ache",
+      "It used to be called trochanteric bursitis; it is now thought to come mostly from repeated strain on the buttock tendons that attach to the outer hip bone (gluteal tendinopathy)",
+      "It improves slowly, usually over 6 to 9 months and sometimes longer; flare-ups along the way usually settle in about 6 weeks",
+      "Most common between 40 and 60, and about 4 times more common in women; more likely with low back pain, hip or knee osteoarthritis, being overweight, a sudden increase in activity, or sitting in low chairs"
+    ],
+    "redFlags": [
+      "Severe hip pain after a fall or injury",
+      "You cannot walk or put weight on your leg",
+      "Tingling or loss of feeling in your hip or leg after an injury"
+    ],
+    "seeDoctorSoon": [
+      "The hip is swollen or feels hot, or the skin around it has changed colour",
+      "Hip pain with a high temperature, or feeling hot, cold or shivery",
+      "You cannot move the joint, or the pain is very severe, sharp or shooting",
+      "No better, or getting worse, after 1 to 2 weeks of looking after it yourself"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Bursitis",
+        "url": "https://www.nhs.uk/conditions/bursitis/"
+      },
+      {
+        "title": "NHS Lanarkshire: Greater Trochanteric Pain Syndrome (GTPS)",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/greater-trochanteric-pain-syndrome/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bursitis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/bursa-muscle-and-tendon-disorders/bursitis"
+    }
+  },
+  "achilles-tendinopathy": {
+    "name": "Achilles tendinopathy",
+    "symptomNotes": {
+      "foot-pain": "Pain at the back of the heel, worst on the first steps out of bed or after sitting",
+      "stiffness": "The tendon is stiff in the morning or after rest",
+      "leg-pain": "The pain can reach up into the ankle and calf"
+    },
+    "signs": [
+      "Pain in the thick tendon at the back of the ankle (the Achilles tendon), usually 2 to 6 cm above the heel, or where the tendon attaches to the heel bone",
+      "It usually comes on gradually; the back of the heel is painful and stiff on the first steps after getting up or after rest",
+      "The tendon can feel warm and tender and may look swollen or thickened; it may click when you move the ankle",
+      "Some people feel pain during exercise, others afterwards or when walking and carrying weight",
+      "Most common between 30 and 50, and more common in men; more likely after a sudden increase in activity, and with being overweight, diabetes, inflammatory arthritis such as rheumatoid arthritis, long-term steroid tablets, some fluoroquinolone antibiotics, smoking, or very flat, hard shoes",
+      "Most people improve within 6 months of following the advice; some take up to a year"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "You heard a snap or pop when you were injured and had sudden severe pain at the back of the heel or calf (the tendon may have torn)",
+      "You cannot walk, stand on your toes or climb stairs",
+      "Swelling and bruising in the calf and ankle",
+      "The pain makes you feel faint, dizzy or sick",
+      "No better after 2 weeks of home treatment, or getting worse",
+      "Tingling or numbness in the foot; or heel pain when you have diabetes"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Heel pain",
+        "url": "https://www.nhs.uk/conditions/heel-pain/"
+      },
+      {
+        "title": "NHS Lanarkshire: Achilles Tendinopathy",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/achilles-tendinopathy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Achilles Tendinopathy",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/achilles-tendinopathy"
+    }
+  },
+  "bakers-cyst": {
+    "name": "Baker's cyst (popliteal cyst)",
+    "symptomNotes": {
+      "knee-back-lump": "A soft lump behind the knee, easier to see when standing",
+      "joint-pain": "Knee or leg pain and tightness, worse after walking",
+      "stiffness": "The knee is stiff and hard to bend",
+      "leg-swelling": "If the cyst bursts, the calf can suddenly get more painful and swollen"
+    },
+    "signs": [
+      "A soft, fluid-filled lump behind the knee, easier to see when you stand",
+      "Knee or leg pain, tightness, stiffness or aching; the knee is hard to bend and may click; worse after walking",
+      "In adults it usually comes from another knee problem, such as a knee injury, osteoarthritis, rheumatoid arthritis or gout; most common between 35 and 70",
+      "If the cyst bursts, leg pain and swelling are worse than usual for a few weeks. Sudden worse pain and swelling in the calf, with red or darker skin that feels warm, looks very like a blood clot in the leg (deep vein thrombosis); only a doctor can tell them apart",
+      "It may go away by itself, or shrink once the knee problem is treated; full recovery can take months to years"
+    ],
+    "redFlags": [
+      "Shortness of breath or chest pain along with leg pain and swelling: a clot may have reached your lungs (pulmonary embolism), which can be life-threatening"
+    ],
+    "seeDoctorSoon": [
+      "Pain or swelling in your leg that suddenly gets worse",
+      "Swelling, bruising and warm skin on your leg",
+      "Red or darker skin on your leg (harder to see on brown or black skin)",
+      "Swelling in your leg that gets harder or softer",
+      "A lump anywhere on your body and you do not know what it is"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Baker's cyst",
+        "url": "https://www.nhs.uk/conditions/bakers-cyst/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Baker Cysts",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/baker-cysts"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/baker-cysts",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/bursa-muscle-and-tendon-disorders/popliteal-cysts"
+    }
+  },
+  "hamstring-injury": {
+    "name": "Hamstring injury",
+    "symptomNotes": {
+      "leg-pain": "Sudden sharp pain at the back of the thigh during exercise",
+      "leg-swelling": "Swelling and bruising at the back of the thigh within a few hours"
+    },
+    "signs": [
+      "Sudden sharp pain at the back of the thigh during exercise or sport; with a bad injury you may feel a snap or hear a pop",
+      "The back of the thigh is tender, and swelling and bruising appear within a few hours",
+      "It is hard to stand or walk on the injured leg",
+      "Mild injuries get better in a few days; bad ones take weeks or months, and several months after surgery",
+      "More likely when you are not fit, your muscles are tired, or you skip the warm-up"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "It is very painful, or the pain is getting worse",
+      "There is a lot of swelling or bruising, or it is getting worse",
+      "It hurts to stand or walk on the injured leg",
+      "Your leg feels very stiff or is hard to move",
+      "It is not getting better after treating it yourself",
+      "A very high temperature, or feeling hot and shivery"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hamstring injury",
+        "url": "https://www.nhs.uk/conditions/hamstring-injury/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Hamstring Injury",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/hamstring-injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/hamstring-injury",
+      "professional": null
+    }
+  },
+  "shin-splints": {
+    "name": "Shin splints (medial tibial stress syndrome)",
+    "symptomNotes": {
+      "leg-pain": "Pain along the front of the lower leg that is tender to touch, usually after running or similar exercise"
+    },
+    "signs": [
+      "Pain along the front of the lower leg (the shin bone), which is tender to touch",
+      "It usually follows exercise such as running or jumping, when too much strain is put on the leg",
+      "More likely when you start exercising after a break, run or jump on hard ground, or run with poor technique",
+      "It usually gets better within a few weeks; switch to gentle exercise such as swimming or yoga while it heals, then build back up slowly"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "The pain is severe",
+      "You have injured your shin",
+      "The pain is getting worse or not getting better after trying things yourself"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Shin splints",
+        "url": "https://www.nhs.uk/conditions/shin-splints/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shin Splints",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/shin-splints"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/shin-splints",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/shin-splints"
+    }
+  },
+  "meralgia-paraesthetica": {
+    "name": "Meralgia paraesthetica (trapped thigh nerve)",
+    "symptomNotes": {
+      "numbness": "A patch of numb, tingling, painful skin on the outer thigh, with edges you can trace with a finger"
+    },
+    "signs": [
+      "A painful patch of numbness on the outer thigh, with clear edges you can outline with a finger",
+      "Pins and needles in the same patch, which can be very uncomfortable",
+      "No other symptoms in the legs",
+      "A nerve that carries feeling from the skin of the outer thigh (the lateral cutaneous nerve of the thigh) is squeezed, usually in the groin; recent weight gain and pregnancy are the most common causes",
+      "It is harmless and most people need no treatment; it can last a while, and a doctor can suggest tablets if the pain is troublesome"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS Borders Right Decisions: Meralgia paraesthetica",
+        "url": "https://rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/neurology/nerve-entrapment-syndromes/meralgia-paraesthetica"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "repetitive-strain-injury": {
+    "name": "Repetitive strain injury (RSI)",
+    "symptomNotes": {
+      "arm-hand-pain": "Pain in the shoulder, elbow, forearm, wrist or fingers that can burn, ache or throb",
+      "stiffness": "Stiffness",
+      "numbness": "Tingling, pins and needles, or numbness",
+      "weakness": "Weakness"
+    },
+    "signs": [
+      "Pain after moving one part of the body the same way again and again; common in the shoulders, elbows, forearms, wrists, hands and fingers",
+      "It usually starts gradually; the pain can burn, ache or throb, and there may be stiffness, weakness, tingling, numbness, cramps or swelling",
+      "Linked to work and sport such as hairdressing, decorating, typing, assembly-line work, racket sports or golf, poor posture at work, and hand-held power tools; repetitive work does not always cause it, and age and other things play a part",
+      "Most people get better without treatment; do not rest the painful part for more than a few days, as it can get stiffer and weaker, and ask your employer about changing how or how long you work"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Symptoms are not going away or are getting worse"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Repetitive strain injury (RSI)",
+        "url": "https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "cellulitis": {
+    "name": "Cellulitis",
+    "symptomNotes": {
+      "red-swollen-skin": "A patch of skin that is painful, hot, swollen and tender, usually on the lower leg",
+      "fever": "A high temperature or chills",
+      "rash-blisters": "The swollen skin may blister"
+    },
+    "signs": [
+      "A patch of skin that is painful, hot, swollen and tender; it usually looks red, which is harder to see on brown or black skin",
+      "Most common on the lower legs; also on the hands, fingers or feet (near the toes, especially with athlete's foot); around the eye it is rare but very serious",
+      "The skin may blister; you may feel unwell as if you had flu, with a fever or chills and swollen, painful glands",
+      "Bacteria get into the deeper skin through a break, such as a bite, a cut or cracked dry skin, which may be too small to notice; it does not spread to other people",
+      "More likely with poor circulation in the arms or legs (for example from being overweight), difficulty moving around, a weak immune system (for example from chemotherapy or diabetes), lymphoedema, injecting drugs, a surgical wound, or cellulitis before",
+      "It needs antibiotics; symptoms can get worse in the first 48 hours of treatment and then improve, and most people recover in 7 to 10 days. Untreated, the infection can spread to the blood, muscles and bones"
+    ],
+    "redFlags": [
+      "A very high temperature, or feeling hot, cold or shivery",
+      "A fast heartbeat or fast breathing",
+      "Purple patches on the skin (harder to see on brown or black skin)",
+      "Feeling dizzy or faint",
+      "Confusion or not knowing where you are",
+      "Cold, clammy or pale skin",
+      "Not responding, or passing out"
+    ],
+    "seeDoctorSoon": [
+      "A patch of skin that is painful, hot and swollen",
+      "No better 2 to 3 days after starting antibiotics"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cellulitis",
+        "url": "https://www.nhs.uk/conditions/cellulitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cellulitis",
+        "url": "https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/bacterial-skin-infections/cellulitis"
+    }
   }
 }
