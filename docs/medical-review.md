@@ -18,7 +18,8 @@
 - [ ] signs 阈值：采用 NHS 数字（诊室 140/90，家庭 135/85）。默沙东大众版按美国 2017 指南把 130/80 起算为 1 级高血压。请医生确认与国内指南口径是否一致。
 - [ ] seeDoctorSoon 第 1 条来自 AHA（无症状的 180/120 以上，复测仍高，尽快联系医生，通常不需住院）；第 2、3 条来自 NHS 的 111 紧急建议框。
 - [ ] regions：去掉研究稿的 whole-body；只保留 head（头痛）和 eye（视物模糊）。NHS 提到少数人胸痛，但未加 chest-center，以免读者从胸痛部位查到高血压，这是编辑决定。
-- [ ] painTypes 留空：来源说高血压通常没有症状。
+- [ ] pain 留空：来源说高血压通常没有症状。
+- [ ] exams 依据默沙东大众版诊断部分：多日测量血压、动态血压、心电图、血液和尿液检查；眼底检查未列入。departments：部分医院单设高血压科。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -44,9 +45,10 @@
 
 - [ ] redFlags：研究稿“发作比以往更频繁、更久，或在静息时出现（可能是不稳定型心绞痛）”在 NHS 页属于 111 紧急建议而不是 999，已移到 seeDoctorSoon；NHS 页没有“不稳定型心绞痛”一词，已去掉。医生可能认为静息发作应列为急症，请确认。
 - [ ] redFlags 第 2 条（第二次用药后 5 分钟仍有症状）出自 NHS 心绞痛治疗子页，已加为来源。NHS 写的是 GTN（硝酸甘油喷剂或片剂），国内常用舌下含服硝酸甘油片，用法以医嘱为准。
-- [ ] painTypes 为编辑归类：crushing-pain 对应 NHS “tightness, squeezing or pressure”，dull-pain 对应 “like a dull ache”，radiating-pain 对应 999 框里的 “spreads to your left or right arm, neck, jaw, shoulder, stomach or back”。
+- [ ] pain 为编辑归类：crushing-pain 对应 NHS “tightness, squeezing or pressure”，dull-pain 对应 “like a dull ache”，radiating-pain 对应 999 框里的 “spreads to your left or right arm, neck, jaw, shoulder, stomach or back”。
 - [ ] regions：去掉研究稿的 chest-l（来源只写 chest）；加 shoulder-r 和 arm-r（来源写 shoulders 和 left or right arm）。来源写 neck；本站 neck 区域是颈后，心脏牵涉的颈部痛在颈前，改用 throat（颈前）区域，请确认。epigastrium 和 upper-back 只出自 999 框的扩散部位。
-- [ ] painTypes：来源只写痛“扩散到”颈、下巴、肩、手臂、背。按本站定义（放射痛＝神经根受压沿神经传开；牵涉痛＝内脏病变痛在远处体表），心脏引起的这些部位痛归为牵涉痛，替换了 radiating-pain。请确认。
+- [ ] pain：来源只写痛“扩散到”颈、下巴、肩、手臂、背。按本站定义（放射痛＝神经根受压沿神经传开；牵涉痛＝内脏病变痛在远处体表），心脏引起的这些部位痛归为牵涉痛，替换了 radiating-pain。请确认。
+- [ ] urgency 为 soon：指休息几分钟就缓解的典型心绞痛；新出现、加重或休息不缓解的胸痛按 redFlags 去急诊。exams 依据默沙东大众版：心电图、负荷试验、超声心动图、CT 冠脉造影、冠脉造影。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -66,6 +68,7 @@
 
 - NHS: Angina: https://www.nhs.uk/conditions/angina/
 - NHS: Angina treatment: https://www.nhs.uk/conditions/angina/treatment/
+- 默沙东诊疗手册大众版：冠心病心绞痛: https://www.msdmanuals.cn/home/Heart-and-Blood-Vessel-Disorders/Coronary-Artery-Disease/Stable-Angina
 
 ### 急性心肌梗死（心脏病发作）（`myocardial-infarction`）
 
@@ -73,11 +76,12 @@
 
 - [ ] redFlags：按 NHS 心脏病发作症状页的 999 框重写。研究稿“胸痛伴大汗、气短、晕厥或面色苍白发灰”拆成来源写法（严重呼吸困难；嘴唇或皮肤苍白、发青、发灰；晕倒无反应）。
 - [ ] seeDoctorSoon：NHS 把“胸痛同时恶心呕吐”和“胸痛同时心跳异常”放在 111 紧急建议而不是 999。医生可能认为胸痛伴呕吐应列为急症，请确认。
-- [ ] painTypes：删去研究稿的 referred-pain，来源只写“扩散/放射”，没有区分牵涉痛。burning-pain 是对 NHS “indigestion-like… a burning feeling in your chest” 的归类；crushing-pain 对应 “crushing or squeezing”。
+- [ ] pain：删去研究稿的 referred-pain，来源只写“扩散/放射”，没有区分牵涉痛。burning-pain 是对 NHS “indigestion-like… a burning feeling in your chest” 的归类；crushing-pain 对应 “crushing or squeezing”。
 - [ ] regions：去掉 chest-l（来源写胸部正中）。epigastrium 依据默沙东“少数表现为腹痛，可能被误认为消化不良”。来源写 neck；本站 neck 区域是颈后，心脏牵涉的颈部痛在颈前，改用 throat（颈前）区域，请确认。
 - [ ] signs 第 5 条：默沙东写糖尿病患者也属于更可能无胸痛的人群，未写进正文以保持简短，医生可考虑加回。
 - [ ] 默沙东写怀疑心脏病发作时应立即呼叫急救并嚼服阿司匹林；NHS 写有阿司匹林可服 300mg（过敏者不服）。这是处置建议，未放进字段，是否在页面写阿司匹林请医生决定。
-- [ ] painTypes：来源只写痛“扩散到”手臂、颈、下巴、背。按本站定义归为牵涉痛（心脏→左肩、左臂内侧、下颌），替换了 radiating-pain。请确认。
+- [ ] pain：来源只写痛“扩散到”手臂、颈、下巴、背。按本站定义归为牵涉痛（心脏→左肩、左臂内侧、下颌），替换了 radiating-pain。请确认。
+- [ ] exams 依据默沙东大众版：心电图最先做，同时抽血查肌钙蛋白并复查，再按需做超声心动图和冠脉造影。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -105,8 +109,9 @@
 - [ ] signs：研究稿“摸脉搏时快慢不齐、强弱不一”中的“强弱不一”来源没有写，已删去，改为 NHS 的 “pulse is not steady”。
 - [ ] seeDoctorSoon：NHS 把这三条标为“非紧急，看全科医生”，本站放进 seeDoctorSoon。
 - [ ] redFlags 第 3 条：卒中信号出自 NHS 房颤页 999 框本身（剧烈头痛、一侧无力或麻木、视物模糊或失明、意识混乱或说话困难），与原稿一致，措辞按来源补全。
-- [ ] painTypes：crushing-pain 是对 NHS “chest pain or tightness” 的归类；房颤胸痛不是特征性表现，是否保留请医生确认。
+- [ ] pain：crushing-pain 是对 NHS “chest pain or tightness” 的归类；房颤胸痛不是特征性表现，是否保留请医生确认。
 - [ ] regions：去掉研究稿的 chest-l，来源只写 chest。
+- [ ] exams：24 小时动态心电图不在默沙东大众版房颤诊断部分，列入是因为它是发现阵发性房颤的常规办法，请确认。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -123,6 +128,7 @@
 **来源**
 
 - NHS: Atrial fibrillation: https://www.nhs.uk/conditions/atrial-fibrillation/
+- 默沙东诊疗手册大众版：心房颤动（房颤）: https://www.msdmanuals.cn/home/Heart-and-Blood-Vessel-Disorders/Abnormal-Heart-Rhythms/Atrial-Fibrillation-and-Atrial-Flutter
 
 ### 主动脉夹层（`aortic-dissection`）
 
@@ -130,10 +136,12 @@
 
 - [ ] sources：研究稿把 NHS 肋软骨炎页列为来源，该页与主动脉夹层无关，已删去，换成 MedlinePlus 主动脉夹层页（写明出现症状或剧烈胸痛时拨打 911 或去急诊）。NHS 没有主动脉夹层专页（/conditions/aortic-dissection/ 返回 404）。
 - [ ] redFlags 第 2 条：研究稿“走路不稳、看不清或说话困难”在所读来源中没有逐项列出，改为来源写法：晕厥、气短（MedlinePlus），中风样表现（MedlinePlus “stroke symptoms”；默沙东“中风”和“肢体无法移动”）。
-- [ ] painTypes：按规则只保留 tearing-pain（移动的痛包含在撕裂样痛内），删去研究稿的游走性痛和放射痛。MedlinePlus 另写 “sharp, stabbing”，未单独列为 sharp-pain 或 stabbing-pain。
+- [ ] pain：按规则只保留 tearing-pain（移动的痛包含在撕裂样痛内），删去研究稿的游走性痛和放射痛。MedlinePlus 另写 “sharp, stabbing”，未单独列为 sharp-pain 或 stabbing-pain。
 - [ ] regions：epigastrium 是对来源“腹痛”的编辑归类；lower-back 对应默沙东“下背痛”。
 - [ ] signs 第 4 条：两臂血压不同是医生检查所见，读者自己察觉不到。
 - [ ] icd11：统计表没有单独的“主动脉夹层”总码，BD50 是“主动脉瘤或夹层”，夹层按部位细分为 BD50.0–BD50.2。
+- [ ] exams：默沙东写胸片通常最先做，CT 血管造影最常用；心电图不在其诊断部分，列在首位是因为急诊胸痛都先做心电图排除心梗，请确认。
+- [ ] departments：A 型夹层多由心脏大血管外科（心外科）手术，B 型多由血管外科处理；这里只列血管外科，请确认科室名称。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -149,10 +157,12 @@
 
 **需确认的说明**
 
-- [ ] painTypes：删去研究稿的 distending-pain。来源写的是 “throbbing pain” 和 “swelling”，肿胀不是疼痛性质，“胀痛”属编辑推断。
+- [ ] pain：删去研究稿的 distending-pain。来源写的是 “throbbing pain” 和 “swelling”，肿胀不是疼痛性质，“胀痛”属编辑推断。
 - [ ] signs 第 4 条：研究稿“长时间卧床”改为来源写的“卧床 3 天以上”；补上激素替代治疗。NHS 还列了既往血栓、癌症、心衰、静脉曲张、易栓症、炎症性肠病、脱水等，为简短未列出。
 - [ ] regions：来源写 “calf or thigh”，本站大腿只有 thigh-back，映射为编辑归类。NHS 还提到症状偶见于手臂，少数人只有下腹痛（盆腔静脉血栓），本条未收。
 - [ ] seeDoctorSoon 来自 NHS“预约紧急全科门诊或拨打 111”框；孕妇另需联系产科。
+- [ ] exams 依据默沙东大众版：多普勒超声确诊，有时先查 D-二聚体。
+- [ ] departments：国内也常由介入科诊治；出现气短或胸痛（疑似肺栓塞）时去急诊，见 redFlags。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -165,6 +175,7 @@
 **来源**
 
 - NHS: Deep vein thrombosis (DVT): https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
+- 默沙东诊疗手册大众版：下肢深静脉血栓: https://www.msdmanuals.cn/home/Heart-and-Blood-Vessel-Disorders/Venous-Disorders/Deep-Vein-Thrombosis-DVT
 
 ## 2. 肺和气道
 
@@ -175,8 +186,9 @@
 - [ ] redFlags：研究稿把“喘不上气或胸痛”列为红旗，NHS 感冒页把它放在“非紧急，看全科医生”框里，已移到 seeDoctorSoon。NHS 感冒页没有 999 框，故 redFlags 为空。
 - [ ] signs 第 3 条：研究稿“低热”改为“发热”，NHS 写的是 high temperature。
 - [ ] seeDoctorSoon 全部来自 NHS“非紧急，看全科医生”框。
-- [ ] painTypes：aching-pain 对应 NHS “aching muscles”；嗓子痛未归入任何疼痛类型。
+- [ ] pain：aching-pain 对应 NHS “aching muscles”；嗓子痛未归入任何疼痛类型。
 - [ ] vitals：body-temperature，因为来源以发热天数和体温很高作为就医信号。
+- [ ] departments：很多医院要求发热的人先到发热门诊，所以列入 fever-clinic，请确认。exams：默沙东写凭症状诊断，通常不需要化验。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -192,15 +204,17 @@
 **来源**
 
 - NHS: Common cold: https://www.nhs.uk/conditions/common-cold/
+- 默沙东诊疗手册大众版：普通感冒（急性上呼吸道感染）: https://www.msdmanuals.cn/home/Infections/Respiratory-Virus-Infections/Common-Cold
 
 ### 肺炎（`pneumonia`）
 
 **需确认的说明**
 
-- [ ] painTypes：删去研究稿的 stabbing-pain。NHS 和默沙东大众版都只写“胸痛”，没有描述性质；胸膜性痛常被归为刺痛，但所读来源不支持。保留 aching-pain（NHS “an aching body”）。
+- [ ] pain：删去研究稿的 stabbing-pain。NHS 和默沙东大众版都只写“胸痛”，没有描述性质；胸膜性痛常被归为刺痛，但所读来源不支持。保留 aching-pain（NHS “an aching body”）。
 - [ ] regions：chest-l 和 chest-r 是编辑归类，来源只写“胸痛”，没有写哪一侧。
 - [ ] vitals：respiratory-rate 依据默沙东“婴幼儿有时仅表现为呼吸加快”；spo2 依据默沙东把“血中氧含量低”列为严重并发症。
 - [ ] seeDoctorSoon：NHS 111/紧急全科框还写了“咳嗽已持续至多 3 周”，措辞含糊，未收。第 4 条出自 NHS 治疗部分。
+- [ ] departments：列入发热门诊的理由同普通感冒，请确认。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -229,7 +243,8 @@
 - [ ] redFlags：研究稿“呼吸极度困难：立即拨打 120”在 NHS 999 框里没有单列，999 框写的是发作中加重、用到最大剂量仍不好转、没带吸入剂，已按此改写，“加重”包含原稿的意思。
 - [ ] redFlags 第 2 条的吸入次数出自 NHS（蓝色缓解剂每 30–60 秒 1 下最多 10 下；AIR/MART 吸入剂每 1–3 分钟 1 下最多 6 下，本条未写）。NHS 还写叫救护车后 10 分钟未到可按同样最大剂量再用一次。国内常用药物与用法请医生确认。
 - [ ] seeDoctorSoon：第 1 条来自 NHS 紧急全科建议；第 2、3 条来自“非紧急，看全科医生”框。
-- [ ] painTypes：crushing-pain 是对 NHS “your chest feeling tight” 的归类，请确认。
+- [ ] pain：crushing-pain 是对 NHS “your chest feeling tight” 的归类，请确认。
+- [ ] exams：呼出气一氧化氮（FeNO）不在默沙东大众版诊断部分，依据国内哮喘诊治常规列入，请确认。urgency 为 routine：指症状时有时无、尚未确诊的情况；急性发作见 redFlags。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -246,6 +261,7 @@
 **来源**
 
 - NHS: Asthma: https://www.nhs.uk/conditions/asthma/
+- 默沙东诊疗手册大众版：支气管哮喘: https://www.msdmanuals.cn/home/Lung-and-Airway-Disorders/Asthma/Asthma
 
 ### 慢性阻塞性肺疾病（慢阻肺）（`copd`）
 
@@ -255,6 +271,7 @@
 - [ ] redFlags：研究稿“咳血、腿肿痛或心慌（需尽快就医）”不是急症，已移出。咳血放进 seeDoctorSoon；“一条腿痛或肿”（深静脉血栓信号）和“心慌”（心律问题）虽在 NHS 111 框里，但属于其他疾病，已删去，医生可考虑加回。
 - [ ] seeDoctorSoon：“比平时更喘”“咳血”来自 NHS 111/紧急全科框；第 3 条来自“非紧急，看全科医生”框。
 - [ ] vitals：spo2 依据默沙东“慢阻肺患者血氧含量较低……通常用脉搏血氧测定法监测”。
+- [ ] exams 依据默沙东大众版：胸片和肺功能是基本检查，胸部 CT 帮助判断肺气肿。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -279,11 +296,12 @@
 
 **需确认的说明**
 
-- [ ] painTypes 留空：NHS 和默沙东都只写“疼痛”或“不适”，没有描述疼痛性质。研究稿原标“胀痛”，依据是“胀气、饱胀”，那是饱胀感，不是疼痛性质，已删除。
+- [ ] pain 留空：NHS 和默沙东都只写“疼痛”或“不适”，没有描述疼痛性质。研究稿原标“胀痛”，依据是“胀气、饱胀”，那是饱胀感，不是疼痛性质，已删除。
 - [ ] regions 用 epigastrium：依据默沙东“上腹不适、疼痛”。NHS 只写 tummy pain，没有写具体部位。
 - [ ] signs 删除“酸、辣、油腻食物和碳酸饮料可能加重”：本次所读 NHS 和默沙东胃炎页面都没有这一说法。
 - [ ] signs 新增“不少人没有任何症状”：依据默沙东“胃炎通常无症状”。
 - [ ] 研究稿 redFlags 第 4 条（吃一点就饱、体重下降、吞咽痛、持续呕吐）原本就标“需尽快就医”，已移到 seeDoctorSoon，对应 NHS 紧急预约全科医生或 111 的条目。
+- [ ] exams：默沙东写多数人不需要检查，诊断不清或治疗无效时做胃镜；幽门螺杆菌呼气试验按国内常规列在首位，请确认。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -311,9 +329,10 @@
 - [ ] redFlags 删除“头晕、晕倒”：默沙东把昏厥列为出血的表现之一，但没有说要急诊；NHS 999 列表里没有这一条。医生如认为应保留，需要一个写明急诊的来源。
 - [ ] 研究稿 redFlags“反复呕吐、饭后腹胀（梗阻）”移到 seeDoctorSoon：NHS 把“反复呕吐”列为紧急预约全科医生或 111。
 - [ ] redFlags“肚子剧痛”“一按肚子就很痛”对应 NHS 999 列表。默沙东写穿孔时痛迅速扩散到全腹，伴压痛和反跳痛，需立即手术。
-- [ ] painTypes 删除“压痛”：按肚子痛在 NHS 是急症信号，多见于穿孔这类并发症，不是溃疡本身的痛。新增 aching-pain（酸痛），依据默沙东“咬痛、灼烧感、隐痛或酸痛”。
+- [ ] pain 删除“压痛”：按肚子痛在 NHS 是急症信号，多见于穿孔这类并发症，不是溃疡本身的痛。新增 aching-pain（酸痛），依据默沙东“咬痛、灼烧感、隐痛或酸痛”。
 - [ ] signs 删除“油腻、辛辣、咖啡和晚上吃得太晚可能加重”：本次所读 NHS 和默沙东页面都没有这一说法。
 - [ ] signs“上午十点左右开始痛、两三个小时后又痛”来自默沙东，只适用于十二指肠溃疡；默沙东说胃溃疡规律性较差，进食可能减轻也可能加重疼痛。
+- [ ] exams 依据默沙东大众版：胃镜加活检，同时查幽门螺杆菌；症状典型时也可能先按溃疡治疗。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -342,10 +361,11 @@
 
 **需确认的说明**
 
-- [ ] painTypes 反跳痛：研究稿未核实，NHS 页面没有。已由默沙东大众版支持，原文意思是医生按压右下腹有触痛，松手后疼痛急剧增加。这是医生查体时的体征，读者自己通常无法判断。
+- [ ] pain 反跳痛：研究稿未核实，NHS 页面没有。已由默沙东大众版支持，原文意思是医生按压右下腹有触痛，松手后疼痛急剧增加。这是医生查体时的体征，读者自己通常无法判断。
 - [ ] redFlags 第 1 条：NHS 999 列表写的是“腹部剧痛”；“痛一度减轻后变成满肚子剧痛”来自同一页面对阑尾破裂的描述，两者合并成一条。
 - [ ] seeDoctorSoon 两条来自 NHS 紧急预约全科医生或 111 的条目。
 - [ ] 默沙东指出有典型症状的人不到一半，老人和孕妇的痛和压痛常不明显。
+- [ ] exams 依据默沙东大众版：先查腹部，拿不准时做 CT 或超声（儿童优先超声），白细胞常升高但不能确诊。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -372,6 +392,7 @@
 - [ ] seeDoctorSoon：“症状加重”NHS 写联系全科医生或 111；“食物卡在喉咙、经常呕吐、体重不明原因下降”NHS 列在“看全科医生”下，没有标紧急，因为属于报警表现而收录，请医生确认分级。
 - [ ] regions 删除 epigastrium：来源描述的是胸骨后烧灼和嘴里发酸，没有写上腹痛。throat 依据声音嘶哑、咳嗽和食物卡在喉咙。
 - [ ] 默沙东提到反流损伤食管后可出血（呕血、黑便），但没写就医时机，未收录。
+- [ ] exams：默沙东写症状典型时不必检查，可直接治疗；诊断不清或治疗无效时先做胃镜，再考虑食管 pH 监测。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -393,9 +414,10 @@
 
 - [ ] 研究稿 redFlags 四条（体重下降、便血、腹部硬块、气短心慌苍白）全部移到 seeDoctorSoon：NHS 列为紧急预约全科医生或 111，没有 999 条目。
 - [ ] regions：默沙东写“通常位于下腹部”，映射为 llq、rlq、suprapubic 是编辑分类。删除 periumbilical，来源没提脐周。
-- [ ] painTypes：colic 和 dull-pain 来自默沙东“钝痛或绞痛”，NHS 写 pain or cramps。删除“胀痛”：来源把腹胀写成胀满不适，不是疼痛性质。
+- [ ] pain：colic 和 dull-pain 来自默沙东“钝痛或绞痛”，NHS 写 pain or cramps。删除“胀痛”：来源把腹胀写成胀满不适，不是疼痛性质。
 - [ ] signs 删除“两者交替”的说法：本次所读 NHS 页面只分别列出腹泻和便秘。
 - [ ] 默沙东：发热、便血、体重下降、呕吐不是肠易激的常见表现，45 岁以上或有这些表现时医生会进一步检查。
+- [ ] exams：大便常规和潜血不在默沙东大众版列表中，按国内常规列入；肠镜用于 45 岁以上或有便血、消瘦等报警症状的人。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -417,13 +439,14 @@
 
 **需确认的说明**
 
-- [ ] painTypes 删除“绞痛”：中文习惯叫“胆绞痛”，但 NHS 胆结石页写的是持续性剧痛（constant），不是一阵一阵。如医生认为应保留“胆绞痛”这个中文名称，可在正文说明它指持续性痛。
-- [ ] painTypes sharp-pain 来自 NHS 胆囊炎页 sudden, sharp pain。radiating-pain：NHS 写 spreads towards your right shoulder，临床上常归为牵涉痛；本条按来源用词归为放射痛，删除了研究稿的“牵涉痛”，请医生确认。tenderness 来自 NHS 胆囊炎页对压痛和墨菲征的描述。
+- [ ] pain 删除“绞痛”：中文习惯叫“胆绞痛”，但 NHS 胆结石页写的是持续性剧痛（constant），不是一阵一阵。如医生认为应保留“胆绞痛”这个中文名称，可在正文说明它指持续性痛。
+- [ ] pain sharp-pain 来自 NHS 胆囊炎页 sudden, sharp pain。radiating-pain：NHS 写 spreads towards your right shoulder，临床上常归为牵涉痛；本条按来源用词归为放射痛，删除了研究稿的“牵涉痛”，请医生确认。tenderness 来自 NHS 胆囊炎页对压痛和墨菲征的描述。
 - [ ] regions upper-back：NHS 只写“痛从肚子扩散到背部”（急症信号），没说上背还是下背，归为 upper-back 是编辑分类。
 - [ ] redFlags 删除“尿色深、大便发白”：本次所读两个 NHS 页面的急症列表里都没有。
 - [ ] NHS 胆囊炎页把“突然剧烈腹痛”写成尽快看全科医生或 111，胆结石页写成拨打 999；本条按更紧急的处理。
 - [ ] vitals body-temperature：体温很高是急症信号之一。
-- [ ] painTypes：来源写痛向右肩扩散。按本站定义归为牵涉痛（胆囊→右肩、右肩胛），替换了 radiating-pain。请确认。
+- [ ] pain：来源写痛向右肩扩散。按本站定义归为牵涉痛（胆囊→右肩、右肩胛），替换了 radiating-pain。请确认。
+- [ ] urgency 为 emergency：典型发作是突然的剧烈腹痛，正是本条 redFlags 第一条，所以急诊在前；症状缓解后再到肝胆外科或消化内科复诊。exams 依据默沙东胆结石页，急性胆囊炎的检查未单独核对。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -440,17 +463,20 @@
 
 - NHS: Gallstones: https://www.nhs.uk/conditions/gallstones/
 - NHS: Acute cholecystitis: https://www.nhs.uk/conditions/acute-cholecystitis/
+- 默沙东诊疗手册大众版：胆囊结石与急性胆囊炎: https://www.msdmanuals.cn/home/Liver-and-Gallbladder-Disorders/Gallbladder-and-Bile-Duct-Disorders/Gallstones
 
 ### 急性胰腺炎（`acute-pancreatitis`）
 
 **需确认的说明**
 
-- [ ] painTypes 新增 sharp-pain：研究稿认为没有对应词，只标了放射痛；本站 sharp-pain 定义为“锐痛（刀割样痛）”，正好对应 NHS sharp or knife-like。
+- [ ] pain 新增 sharp-pain：研究稿认为没有对应词，只标了放射痛；本站 sharp-pain 定义为“锐痛（刀割样痛）”，正好对应 NHS sharp or knife-like。
 - [ ] regions 删除 luq：NHS 写“肚子一侧”，没说左侧。
 - [ ] regions upper-back：NHS 写 back，没分上背和下背，归为 upper-back 是编辑分类。
 - [ ] vitals heart-rate：心跳快是 NHS 999 条件之一；body-temperature：发热是 NHS 紧急预约或 111 的条件。
 - [ ] 只开了 NHS 一个来源；默沙东大众版急性胰腺炎页未打开。
-- [ ] painTypes：来源写痛扩散到背部。按本站定义归为牵涉痛（胰腺→背部），替换了 radiating-pain。请确认。
+- [ ] pain：来源写痛扩散到背部。按本站定义归为牵涉痛（胰腺→背部），替换了 radiating-pain。请确认。
+- [ ] exams 依据默沙东大众版：血淀粉酶和脂肪酶，首次发作都做腹部超声查胆石，重症做 CT。
+- [ ] departments：胆源性胰腺炎常转肝胆外科，酒精性等多在消化内科住院，请确认顺序。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -467,6 +493,7 @@
 **来源**
 
 - NHS: Acute pancreatitis: https://www.nhs.uk/conditions/acute-pancreatitis/
+- 默沙东诊疗手册大众版：急性胰腺炎: https://www.msdmanuals.cn/home/Digestive-Disorders/Pancreatitis/Acute-Pancreatitis
 
 ## 5. 肾和尿路
 
@@ -476,9 +503,12 @@
 
 - [ ] 研究稿 redFlags 两条（剧痛难忍、发热寒战）移到 seeDoctorSoon：NHS 列为紧急预约全科医生或 111，没有 999 条目。临床上结石合并感染发热可能需要急诊，请医生确认是否应升为急症信号；升级需要一个写明急诊的来源。
 - [ ] signs 血尿：研究稿未核实，NHS 页面没有。已由默沙东大众版小知识页“尿色深或血尿”支持。
-- [ ] painTypes colic：NHS 写痛 come and go，剧痛和较轻的痛交替；默沙东写“非常严重，并且反复发作”。归为绞痛是编辑分类。
+- [ ] pain colic：NHS 写痛 come and go，剧痛和较轻的痛交替；默沙东写“非常严重，并且反复发作”。归为绞痛是编辑分类。
 - [ ] 默沙东尿路结石主页面（/home/kidney-and-urinary-tract-disorders/stones-in-the-urinary-tract/...）本次访问返回 404，改用小知识页。
-- [ ] painTypes：来源写痛从腰侧向下传到腹股沟。按本站定义归为牵涉痛（肾和输尿管→下腹、腹股沟），替换了 radiating-pain。请确认。
+- [ ] pain：来源写痛从腰侧向下传到腹股沟。按本站定义归为牵涉痛（肾和输尿管→下腹、腹股沟），替换了 radiating-pain。请确认。
+- [ ] exams 依据默沙东大众版：尿液分析，CT 最准，超声无辐射可替代。
+- [ ] urgency 为 soon，departments 把急诊放第二：绞痛剧烈时多数人直接去急诊。本病 redFlags 为空，请医生考虑补充（例如绞痛同时发热寒战，或尿量明显减少）。
+- [ ] pain：绞痛和牵涉痛都画在左侧（flank-l 传到 groin），因为模型的 groin 区域在身体左侧。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -491,6 +521,7 @@
 
 - NHS: Kidney stones: https://www.nhs.uk/conditions/kidney-stones/
 - 默沙东诊疗手册大众版：小知识：尿路结石（肾结石）: https://www.msdmanuals.cn/home/quick-facts-kidney-and-urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract-kidney-stones
+- 默沙东诊疗手册大众版：肾结石（肾绞痛）: https://www.msdmanuals.cn/home/Urinary-Tract-Disorders/Stones-in-the-Urinary-Tract/Stones-in-the-Urinary-Tract
 
 ### 尿路感染（膀胱炎、肾盂肾炎）（`uti`）
 
@@ -500,6 +531,8 @@
 - [ ] seeDoctorSoon 新增“体温很高或很低、发抖”和高风险人群条目，均来自 NHS 紧急预约全科医生或 111 列表。
 - [ ] vitals body-temperature：体温异常是 NHS 紧急就医条件，肾脏感染常伴发热。
 - [ ] 只开了 NHS 一个来源。
+- [ ] exams 依据默沙东大众版“膀胱感染”页，尿路感染总论页没有诊断部分。泌尿系超声只用于男性、儿童、反复感染或疑似肾脏受累的人。
+- [ ] departments：女性单纯膀胱炎在全科、泌尿外科或肾内科都可以看；肾盂肾炎多在肾内科，请确认。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -515,6 +548,7 @@
 **来源**
 
 - NHS: Urinary tract infections (UTIs): https://www.nhs.uk/conditions/urinary-tract-infections-utis/
+- 默沙东诊疗手册大众版：膀胱感染: https://www.msdmanuals.cn/home/Infections/Urinary-Tract-Infections-UTIs/Bladder-Infection
 
 ## 6. 骨、关节和肌肉
 
@@ -522,11 +556,12 @@
 
 **需确认的说明**
 
-- [ ] painTypes：原研究的“电击样痛”(lancinating-pain) 已删除，NHS 坐骨神经痛页只写 sharp, burning pain down the back of the leg，未写电击样。
-- [ ] painTypes：“放射痛”(radiating-pain) 是对 NHS 原文“痛从臀部沿腿后侧往下”的归类，来源未用 radiating 一词，请医生确认。
+- [ ] pain：原研究的“电击样痛”(lancinating-pain) 已删除，NHS 坐骨神经痛页只写 sharp, burning pain down the back of the leg，未写电击样。
+- [ ] pain：“放射痛”(radiating-pain) 是对 NHS 原文“痛从臀部沿腿后侧往下”的归类，来源未用 radiating 一词，请医生确认。
 - [ ] signs：原研究第 4 条“腿痛常比腰痛重”已删除，所读两页 NHS 均无此说法。
 - [ ] redFlags：原“严重外伤后出现的腰痛”改为“严重事故（如车祸）之后”，按 NHS Slipped disc 页 999 框原文。新增“排便失控/感觉不到便意”，来自 NHS Sciatica 页 999 框。
 - [ ] seeDoctorSoon：这些条目在 NHS 原文属于 Non-urgent advice: See a GP，不是 111/急诊。
+- [ ] exams 依据默沙东大众版：MRI 或 CT 确定突出部位，有时加神经传导和肌电图。departments：有脊柱外科的医院可直接挂脊柱外科。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -548,16 +583,19 @@
 
 - NHS: Sciatica: https://www.nhs.uk/conditions/sciatica/
 - NHS: Slipped disc: https://www.nhs.uk/conditions/slipped-disc/
+- 默沙东诊疗手册大众版：腰椎间盘突出症（坐骨神经痛）: https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Low-Back-and-Neck-Pain/Herniated-Disc
 
 ### 颈椎病（`cervical-spondylosis`）
 
 **需确认的说明**
 
 - [ ] icd11：ICD-11 统计表没有“颈椎病/cervical spondylosis”标题，按颈椎间盘退变 FA80.0–FA80.3 归类。
-- [ ] painTypes：原研究“酸痛”“放射痛”已删除，NHS 页只写 pain or stiffness，未描述疼痛性质。曾尝试打开默沙东颈椎病页面（两个地址均 404），未能补充。
+- [ ] pain：原研究“酸痛”“放射痛”已删除，NHS 页只写 pain or stiffness，未描述疼痛性质。曾尝试打开默沙东颈椎病页面（两个地址均 404），未能补充。
 - [ ] regions：arm-l-inner、arm-r、upper-back 依据的是 NHS 紧急就医框里的“手臂针刺感”“两肩胛之间痛”，这是编辑把就医信号当作发病部位的归类。
 - [ ] redFlags：原研究把“颈痛突然剧烈、手臂或腿无力发沉、两肩胛之间痛”混在 redFlags 里，NHS 原文属于 urgent GP / 111，已移到 seeDoctorSoon。卒中迹象一条在本病 NHS 页的 999 框中，予以保留。
 - [ ] signs：原研究“神经受压时手臂发麻”中的“神经受压”机制在 NHS 页未写，已改为只描述症状。
+- [ ] exams：颈椎 X 光片不在默沙东诊断部分（只写 MRI 和 CT），按国内常规列入，请确认。
+- [ ] pain：新增 radiating-pain（颈→肩→手臂），依据 signs 里“一侧手臂像针扎一样发麻”和放射痛条目的颈椎神经根变体，请确认。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -577,14 +615,16 @@
 **来源**
 
 - NHS: Cervical spondylosis: https://www.nhs.uk/conditions/cervical-spondylosis/
+- 默沙东诊疗手册大众版：颈椎病: https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Spinal-Cord-Disorders/Cervical-Spondylosis
 
 ### 肩周炎（冻结肩）（`frozen-shoulder`）
 
 **需确认的说明**
 
 - [ ] redFlags：原研究“肩痛伴胸闷、出汗、气短时按心脏急症处理”是编者补充，NHS 冻结肩页没有任何 999/急诊框，已删除。若医生认为左肩痛需提示心梗，应放在心梗词条或全站急症页。
-- [ ] painTypes：原研究“钝痛”已删除，NHS 页未描述疼痛性质。
+- [ ] pain：原研究“钝痛”已删除，NHS 页未描述疼痛性质。
 - [ ] seeDoctorSoon：NHS 原文属于 Non-urgent advice: See a GP。
+- [ ] exams 和 departments 没有文献来源：默沙东没有对应页，NHS 页不讲诊断。按国内常规以查体为主，X 光和肌骨超声用于排除其他原因；也可挂运动医学科。请确认。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -602,9 +642,10 @@
 **需确认的说明**
 
 - [ ] redFlags：原研究“关节突然红、肿、热并伴发热”是编者补充，骨关节炎两页 NHS 均无急症框，已删除。NHS 化脓性关节炎页把这组表现列为 urgent GP / 111（不是 999），因此改放 seeDoctorSoon，并注明是关节感染而非骨关节炎本身。
-- [ ] painTypes：原研究“酸痛”已删除，来源未描述；保留“压痛”，对应 NHS 症状页 joint tenderness。
+- [ ] pain：原研究“酸痛”已删除，来源未描述；保留“压痛”，对应 NHS 症状页 joint tenderness。
 - [ ] signs：原研究“多见于 45 岁以上”和“用得越多越痛”已删除，NHS 两页均未给出年龄界限，只说风险随年龄增加；痛与活动的关系改为 NHS 原意“时好时坏，与活动量和天气有关”以及“膝盖走路时最痛”。
 - [ ] seeDoctorSoon 第 1 条：NHS 原文是正文“症状持续应看 GP”，不是紧急框。
+- [ ] exams 依据默沙东大众版：症状、查体和 X 光即可诊断，抽血和关节液只用于排除其他病。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -618,6 +659,7 @@
 - NHS: Osteoarthritis: https://www.nhs.uk/conditions/osteoarthritis/
 - NHS: Osteoarthritis symptoms: https://www.nhs.uk/conditions/osteoarthritis/symptoms/
 - NHS: Septic arthritis: https://www.nhs.uk/conditions/septic-arthritis/
+- 默沙东诊疗手册大众版：膝骨关节炎: https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Joint-Disorders/Osteoarthritis-OA
 
 ### 痛风（`gout`）
 
@@ -625,8 +667,9 @@
 
 - [ ] redFlags：原研究把“高热或寒战（可能是关节感染）”列为急症信号，NHS 痛风页没有 999/急诊框，原文属于 urgent GP / 111，已移到 seeDoctorSoon。
 - [ ] seeDoctorSoon 第 3 条：默沙东大众版原文为“应致电医生或前往急诊科”，介于尽快就医与急诊之间，编辑放在 seeDoctorSoon，请医生决定是否升为 redFlags。
-- [ ] painTypes：“压痛”是对默沙东“活动或触到关节时疼痛更难忍受”的归类。
+- [ ] pain：“压痛”是对默沙东“活动或触到关节时疼痛更难忍受”的归类。
 - [ ] signs：“常在夜里发作”来自默沙东大众版；默沙东写最初几次发作持续 7 至 10 天，NHS 写 1 到 2 周，正文采用 NHS 数字。
+- [ ] exams：默沙东以关节液里找到尿酸盐结晶为确诊依据，血尿酸单独不能诊断；按国内就诊顺序把血尿酸放首位，请确认。departments：国内痛风在风湿免疫科和内分泌科都看，部分医院有痛风专病门诊。urgency 为 soon：指急性发作。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -645,9 +688,11 @@
 
 **需确认的说明**
 
-- [ ] painTypes：原研究“刺痛”已删除，NHS 页未描述疼痛性质。
+- [ ] pain：原研究“刺痛”已删除，NHS 页未描述疼痛性质。
 - [ ] signs：原研究危险因素中的“小腿紧”已删除，NHS 页未列。
 - [ ] redFlags：原研究把“脚刺痛麻木或有糖尿病”放在 redFlags 并注明非急诊，NHS 原文属于 Non-urgent advice: See a GP，已移到 seeDoctorSoon。
+- [ ] exams 依据默沙东大众版：足部查体，有时拍 X 光。
+- [ ] departments：有足踝外科的医院可直接挂足踝外科。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -660,14 +705,16 @@
 **来源**
 
 - NHS: Plantar fasciitis: https://www.nhs.uk/conditions/plantar-fasciitis/
+- 默沙东诊疗手册大众版：足底筋膜炎: https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Foot-and-Ankle-Problems/Plantar-Fasciitis
 
 ### 网球肘（肱骨外上髁炎）（`tennis-elbow`）
 
 **需确认的说明**
 
-- [ ] painTypes：原研究“放射痛”已删除，NHS 只说肘外侧痛和前臂痛，未说放射。“压痛”对应 NHS tenderness。
+- [ ] pain：原研究“放射痛”已删除，NHS 只说肘外侧痛和前臂痛，未说放射。“压痛”对应 NHS tenderness。
 - [ ] regions：前臂只用 arm-r 表示是沿用研究的编辑归类；网球肘左右都可能发生，arm-l-inner 是上臂内侧，不对应网球肘的外侧，故未加。请确认区域划分。
 - [ ] redFlags：NHS 页没有 999/急诊框，为空。
+- [ ] exams：默沙东只写查体（抗阻伸腕时肘外侧痛），未提影像。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -678,15 +725,17 @@
 **来源**
 
 - NHS: Tennis elbow: https://www.nhs.uk/conditions/tennis-elbow/
+- 默沙东诊疗手册大众版：网球肘（肱骨外上髁炎）: https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Sports-Injuries/Lateral-Epicondylitis
 
 ### 腰肌劳损与非特异性腰痛（`low-back-strain`）
 
 **需确认的说明**
 
 - [ ] signs：原研究第 3 条“痛局限在腰部、不向腿部放射时多为肌肉问题”是编者归纳，NHS 页没有此说法，已删除。
-- [ ] painTypes：原研究“酸痛”“钝痛”已删除，NHS 页未描述疼痛性质。
+- [ ] pain：原研究“酸痛”“钝痛”已删除，NHS 页未描述疼痛性质。
 - [ ] redFlags：原研究“发热寒战、突然剧痛或快速加重”在 NHS 属 urgent GP / 111，“体重不明下降”属 See a GP，均移到 seeDoctorSoon。新增 NHS 999 框中的性功能变化一条。
 - [ ] seeDoctorSoon：前两条为 NHS urgent GP / 111，后三条为 NHS Non-urgent See a GP。
+- [ ] exams：默沙东写没有警示症状时通常不需要检查，大多 6 周内好转。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -708,6 +757,7 @@
 **来源**
 
 - NHS: Back pain: https://www.nhs.uk/conditions/back-pain/
+- 默沙东诊疗手册大众版：腰肌劳损与非特异性腰痛: https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Low-Back-and-Neck-Pain/Low-Back-Pain
 
 ### 肋软骨炎（`costochondritis`）
 
@@ -715,9 +765,10 @@
 
 - [ ] icd11：WHO 2024-01 统计表中找不到 costochondritis 或 Tietze 的标题，未填编码；最接近 ME81 肌肉骨骼性胸痛。
 - [ ] redFlags：三条都是 NHS 肋软骨炎页 999 框原有内容，但分别对应心肌梗死、肺栓塞、主动脉夹层，不是肋软骨炎本身的急症。保留是因为来源把它们放在本病页面用于排除；若全站规则要求只留本病自身急症，应删除并改由胸痛总入口承担。
-- [ ] painTypes：原研究“刺痛”(stabbing-pain) 改为“锐痛”(sharp-pain)，NHS 原文为 sharp pain。“压痛”对应“按压胸口中间或肋骨时痛”。
+- [ ] pain：原研究“刺痛”(stabbing-pain) 改为“锐痛”(sharp-pain)，NHS 原文为 sharp pain。“压痛”对应“按压胸口中间或肋骨时痛”。
 - [ ] signs：原研究“胸骨两旁、肋骨与胸骨连接处痛”已删除，NHS 页未写具体解剖位置，只写胸前或侧胸。
 - [ ] regions：chest-center 依据“按压胸口中间时痛”，属编辑归类。
+- [ ] exams 和 departments 没有文献来源：默沙东没有对应页，NHS 页只说胸痛要先排除心脏病和肺栓塞。先看全科或心内科排除心脏问题，是编辑判断，请确认。urgency 为 soon，理由相同。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -742,6 +793,8 @@
 - [ ] regions：原研究的 temple、forehead 已删除，NHS 页只写“常在头的一侧”。eye 依据视觉先兆（闪光、锯齿线），是编辑归类，不是眼痛。
 - [ ] redFlags：NHS 偏头痛页 999 框只写“高烧并有脑膜炎症状”，未举例；“脖子发硬、按压不褪色的皮疹”取自 NHS 脑膜炎页症状列表，供读者识别。
 - [ ] seeDoctorSoon：前三条为 NHS urgent GP / 111，最后一条为 Non-urgent See a GP。
+- [ ] regions：新增 temple，让搏动性痛画在一侧太阳穴（偏头痛常在头的一侧）。
+- [ ] exams：默沙东写没有检查能证实偏头痛，靠症状和神经系统查体；头颅 MRI 只用于新出现或与以往不同的头痛。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -765,16 +818,18 @@
 
 - NHS: Migraine: https://www.nhs.uk/conditions/migraine/
 - NHS: Meningitis: https://www.nhs.uk/conditions/meningitis/
+- 默沙东诊疗手册大众版：偏头痛: https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Headaches/Migraines
 
 ### 紧张型头痛（`tension-headache`）
 
 **需确认的说明**
 
 - [ ] regions：原研究的 forehead、temple、occiput 已删除，NHS 页写“头两侧、脸或脖子”，相应改为 head、face-jaw、neck。
-- [ ] painTypes：“压榨性痛”(crushing-pain) 是对 NHS“像有东西压在头上或箍紧”的归类，按研究文件的映射规则（压迫感 -> crushing-pain）。
+- [ ] pain：“压榨性痛”(crushing-pain) 是对 NHS“像有东西压在头上或箍紧”的归类，按研究文件的映射规则（压迫感 -> crushing-pain）。
 - [ ] redFlags：原研究“视力模糊或吃东西时下巴痛”在 NHS 属 urgent GP / 111，已移到 seeDoctorSoon。新增 NHS 999 框中的说话或记忆问题、视力丧失、嗜睡或意识混乱、高烧伴脑膜炎表现、眼白发红。NHS 另有 12 岁以下儿童的专门条目，本词条未收录。
 - [ ] signs：原研究“和偏头痛不同：不跳痛，一般不伴恶心、怕光怕声”在 NHS 原文是 See a GP 的提示，已改写后放入 seeDoctorSoon。
 - [ ] redFlags：“脖子发硬、按压不褪色的皮疹”取自 NHS 脑膜炎页。
+- [ ] exams：默沙东写没有特异检查，依据头痛描述和查体诊断。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -796,6 +851,7 @@
 
 - NHS: Tension headaches: https://www.nhs.uk/conditions/tension-headaches/
 - NHS: Meningitis: https://www.nhs.uk/conditions/meningitis/
+- 默沙东诊疗手册大众版：紧张型头痛: https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Headaches/Tension-Type-Headaches
 
 ### 脑卒中（中风）（`stroke`）
 
@@ -803,6 +859,7 @@
 
 - [ ] redFlags：按 FAST（脸、手臂、说话、拨打急救的时间）重写，并加 NHS 999 框原文“24 小时内出现过、即使已停止”。原研究“记下发病时间”已删除，NHS 页未写。NHS 写“不要自己开车去急诊”，可放在全站急症页的通用提示里。
 - [ ] regions：eye 依据“一只或两只眼睛看不清”，whole-body 依据“一侧身体无力或发麻”，均属编辑归类。
+- [ ] exams 依据默沙东大众版：立即做头颅 CT 或 MRI，同时测血糖，再做心电图等查找病因。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -814,14 +871,18 @@
 **来源**
 
 - NHS: Stroke symptoms: https://www.nhs.uk/conditions/stroke/symptoms/
+- 默沙东诊疗手册大众版：脑卒中（中风）: https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Stroke/Overview-of-Stroke
 
 ### 三叉神经痛（`trigeminal-neuralgia`）
 
 **需确认的说明**
 
-- [ ] painTypes：原研究“刺痛”(stabbing-pain) 改为“锐痛”(sharp-pain)，NHS 原文为 sharp shooting pain；“电击样痛”对应 like having an electric shock。
+- [ ] pain：原研究“刺痛”(stabbing-pain) 改为“锐痛”(sharp-pain)，NHS 原文为 sharp shooting pain；“电击样痛”对应 like having an electric shock。
 - [ ] signs：原研究诱因中的“转头”和部位中的“脸颊”已删除，NHS 页未写。
 - [ ] redFlags：NHS 页没有 999/急诊框，为空。seeDoctorSoon 为 NHS 正文“See a GP”，不是紧急框。
+- [ ] exams 依据默沙东大众版：凭特征性疼痛诊断，头颅 MRI 查看有没有血管或肿瘤压迫神经。
+- [ ] pain：去掉 sharp-pain。它的动画是持续的锐痛，与几秒钟一阵的发作不符，尖锐感已由电击样痛表达。请确认。
+- [ ] departments：需要手术（微血管减压）时转神经外科。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -832,15 +893,18 @@
 **来源**
 
 - NHS: Trigeminal neuralgia: https://www.nhs.uk/conditions/trigeminal-neuralgia/
+- 默沙东诊疗手册大众版：三叉神经痛: https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Cranial-Nerve-Disorders/Trigeminal-Neuralgia
 
 ### 带状疱疹（`herpes-zoster`）
 
 **需确认的说明**
 
 - [ ] redFlags：NHS 带状疱疹页没有 999/急诊框。原研究“皮疹在眼睛或鼻子上，或视力有变化”在 NHS 属 urgent GP / 111，已移到 seeDoctorSoon；“出疹后尽早（最好 3 天内）用抗病毒药”是治疗建议，不是急症信号，已移到 seeDoctorSoon。
-- [ ] painTypes：原研究“烧灼痛”“刺痛”已删除。NHS 写 tingling or painful，默沙东大众版写“疼痛、刺痛或发痒”，这里的“刺痛”是 tingling（刺麻），不是本站的 stabbing-pain。若医生认为应标 neuropathic-pain 或 burning-pain，需另找来源。
+- [ ] pain：原研究“烧灼痛”“刺痛”已删除。NHS 写 tingling or painful，默沙东大众版写“疼痛、刺痛或发痒”，这里的“刺痛”是 tingling（刺麻），不是本站的 stabbing-pain。若医生认为应标 neuropathic-pain 或 burning-pain，需另找来源。
 - [ ] regions：原研究 upper-back 已删除，NHS 写胸部和腹部，默沙东写躯干；腹部未单独标区域，由 skin-dermatome 覆盖。face-jaw、eye 依据 NHS“也可出现在脸、眼睛”。
 - [ ] signs：原研究“水疱发痒、再结痂”中的“痒”和“结痂”在本次所读页面未确认，已改为只写红斑和水疱（NHS blotches，默沙东水疱）。
+- [ ] exams：默沙东写一侧皮区出现典型水疱即可诊断，一般不需检查。
+- [ ] departments：累及眼或耳时需看眼科或耳鼻喉科（默沙东治疗部分）。urgency 为 soon：抗病毒药最好在出疹 3 天内开始，见 seeDoctorSoon。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -859,9 +923,10 @@
 
 **需确认的说明**
 
-- [ ] painTypes：原研究“刺痛”(stabbing-pain) 改为“锐痛”(sharp-pain)，NHS 原文为 aching, burning or sharp pain；新增“酸痛”(aching-pain)。“痛觉超敏”(allodynia) 是对 NHS“轻碰、轻压或温度变化就痛”的归类，来源未用该术语。
+- [ ] pain：原研究“刺痛”(stabbing-pain) 改为“锐痛”(sharp-pain)，NHS 原文为 aching, burning or sharp pain；新增“酸痛”(aching-pain)。“痛觉超敏”(allodynia) 是对 NHS“轻碰、轻压或温度变化就痛”的归类，来源未用该术语。
 - [ ] regions：原研究 chest-l、chest-r、upper-back 已删除，NHS 页只写“原来出疹的地方”，用 skin-dermatome 表示。
 - [ ] redFlags：NHS 页没有 999/急诊框，为空。seeDoctorSoon 为 Non-urgent See a GP。
+- [ ] exams：默沙东写根据症状和查体即可诊断。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -872,14 +937,17 @@
 **来源**
 
 - NHS: Post-herpetic neuralgia: https://www.nhs.uk/conditions/post-herpetic-neuralgia/
+- 默沙东诊疗手册大众版：带状疱疹后神经痛: https://www.msdmanuals.cn/home/Infections/Herpesvirus-Infections/Postherpetic-Neuralgia
 
 ### 腕管综合征（`carpal-tunnel-syndrome`）
 
 **需确认的说明**
 
-- [ ] painTypes：原研究“刺痛”(stabbing-pain) 已删除，NHS 的 tingling/pins and needles 和默沙东的“刺痛”指刺麻感，不是刺痛这一疼痛类型。新增“酸痛”(aching-pain)，对应 NHS an ache or pain。“烧灼痛”来自默沙东大众版夜间“烧灼样疼痛”。
+- [ ] pain：原研究“刺痛”(stabbing-pain) 已删除，NHS 的 tingling/pins and needles 和默沙东的“刺痛”指刺麻感，不是刺痛这一疼痛类型。新增“酸痛”(aching-pain)，对应 NHS an ache or pain。“烧灼痛”来自默沙东大众版夜间“烧灼样疼痛”。
 - [ ] redFlags：原研究“症状加重或不消退时就医”不是急症信号，已移到 seeDoctorSoon；两个来源都没有急诊指征。
 - [ ] regions：默沙东提到少数人前臂也有烧灼和刺麻感，未加 arm 区域。
+- [ ] exams 依据默沙东大众版：查手和腕，有时做神经传导检查，考虑手术时做超声或 MRI。
+- [ ] departments：不少医院由手外科诊治。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -900,6 +968,7 @@
 - [ ] redFlags：原研究“72 小时内开始治疗效果最好”是治疗建议，NHS 属 urgent GP / 111，已移到 seeDoctorSoon。
 - [ ] signs：“耳后疼痛”改为默沙东大众版的说法（面瘫前数小时到一两天出现）。NHS 页只在长期面瘫的后遗问题中提到耳后痛。painTypes 仍为空，来源未描述疼痛性质。
 - [ ] signs：默沙东写面肌无力通常在数小时内出现、48 到 72 小时达到最重，NHS 写几天内；正文采用 NHS 说法，请医生确认。
+- [ ] urgency 为 soon：激素治疗最好在起病 72 小时内开始。departments：神经内科和耳鼻喉科都看。exams：默沙东写通常凭症状诊断，病因不清时才做头颅 CT 或 MRI。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -926,6 +995,7 @@
 - [ ] redFlags 第 3 条与 seeDoctorSoon 第 2 条的酮体数值出自 NHS 酮症酸中毒页，只对用胰岛素、会自测血酮的人有意义。
 - [ ] signs 第 5 条：研究稿“40 岁以上（亚裔 25 岁以上）……应筛查”改为 NHS 原意，NHS 写的是风险较高的人群（含 25 岁以上华人），不是筛查年龄。国内筛查起始年龄请医生确认。
 - [ ] regions：加 eye（视物模糊）。
+- [ ] exams 依据默沙东大众版：空腹血糖、糖化血红蛋白或口服葡萄糖耐量试验。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -943,6 +1013,7 @@
 - NHS: Type 2 diabetes symptoms: https://www.nhs.uk/conditions/type-2-diabetes/symptoms/
 - NHS: Diabetic ketoacidosis: https://www.nhs.uk/conditions/diabetic-ketoacidosis/
 - 默沙东诊疗手册大众版：糖尿病急性并发症: https://www.msdmanuals.cn/home/Hormonal-and-Metabolic-Disorders/Diabetes-Mellitus-and-Low-Blood-Sugar-Hypoglycemia/Acute-Complications-of-Diabetes-Mellitus
+- 默沙东诊疗手册大众版：2 型糖尿病: https://www.msdmanuals.cn/home/Hormonal-and-Metabolic-Disorders/Diabetes-Mellitus-and-Low-Blood-Sugar-Hypoglycemia/Type-2-Diabetes-Mellitus
 
 ### 甲状腺功能亢进症（甲亢）（`hyperthyroidism`）
 
@@ -953,6 +1024,7 @@
 - [ ] signs 第 3 条老年人表现依据默沙东“淡漠型”甲亢：无力、糊涂、沉默寡言、抑郁，最常见的是体重减轻和疲乏。
 - [ ] seeDoctorSoon：NHS 写“有症状或体征时看全科医生”，未标紧急程度。
 - [ ] vitals：heart-rate（心跳快）和 body-weight（体重下降）。默沙东写老年人更易出现房颤，未加 heart-rhythm，医生可考虑。
+- [ ] exams：甲状腺超声不在默沙东诊断部分，按国内常规列入；摄碘率或核素扫描用于区分病因。请确认。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -977,6 +1049,7 @@
 - [ ] redFlags：删去研究稿的“所读来源未列急症信号；黑便或呕血按消化道出血处理”。这条是编者补充，NHS 缺铁性贫血页没有急症框，且黑便、呕血是消化道出血（胃炎、溃疡条目）的红旗，不是贫血本身的。医生可考虑在页面上加一句指向溃疡条目。
 - [ ] seeDoctorSoon：NHS 标为“非紧急，看全科医生”。
 - [ ] NHS 少见症状里还有不宁腿综合征，未收。
+- [ ] exams：大便潜血、胃镜和肠镜用于找失血原因，默沙东在治疗部分写到要找出血来源。departments：月经量多的人还需看妇科。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -987,6 +1060,7 @@
 **来源**
 
 - NHS: Iron deficiency anaemia: https://www.nhs.uk/conditions/iron-deficiency-anaemia/
+- 默沙东诊疗手册大众版：缺铁性贫血: https://www.msdmanuals.cn/home/Blood-Disorders/Anemia/Iron-Deficiency-Anemia
 
 ## 10. 耳鼻喉
 
@@ -998,6 +1072,8 @@
 - [ ] signs 诱发动作：研究稿未核实，现由默沙东大众版支持（枕上转头、翻身、弯腰、仰头够高处）。
 - [ ] signs 发作时长改为“几秒到几分钟”：依据默沙东耳石症页；研究稿“几秒到几小时”是 NHS 对所有眩晕的描述。
 - [ ] regions 删除 ear：耳石症源自内耳，但读者不会在耳部感到症状，signs 也不提耳朵。
+- [ ] exams 依据默沙东大众版：变位试验（Dix-Hallpike）确认。
+- [ ] departments：国内眩晕在耳鼻喉科和神经内科都看，部分医院设眩晕门诊。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -1024,9 +1100,11 @@
 
 - [ ] 研究稿 redFlags 全部移到 seeDoctorSoon：NHS 列为紧急预约全科医生或 111，没有 999 条目；默沙东耳痛页也只写有警示体征时“尽快去看医生”。
 - [ ] NHS 页面的症状是各类耳部感染通用的，没有单列中耳炎。
-- [ ] painTypes distending-pain：NHS 写 pressure or fullness inside the ear，默沙东写鼓膜后压力升高引起疼痛；归为胀痛是编辑分类。
+- [ ] pain distending-pain：NHS 写 pressure or fullness inside the ear，默沙东写鼓膜后压力升高引起疼痛；归为胀痛是编辑分类。
 - [ ] 默沙东耳痛页提到感染少数会扩散到耳后乳突骨（乳突炎），警示体征包括耳后红肿；本条用“耳朵周围肿”覆盖。
 - [ ] 默沙东急性中耳炎大众版页面本次访问返回 404，改用耳痛症状页。
+- [ ] exams 依据默沙东大众版：耳镜检查。
+- [ ] departments：儿童可挂儿科或小儿耳鼻喉科。urgency 为 soon：多数 3 天内好转，但孩子耳痛发热通常当天或次日就诊。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -1045,16 +1123,18 @@
 
 - NHS: Ear infections: https://www.nhs.uk/conditions/ear-infections/
 - 默沙东诊疗手册大众版：耳痛: https://www.msdmanuals.cn/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/earache
+- 默沙东诊疗手册大众版：急性中耳炎: https://www.msdmanuals.cn/home/Ear-Nose-and-Throat-Disorders/Middle-Ear-Disorders/Otitis-Media-Acute
 
 ### 急性扁桃体炎（`tonsillitis`）
 
 **需确认的说明**
 
-- [ ] painTypes 删除“刺痛”：NHS 只写嗓子痛和吞咽困难，没有描述疼痛性质；研究稿也标为编辑归类。
+- [ ] pain 删除“刺痛”：NHS 只写嗓子痛和吞咽困难，没有描述疼痛性质；研究稿也标为编辑归类。
 - [ ] regions 删除 neck：本站 neck 指颈后，扁桃体炎肿大的淋巴结在颈前和两侧，不对应。
 - [ ] redFlags 来自 NHS 999 列表，NHS 说明这些是扁桃体周围脓肿的信号；NHS 还提醒不要自己开车去急诊。
 - [ ] seeDoctorSoon 两条来自 NHS 111 条目，研究稿没有。
 - [ ] 只开了 NHS 一个来源。
+- [ ] departments：列入发热门诊的理由同普通感冒。exams 依据默沙东大众版：查看咽喉，必要时取咽拭子查链球菌。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -1071,6 +1151,7 @@
 **来源**
 
 - NHS: Tonsillitis: https://www.nhs.uk/conditions/tonsillitis/
+- 默沙东诊疗手册大众版：急性扁桃体炎: https://www.msdmanuals.cn/home/Ear-Nose-and-Throat-Disorders/Mouth-and-Throat-Disorders/Throat-Infection
 
 ### 鼻窦炎（`sinusitis`）
 
@@ -1080,8 +1161,9 @@
 - [ ] 眼周肿胀在 NHS 里也是普通症状（脸颊、眼周或额头肿痛），所以 redFlags 写的是“红肿明显或视力有变化”，与普通的眼周肿胀如何区分请医生把关。
 - [ ] 颈部发硬（颈项强直）：所读 NHS 和默沙东页面都没有，未收录。
 - [ ] 研究稿 redFlags 唯一一条（全身很差、止痛药无效）移到 seeDoctorSoon：NHS 列为紧急预约全科医生或 111。
-- [ ] painTypes 删除“胀痛”：来源写疼痛、肿胀和压痛，没有写胀痛。
+- [ ] pain 删除“胀痛”：来源写疼痛、肿胀和压痛，没有写胀痛。
 - [ ] signs“躺下或前倾时加重”来自默沙东。
+- [ ] exams：默沙东写主要凭症状诊断，鼻内镜和鼻窦 CT 用于慢性或有并发症的情况。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -1107,9 +1189,10 @@
 
 - [ ] signs 删除“容易被误当成胃病或偏头痛”：编者补充，所读 NHS 和默沙东页面都没有。
 - [ ] signs 删除“一只眼”：两个来源都没说单眼。
-- [ ] painTypes 删除“胀痛”：NHS 写 intense eye pain，默沙东写剧烈眼痛，都没描述性质。新增 tenderness，来自 NHS tenderness around the eyes。
+- [ ] pain 删除“胀痛”：NHS 写 intense eye pain，默沙东写剧烈眼痛，都没描述性质。新增 tenderness，来自 NHS tenderness around the eyes。
 - [ ] regions 删除 forehead：来源只写头痛，没写额部。
 - [ ] redFlags：NHS 写突然出现青光眼症状时拨打 999 或去急诊；默沙东写急性闭角型青光眼属于眼科急症。NHS 提醒类似症状也可见于葡萄膜炎或眼外伤。
+- [ ] exams 依据默沙东青光眼总论页（不是急性闭角型专页）：眼压、房角镜等；裂隙灯为眼科常规检查。departments：大医院有眼科急诊，可直接去。
 
 **立即就医信号（拨打 120 或去急诊）**
 
@@ -1125,9 +1208,10 @@
 **需确认的说明**
 
 - [ ] 研究稿 redFlags 全部移到 seeDoctorSoon：NHS 列为紧急预约全科医生或 111，没有 999 条目。
-- [ ] painTypes burning-pain：NHS 写眼睛 burn or feel gritty，指烧灼感，归为烧灼痛是编辑分类。
+- [ ] pain burning-pain：NHS 写眼睛 burn or feel gritty，指烧灼感，归为烧灼痛是编辑分类。
 - [ ] signs“一般不会真正眼痛”改写为“眼痛不是常见表现，可能说明是更严重的眼病”：NHS 没有直接说结膜炎不痛，而是把眼痛列为可能有更严重眼病的信号。
 - [ ] 只开了 NHS 一个来源。
+- [ ] exams 依据默沙东大众版：通常凭症状和裂隙灯检查即可诊断。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -1142,6 +1226,7 @@
 **来源**
 
 - NHS: Conjunctivitis: https://www.nhs.uk/conditions/conjunctivitis/
+- 默沙东诊疗手册大众版：结膜炎（红眼病）: https://www.msdmanuals.cn/home/Eye-Disorders/Conjunctival-and-Scleral-Disorders/Infectious-Conjunctivitis
 
 ## 12. 女性健康
 
@@ -1149,12 +1234,13 @@
 
 **需确认的说明**
 
-- [ ] painTypes 用 cramping-pain（痉挛痛）替换研究稿的“绞痛”：NHS 写 painful cramps，描述的是子宫收缩引起的抽筋样痛，请医生确认。sharp-pain 和 dull-pain 来自 NHS a sharp pain or a dull ache。
+- [ ] pain 用 cramping-pain（痉挛痛）替换研究稿的“绞痛”：NHS 写 painful cramps，描述的是子宫收缩引起的抽筋样痛，请医生确认。sharp-pain 和 dull-pain 来自 NHS a sharp pain or a dull ache。
 - [ ] regions 未加大腿：本站只有 thigh-back，与“扩散到大腿”不对应。
 - [ ] seeDoctorSoon 第 1 条是 NHS 紧急预约全科医生或 111 条目；其余四条 NHS 列在“看全科医生”下（非紧急），因可能提示其他疾病而收录，请医生确认分级。
 - [ ] icd11：GA34.3 不区分原发与继发痛经（研究稿原注）。
 - [ ] 只开了 NHS 一个来源。
-- [ ] painTypes：来源写下腹痛可扩散到腰背和大腿。按本站定义归为牵涉痛（子宫→腰背、大腿），替换了 radiating-pain；牵涉痛页面没有子宫的动画变体。请确认。
+- [ ] pain：去掉 referred-pain。模型里没有子宫，牵涉痛画不出源器官；扩散到腰背由 lower-back 上的钝痛表示。请确认。
+- [ ] exams 依据默沙东大众版：盆腔检查和盆腔超声；育龄女性还会做妊娠试验，本站未单列。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 
@@ -1169,6 +1255,7 @@
 **来源**
 
 - NHS: Period pain: https://www.nhs.uk/conditions/period-pain/
+- 默沙东诊疗手册大众版：痛经: https://www.msdmanuals.cn/home/Women-s-Health-Issues/Menstrual-Disorders-and-Abnormal-Uterine-Bleeding/Menstrual-Cramps
 
 ## 13. 睡眠
 
@@ -1181,6 +1268,8 @@
 - [ ] NHS 提醒：确诊且白天过度嗜睡的人，在症状控制前不应开车（英国 DVLA 规定）；默沙东也提醒驾驶和操作机械的风险。未放进字段，是否在页面提示及国内规定请确认。
 - [ ] regions：去掉研究稿的 throat。默沙东提到有人醒来嗓子痛或口干，但未写进 signs。
 - [ ] vitals：sleep-breathing 依据默沙东对呼吸暂停低通气指数（AHI）和睡眠监测的说明；spo2 依据默沙东“血液中氧气水平会显著降低”。
+- [ ] exams 依据默沙东大众版：家庭便携睡眠监测或睡眠实验室多导睡眠图。
+- [ ] departments：很多医院设睡眠医学中心，也可挂呼吸内科或耳鼻喉科。
 
 **立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
 

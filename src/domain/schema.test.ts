@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { CHAPTER_IDS } from './chapters';
+import { DEPARTMENT_IDS } from './departments';
 import { loadContent, parseContent } from './schema';
 
 const painType = {
@@ -24,9 +25,16 @@ const disease = {
   en: 'Lumbar disc herniation',
   chapter: 'bones-joints-muscles',
   regions: ['lower-back', 'thigh-back'],
-  painTypes: ['radiating-pain'],
+  symptoms: [{ symptom: 'leg-pain', note: '腿痛重于腰痛' }] as { symptom: string; note?: string }[],
+  signs: ['久坐后加重'],
+  pain: [{ painType: 'radiating-pain', pattern: { kind: 'radiate', path: ['lower-back', 'thigh-back'], travelSec: 2 } }] as {
+    painType: string;
+    pattern: Record<string, unknown>;
+  }[],
   vitals: ['heart-rate'],
-  signs: ['腿痛重于腰痛'],
+  urgency: 'routine',
+  departments: ['orthopedics'] as string[],
+  exams: ['lumbar-mri'],
   redFlags: ['会阴部发麻'],
   seeDoctorSoon: ['疼痛六周不缓解'],
   sources: [{ title: 'NHS: Sciatica', url: 'https://www.nhs.uk/conditions/sciatica/' }],
@@ -50,13 +58,35 @@ const vital = {
   sources: [{ title: 'MedlinePlus: Pulse', url: 'https://medlineplus.gov/ency/article/003399.htm' }],
 };
 
-const fixture = () => structuredClone({ painTypes: [painType], diseases: [disease], vitals: [vital] });
+const symptom = {
+  id: 'leg-pain',
+  zh: '腿痛',
+  aliases: ['腿疼'],
+  group: '疼痛',
+  regions: ['thigh-back'],
+  painTypes: ['radiating-pain'],
+};
+
+const exam = { id: 'lumbar-mri', zh: '腰椎 MRI', plain: '看椎间盘有没有压到神经。', invasive: false, radiation: false };
+
+const fixture = () =>
+  structuredClone({ painTypes: [painType], symptoms: [symptom], exams: [exam], diseases: [disease], vitals: [vital] });
+
+function failure(raw: unknown): string {
+  try {
+    parseContent(raw);
+  } catch (error) {
+    return String(error);
+  }
+  return '';
+}
 
 describe('parseContent', () => {
   it('accepts a valid fixture and returns typed data', () => {
     const content = parseContent(fixture());
     expect(content.painTypes[0]?.pattern).toEqual(painType.pattern);
-    expect(content.diseases[0]?.painTypes).toEqual(['radiating-pain']);
+    expect(content.diseases[0]?.pain[0]?.pattern).toEqual(disease.pain[0]?.pattern);
+    expect(content.symptoms[0]?.group).toBe('疼痛');
     expect(content.vitals[0]?.bands[0]?.severity).toBe('normal');
   });
 
@@ -72,18 +102,77 @@ describe('parseContent', () => {
     expect(() => parseContent(raw)).toThrow(/Unknown RegionId "tail"/);
   });
 
-  it('rejects a disease that references a missing pain type or vital', () => {
+  it('rejects a disease or symptom that references a missing pain type or vital', () => {
     const raw = fixture();
-    raw.diseases[0]!.painTypes.push('stabbing-pain');
+    raw.diseases[0]!.pain.push({ painType: 'stabbing-pain', pattern: { kind: 'tender', region: 'thigh-back' } });
     raw.diseases[0]!.vitals.push('blood-glucose');
-    let message = '';
-    try {
-      parseContent(raw);
-    } catch (error) {
-      message = String(error);
-    }
+    raw.symptoms[0]!.painTypes.push('burning-pain');
+    const message = failure(raw);
     expect(message).toContain('Unknown pain type id "stabbing-pain"');
+    expect(message).toMatch(/Unknown pain type id "burning-pain"[\s\S]*symptoms\[0\]\.painTypes\[1\]/);
     expect(message).toContain('Unknown vital id "blood-glucose"');
+  });
+
+  it('rejects unknown symptom, department and exam ids and names each', () => {
+    const symptomRaw = fixture();
+    symptomRaw.diseases[0]!.symptoms.push({ symptom: 'hiccups' });
+    expect(failure(symptomRaw)).toMatch(/Unknown symptom id "hiccups"[\s\S]*diseases\[0\]\.symptoms\[1\]\.symptom/);
+    const departmentRaw = fixture();
+    departmentRaw.diseases[0]!.departments.push('psychiatry');
+    expect(failure(departmentRaw)).toMatch(/Unknown department id "psychiatry"[\s\S]*diseases\[0\]\.departments\[1\]/);
+    const examRaw = fixture();
+    examRaw.diseases[0]!.exams.push('pet-ct');
+    expect(failure(examRaw)).toMatch(/Unknown exam id "pet-ct"[\s\S]*diseases\[0\]\.exams\[1\]/);
+  });
+
+  it('rejects a disease without a symptom, a department or an exam', () => {
+    for (const field of ['symptoms', 'departments', 'exams'] as const) {
+      const raw = fixture();
+      raw.diseases[0]![field] = [];
+      expect(failure(raw)).toContain(`diseases[0].${field}`);
+    }
+  });
+
+  it('rejects a symptom that no disease uses', () => {
+    const raw = fixture();
+    raw.symptoms.push({ ...symptom, id: 'hiccups', zh: '打嗝' });
+    expect(failure(raw)).toMatch(/Symptom "hiccups" is not used by any disease[\s\S]*symptoms\[1\]\.id/);
+  });
+
+  it("rejects disease pain drawn outside the disease's own regions", () => {
+    const radiate = fixture();
+    radiate.diseases[0]!.pain[0]!.pattern.path = ['lower-back', 'buttock', 'thigh-back'];
+    expect(failure(radiate)).toMatch(/pain region "buttock" is not one of the disease's regions[\s\S]*diseases\[0\]\.pain\[0\]\.pattern/);
+    const tender = fixture();
+    tender.diseases[0]!.pain.push({ painType: 'radiating-pain', pattern: { kind: 'tender', region: 'rlq' } });
+    expect(failure(tender)).toContain('pain region "rlq"');
+  });
+
+  it('rejects disease pain drawn as a kind its pain type never uses', () => {
+    const raw = fixture();
+    raw.diseases[0]!.pain[0]!.pattern = { kind: 'tender', region: 'thigh-back' };
+    expect(failure(raw)).toMatch(/"radiating-pain" is drawn as radiate, not tender[\s\S]*diseases\[0\]\.pain\[0\]\.pattern\.kind/);
+  });
+
+  it('sends people to the emergency department first exactly when urgency is emergency', () => {
+    const emergencyLast = fixture();
+    emergencyLast.diseases[0]!.urgency = 'emergency';
+    emergencyLast.diseases[0]!.departments = ['orthopedics', 'emergency'];
+    expect(failure(emergencyLast)).toMatch(/urgency "emergency" must send people to the emergency department first/);
+    const routineFirst = fixture();
+    routineFirst.diseases[0]!.departments = ['emergency', 'orthopedics'];
+    expect(failure(routineFirst)).toMatch(/urgency "routine" must not send people/);
+    const secondStop = fixture();
+    secondStop.diseases[0]!.departments = ['orthopedics', 'emergency'];
+    expect(failure(secondStop)).toBe('');
+  });
+
+  it('rejects an emergency disease without red flags', () => {
+    const raw = fixture();
+    raw.diseases[0]!.urgency = 'emergency';
+    raw.diseases[0]!.departments = ['emergency'];
+    raw.diseases[0]!.redFlags = [];
+    expect(failure(raw)).toMatch(/an emergency disease needs red flags[\s\S]*diseases\[0\]\.redFlags/);
   });
 
   it('rejects a radiate path with a single anchor', () => {
@@ -116,7 +205,9 @@ describe('parseContent', () => {
   it('rejects duplicate ids and non-https sources', () => {
     const duplicated = fixture();
     duplicated.vitals.push(structuredClone(vital));
-    expect(() => parseContent(duplicated)).toThrow(/Duplicate vitals id "heart-rate"/);
+    duplicated.exams.push(structuredClone(exam));
+    expect(failure(duplicated)).toMatch(/Duplicate vitals id "heart-rate"/);
+    expect(failure(duplicated)).toMatch(/Duplicate exams id "lumbar-mri"/);
     const insecure = fixture();
     insecure.painTypes[0]!.sources[0]!.url = 'http://example.com/';
     expect(() => parseContent(insecure)).toThrow(/painTypes\[0\]\.sources\[0\]\.url/);
@@ -135,6 +226,26 @@ describe('loadContent', () => {
   it('files at least one disease under every chapter', () => {
     const empty = CHAPTER_IDS.filter((chapter) => !content.diseases.some((d) => d.chapter === chapter));
     expect(empty).toEqual([]);
+  });
+
+  it('sends at least one disease to every registered department', () => {
+    const unused = DEPARTMENT_IDS.filter((id) => !content.diseases.some((d) => d.departments.includes(id)));
+    expect(unused).toEqual([]);
+  });
+
+  it("draws each disease's pain where that disease hurts, not at the pain type's demonstration spot", () => {
+    const pain = (id: string, painType: string) =>
+      content.diseases.find((d) => d.id === id)?.pain.find((p) => p.painType === painType)?.pattern;
+    expect(pain('gallstones-cholecystitis', 'tenderness')).toEqual({ kind: 'tender', region: 'ruq' });
+    expect(pain('gallstones-cholecystitis', 'referred-pain')).toMatchObject({ source: 'ruq', targets: ['shoulder-r', 'upper-back'] });
+    expect(pain('appendicitis', 'migratory-shifting-pain')).toMatchObject({ from: 'periumbilical', to: 'rlq' });
+    const colic = pain('kidney-stone', 'colic');
+    const referred = pain('kidney-stone', 'referred-pain');
+    expect(colic?.kind === 'colic' && referred?.kind === 'referred' && referred.source === colic.region).toBe(true);
+    expect(referred).toMatchObject({ targets: ['groin'] });
+    expect(pain('lumbar-disc-herniation', 'radiating-pain')).toMatchObject({
+      path: ['lower-back', 'buttock', 'thigh-back', 'calf', 'ankle-foot'],
+    });
   });
 
   it('shows referred pain from the heart, gallbladder, kidney, appendix, stomach and pancreas', () => {

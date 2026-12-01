@@ -1,0 +1,1203 @@
+[
+  {
+    "id": "headache",
+    "zh": "头痛",
+    "aliases": [
+      "头疼",
+      "脑袋疼",
+      "偏头疼",
+      "头胀痛",
+      "太阳穴疼"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "head",
+      "forehead",
+      "temple",
+      "occiput"
+    ],
+    "painTypes": [
+      "throbbing-pain",
+      "crushing-pain",
+      "tenderness"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/brain-spinal-cord-and-nerve-disorders/headaches/overview-of-headache"
+  },
+  {
+    "id": "chest-pain",
+    "zh": "胸痛",
+    "aliases": [
+      "胸口痛",
+      "胸口疼",
+      "胸疼",
+      "心脏疼",
+      "前胸疼"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "chest-center",
+      "chest-l",
+      "chest-r"
+    ],
+    "painTypes": [
+      "crushing-pain",
+      "burning-pain",
+      "sharp-pain",
+      "tearing-pain"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/chest-pain"
+  },
+  {
+    "id": "epigastric-pain",
+    "zh": "上腹痛（胃痛）",
+    "aliases": [
+      "胃疼",
+      "胃痛",
+      "心口痛",
+      "心窝疼",
+      "肚子疼"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "epigastrium"
+    ],
+    "painTypes": [
+      "burning-pain",
+      "vague-pain",
+      "aching-pain",
+      "sharp-pain"
+    ]
+  },
+  {
+    "id": "ruq-pain",
+    "zh": "右上腹痛",
+    "aliases": [
+      "右肋下疼",
+      "右边肋骨下面疼",
+      "肝区疼",
+      "肚子疼"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "ruq"
+    ],
+    "painTypes": [
+      "sharp-pain",
+      "tenderness"
+    ]
+  },
+  {
+    "id": "periumbilical-pain",
+    "zh": "肚脐周围痛",
+    "aliases": [
+      "肚脐疼",
+      "脐周疼",
+      "肚子疼"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "periumbilical"
+    ],
+    "painTypes": [
+      "migratory-shifting-pain"
+    ]
+  },
+  {
+    "id": "rlq-pain",
+    "zh": "右下腹痛",
+    "aliases": [
+      "右下边肚子疼",
+      "右小腹疼",
+      "肚子疼"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "rlq"
+    ],
+    "painTypes": [
+      "migratory-shifting-pain",
+      "tenderness",
+      "rebound-tenderness"
+    ]
+  },
+  {
+    "id": "lower-abdominal-pain",
+    "zh": "下腹痛",
+    "aliases": [
+      "小肚子疼",
+      "小腹疼",
+      "肚子下面疼",
+      "肚子疼"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "suprapubic",
+      "llq",
+      "rlq"
+    ],
+    "painTypes": [
+      "colic",
+      "dull-pain",
+      "burning-pain"
+    ]
+  },
+  {
+    "id": "flank-pain",
+    "zh": "侧腰痛",
+    "aliases": [
+      "腰子疼",
+      "侧腰疼",
+      "肾区疼",
+      "腰眼疼",
+      "大腿根疼",
+      "腹股沟疼"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "flank-l",
+      "flank-r",
+      "groin"
+    ],
+    "painTypes": [
+      "colic",
+      "referred-pain"
+    ]
+  },
+  {
+    "id": "low-back-pain",
+    "zh": "腰痛",
+    "aliases": [
+      "腰疼",
+      "腰酸",
+      "后腰疼",
+      "腰酸背痛",
+      "闪了腰"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "lower-back"
+    ],
+    "painTypes": [
+      "dull-pain",
+      "tearing-pain",
+      "radiating-pain"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+  },
+  {
+    "id": "upper-back-pain",
+    "zh": "后背痛",
+    "aliases": [
+      "背疼",
+      "后背疼",
+      "肩胛骨中间疼",
+      "两肩中间疼"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "upper-back"
+    ],
+    "painTypes": [
+      "tearing-pain",
+      "referred-pain"
+    ]
+  },
+  {
+    "id": "neck-pain",
+    "zh": "脖子痛",
+    "aliases": [
+      "脖子疼",
+      "颈椎疼",
+      "后脖子疼",
+      "落枕"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "neck"
+    ],
+    "painTypes": [
+      "radiating-pain"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/neck-pain"
+  },
+  {
+    "id": "shoulder-pain",
+    "zh": "肩膀痛",
+    "aliases": [
+      "肩膀疼",
+      "肩疼",
+      "肩周疼"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "shoulder-l",
+      "shoulder-r"
+    ],
+    "painTypes": [
+      "referred-pain",
+      "radiating-pain"
+    ]
+  },
+  {
+    "id": "arm-hand-pain",
+    "zh": "胳膊或手痛",
+    "aliases": [
+      "胳膊疼",
+      "胳膊肘疼",
+      "手腕疼",
+      "手疼",
+      "手指疼",
+      "左胳膊疼"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "arm-l-inner",
+      "arm-r",
+      "elbow",
+      "wrist-hand-l",
+      "wrist-hand-r"
+    ],
+    "painTypes": [
+      "referred-pain",
+      "radiating-pain",
+      "tenderness",
+      "aching-pain",
+      "burning-pain"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
+  },
+  {
+    "id": "leg-pain",
+    "zh": "腿痛",
+    "aliases": [
+      "腿疼",
+      "大腿后面疼",
+      "小腿疼",
+      "屁股疼",
+      "坐骨神经痛"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "buttock",
+      "thigh-back",
+      "calf"
+    ],
+    "painTypes": [
+      "radiating-pain",
+      "throbbing-pain",
+      "sharp-pain",
+      "burning-pain"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
+  },
+  {
+    "id": "joint-pain",
+    "zh": "关节痛",
+    "aliases": [
+      "关节疼",
+      "膝盖疼",
+      "骨节疼",
+      "大脚趾疼"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "knee",
+      "ankle-foot",
+      "wrist-hand-l",
+      "wrist-hand-r",
+      "elbow"
+    ],
+    "painTypes": [
+      "tenderness"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/bone-joint-and-muscle-disorders/symptoms-of-musculoskeletal-disorders/joint-pain-single-joint"
+  },
+  {
+    "id": "foot-pain",
+    "zh": "脚痛",
+    "aliases": [
+      "脚疼",
+      "脚后跟疼",
+      "脚底疼",
+      "早上下床脚疼"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "ankle-foot",
+      "heel"
+    ]
+  },
+  {
+    "id": "face-pain",
+    "zh": "脸痛",
+    "aliases": [
+      "脸疼",
+      "面部疼",
+      "腮帮子疼",
+      "颧骨疼"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "face-jaw",
+      "forehead"
+    ],
+    "painTypes": [
+      "lancinating-pain",
+      "tenderness"
+    ]
+  },
+  {
+    "id": "skin-band-pain",
+    "zh": "一侧皮肤带状疼痛",
+    "aliases": [
+      "皮肤刺痛",
+      "皮肤烧着疼",
+      "一碰皮肤就疼",
+      "蛇缠腰",
+      "缠腰龙"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "skin-dermatome"
+    ],
+    "painTypes": [
+      "burning-pain",
+      "aching-pain",
+      "allodynia"
+    ]
+  },
+  {
+    "id": "menstrual-pain",
+    "zh": "经期腹痛",
+    "aliases": [
+      "痛经",
+      "来月经肚子疼",
+      "大姨妈疼",
+      "例假疼"
+    ],
+    "group": "疼痛",
+    "regions": [
+      "suprapubic",
+      "lower-back"
+    ],
+    "painTypes": [
+      "cramping-pain",
+      "sharp-pain",
+      "dull-pain"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/women-s-health-issues/menstrual-disorders-and-abnormal-vaginal-bleeding/menstrual-cramps"
+  },
+  {
+    "id": "body-aches",
+    "zh": "全身酸痛",
+    "aliases": [
+      "浑身疼",
+      "浑身酸痛",
+      "肌肉酸痛",
+      "骨头疼"
+    ],
+    "group": "全身感觉",
+    "regions": [
+      "whole-body"
+    ],
+    "painTypes": [
+      "aching-pain"
+    ]
+  },
+  {
+    "id": "fever",
+    "zh": "发热",
+    "aliases": [
+      "发烧",
+      "体温高",
+      "低烧",
+      "高烧",
+      "发冷发抖"
+    ],
+    "group": "全身感觉",
+    "regions": [
+      "whole-body"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/infections/biology-of-infectious-disease/fever-in-adults"
+  },
+  {
+    "id": "fatigue",
+    "zh": "乏力",
+    "aliases": [
+      "累",
+      "没劲",
+      "浑身无力",
+      "没精神",
+      "容易累",
+      "疲劳"
+    ],
+    "group": "全身感觉",
+    "regions": [
+      "whole-body"
+    ]
+  },
+  {
+    "id": "sweating",
+    "zh": "出汗多",
+    "aliases": [
+      "冒冷汗",
+      "出虚汗",
+      "大汗",
+      "怕热"
+    ],
+    "group": "全身感觉",
+    "regions": [
+      "whole-body"
+    ]
+  },
+  {
+    "id": "dizziness",
+    "zh": "头晕",
+    "aliases": [
+      "头昏",
+      "头晕眼花",
+      "发晕",
+      "头重脚轻"
+    ],
+    "group": "全身感觉",
+    "regions": [
+      "head"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/dizziness-and-vertigo"
+  },
+  {
+    "id": "vertigo",
+    "zh": "天旋地转（眩晕）",
+    "aliases": [
+      "眩晕",
+      "房子在转",
+      "一翻身就晕",
+      "一躺下就晕"
+    ],
+    "group": "全身感觉",
+    "regions": [
+      "head"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/dizziness-and-vertigo"
+  },
+  {
+    "id": "fainting",
+    "zh": "晕倒",
+    "aliases": [
+      "昏倒",
+      "晕过去",
+      "眼前一黑",
+      "晕厥"
+    ],
+    "group": "全身感觉",
+    "regions": [
+      "whole-body"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/fainting"
+  },
+  {
+    "id": "confusion",
+    "zh": "突然糊涂",
+    "aliases": [
+      "意识模糊",
+      "犯糊涂",
+      "说胡话",
+      "认不清人",
+      "叫不醒"
+    ],
+    "group": "全身感觉",
+    "regions": [
+      "head"
+    ]
+  },
+  {
+    "id": "weight-loss",
+    "zh": "没减肥却变瘦",
+    "aliases": [
+      "变瘦",
+      "体重下降",
+      "掉秤",
+      "消瘦"
+    ],
+    "group": "全身感觉",
+    "regions": [
+      "whole-body"
+    ]
+  },
+  {
+    "id": "thirst",
+    "zh": "口渴",
+    "aliases": [
+      "老想喝水",
+      "口干",
+      "喝水多"
+    ],
+    "group": "全身感觉",
+    "regions": [
+      "whole-body"
+    ]
+  },
+  {
+    "id": "cough",
+    "zh": "咳嗽",
+    "aliases": [
+      "咳痰",
+      "干咳",
+      "老咳嗽",
+      "咳黄痰"
+    ],
+    "group": "呼吸与心跳",
+    "regions": [
+      "throat",
+      "chest-center"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/lung-and-airway-disorders/symptoms-of-lung-disorders/cough-in-adults"
+  },
+  {
+    "id": "shortness-of-breath",
+    "zh": "气短",
+    "aliases": [
+      "喘不过气",
+      "呼吸困难",
+      "憋气",
+      "气促",
+      "上不来气",
+      "喘"
+    ],
+    "group": "呼吸与心跳",
+    "regions": [
+      "chest-center"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/lung-and-airway-disorders/symptoms-of-lung-disorders/shortness-of-breath"
+  },
+  {
+    "id": "wheezing",
+    "zh": "呼吸有哨音（哮鸣）",
+    "aliases": [
+      "喘鸣",
+      "喘的时候有响声",
+      "嗓子里有哨声"
+    ],
+    "group": "呼吸与心跳",
+    "regions": [
+      "chest-center"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/lung-and-airway-disorders/symptoms-of-lung-disorders/wheezing"
+  },
+  {
+    "id": "chest-tightness",
+    "zh": "胸闷",
+    "aliases": [
+      "胸口发紧",
+      "胸口堵",
+      "胸口压得慌",
+      "憋闷"
+    ],
+    "group": "呼吸与心跳",
+    "regions": [
+      "chest-center"
+    ],
+    "painTypes": [
+      "crushing-pain"
+    ]
+  },
+  {
+    "id": "palpitations",
+    "zh": "心慌",
+    "aliases": [
+      "心跳快",
+      "心悸",
+      "心里扑腾",
+      "心跳不齐",
+      "心脏乱跳",
+      "漏跳"
+    ],
+    "group": "呼吸与心跳",
+    "regions": [
+      "chest-l"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/palpitations"
+  },
+  {
+    "id": "nausea-vomiting",
+    "zh": "恶心呕吐",
+    "aliases": [
+      "想吐",
+      "反胃",
+      "呕吐",
+      "吐了",
+      "干呕"
+    ],
+    "group": "消化",
+    "regions": [
+      "epigastrium"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/digestive-disorders/symptoms-of-digestive-disorders/nausea-and-vomiting-in-adults"
+  },
+  {
+    "id": "heartburn",
+    "zh": "烧心反酸",
+    "aliases": [
+      "烧心",
+      "反酸",
+      "泛酸",
+      "吐酸水",
+      "胃灼热",
+      "嘴里发酸"
+    ],
+    "group": "消化",
+    "regions": [
+      "chest-center",
+      "throat"
+    ],
+    "painTypes": [
+      "burning-pain"
+    ]
+  },
+  {
+    "id": "bloating",
+    "zh": "腹胀",
+    "aliases": [
+      "肚子胀",
+      "胀气",
+      "消化不良",
+      "吃一点就饱",
+      "饱胀",
+      "打嗝"
+    ],
+    "group": "消化",
+    "regions": [
+      "epigastrium",
+      "periumbilical"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion"
+  },
+  {
+    "id": "appetite-loss",
+    "zh": "没胃口",
+    "aliases": [
+      "不想吃饭",
+      "食欲差",
+      "吃不下",
+      "胃口差"
+    ],
+    "group": "消化",
+    "regions": [
+      "epigastrium"
+    ]
+  },
+  {
+    "id": "diarrhea",
+    "zh": "腹泻",
+    "aliases": [
+      "拉肚子",
+      "拉稀",
+      "跑肚",
+      "水样便"
+    ],
+    "group": "消化",
+    "regions": [
+      "periumbilical"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/digestive-disorders/symptoms-of-digestive-disorders/diarrhea-in-adults"
+  },
+  {
+    "id": "constipation",
+    "zh": "便秘",
+    "aliases": [
+      "拉不出",
+      "大便干",
+      "解大便费劲",
+      "排便困难"
+    ],
+    "group": "消化",
+    "regions": [
+      "llq"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults"
+  },
+  {
+    "id": "gi-bleeding",
+    "zh": "呕血或黑便",
+    "aliases": [
+      "吐血",
+      "大便发黑",
+      "柏油样便",
+      "便血",
+      "呕吐物像咖啡渣"
+    ],
+    "group": "消化",
+    "regions": [
+      "epigastrium"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/digestive-disorders/gastrointestinal-bleeding/gastrointestinal-bleeding"
+  },
+  {
+    "id": "difficulty-swallowing",
+    "zh": "吞咽困难",
+    "aliases": [
+      "咽不下",
+      "吞东西卡",
+      "咽东西费劲"
+    ],
+    "group": "消化",
+    "regions": [
+      "throat"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/digestive-disorders/symptoms-of-digestive-disorders/difficulty-swallowing"
+  },
+  {
+    "id": "painful-urination",
+    "zh": "尿痛",
+    "aliases": [
+      "尿尿疼",
+      "小便疼",
+      "排尿烧灼",
+      "尿道疼"
+    ],
+    "group": "泌尿",
+    "regions": [
+      "suprapubic"
+    ],
+    "painTypes": [
+      "burning-pain"
+    ]
+  },
+  {
+    "id": "frequent-urination",
+    "zh": "尿频尿多",
+    "aliases": [
+      "老想上厕所",
+      "尿多",
+      "夜尿多",
+      "尿急",
+      "起夜多"
+    ],
+    "group": "泌尿",
+    "regions": [
+      "suprapubic"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/kidney-and-urinary-tract-disorders/symptoms-of-kidney-and-urinary-tract-disorders/excessive-or-frequent-urination"
+  },
+  {
+    "id": "urine-change",
+    "zh": "尿液浑浊或带血",
+    "aliases": [
+      "尿血",
+      "尿红",
+      "尿浑",
+      "尿里有血",
+      "尿色深"
+    ],
+    "group": "泌尿",
+    "regions": [
+      "suprapubic"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/kidney-and-urinary-tract-disorders/symptoms-of-kidney-and-urinary-tract-disorders/blood-in-urine"
+  },
+  {
+    "id": "bladder-bowel-control",
+    "zh": "大小便控制不住或排不出",
+    "aliases": [
+      "尿裤子",
+      "憋不住尿",
+      "尿不出来",
+      "拉裤子",
+      "尿失禁"
+    ],
+    "group": "泌尿",
+    "regions": [
+      "suprapubic"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/kidney-and-urinary-tract-disorders/disorders-of-urination/urinary-incontinence-in-adults"
+  },
+  {
+    "id": "blurred-vision",
+    "zh": "看东西模糊",
+    "aliases": [
+      "眼花",
+      "视物模糊",
+      "看不清",
+      "突然看不见",
+      "眼前闪光",
+      "重影"
+    ],
+    "group": "头面与五官",
+    "regions": [
+      "eye"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/eye-disorders/symptoms-of-eye-disorders/vision-blurred"
+  },
+  {
+    "id": "red-eye",
+    "zh": "眼睛红",
+    "aliases": [
+      "红眼",
+      "眼睛充血",
+      "眼白发红"
+    ],
+    "group": "头面与五官",
+    "regions": [
+      "eye"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/eye-disorders/symptoms-of-eye-disorders/eye-redness"
+  },
+  {
+    "id": "eye-pain",
+    "zh": "眼睛痛",
+    "aliases": [
+      "眼睛疼",
+      "眼眶疼",
+      "眼珠疼"
+    ],
+    "group": "头面与五官",
+    "regions": [
+      "eye"
+    ],
+    "painTypes": [
+      "tenderness",
+      "burning-pain"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/eye-disorders/symptoms-of-eye-disorders/eye-pain"
+  },
+  {
+    "id": "eye-irritation",
+    "zh": "眼睛痒、干或流泪",
+    "aliases": [
+      "眼睛痒",
+      "眼屎多",
+      "眼睛磨",
+      "眼睛干",
+      "流眼泪",
+      "眼里像有沙子"
+    ],
+    "group": "头面与五官",
+    "regions": [
+      "eye"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/eye-disorders/symptoms-of-eye-disorders/eyes-watery"
+  },
+  {
+    "id": "ear-pain",
+    "zh": "耳朵痛",
+    "aliases": [
+      "耳朵疼",
+      "耳根疼",
+      "耳后疼",
+      "耳朵流水",
+      "耳朵流脓"
+    ],
+    "group": "头面与五官",
+    "regions": [
+      "ear"
+    ],
+    "painTypes": [
+      "distending-pain"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/earache"
+  },
+  {
+    "id": "hearing-loss",
+    "zh": "听不清、耳朵发闷",
+    "aliases": [
+      "耳背",
+      "耳朵听不见",
+      "耳朵闷",
+      "耳朵堵",
+      "耳朵发胀"
+    ],
+    "group": "头面与五官",
+    "regions": [
+      "ear"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/ear-nose-and-throat-disorders/hearing-loss-and-deafness/hearing-loss"
+  },
+  {
+    "id": "sore-throat",
+    "zh": "嗓子痛",
+    "aliases": [
+      "喉咙痛",
+      "嗓子疼",
+      "咽痛",
+      "咽东西疼",
+      "嗓子哑"
+    ],
+    "group": "头面与五官",
+    "regions": [
+      "throat"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/sore-throat"
+  },
+  {
+    "id": "nasal-congestion",
+    "zh": "鼻塞流涕",
+    "aliases": [
+      "鼻子堵",
+      "流鼻涕",
+      "打喷嚏",
+      "鼻涕黄",
+      "鼻子不通气"
+    ],
+    "group": "头面与五官",
+    "regions": [
+      "face-jaw"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/nasal-congestion-and-discharge"
+  },
+  {
+    "id": "smell-taste-loss",
+    "zh": "闻不到或尝不出味道",
+    "aliases": [
+      "闻不到味",
+      "尝不出味",
+      "没味觉",
+      "嘴里没味"
+    ],
+    "group": "头面与五官",
+    "regions": [
+      "face-jaw"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/loss-of-smell"
+  },
+  {
+    "id": "facial-droop",
+    "zh": "一侧脸歪或不能动",
+    "aliases": [
+      "嘴歪",
+      "口眼歪斜",
+      "面瘫",
+      "眼睛闭不上",
+      "流口水"
+    ],
+    "group": "头面与五官",
+    "regions": [
+      "face-jaw"
+    ]
+  },
+  {
+    "id": "slurred-speech",
+    "zh": "说话不清",
+    "aliases": [
+      "口齿不清",
+      "大舌头",
+      "说不出话",
+      "想不起词"
+    ],
+    "group": "头面与五官",
+    "regions": [
+      "face-jaw"
+    ]
+  },
+  {
+    "id": "neck-swelling",
+    "zh": "脖子肿或有包块",
+    "aliases": [
+      "脖子粗",
+      "脖子有包",
+      "淋巴结肿大",
+      "甲状腺肿"
+    ],
+    "group": "头面与五官",
+    "regions": [
+      "throat"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/neck-lump"
+  },
+  {
+    "id": "rash-blisters",
+    "zh": "皮疹和水疱",
+    "aliases": [
+      "起疹子",
+      "起水疱",
+      "长水泡",
+      "起红疹"
+    ],
+    "group": "皮肤",
+    "regions": [
+      "skin-dermatome"
+    ]
+  },
+  {
+    "id": "itching",
+    "zh": "皮肤瘙痒",
+    "aliases": [
+      "皮肤痒",
+      "身上痒",
+      "私处痒"
+    ],
+    "group": "皮肤",
+    "regions": [
+      "skin-dermatome"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/skin-disorders/itching-and-dermatitis/itching"
+  },
+  {
+    "id": "jaundice",
+    "zh": "皮肤和眼白发黄",
+    "aliases": [
+      "黄疸",
+      "眼白发黄",
+      "皮肤发黄"
+    ],
+    "group": "皮肤",
+    "regions": [
+      "eye",
+      "whole-body"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/liver-and-gallbladder-disorders/manifestations-of-liver-disease/jaundice-in-adults"
+  },
+  {
+    "id": "pale-skin",
+    "zh": "脸色苍白",
+    "aliases": [
+      "面色苍白",
+      "没血色",
+      "嘴唇发白"
+    ],
+    "group": "皮肤",
+    "regions": [
+      "face-jaw"
+    ]
+  },
+  {
+    "id": "leg-swelling",
+    "zh": "腿肿",
+    "aliases": [
+      "小腿肿",
+      "脚肿",
+      "腿胀",
+      "一条腿肿"
+    ],
+    "group": "手脚与关节",
+    "regions": [
+      "calf",
+      "ankle-foot"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/swelling"
+  },
+  {
+    "id": "joint-swelling",
+    "zh": "关节红肿",
+    "aliases": [
+      "关节肿",
+      "关节发红发烫",
+      "脚趾肿"
+    ],
+    "group": "手脚与关节",
+    "regions": [
+      "knee",
+      "ankle-foot",
+      "wrist-hand-l",
+      "wrist-hand-r",
+      "elbow"
+    ]
+  },
+  {
+    "id": "stiffness",
+    "zh": "发僵、活动受限",
+    "aliases": [
+      "僵硬",
+      "发僵",
+      "胳膊抬不起来",
+      "活动不开",
+      "晨僵",
+      "脖子转不动"
+    ],
+    "group": "手脚与关节",
+    "regions": [
+      "knee",
+      "shoulder-l",
+      "shoulder-r",
+      "neck",
+      "lower-back"
+    ]
+  },
+  {
+    "id": "numbness",
+    "zh": "手脚发麻",
+    "aliases": [
+      "手麻",
+      "脚麻",
+      "发麻",
+      "针扎感",
+      "刺麻",
+      "没知觉"
+    ],
+    "group": "手脚与关节",
+    "regions": [
+      "wrist-hand-l",
+      "wrist-hand-r",
+      "arm-l-inner",
+      "arm-r",
+      "ankle-foot"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/numbness"
+  },
+  {
+    "id": "weakness",
+    "zh": "手脚无力",
+    "aliases": [
+      "没力气",
+      "手没劲",
+      "腿发软",
+      "拿不住东西",
+      "半身不遂"
+    ],
+    "group": "手脚与关节",
+    "regions": [
+      "arm-l-inner",
+      "arm-r",
+      "wrist-hand-l",
+      "wrist-hand-r",
+      "thigh-back"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/weakness"
+  },
+  {
+    "id": "snoring",
+    "zh": "打鼾、睡觉憋气",
+    "aliases": [
+      "打呼噜",
+      "呼噜大",
+      "憋醒",
+      "呛醒",
+      "睡着不喘气"
+    ],
+    "group": "睡眠",
+    "regions": [
+      "throat"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/snoring"
+  },
+  {
+    "id": "daytime-sleepiness",
+    "zh": "白天犯困",
+    "aliases": [
+      "嗜睡",
+      "白天想睡",
+      "打瞌睡",
+      "睡不醒"
+    ],
+    "group": "睡眠",
+    "regions": [
+      "head"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+  },
+  {
+    "id": "poor-sleep",
+    "zh": "睡不好",
+    "aliases": [
+      "失眠",
+      "睡不着",
+      "夜里醒",
+      "夜里疼醒",
+      "半夜醒"
+    ],
+    "group": "睡眠",
+    "regions": [
+      "head"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+  }
+]

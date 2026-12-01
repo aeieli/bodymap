@@ -1,10 +1,24 @@
 import { z } from 'zod';
+import { patternRegions } from '../client/viewer/playback';
 import diseasesJson from '../content/diseases.json';
+import examsJson from '../content/exams.json';
 import painTypesJson from '../content/pain-types.json';
+import symptomsJson from '../content/symptoms.json';
 import vitalsJson from '../content/vitals.json';
 import { CHAPTER_IDS } from './chapters';
+import { DEPARTMENT_IDS } from './departments';
 import { LANCINATE_FLASH_SEC } from './evaluate';
-import { REGION_IDS, type Disease, type PainType, type Pattern, type Vital } from './types';
+import {
+  REGION_IDS,
+  SYMPTOM_GROUPS,
+  URGENCIES,
+  type Disease,
+  type Exam,
+  type PainType,
+  type Pattern,
+  type Symptom,
+  type Vital,
+} from './types';
 
 const text = z.string().trim().min(1);
 const id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'ids are lowercase kebab-case');
@@ -73,22 +87,71 @@ function msdUrl(edition: 'home' | 'professional') {
   return z.url({ protocol: /^https$/ }).startsWith(prefix, { error: `MSD link must start with ${prefix}` }).nullable();
 }
 
-export const DiseaseSchema: z.ZodType<Disease> = z.object({
+export const DepartmentIdSchema = z.enum(DEPARTMENT_IDS, {
+  error: (issue) => `Unknown department id ${JSON.stringify(issue.input)}`,
+});
+
+export const SymptomSchema: z.ZodType<Symptom> = z.object({
   id,
   zh: text,
-  en: text,
-  icd11: text.optional(),
-  chapter: ChapterIdSchema,
+  aliases: z.array(text),
+  group: z.enum(SYMPTOM_GROUPS),
   regions: z.array(RegionIdSchema).min(1),
-  painTypes: z.array(id),
-  vitals: z.array(id),
-  signs: z.array(text).min(1),
-  redFlags: z.array(text),
-  seeDoctorSoon: z.array(text),
-  sources: z.array(SourceSchema).min(1),
-  msd: z.object({ consumer: msdUrl('home'), professional: msdUrl('professional') }),
-  review: z.array(text),
+  painTypes: z.array(id).min(1).optional(),
+  msd: msdUrl('home').unwrap().optional(),
 });
+
+export const ExamSchema: z.ZodType<Exam> = z.object({
+  id,
+  zh: text,
+  plain: text,
+  invasive: z.boolean(),
+  radiation: z.boolean(),
+});
+
+export const DiseaseSchema: z.ZodType<Disease> = z
+  .object({
+    id,
+    zh: text,
+    en: text,
+    icd11: text.optional(),
+    chapter: ChapterIdSchema,
+    regions: z.array(RegionIdSchema).min(1),
+    symptoms: z.array(z.object({ symptom: id, note: text.optional() })).min(1),
+    signs: z.array(text),
+    pain: z.array(z.object({ painType: id, pattern: PatternSchema })),
+    vitals: z.array(id),
+    urgency: z.enum(URGENCIES),
+    departments: z.array(DepartmentIdSchema).min(1),
+    exams: z.array(id).min(1),
+    redFlags: z.array(text),
+    seeDoctorSoon: z.array(text),
+    sources: z.array(SourceSchema).min(1),
+    msd: z.object({ consumer: msdUrl('home'), professional: msdUrl('professional') }),
+    review: z.array(text),
+  })
+  .superRefine((disease, ctx) => {
+    const emergencyFirst = disease.departments[0] === 'emergency';
+    if (emergencyFirst !== (disease.urgency === 'emergency')) {
+      ctx.addIssue({
+        code: 'custom',
+        path: ['departments', 0],
+        message: `urgency "${disease.urgency}" ${emergencyFirst ? 'must not' : 'must'} send people to the emergency department first`,
+      });
+    }
+    if (disease.urgency === 'emergency' && disease.redFlags.length === 0) {
+      ctx.addIssue({ code: 'custom', path: ['redFlags'], message: 'an emergency disease needs red flags' });
+    }
+    const own = new Set(disease.regions);
+    disease.pain.forEach(({ pattern }, i) => {
+      for (const region of patternRegions(pattern)) {
+        if (!own.has(region)) {
+          ctx.addIssue({ code: 'custom', path: ['pain', i, 'pattern'], message: `pain region "${region}" is not one of the disease's regions` });
+        }
+      }
+    });
+  })
+  .transform((disease) => ({ ...disease, painTypes: [...new Set(disease.pain.map((p) => p.painType))] }));
 
 export const VitalSchema: z.ZodType<Vital> = z.object({
   id,
@@ -117,6 +180,8 @@ export const VitalSchema: z.ZodType<Vital> = z.object({
 
 export interface Content {
   painTypes: readonly PainType[];
+  symptoms: readonly Symptom[];
+  exams: readonly Exam[];
   diseases: readonly Disease[];
   vitals: readonly Vital[];
 }
@@ -134,26 +199,57 @@ function reportDuplicateIds(items: readonly { id: string }[], collection: string
 export const ContentSchema: z.ZodType<Content> = z
   .object({
     painTypes: z.array(PainTypeSchema),
+    symptoms: z.array(SymptomSchema),
+    exams: z.array(ExamSchema),
     diseases: z.array(DiseaseSchema),
     vitals: z.array(VitalSchema),
   })
   .superRefine((content, ctx) => {
     reportDuplicateIds(content.painTypes, 'painTypes', ctx);
+    reportDuplicateIds(content.symptoms, 'symptoms', ctx);
+    reportDuplicateIds(content.exams, 'exams', ctx);
     reportDuplicateIds(content.diseases, 'diseases', ctx);
     reportDuplicateIds(content.vitals, 'vitals', ctx);
-    const painTypeIds = new Set(content.painTypes.map((p) => p.id));
+    const painKinds = new Map(
+      content.painTypes.map((p) => [p.id, new Set([p.pattern.kind, ...(p.variants ?? []).map((v) => v.pattern.kind)])]),
+    );
+    const symptomIds = new Set(content.symptoms.map((s) => s.id));
+    const examIds = new Set(content.exams.map((e) => e.id));
     const vitalIds = new Set(content.vitals.map((v) => v.id));
+    const unknown = (path: (string | number)[], what: string, ref: string) =>
+      ctx.addIssue({ code: 'custom', path, message: `Unknown ${what} id "${ref}"` });
+    content.symptoms.forEach((symptom, index) => {
+      symptom.painTypes?.forEach((ref, i) => {
+        if (!painKinds.has(ref)) unknown(['symptoms', index, 'painTypes', i], 'pain type', ref);
+      });
+    });
     content.diseases.forEach((disease, index) => {
-      disease.painTypes.forEach((ref, i) => {
-        if (!painTypeIds.has(ref)) {
-          ctx.addIssue({ code: 'custom', path: ['diseases', index, 'painTypes', i], message: `Unknown pain type id "${ref}"` });
+      disease.symptoms.forEach(({ symptom }, i) => {
+        if (!symptomIds.has(symptom)) unknown(['diseases', index, 'symptoms', i, 'symptom'], 'symptom', symptom);
+      });
+      disease.exams.forEach((ref, i) => {
+        if (!examIds.has(ref)) unknown(['diseases', index, 'exams', i], 'exam', ref);
+      });
+      disease.pain.forEach(({ painType, pattern }, i) => {
+        const kinds = painKinds.get(painType);
+        if (!kinds) unknown(['diseases', index, 'pain', i, 'painType'], 'pain type', painType);
+        else if (!kinds.has(pattern.kind)) {
+          ctx.addIssue({
+            code: 'custom',
+            path: ['diseases', index, 'pain', i, 'pattern', 'kind'],
+            message: `"${painType}" is drawn as ${[...kinds].join(' or ')}, not ${pattern.kind}`,
+          });
         }
       });
       disease.vitals.forEach((ref, i) => {
-        if (!vitalIds.has(ref)) {
-          ctx.addIssue({ code: 'custom', path: ['diseases', index, 'vitals', i], message: `Unknown vital id "${ref}"` });
-        }
+        if (!vitalIds.has(ref)) unknown(['diseases', index, 'vitals', i], 'vital', ref);
       });
+    });
+    const used = new Set(content.diseases.flatMap((d) => d.symptoms.map((s) => s.symptom)));
+    content.symptoms.forEach((symptom, index) => {
+      if (!used.has(symptom.id)) {
+        ctx.addIssue({ code: 'custom', path: ['symptoms', index, 'id'], message: `Symptom "${symptom.id}" is not used by any disease` });
+      }
     });
   });
 
@@ -164,5 +260,11 @@ export function parseContent(raw: unknown): Content {
 }
 
 export function loadContent(): Content {
-  return parseContent({ painTypes: painTypesJson, diseases: diseasesJson, vitals: vitalsJson });
+  return parseContent({
+    painTypes: painTypesJson,
+    symptoms: symptomsJson,
+    exams: examsJson,
+    diseases: diseasesJson,
+    vitals: vitalsJson,
+  });
 }

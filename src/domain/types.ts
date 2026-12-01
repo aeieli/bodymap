@@ -1,4 +1,5 @@
 import type { ChapterId } from './chapters';
+import type { DepartmentId } from './departments';
 
 export type Vec3 = readonly [number, number, number];
 
@@ -73,6 +74,46 @@ export interface MsdLinks {
   professional: string | null;
 }
 
+export const SYMPTOM_GROUPS = ['疼痛', '全身感觉', '呼吸与心跳', '消化', '泌尿', '头面与五官', '皮肤', '手脚与关节', '睡眠'] as const;
+export type SymptomGroup = (typeof SYMPTOM_GROUPS)[number];
+
+export interface Symptom {
+  id: string;
+  zh: string;
+  // Everyday words people type when searching; an alias may belong to several symptoms (肚子疼).
+  aliases: readonly string[];
+  group: SymptomGroup;
+  regions: readonly RegionId[];
+  painTypes?: readonly string[];
+  // Consumer-edition symptom topic on msdmanuals.cn.
+  msd?: string;
+}
+
+export interface Exam {
+  id: string;
+  zh: string;
+  plain: string;
+  // An instrument goes inside the body (endoscope, catheter, needle into a joint or muscle); a blood draw does not count.
+  invasive: boolean;
+  radiation: boolean;
+}
+
+// How soon someone with the typical presentation should be seen. 'emergency': call 120 or go to 急诊 now;
+// 'soon': within a day or two; 'routine': book an ordinary outpatient visit.
+export const URGENCIES = ['emergency', 'soon', 'routine'] as const;
+export type Urgency = (typeof URGENCIES)[number];
+
+export interface DiseaseSymptom {
+  symptom: string;
+  note?: string;
+}
+
+export interface DiseasePain {
+  painType: string;
+  // Located on this disease's own regions, unlike the pain type's demonstration pattern.
+  pattern: Pattern;
+}
+
 export interface Disease {
   id: string;
   zh: string;
@@ -80,9 +121,18 @@ export interface Disease {
   icd11?: string;
   chapter: ChapterId;
   regions: readonly RegionId[];
+  symptoms: readonly DiseaseSymptom[];
+  // Free-text detail that is not a symptom: triggers, course, who gets it.
+  signs: readonly string[];
+  pain: readonly DiseasePain[];
+  // Derived from `pain` when content loads, for pages written before `pain` existed.
   painTypes: readonly string[];
   vitals: readonly string[];
-  signs: readonly string[];
+  urgency: Urgency;
+  // Outpatient departments in the order to try; 'emergency' first exactly when urgency is 'emergency'.
+  departments: readonly DepartmentId[];
+  // Usual first exam first.
+  exams: readonly string[];
   // Call 120 or go to the emergency department now.
   redFlags: readonly string[];
   // See a doctor soon (same or next day), not an emergency.
