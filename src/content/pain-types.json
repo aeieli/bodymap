@@ -3,10 +3,11 @@
     "id": "radiating-pain",
     "zh": "放射痛",
     "en": "Radiating pain",
-    "definition": "疼痛从一处出发，顺着神经的走向传到远处，像沿着一条线延伸。腰椎间盘突出压到神经根时，痛会从腰臀部一路传到大腿后侧、小腿，甚至脚和脚趾。",
-    "mechanism": "神经根在椎管或椎间孔里受压、受到炎症物质刺激后会异常放电，大脑把这些信号当成来自这条神经所管的整片区域，所以痛出现在远离受压点的地方。一项 169 例的研究发现，这种痛多数并不严格贴合教科书上的皮节图，S1 神经根受累时最常按皮节分布。",
+    "definition": "疼痛从一处出发，顺着神经的走向传到远处，像沿着一条线延伸。腰椎间盘突出压到神经根时，痛会从腰臀部一路传到大腿后侧、小腿，甚至脚和脚趾；颈椎的神经根受压时，痛会从颈肩传到手臂和手。",
+    "mechanism": "脊柱里的神经根被突出的椎间盘压到，或被周围的炎症物质刺激后，症状会出现在这根神经所管的整片区域，所以痛可以远离受压的地方。咳嗽、打喷嚏、久坐和弯腰常让痛加重。放射痛的起点本身也痛，这一点和牵涉痛不同。一项 169 例的研究发现，多数人的痛并不严格贴合教科书上的皮节图，S1 神经根受累时最常按皮节分布。",
     "examples": [
       "坐骨神经痛（腰椎间盘突出压迫神经根）",
+      "颈椎间盘突出（痛从颈肩传到手臂）",
       "椎管狭窄引起的腿痛"
     ],
     "pattern": {
@@ -18,47 +19,283 @@
         "calf",
         "ankle-foot"
       ],
-      "travelSec": 2.4
+      "travelSec": 1.5
     },
+    "variants": [
+      {
+        "label": "腰椎神经根受压（坐骨神经痛）",
+        "pattern": {
+          "kind": "radiate",
+          "path": [
+            "lower-back",
+            "buttock",
+            "thigh-back",
+            "calf",
+            "ankle-foot"
+          ],
+          "travelSec": 1.5
+        }
+      },
+      {
+        "label": "颈椎神经根受压（颈肩痛传到手臂）",
+        "pattern": {
+          "kind": "radiate",
+          "path": [
+            "neck",
+            "shoulder-l",
+            "arm-l-inner",
+            "wrist-hand-l"
+          ],
+          "travelSec": 1.5
+        }
+      }
+    ],
     "sources": [
       {
         "title": "NHS: Sciatica",
         "url": "https://www.nhs.uk/conditions/sciatica/"
       },
       {
+        "title": "默沙东诊疗手册大众版：下背部痛",
+        "url": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Low-Back-and-Neck-Pain/Low-Back-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：腰椎间盘突出症",
+        "url": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Neck-and-Back-Pain/Lumbar-Disc-Herniation"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：颈椎间盘突出症",
+        "url": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Neck-and-Back-Pain/Cervical-Disc-Herniation"
+      },
+      {
         "title": "Murphy DR et al. Pain patterns and descriptions in patients with radicular pain: Does the pain necessarily follow a specific dermatome? (2009)",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2753622/"
+      },
+      {
+        "title": "Wikipedia: Referred pain",
+        "url": "https://en.wikipedia.org/wiki/Referred_pain"
       }
     ],
-    "review": []
+    "review": [
+      "研究稿的中文定义按《神经病学》教材表述改写，教材原文未在线核对；现定义和机制按 NHS、默沙东页面重写。",
+      "mechanism 未写“神经根受压后异常放电”：Murphy 2009 指出这一教科书说法缺少数据支持。现写法只说症状出现在受累神经根的分布区（默沙东颈椎间盘突出症页）。",
+      "删除了研究稿例子“梨状肌综合征”：本次打开的来源没有写到。",
+      "pattern.travelSec 按本阶段动画表定为 1.5 秒（原种子文件为 2.4 秒），只是演示速度，不代表真实时间。"
+    ]
   },
   {
-    "id": "colic",
-    "zh": "绞痛",
-    "en": "Colicky pain",
-    "definition": "一阵一阵发作的剧痛：每一阵从轻到重升到顶点，再慢慢退下去，缓一会儿又来。肾结石卡在输尿管里引起的肾绞痛最典型。",
-    "mechanism": "结石堵住尿路后，堵点上方的尿液排不下去，肾盂和输尿管被撑胀，输尿管的平滑肌为把结石推下去而加强蠕动。每一次收缩都牵拉管壁上的牵张感受器，形成一阵尖锐的绞痛；肾包膜被撑开则带来持续的钝痛作为背景。",
+    "id": "referred-pain",
+    "zh": "牵涉痛",
+    "en": "Referred pain",
+    "definition": "内脏出了问题，痛却出现在离它较远的体表，而患病器官所在的地方可能不怎么痛。例如心脏缺血时，左肩、左臂或下颌会痛。",
+    "mechanism": "常用的解释是：内脏和某些体表区域的感觉神经进入脊髓时汇合到同一批神经细胞上，大脑分不清信号来自哪里，常把它算到体表上。这只是几种解释中的一种，真正的机制还没有定论。动画里的几组变体对应常见的器官和牵涉部位：心脏牵涉到左肩、左臂内侧和下颌；胆囊和肝牵涉到右肩和右肩胛；肾和输尿管牵涉到下腹和腹股沟；阑尾炎早期痛在肚脐周围；胃和十二指肠溃疡、胰腺的痛可以传到背部。",
     "examples": [
-      "肾结石、输尿管结石引起的肾绞痛",
-      "胆道结石引起的胆绞痛"
+      "心绞痛、心肌梗死（左肩、左臂、下颌痛）",
+      "胆囊疾病（右肩胛痛）",
+      "肾结石、输尿管结石（下腹、腹股沟痛）",
+      "阑尾炎早期（肚脐周围痛）"
     ],
     "pattern": {
-      "kind": "colic",
-      "region": "flank-l",
-      "periodSec": 8,
-      "restRatio": 0.25
+      "kind": "referred",
+      "source": "chest-center",
+      "sourceMesh": "left_ventricle",
+      "targets": [
+        "shoulder-l",
+        "arm-l-inner",
+        "face-jaw"
+      ],
+      "periodSec": 4
+    },
+    "variants": [
+      {
+        "label": "心脏（心绞痛、心肌梗死）",
+        "pattern": {
+          "kind": "referred",
+          "source": "chest-center",
+          "sourceMesh": "left_ventricle",
+          "targets": [
+            "shoulder-l",
+            "arm-l-inner",
+            "face-jaw"
+          ],
+          "periodSec": 4
+        }
+      },
+      {
+        "label": "胆囊和肝（胆囊炎、胆结石）",
+        "pattern": {
+          "kind": "referred",
+          "source": "ruq",
+          "sourceMesh": "gallbladder",
+          "targets": [
+            "shoulder-r",
+            "upper-back"
+          ],
+          "periodSec": 4
+        }
+      },
+      {
+        "label": "肾和输尿管（结石）",
+        "pattern": {
+          "kind": "referred",
+          "source": "flank-l",
+          "sourceMesh": "ureter_L",
+          "targets": [
+            "llq",
+            "groin"
+          ],
+          "periodSec": 4
+        }
+      },
+      {
+        "label": "阑尾（阑尾炎早期）",
+        "pattern": {
+          "kind": "referred",
+          "source": "rlq",
+          "sourceMesh": "vermiform_appendix",
+          "targets": [
+            "periumbilical"
+          ],
+          "periodSec": 4
+        }
+      },
+      {
+        "label": "胃和十二指肠（溃疡）",
+        "pattern": {
+          "kind": "referred",
+          "source": "epigastrium",
+          "sourceMesh": "stomach",
+          "targets": [
+            "upper-back"
+          ],
+          "periodSec": 4
+        }
+      },
+      {
+        "label": "胰腺（胰腺炎）",
+        "pattern": {
+          "kind": "referred",
+          "source": "epigastrium",
+          "sourceMesh": "pancreas",
+          "targets": [
+            "upper-back",
+            "lower-back"
+          ],
+          "periodSec": 4
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Referred pain",
+        "url": "https://en.wikipedia.org/wiki/Referred_pain"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：急性腹痛",
+        "url": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Acute-Abdomen-and-Surgical-Gastroenterology/Acute-Abdominal-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：胸痛",
+        "url": "https://www.msdmanuals.cn/professional/Cardiovascular-Disorders/Symptoms-of-Cardiovascular-Disorders/Chest-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：急性冠状动脉综合征",
+        "url": "https://www.msdmanuals.cn/home/Heart-and-Blood-Vessel-Disorders/Coronary-Artery-Disease/Acute-Coronary-Syndromes-Unstable-Angina-and-Heart-Attack-Myocardial-Infarction"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：消化性溃疡",
+        "url": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Gastritis-and-Peptic-Ulcer-Disease/Peptic-Ulcer-Disease"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ],
+    "review": [
+      "IASP 术语表没有收录 referred pain 的正式定义（Wikipedia 也这样说）。",
+      "删除了研究稿各器官对应的脊髓节段编号（如心脏 T1–T5）：来自教材记忆，没有在线来源核对。",
+      "删除了“按压牵涉区通常不会加重疼痛”：本次打开的来源没有这一说法。",
+      "删除了例子“髋关节病变（膝部痛）”：没有来源。例子“脾破裂时左肩痛（Kehr 征）”Wikipedia 支持，为控制在 4 条内未列入，可按需加回。",
+      "胆囊和肝变体：Wikipedia 与默沙东写胆囊痛牵涉到右肩胛，默沙东另写膈肌受刺激时肩痛。研究稿“经膈神经传到右肩”的解释本次来源没有明说，未写入；请医生确认 targets 中的 shoulder-r。",
+      "胃和十二指肠变体：默沙东写的是十二指肠后壁溃疡穿透到胰腺时痛放射到背部，不是所有溃疡；把它归为牵涉痛并画到 upper-back 是编辑归类。",
+      "阑尾变体：默沙东把阑尾归入中肠，中肠来源的内脏痛在脐周；把它称作牵涉痛是编辑归类。",
+      "心脏变体 targets 没有包含颈部、背部；默沙东大众版写心梗的痛也可传到背部、咽喉和牙齿。"
+    ]
+  },
+  {
+    "id": "spreading-pain",
+    "zh": "扩散痛",
+    "en": "Spreading pain",
+    "definition": "痛从一处向四周晕开，范围变大、边界变模糊，说不清到底是哪一点在痛。比如牙髓发炎时，人常分不清是哪颗牙痛，甚至分不清是上牙还是下牙。",
+    "mechanism": "神经受到持续、强烈的刺激后，脊髓和大脑里处理痛觉的神经细胞会变得更容易兴奋，医学上叫中枢敏化。这时痛的范围可以超出最初受刺激的地方。扩散痛和放射痛不同：放射痛沿一条神经呈线状往远处走，扩散痛是从一处向周围成片地散开。",
+    "examples": [
+      "牙髓炎（分不清是哪颗牙痛）",
+      "神经受损后痛的范围越来越大"
+    ],
+    "pattern": {
+      "kind": "spread",
+      "region": "face-jaw",
+      "periodSec": 6,
+      "maxRadius": 0.1
     },
     "sources": [
       {
-        "title": "StatPearls: Acute Renal Colic",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK431091/"
+        "title": "默沙东诊疗手册专业版：牙髓炎",
+        "url": "https://www.msdmanuals.cn/professional/Dental-Disorders/Common-Dental-Disorders/Pulpitis"
       },
       {
-        "title": "NHS: Kidney stones, symptoms",
-        "url": "https://www.nhs.uk/conditions/kidney-stones/symptoms/"
+        "title": "默沙东诊疗手册专业版：神经性疼痛",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Pain/Neuropathic-Pain"
       }
     ],
-    "review": []
+    "review": [
+      "“扩散痛”是国内《神经病学》教材中与局部痛、放射痛、牵涉痛并列的分类，没有对应的英文标准术语，IASP 也无此条；定义按教材通行说法改写，教材原文未核对。",
+      "mechanism 用默沙东“中枢敏化使痛超出原来区域”来解释扩散痛，这是编辑上的对应，请医生确认是否贴切。",
+      "删除了研究稿例子“三叉神经某一支受刺激扩散到同侧其他分支”“手指外伤扩散到整个手和前臂”“牙痛扩散到同侧耳、颞部”：本次打开的来源都没有写到。默沙东牙髓炎页只写患者难以确定是哪颗牙、会混淆上下颌但不会混淆左右侧。"
+    ]
+  },
+  {
+    "id": "tenderness",
+    "zh": "压痛",
+    "en": "Tenderness",
+    "definition": "医生用手按压某处时引出的痛。它是检查时发现的体征，压痛点通常就在出问题的器官上方。",
+    "mechanism": "发炎、肿胀或受伤的组织里，痛觉神经末梢被炎症物质致敏，触发的门槛变低。按压让这块组织受力，就引出疼痛。因为压痛点多在病变器官的体表位置，医生靠它判断哪里出了问题，比如急性阑尾炎时右下腹的麦氏点压痛。",
+    "examples": [
+      "急性阑尾炎（右下腹麦氏点压痛）",
+      "急性病毒性肝炎（肝区压痛）",
+      "肋软骨炎等胸壁问题（按胸壁某处会痛）",
+      "肾结石（腰侧压痛）"
+    ],
+    "pattern": {
+      "kind": "tender",
+      "region": "rlq"
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：阑尾炎",
+        "url": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Acute-Abdomen-and-Surgical-Gastroenterology/Appendicitis"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：疼痛概述",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Pain/Overview-of-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：急性病毒性肝炎概述",
+        "url": "https://www.msdmanuals.cn/home/Liver-and-Gallbladder-Disorders/Hepatitis/Overview-of-Acute-Viral-Hepatitis"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：胸痛",
+        "url": "https://www.msdmanuals.cn/professional/Cardiovascular-Disorders/Symptoms-of-Cardiovascular-Disorders/Chest-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：泌尿系结石",
+        "url": "https://www.msdmanuals.cn/professional/Genitourinary-Disorders/Urinary-Calculi/Urinary-Calculi"
+      }
+    ],
+    "review": [
+      "研究稿引用《诊断学》第9版腹部检查章节，未在线核对；现改用默沙东页面。",
+      "删除了例子“急性胆囊炎 Murphy 征”和“消化性溃疡上腹压痛”：本次没有打开支持它们的页面。"
+    ]
   },
   {
     "id": "rebound-tenderness",
@@ -67,8 +304,8 @@
     "definition": "医生把手慢慢压进腹部，再突然松开，松手那一下比按着的时候更痛，叫反跳痛。按着就痛叫压痛，两者不是一回事。",
     "mechanism": "腹壁内面衬着一层腹膜（壁层腹膜），它发炎时对牵拉和移动特别敏感。突然松手时腹壁回弹，带着发炎的腹膜一起动，所以痛在松手时最明显。反跳痛提示腹膜受到刺激，常见于急性阑尾炎等情况；但没有反跳痛并不能排除阑尾炎。",
     "examples": [
-      "急性阑尾炎",
-      "腹膜炎"
+      "急性阑尾炎（右下腹麦氏点）",
+      "消化道穿孔引起的腹膜炎"
     ],
     "pattern": {
       "kind": "rebound",
@@ -82,8 +319,798 @@
       {
         "title": "NHS: Appendicitis",
         "url": "https://www.nhs.uk/conditions/appendicitis/"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：急性腹痛",
+        "url": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Acute-Abdomen-and-Surgical-Gastroenterology/Acute-Abdominal-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：阑尾炎",
+        "url": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Acute-Abdomen-and-Surgical-Gastroenterology/Appendicitis"
       }
     ],
-    "review": []
+    "review": [
+      "研究稿引用《诊断学》第9版，未在线核对；现由 Wikipedia、默沙东支持。",
+      "删除了例子“宫外孕破裂腹腔出血”：本次打开的来源没有写到。",
+      "Wikipedia 提到近年有人质疑反跳痛在压痛之外的附加诊断价值；正文只保留“没有反跳痛不能排除阑尾炎”。"
+    ]
+  },
+  {
+    "id": "percussion-tenderness",
+    "zh": "叩击痛",
+    "en": "Percussion tenderness",
+    "definition": "医生把一只手平放在某处，用另一只手握拳轻敲手背，深处出现的痛。最常检查的是腰背部最下一根肋骨和脊柱之间的地方（肋脊角），也叫肾区叩击痛。",
+    "mechanism": "肾就在肋脊角下面。肾发炎，或尿路堵塞让肾肿胀时，敲击传来的力作用在肾上，引起疼痛。医生通常先用手指轻压，压不出痛再改用叩击。这个体征不只见于肾病，盲肠后方的阑尾发炎等也可能出现，所以只能当作线索。",
+    "examples": [
+      "急性肾盂肾炎",
+      "肾结石、输尿管结石"
+    ],
+    "pattern": {
+      "kind": "tender",
+      "region": "flank-r"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: Costovertebral angle tenderness",
+        "url": "https://en.wikipedia.org/wiki/Costovertebral_angle_tenderness"
+      },
+      {
+        "title": "Wikipedia: Costovertebral angle",
+        "url": "https://en.wikipedia.org/wiki/Costovertebral_angle"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：泌尿系结石",
+        "url": "https://www.msdmanuals.cn/professional/Genitourinary-Disorders/Urinary-Calculi/Urinary-Calculi"
+      }
+    ],
+    "review": [
+      "研究稿引用《诊断学》第9版，未在线核对；现由 Wikipedia 与默沙东支持。",
+      "删除了例子“肝脓肿、肝炎：肝区叩击痛”和“脊柱结核、椎体骨折：棘突叩击痛”：没有找到并打开支持它们的页面（默沙东椎体压缩性骨折页只写骨折处压痛，没有叩击痛）。如需加回请提供来源。",
+      "mechanism“敲击的力作用在肿胀或发炎的肾上引起疼痛”是对 Wikipedia“肾发炎时叩击该处引出疼痛”和默沙东“按压使肿胀的肾受压加重”的概括，请医生确认。"
+    ]
+  },
+  {
+    "id": "colic",
+    "zh": "绞痛",
+    "en": "Colicky pain",
+    "definition": "一阵一阵发作的剧痛：每一阵从轻到重升到顶点，再慢慢退下去，缓一会儿又来。肾结石卡在输尿管里引起的肾绞痛最典型。",
+    "mechanism": "结石卡在输尿管里，尿排不下去，上方的输尿管和肾被撑胀。内脏的痛觉主要对撑胀和肌肉收缩敏感，管壁一阵阵用力收缩时痛升到顶点，间歇时减轻。肠子被堵住时也类似：堵点上方的肠管被食物、液体和气体撑大，痛一阵阵起伏，最后可能变成持续痛。",
+    "examples": [
+      "肾结石、输尿管结石引起的肾绞痛（痛从腰侧传到下腹、腹股沟）",
+      "肠梗阻（腹痛一阵阵起伏，伴腹胀）",
+      "胆结石引起的胆绞痛"
+    ],
+    "pattern": {
+      "kind": "colic",
+      "region": "flank-l",
+      "periodSec": 8,
+      "restRatio": 0.25
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：泌尿系结石",
+        "url": "https://www.msdmanuals.cn/professional/Genitourinary-Disorders/Urinary-Calculi/Urinary-Calculi"
+      },
+      {
+        "title": "NHS: Kidney stones, symptoms",
+        "url": "https://www.nhs.uk/conditions/kidney-stones/symptoms/"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：急性腹痛",
+        "url": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Acute-Abdomen-and-Surgical-Gastroenterology/Acute-Abdominal-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：肠梗阻",
+        "url": "https://www.msdmanuals.cn/home/Digestive-Disorders/Gastrointestinal-Emergencies/Intestinal-Obstruction"
+      }
+    ],
+    "review": [
+      "种子文件原引用 StatPearls: Acute Renal Colic，本次访问被 NCBI 验证页拦截，未能打开，已移除；原 mechanism 中“输尿管蠕动牵拉管壁牵张感受器”“肾包膜撑开带来背景钝痛”两句随之删除。",
+      "“每一阵痛对应一次管壁收缩”是根据默沙东“内脏痛主要对扩张和肌肉收缩起反应”和“阵发性绞痛”所做的概括，请医生确认。",
+      "默沙东泌尿系结石页写一次发作持续 20～60 分钟；动画 periodSec 8 秒是压缩后的演示值，不代表临床时长。",
+      "研究稿提出“胆绞痛多为持续性而非真正阵发”；本次打开的默沙东急性腹痛页把胆绞痛和肾绞痛一起列为阵发性绞痛。请医生确认胆绞痛是否保留在例子中。"
+    ]
+  },
+  {
+    "id": "distending-pain",
+    "zh": "胀痛",
+    "en": "Distending pain",
+    "definition": "从里往外撑着的闷痛，常伴有饱胀感，说不清具体哪一点最痛。",
+    "mechanism": "肠子这类空腔器官里积了气体、液体或食物，或者肝这样的器官肿大，器官被撑开。内脏的痛觉对撑胀很敏感，传来的痛通常位置深、模糊、发钝，常伴恶心。",
+    "examples": [
+      "急性病毒性肝炎（右上腹肝区痛，肝可能肿大）",
+      "肠梗阻（腹胀伴腹痛）"
+    ],
+    "pattern": {
+      "kind": "steady",
+      "region": "ruq",
+      "level": 0.6,
+      "breatheSec": 5
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：急性腹痛",
+        "url": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Acute-Abdomen-and-Surgical-Gastroenterology/Acute-Abdominal-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：急性病毒性肝炎概述",
+        "url": "https://www.msdmanuals.cn/home/Liver-and-Gallbladder-Disorders/Hepatitis/Overview-of-Acute-Viral-Hepatitis"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：肠梗阻",
+        "url": "https://www.msdmanuals.cn/home/Digestive-Disorders/Gastrointestinal-Emergencies/Intestinal-Obstruction"
+      }
+    ],
+    "review": [
+      "“胀痛”是中文临床描述用语，没有对应的英文标准术语，IASP 无此条；定义按国内教材通行说法改写，教材原文未核对。",
+      "把肝炎的右上腹痛归为胀痛是编辑归类：默沙东只写右上腹（肝区）疼痛、肝可能增大和有触痛，没有说“胀”。研究稿“肝包膜被撑紧”的说法本次来源没有写到，未写入。",
+      "删除了例子“急性尿潴留（下腹胀痛）”“高血压（头胀痛）”“青光眼急性发作（眼胀痛）”：本次没有打开支持它们的页面。"
+    ]
+  },
+  {
+    "id": "stabbing-pain",
+    "zh": "刺痛",
+    "en": "Stabbing pain",
+    "definition": "像针扎一样的痛，范围小，来得快去得快，可以一下一下反复出现。",
+    "mechanism": "身体表层的急性痛主要由传得快的神经纤维送到大脑，所以痛点清楚、来去迅速。胸膜（包在肺外面的薄膜）发炎时，每次吸气、咳嗽都会引出一下尖锐的痛。只有几秒、时有时无的尖锐胸痛，很少由严重疾病引起；但突然胸痛持续 15 分钟以上、痛传到手臂或下颌，或者呼吸困难，要拨打 120 或去急诊。",
+    "examples": [
+      "胸膜炎（吸气、咳嗽时胸痛）",
+      "病毒性胸膜炎",
+      "带状疱疹（出疹前皮肤刺痛）"
+    ],
+    "pattern": {
+      "kind": "lancinate",
+      "path": [
+        "chest-r"
+      ],
+      "meanGapSec": 4
+    },
+    "sources": [
+      {
+        "title": "NHS: Pleurisy",
+        "url": "https://www.nhs.uk/conditions/pleurisy/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：病毒性胸膜炎",
+        "url": "https://www.msdmanuals.cn/home/Lung-and-Airway-Disorders/Pleural-and-Mediastinal-Disorders/Viral-Pleuritis"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：胸痛",
+        "url": "https://www.msdmanuals.cn/professional/Cardiovascular-Disorders/Symptoms-of-Cardiovascular-Disorders/Chest-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：疼痛概述",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Pain/Overview-of-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：带状疱疹",
+        "url": "https://www.msdmanuals.cn/home/Infections/Herpesvirus-Infections/Shingles"
+      }
+    ],
+    "review": [
+      "刺痛和锐痛的区分是中文临床描述习惯：NHS 和默沙东把胸膜炎的痛写作 sharp/锐痛，没有用 stabbing。把胸膜炎放在刺痛下是编辑归类。",
+      "默沙东带状疱疹页出疹前的“刺痛”可能对应英文 tingling（麻刺感），不一定是针扎样痛，请医生确认是否保留此例。",
+      "删除了研究稿“脏层和壁层胸膜互相摩擦”的解释：打开的来源没有写到。删除了例子“肋间神经痛”“原发性针刺样头痛”：没有找到并打开支持页面（ICHD-3 未打开）。",
+      "“Aδ 纤维”改写为“传得快的神经纤维”。急诊条件取自 NHS 胸膜炎页的 999 指征。"
+    ]
+  },
+  {
+    "id": "burning-pain",
+    "zh": "烧灼痛",
+    "en": "Burning pain",
+    "definition": "像被火烧、被烫或被酸灼一样的热辣辣的痛。",
+    "mechanism": "常见有两种来源。一种在消化道：胃酸反流进食管，或胃、十二指肠有溃疡时，上腹或胸骨后烧灼样痛，吃东西或服抗酸药常能缓解。另一种是神经本身受损：受损的神经自己发出异常的痛觉信号，没有外界刺激也会烧灼样痛，常伴麻刺感。",
+    "examples": [
+      "胃食管反流病（烧心，从上腹往喉咙方向窜）",
+      "消化性溃疡（上腹烧灼痛）",
+      "糖尿病周围神经病",
+      "带状疱疹后神经痛"
+    ],
+    "pattern": {
+      "kind": "burn",
+      "region": "epigastrium",
+      "flicker": 0.6
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：胸痛",
+        "url": "https://www.msdmanuals.cn/professional/Cardiovascular-Disorders/Symptoms-of-Cardiovascular-Disorders/Chest-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：消化性溃疡",
+        "url": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Gastritis-and-Peptic-Ulcer-Disease/Peptic-Ulcer-Disease"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：神经性疼痛",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Pain/Neuropathic-Pain"
+      },
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      }
+    ],
+    "review": [
+      "删除了“细小的无髓 C 纤维受损后异常放电”的具体说法，改为“受损神经自己发出异常信号”（默沙东神经性疼痛页：外周神经向中枢发送异位痛觉信号）。",
+      "IASP 的 causalgia（灼性神经痛）条目写的是神经外伤后的持续烧灼痛，在此作为神经源性烧灼痛的佐证。",
+      "删除了例子“复杂性区域疼痛综合征”以控制在 4 条内；默沙东神经性疼痛页列有此病，可按需加回。"
+    ]
+  },
+  {
+    "id": "dull-pain",
+    "zh": "钝痛",
+    "en": "Dull pain",
+    "definition": "不尖、发沉、发闷的痛，范围较大，说不清具体是哪一点。",
+    "mechanism": "这类痛多来自深部的肌肉、骨膜或内脏，主要由传得慢的细神经纤维传送，所以起得慢、持续久、定位差。内脏来的痛往往还伴有恶心。内脏的痛有时会落到腰背部深处，位置很难确定。",
+    "examples": [
+      "腰部肌肉扭伤、劳损",
+      "肾结石或胰腺炎引起的腰背部深处持续痛",
+      "阑尾炎早期（肚脐周围模糊的痛）"
+    ],
+    "pattern": {
+      "kind": "steady",
+      "region": "lower-back",
+      "level": 0.5,
+      "breatheSec": 10
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：疼痛概述",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Pain/Overview-of-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：急性腹痛",
+        "url": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Acute-Abdomen-and-Surgical-Gastroenterology/Acute-Abdominal-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：下背部痛",
+        "url": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Low-Back-and-Neck-Pain/Low-Back-Pain"
+      }
+    ],
+    "review": [
+      "把腰肌扭伤、劳损列为钝痛例子是编辑归类：默沙东下背部痛页说这类局部痛可以持续，也可以是间歇性的剧痛，没有用“钝痛”。",
+      "删除了例子“慢性胃炎”“骨转移瘤”：没有打开支持页面。",
+      "研究稿引用的《神经痛解剖学图解》PDF 和 physiotutors 页面本次未重新打开，已改用默沙东。"
+    ]
+  },
+  {
+    "id": "sharp-pain",
+    "zh": "锐痛",
+    "en": "Sharp pain",
+    "definition": "尖锐、强烈、边界清楚的痛，也叫刀割样痛，人通常能指出痛在哪里。",
+    "mechanism": "皮肤、骨膜和腹壁内层的腹膜里痛觉神经末梢多，急性强烈的痛主要由传得快的神经纤维送到大脑，所以位置清楚。腹部突然出现、一开始就很重的剧痛，要想到胃或肠穿孔：胃酸或肠内容物漏进腹腔，直接刺激腹膜，痛很快扩散到整个腹部。腹部剧痛时要拨打 120 或去急诊。",
+    "examples": [
+      "胃、十二指肠溃疡穿孔（上腹突然剧痛，很快扩散到全腹）",
+      "皮肤割伤",
+      "气胸（一侧胸痛，吸气时加重）"
+    ],
+    "pattern": {
+      "kind": "steady",
+      "region": "epigastrium",
+      "level": 1,
+      "breatheSec": 6
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：疼痛概述",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Pain/Overview-of-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：急性腹痛",
+        "url": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Acute-Abdomen-and-Surgical-Gastroenterology/Acute-Abdominal-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：消化性溃疡病",
+        "url": "https://www.msdmanuals.cn/home/Digestive-Disorders/Gastritis-and-Peptic-Ulcer-Disease/Peptic-Ulcer-Disease"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：胸痛",
+        "url": "https://www.msdmanuals.cn/professional/Cardiovascular-Disorders/Symptoms-of-Cardiovascular-Disorders/Chest-Pain"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ],
+    "review": [
+      "“锐痛”“刀割样痛”是中文临床描述用语；默沙东把壁腹膜受刺激的痛写作“锐痛，定位明确”。",
+      "删除了“病人能用一根手指指出位置”：打开的来源没有这一说法，改为“通常能指出痛在哪里”。删除了例子“骨折”：没有打开支持页面。",
+      "“腹部剧痛要拨打 120 或去急诊”取自 NHS 阑尾炎页的 999 指征（severe abdominal pain）。"
+    ]
+  },
+  {
+    "id": "tearing-pain",
+    "zh": "撕裂样痛",
+    "en": "Tearing pain",
+    "definition": "突然出现的剧烈的痛，像身体里面被撕开，多在前胸或两侧肩胛骨之间的后背。典型见于主动脉夹层。",
+    "mechanism": "主动脉内壁破了一个口，血液冲进血管壁的夹层里，把血管壁沿着血管走向撕开。撕开的部分往哪里延伸，痛就常常跟着从起始处移到别处。主动脉夹层是急症，出现这种痛要立即拨打 120。",
+    "examples": [
+      "主动脉夹层（前胸或两肩胛之间突然剧痛，可随夹层延伸而移动）"
+    ],
+    "pattern": {
+      "kind": "radiate",
+      "path": [
+        "chest-center",
+        "upper-back",
+        "lower-back"
+      ],
+      "travelSec": 4.5
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：主动脉夹层",
+        "url": "https://www.msdmanuals.cn/professional/Cardiovascular-Disorders/Diseases-of-the-Aorta-and-Its-Branches/Aortic-Dissection"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：胸痛",
+        "url": "https://www.msdmanuals.cn/professional/Cardiovascular-Disorders/Symptoms-of-Cardiovascular-Disorders/Chest-Pain"
+      }
+    ],
+    "review": [
+      "删除了“一开始就达到最剧烈程度”和“伴濒死感”：默沙东只写突然发生的剧烈撕裂样痛，没有这两点。",
+      "动画路径 chest-center → upper-back → lower-back 表示痛随夹层移动；默沙东只说疼痛从起始部位向其他位置迁移，没有给具体路线，路线是编辑示意。",
+      "只有一个例子：本次来源中撕裂样痛只用于主动脉夹层。"
+    ]
+  },
+  {
+    "id": "throbbing-pain",
+    "zh": "搏动性痛",
+    "en": "Throbbing pain",
+    "definition": "一跳一跳的痛，也叫跳痛，很多人觉得它像跟着脉搏在跳。偏头痛最典型。",
+    "mechanism": "传统解释认为，这种跳动感来自头部血管随心跳的搏动。偏头痛发作时，三叉神经系统被激活，释放的物质让颅内血管和脑膜发生疼痛性炎症。不过小样本研究发现，病人感到的“跳”比实际心率慢，两者并不同步，节律可能来自大脑本身，确切原因还不清楚。",
+    "examples": [
+      "偏头痛（多在额颞部，日常活动会加重）",
+      "幻肢痛（部分人描述为搏动样）"
+    ],
+    "pattern": {
+      "kind": "pulse",
+      "region": "temple",
+      "bpm": 75
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：偏头痛",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Headache/Migraine"
+      },
+      {
+        "title": "Mo J, Maizels M, Ding M, Ahn AH. Does throbbing pain have a brain signature? Pain (2013)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679361"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：截肢后疼痛",
+        "url": "https://www.msdmanuals.cn/professional/Special-Subjects/Limb-Prosthetics/Pain-Following-Amputation"
+      }
+    ],
+    "review": [
+      "动画 pattern.bpm 75 按心跳频率闪动。Mo 等 2013（单病例）及其引用的早期研究发现，主观“跳痛”频率约每分钟 44–48 次，明显慢于心率，且两者不同步。请决定动画是否保留按心率跳动，或改为更慢的节律。",
+      "删除了研究稿“在封闭空间（指头、牙髓）化脓时尤为明显”，以及例子“牙髓炎、牙周脓肿”“化脓性指头炎、甲沟炎”“高血压后枕部搏动性痛”：本次打开的来源没有写到（默沙东牙痛、牙髓炎页都没有说搏动性）。",
+      "研究稿引用的 ICHD-3 偏头痛页未打开，改用默沙东偏头痛页（写明偏头痛典型为搏动性或跳痛）。"
+    ]
+  },
+  {
+    "id": "lancinating-pain",
+    "zh": "电击样痛",
+    "en": "Lancinating pain",
+    "definition": "像过电一样、一下子窜过去的剧痛，来得突然，去得也快。三叉神经痛最典型：咀嚼、刷牙或微笑就可能引发，每次持续几秒到 2 分钟。",
+    "mechanism": "神经受压或受损后变得过度敏感，神经上的离子通道异常增多，一点轻微刺激就能让它发出一串强烈信号。三叉神经痛常见的原因是颅内一根血管压在三叉神经根上；有一种观点认为长期受压使神经外面的绝缘层（髓鞘）受损，但确切机制还不清楚。",
+    "examples": [
+      "三叉神经痛（面部，最常在上颌一带）",
+      "其他神经病理性痛",
+      "幻肢痛中的窜痛"
+    ],
+    "pattern": {
+      "kind": "lancinate",
+      "path": [
+        "face-jaw",
+        "temple"
+      ],
+      "meanGapSec": 2.5
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：三叉神经痛",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Neuro-Ophthalmologic-and-Cranial-Nerve-Disorders/Trigeminal-Neuralgia"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：疼痛概述",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Pain/Overview-of-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：神经性疼痛",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Pain/Neuropathic-Pain"
+      },
+      {
+        "title": "Wikipedia: Phantom pain",
+        "url": "https://en.wikipedia.org/wiki/Phantom_pain"
+      }
+    ],
+    "review": [
+      "研究稿引用的 ICHD-3 三叉神经痛页与 PMC8461413 综述本次未打开；“几秒到 2 分钟”改由默沙东三叉神经痛页支持。",
+      "删除了“相邻神经纤维之间串电”的机制：打开的来源没有写到。",
+      "删除了例子“脊髓痨闪电样痛”“坐骨神经痛的射击样痛”“带状疱疹后神经痛的阵发痛”：没有找到支持页面（NHS 坐骨神经痛页只写锐痛和烧灼痛）。",
+      "默沙东写三叉神经痛最常累及上颌支，页面没有写 V3；动画路径 face-jaw → temple 请医生确认。"
+    ]
+  },
+  {
+    "id": "crushing-pain",
+    "zh": "压榨性痛",
+    "en": "Crushing pain",
+    "definition": "胸口像被重物压住、被勒紧一样的闷痛。有人说不上是痛，只觉得压、闷、沉。",
+    "mechanism": "供应心脏的冠状动脉变窄后，心脏干活需要的血和氧超过血管能送来的量，心肌缺血就会这样痛。心脏的痛觉神经和手臂、下颌等处的神经在脊髓旁的神经节里重叠，所以痛常传到左肩、手臂内侧、下颌或背部。稳定型心绞痛多由活动诱发，持续几分钟，休息后缓解；心肌梗死的痛更重、更久，休息或含硝酸甘油也不缓解，要立即拨打 120。",
+    "examples": [
+      "稳定型心绞痛（活动诱发，持续几分钟，休息可缓解）",
+      "急性心肌梗死（更重更久，休息不缓解）"
+    ],
+    "pattern": {
+      "kind": "squeeze",
+      "region": "chest-center",
+      "periodSec": 6
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：胸痛",
+        "url": "https://www.msdmanuals.cn/professional/Cardiovascular-Disorders/Symptoms-of-Cardiovascular-Disorders/Chest-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：心绞痛",
+        "url": "https://www.msdmanuals.cn/home/Heart-and-Blood-Vessel-Disorders/Coronary-Artery-Disease/Stable-Angina"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：急性冠状动脉综合征",
+        "url": "https://www.msdmanuals.cn/home/Heart-and-Blood-Vessel-Disorders/Coronary-Artery-Disease/Acute-Coronary-Syndromes-Unstable-Angina-and-Heart-Attack-Myocardial-Infarction"
+      }
+    ],
+    "review": [
+      "删除了“病人常用整个拳头而不是一个手指来指示位置”和“乳酸、腺苷等缺氧代谢产物刺激”：打开的来源没有写到。",
+      "研究稿未核对的“心梗超过 30 分钟”没有写入；默沙东只说心梗的痛持续更久。",
+      "删除了例子“主动脉瓣狭窄”：没有打开支持页面。",
+      "默沙东大众版提到女性更常描述为烧灼感，心绞痛不一定表现为压榨感；可考虑在页面上提示。"
+    ]
+  },
+  {
+    "id": "vague-pain",
+    "zh": "隐痛",
+    "en": "Vague pain",
+    "definition": "程度轻、能忍受、隐隐约约的痛，可以时有时无，也可以长期存在。",
+    "mechanism": "这类痛多来自内脏或深部组织，由传得慢的细神经纤维送到大脑，感觉起来慢、钝、持续，位置也说不清。痛得轻不等于病轻：隐痛伴有发热、消瘦、夜里痛醒、呕血或便血、皮肤和眼白发黄时，应及时就医。",
+    "examples": [
+      "消化性溃疡（上腹隐痛，进食或服抗酸药后可缓解）",
+      "肠易激综合征（反复腹痛，常伴排便习惯改变）"
+    ],
+    "pattern": {
+      "kind": "steady",
+      "region": "epigastrium",
+      "level": 0.3,
+      "breatheSec": 12
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：疼痛概述",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Pain/Overview-of-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：消化性溃疡病",
+        "url": "https://www.msdmanuals.cn/home/Digestive-Disorders/Gastritis-and-Peptic-Ulcer-Disease/Peptic-Ulcer-Disease"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：慢性腹痛和反复发作性腹痛",
+        "url": "https://www.msdmanuals.cn/home/Digestive-Disorders/Symptoms-of-Digestive-Disorders/Chronic-Abdominal-Pain-and-Recurring-Abdominal-Pain"
+      }
+    ],
+    "review": [
+      "“隐痛”是中文临床描述用语，没有对应的英文标准术语，IASP 无此条。默沙东中文版疼痛概述用“隐隐作痛”描述细纤维传导的慢痛，消化性溃疡页列有“隐痛”。",
+      "把肠易激综合征列为隐痛例子是编辑归类：默沙东只把它列为慢性或反复腹痛的原因，没有说是隐痛。",
+      "删除了例子“慢性肝炎”“慢性盆腔炎”“部分早期肿瘤”：没有打开支持页面（默沙东慢性腹痛页提到老年人更多见胃癌等，但没有说表现为隐痛）。",
+      "就医信号取自默沙东慢性腹痛页的警示体征。"
+    ]
+  },
+  {
+    "id": "aching-pain",
+    "zh": "酸痛",
+    "en": "Aching pain",
+    "definition": "肌肉发酸、发沉的痛，一动、一拉伸或一按就更明显，静止时较轻。",
+    "mechanism": "不习惯的或过量的运动，尤其是肌肉一边用力一边被拉长的动作，会造成肌肉的微小损伤，随后出现炎症，激活痛觉神经末梢。这种酸痛在运动后第一天逐渐加重，1 到 3 天最重，约一周内消退。过去认为是乳酸堆积造成的，这个说法已基本被否定。流感等感染也会引起全身肌肉痛，背部和腿部最明显。",
+    "examples": [
+      "运动后延迟性肌肉酸痛（如大腿后侧）",
+      "流感时全身肌肉酸痛"
+    ],
+    "pattern": {
+      "kind": "steady",
+      "region": "thigh-back",
+      "level": 0.45,
+      "breatheSec": 6
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: Delayed onset muscle soreness",
+        "url": "https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：流行性感冒（流感）",
+        "url": "https://www.msdmanuals.cn/home/Infections/Respiratory-Virus-Infections/Influenza-Flu"
+      }
+    ],
+    "review": [
+      "“酸痛”是中文特有的描述词，IASP 无直接对应术语；英文近似词为 aching 或 soreness。",
+      "删除了研究稿“代谢产物堆积使痛觉感受器敏化”：Wikipedia 延迟性肌肉酸痛条目指出乳酸学说已基本被否定。",
+      "删除了例子“腰肌劳损”“纤维肌痛”：本次没有打开写明其为酸痛的页面。默沙东流感页用词是“肌肉疼痛”“全身疼痛”，归为酸痛是编辑归类。"
+    ]
+  },
+  {
+    "id": "migratory-shifting-pain",
+    "zh": "转移性痛",
+    "en": "Migratory pain",
+    "definition": "痛先出现在一个地方，几个小时后转到另一个地方并固定下来。急性阑尾炎最典型：先在肚脐周围或上腹痛，后来转到右下腹。",
+    "mechanism": "阑尾刚开始发炎时，管腔被堵、内部被撑胀，这种来自内脏的痛定位模糊，感觉在肚脐周围。炎症加重后刺激到右下腹腹壁内层的腹膜，这层膜的痛觉定位准、痛感锐，痛就固定在右下腹，咳嗽或活动时加重。但超过一半的人表现不典型，没有这种转移也不能排除阑尾炎。",
+    "examples": [
+      "急性阑尾炎（从肚脐周围或上腹转到右下腹）"
+    ],
+    "pattern": {
+      "kind": "migrate",
+      "from": "periumbilical",
+      "to": "rlq",
+      "durationSec": 8
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：阑尾炎",
+        "url": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Acute-Abdomen-and-Surgical-Gastroenterology/Appendicitis"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：急性腹痛",
+        "url": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Acute-Abdomen-and-Surgical-Gastroenterology/Acute-Abdominal-Pain"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ],
+    "review": [
+      "转移所需时间各来源写法不同：默沙东和 NHS 都写“几个小时后”；研究稿“6 到 8 小时左右”没有写入。",
+      "“先是内脏痛、后是壁腹膜痛”的解释由默沙东急性腹痛页（中肠内脏痛在脐周；壁腹膜痛锐而定位明确）和阑尾炎页（阑尾腔阻塞导致扩张和炎症）合并得出，阑尾炎页本身没有写这一顺序，请医生确认。",
+      "删除了“经 T10 节段牵涉”：节段编号没有在线来源。",
+      "只有一个例子：本次来源中转移性痛只用于阑尾炎。"
+    ]
+  },
+  {
+    "id": "wandering-pain",
+    "zh": "游走性痛",
+    "en": "Wandering pain",
+    "definition": "痛在几个关节或部位之间换地方：一处好了，另一处又痛起来，没有固定的位置。",
+    "mechanism": "这多见于全身性的免疫炎症或感染。以风湿热为例，链球菌咽喉感染后两三周，免疫系统针对细菌产生的反应误伤了自己的关节滑膜，炎症先后出现在不同关节，一个关节消退后又在另一个关节出现。它和转移性痛不同：转移性痛只转一次就固定下来。",
+    "examples": [
+      "风湿热（踝、膝、肘、腕等大关节轮流痛）",
+      "播散性淋球菌感染"
+    ],
+    "pattern": {
+      "kind": "migrate",
+      "from": "knee",
+      "to": "elbow",
+      "durationSec": 3
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：风湿热",
+        "url": "https://www.msdmanuals.cn/professional/Pediatrics/Miscellaneous-Bacterial-Infections-in-Infants-and-Children/Rheumatic-Fever"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：多关节痛",
+        "url": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Pain-in-and-Around-Joints/Pain-in-Multiple-Joints"
+      }
+    ],
+    "review": [
+      "用户把“游走性痛”与“转移性痛”列在一起；二者临床含义不同，这里分为两条。",
+      "删除了例子“部分病毒感染后关节痛”和“中医语境中的行痹”：前者本次没有来源（默沙东多关节痛页没有把病毒感染与游走性联系起来），后者不是疾病。",
+      "新增例子“播散性淋球菌感染”：默沙东多关节痛页把它和风湿热一起列为游走性关节炎的原因。"
+    ]
+  },
+  {
+    "id": "traction-pain",
+    "zh": "牵拉痛",
+    "en": "Traction pain",
+    "definition": "神经或组织被拉长、牵扯时出现或加重的痛。",
+    "mechanism": "受压或受刺激的神经根被拉长时会痛。医生会故意做牵拉动作来诱发：病人平躺，医生把伸直的腿慢慢抬起，如果痛沿大腿后侧窜到膝盖以下，提示腰部神经根受刺激，这叫直腿抬高试验。坐着伸直膝盖也会引出类似的痛。",
+    "examples": [
+      "腰椎间盘突出（直腿抬高时腰腿痛加重）",
+      "上腰段椎间盘突出（股神经牵拉试验时大腿前侧痛）"
+    ],
+    "pattern": {
+      "kind": "radiate",
+      "path": [
+        "lower-back",
+        "buttock",
+        "thigh-back",
+        "calf"
+      ],
+      "travelSec": 2
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：腰椎间盘突出症",
+        "url": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Neck-and-Back-Pain/Lumbar-Disc-Herniation"
+      }
+    ],
+    "review": [
+      "删除了直腿抬高试验的角度区间：默沙东页面没有给角度，研究稿的数值来自教材记忆。",
+      "删除了例子“肠系膜被牵拉（手术或肠扭转）”“肩周炎（上举、外旋时痛）”“颈神经根受压时臂丛牵拉试验阳性”：没有打开支持页面（默沙东颈椎间盘突出症页没有提臂丛牵拉试验）。",
+      "把牵拉痛作为与其他类型并列的一种疼痛类型是编辑分类，来源只把它作为检查时诱发神经根痛的方法来写。"
+    ]
+  },
+  {
+    "id": "cramping-pain",
+    "zh": "痉挛痛",
+    "en": "Cramping pain",
+    "definition": "肌肉突然不受控制地用力收缩引起的剧痛，俗称抽筋，持续时间短，放松后痛就缓解。",
+    "mechanism": "小腿等处的肌肉会因为运动、脱水，或血里钙、钾、镁偏低而突然收缩，多发生在运动时、运动后或夜里睡觉时。子宫这类平滑肌也会痉挛：痛经时，子宫内膜产生的前列腺素让子宫强烈收缩、血流减少，引起下腹痉挛痛，可传到腰背和大腿。",
+    "examples": [
+      "夜间小腿抽筋",
+      "运动时或运动后抽筋",
+      "原发性痛经（下腹痉挛痛）"
+    ],
+    "pattern": {
+      "kind": "squeeze",
+      "region": "calf",
+      "periodSec": 10
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：肌肉痉挛",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Symptoms-of-Neurologic-Disorders/Muscle-Cramps"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：痛经",
+        "url": "https://www.msdmanuals.cn/professional/Gynecology-and-Obstetrics/Abnormal-Uterine-Bleeding/Dysmenorrhea"
+      }
+    ],
+    "review": [
+      "删除了研究稿骨骼肌抽筋的机制“肌肉缺血、代谢产物堆积并压迫痛觉感受器”：默沙东肌肉痉挛页没有解释机制。",
+      "删除了“收缩时肌肉变硬”：默沙东页面没有写到。",
+      "删除了例子“低钙、低镁引起的手足搐搦”“肠痉挛”：没有打开支持页面。低钙、低镁作为抽筋原因保留在 mechanism 中（默沙东支持）。"
+    ]
+  },
+  {
+    "id": "neuropathic-pain",
+    "zh": "神经病理性痛",
+    "en": "Neuropathic pain",
+    "definition": "神经本身受损或生病引起的痛，常伴有烧灼、过电或麻刺的感觉。受损的可以是身体各处的外周神经，也可以是脊髓和大脑。",
+    "mechanism": "神经受损后，神经上的离子通道异常增多，受损的神经会自己发出痛觉信号。持续的异常信号又让脊髓和大脑里的痛觉通路变得过度敏感，平时不痛的刺激也会痛，痛的范围还会扩大。原来的病好了以后，痛常常还会持续。",
+    "examples": [
+      "糖尿病周围神经病（脚烧灼痛）",
+      "带状疱疹后神经痛",
+      "脑卒中后中枢痛",
+      "幻肢痛"
+    ],
+    "pattern": {
+      "kind": "burn",
+      "region": "ankle-foot",
+      "flicker": 0.9
+    },
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：神经性疼痛",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Pain/Neuropathic-Pain"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：疼痛概述",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Pain/Overview-of-Pain"
+      }
+    ],
+    "review": [
+      "删除了“双足对称、袜套样分布”和“蚁走感”：本次来源没有写到。",
+      "例子“糖尿病周围神经病（脚烧灼痛）”中的“脚”是配合动画区域的编辑选择：默沙东只写多发性神经病通常范围广泛，并把烧灼痛列为神经病理性痛的典型表现。",
+      "研究稿引用的《神经痛解剖学图解》PDF 本次未重新打开。"
+    ]
+  },
+  {
+    "id": "allodynia",
+    "zh": "痛觉超敏",
+    "en": "Allodynia",
+    "definition": "平时根本不会痛的刺激，比如轻轻一碰、衣服摩擦、微温或微凉的东西，现在却引起疼痛。也叫触诱发痛。",
+    "mechanism": "神经系统被敏化后，脊髓和大脑里处理感觉的神经细胞变得过度兴奋，原本不会引起痛的信号也被当成痛。这里改变的是感觉的性质，从“碰到”变成了“痛”。它和痛觉过敏不同，后者是本来就痛的刺激变得更痛。",
+    "examples": [
+      "带状疱疹（皮疹处轻轻一碰就剧痛）",
+      "偏头痛",
+      "纤维肌痛",
+      "复杂性区域疼痛综合征"
+    ],
+    "pattern": {
+      "kind": "tender",
+      "region": "skin-dermatome"
+    },
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "Wikipedia: Allodynia",
+        "url": "https://en.wikipedia.org/wiki/Allodynia"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：带状疱疹",
+        "url": "https://www.msdmanuals.cn/home/Infections/Herpesvirus-Infections/Shingles"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：神经性疼痛",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Pain/Neuropathic-Pain"
+      }
+    ],
+    "review": [
+      "研究稿例子“带状疱疹后神经痛：衣服碰到皮肤就痛”改为带状疱疹出疹期：默沙东大众版写的是皮疹处轻触即剧痛，没有说后遗神经痛期。",
+      "删除了“偏头痛发作时梳头痛”的具体描述：默沙东偏头痛页没有写；Wikipedia 只列出偏头痛与痛觉超敏相关。",
+      "删除了“只传触觉的粗纤维信号在脊髓里接到痛觉通路”中关于粗纤维的说法：Wikipedia 没有点名 Aβ 纤维，只说脊髓环路改变后非痛觉输入可进入痛觉通路。"
+    ]
+  },
+  {
+    "id": "hyperalgesia",
+    "zh": "痛觉过敏",
+    "en": "Hyperalgesia",
+    "definition": "本来就会痛的刺激，现在引起的痛比平时更重。感觉的性质没变，只是被放大了。",
+    "mechanism": "组织受伤或发炎后，前列腺素等炎症物质让痛觉神经末梢的触发门槛降低；持续的痛觉信号还会让脊髓里的传递被放大。受伤处本身变敏感叫原发性痛觉过敏，周围没受伤的组织也变敏感叫继发性痛觉过敏。长期使用阿片类止痛药也可能引起痛觉过敏。",
+    "examples": [
+      "烧伤或其他外伤后的皮肤",
+      "发炎的组织",
+      "长期使用阿片类药物后的痛觉过敏"
+    ],
+    "pattern": {
+      "kind": "tender",
+      "region": "wrist-hand-r"
+    },
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "Wikipedia: Hyperalgesia",
+        "url": "https://en.wikipedia.org/wiki/Hyperalgesia"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：疼痛概述",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Pain/Overview-of-Pain"
+      }
+    ],
+    "review": [
+      "删除了研究稿例子中的“晒伤”：Wikipedia 痛觉过敏条目没有提晒伤（Wikipedia 痛觉超敏条目把晒伤后衣物摩擦痛作为痛觉超敏的例子）。",
+      "研究稿动画说明中的“2 倍/1.4 倍”放大系数没有临床依据；本阶段 pattern 不含该参数。"
+    ]
+  },
+  {
+    "id": "phantom-limb-pain",
+    "zh": "幻肢痛",
+    "en": "Phantom limb pain",
+    "definition": "截肢以后，在已经不存在的那部分肢体上感到疼痛。痛是真实的，“幻”只是指位置。",
+    "mechanism": "确切机制还不清楚，可能外周和中枢都有参与。被切断的神经末端可能长出神经瘤，自己发出信号；大脑里原来负责这条肢体的区域会被邻近区域占用，这种重组越明显，痛往往越重。痛常一阵一阵出现，被形容为针刺、窜痛、搏动、烧灼或挤压。",
+    "examples": [
+      "下肢截肢后，感到已不存在的脚在痛",
+      "上肢截肢后，感到已不存在的手被挤压"
+    ],
+    "pattern": {
+      "kind": "colic",
+      "region": "ankle-foot",
+      "periodSec": 6,
+      "restRatio": 0.4
+    },
+    "sources": [
+      {
+        "title": "默沙东诊疗手册专业版：截肢后疼痛",
+        "url": "https://www.msdmanuals.cn/professional/Special-Subjects/Limb-Prosthetics/Pain-Following-Amputation"
+      },
+      {
+        "title": "Wikipedia: Phantom pain",
+        "url": "https://en.wikipedia.org/wiki/Phantom_pain"
+      },
+      {
+        "title": "默沙东诊疗手册专业版：神经性疼痛",
+        "url": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Pain/Neuropathic-Pain"
+      }
+    ],
+    "review": [
+      "研究稿注明“皮层重组、神经瘤”机制按记忆改写；现由 Wikipedia Phantom pain 与默沙东截肢后疼痛页支持。Wikipedia 说明这些都是理论，重组与疼痛程度的关系是相关而非已证实的因果。",
+      "动画用 colic（一阵阵）表现：Wikipedia 写幻肢痛可在几秒到几分钟内时有时无，也可以持续存在并阵发加重。"
+    ]
   }
 ]
