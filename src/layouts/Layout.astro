@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import Seo from '../components/Seo.astro';
 import CreditsPopover from '../components/site/CreditsPopover.astro';
 import SiteFooter from '../components/site/SiteFooter.astro';
 import SiteHeader from '../components/site/SiteHeader.astro';
@@ -10,13 +11,16 @@ import { loadContent } from '../domain/schema';
 import { buildSearchIndex } from '../domain/search';
 
 interface Props {
+  /** The page's own title; Seo adds the site name. */
   title: string;
   description: string;
   current?: Section | 'home';
+  ogImage?: string;
+  jsonLd?: Record<string, unknown> | readonly Record<string, unknown>[];
+  type?: 'website' | 'article';
 }
 
-const { title, description, current } = Astro.props;
-const siteName = '身体信号图鉴';
+const { title, description, current, ogImage, jsonLd, type } = Astro.props;
 const content = loadContent();
 const searchIndex = JSON.stringify(buildSearchIndex(content, content.index, (id) => CHAPTER_ZH[id as ChapterId]));
 ---
@@ -26,10 +30,8 @@ const searchIndex = JSON.stringify(buildSearchIndex(content, content.index, (id)
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>{title === siteName ? siteName : `${title} · ${siteName}`}</title>
-    <meta name="description" content={description} />
+    <Seo title={title} description={description} ogImage={ogImage} jsonLd={jsonLd} type={type} />
     <meta name="theme-color" content="#ffffff" />
-    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <slot name="head" />
   </head>

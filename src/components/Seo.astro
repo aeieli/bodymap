@@ -1,0 +1,38 @@
+---
+import { fullTitle, SITE_NAME } from '../lib/seo';
+
+interface Props {
+  /** The page's own title, without the site name; see src/lib/seo.ts for the per-page builders. */
+  title: string;
+  description: string;
+  /** Path or absolute URL of the share image. */
+  ogImage?: string;
+  /** Structured data, rendered as application/ld+json. */
+  jsonLd?: Record<string, unknown> | readonly Record<string, unknown>[];
+  noindex?: boolean;
+  type?: 'website' | 'article';
+}
+
+const { title, description, ogImage = '/clips/body/front.webp', jsonLd, noindex = false, type = 'website' } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const image = new URL(ogImage, Astro.site).href;
+const pageTitle = fullTitle(title);
+---
+
+<title>{pageTitle}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonical} />
+<meta name="applicable-device" content="pc,mobile" />
+{noindex && <meta name="robots" content="noindex, nofollow" />}
+<meta property="og:type" content={type} />
+<meta property="og:site_name" content={SITE_NAME} />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:title" content={pageTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={image} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={pageTitle} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={image} />
+{jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}

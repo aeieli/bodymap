@@ -9,6 +9,7 @@ import { patternRegions } from '../../domain/pattern-regions';
 import { loadContent } from '../../domain/schema';
 import type { PainType, Pattern } from '../../domain/types';
 import { shortName } from '../../lib/names';
+import { painDescription, painTitle } from '../../lib/seo';
 
 export function getStaticPaths() {
   return loadContent().painTypes.map((painType) => ({ params: { id: painType.id }, props: { painType } }));
@@ -45,7 +46,7 @@ const hint: Partial<Record<Pattern['kind'], string>> = {
 const legendSource = painType.pattern.kind === 'referred';
 ---
 
-<Layout title={painType.zh} description={`${painType.zh}：${painType.plain.card.join('，')}。${firstSentence(painType.definition)}`} current="pain">
+<Layout title={painTitle(painType)} description={painDescription(painType, diseases.map((d) => shortName(d.zh)))} current="pain" type="article">
   <main class="wrap layout">
     <div class="nav-col">
       <PainNav painTypes={painTypes} current={painType.id} />

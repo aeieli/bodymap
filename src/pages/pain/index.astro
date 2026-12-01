@@ -8,7 +8,11 @@ const { painTypes, index } = loadContent();
 const byId = new Map(painTypes.map((p) => [p.id, p]));
 ---
 
-<Layout title="疼痛词典" description={`放射痛、牵涉痛、绞痛……${painTypes.length} 个疼痛术语，用三维动画和大白话说清它们是什么样、常见于哪些病。`} current="pain">
+<Layout
+  title="疼痛词典：放射痛、绞痛、牵涉痛是什么样的痛"
+  description={`医生说的放射痛、牵涉痛、绞痛、反跳痛到底是什么感觉？${painTypes.length} 个疼痛术语，每个都用三维人体动画和一句大白话说清楚它是什么样、为什么会这样、常见于哪些病。`}
+  current="pain"
+>
   <main class="wrap page">
     <header class="head">
       <h1>疼痛词典</h1>
