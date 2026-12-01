@@ -101,6 +101,7 @@ const alongside = page.alongside.map(({ item, count }) => ({
         tone="emergency"
         title={isEmergency ? '出现这些，马上拨打 120' : '出现这些，别等门诊，直接去急诊'}
         signs={page.emergency}
+        credit={diseases.length > 1}
         empty={`这些病在本站没有列出要立刻拨打 120 的信号。症状突然加重，或者你觉得不对劲，仍然可以直接去急诊。`}
       />
       {

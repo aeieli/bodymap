@@ -144,6 +144,7 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
         tone="emergency"
         title="什么时候要马上去急诊"
         signs={page.emergency}
+        credit={diseases.length > 1}
         empty={`本站收录的这几种病没有列出要立刻拨打 120 的信号。如果${symptom.zh}突然变得很重，或者你觉得不对劲，仍然可以直接去急诊。`}
       />
       <Panel title="挂什么科" note={diseases.length > 1 ? '按能看这些病的多少排' : `${names(diseases)}通常按这个顺序挂号`}>
@@ -156,7 +157,7 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
       {
         page.soon.length > 0 && (
           <div data-late>
-            <SignList tone="soon" title="出现这些，当天或第二天看医生" signs={page.soon} empty="" />
+            <SignList tone="soon" title="出现这些，当天或第二天看医生" signs={page.soon} empty="" credit={diseases.length > 1} />
           </div>
         )
       }

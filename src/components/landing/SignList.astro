@@ -12,20 +12,40 @@ interface Props {
   credit?: boolean;
 }
 const { tone, title, signs, empty, credit = true } = Astro.props;
+// A long list folds after the first few, so on a phone the rest of the page is not pushed far down; the folded signs
+// stay in the HTML.
+const SHOWN = 6;
+const shown = signs.length > SHOWN + 2 ? signs.slice(0, SHOWN) : signs;
+const folded = signs.slice(shown.length);
 ---
 
 <div class="signs" data-tone={tone}>
   <h2>{title}</h2>
   {
     signs.length ? (
-      <ul>
-        {signs.map((sign) => (
-          <li>
-            {sign.text}
-            {credit && <span class="from">（{sign.diseases.map((d) => shortName(d.zh)).join('、')}）</span>}
-          </li>
-        ))}
-      </ul>
+      <>
+        <ul>
+          {shown.map((sign) => (
+            <li>
+              {sign.text}
+              {credit && <span class="from">（{sign.diseases.map((d) => shortName(d.zh)).join('、')}）</span>}
+            </li>
+          ))}
+        </ul>
+        {folded.length > 0 && (
+          <details>
+            <summary>还有 {folded.length} 条</summary>
+            <ul>
+              {folded.map((sign) => (
+                <li>
+                  {sign.text}
+                  {credit && <span class="from">（{sign.diseases.map((d) => shortName(d.zh)).join('、')}）</span>}
+                </li>
+              ))}
+            </ul>
+          </details>
+        )}
+      </>
     ) : (
       <p>{empty}</p>
     )
@@ -79,6 +99,17 @@ const { tone, title, signs, empty, credit = true } = Astro.props;
     margin: 0;
     font-size: 14px;
     line-height: 1.7;
+  }
+
+  details ul {
+    margin-top: 8px;
+  }
+
+  summary {
+    padding: 10px 0;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
   }
 
   .from {
