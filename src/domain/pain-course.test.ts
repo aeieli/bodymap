@@ -39,6 +39,11 @@ describe('courseFit', () => {
     expect(courseFit({ level: 8, onset: 'gradual', duration: 'minutes' }, two, 'routine')).toEqual({ level: 'match', onset: 'match', duration: 'match' });
   });
 
+  it('says nothing about the level when the pain can be anything from none to the worst', () => {
+    for (const level of [0, 5, 10]) expect(courseFit({ level }, [course(0, 10, 'gradual', ['months'])], 'routine').level, `level ${level}`).toBeNull();
+    expect(courseFit({ level: 5 }, [course(0, 10, 'gradual', ['months']), course(6, 9, 'sudden', ['hours'])], 'routine').level).toBe('mismatch');
+  });
+
   it('never counts low pain against an emergency, but does against other diseases', () => {
     for (const level of [0, 1, 2, 3, 5]) expect(courseFit({ level }, heartAttack, 'emergency').level, `level ${level}`).toBeNull();
     for (const urgency of ['soon', 'routine'] as const satisfies readonly Urgency[]) expect(courseFit({ level: 2 }, heartAttack, urgency).level).toBe('mismatch');

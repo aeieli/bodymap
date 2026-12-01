@@ -52,9 +52,11 @@ export function courseFit(answer: CourseAnswer, course: readonly PainCourse[], u
   const { level, onset, duration } = answer;
   const fits = (hit: boolean): CourseFit => (hit ? 'match' : 'mismatch');
   let levelFit: CourseFit = null;
-  if (level !== undefined) {
-    const below = course.every((c) => level < c.severity.min);
-    levelFit = below && urgency === 'emergency' ? null : fits(course.some((c) => level >= c.severity.min && level <= c.severity.max));
+  // A range from none to the worst (stroke, hernia) says nothing about the level, so it neither matches nor misses.
+  const ranged = course.filter((c) => c.severity.min > 0 || c.severity.max < PAIN_LEVEL_MAX);
+  if (level !== undefined && ranged.length > 0) {
+    const below = ranged.every((c) => level < c.severity.min);
+    levelFit = below && urgency === 'emergency' ? null : fits(ranged.some((c) => level >= c.severity.min && level <= c.severity.max));
   }
   return {
     level: levelFit,

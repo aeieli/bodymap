@@ -115,7 +115,10 @@ describe('rankDiseases with level, onset and duration', () => {
     const answers = { level: 10, onset: 'gradual', duration: 'weeks' } as const;
     for (const d of diseases) {
       const [result] = rankDiseases([d], { region: d.regions[0]!, painTypes: [], symptoms: [], ...answers });
-      expect(Object.values(result!.course), d.id).not.toContain(null);
+      const course = d.pain.length > 0 ? d.pain : [d.course!];
+      const anyLevel = course.every((c) => c.severity.min === 0 && c.severity.max === 10);
+      expect([result!.course.onset, result!.course.duration], d.id).not.toContain(null);
+      expect(result!.course.level === null, d.id).toBe(anyLevel);
     }
   });
 
