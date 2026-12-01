@@ -1,9 +1,10 @@
 import { finderHref, parseFinderQuery, rankDiseases, type FinderDisease } from '../../domain/finder';
 import { flowReducer, hasPicks, initialFlow, isStep, STEPS, stepStatus, type FlowAction, type FlowState, type Step } from '../../domain/finder-flow';
 import { regionsForView, viewToShow, type Facing } from '../../domain/finder-regions';
+import { COURSE_QUESTIONS, courseGlow, emergencyNotice, isDuration, isOnset, painLevelBand, type CourseQuestion, type PainLevelBand } from '../../domain/pain-course';
 import { regionsFor } from '../../domain/models';
 import { searchTarget, type SearchEntry } from '../../domain/search';
-import type { RegionId, Urgency } from '../../domain/types';
+import { PAIN_LEVEL_MAX, type Duration, type RegionId, type Urgency } from '../../domain/types';
 import type { PosterPoint } from '../../lib/poster';
 import { forSex, sexParam } from '../../domain/sex';
 import { currentSex, onSexChange } from '../sex';
@@ -22,6 +23,8 @@ interface FinderData {
   symptomOrder: string[];
   departments: Record<string, string>;
   urgency: Record<Urgency, string>;
+  painLevel: Record<PainLevelBand, string>;
+  duration: Record<Duration, string>;
   facingHeading: Record<Facing, string>;
   otherHeading: Record<Facing, string>;
   strings: Dict['finder']['client'];
@@ -38,6 +41,10 @@ const $$ = <T extends Element>(selector: string, root: ParentNode = document) =>
 
 const main = $<HTMLElement>('.finder');
 const figure = $<HTMLElement>('figure.finder-viewer');
+const courseFigure = $<HTMLElement>('figure.course-viewer');
+const slider = $<HTMLInputElement>('[data-level]');
+const levelUnsure = $<HTMLButtonElement>('[data-level-unsure]');
+const urgentBoxes = $$<HTMLElement>('[data-urgent]');
 const picked = $<HTMLElement>('[data-picked]');
 const tip = $<HTMLElement>('[data-hover-tip]');
 const announce = $<HTMLElement>('[data-announce]');
@@ -68,6 +75,9 @@ let state: FlowState = initialFlow(parseFinderQuery(params, known), isStep(stepP
 let showAllSymptoms = false;
 let showAllPains = false;
 let viewer: BodyViewer | null = null;
+let courseViewer: BodyViewer | null = null;
+let courseGlowKey = '';
+let urgentShown = false;
 let hovered: RegionId | null = null;
 let facing: Facing = 'front';
 // After a pick the tip stays away until the pointer reaches another region, so it never sits on the spot just chosen.
@@ -107,6 +117,15 @@ function renderRail() {
     rail.dataset.status = stepStatus(state, step);
     rail.toggleAttribute('aria-current', step === state.step);
   }
+  // On a phone the steps are one row that scrolls sideways; keep the open step in it.
+  const active = rails.get(state.step)!;
+  const row = active.parentElement!;
+  if (row.scrollWidth > row.clientWidth) {
+    const left = active.offsetLeft - row.offsetLeft;
+    if (left < row.scrollLeft || left + active.offsetWidth > row.scrollLeft + row.clientWidth) {
+      row.scrollTo({ left: left - 8, behavior: still.matches ? 'auto' : 'smooth' });
+    }
+  }
   const summarize = (step: Step, text: string) => {
     const summary = $<HTMLElement>('[data-summary]', rails.get(step)!);
     if (!summary) return;
@@ -115,6 +134,7 @@ function renderRail() {
   };
   summarize('region', state.region ? name(state.region) : t.none.region);
   summarize('pain', state.painTypes.length ? state.painTypes.map((id) => data.painTypes[id]).join(t.painJoin) : t.none.pain);
+  summarize('course', Object.values(courseWords()).filter(Boolean).join(t.courseJoin) || t.none.course);
   summarize('symptoms', state.symptoms.length ? state.symptoms.map((id) => data.symptoms[id]).join(t.symptomJoin) : t.none.symptoms);
 
   const regionRail = rails.get('region')!;
@@ -277,22 +297,95 @@ function renderSymptoms() {
   $<HTMLElement>('[data-symptom-note]').textContent = state.region ? fill(t.symptomNoteAt, { name: name(state.region) }) : t.symptomNote;
 }
 
+/** Each course answer in everyday words, empty when skipped. */
+function courseWords(): Record<CourseQuestion, string> {
+  return {
+    level: state.level !== undefined ? fill(t.level, { n: state.level }) : '',
+    onset: state.onset ? t.onsetShort[state.onset] : '',
+    duration: state.duration ? data.duration[state.duration] : '',
+  };
+}
+
+function renderCourse() {
+  const { level } = state;
+  const set = level !== undefined;
+  // 说不清 keeps the thumb hidden at the middle, so the first drag, tap or arrow key starts from there.
+  if (set) slider.valueAsNumber = level;
+  else if (document.activeElement !== slider) slider.valueAsNumber = PAIN_LEVEL_MAX / 2;
+  slider.dataset.unset = String(!set);
+  slider.style.setProperty('--fill', `calc(14px + (100% - 28px) * ${slider.valueAsNumber / PAIN_LEVEL_MAX})`);
+  const band = set ? painLevelBand(level) : null;
+  const words = band ? `${courseWords().level} · ${data.painLevel[band]}` : t.levelUnset;
+  slider.setAttribute('aria-valuetext', band ? words : levelUnsure.textContent!.trim());
+  const readout = $<HTMLElement>('[data-level-readout]');
+  readout.textContent = words;
+  readout.dataset.on = String(set);
+  for (const item of $$<HTMLElement>('[data-band]')) item.dataset.on = String(item.dataset.band === band);
+  levelUnsure.setAttribute('aria-pressed', String(!set));
+  for (const button of $$<HTMLButtonElement>('[data-onset]')) button.setAttribute('aria-pressed', String((button.dataset.onset || undefined) === state.onset));
+  for (const button of $$<HTMLButtonElement>('[data-duration]')) button.setAttribute('aria-pressed', String((button.dataset.duration || undefined) === state.duration));
+  $<HTMLElement>('[data-course-layout]').dataset.viewer = String(state.region !== null);
+  glowCourse();
+}
+
+// The picked region glows brighter and breathes faster as the level rises; only while this step is open.
+function glowCourse() {
+  if (!courseViewer || !state.region || state.step !== 'course') return;
+  const key = `${state.region}:${state.level ?? ''}`;
+  if (key === courseGlowKey) return;
+  courseGlowKey = key;
+  courseViewer.setPattern(courseGlow(state.region, state.level));
+}
+
+// Sudden pain of 7 or more in the head, chest, back or belly names the emergencies there, above the questions' button
+// and above the results, whatever the order says.
+function renderUrgent() {
+  const notice = emergencyNotice(state, diseasesForSex());
+  for (const box of urgentBoxes) {
+    box.hidden = !notice;
+    if (!notice) continue;
+    $<HTMLElement>('[data-urgent-text]', box).textContent = notice.area ? fill(t.urgentAt, { area: t.urgentArea[notice.area] }) : t.urgentAnywhere;
+    const list = $<HTMLElement>('[data-urgent-list]', box);
+    list.hidden = notice.diseases.length === 0;
+    list.replaceChildren(
+      ...notice.diseases.map((disease) => {
+        const item = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = href(`/disease/${disease.id}/`);
+        link.textContent = disease.name;
+        item.append(link);
+        return item;
+      }),
+    );
+  }
+  if (notice && !urgentShown) announce.textContent = `${t.urgentTitle}. ${t.urgentAction}`;
+  urgentShown = notice !== null;
+}
+
 function renderResults() {
   const results = rankDiseases(diseasesForSex(), state);
-  const picks = state.painTypes.length + state.symptoms.length;
   for (const article of articles.values()) article.hidden = true;
-  for (const { disease, painTypes, symptoms, matches } of results) {
+  const answerWords = courseWords();
+  for (const { disease, painTypes, symptoms, matches, course } of results) {
     const article = articles.get(disease.id)!;
     article.hidden = false;
     list.append(article);
-    $<HTMLElement>('[data-match]', article).textContent = picks && matches > 0 ? fill(t.matches, { n: matches }) : '';
+    const fitting = COURSE_QUESTIONS.filter((q) => course[q] === 'match');
+    const fits = matches + fitting.length;
+    $<HTMLElement>('[data-match]', article).textContent = fits > 0 ? fill(t.matches, { n: fits }) : '';
     for (const tag of $$<HTMLElement>('[data-tag-pain]', article)) tag.dataset.on = String(painTypes.includes(tag.dataset.tagPain!));
     for (const tag of $$<HTMLElement>('[data-tag-symptom]', article)) tag.dataset.on = String(symptoms.includes(tag.dataset.tagSymptom!));
+    for (const tag of $$<HTMLElement>('[data-tag-course]', article)) {
+      const question = tag.dataset.tagCourse as CourseQuestion;
+      tag.hidden = !fitting.includes(question);
+      tag.textContent = answerWords[question];
+    }
   }
   const notice = $<HTMLElement>('[data-notice]');
   notice.hidden = results.length > 0;
   $<HTMLElement>('[data-notice-text]').textContent = hasPicks(state) ? t.noMatch : t.noPicks;
-  $<HTMLElement>('[data-alarm]').hidden = !results.some((r) => r.disease.urgency === 'emergency');
+  // The emergency notice already says to go now; the general warning would repeat it.
+  $<HTMLElement>('[data-alarm]').hidden = urgentShown || !results.some((r) => r.disease.urgency === 'emergency');
   $<HTMLElement>('[data-heading]').textContent = state.region ? fill(t.headingAt, { name: name(state.region) }) : t.headingPicked;
 }
 
@@ -302,6 +395,7 @@ function renderActions() {
   const picked: Record<Step, boolean> = {
     region: state.region !== null,
     pain: state.painTypes.length > 0,
+    course: COURSE_QUESTIONS.some((q) => state[q] !== undefined),
     symptoms: state.symptoms.length > 0,
     results: false,
   };
@@ -319,6 +413,8 @@ function render() {
   renderRail();
   renderRegion();
   renderPain();
+  renderCourse();
+  renderUrgent();
   renderSymptoms();
   renderResults();
   renderActions();
@@ -366,6 +462,20 @@ $<HTMLButtonElement>('[data-show-results]').addEventListener('click', () => disp
 figure.addEventListener('bodyviewer:facing', (event) => turnList((event as CustomEvent<Facing>).detail));
 for (const card of $$<HTMLButtonElement>('[data-pain]')) card.addEventListener('click', () => dispatch({ type: 'togglePain', id: card.dataset.pain! }));
 for (const chip of $$<HTMLButtonElement>('[data-symptom]')) chip.addEventListener('click', () => dispatch({ type: 'toggleSymptom', id: chip.dataset.symptom! }));
+slider.addEventListener('input', () => dispatch({ type: 'setLevel', level: slider.valueAsNumber }));
+// A tap on the track where the hidden thumb already sits changes no value, so it fires no input event.
+slider.addEventListener('pointerup', () => {
+  if (state.level === undefined) dispatch({ type: 'setLevel', level: slider.valueAsNumber });
+});
+levelUnsure.addEventListener('click', () => dispatch({ type: 'setLevel', level: null }));
+for (const button of $$<HTMLButtonElement>('[data-onset]')) {
+  const onset = button.dataset.onset!;
+  button.addEventListener('click', () => dispatch({ type: 'pickOnset', onset: isOnset(onset) ? onset : null }));
+}
+for (const button of $$<HTMLButtonElement>('[data-duration]')) {
+  const duration = button.dataset.duration!;
+  button.addEventListener('click', () => dispatch({ type: 'pickDuration', duration: isDuration(duration) ? duration : null }));
+}
 for (const button of $$<HTMLButtonElement>('[data-next]')) button.addEventListener('click', () => dispatch({ type: 'next' }));
 for (const button of $$<HTMLButtonElement>('[data-edit]')) button.addEventListener('click', () => dispatch({ type: 'edit', step: button.dataset.edit as Step }));
 $<HTMLButtonElement>('[data-restart]').addEventListener('click', () => {
@@ -426,7 +536,14 @@ void whenViewer(figure).then((ready) => {
   turnList(viewer.facing);
 });
 
-onSexChange(() => {
+void whenViewer(courseFigure).then((ready) => {
+  courseViewer = ready;
+  void courseViewer.setSex(currentSex() ?? 'male');
+  glowCourse();
+});
+
+onSexChange((sex) => {
+  void courseViewer?.setSex(sex ?? 'male');
   renderRegionList();
   render();
 });

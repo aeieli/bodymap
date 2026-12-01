@@ -6,8 +6,8 @@ export const finder = {
   /** The page's name: h1 and breadcrumb. */
   name: '按症状查病',
   railLabel: '查询步骤',
-  railNote: '四步查一查，仅供了解，不是诊断',
-  steps: { region: '哪里不舒服', pain: '哪个最像你的痛', symptoms: '还有这些情况吗', results: '可能的病' },
+  railNote: '五步查一查，仅供了解，不是诊断',
+  steps: { region: '哪里不舒服', pain: '哪个最像你的痛', course: '有多痛、痛了多久', symptoms: '还有这些情况吗', results: '可能的病' },
   edit: '修改',
   view: '查看',
   /** Read after 修改 / 查看 by screen readers: which step the button opens. */
@@ -22,6 +22,16 @@ export const finder = {
   pain: {
     lede: '看动画，选最像的，可以多选。',
     term: (name: string) => `医生会叫它“${name}”`,
+  },
+  course: {
+    lede: '三个问题，答不上来的选“说不清”。',
+    level: '有多痛？',
+    onset: '怎么开始的？',
+    duration: '痛了多久？',
+    notSure: '说不清',
+    /** The slider's 0 and 10 ends. */
+    ends: ['0 不痛', '10 最痛'] as [string, string],
+    viewerLabel: '三维人体模型，所选部位的亮度跟着痛的程度变化',
   },
   symptoms: { label: '伴随的情况', more: '更多情况' },
   results: {
@@ -42,8 +52,29 @@ export const finder = {
   /** A pain type's two card lines as one line. */
   painCard: (card: readonly string[]) => card.join('，'),
   client: {
-    stepTitle: { region: '第 1 步：哪里不舒服', pain: '第 2 步：哪个最像你的痛', symptoms: '第 3 步：还有这些情况吗', results: '结果：可能的病' },
-    none: { region: '没选部位', pain: '没选痛法', symptoms: '没有其他情况' },
+    stepTitle: {
+      region: '第 1 步：哪里不舒服',
+      pain: '第 2 步：哪个最像你的痛',
+      course: '第 3 步：有多痛、怎么开始的、痛了多久',
+      symptoms: '第 4 步：还有这些情况吗',
+      results: '结果：可能的病',
+    },
+    none: { region: '没选部位', pain: '没选痛法', course: '说不清', symptoms: '没有其他情况' },
+    /** The level as the slider's readout, the rail summary and a result tag. */
+    level: '{n} 分',
+    /** Shown in place of the band while the level is 说不清. */
+    levelUnset: '拖动滑杆，或点一下横条',
+    /** Short onset words for the rail summary and result tags. */
+    onsetShort: { sudden: '突然开始', hours: '几小时里加重', gradual: '慢慢出现' },
+    courseJoin: ' · ',
+    /** The emergency notice for sudden pain of 7 or more; {area} is one of urgentArea. */
+    urgentTitle: '这可能需要马上处理',
+    urgentArea: { head: '头和脖子', chest: '胸口', back: '背和腰', belly: '肚子' },
+    urgentAt: '{area}突然开始、7 分以上的痛，可能是下面这些病，需要尽快排除：',
+    urgentAnywhere: '突然开始、7 分以上的痛，可能是下面这些病，需要尽快排除：',
+    urgentAction: '现在就去医院急诊，或拨打 120。',
+    /** Added to the notice on the question step. */
+    urgentNoWait: '不用先做完这里的步骤。',
     painJoin: '；',
     symptomJoin: '、',
     pickPrompt: '点身体上的部位',
@@ -64,7 +95,7 @@ export const finder = {
     headingPicked: '和你选的情况有关的病',
     next: '下一步',
     /** The forward button while nothing is picked on that step. */
-    skip: { region: '说不清部位，跳过', pain: '说不清，跳过', symptoms: '没有，直接看结果' },
+    skip: { region: '说不清部位，跳过', pain: '说不清，跳过', course: '都说不清，跳过', symptoms: '没有，直接看结果' },
     /** The pain step's fold for kinds no condition at the chosen place has. */
     otherPains: '其他痛法（{n}）',
     nextPain: '下一步：怎么个痛法',

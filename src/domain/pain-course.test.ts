@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '../i18n/content';
-import { courseFit, emergencyNotice, painLevelBand } from './pain-course';
+import { courseFit, courseGlow, emergencyNotice, painLevelBand } from './pain-course';
 import type { PainCourse, RegionId, Urgency } from './types';
 
 const course = (min: number, max: number, onset: PainCourse['onset'], duration: PainCourse['duration']): PainCourse => ({
@@ -78,5 +78,29 @@ describe('emergencyNotice', () => {
     const chest = ids(emergencyNotice({ region: 'chest-center', level: 9, onset: 'sudden' }, diseases));
     expect(chest).toEqual(expect.arrayContaining(['myocardial-infarction', 'aortic-dissection']));
     expect(ids(emergencyNotice({ region: 'head', level: 9, onset: 'sudden' }, diseases))).toContain('stroke');
+  });
+});
+
+describe('courseGlow', () => {
+  const glow = (level?: number) => {
+    const pattern = courseGlow('lower-back', level);
+    if (pattern.kind !== 'steady') throw new Error(`expected a steady glow, got ${pattern.kind}`);
+    return pattern;
+  };
+
+  it('lights the picked region brighter and breathes faster as the level rises', () => {
+    const levels = [0, 3, 6, 10].map(glow);
+    for (let i = 1; i < levels.length; i++) {
+      expect(levels[i]!.level).toBeGreaterThan(levels[i - 1]!.level);
+      expect(levels[i]!.breatheSec).toBeLessThan(levels[i - 1]!.breatheSec);
+    }
+    expect(glow(10)).toMatchObject({ region: 'lower-back', level: 1 });
+  });
+
+  it('keeps low levels dim and slow, and an unanswered level in between', () => {
+    expect(glow(0).level).toBeLessThanOrEqual(0.3);
+    expect(glow(0).breatheSec).toBeGreaterThanOrEqual(3.5);
+    expect(glow().level).toBeGreaterThan(glow(3).level);
+    expect(glow().level).toBeLessThan(glow(7).level);
   });
 });
