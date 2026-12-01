@@ -11,10 +11,14 @@ import { confusableWith, PAIN_GROUPS } from './pain-groups';
 import { patternRegions } from './pattern-regions';
 import { SEXES } from './sex';
 import {
+  DURATIONS,
+  ONSETS,
+  PAIN_LEVEL_MAX,
   REGION_IDS,
   SYMPTOM_GROUPS,
   URGENCIES,
   type Disease,
+  type DiseasePain,
   type Exam,
   type PainType,
   type Pattern,
@@ -128,6 +132,26 @@ export const ExamSchema: z.ZodType<Exam> = z.object({
   radiation: z.boolean(),
 });
 
+const painLevel = z.number().int().min(0).max(PAIN_LEVEL_MAX);
+
+export const DiseasePainSchema: z.ZodType<DiseasePain> = z.object({
+  painType: id,
+  pattern: PatternSchema,
+  severity: z
+    .object({ min: painLevel, max: painLevel })
+    .superRefine(({ min, max }, ctx) => {
+      if (min > max) ctx.addIssue({ code: 'custom', message: `severity min ${min} is above max ${max}` });
+    }),
+  onset: z.enum(ONSETS, { error: (issue) => `Unknown onset ${JSON.stringify(issue.input)}` }),
+  duration: z
+    .array(z.enum(DURATIONS, { error: (issue) => `Unknown duration ${JSON.stringify(issue.input)}` }))
+    .min(1)
+    .superRefine((buckets, ctx) => {
+      const repeated = buckets.find((bucket, i) => buckets.indexOf(bucket) !== i);
+      if (repeated) ctx.addIssue({ code: 'custom', message: `duration "${repeated}" is listed twice` });
+    }),
+});
+
 export const DiseaseSchema: z.ZodType<Disease> = z
   .object({
     id,
@@ -139,7 +163,7 @@ export const DiseaseSchema: z.ZodType<Disease> = z
     regions: z.array(RegionIdSchema).min(1),
     symptoms: z.array(z.object({ symptom: id, note: text.optional() })).min(1),
     signs: z.array(text),
-    pain: z.array(z.object({ painType: id, pattern: PatternSchema })),
+    pain: z.array(DiseasePainSchema),
     vitals: z.array(id),
     urgency: z.enum(URGENCIES),
     departments: z.array(DepartmentIdSchema).min(1),

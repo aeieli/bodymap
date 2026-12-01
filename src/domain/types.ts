@@ -145,7 +145,7 @@ export interface DiseaseSymptom {
   note?: string;
 }
 
-export interface DiseasePain {
+export interface DiseasePain extends PainCourse {
   painType: string;
   // Located on this disease's own regions, unlike the pain type's demonstration pattern.
   pattern: Pattern;
