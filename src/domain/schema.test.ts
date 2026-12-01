@@ -244,6 +244,29 @@ describe('parseContent', () => {
     expect(failure(unknown)).toMatch(/Unknown duration "years"[\s\S]*diseases\[0\]\.pain\[0\]\.duration\[1\]/);
   });
 
+  it('needs a disease-level course exactly when the disease has no pain entries', () => {
+    const missing = fixture();
+    missing.diseases[0]!.pain = [];
+    expect(failure(missing)).toMatch(/a disease without pain entries needs a course[\s\S]*diseases\[0\]\.course/);
+    const fallback = fixture() as ReturnType<typeof fixture> & { diseases: { course?: unknown }[] };
+    fallback.diseases[0]!.pain = [];
+    fallback.diseases[0]!.course = course;
+    expect(failure(fallback)).toBe('');
+    const both = fixture() as ReturnType<typeof fixture> & { diseases: { course?: unknown }[] };
+    both.diseases[0]!.course = course;
+    expect(failure(both)).toMatch(/the course belongs on the pain entries[\s\S]*diseases\[0\]\.course/);
+  });
+
+  it('checks a disease-level course like a pain entry course', () => {
+    const raw = fixture() as ReturnType<typeof fixture> & { diseases: { course?: unknown }[] };
+    raw.diseases[0]!.pain = [];
+    raw.diseases[0]!.course = { severity: { min: 8, max: 3 }, onset: 'slowly', duration: [] };
+    const message = failure(raw);
+    expect(message).toMatch(/severity min 8 is above max 3[\s\S]*diseases\[0\]\.course\.severity/);
+    expect(message).toContain('diseases[0].course.onset');
+    expect(message).toContain('diseases[0].course.duration');
+  });
+
   it('rejects an onset it does not know', () => {
     const raw = fixture();
     raw.diseases[0]!.pain[0]!.onset = 'slowly';

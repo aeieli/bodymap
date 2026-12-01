@@ -7,6 +7,7 @@ import Layout from '../../../layouts/Layout.astro';
 import { finderHref, type FinderDisease } from '../../../domain/finder';
 import { REGION_GROUPS, regionsForView } from '../../../domain/finder-regions';
 import { REGIONS } from '../../../domain/regions';
+import { DURATIONS, ONSETS, PAIN_LEVEL_MAX } from '../../../domain/types';
 import { loadContent } from '../../../i18n/content';
 import { loadClipManifest } from '../../../lib/clips';
 import { shortName } from '../../../lib/names';
@@ -33,15 +34,21 @@ const regionIds = REGION_GROUPS.flatMap((g) => g.regions);
 // The static list is the front view's; with scripts the list follows the side the 3D body shows.
 const regionList = regionsForView('front', 'male');
 
-const slim: FinderDisease[] = diseases.map(({ id, name, sex, regions, urgency, pain, symptoms: own }) => ({
+const slim: FinderDisease[] = diseases.map(({ id, name, sex, regions, urgency, pain, course, symptoms: own }) => ({
   id,
   name,
   ...(sex ? { sex } : {}),
   regions,
   urgency,
-  pain: pain.map((p) => ({ painType: p.painType })),
+  pain: pain.map(({ painType, severity, onset, duration }) => ({ painType, severity, onset, duration })),
+  ...(course ? { course } : {}),
   symptoms: own.map((s) => ({ symptom: s.symptom })),
 }));
+const bands = [
+  { id: 'mild', range: '0–3' },
+  { id: 'moderate', range: '4–6' },
+  { id: 'severe', range: '7–10' },
+] as const;
 const finderData = {
   diseases: slim,
   regions: Object.fromEntries(regionIds.map((id) => [id, { name: t.terms.regions[id], poster: posterPoint(REGIONS[id]) }])),
@@ -50,6 +57,8 @@ const finderData = {
   symptomOrder: symptomOrder.map((s) => s.id),
   departments: Object.fromEntries(diseases.map((d) => [d.id, d.departments.slice(0, 2).map((dep) => t.terms.departments[dep]).join(' · ')])),
   urgency: t.terms.urgency,
+  painLevel: t.terms.painLevel,
+  duration: t.terms.duration,
   facingHeading: t.terms.facingHeading,
   otherHeading: t.terms.otherHeading,
   strings: f.client,
@@ -126,8 +135,18 @@ const posters = manifest?.body ?? null;
           </div>
           <button type="button" class="edit" data-edit="pain">{f.edit}<span class="visually-hidden">{f.editWhich(f.steps.pain)}</span></button>
         </li>
-        <li data-rail="symptoms" data-status="upcoming">
+        <li data-rail="course" data-status="upcoming">
           <span class="dot" aria-hidden="true"><span class="num">3</span></span>
+          <div class="rail-body">
+            <span class="rail-title">{f.steps.course}</span>
+            <div class="summary" data-summary hidden>
+              <span class="summary-text" data-summary-text></span>
+            </div>
+          </div>
+          <button type="button" class="edit" data-edit="course">{f.edit}<span class="visually-hidden">{f.editWhich(f.steps.course)}</span></button>
+        </li>
+        <li data-rail="symptoms" data-status="upcoming">
+          <span class="dot" aria-hidden="true"><span class="num">4</span></span>
           <div class="rail-body">
             <span class="rail-title">{f.steps.symptoms}</span>
             <div class="summary" data-summary hidden>
@@ -137,7 +156,7 @@ const posters = manifest?.body ?? null;
           <button type="button" class="edit" data-edit="symptoms">{f.edit}<span class="visually-hidden">{f.editWhich(f.steps.symptoms)}</span></button>
         </li>
         <li data-rail="results" data-status="upcoming">
-          <span class="dot" aria-hidden="true"><span class="num">4</span></span>
+          <span class="dot" aria-hidden="true"><span class="num">5</span></span>
           <div class="rail-body">
             <span class="rail-title">{f.steps.results}</span>
           </div>
@@ -244,9 +263,98 @@ const posters = manifest?.body ?? null;
         </div>
       </section>
 
+      <section class="panel" data-panel="course" aria-labelledby="panel-course" hidden>
+        <div class="panel-head">
+          <h2 id="panel-course" tabindex="-1"><span class="num">3</span>{f.steps.course}</h2>
+          <p>{f.course.lede}</p>
+        </div>
+        <div class="course-layout" data-course-layout>
+          <div class="questions">
+            <fieldset class="question">
+              <legend id="q-level">{f.course.level}</legend>
+              <div class="level-row">
+                <div class="level-track">
+                  <input
+                    type="range"
+                    min="0"
+                    max={PAIN_LEVEL_MAX}
+                    step="1"
+                    value="5"
+                    data-level
+                    data-unset="true"
+                    aria-labelledby="q-level"
+                    aria-valuetext={f.course.notSure}
+                  />
+                  <div class="level-ends" aria-hidden="true">
+                    <span>{f.course.ends[0]}</span>
+                    <span>{f.course.ends[1]}</span>
+                  </div>
+                </div>
+                <button type="button" class="choice" data-level-unsure aria-pressed="true">{f.course.notSure}</button>
+              </div>
+              <p class="readout" data-level-readout>{f.client.levelUnset}</p>
+              <ol class="bands" aria-hidden="true">
+                {
+                  bands.map((band) => (
+                    <li data-band={band.id}>
+                      <span class="band-range">{band.range}</span>
+                      {t.terms.painLevel[band.id]}
+                    </li>
+                  ))
+                }
+              </ol>
+            </fieldset>
+            <fieldset class="question">
+              <legend>{f.course.onset}</legend>
+              <div class="choices">
+                {
+                  ONSETS.map((onset) => (
+                    <button type="button" class="choice" data-onset={onset} aria-pressed="false">
+                      {t.terms.onset[onset]}
+                    </button>
+                  ))
+                }
+                <button type="button" class="choice unsure" data-onset="" aria-pressed="true">{f.course.notSure}</button>
+              </div>
+            </fieldset>
+            <section class="urgent" data-urgent aria-labelledby="urgent-title-course" hidden>
+              <h3 id="urgent-title-course" class="urgent-title">
+                <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" fill="#C8352B"></circle>
+                  <path d="M10 5.5v6" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path>
+                  <circle cx="10" cy="14.4" r="1.1" fill="#FFFFFF"></circle>
+                </svg>
+                {f.client.urgentTitle}
+              </h3>
+              <p data-urgent-text></p>
+              <ul class="urgent-list" data-urgent-list></ul>
+              <p class="urgent-action">{f.client.urgentAction}</p>
+              <p>{f.client.urgentNoWait}</p>
+            </section>
+            <fieldset class="question">
+              <legend>{f.course.duration}</legend>
+              <div class="choices">
+                {
+                  DURATIONS.map((duration) => (
+                    <button type="button" class="choice" data-duration={duration} aria-pressed="false">
+                      {t.terms.duration[duration]}
+                    </button>
+                  ))
+                }
+                <button type="button" class="choice unsure" data-duration="" aria-pressed="true">{f.course.notSure}</button>
+              </div>
+            </fieldset>
+          </div>
+          <BodyViewer class="course-viewer" label={f.course.viewerLabel} controls="views" height="var(--course-viewer-height)" />
+        </div>
+        <div class="actions">
+          <button type="button" class="secondary" data-next>{f.client.skip.course}</button>
+        </div>
+      </section>
+
       <section class="panel" data-panel="symptoms" aria-labelledby="panel-symptoms" hidden>
         <div class="panel-head">
-          <h2 id="panel-symptoms" tabindex="-1"><span class="num">3</span>{f.steps.symptoms}</h2>
+          <h2 id="panel-symptoms" tabindex="-1"><span class="num">4</span>{f.steps.symptoms}</h2>
           <p data-symptom-note>{f.client.symptomNote}</p>
         </div>
         <div class="chip-row symptom-chips" role="group" aria-label={f.symptoms.label}>
@@ -269,6 +377,20 @@ const posters = manifest?.body ?? null;
           <h2 id="panel-results" tabindex="-1" data-heading>{f.results.heading}</h2>
           <span>{f.results.order}</span>
         </div>
+
+        <section class="urgent" data-urgent aria-labelledby="urgent-title-results" hidden>
+          <h3 id="urgent-title-results" class="urgent-title">
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+              <circle cx="10" cy="10" r="9" fill="#C8352B"></circle>
+              <path d="M10 5.5v6" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path>
+              <circle cx="10" cy="14.4" r="1.1" fill="#FFFFFF"></circle>
+            </svg>
+            {f.client.urgentTitle}
+          </h3>
+          <p data-urgent-text></p>
+          <ul class="urgent-list" data-urgent-list></ul>
+          <p class="urgent-action">{f.client.urgentAction}</p>
+        </section>
 
         <div class="alarm" role="note" data-alarm hidden>
           <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
@@ -330,6 +452,9 @@ const posters = manifest?.body ?? null;
                         {t.label}
                       </span>
                     ))}
+                    {(['level', 'onset', 'duration'] as const).map((question) => (
+                      <span class="tag" data-tag-course={question} data-on="true" hidden />
+                    ))}
                   </div>
                   <a class="go" href={to(`/disease/${disease.id}/`)}>
                     {f.results.go}<span class="visually-hidden">{f.results.goWhich(shortName(disease.name))}</span> →
@@ -359,6 +484,7 @@ const posters = manifest?.body ?? null;
 
   .finder {
     --viewer-height: 540px;
+    --course-viewer-height: 420px;
     padding-top: 32px;
     padding-bottom: 64px;
     display: grid;
@@ -639,9 +765,12 @@ const posters = manifest?.body ?? null;
     position: absolute;
     left: 12px;
     top: 12px;
+    /* The 男 / 女 switch sits in the top-right corner; a long name wraps instead of running under it. */
+    max-width: calc(100% - 24px - var(--sex-switch, 9.5rem));
     margin: 0;
     padding: 6px 12px;
-    border-radius: 999px;
+    border-radius: 16px;
+    line-height: 1.45;
     background: rgb(255 255 255 / 0.94);
     border: 1px solid var(--line);
     font-size: 13px;
@@ -1028,6 +1157,309 @@ const posters = manifest?.body ?? null;
     transform: scale(0.98);
   }
 
+
+  .course-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
+    gap: 24px;
+    align-items: start;
+  }
+
+  .course-layout[data-viewer='false'] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .course-layout[data-viewer='false'] :global(.course-viewer) {
+    display: none;
+  }
+
+  .course-layout :global(.course-viewer) {
+    position: sticky;
+    top: 92px;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+  }
+
+  .questions {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    min-width: 0;
+  }
+
+  .question {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .question legend {
+    padding: 0;
+    margin-bottom: 10px;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .level-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .level-track {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .level-ends {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  input[type='range'] {
+    --fill: 50%;
+    width: 100%;
+    height: 44px;
+    margin: 0;
+    background: transparent;
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+  }
+
+  input[type='range']::-webkit-slider-runnable-track {
+    height: 8px;
+    border-radius: 4px;
+    background: linear-gradient(to right, var(--pain-strong) var(--fill), var(--line-2) var(--fill));
+  }
+
+  input[type='range']::-moz-range-track {
+    height: 8px;
+    border-radius: 4px;
+    background: linear-gradient(to right, var(--pain-strong) var(--fill), var(--line-2) var(--fill));
+  }
+
+  input[type='range']::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 28px;
+    height: 28px;
+    margin-top: -10px;
+    border-radius: 50%;
+    border: 3px solid #ffffff;
+    background: var(--pain-strong);
+    box-shadow: 0 1px 4px rgb(15 42 61 / 0.3);
+    transition: opacity 150ms var(--ease-out);
+  }
+
+  input[type='range']::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 3px solid #ffffff;
+    background: var(--pain-strong);
+    box-shadow: 0 1px 4px rgb(15 42 61 / 0.3);
+  }
+
+  /* 说不清: an empty track with no thumb, so no level looks chosen. */
+  input[type='range'][data-unset='true']::-webkit-slider-runnable-track {
+    background: var(--line-2);
+  }
+
+  input[type='range'][data-unset='true']::-moz-range-track {
+    background: var(--line-2);
+  }
+
+  input[type='range'][data-unset='true']::-webkit-slider-thumb {
+    opacity: 0;
+  }
+
+  input[type='range'][data-unset='true']::-moz-range-thumb {
+    opacity: 0;
+  }
+
+  input[type='range']:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 8px;
+  }
+
+  .readout {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  .readout[data-on='true'] {
+    color: var(--pain-ink);
+  }
+
+  .bands {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .bands li {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: var(--wash);
+    border: 1px solid transparent;
+    font-size: 13px;
+    line-height: 1.45;
+    color: var(--text-2);
+    transition:
+      background-color 150ms var(--ease-out),
+      border-color 150ms var(--ease-out),
+      color 150ms var(--ease-out);
+  }
+
+  .bands li[data-on='true'] {
+    background: var(--pain-wash);
+    border-color: var(--pain-strong);
+    color: var(--soon-ink);
+  }
+
+  .band-range {
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .choice {
+    flex: none;
+    min-height: 44px;
+    padding: 8px 14px;
+    border: 1px solid var(--line-2);
+    border-radius: 12px;
+    background: #ffffff;
+    color: var(--text);
+    font-size: 14px;
+    text-align: left;
+    transition:
+      background-color 150ms var(--ease-out),
+      border-color 150ms var(--ease-out),
+      color 150ms var(--ease-out),
+      transform 100ms ease-out;
+  }
+
+  .choice:hover {
+    border-color: var(--hover-line);
+    color: var(--ink);
+  }
+
+  .choice:active {
+    transform: scale(0.98);
+  }
+
+  .choice[aria-pressed='true'] {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: #ffffff;
+  }
+
+  .choice.unsure[aria-pressed='true'],
+  [data-level-unsure][aria-pressed='true'] {
+    border-color: var(--accent);
+    background: var(--tint-2);
+    color: var(--link-strong);
+  }
+
+  .urgent {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px 18px;
+    border-radius: 14px;
+    border: 1px solid #f3c9c3;
+    background: var(--red-wash);
+    color: var(--red-text);
+    font-size: 15px;
+    line-height: 1.6;
+    transition:
+      opacity 220ms var(--ease-out),
+      transform 220ms var(--ease-out);
+  }
+
+  @starting-style {
+    .urgent {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+  }
+
+  .urgent[hidden] {
+    display: none;
+  }
+
+  .urgent-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--red-ink);
+  }
+
+  .urgent-title svg {
+    flex: none;
+  }
+
+  .urgent p {
+    margin: 0;
+  }
+
+  .urgent-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+  }
+
+  .urgent-list :global(a) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    font-weight: 600;
+    color: var(--red-ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .urgent-action {
+    font-weight: 700;
+    color: var(--red-ink);
+  }
+
+  .tag[hidden] {
+    display: none;
+  }
+
   .results-head {
     display: flex;
     justify-content: space-between;
@@ -1193,6 +1625,13 @@ const posters = manifest?.body ?? null;
     .region-layout {
       grid-template-columns: minmax(0, 1fr);
     }
+    .course-layout {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .course-layout :global(.course-viewer) {
+      position: static;
+      order: -1;
+    }
     .region-list {
       max-height: none;
       overflow: visible;
@@ -1202,6 +1641,7 @@ const posters = manifest?.body ?? null;
   @media (max-width: 900px) {
     .finder {
       --viewer-height: 340px;
+      --course-viewer-height: 220px;
       grid-template-columns: minmax(0, 1fr);
       padding-top: 12px;
       padding-bottom: 96px;
@@ -1316,6 +1756,22 @@ const posters = manifest?.body ?? null;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 8px;
     }
+    .questions {
+      gap: 18px;
+    }
+    .question legend {
+      font-size: 16px;
+    }
+    .bands {
+      gap: 6px;
+    }
+    .bands li {
+      padding: 6px 8px;
+      font-size: 12px;
+    }
+    .choice {
+      padding: 8px 12px;
+    }
     .pain-words {
       font-size: 14px;
     }
@@ -1397,6 +1853,10 @@ const posters = manifest?.body ?? null;
     }
     .finder[data-region-sheet='true'] {
       padding-bottom: min(56vh, 460px);
+    }
+    /* The sheet's heading names the picked place, so the label over the body would only cover it. */
+    .finder[data-region-sheet='true'] .picked[data-on='true'] {
+      display: none;
     }
     .sheet-grip {
       display: block;

@@ -171,7 +171,7 @@ export const terms = {
   duration: {
     minutes: '不到一小时',
     hours: '几个小时',
-    days: '1–3 天',
+    days: '几天（不到一周）',
     weeks: '一周以上',
     months: '一个月以上，反反复复',
   } satisfies Record<Duration, string> as Record<Duration, string>,

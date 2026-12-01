@@ -1,5 +1,5 @@
 import { REGION_GROUPS, type RegionGroupId } from './finder-regions';
-import { DURATIONS, ONSETS, PAIN_LEVEL_MAX, type Duration, type Onset, type PainCourse, type RegionId, type Urgency } from './types';
+import { DURATIONS, ONSETS, PAIN_LEVEL_MAX, type Duration, type Onset, type PainCourse, type Pattern, type RegionId, type Urgency } from './types';
 
 /** What someone said about their own pain. Each answer is left out when they chose "说不清" (cannot say). */
 export interface CourseAnswer {
@@ -23,6 +23,15 @@ export type PainLevelBand = 'mild' | 'moderate' | 'severe';
 
 export function painLevelBand(level: number): PainLevelBand {
   return level <= 3 ? 'mild' : level <= 6 ? 'moderate' : 'severe';
+}
+
+/**
+ * How the 3D body shows a level: the region glows brighter and breathes faster as the level rises. The steady glow's
+ * breath is a quarter of its brightness, so a low level stays a dim, slow swell. Unanswered sits between 3 and 7.
+ */
+export function courseGlow(region: RegionId, level: number | undefined): Pattern {
+  const u = level === undefined ? 0.45 : level / PAIN_LEVEL_MAX;
+  return { kind: 'steady', region, level: 0.25 + 0.75 * u, breatheSec: 4 - 2.6 * u };
 }
 
 export function isPainLevel(value: number): boolean {
