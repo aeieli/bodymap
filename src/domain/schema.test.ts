@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { CHAPTER_IDS } from './chapters';
 import { loadContent, parseContent } from './schema';
 
 const painType = {
@@ -123,10 +124,24 @@ describe('parseContent', () => {
 });
 
 describe('loadContent', () => {
-  it('parses the shipped seed content with resolvable cross references', () => {
-    const content = loadContent();
-    expect(content.painTypes.length).toBeGreaterThanOrEqual(2);
-    expect(content.diseases.length).toBeGreaterThanOrEqual(2);
-    expect(content.vitals.length).toBeGreaterThanOrEqual(2);
+  const content = loadContent();
+
+  it('parses the shipped content with resolvable cross references', () => {
+    expect(content.painTypes.length).toBeGreaterThan(0);
+    expect(content.diseases.length).toBeGreaterThan(0);
+    expect(content.vitals.length).toBeGreaterThan(0);
+  });
+
+  it('files at least one disease under every chapter', () => {
+    const empty = CHAPTER_IDS.filter((chapter) => !content.diseases.some((d) => d.chapter === chapter));
+    expect(empty).toEqual([]);
+  });
+
+  it('shows referred pain from the heart, gallbladder, kidney, appendix, stomach and pancreas', () => {
+    const referred = content.painTypes.find((p) => p.id === 'referred-pain');
+    const organs = (referred?.variants ?? []).flatMap((v) => (v.pattern.kind === 'referred' ? [v.pattern.sourceMesh] : []));
+    expect(organs).toEqual(
+      expect.arrayContaining(['left_ventricle', 'gallbladder', 'ureter_L', 'vermiform_appendix', 'stomach', 'pancreas']),
+    );
   });
 });

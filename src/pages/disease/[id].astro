@@ -48,7 +48,7 @@ const interactive = painTypes.some((p) => p.pattern.kind === 'tender' || p.patte
   {
     disease.redFlags.length > 0 && (
       <>
-        <h2>出现这些情况请立即就医</h2>
+        <h2>出现这些情况请立即拨打 120 或去急诊</h2>
         <ul>{disease.redFlags.map((s) => <li>{s}</li>)}</ul>
       </>
     )
