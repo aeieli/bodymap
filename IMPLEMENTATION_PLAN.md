@@ -29,8 +29,8 @@
 ## Stage 3: 内容数据
 **Goal**: 约 20 种疼痛术语、约 40 种常见病、约 9 项生命体征，来源于 `research/` 下的调研，转成 `src/content/` 下经 schema 校验的数据。
 **Success Criteria**: 构建时 schema 全部通过；每条都有来源链接；文字为转述而非照抄。
-**Tests**: schema 校验；交叉引用检查。
-**Status**: Not Started
+**Tests**: schema 校验；交叉引用检查（部位、疼痛类型、体征、章节）；每个章节至少一种病；`docs/medical-review.md` 与内容同步。
+**Status**: Complete。26 种疼痛、47 种病、10 项体征。`scripts/content/match-msd.mjs` 生成默沙东链接，`scripts/content/check-copying.mjs` 检查是否照抄中文来源，`scripts/content/medical-review.mjs` 生成给医生的审核清单。上线前需医生按清单审核。
 
 ## Stage 4: 页面与视觉
 **Goal**: 首页（人体 + 部位点选）、疼痛类型页（动画演示）、疾病页（部位、疼痛动画、识别要点、急症信号）、体征页（数值 → 感受 → 设备）。白、天蓝医疗配色，移动端可用，`prefers-reduced-motion` 降级。
