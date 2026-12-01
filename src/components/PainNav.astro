@@ -1,0 +1,121 @@
+---
+import { PAIN_GROUPS } from '../domain/pain-groups';
+import type { PainType } from '../domain/types';
+
+interface Props {
+  painTypes: readonly PainType[];
+  current?: string;
+}
+const { painTypes, current } = Astro.props;
+const byId = new Map(painTypes.map((p) => [p.id, p]));
+// The long middle group reads better as a cloud of chips, as in the design.
+const CHIP_GROUP = '痛起来的感觉';
+---
+
+<nav aria-label="疼痛术语" class="pain-nav">
+  {
+    PAIN_GROUPS.map((group) => (
+      <div class="group">
+        <span class="group-name">{group.zh}</span>
+        <div class:list={['terms', { chips: group.zh === CHIP_GROUP }]}>
+          {group.painTypes.map((id) => (
+            <a href={`/pain/${id}/`} aria-current={id === current ? 'page' : undefined}>
+              {byId.get(id)!.zh}
+            </a>
+          ))}
+        </div>
+      </div>
+    ))
+  }
+</nav>
+
+<style>
+  .pain-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .group {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .group-name {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+    padding: 0 10px 6px;
+  }
+
+  .terms {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .terms a {
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 15px;
+    color: var(--text);
+    transition: background-color 150ms var(--ease-out);
+  }
+
+  .terms a:hover {
+    background: var(--row-hover);
+  }
+
+  .terms.chips {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 0 6px;
+  }
+
+  .terms.chips a {
+    padding: 8px 10px;
+    font-size: 14px;
+    border: 1px solid var(--line);
+  }
+
+  .terms a[aria-current='page'] {
+    background: var(--tint);
+    color: var(--link-strong);
+    font-weight: 600;
+    border-color: var(--tint);
+  }
+
+  @media (max-width: 900px) {
+    .pain-nav {
+      flex-direction: row;
+      gap: 6px;
+      overflow-x: auto;
+      margin: 0 calc(-1 * var(--gutter));
+      padding: 0 var(--gutter) 4px;
+    }
+    .group {
+      flex-direction: row;
+      align-items: center;
+      gap: 6px;
+    }
+    .group-name {
+      display: none;
+    }
+    .terms,
+    .terms.chips {
+      flex-direction: row;
+      flex-wrap: nowrap;
+      gap: 6px;
+      padding: 0;
+    }
+    .terms a,
+    .terms.chips a {
+      flex: none;
+      padding: 10px 12px;
+      font-size: 14px;
+      border: 1px solid var(--line);
+    }
+  }
+</style>
