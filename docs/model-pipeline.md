@@ -219,7 +219,7 @@ After the spline, a few parts still stick out of the female skin by up to 1.5 cm
 
 ### Female anchors and binding
 
-`derive_female.mjs` moves each male anchor with the same spline, which it evaluates from `female-warp.json`. It snaps the anchor to the nearest point of the female skin and moves it 5 mm out along that triangle's normal. The radius is the radius of a disc with the area of the region's male skin patch after the spline. `whole-body` uses the male rule on the female skin.
+`derive_female.mjs` moves each male anchor with the same spline, which it evaluates from `female-warp.json`. It snaps the anchor to the nearest point of the female skin and moves it 5 mm out along that triangle's normal. `breast` is the exception: the spline has no landmarks on the front of the trunk, and the nearest skin point to the moved male anchor lies on the outer edge of the breast, towards the armpit. Its anchor is the front-most female skin vertex within 6 cm sideways and 8 cm up or down of the moved anchor, on the same side of the body, which is the top of the breast. The radius is the radius of a disc with the area of the region's male skin patch after the spline. `whole-body` uses the male rule on the female skin.
 
 The female skin is one mesh, so every region's `skin` list is empty. The viewer's glow is distance-based and does not need skin patches. Each region's `deep` list is the male list plus these female additions, from `FEMALE_DEEP` in `derive_female.mjs`:
 
