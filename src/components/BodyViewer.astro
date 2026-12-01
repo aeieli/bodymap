@@ -13,6 +13,7 @@ interface Props {
   view?: ViewName;
   /** Any CSS length for the 3D stage. */
   height?: string;
+  /** One short line under the canvas; leave it out when the page already says what the viewer shows. */
   caption?: string;
   /** Text alternative for the canvas; defaults to the caption. */
   label?: string;
@@ -54,10 +55,10 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
     <canvas class="fallback" width="640" height="520" data-patterns={JSON.stringify(pattern ? [pattern] : [])} hidden
     ></canvas>
     <p class="status" role="status" aria-live="polite"></p>
-  </div>
 
-  <div class="toolbar">
-    <div class="group" role="group" aria-label="视角">
+    <button type="button" class="chip credit" data-credit aria-label="版权与署名">©</button>
+
+    <div class="views controls" role="group" aria-label="视角">
       {
         views.map(([view, name]) => (
           <button type="button" data-view={view} aria-pressed="false">
@@ -66,32 +67,53 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
         ))
       }
     </div>
-    <div class="group" role="group" aria-label="显示层">
-      {
-        layerNames.map(([layer, name]) => (
-          <button type="button" data-layer={layer} aria-pressed={initialLayers[layer] ? "true" : "false"}>
-            {name}
-          </button>
-        ))
-      }
-    </div>
+
     {
       pressName && (
-        <button type="button" class="press" data-press aria-pressed="false" aria-label={`按压${pressName}`}>
+        <button
+          type="button"
+          class="chip press controls"
+          data-press
+          aria-pressed="false"
+          aria-label={`按压${pressName}`}
+          title={`按住${pressName}的圆圈再松开，或用这个按钮切换按下和松开`}
+        >
           按压
         </button>
       )
     }
+
+    <button type="button" class="chip layers-button controls" data-layers-button>
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <path d="M8 2 14.5 5.5 8 9 1.5 5.5Z"></path>
+        <path d="M1.5 8.25 8 11.75 14.5 8.25"></path>
+        <path d="M1.5 11 8 14.5 14.5 11"></path>
+      </svg>
+      图层
+    </button>
   </div>
 
-  {pressName && <p class="hint">按住{pressName}发光圈处再松开，或用“按压”按钮切换按下和松开。</p>}
+  <div class="popover layers" popover data-layers-panel role="group" aria-label="显示的图层">
+    {
+      layerNames.map(([layer, name]) => (
+        <button type="button" data-layer={layer} aria-pressed={initialLayers[layer] ? 'true' : 'false'}>
+          <span class="check" aria-hidden="true"></span>
+          {name}
+        </button>
+      ))
+    }
+  </div>
+
+  <div class="popover attribution" popover data-credit-panel role="note" aria-label="版权与署名">
+    <p>
+      三维人体模型改编自 <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy">Z-Anatomy</a>（The libre 3D
+      atlas of anatomy，CC BY-SA 4.0）。原始几何数据：BodyParts3D, © The Database Center for Life Science（CC BY
+      4.0）。
+    </p>
+    <p>改编后的模型文件以 CC BY-SA 4.0 发布。<a href="/models/LICENSE.txt">完整许可与署名</a></p>
+  </div>
+
   {caption && <figcaption>{caption}</figcaption>}
-  <p class="attribution">
-    三维人体模型改编自 <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy">Z-Anatomy</a>（CC BY-SA
-    4.0），原始几何数据来自 BodyParts3D, © The Database Center for Life Science（CC BY 4.0）。<a
-      href="/models/LICENSE.txt">许可与署名</a
-    >
-  </p>
 </figure>
 
 <script>
@@ -101,10 +123,40 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
 
   type Config = Required<Pick<BodyViewerOptions, 'pattern' | 'focus'>> & { layers: Layers; view?: ViewName };
 
+  const GAP = 6;
+
+  // Popovers live in the top layer, out of the stage's flow, so they are placed next to the button that opens them.
+  // The native popover gives Esc, outside-click dismissal and focus return.
+  function attachPopover(button: HTMLButtonElement, panel: HTMLElement) {
+    button.popoverTargetElement = panel;
+    const place = () => {
+      const anchor = button.getBoundingClientRect();
+      const box = panel.getBoundingClientRect();
+      const stage = button.closest('.stage')!.getBoundingClientRect();
+      // Open toward the stage's middle so the panel stays over its own viewer.
+      const leftOfCentre = anchor.left + anchor.width / 2 < stage.left + stage.width / 2;
+      const preferred = leftOfCentre ? anchor.left : anchor.right - box.width;
+      const left = Math.min(Math.max(GAP, preferred), innerWidth - box.width - GAP);
+      const below = anchor.bottom + GAP;
+      const top = below + box.height <= innerHeight - GAP ? below : anchor.top - box.height - GAP;
+      panel.style.left = `${left}px`;
+      panel.style.top = `${Math.max(GAP, top)}px`;
+    };
+    const follow = () => place();
+    panel.addEventListener('toggle', (event) => {
+      if ((event as ToggleEvent).newState === 'open') {
+        place();
+        addEventListener('scroll', follow, { passive: true });
+        addEventListener('resize', follow);
+      } else {
+        removeEventListener('scroll', follow);
+        removeEventListener('resize', follow);
+      }
+    });
+  }
+
   function fallback(figure: HTMLElement, message: string) {
     figure.dataset.state = 'fallback';
-    figure.querySelector<HTMLElement>('.toolbar')!.hidden = true;
-    figure.querySelector<HTMLElement>('.hint')?.toggleAttribute('hidden', true);
     figure.querySelector('.status')!.textContent = message;
     const canvas = figure.querySelector<HTMLCanvasElement>('canvas.fallback')!;
     canvas.hidden = false;
@@ -121,7 +173,7 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
 
     const { BodyViewer, webglAvailable } = await import('../client/viewer/body-viewer');
     if (!webglAvailable()) {
-      fallback(figure, '这台设备无法显示三维模型，下面是平面示意图。');
+      fallback(figure, '这台设备无法显示三维模型，这里是平面示意图。');
       return;
     }
     const viewer = new BodyViewer();
@@ -134,7 +186,7 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
       await viewer.mount(canvas, { ...config, onPressChange: showPress });
     } catch (error) {
       viewer.dispose();
-      fallback(figure, '三维模型载入失败，下面是平面示意图。');
+      fallback(figure, '三维模型载入失败，这里是平面示意图。');
       throw error;
     }
 
@@ -166,6 +218,11 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
     figure.dispatchEvent(new CustomEvent('bodyviewer:ready', { detail: viewer, bubbles: true }));
   }
 
+  for (const figure of document.querySelectorAll<HTMLElement>('[data-body-viewer]')) {
+    attachPopover(figure.querySelector('[data-credit]')!, figure.querySelector('[data-credit-panel]')!);
+    attachPopover(figure.querySelector('[data-layers-button]')!, figure.querySelector('[data-layers-panel]')!);
+  }
+
   // three.js and the model load only when a viewer comes near the viewport.
   const nearby = new IntersectionObserver(
     (entries) => {
@@ -188,6 +245,7 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
     --viewer-accent: light-dark(#1f6fa8, #7cc0ec);
     --viewer-accent-wash: light-dark(#e6f2fa, #17324a);
     --viewer-stage: light-dark(#ffffff, #0f1820);
+    --viewer-surface: light-dark(rgb(255 255 255 / 0.9), rgb(21 34 45 / 0.9));
     --viewer-placeholder: light-dark(#e4eef5, #1c2a36);
     margin: 1.5rem 0;
     color: var(--viewer-ink);
@@ -253,7 +311,7 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
     inset: auto 0 0.75rem;
     margin: 0;
     text-align: center;
-    font-size: 0.875rem;
+    font-size: 0.8125rem;
     color: var(--viewer-muted);
   }
 
@@ -262,68 +320,128 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
   }
 
   [data-state='fallback'] .status {
-    inset: 0.75rem 0 auto;
+    inset: 0.75rem 3rem auto;
   }
 
-  .toolbar {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem 1rem;
-    align-items: center;
-    margin-top: 0.75rem;
+  /* Controls float over the canvas corners and appear once the model is ready. */
+  .controls {
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 200ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  .group {
-    display: inline-flex;
-    flex-wrap: wrap;
-    border: 1px solid var(--viewer-line);
-    border-radius: 0.5rem;
-    overflow: hidden;
+  [data-state='ready'] .controls {
+    visibility: visible;
+    opacity: 1;
   }
 
   button {
-    min-height: 2.25rem;
-    padding: 0 0.8rem;
-    border: 0;
     font: inherit;
-    font-size: 0.875rem;
-    color: var(--viewer-muted);
-    background: transparent;
     cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button:focus-visible {
+    outline: 2px solid var(--viewer-accent);
+    outline-offset: 2px;
+  }
+
+  .chip,
+  .views {
+    position: absolute;
+    border: 1px solid var(--viewer-line);
+    border-radius: 999px;
+    background: var(--viewer-surface);
+    color: var(--viewer-muted);
+    font-size: 0.75rem;
+    line-height: 1;
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    min-height: 1.75rem;
+    padding: 0 0.65rem;
     transition:
+      color 150ms ease-out,
       background-color 150ms ease-out,
-      color 150ms ease-out;
+      transform 100ms ease-out;
   }
 
-  .group button + button {
-    box-shadow: inset 1px 0 0 var(--viewer-line);
-  }
-
-  button:hover {
+  .chip:hover {
     color: var(--viewer-ink);
   }
 
-  button[aria-pressed='true'] {
+  .chip:active {
+    transform: scale(0.96);
+  }
+
+  .credit {
+    top: 0.5rem;
+    left: 0.5rem;
+    justify-content: center;
+    width: 1.75rem;
+    padding: 0;
+    font-size: 0.8125rem;
+  }
+
+  .views {
+    top: 0.5rem;
+    right: 0.5rem;
+    display: inline-flex;
+    padding: 2px;
+  }
+
+  .views button {
+    min-height: calc(1.75rem - 6px);
+    padding: 0 0.55rem;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: inherit;
+    font-size: inherit;
+    transition:
+      color 150ms ease-out,
+      background-color 150ms ease-out;
+  }
+
+  .views button:hover {
+    color: var(--viewer-ink);
+  }
+
+  .views button[aria-pressed='true'] {
     color: var(--viewer-accent);
     background: var(--viewer-accent-wash);
     font-weight: 600;
   }
 
-  button:focus-visible {
-    outline: 2px solid var(--viewer-accent);
-    outline-offset: -2px;
+  .views button:focus-visible {
+    outline-offset: 0;
   }
 
-  button:active {
-    transform: scale(0.97);
+  .layers-button {
+    right: 0.5rem;
+    bottom: 0.5rem;
+  }
+
+  .layers-button svg {
+    width: 0.875rem;
+    height: 0.875rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.3;
+    stroke-linejoin: round;
   }
 
   .press {
-    margin-left: auto;
-    min-width: 5.5rem;
-    border-radius: 0.5rem;
-    color: light-dark(#ffffff, #0f1820);
+    left: 0.5rem;
+    bottom: 0.5rem;
+    min-width: 4rem;
+    justify-content: center;
+    border-color: var(--viewer-accent);
     background: var(--viewer-accent);
+    color: light-dark(#ffffff, #0f1820);
     font-weight: 600;
   }
 
@@ -332,35 +450,110 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
   }
 
   .press[aria-pressed='true'] {
-    color: var(--viewer-accent);
     background: var(--viewer-accent-wash);
-    box-shadow: inset 0 0 0 1px var(--viewer-accent);
+    color: var(--viewer-accent);
   }
 
-  .press:focus-visible {
-    outline-offset: 2px;
-  }
-
-  .hint,
-  figcaption {
-    margin: 0.5rem 0 0;
-    font-size: 0.9375rem;
-    color: var(--viewer-muted);
-  }
-
-  figcaption {
+  .popover {
+    position: fixed;
+    inset: auto;
+    margin: 0;
+    border: 1px solid var(--viewer-line);
+    border-radius: 0.625rem;
+    background: light-dark(#ffffff, #15222d);
     color: var(--viewer-ink);
+    box-shadow: 0 8px 24px light-dark(rgb(29 42 54 / 0.12), rgb(0 0 0 / 0.4));
+    opacity: 0;
+    transform: translateY(-4px);
+    transition:
+      opacity 160ms ease-out,
+      transform 160ms ease-out,
+      overlay 160ms allow-discrete,
+      display 160ms allow-discrete;
+  }
+
+  .popover:popover-open {
+    opacity: 1;
+    transform: none;
+  }
+
+  @starting-style {
+    .popover:popover-open {
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+  }
+
+  .layers {
+    display: none;
+    padding: 0.25rem;
+    min-width: 7.5rem;
+  }
+
+  .layers:popover-open {
+    display: grid;
+  }
+
+  .layers button {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2rem;
+    padding: 0 0.625rem;
+    border: 0;
+    border-radius: 0.375rem;
+    background: transparent;
+    color: var(--viewer-ink);
+    font-size: 0.8125rem;
+    text-align: left;
+  }
+
+  .layers button:hover {
+    background: var(--viewer-accent-wash);
+  }
+
+  .layers button:focus-visible {
+    outline-offset: -2px;
+  }
+
+  .check {
+    width: 0.875rem;
+    height: 0.875rem;
+    border: 1.5px solid var(--viewer-muted);
+    border-radius: 0.25rem;
+  }
+
+  .layers button[aria-pressed='true'] .check {
+    border-color: var(--viewer-accent);
+    background:
+      center / 0.625rem no-repeat
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M1.5 5.2 4 7.5 8.5 2.5' fill='none' stroke='white' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"),
+      var(--viewer-accent);
   }
 
   .attribution {
-    margin: 0.5rem 0 0;
+    max-width: min(20rem, calc(100vw - 12px));
+    padding: 0.75rem 0.875rem;
     font-size: 0.75rem;
-    line-height: 1.5;
-    color: var(--viewer-muted);
+    line-height: 1.6;
+  }
+
+  .attribution p {
+    margin: 0;
+  }
+
+  .attribution p + p {
+    margin-top: 0.375rem;
   }
 
   .attribution a {
-    color: inherit;
+    color: var(--viewer-accent);
+  }
+
+  figcaption {
+    margin: 0.5rem 0 0;
+    font-size: 0.875rem;
+    color: var(--viewer-muted);
   }
 
   @keyframes breathe {
@@ -377,7 +570,9 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
       animation: none;
     }
     canvas.gl,
-    .placeholder {
+    .placeholder,
+    .controls,
+    .popover {
       transition: none;
     }
   }

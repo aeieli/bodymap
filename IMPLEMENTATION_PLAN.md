@@ -36,7 +36,7 @@
 **Goal**: 首页（人体 + 部位点选）、疼痛类型页（动画演示）、疾病页（部位、疼痛动画、识别要点、急症信号）、体征页（数值 → 感受 → 设备）。白、天蓝医疗配色，移动端可用，`prefers-reduced-motion` 降级。
 **Success Criteria**: 在 Chrome 里实际打开每类页面，动画正常，无控制台错误；Lighthouse 性能可接受。
 **Tests**: 浏览器验收截图。
-**Status**: Not Started
+**Status**: In Progress。4a 三维查看器已完成：`src/client/viewer/`、`src/components/BodyViewer.astro`、`/dev/pain-gallery/`，说明见 `docs/viewer.md`。页面尚未接入。
 
 ## Stage 5: 部署准备
 **Goal**: 部署说明、sitemap、robots、免责声明。真正部署和绑定域名需要用户确认。

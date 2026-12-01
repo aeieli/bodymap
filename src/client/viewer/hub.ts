@@ -167,12 +167,20 @@ function disposeHub(): void {
   hub = null;
 }
 
+let webgl: boolean | null = null;
+
+/** Probes WebGL 2 once per page and releases the probe context, so twelve viewers do not open twelve contexts. */
 export function webglAvailable(): boolean {
-  try {
-    return document.createElement('canvas').getContext('webgl2') !== null;
-  } catch {
-    return false;
+  if (webgl === null) {
+    try {
+      const context = document.createElement('canvas').getContext('webgl2');
+      context?.getExtension('WEBGL_lose_context')?.loseContext();
+      webgl = context !== null;
+    } catch {
+      webgl = false;
+    }
   }
+  return webgl;
 }
 
 /** Renders `scene` into the top-left corner of the shared canvas and copies that corner onto `target`. */

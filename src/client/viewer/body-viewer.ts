@@ -266,8 +266,6 @@ export class BodyViewer implements Surface {
     this.meshes.clear();
   }
 
-  // Surface
-
   update(dt: number, active: boolean): boolean {
     const animating = active && this.moves();
     if (animating) this.clock += dt;
@@ -300,8 +298,6 @@ export class BodyViewer implements Surface {
     if (!this.context) return;
     drawInto(renderer, this.scene, this.camera, this.context, this.pixelWidth, this.pixelHeight);
   }
-
-  // Frame content
 
   /** Whether the pattern changes on its own right now; a still or idle press pattern needs no frames. */
   private moves(): boolean {
@@ -367,8 +363,6 @@ export class BodyViewer implements Surface {
     const ids = new Set([...(this.pattern ? patternRegions(this.pattern) : []), ...this.extraFocus]);
     return [...ids].map((id) => this.regions[id]);
   }
-
-  // Camera
 
   private reframe(animate: boolean): void {
     this.framing = frameRegions(this.focusRegions(), this.camera.aspect, FOV, this.fixedView ?? undefined);
@@ -440,7 +434,7 @@ export class BodyViewer implements Surface {
     controls.enableDamping = true;
     controls.dampingFactor = 0.12;
     controls.enablePan = false;
-    // The page scrolls under the wheel; ctrl+wheel and trackpad pinch zoom instead, in onWheel.
+    // The page scrolls under the wheel; ctrl+wheel and trackpad pinch zoom instead (the wheel listener in listen()).
     controls.enableZoom = false;
     controls.rotateSpeed = 0.8;
     controls.minDistance = MIN_DISTANCE * 0.8;
@@ -454,8 +448,6 @@ export class BodyViewer implements Surface {
     return controls;
   }
 
-  // Scene
-
   private buildScene(): void {
     const uniforms = createGlowUniforms(THEMES.light.hues);
     this.uniforms = uniforms;
@@ -468,8 +460,8 @@ export class BodyViewer implements Surface {
       muscle: standard({}),
       muscleContext: standard({ transparent: true, depthWrite: false, opacity: 0.28 }),
       // Marked transparent only so it draws after the see-through skin, ribs and lungs instead of under them; it stays
-      // fully opaque and depth-tested, so only opaque layers can hide the source organ.
-      source: standard({ roughness: 0.5, transparent: true, opacity: 1, depthWrite: true }),
+      // fully opaque and depth-tested. Both faces are drawn because the heart chambers are open shells.
+      source: standard({ roughness: 0.5, transparent: true, opacity: 1, depthWrite: true, side: THREE.DoubleSide }),
       organs: new Map(),
     };
     addGlow(materials.skin, uniforms, { rim: 0.55 });
@@ -630,8 +622,6 @@ export class BodyViewer implements Surface {
     ]);
     shadow.needsUpdate = true;
   }
-
-  // Input
 
   private startPress(id: RegionId, point: THREE.Vector3, normal: THREE.Vector3): void {
     this.input = { pressing: id, releasedAtSec: null };
