@@ -47,3 +47,13 @@
 ## Stage 5: 部署准备
 **Goal**: 部署说明、sitemap、robots、免责声明。真正部署和绑定域名需要用户确认。
 **Status**: Not Started
+
+## Stage 4b: 真实页面
+**Goal**: 按 `docs/design/*.dc.html`（Claude Design 画布 https://claude.ai/artifact/7SooUadXHiC2G9mZPwNzdz 的导出）实现首页、按症状查、疾病页、疼痛词典、目录、身体数值页。设计稿里所有 2D 人体剪影都换成 three.js 实时渲染的 3D 模型。查询流程只用大白话和动画，医学术语只作小字。版权收进 © 图标弹层。
+**Success Criteria**: 每类页面桌面和手机在 Chrome 里截图对照设计；控制台无错误；一页只有一个 WebGL 渲染器；减少动态效果时降级。
+**Status**: In Progress
+
+## Stage 4c: 预渲染 3D 动画片段
+**Goal**: 用同一套 3D 引擎离线渲染每种疼痛的循环短片（WebM/MP4 + 海报帧）和人体海报图，供卡片、缩略图和首屏占位使用。
+**Success Criteria**: 一条命令重新生成全部片段；每段不超过 200 KB；清单文件被 schema 校验。
+**Status**: In Progress

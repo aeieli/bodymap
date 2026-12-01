@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>手机 · 首页</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1E6FB0;text-decoration:none}
+input::placeholder{color:#7A8E9E}
+</style>
+</helmet>
+<div style="width: 390px; height: 1480px; box-sizing: border-box; overflow: hidden; font-family: Inter, 'Noto Sans SC', system-ui, sans-serif; color: #0F2A3D; background: #FFFFFF; display: flex; flex-direction: column">
+
+<header style="height: 56px; padding: 0 16px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #E3ECF3">
+<span style="display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700"><svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#E8F3FB"></circle><path d="M5 16h5l2.5-6 4 11 3-8 1.5 3H25" fill="none" stroke="#2B8FD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>身体信号图鉴</span>
+<button type="button" aria-label="打开菜单" style="width: 44px; height: 44px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="#33495A" stroke-width="2" stroke-linecap="round"></path></svg></button>
+</header>
+
+<section style="padding: 24px 16px 20px; background: #F5F9FC; display: flex; flex-direction: column; gap: 16px">
+<h1 style="margin: 0; font-size: 28px; line-height: 1.3; font-weight: 700">哪里不舒服？</h1>
+<label style="display: flex; align-items: center; gap: 10px; height: 52px; padding: 0 16px; background: #FFFFFF; border: 1px solid #C9DCEA; border-radius: 14px">
+<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="#2B8FD6" stroke-width="2"></circle><path d="M20 20l-3.5-3.5" stroke="#2B8FD6" stroke-width="2" stroke-linecap="round"></path></svg>
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">输入症状</span>
+<input type="search" placeholder="输入症状，如 右下腹痛" style="border: 0; outline: 0; background: transparent; font: inherit; font-size: 16px; width: 100%">
+</label>
+<div style="position: relative; height: 380px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E3ECF3; overflow: hidden">
+<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 80px; background: #EEF6FC"></div>
+<svg viewBox="0 0 200 440" width="170" height="360" aria-hidden="true" style="position: absolute; left: 50%; top: 10px; transform: translateX(-50%)">
+<ellipse cx="100" cy="38" rx="25" ry="30" fill="#E4EEF6"></ellipse>
+<rect x="90" y="64" width="20" height="22" rx="8" fill="#E4EEF6"></rect>
+<path d="M56 92 Q100 78 144 92 L150 150 Q146 200 139 232 L137 252 Q100 266 63 252 L61 232 Q54 200 50 150 Z" fill="#E4EEF6"></path>
+<polyline points="54,98 40,170 34,242" fill="none" stroke="#E4EEF6" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<polyline points="146,98 160,170 166,242" fill="none" stroke="#E4EEF6" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<polyline points="82,252 79,340 77,420" fill="none" stroke="#E4EEF6" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<polyline points="118,252 121,340 123,420" fill="none" stroke="#E4EEF6" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<circle cx="100" cy="38" r="5" fill="#BFD8EB"></circle>
+<circle cx="100" cy="128" r="5" fill="#BFD8EB"></circle>
+<circle cx="100" cy="170" r="5" fill="#BFD8EB"></circle>
+<circle cx="72" cy="214" r="22" fill="#F06A3A" fill-opacity="0.25"></circle>
+<circle cx="72" cy="214" r="7" fill="#E0582B"></circle>
+</svg>
+<p style="position: absolute; left: 14px; bottom: 12px; margin: 0; font-size: 12px; color: #5B7183">点圆点选部位</p>
+<button type="button" aria-label="版权与署名" style="position: absolute; right: 10px; bottom: 8px; width: 36px; height: 36px; border-radius: 50%; border: 1px solid #D5E3EE; background: #FFFFFF; display: flex; align-items: center; justify-content: center">
+<svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#5B7183" stroke-width="1.6"></circle><path d="M14.8 9.6a3.4 3.4 0 1 0 0 4.8" fill="none" stroke="#5B7183" stroke-width="1.6" stroke-linecap="round"></path></svg>
+</button>
+</div>
+</section>
+
+<section style="padding: 24px 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<a href="MobileSymptom.dc.html" style="padding: 16px; border-radius: 14px; border: 1px solid #E3ECF3; color: #0F2A3D; display: flex; flex-direction: column; gap: 6px; min-height: 88px"><span style="font-size: 16px; font-weight: 600">按症状</span><span style="font-size: 13px; color: #5B7183; line-height: 1.5">选部位和痛法，看可能的病</span></a>
+<a href="MobileSymptom.dc.html" style="padding: 16px; border-radius: 14px; border: 1px solid #E3ECF3; color: #0F2A3D; display: flex; flex-direction: column; gap: 6px; min-height: 88px"><span style="font-size: 16px; font-weight: 600">按疾病</span><span style="font-size: 13px; color: #5B7183; line-height: 1.5">47 种常见病，13 个系统</span></a>
+<a href="MobileSymptom.dc.html" style="padding: 16px; border-radius: 14px; border: 1px solid #E3ECF3; color: #0F2A3D; display: flex; flex-direction: column; gap: 6px; min-height: 88px"><span style="font-size: 16px; font-weight: 600">疼痛词典</span><span style="font-size: 13px; color: #5B7183; line-height: 1.5">26 个术语，动画对比</span></a>
+<a href="MobileSymptom.dc.html" style="padding: 16px; border-radius: 14px; border: 1px solid #E3ECF3; color: #0F2A3D; display: flex; flex-direction: column; gap: 6px; min-height: 88px"><span style="font-size: 16px; font-weight: 600">身体数值</span><span style="font-size: 13px; color: #5B7183; line-height: 1.5">血压、心律、血氧和手表</span></a>
+</section>
+
+<section style="padding: 0 16px 24px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 18px; font-weight: 700">常见症状</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<a href="MobileSymptom.dc.html" style="padding: 10px 14px; border-radius: 999px; background: #E8F3FB; color: #134E7E; font-size: 14px">胸痛</a>
+<a href="MobileSymptom.dc.html" style="padding: 10px 14px; border-radius: 999px; background: #E8F3FB; color: #134E7E; font-size: 14px">头痛</a>
+<a href="MobileSymptom.dc.html" style="padding: 10px 14px; border-radius: 999px; background: #E8F3FB; color: #134E7E; font-size: 14px">右下腹痛</a>
+<a href="MobileSymptom.dc.html" style="padding: 10px 14px; border-radius: 999px; background: #E8F3FB; color: #134E7E; font-size: 14px">腰痛连到腿</a>
+<a href="MobileSymptom.dc.html" style="padding: 10px 14px; border-radius: 999px; background: #E8F3FB; color: #134E7E; font-size: 14px">头晕</a>
+<a href="MobileSymptom.dc.html" style="padding: 10px 14px; border-radius: 999px; background: #E8F3FB; color: #134E7E; font-size: 14px">心慌</a>
+</div>
+</section>
+
+<section style="margin: 0 16px; padding: 18px; border-radius: 16px; background: #FDF1EF; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 16px; font-weight: 700; color: #8E2219">这些情况直接去急诊或拨打 120</h2>
+<ul style="margin: 0; padding: 0 0 0 18px; font-size: 14px; line-height: 1.7; color: #5A1C16">
+<li>胸口压着痛，休息不缓解，伴出汗</li>
+<li>突然口角歪斜、一侧无力、说话不清</li>
+<li>呼吸困难、嘴唇发紫</li>
+</ul>
+</section>
+
+<footer style="margin-top: auto; padding: 20px 16px; border-top: 1px solid #E3ECF3; background: #F5F9FC; font-size: 12px; color: #5B7183; display: flex; justify-content: space-between; align-items: center">
+<span>医学科普，不能代替医生诊断</span>
+<button type="button" aria-label="版权与署名" style="width: 36px; height: 36px; border-radius: 50%; border: 1px solid #D5E3EE; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#5B7183" stroke-width="1.6"></circle><path d="M14.8 9.6a3.4 3.4 0 1 0 0 4.8" fill="none" stroke="#5B7183" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1480}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

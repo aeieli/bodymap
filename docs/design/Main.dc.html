@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>身体信号图鉴 · 首页</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#1E6FB0;text-decoration:none}a:hover{color:#134E7E}
+.chip:hover{background:#DCEEFA}
+.card:hover{border-color:#9CCBEB}
+.tile:hover{background:#F2F8FD}
+input::placeholder{color:#7A8E9E}
+</style>
+</helmet>
+<div style="font-family: Inter, 'Noto Sans SC', system-ui, sans-serif; color: #0F2A3D; background: #FFFFFF; min-height: 100vh">
+
+<header style="border-bottom: 1px solid #E3ECF3; background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; height: 68px; display: flex; align-items: center; gap: 32px; flex-wrap: wrap">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; color: #0F2A3D">
+<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#E8F3FB"></circle><path d="M5 16h5l2.5-6 4 11 3-8 1.5 3H25" fill="none" stroke="#2B8FD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span style="font-size: 18px; font-weight: 700; letter-spacing: 0.02em">身体信号图鉴</span>
+</a>
+<nav aria-label="主导航" style="display: flex; gap: 4px; flex-wrap: wrap; flex: 1 1 auto">
+<a href="SymptomFinder.dc.html" style="padding: 8px 12px; border-radius: 8px; font-size: 15px; color: #33495A">按部位</a>
+<a href="SymptomFinder.dc.html" style="padding: 8px 12px; border-radius: 8px; font-size: 15px; color: #33495A">按症状</a>
+<a href="Directory.dc.html" style="padding: 8px 12px; border-radius: 8px; font-size: 15px; color: #33495A">按疾病</a>
+<a href="PainType.dc.html" style="padding: 8px 12px; border-radius: 8px; font-size: 15px; color: #33495A">疼痛词典</a>
+<a href="Directory.dc.html" style="padding: 8px 12px; border-radius: 8px; font-size: 15px; color: #33495A">身体数值</a>
+</nav>
+<label style="display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border: 1px solid #D5E3EE; border-radius: 10px; min-width: 240px; background: #F7FAFD">
+<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="#5B7183" stroke-width="2"></circle><path d="M20 20l-3.5-3.5" stroke="#5B7183" stroke-width="2" stroke-linecap="round"></path></svg>
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">搜索症状或疾病</span>
+<input type="search" placeholder="搜索症状或疾病" style="border: 0; outline: 0; background: transparent; font: inherit; font-size: 14px; color: #0F2A3D; width: 100%">
+</label>
+</div>
+</header>
+
+<section style="background: #F5F9FC; border-bottom: 1px solid #E3ECF3">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px 72px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 48px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #1E6FB0; letter-spacing: 0.08em">医学常识 · 把疼痛画出来</p>
+<h1 style="margin: 0; font-size: 46px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">哪里不舒服？<br>先看看身体在说什么</h1>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3D5466; max-width: 30em">点人体上的部位，或者输入症状，查它可能和哪些疾病有关、该挂哪个科、通常要做哪些检查。也可以反过来，从一种病看它一般怎么表现。</p>
+<form style="display: flex; gap: 10px; flex-wrap: wrap">
+<label style="flex: 1 1 280px; display: flex; align-items: center; gap: 10px; height: 56px; padding: 0 18px; background: #FFFFFF; border: 1px solid #C9DCEA; border-radius: 14px">
+<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="#2B8FD6" stroke-width="2"></circle><path d="M20 20l-3.5-3.5" stroke="#2B8FD6" stroke-width="2" stroke-linecap="round"></path></svg>
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">输入症状</span>
+<input type="search" placeholder="例如：右下腹痛、头晕、胸闷" style="border: 0; outline: 0; background: transparent; font: inherit; font-size: 17px; color: #0F2A3D; width: 100%">
+</label>
+<a href="SymptomFinder.dc.html" style="height: 56px; padding: 0 28px; display: flex; align-items: center; border-radius: 14px; background: #1E78C2; color: #FFFFFF; font-size: 17px; font-weight: 600">查一查</a>
+</form>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 13px; color: #5B7183">大家常查</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<a class="chip" href="SymptomFinder.dc.html" style="padding: 8px 14px; border-radius: 999px; background: #E8F3FB; color: #134E7E; font-size: 14px">胸痛</a>
+<a class="chip" href="SymptomFinder.dc.html" style="padding: 8px 14px; border-radius: 999px; background: #E8F3FB; color: #134E7E; font-size: 14px">头痛</a>
+<a class="chip" href="SymptomFinder.dc.html" style="padding: 8px 14px; border-radius: 999px; background: #E8F3FB; color: #134E7E; font-size: 14px">右下腹痛</a>
+<a class="chip" href="SymptomFinder.dc.html" style="padding: 8px 14px; border-radius: 999px; background: #E8F3FB; color: #134E7E; font-size: 14px">腰痛连到腿</a>
+<a class="chip" href="SymptomFinder.dc.html" style="padding: 8px 14px; border-radius: 999px; background: #E8F3FB; color: #134E7E; font-size: 14px">头晕</a>
+<a class="chip" href="SymptomFinder.dc.html" style="padding: 8px 14px; border-radius: 999px; background: #E8F3FB; color: #134E7E; font-size: 14px">心慌</a>
+<a class="chip" href="SymptomFinder.dc.html" style="padding: 8px 14px; border-radius: 999px; background: #E8F3FB; color: #134E7E; font-size: 14px">关节痛</a>
+</div>
+</div>
+</div>
+
+<div style="position: relative; height: 560px; border-radius: 24px; background: #FFFFFF; border: 1px solid #E3ECF3; overflow: hidden">
+<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 120px; background: #EEF6FC"></div>
+<div style="position: absolute; top: 16px; left: 16px; display: flex; gap: 4px; padding: 4px; background: #F2F7FB; border-radius: 10px">
+<button type="button" aria-pressed="true" style="border: 0; font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 7px; background: #FFFFFF; color: #0F2A3D; box-shadow: 0 1px 2px rgba(15,42,61,0.12)">正面</button>
+<button type="button" aria-pressed="false" style="border: 0; font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 7px; background: transparent; color: #5B7183">背面</button>
+</div>
+<button type="button" aria-label="版权与署名" style="position: absolute; right: 14px; bottom: 14px; width: 32px; height: 32px; border-radius: 50%; border: 1px solid #D5E3EE; background: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#5B7183" stroke-width="1.6"></circle><path d="M14.8 9.6a3.4 3.4 0 1 0 0 4.8" fill="none" stroke="#5B7183" stroke-width="1.6" stroke-linecap="round"></path></svg>
+</button>
+<svg viewBox="0 0 200 440" width="250" height="520" role="img" aria-label="人体正面示意图，右下腹在发出疼痛信号" style="position: absolute; left: 50%; top: 24px; transform: translateX(-50%)">
+<defs>
+<radialGradient id="hotA" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#F06A3A" stop-opacity="0.95"></stop><stop offset="55%" stop-color="#F59A6E" stop-opacity="0.45"></stop><stop offset="100%" stop-color="#F59A6E" stop-opacity="0"></stop></radialGradient>
+</defs>
+<ellipse cx="100" cy="38" rx="25" ry="30" fill="#E4EEF6"></ellipse>
+<rect x="90" y="64" width="20" height="22" rx="8" fill="#E4EEF6"></rect>
+<path d="M56 92 Q100 78 144 92 L150 150 Q146 200 139 232 L137 252 Q100 266 63 252 L61 232 Q54 200 50 150 Z" fill="#E4EEF6"></path>
+<polyline points="54,98 40,170 34,242" fill="none" stroke="#E4EEF6" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<polyline points="146,98 160,170 166,242" fill="none" stroke="#E4EEF6" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<polyline points="82,252 79,340 77,420" fill="none" stroke="#E4EEF6" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<polyline points="118,252 121,340 123,420" fill="none" stroke="#E4EEF6" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<path d="M100 96 L100 250" stroke="#D3E2EE" stroke-width="1" stroke-dasharray="2 4"></path>
+<circle cx="100" cy="128" r="5" fill="#BFD8EB"></circle>
+<circle cx="72" cy="214" r="5" fill="#BFD8EB"></circle>
+<circle cx="100" cy="186" r="5" fill="#BFD8EB"></circle>
+<circle cx="80" cy="150" r="5" fill="#BFD8EB"></circle>
+<circle cx="100" cy="38" r="5" fill="#BFD8EB"></circle>
+<circle cx="72" cy="214" r="30" fill="url(#hotA)"></circle>
+<circle cx="72" cy="214" r="22" fill="none" stroke="#F06A3A" stroke-opacity="0.35" stroke-width="1.2"></circle>
+<circle cx="72" cy="214" r="6" fill="#E0582B"></circle>
+</svg>
+<a class="card" href="SymptomFinder.dc.html" style="position: absolute; right: 24px; top: 210px; width: 220px; padding: 16px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E3ECF3; box-shadow: 0 8px 24px rgba(15,42,61,0.08); color: #0F2A3D; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; color: #B4441C; font-weight: 600">右下腹</span>
+<span style="font-size: 15px; font-weight: 600; line-height: 1.5">这里痛，常见于阑尾炎、输尿管结石、妇科急症</span>
+<span style="font-size: 13px; color: #1E6FB0">看可能的原因 →</span>
+</a>
+<p style="position: absolute; left: 24px; bottom: 20px; margin: 0; font-size: 13px; color: #5B7183">点人体上的圆点，看这个位置常见的不适</p>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 24px; display: flex; flex-direction: column; gap: 28px">
+<h2 style="margin: 0; font-size: 28px; font-weight: 700">四种查法</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<a class="card" href="SymptomFinder.dc.html" style="padding: 24px; border-radius: 16px; border: 1px solid #E3ECF3; background: #FFFFFF; color: #0F2A3D; display: flex; flex-direction: column; gap: 12px">
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#E8F3FB"></rect><circle cx="20" cy="12" r="4" fill="none" stroke="#1E78C2" stroke-width="1.8"></circle><path d="M13 30V20a7 7 0 0 1 14 0v10" fill="none" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"></path><circle cx="23" cy="22" r="2.4" fill="#E0582B"></circle></svg>
+<span style="font-size: 18px; font-weight: 600">按部位</span>
+<span style="font-size: 14px; line-height: 1.7; color: #4A6072">在人体图上点一个位置，看这里常见的不适和背后的原因</span>
+</a>
+<a class="card" href="SymptomFinder.dc.html" style="padding: 24px; border-radius: 16px; border: 1px solid #E3ECF3; background: #FFFFFF; color: #0F2A3D; display: flex; flex-direction: column; gap: 12px">
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#E8F3FB"></rect><path d="M11 14h18M11 20h12M11 26h8" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"></path><circle cx="27" cy="25" r="4" fill="none" stroke="#1E78C2" stroke-width="1.8"></circle><path d="M30 28l2.5 2.5" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"></path></svg>
+<span style="font-size: 18px; font-weight: 600">按症状</span>
+<span style="font-size: 14px; line-height: 1.7; color: #4A6072">组合部位、疼痛性质和伴随症状，缩小范围，看该挂哪个科</span>
+</a>
+<a class="card" href="Directory.dc.html" style="padding: 24px; border-radius: 16px; border: 1px solid #E3ECF3; background: #FFFFFF; color: #0F2A3D; display: flex; flex-direction: column; gap: 12px">
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#E8F3FB"></rect><rect x="11" y="11" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"></rect><rect x="21" y="11" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"></rect><rect x="11" y="21" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"></rect><rect x="21" y="21" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"></rect></svg>
+<span style="font-size: 18px; font-weight: 600">按疾病</span>
+<span style="font-size: 14px; line-height: 1.7; color: #4A6072">按身体系统、科室或拼音浏览 47 种常见病，看它通常怎么表现</span>
+</a>
+<a class="card" href="PainType.dc.html" style="padding: 24px; border-radius: 16px; border: 1px solid #E3ECF3; background: #FFFFFF; color: #0F2A3D; display: flex; flex-direction: column; gap: 12px">
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#E8F3FB"></rect><path d="M10 22c3-6 6 6 9 0s6 6 9 0" fill="none" stroke="#E0582B" stroke-width="1.8" stroke-linecap="round"></path><path d="M10 14h20" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"></path></svg>
+<span style="font-size: 18px; font-weight: 600">疼痛词典</span>
+<span style="font-size: 14px; line-height: 1.7; color: #4A6072">放射痛、牵涉痛、绞痛……26 个术语，用动画看清它们的区别</span>
+</a>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 48px 24px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<h2 style="margin: 0; font-size: 28px; font-weight: 700">常见症状</h2>
+<a href="SymptomFinder.dc.html" style="font-size: 15px">全部症状 →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0 0 8px; font-size: 14px; font-weight: 600; color: #5B7183">疼痛</h3>
+<a class="tile" href="SymptomFinder.dc.html" style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 12px; border-radius: 10px; color: #0F2A3D"><span style="font-size: 16px; font-weight: 500">胸痛</span><span style="font-size: 13px; color: #5B7183">心绞痛 · 肋软骨炎 · 反流</span></a>
+<a class="tile" href="SymptomFinder.dc.html" style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 12px; border-radius: 10px; color: #0F2A3D"><span style="font-size: 16px; font-weight: 500">腹痛</span><span style="font-size: 13px; color: #5B7183">胃炎 · 阑尾炎 · 胆结石</span></a>
+<a class="tile" href="SymptomFinder.dc.html" style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 12px; border-radius: 10px; color: #0F2A3D"><span style="font-size: 16px; font-weight: 500">头痛</span><span style="font-size: 13px; color: #5B7183">偏头痛 · 紧张性头痛</span></a>
+<a class="tile" href="SymptomFinder.dc.html" style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 12px; border-radius: 10px; color: #0F2A3D"><span style="font-size: 16px; font-weight: 500">腰背痛</span><span style="font-size: 13px; color: #5B7183">腰肌劳损 · 腰椎间盘突出</span></a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0 0 8px; font-size: 14px; font-weight: 600; color: #5B7183">全身感觉</h3>
+<a class="tile" href="SymptomFinder.dc.html" style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 12px; border-radius: 10px; color: #0F2A3D"><span style="font-size: 16px; font-weight: 500">头晕</span><span style="font-size: 13px; color: #5B7183">高血压 · 耳石症 · 贫血</span></a>
+<a class="tile" href="SymptomFinder.dc.html" style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 12px; border-radius: 10px; color: #0F2A3D"><span style="font-size: 16px; font-weight: 500">心慌</span><span style="font-size: 13px; color: #5B7183">房颤 · 甲亢 · 贫血</span></a>
+<a class="tile" href="SymptomFinder.dc.html" style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 12px; border-radius: 10px; color: #0F2A3D"><span style="font-size: 16px; font-weight: 500">乏力</span><span style="font-size: 13px; color: #5B7183">贫血 · 糖尿病 · 甲减</span></a>
+<a class="tile" href="SymptomFinder.dc.html" style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 12px; border-radius: 10px; color: #0F2A3D"><span style="font-size: 16px; font-weight: 500">睡觉打鼾憋醒</span><span style="font-size: 13px; color: #5B7183">睡眠呼吸暂停</span></a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0 0 8px; font-size: 14px; font-weight: 600; color: #5B7183">手脚与关节</h3>
+<a class="tile" href="SymptomFinder.dc.html" style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 12px; border-radius: 10px; color: #0F2A3D"><span style="font-size: 16px; font-weight: 500">手指发麻</span><span style="font-size: 13px; color: #5B7183">腕管综合征 · 颈椎病</span></a>
+<a class="tile" href="SymptomFinder.dc.html" style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 12px; border-radius: 10px; color: #0F2A3D"><span style="font-size: 16px; font-weight: 500">脚趾突然红肿痛</span><span style="font-size: 13px; color: #5B7183">痛风</span></a>
+<a class="tile" href="SymptomFinder.dc.html" style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 12px; border-radius: 10px; color: #0F2A3D"><span style="font-size: 16px; font-weight: 500">膝盖痛</span><span style="font-size: 13px; color: #5B7183">骨关节炎</span></a>
+<a class="tile" href="SymptomFinder.dc.html" style="display: flex; justify-content: space-between; gap: 12px; padding: 14px 12px; border-radius: 10px; color: #0F2A3D"><span style="font-size: 16px; font-weight: 500">早上脚跟痛</span><span style="font-size: 13px; color: #5B7183">足底筋膜炎</span></a>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 48px 24px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<h2 style="margin: 0; font-size: 28px; font-weight: 700">疼痛词典</h2>
+<a href="PainType.dc.html" style="font-size: 15px">26 个术语 →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+<a class="card" href="PainType.dc.html" style="border-radius: 16px; border: 1px solid #E3ECF3; overflow: hidden; color: #0F2A3D; display: flex; flex-direction: column">
+<div style="height: 150px; background: #F5F9FC; display: flex; align-items: center; justify-content: center">
+<svg width="240" height="110" viewBox="0 0 240 110" aria-hidden="true"><path d="M30 20 C60 40 80 60 110 64 S170 80 210 96" fill="none" stroke="#C9DCEA" stroke-width="10" stroke-linecap="round"></path><circle cx="30" cy="20" r="9" fill="#F06A3A" fill-opacity="0.4"></circle><circle cx="80" cy="54" r="7" fill="#F06A3A" fill-opacity="0.6"></circle><circle cx="130" cy="68" r="11" fill="#F06A3A"></circle><circle cx="130" cy="68" r="20" fill="#F06A3A" fill-opacity="0.15"></circle><circle cx="180" cy="86" r="5" fill="#F06A3A" fill-opacity="0.25"></circle></svg>
+</div>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 18px; font-weight: 600">放射痛</span><span style="font-size: 14px; line-height: 1.7; color: #4A6072">沿一根神经从腰部一路传到脚，像电流顺着线走</span></div>
+</a>
+<a class="card" href="PainType.dc.html" style="border-radius: 16px; border: 1px solid #E3ECF3; overflow: hidden; color: #0F2A3D; display: flex; flex-direction: column">
+<div style="height: 150px; background: #F5F9FC; display: flex; align-items: center; justify-content: center">
+<svg width="240" height="110" viewBox="0 0 240 110" aria-hidden="true"><path d="M70 44c-10-16-34-6-26 12 6 14 26 24 26 24s20-10 26-24c8-18-16-28-26-12z" fill="#B23A48" fill-opacity="0.85"></path><path d="M100 56 Q140 30 176 48" fill="none" stroke="#9AB4C8" stroke-width="1.5" stroke-dasharray="4 5"></path><circle cx="186" cy="54" r="16" fill="#F06A3A" fill-opacity="0.55"></circle><circle cx="186" cy="54" r="28" fill="#F06A3A" fill-opacity="0.15"></circle></svg>
+</div>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 18px; font-weight: 600">牵涉痛</span><span style="font-size: 14px; line-height: 1.7; color: #4A6072">病在心脏，痛却出现在左肩和左臂内侧</span></div>
+</a>
+<a class="card" href="PainType.dc.html" style="border-radius: 16px; border: 1px solid #E3ECF3; overflow: hidden; color: #0F2A3D; display: flex; flex-direction: column">
+<div style="height: 150px; background: #F5F9FC; display: flex; align-items: center; justify-content: center">
+<svg width="240" height="110" viewBox="0 0 240 110" aria-hidden="true"><path d="M20 90 C40 90 46 20 66 20 S86 90 106 90 S126 90 136 90 C156 90 162 20 182 20 S202 90 222 90" fill="none" stroke="#F06A3A" stroke-width="3" stroke-linecap="round"></path><path d="M20 96H222" stroke="#C9DCEA" stroke-width="1"></path></svg>
+</div>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 18px; font-weight: 600">绞痛</span><span style="font-size: 14px; line-height: 1.7; color: #4A6072">一阵一阵，越来越紧又慢慢松开，常见于结石</span></div>
+</a>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 48px 24px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; font-size: 28px; font-weight: 700">身体数值</h2>
+<p style="margin: 0; font-size: 16px; color: #4A6072">血压高了会有什么感觉？手表能发现吗？</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+<a class="card" href="Directory.dc.html" style="padding: 24px; border-radius: 16px; border: 1px solid #E3ECF3; color: #0F2A3D; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 14px; color: #5B7183">血压</span>
+<span style="font-size: 30px; font-weight: 700; font-family: Inter, sans-serif">≥135/85 <span style="font-size: 15px; font-weight: 500; color: #5B7183">mmHg 家庭自测</span></span>
+<span style="font-size: 14px; line-height: 1.7; color: #4A6072">按中国指南，家里反复量到这个数，就要找医生确认是否高血压。多数人没有感觉，有的会后脑勺胀、头晕。</span>
+<span style="display: flex; gap: 8px; flex-wrap: wrap"><span style="font-size: 12px; padding: 4px 10px; border-radius: 6px; background: #EEF3F7; color: #33495A">上臂式血压计：直接测</span><span style="font-size: 12px; padding: 4px 10px; border-radius: 6px; background: #EEF3F7; color: #33495A">Apple Watch：不出数值</span></span>
+</a>
+<a class="card" href="Directory.dc.html" style="padding: 24px; border-radius: 16px; border: 1px solid #E3ECF3; color: #0F2A3D; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 14px; color: #5B7183">心律</span>
+<span style="font-size: 30px; font-weight: 700">不规则</span>
+<span style="font-size: 14px; line-height: 1.7; color: #4A6072">房颤时心跳快慢不齐，有人心慌、胸闷，也有人毫无感觉。手表的心电图功能可以记录一段单导联心电图。</span>
+<span style="display: flex; gap: 8px; flex-wrap: wrap"><span style="font-size: 12px; padding: 4px 10px; border-radius: 6px; background: #EEF3F7; color: #33495A">Apple Watch：心电图、不规则心律提示</span></span>
+</a>
+<a class="card" href="Directory.dc.html" style="padding: 24px; border-radius: 16px; border: 1px solid #E3ECF3; color: #0F2A3D; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 14px; color: #5B7183">血氧</span>
+<span style="font-size: 30px; font-weight: 700; font-family: Inter, sans-serif">SpO₂</span>
+<span style="font-size: 14px; line-height: 1.7; color: #4A6072">偏低时会气短、嘴唇发紫。指夹式血氧仪读数更可靠，手表的血氧读数厂商注明不作医疗用途。</span>
+<span style="display: flex; gap: 8px; flex-wrap: wrap"><span style="font-size: 12px; padding: 4px 10px; border-radius: 6px; background: #EEF3F7; color: #33495A">指夹血氧仪：直接测</span><span style="font-size: 12px; padding: 4px 10px; border-radius: 6px; background: #EEF3F7; color: #33495A">手表：参考</span></span>
+</a>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 80px">
+<div style="border-radius: 20px; background: #FDF1EF; padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#C8352B"></circle><path d="M18 9v12" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"></path><circle cx="18" cy="26.5" r="1.8" fill="#FFFFFF"></circle></svg>
+<h2 style="margin: 0; font-size: 22px; font-weight: 700; color: #8E2219">这些情况别查了，直接去急诊或拨打 120</h2>
+</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px 24px; font-size: 15px; line-height: 1.6; color: #5A1C16">
+<li>胸口压着痛、闷，休息后不缓解，伴出汗</li>
+<li>突然口角歪斜、一侧手脚无力、说话不清</li>
+<li>突然撕裂样的胸背痛</li>
+<li>呼吸困难、嘴唇发紫</li>
+</ul>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #E3ECF3; background: #F5F9FC">
+<div style="max-width: 1200px; margin: 0 auto; padding: 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: #5B7183">
+<span>本站为医学科普，不能代替医生诊断</span>
+<div style="display: flex; align-items: center; gap: 20px">
+<a href="Main.dc.html" style="color: #5B7183">关于</a>
+<a href="Main.dc.html" style="color: #5B7183">内容来源</a>
+<button type="button" aria-label="版权与署名" style="width: 32px; height: 32px; border-radius: 50%; border: 1px solid #D5E3EE; background: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#5B7183" stroke-width="1.6"></circle><path d="M14.8 9.6a3.4 3.4 0 1 0 0 4.8" fill="none" stroke="#5B7183" stroke-width="1.6" stroke-linecap="round"></path></svg>
+</button>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2060}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

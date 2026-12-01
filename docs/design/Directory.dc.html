@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>按疾病浏览</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#1E6FB0;text-decoration:none}a:hover{color:#134E7E}
+button{font:inherit;cursor:pointer}
+.dz:hover{background:#E8F3FB;border-color:#9CCBEB}
+input::placeholder{color:#7A8E9E}
+</style>
+</helmet>
+<div style="font-family: Inter, 'Noto Sans SC', system-ui, sans-serif; color: #0F2A3D; background: #FFFFFF; min-height: 100vh">
+
+<header style="border-bottom: 1px solid #E3ECF3; background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 24px; height: 68px; display: flex; align-items: center; gap: 32px; flex-wrap: wrap">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; color: #0F2A3D">
+<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#E8F3FB"></circle><path d="M5 16h5l2.5-6 4 11 3-8 1.5 3H25" fill="none" stroke="#2B8FD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span style="font-size: 18px; font-weight: 700">身体信号图鉴</span>
+</a>
+<nav aria-label="主导航" style="display: flex; gap: 4px; flex-wrap: wrap">
+<a href="SymptomFinder.dc.html" style="padding: 8px 12px; border-radius: 8px; font-size: 15px; color: #33495A">按部位</a>
+<a href="SymptomFinder.dc.html" style="padding: 8px 12px; border-radius: 8px; font-size: 15px; color: #33495A">按症状</a>
+<a href="Directory.dc.html" aria-current="page" style="padding: 8px 12px; border-radius: 8px; font-size: 15px; color: #134E7E; background: #E8F3FB; font-weight: 600">按疾病</a>
+<a href="PainType.dc.html" style="padding: 8px 12px; border-radius: 8px; font-size: 15px; color: #33495A">疼痛词典</a>
+<a href="Directory.dc.html" style="padding: 8px 12px; border-radius: 8px; font-size: 15px; color: #33495A">身体数值</a>
+</nav>
+</div>
+</header>
+
+<section style="background: #F5F9FC; border-bottom: 1px solid #E3ECF3">
+<div style="max-width: 1240px; margin: 0 auto; padding: 40px 24px 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h1 style="margin: 0; font-size: 36px; font-weight: 700">常见病目录</h1>
+<p style="margin: 0; font-size: 15px; color: #5B7183">47 种家庭常见病，换一个角度找</p>
+</div>
+<label style="display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 14px; border: 1px solid #C9DCEA; border-radius: 12px; min-width: 280px; background: #FFFFFF">
+<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="#5B7183" stroke-width="2"></circle><path d="M20 20l-3.5-3.5" stroke="#5B7183" stroke-width="2" stroke-linecap="round"></path></svg>
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">在目录中搜索</span>
+<input type="search" placeholder="病名或拼音首字母，如 gxy" style="border: 0; outline: 0; background: transparent; font: inherit; font-size: 15px; color: #0F2A3D; width: 100%">
+</label>
+</div>
+<div role="tablist" aria-label="分类方式" style="display: flex; gap: 4px; flex-wrap: wrap; margin-bottom: -1px">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="5">
+<button type="button" role="tab" aria-selected="{{ t.selected }}" onClick="{{ t.pick }}" style="{{ t.style }}">{{ t.label }}</button>
+</sc-for>
+</div>
+</div>
+</section>
+
+<main style="max-width: 1240px; margin: 0 auto; padding: 32px 24px 72px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; gap: 20px; flex-wrap: wrap; font-size: 13px; color: #5B7183; align-items: center">
+<span>{{ hint }}</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #C8352B"></span>有需要立即急诊的信号</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px">
+<sc-for list="{{ groups }}" as="g" hint-placeholder-count="6">
+<section style="border: 1px solid #E3ECF3; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<h2 style="margin: 0; font-size: 17px; font-weight: 700">{{ g.title }}</h2>
+<span style="font-size: 13px; color: #5B7183">{{ g.count }}</span>
+</div>
+<sc-if value="{{ g.hasNote }}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; font-size: 13px; line-height: 1.6; color: #5B7183">{{ g.note }}</p>
+</sc-if>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ g.items }}" as="d" hint-placeholder-count="4">
+<a class="dz" href="Disease.dc.html" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 10px; border: 1px solid #E3ECF3; background: #FFFFFF; color: #0F2A3D; font-size: 14px">{{ d.name }}<sc-if value="{{ d.flag }}" hint-placeholder-val="{{ false }}"><span aria-label="有急症信号" style="width: 7px; height: 7px; border-radius: 50%; background: #C8352B"></span></sc-if></a>
+</sc-for>
+</div>
+</section>
+</sc-for>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { tab: 'system' };
+  }
+  renderVals() {
+    const F = (name) => ({ name: name.replace('!', ''), flag: name.endsWith('!') });
+    const G = (title, names, note) => ({ title, count: names.length + ' 种', items: names.map(F), hasNote: !!note, note: note || '' });
+    const TABS = {
+      system: { label: '身体系统', hint: '按器官系统分 13 类，和家庭医生手册的章节一致', groups: [
+        G('心脏和血管', ['高血压!', '冠心病心绞痛!', '急性心肌梗死!', '房颤!', '主动脉夹层!', '下肢深静脉血栓!']),
+        G('肺和气道', ['普通感冒', '肺炎!', '支气管哮喘!', '慢阻肺!']),
+        G('消化道', ['胃炎!', '消化性溃疡!', '急性阑尾炎!', '胃食管反流', '肠易激综合征']),
+        G('肝胆胰', ['胆囊结石与胆囊炎!', '急性胰腺炎!']),
+        G('肾和尿路', ['肾结石', '尿路感染!']),
+        G('骨、关节和肌肉', ['腰椎间盘突出!', '颈椎病!', '肩周炎', '膝骨关节炎', '痛风', '足底筋膜炎', '网球肘', '腰肌劳损!', '肋软骨炎!']),
+        G('脑和神经', ['偏头痛!', '紧张型头痛!', '脑卒中!', '三叉神经痛', '带状疱疹', '带状疱疹后神经痛', '腕管综合征', '面神经炎!']),
+        G('耳鼻喉', ['耳石症!', '急性中耳炎', '急性扁桃体炎!', '鼻窦炎!']),
+        G('激素和代谢', ['2 型糖尿病!', '甲亢!']),
+        G('眼', ['急性闭角型青光眼!', '结膜炎']),
+        G('血液', ['缺铁性贫血']),
+        G('女性健康', ['痛经']),
+        G('睡眠', ['阻塞性睡眠呼吸暂停'])
+      ] },
+      dept: { label: '挂号科室', hint: '先想好挂哪个科；剧痛、急症直接挂急诊', groups: [
+        G('心血管内科', ['高血压!', '冠心病心绞痛!', '房颤!']),
+        G('急诊', ['急性心肌梗死!', '主动脉夹层!', '脑卒中!', '急性胰腺炎!'], '这些病先到急诊，再由急诊分到专科'),
+        G('消化内科', ['胃炎!', '消化性溃疡!', '胃食管反流', '肠易激综合征']),
+        G('普外科 · 肝胆外科', ['急性阑尾炎!', '胆囊结石与胆囊炎!']),
+        G('泌尿外科', ['肾结石', '尿路感染!']),
+        G('骨科 · 脊柱外科', ['腰椎间盘突出!', '颈椎病!', '肩周炎', '膝骨关节炎', '网球肘', '腰肌劳损!']),
+        G('神经内科', ['偏头痛!', '紧张型头痛!', '三叉神经痛', '面神经炎!', '腕管综合征']),
+        G('皮肤科 · 疼痛科', ['带状疱疹', '带状疱疹后神经痛']),
+        G('呼吸内科', ['肺炎!', '支气管哮喘!', '慢阻肺!', '阻塞性睡眠呼吸暂停']),
+        G('内分泌科', ['2 型糖尿病!', '甲亢!', '痛风']),
+        G('耳鼻喉科', ['耳石症!', '急性中耳炎', '急性扁桃体炎!', '鼻窦炎!']),
+        G('眼科', ['急性闭角型青光眼!', '结膜炎'])
+      ] },
+      pain: { label: '疼痛性质', hint: '按痛起来的样子找，点疼痛名称可以看动画', groups: [
+        G('绞痛 · 一阵一阵', ['肾结石', '胆囊结石与胆囊炎!', '肠易激综合征']),
+        G('放射痛 · 沿神经传', ['腰椎间盘突出!', '颈椎病!']),
+        G('牵涉痛 · 病在内脏痛在体表', ['冠心病心绞痛!', '急性心肌梗死!', '胆囊结石与胆囊炎!', '急性胰腺炎!']),
+        G('撕裂样痛', ['主动脉夹层!']),
+        G('搏动性痛 · 一跳一跳', ['偏头痛!']),
+        G('电击样痛 · 一闪而过', ['三叉神经痛', '带状疱疹后神经痛']),
+        G('烧灼痛', ['胃食管反流', '带状疱疹']),
+        G('压痛 · 按着才痛', ['肋软骨炎!', '足底筋膜炎', '网球肘', '急性阑尾炎!'])
+      ] },
+      urgency: { label: '紧急程度', hint: '同一种病，轻重不同去处不同；以每页的急症信号为准', groups: [
+        G('可能需要立即急诊', ['急性心肌梗死!', '主动脉夹层!', '脑卒中!', '急性胰腺炎!', '急性阑尾炎!', '急性闭角型青光眼!'], '出现急症信号时拨打 120 或直接去急诊'),
+        G('尽快看门诊', ['肾结石', '尿路感染!', '肺炎!', '痛风', '带状疱疹']),
+        G('择期门诊、长期管理', ['高血压!', '2 型糖尿病!', '膝骨关节炎', '腰肌劳损!', '阻塞性睡眠呼吸暂停', '缺铁性贫血'])
+      ] },
+      device: { label: '在家能测', hint: '家用设备或手表能发现线索的病；设备读数不能代替诊断', groups: [
+        G('血压计', ['高血压!'], '上臂式电子血压计直接测数值；Apple Watch 只做高血压提示，不给数值'),
+        G('手表心电图', ['房颤!'], '单导联心电图和不规则心律提示'),
+        G('血糖仪', ['2 型糖尿病!']),
+        G('手表睡眠呼吸提示', ['阻塞性睡眠呼吸暂停'], '提示呼吸紊乱，确诊靠睡眠监测'),
+        G('体温计', ['肺炎!', '尿路感染!', '急性扁桃体炎!'])
+      ] }
+    };
+    const tab = this.state.tab;
+    const cur = TABS[tab];
+    return {
+      hint: cur.hint,
+      groups: cur.groups,
+      tabs: Object.keys(TABS).map((k) => {
+        const on = k === tab;
+        return {
+          label: TABS[k].label, selected: on ? 'true' : 'false',
+          pick: () => this.setState({ tab: k }),
+          style: on
+            ? 'border: 1px solid #E3ECF3; border-bottom-color: #FFFFFF; background: #FFFFFF; color: #0F2A3D; font-weight: 600; font-size: 15px; padding: 12px 20px; border-radius: 12px 12px 0 0; min-height: 44px'
+            : 'border: 1px solid transparent; background: transparent; color: #4A6072; font-size: 15px; padding: 12px 20px; border-radius: 12px 12px 0 0; min-height: 44px'
+        };
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>
