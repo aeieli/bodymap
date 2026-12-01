@@ -1,12 +1,17 @@
 ---
-import Crumbs from '../components/Crumbs.astro';
-import Layout from '../layouts/Layout.astro';
-import { DEPARTMENT_IDS } from '../domain/departments';
-import { loadContent } from '../i18n/content';
-import { REVIEWS } from '../lib/reviews';
-import { CONTACT_EMAIL } from '../lib/structured-data';
+import { langParams, type Locale } from '../../i18n/locales';
+import Crumbs from '../../components/Crumbs.astro';
+import Layout from '../../layouts/Layout.astro';
+import { DEPARTMENT_IDS } from '../../domain/departments';
+import { loadContent } from '../../i18n/content';
+import { REVIEWS } from '../../lib/reviews';
+import { CONTACT_EMAIL } from '../../lib/structured-data';
 
-const { diseases, symptoms, exams, painTypes, vitals } = loadContent('zh');
+export const getStaticPaths = () => langParams();
+
+const { locale } = Astro.props as { locale: Locale };
+
+const { diseases, symptoms, exams, painTypes, vitals } = loadContent(locale);
 const crumbs = [{ name: '关于本站', path: '/about/' }];
 const reviewed = REVIEWS.size;
 ---

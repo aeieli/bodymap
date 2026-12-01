@@ -1,5 +1,7 @@
 ---
 import type { Source } from '../domain/types';
+import { splitLocale } from '../i18n/locales';
+import { ui } from '../i18n/ui';
 
 interface Props {
   sources: readonly Source[];
@@ -8,7 +10,7 @@ interface Props {
 const { sources } = Astro.props;
 ---
 
-<h2>参考来源</h2>
+<h2>{ui(splitLocale(Astro.url.pathname).locale).site.sources.heading}</h2>
 <ul>
   {sources.map((s) => <li><a href={s.url} rel="noopener" target="_blank">{s.title}</a></li>)}
 </ul>

@@ -1,18 +1,23 @@
 ---
-import { ui } from '../../i18n/ui';
-import BodyViewer from '../../components/BodyViewer.astro';
-import PainDemo from '../../components/PainDemo.astro';
-import Layout from '../../layouts/Layout.astro';
-import { finderHref, symptomsAt, type FinderDisease } from '../../domain/finder';
-import { REGION_GROUPS, regionsForView } from '../../domain/finder-regions';
-import { REGIONS } from '../../domain/regions';
-import { loadContent } from '../../i18n/content';
-import { forSex } from '../../domain/sex';
-import { loadClipManifest } from '../../lib/clips';
-import { shortName } from '../../lib/names';
-import { posterPoint } from '../../lib/poster';
+import { langParams, type Locale } from '../../../i18n/locales';
+import { ui } from '../../../i18n/ui';
+import BodyViewer from '../../../components/BodyViewer.astro';
+import PainDemo from '../../../components/PainDemo.astro';
+import Layout from '../../../layouts/Layout.astro';
+import { finderHref, symptomsAt, type FinderDisease } from '../../../domain/finder';
+import { REGION_GROUPS, regionsForView } from '../../../domain/finder-regions';
+import { REGIONS } from '../../../domain/regions';
+import { loadContent } from '../../../i18n/content';
+import { forSex } from '../../../domain/sex';
+import { loadClipManifest } from '../../../lib/clips';
+import { shortName } from '../../../lib/names';
+import { posterPoint } from '../../../lib/poster';
 
-const { diseases, painTypes, symptoms, exams, index } = loadContent('zh');
+export const getStaticPaths = () => langParams();
+
+const { locale } = Astro.props as { locale: Locale };
+
+const { diseases, painTypes, symptoms, exams, index } = loadContent(locale);
 const manifest = loadClipManifest();
 const pickable = painTypes.filter((p) => p.pickable !== undefined).sort((a, b) => a.pickable! - b.pickable!);
 const painById = new Map(painTypes.map((p) => [p.id, p]));
@@ -38,7 +43,7 @@ const slim: FinderDisease[] = diseases.map(({ id, name, sex, regions, urgency, p
 }));
 const finderData = {
   diseases: slim,
-  regions: Object.fromEntries(regionIds.map((id) => [id, { name: ui('zh').terms.regions[id], poster: posterPoint(REGIONS[id]) }])),
+  regions: Object.fromEntries(regionIds.map((id) => [id, { name: ui(locale).terms.regions[id], poster: posterPoint(REGIONS[id]) }])),
   painTypes: Object.fromEntries(pickable.map((p) => [p.id, p.plain.card.join('，')])),
   symptoms: Object.fromEntries(symptomOrder.map((s) => [s.id, s.name])),
   symptomOrder: symptomOrder.map((s) => s.id),
@@ -48,10 +53,10 @@ const finderData = {
       Object.fromEntries(regionIds.map((id) => [id, symptomsAt(id, symptoms, forSex(slim, sex), REGION_SYMPTOMS_SHOWN)])),
     ]),
   ),
-  departments: Object.fromEntries(diseases.map((d) => [d.id, d.departments.slice(0, 2).map((dep) => ui('zh').terms.departments[dep]).join(' · ')])),
-  urgency: ui('zh').terms.urgency,
-  facingHeading: ui('zh').terms.facingHeading,
-  otherHeading: ui('zh').terms.otherHeading,
+  departments: Object.fromEntries(diseases.map((d) => [d.id, d.departments.slice(0, 2).map((dep) => ui(locale).terms.departments[dep]).join(' · ')])),
+  urgency: ui(locale).terms.urgency,
+  facingHeading: ui(locale).terms.facingHeading,
+  otherHeading: ui(locale).terms.otherHeading,
 };
 
 const results = diseases.map((disease) => {
@@ -63,7 +68,7 @@ const results = diseases.map((disease) => {
   return {
     disease,
     why: disease.signs.slice(0, 2).join('；') + '。',
-    departments: disease.departments.slice(0, 2).map((d) => ui('zh').terms.departments[d]).join(' · '),
+    departments: disease.departments.slice(0, 2).map((d) => ui(locale).terms.departments[d]).join(' · '),
     exams: disease.exams.slice(0, 3).map((id) => examById.get(id)!.name).join('、'),
     painTags,
     symptomTags,
@@ -161,17 +166,17 @@ const posters = manifest?.body ?? null;
           </BodyViewer>
           <div class="region-side">
             <div class="region-list" data-region-list>
-              <p class="list-heading" data-list-heading>{ui('zh').terms.facingHeading[regionList.facing]}</p>
+              <p class="list-heading" data-list-heading>{ui(locale).terms.facingHeading[regionList.facing]}</p>
               {
                 REGION_GROUPS.map((group) => {
                   const shown = regionList.groups.find((g) => g.id === group.id)?.regions ?? [];
                   return (
                     <div class="region-group" data-group={group.id} hidden={shown.length === 0}>
-                      <h3>{ui('zh').terms.regionGroups[group.id]}</h3>
+                      <h3>{ui(locale).terms.regionGroups[group.id]}</h3>
                       <div class="chip-row">
                         {shown.map((id) => (
                           <a class="region-chip" href={finderHref({ region: id })} data-region={id}>
-                            {ui('zh').terms.regions[id]}
+                            {ui(locale).terms.regions[id]}
                           </a>
                         ))}
                       </div>
@@ -180,11 +185,11 @@ const posters = manifest?.body ?? null;
                 })
               }
               <div class="region-group other" data-other>
-                <h3 data-other-heading>{ui('zh').terms.otherHeading[regionList.facing]}</h3>
+                <h3 data-other-heading>{ui(locale).terms.otherHeading[regionList.facing]}</h3>
                 <div class="chip-row">
                   {regionList.other.map((id) => (
                     <a class="region-chip" href={finderHref({ region: id })} data-region={id}>
-                      {ui('zh').terms.regions[id]}
+                      {ui(locale).terms.regions[id]}
                     </a>
                   ))}
                 </div>
@@ -295,7 +300,7 @@ const posters = manifest?.body ?? null;
                   <div class="result-title">
                     <h3>{shortName(disease.name)}</h3>
                     <span class="pill" data-urgency={disease.urgency}>
-                      {ui('zh').terms.urgency[disease.urgency]}
+                      {ui(locale).terms.urgency[disease.urgency]}
                     </span>
                   </div>
                   <span class="match" data-match />
@@ -352,7 +357,7 @@ const posters = manifest?.body ?? null;
 </Layout>
 
 <script>
-  import '../../client/pages/finder';
+  import '../../../client/pages/finder';
 </script>
 
 <style>

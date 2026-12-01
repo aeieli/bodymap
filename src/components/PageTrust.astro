@@ -1,25 +1,29 @@
 ---
-import { chineseDate, lastModified } from '../lib/lastmod';
+import { localePath, splitLocale } from '../i18n/locales';
+import { ui } from '../i18n/ui';
+import { lastModified } from '../lib/lastmod';
 import { REVIEWS } from '../lib/reviews';
 
 // The page's last content change and its review status, read from the same records as the structured data.
 const path = Astro.url.pathname;
 const date = lastModified(path);
 const review = REVIEWS.get(path);
+const { locale } = splitLocale(path);
+const t = ui(locale).site.trust;
 ---
 
 <p class="trust">
-  {date && <span>最后更新：<time datetime={date}>{chineseDate(date)}</time></span>}
+  {date && <span>{t.updated}<time datetime={date}>{t.date(date)}</time></span>}
   {
     review ? (
       <span>
-        审核：{review.name}（{review.credential}），<time datetime={review.date}>{chineseDate(review.date)}</time>
+        {t.reviewedBy(review.name, review.credential)}<time datetime={review.date}>{t.date(review.date)}</time>
       </span>
     ) : (
-      <span>本页内容尚待医生审核</span>
+      <span>{t.notReviewed}</span>
     )
   }
-  <a href="/about/#method">这些内容是怎么写的</a>
+  <a href={localePath(locale, '/about/#method')}>{t.method}</a>
 </p>
 
 <style>

@@ -1,31 +1,33 @@
 ---
-import { ui } from '../../i18n/ui';
-import BodyViewer from '../../components/BodyViewer.astro';
-import PageTrust from '../../components/PageTrust.astro';
-import SourcesLine from '../../components/SourcesLine.astro';
-import Layout from '../../layouts/Layout.astro';
-import { loadContent } from '../../i18n/content';
-import type { Vital } from '../../domain/types';
-import { shortName } from '../../lib/names';
-import { vitalDescription, vitalTitle } from '../../lib/seo';
+import { localizedPaths, type Locale } from '../../../i18n/locales';
+import { ui } from '../../../i18n/ui';
+import BodyViewer from '../../../components/BodyViewer.astro';
+import PageTrust from '../../../components/PageTrust.astro';
+import SourcesLine from '../../../components/SourcesLine.astro';
+import Layout from '../../../layouts/Layout.astro';
+import { loadContent } from '../../../i18n/content';
+import type { Vital } from '../../../domain/types';
+import { shortName } from '../../../lib/names';
+import { seo } from '../../../lib/seo';
 
 export function getStaticPaths() {
-  return loadContent('zh').vitals.map((vital) => ({ params: { id: vital.id }, props: { vital } }));
+  return localizedPaths((locale) => loadContent(locale).vitals.map((vital) => ({ params: { id: vital.id }, props: { vital } })));
 }
 
 interface Props {
+  locale: Locale;
   vital: Vital;
 }
 
-const { vital } = Astro.props;
-const { diseases } = loadContent('zh');
+const { vital, locale } = Astro.props;
+const { diseases } = loadContent(locale);
 const related = diseases.filter((d) => d.vitals.includes(vital.id));
 // Open on the first band people feel, since a band with no feelings lights nothing on the body.
 const start = Math.max(0, vital.bands.findIndex((b) => b.regions.length > 0));
-const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map((id) => ui('zh').terms.regions[id]).join('、') }));
+const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map((id) => ui(locale).terms.regions[id]).join('、') }));
 ---
 
-<Layout title={vitalTitle(vital)} description={vitalDescription(vital)} current="vital"
+<Layout title={seo(locale).vitalTitle(vital)} description={seo(locale).vitalDescription(vital)} current="vital"
   type="article"
   crumbs={[{ name: '身体数值', path: '/vitals/' }, { name: vital.name, path: `/vital/${vital.id}/` }]}
   schema={{ type: 'MedicalWebPage', sources: vital.sources }}
@@ -48,7 +50,7 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
               <button type="button" role="radio" class="band" data-band={i} data-severity={band.severity} aria-checked={i === start ? 'true' : 'false'}>
                 <span class="band-top">
                   <span class="band-label">{band.label}</span>
-                  <span class="sev">{ui('zh').terms.severity[band.severity]}</span>
+                  <span class="sev">{ui(locale).terms.severity[band.severity]}</span>
                 </span>
                 <span class="band-range">{band.range}</span>
                 <span class="band-feel">{band.feelings.join('、')}</span>
@@ -128,8 +130,8 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
 </Layout>
 
 <script>
-  import { whenViewer } from '../../client/viewer-ready';
-  import type { RegionId } from '../../domain/types';
+  import { whenViewer } from '../../../client/viewer-ready';
+  import type { RegionId } from '../../../domain/types';
 
   const { bands, start } = JSON.parse(document.getElementById('vital-bands')!.textContent!) as {
     bands: { regions: RegionId[]; where: string }[];

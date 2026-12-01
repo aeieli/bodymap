@@ -4,19 +4,24 @@ import { GAP_MS, push, readToken, selectUrls, SITE } from './baidu-push.mjs';
 const entry = (path: string, lastmod: string | null) => ({ loc: `${SITE}${path}`, lastmod });
 
 describe('selectUrls', () => {
-  const entries = [entry('/', null), entry('/disease/a/', '2026-12-01'), entry('/disease/b/', '2026-12-05'), entry('/symptom/c/', '2026-11-20')];
+  const entries = [entry('/zh/', null), entry('/zh/disease/a/', '2026-12-01'), entry('/zh/disease/b/', '2026-12-05'), entry('/zh/symptom/c/', '2026-11-20')];
 
   it('skips what was sent unless its content changed since, keeping sitemap order', () => {
     const sent = new Map([
-      [`${SITE}/disease/a/`, '2026-12-01'],
-      [`${SITE}/disease/b/`, '2026-12-01'],
+      [`${SITE}/zh/disease/a/`, '2026-12-01'],
+      [`${SITE}/zh/disease/b/`, '2026-12-01'],
     ]);
-    expect(selectUrls(entries, { sent, limit: 10 }).map((e) => e.loc)).toEqual([`${SITE}/`, `${SITE}/disease/b/`, `${SITE}/symptom/c/`]);
+    expect(selectUrls(entries, { sent, limit: 10 }).map((e) => e.loc)).toEqual([`${SITE}/zh/`, `${SITE}/zh/disease/b/`, `${SITE}/zh/symptom/c/`]);
   });
 
   it('keeps to --since and --limit', () => {
-    expect(selectUrls(entries, { sent: new Map(), since: '2026-12-01', limit: 2 }).map((e) => e.loc)).toEqual([`${SITE}/disease/a/`, `${SITE}/disease/b/`]);
+    expect(selectUrls(entries, { sent: new Map(), since: '2026-12-01', limit: 2 }).map((e) => e.loc)).toEqual([`${SITE}/zh/disease/a/`, `${SITE}/zh/disease/b/`]);
     expect(selectUrls(entries, { sent: new Map(), limit: 1 })).toHaveLength(1);
+  });
+
+  it('pushes only the Chinese pages', () => {
+    const mixed = [entry('/', null), entry('/disease/a/', '2026-12-01'), ...entries];
+    expect(selectUrls(mixed, { sent: new Map(), limit: 10 }).map((e) => e.loc)).toEqual(entries.map((e) => e.loc));
   });
 });
 

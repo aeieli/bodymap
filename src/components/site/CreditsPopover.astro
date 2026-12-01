@@ -1,25 +1,30 @@
 ---
 // The one place attribution appears on a page; every © button opens it.
+import { localePath, splitLocale } from '../../i18n/locales';
+import { ui } from '../../i18n/ui';
+
+const { locale } = splitLocale(Astro.url.pathname);
+const t = ui(locale).site.credits;
 ---
 
 <div id="credits" class="credits" popover role="dialog" aria-labelledby="credits-title">
   <div class="head">
-    <h2 id="credits-title">版权与署名</h2>
-    <button type="button" class="icon-button" popovertarget="credits" popovertargetaction="hide" aria-label="关闭">
+    <h2 id="credits-title">{t.button}</h2>
+    <button type="button" class="icon-button" popovertarget="credits" popovertargetaction="hide" aria-label={t.close}>
       <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
     </button>
   </div>
   <section>
-    <h3>三维人体模型</h3>
-    <p>改编自 Z-Anatomy，CC BY-SA 4.0；原始几何数据 BodyParts3D © DBCLS，CC BY 4.0。本站做了筛选、减面和格式转换。</p>
+    <h3>{t.modelHeading}</h3>
+    <p>{t.modelText}</p>
   </section>
   <section>
-    <h3>文字内容</h3>
-    <p>本站转述整理，每页的参考来源列在内容来源页。</p>
+    <h3>{t.textHeading}</h3>
+    <p>{t.textText}</p>
   </section>
   <div class="links">
-    <a href="/models/LICENSE.txt">许可全文</a>
-    <a href="/credits/">内容来源</a>
+    <a href="/models/LICENSE.txt">{t.license}</a>
+    <a href={localePath(locale, '/credits/')}>{t.sources}</a>
   </div>
 </div>
 

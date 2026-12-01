@@ -37,4 +37,9 @@ describe('interface dictionaries', () => {
     const en = ui('en').terms.regions;
     expect(REGION_IDS.map((id) => en[id]).filter((name) => /quadrant|epigastri|suprapubic|occiput|dermatome|umbilic/i.test(name))).toEqual([]);
   });
+
+  it('write dates the way each language does', () => {
+    expect(ui('zh').site.trust.date('2026-12-01')).toBe('2026年12月1日');
+    expect(ui('en').site.trust.date('2026-12-01')).toBe('December 1, 2026');
+  });
 });

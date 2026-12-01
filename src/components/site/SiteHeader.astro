@@ -1,5 +1,7 @@
 ---
+import { LOCALES, localePath, splitLocale } from '../../i18n/locales';
 import { ui } from '../../i18n/ui';
+import LanguageSwitcher from './LanguageSwitcher.astro';
 import { NAV, type Section } from './nav';
 import Search from './Search.astro';
 
@@ -7,43 +9,49 @@ interface Props {
   current?: Section;
 }
 const { current } = Astro.props;
+const { locale } = splitLocale(Astro.url.pathname);
+const t = ui(locale);
+const href = (path: string) => localePath(locale, path);
+const siteName = LOCALES[locale].siteName;
 ---
 
 <header class="site-header">
   <div class="wrap bar">
-    <a href="/" class="brand">
+    <a href={href('/')} class="brand">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
         <circle cx="15" cy="15" r="14" fill="#E8F3FB"></circle>
         <path d="M5 16h5l2.5-6 4 11 3-8 1.5 3H25" fill="none" stroke="#2B8FD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
       </svg>
-      <span>身体信号图鉴</span>
+      <span>{siteName}</span>
     </a>
-    <nav aria-label="主导航" class="nav">
-      {NAV.map((item) => <a href={item.href} aria-current={item.section === current ? 'page' : undefined}>{ui('zh').terms.nav[item.section]}</a>)}
+    <nav aria-label={t.site.mainNav} class="nav">
+      {NAV.map((item) => <a href={href(item.href)} aria-current={item.section === current ? 'page' : undefined}>{t.terms.nav[item.section]}</a>)}
     </nav>
     <div class="header-search">
-      <Search id="header-search" placeholder="搜索症状或疾病" />
+      <Search id="header-search" placeholder={t.site.search.placeholder} />
     </div>
-    <button type="button" class="icon-button menu-button" popovertarget="site-menu" aria-label="打开菜单">
+    <LanguageSwitcher id="header-lang" />
+    <button type="button" class="icon-button menu-button" popovertarget="site-menu" aria-label={t.site.openMenu}>
       <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
     </button>
   </div>
-  <div id="site-menu" class="menu" popover aria-label="菜单">
+  <div id="site-menu" class="menu" popover aria-label={t.site.menu}>
     <div class="menu-head">
-      <span>身体信号图鉴</span>
-      <button type="button" class="icon-button" popovertarget="site-menu" popovertargetaction="hide" aria-label="关闭菜单">
+      <span>{siteName}</span>
+      <button type="button" class="icon-button" popovertarget="site-menu" popovertargetaction="hide" aria-label={t.site.closeMenu}>
         <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
       </button>
     </div>
-    <Search id="menu-search" placeholder="输入症状，如 右下腹痛" />
-    <nav aria-label="主导航（菜单）">
-      <a href="/">首页</a>
-      {NAV.map((item) => <a href={item.href} aria-current={item.section === current ? 'page' : undefined}>{ui('zh').terms.nav[item.section]}</a>)}
-      <a href="/symptoms/">常见症状</a>
-      <a href="/departments/">挂号科室</a>
-      <a href="/exams/">医院检查</a>
-      <a href="/about/">关于本站</a>
-      <a href="/credits/">内容来源</a>
+    <Search id="menu-search" placeholder={t.site.search.menuPlaceholder} />
+    <LanguageSwitcher id="menu-lang" inline />
+    <nav aria-label={t.site.menuNav}>
+      <a href={href('/')}>{t.site.home}</a>
+      {NAV.map((item) => <a href={href(item.href)} aria-current={item.section === current ? 'page' : undefined}>{t.terms.nav[item.section]}</a>)}
+      <a href={href('/symptoms/')}>{t.site.links.symptoms}</a>
+      <a href={href('/departments/')}>{t.site.links.departments}</a>
+      <a href={href('/exams/')}>{t.site.links.exams}</a>
+      <a href={href('/about/')}>{t.site.links.about}</a>
+      <a href={href('/credits/')}>{t.site.links.credits}</a>
     </nav>
   </div>
 </header>

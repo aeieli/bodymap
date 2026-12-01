@@ -9,7 +9,7 @@ import { loadContent } from '../../i18n/content';
 import type { Pattern, RegionId } from '../../domain/types';
 import { symptomLanding } from '../../lib/landing';
 import { shortName } from '../../lib/names';
-import { symptomHeading } from '../../lib/seo';
+import { seo } from '../../lib/seo';
 
 interface Card {
   /** Pieces the title may wrap between, so a line never breaks inside a word. */
@@ -43,7 +43,7 @@ for (const s of content.symptoms) {
   const page = symptomLanding(s, content);
   const names = page.diseases.map((d) => shortName(d.name));
   cards[`symptom/${s.id}`] = {
-    title: [s.name, symptomHeading(s).slice(s.name.length)],
+    title: [s.name, seo('zh').symptomHeading(s).slice(s.name.length)],
     lines: [`可能和${join(names, 3)}有关`, `挂号：${join(page.departments.map((t) => ui('zh').terms.departments[t.item.id]), 2)}`],
     urgent: page.diseases.some((d) => d.urgency === 'emergency') ? '有的情况要马上急诊' : null,
     regions: [...s.regions],

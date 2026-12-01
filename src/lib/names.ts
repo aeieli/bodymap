@@ -1,14 +1,17 @@
-/** A disease name without its bracketed alias: 肾结石（肾绞痛） -> 肾结石. */
-export function shortName(zh: string): string {
-  return zh.replace(/（.*）$/, '');
+// Names carry an alias in a trailing bracket, full-width in Chinese and ASCII elsewhere: 肾结石（肾绞痛）, Kidney stones (renal colic).
+const TRAILING = /\s*[（(]([^（）()]*)[）)]$/;
+
+/** A name without its bracketed alias: 肾结石（肾绞痛） -> 肾结石. */
+export function shortName(name: string): string {
+  return name.replace(TRAILING, '');
 }
 
-/** The bracketed alias of a disease name, if any: 肾结石（肾绞痛） -> 肾绞痛. */
-export function aliasName(zh: string): string | null {
-  return /（(.*)）$/.exec(zh)?.[1] ?? null;
+/** The bracketed alias of a name, if any: 肾结石（肾绞痛） -> 肾绞痛. */
+export function aliasName(name: string): string | null {
+  return TRAILING.exec(name)?.[1] ?? null;
 }
 
 /** A content sentence without a trailing bracketed aside, for compact lists. */
 export function withoutAside(text: string): string {
-  return text.replace(/（[^）]*）$/, '');
+  return text.replace(TRAILING, '');
 }

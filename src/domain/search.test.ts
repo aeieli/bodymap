@@ -5,7 +5,7 @@ import { loadContent } from '../i18n/content';
 import { buildSearchIndex, search, searchTarget } from './search';
 
 const content = loadContent('zh');
-const entries = buildSearchIndex(content, content.index, (id) => ui('zh').terms.chapters[id as ChapterId]);
+const entries = buildSearchIndex(content, content.index, (id) => ui('zh').terms.chapters[id as ChapterId], 'zh');
 const top = (text: string, n = 3) => search(entries, text).slice(0, n).map((e) => `${e.kind}:${e.id}`);
 
 describe('search', () => {
@@ -21,12 +21,12 @@ describe('search', () => {
 
   it('finds a disease by a name inside its brackets and links to its page', () => {
     const [hit] = search(entries, '冻结肩');
-    expect(hit).toMatchObject({ kind: 'disease', id: 'frozen-shoulder', href: '/disease/frozen-shoulder/' });
+    expect(hit).toMatchObject({ kind: 'disease', id: 'frozen-shoulder', href: '/zh/disease/frozen-shoulder/' });
   });
 
   it('lists an exact symptom before diseases that merely contain the word', () => {
     expect(top('头痛', 1)).toEqual(['symptom:headache']);
-    expect(search(entries, '头痛')[0]?.href).toBe('/find/?s=headache');
+    expect(search(entries, '头痛')[0]?.href).toBe('/zh/find/?s=headache');
     expect(top('下腹痛', 1)).toEqual(['symptom:lower-abdominal-pain']);
   });
 
@@ -42,12 +42,27 @@ describe('search', () => {
 
 describe('searchTarget', () => {
   it('opens the finder on a symptom someone typed in their own words', () => {
-    expect(searchTarget(entries, '右下腹痛了两天')).toBe('/find/?s=rlq-pain');
-    expect(searchTarget(entries, '右下腹痛')).toBe('/find/?s=rlq-pain');
+    expect(searchTarget(entries, '右下腹痛了两天')).toBe('/zh/find/?s=rlq-pain');
+    expect(searchTarget(entries, '右下腹痛')).toBe('/zh/find/?s=rlq-pain');
   });
 
   it('opens a disease page for a disease name and gives up on gibberish', () => {
-    expect(searchTarget(entries, '肾结石')).toBe('/disease/kidney-stone/');
+    expect(searchTarget(entries, '肾结石')).toBe('/zh/disease/kidney-stone/');
     expect(searchTarget(entries, 'zzzz')).toBeNull();
+  });
+});
+
+describe('English search', () => {
+  const en = loadContent('en');
+  const english = buildSearchIndex(en, en.index, (id) => ui('en').terms.chapters[id as ChapterId], 'en');
+
+  it('finds symptoms by everyday words and links to the English finder', () => {
+    expect(searchTarget(english, 'chest pain')).toBe('/find/?s=chest-pain');
+    expect(search(english, 'Tummy ache').some((e) => e.kind === 'symptom')).toBe(true);
+  });
+
+  it('finds a disease by its everyday name or the term in brackets', () => {
+    expect(searchTarget(english, 'heart attack')).toBe('/disease/myocardial-infarction/');
+    expect(searchTarget(english, 'renal colic')).toBe('/disease/kidney-stone/');
   });
 });

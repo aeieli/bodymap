@@ -1,11 +1,16 @@
 ---
-import { ui } from '../../i18n/ui';
-import PainDemo from '../../components/PainDemo.astro';
-import Layout from '../../layouts/Layout.astro';
-import { PAIN_GROUPS } from '../../domain/pain-groups';
-import { loadContent } from '../../i18n/content';
+import { langParams, type Locale } from '../../../i18n/locales';
+import { ui } from '../../../i18n/ui';
+import PainDemo from '../../../components/PainDemo.astro';
+import Layout from '../../../layouts/Layout.astro';
+import { PAIN_GROUPS } from '../../../domain/pain-groups';
+import { loadContent } from '../../../i18n/content';
 
-const { painTypes, index } = loadContent('zh');
+export const getStaticPaths = () => langParams();
+
+const { locale } = Astro.props as { locale: Locale };
+
+const { painTypes, index } = loadContent(locale);
 const byId = new Map(painTypes.map((p) => [p.id, p]));
 ---
 
@@ -24,7 +29,7 @@ const byId = new Map(painTypes.map((p) => [p.id, p]));
     {
       PAIN_GROUPS.map((group) => (
         <section>
-          <h2>{ui('zh').terms.painGroups[group.id]}</h2>
+          <h2>{ui(locale).terms.painGroups[group.id]}</h2>
           <div class="grid">
             {group.painTypes.map((id) => {
               const p = byId.get(id)!;

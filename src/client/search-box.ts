@@ -1,6 +1,12 @@
 import { search, type SearchEntry, type SearchKind } from '../domain/search';
+import { fill } from '../i18n/format';
 
-const KIND_ZH: Readonly<Record<SearchKind, string>> = { symptom: '症状', disease: '疾病', pain: '疼痛词典' };
+// Layout writes the search box's strings for the page's language into #search-strings.
+interface SearchStrings {
+  kinds: Record<SearchKind, string>;
+  empty: string;
+}
+const strings = JSON.parse(document.getElementById('search-strings')?.textContent ?? '{}') as SearchStrings;
 
 let entries: SearchEntry[] | null = null;
 
@@ -24,7 +30,7 @@ function option(entry: SearchEntry, id: string): HTMLLIElement {
   label.textContent = entry.label;
   const kind = document.createElement('span');
   kind.className = 'kind';
-  kind.textContent = KIND_ZH[entry.kind];
+  kind.textContent = strings.kinds[entry.kind];
   main.append(label, kind);
   link.append(main);
   if (entry.hint) {
@@ -68,7 +74,7 @@ export function mountSearch(root: HTMLElement): void {
       const empty = document.createElement('li');
       empty.className = 'empty';
       empty.role = 'presentation';
-      empty.textContent = `没找到“${text}”。换个说法，或者在人体图上点一下部位。`;
+      empty.textContent = fill(strings.empty, { text });
       list.append(empty);
     } else {
       results.forEach((entry, i) => list.append(option(entry, `${list.id}-${i}`)));

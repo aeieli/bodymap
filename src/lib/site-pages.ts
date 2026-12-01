@@ -1,17 +1,20 @@
-import { ui } from '../i18n/ui';
 import { DEPARTMENT_IDS } from '../domain/departments';
+import { localePath, type Locale } from '../i18n/locales';
+import { ui } from '../i18n/ui';
 import type { Content } from '../domain/schema';
 import type { ContentIndex } from '../domain/content-index';
 import type { Disease } from '../domain/types';
 import { REVIEWS } from './reviews';
 
-// Every public page, in the sitemap section it belongs to. The sitemaps, lastmod stamping and check:pages all read
-// this list, and check:pages fails when a built page is missing from it or a listed page was not built.
+// Every public page of one language, in the sitemap section it belongs to. The sitemaps, lastmod stamping and
+// check:pages all read this list, and check:pages fails when a built page is missing from it or a listed page was not
+// built. `path` is the page's own URL path; `neutral` is the same page without the language prefix.
 export const SITEMAP_SECTIONS = ['pages', 'diseases', 'symptoms', 'departments', 'exams', 'pain', 'vitals'] as const;
 export type SitemapSection = (typeof SITEMAP_SECTIONS)[number];
 
 export interface SitePage {
   path: string;
+  neutral: string;
   section: SitemapSection;
   /** The content this page renders. Its fingerprint decides lastmod; pages without one carry no lastmod. */
   source?: unknown;
@@ -19,14 +22,18 @@ export interface SitePage {
 
 const STATIC_PATHS = ['/', '/find/', '/diseases/', '/symptoms/', '/departments/', '/exams/', '/pain/', '/vitals/', '/credits/', '/about/'];
 
-export function sitePages(content: Content & { index: ContentIndex }): SitePage[] {
+export function sitePages(content: Content & { index: ContentIndex }, locale: Locale): SitePage[] {
   const { diseases, symptoms, exams, painTypes, vitals, index } = content;
   const pick = <T extends { id: string }>(list: readonly T[], ids: readonly string[]) => list.filter((item) => ids.includes(item.id));
-  const page = (section: SitemapSection, path: string, source: unknown): SitePage => ({ path, section, source: { source, reviewer: REVIEWS.get(path) ?? null } });
+  const at = (neutral: string) => ({ neutral, path: localePath(locale, neutral) });
+  const page = (section: SitemapSection, neutral: string, source: unknown): SitePage => {
+    const { path } = at(neutral);
+    return { path, neutral, section, source: { source, reviewer: REVIEWS.get(path) ?? null } };
+  };
   const related = (list: readonly Disease[] | undefined) => list ?? [];
 
   return [
-    ...STATIC_PATHS.map((path): SitePage => ({ path, section: 'pages' })),
+    ...STATIC_PATHS.map((neutral): SitePage => ({ ...at(neutral), section: 'pages' })),
     ...diseases.map((d) =>
       page('diseases', `/disease/${d.id}/`, {
         disease: d,
@@ -37,7 +44,7 @@ export function sitePages(content: Content & { index: ContentIndex }): SitePage[
       }),
     ),
     ...symptoms.map((s) => page('symptoms', `/symptom/${s.id}/`, { symptom: s, diseases: related(index.bySymptom.get(s.id)) })),
-    ...DEPARTMENT_IDS.map((id) => page('departments', `/department/${id}/`, { name: ui('zh').terms.departments[id], diseases: related(index.byDepartment.get(id)) })),
+    ...DEPARTMENT_IDS.map((id) => page('departments', `/department/${id}/`, { name: ui(locale).terms.departments[id], diseases: related(index.byDepartment.get(id)) })),
     ...exams.map((e) => page('exams', `/exam/${e.id}/`, { exam: e, diseases: related(index.byExam.get(e.id)) })),
     ...painTypes.map((p) => page('pain', `/pain/${p.id}/`, { painType: p, diseases: related(index.byPainType.get(p.id)) })),
     ...vitals.map((v) => page('vitals', `/vital/${v.id}/`, { vital: v, diseases: diseases.filter((d) => d.vitals.includes(v.id)) })),

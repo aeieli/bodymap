@@ -1,5 +1,6 @@
 ---
-import { fullTitle, SITE_NAME } from '../lib/seo';
+import { alternates, LOCALES, splitLocale } from '../i18n/locales';
+import { fullTitle } from '../lib/seo';
 import { verificationTags } from '../lib/verification';
 
 interface Props {
@@ -12,12 +13,18 @@ interface Props {
   jsonLd?: Record<string, unknown>;
   noindex?: boolean;
   type?: 'website' | 'article';
+  /** hreflang links to this page in every language; off for the one 404 page that serves them all. */
+  withAlternates?: boolean;
 }
 
-const { title, description, ogImage = '/og/site.webp', jsonLd, noindex = false, type = 'website' } = Astro.props;
+const { title, description, ogImage = '/og/site.webp', jsonLd, noindex = false, type = 'website', withAlternates = true } = Astro.props;
+const { locale, path } = splitLocale(Astro.url.pathname);
+const info = LOCALES[locale];
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const image = new URL(ogImage, Astro.site).href;
-const pageTitle = fullTitle(title);
+const pageTitle = fullTitle(title, locale);
+const versions = withAlternates ? alternates(path).map((a) => ({ hreflang: a.hreflang, href: new URL(a.path, Astro.site).href })) : [];
+const otherOg = withAlternates ? Object.values(LOCALES).filter((l) => l.enabled && l.code !== locale) : [];
 // Search engines read ownership tags on the home page.
 const verification = Astro.url.pathname === '/' ? verificationTags(import.meta.env) : [];
 ---
@@ -25,12 +32,14 @@ const verification = Astro.url.pathname === '/' ? verificationTags(import.meta.e
 <title>{pageTitle}</title>
 <meta name="description" content={description} />
 <link rel="canonical" href={canonical} />
+{versions.map((v) => <link rel="alternate" hreflang={v.hreflang} href={v.href} />)}
 <meta name="applicable-device" content="pc,mobile" />
 {noindex && <meta name="robots" content="noindex, nofollow" />}
 {verification.map((tag) => <meta name={tag.name} content={tag.content} />)}
 <meta property="og:type" content={type} />
-<meta property="og:site_name" content={SITE_NAME} />
-<meta property="og:locale" content="zh_CN" />
+<meta property="og:site_name" content={info.siteName} />
+<meta property="og:locale" content={info.ogLocale} />
+{otherOg.map((l) => <meta property="og:locale:alternate" content={l.ogLocale} />)}
 <meta property="og:title" content={pageTitle} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />

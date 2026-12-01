@@ -1,14 +1,19 @@
 ---
-import { ui } from '../i18n/ui';
-import IndexGroup from '../components/landing/IndexGroup.astro';
-import IndexPage from '../components/landing/IndexPage.astro';
-import Layout from '../layouts/Layout.astro';
-import { loadContent } from '../i18n/content';
-import { SYMPTOM_GROUPS } from '../domain/types';
-import { byUrgency } from '../lib/landing';
-import { shortName } from '../lib/names';
+import { langParams, type Locale } from '../../i18n/locales';
+import { ui } from '../../i18n/ui';
+import IndexGroup from '../../components/landing/IndexGroup.astro';
+import IndexPage from '../../components/landing/IndexPage.astro';
+import Layout from '../../layouts/Layout.astro';
+import { loadContent } from '../../i18n/content';
+import { SYMPTOM_GROUPS } from '../../domain/types';
+import { byUrgency } from '../../lib/landing';
+import { shortName } from '../../lib/names';
 
-const { symptoms, index } = loadContent('zh');
+export const getStaticPaths = () => langParams();
+
+const { locale } = Astro.props as { locale: Locale };
+
+const { symptoms, index } = loadContent(locale);
 const crumbs = [{ name: '症状', path: '/symptoms/' }];
 const groups = SYMPTOM_GROUPS.map((group) => ({
   group,
@@ -30,6 +35,6 @@ const groups = SYMPTOM_GROUPS.map((group) => ({
   schema={{ type: 'CollectionPage' }}
 >
   <IndexPage crumbs={crumbs} heading="常见症状" lede={`${symptoms.length} 个常见症状，用平常说的话命名。点开一个，看它可能和哪些病有关、挂什么科、做什么检查，以及哪些情况要马上去急诊。`}>
-    {groups.map(({ group, entries }) => <IndexGroup title={ui('zh').terms.symptomGroups[group]} entries={entries} />)}
+    {groups.map(({ group, entries }) => <IndexGroup title={ui(locale).terms.symptomGroups[group]} entries={entries} />)}
   </IndexPage>
 </Layout>

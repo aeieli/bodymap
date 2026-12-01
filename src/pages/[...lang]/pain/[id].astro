@@ -1,27 +1,29 @@
 ---
-import { ui } from '../../i18n/ui';
-import BodyViewer from '../../components/BodyViewer.astro';
-import PainNav from '../../components/PainNav.astro';
-import PageTrust from '../../components/PageTrust.astro';
-import SourcesLine from '../../components/SourcesLine.astro';
-import Layout from '../../layouts/Layout.astro';
-import { confusableWith, painGroupOf } from '../../domain/pain-groups';
-import { patternRegions } from '../../domain/pattern-regions';
-import { loadContent } from '../../i18n/content';
-import type { PainType, Pattern } from '../../domain/types';
-import { shortName } from '../../lib/names';
-import { painDescription, painTitle } from '../../lib/seo';
+import { localizedPaths, type Locale } from '../../../i18n/locales';
+import { ui } from '../../../i18n/ui';
+import BodyViewer from '../../../components/BodyViewer.astro';
+import PainNav from '../../../components/PainNav.astro';
+import PageTrust from '../../../components/PageTrust.astro';
+import SourcesLine from '../../../components/SourcesLine.astro';
+import Layout from '../../../layouts/Layout.astro';
+import { confusableWith, painGroupOf } from '../../../domain/pain-groups';
+import { patternRegions } from '../../../domain/pattern-regions';
+import { loadContent } from '../../../i18n/content';
+import type { PainType, Pattern } from '../../../domain/types';
+import { shortName } from '../../../lib/names';
+import { seo } from '../../../lib/seo';
 
 export function getStaticPaths() {
-  return loadContent('zh').painTypes.map((painType) => ({ params: { id: painType.id }, props: { painType } }));
+  return localizedPaths((locale) => loadContent(locale).painTypes.map((painType) => ({ params: { id: painType.id }, props: { painType } })));
 }
 
 interface Props {
+  locale: Locale;
   painType: PainType;
 }
 
-const { painType } = Astro.props;
-const { painTypes, index } = loadContent('zh');
+const { painType, locale } = Astro.props;
+const { painTypes, index } = loadContent(locale);
 const byId = new Map(painTypes.map((p) => [p.id, p]));
 const group = painGroupOf(painType.id);
 const diseases = index.byPainType.get(painType.id) ?? [];
@@ -36,7 +38,7 @@ const variants = (painType.variants ?? [{ label: '', pattern: painType.pattern }
 
 function stopsOf(pattern: Pattern): string[] {
   const ids = pattern.kind === 'radiate' || pattern.kind === 'lancinate' || pattern.kind === 'migrate' ? patternRegions(pattern) : [];
-  return ids.map((id) => ui('zh').terms.regions[id]);
+  return ids.map((id) => ui(locale).terms.regions[id]);
 }
 
 const hint: Partial<Record<Pattern['kind'], string>> = {
@@ -47,7 +49,7 @@ const hint: Partial<Record<Pattern['kind'], string>> = {
 const legendSource = painType.pattern.kind === 'referred';
 ---
 
-<Layout title={painTitle(painType)} description={painDescription(painType, diseases.map((d) => shortName(d.name)))} current="pain"
+<Layout title={seo(locale).painTitle(painType)} description={seo(locale).painDescription(painType, diseases.map((d) => shortName(d.name)))} current="pain"
   type="article"
   crumbs={[{ name: '疼痛词典', path: '/pain/' }, { name: painType.name, path: `/pain/${painType.id}/` }]}
   schema={{ type: 'MedicalWebPage', sources: painType.sources }}
@@ -168,8 +170,8 @@ const legendSource = painType.pattern.kind === 'referred';
 </Layout>
 
 <script>
-  import { whenViewer } from '../../client/viewer-ready';
-  import type { Pattern } from '../../domain/types';
+  import { whenViewer } from '../../../client/viewer-ready';
+  import type { Pattern } from '../../../domain/types';
 
   const variants = JSON.parse(document.getElementById('pain-variants')!.textContent!) as { pattern: Pattern; stops: string[] }[];
   const figure = document.querySelector<HTMLElement>('figure.pain-viewer')!;

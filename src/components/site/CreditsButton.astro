@@ -1,11 +1,15 @@
 ---
+import { splitLocale } from '../../i18n/locales';
+import { ui } from '../../i18n/ui';
+
 interface Props {
   class?: string;
 }
 const { class: className } = Astro.props;
+const label = ui(splitLocale(Astro.url.pathname).locale).site.credits.button;
 ---
 
-<button type="button" class:list={['round-button', 'credits-button', className]} popovertarget="credits" aria-label="版权与署名" aria-expanded="false">
+<button type="button" class:list={['round-button', 'credits-button', className]} popovertarget="credits" aria-label={label} aria-expanded="false">
   <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
     <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
     <path d="M14.8 9.6a3.4 3.4 0 1 0 0 4.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>

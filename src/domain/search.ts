@@ -1,3 +1,4 @@
+import { localePath, type Locale } from '../i18n/locales';
 import type { ContentIndex } from './content-index';
 import type { Content } from './schema';
 
@@ -22,13 +23,18 @@ export function normalise(text: string): string {
 const KIND_ORDER: Readonly<Record<SearchKind, number>> = { symptom: 0, disease: 1, pain: 2 };
 const MIN_CONTAINED_TERM = 2;
 
-/** The names inside a label like 胃食管反流病（烧心、反酸）: the whole, the part before the bracket, each part inside. */
+/** The names inside a label like 胃食管反流病（烧心、反酸）or GERD (heartburn, acid reflux): the whole, the part before the bracket, each part inside. */
 function nameParts(label: string): string[] {
-  const match = /^(.*?)（(.*)）$/.exec(label);
-  return match ? [label, match[1]!, ...match[2]!.split('、')] : [label];
+  const match = /^(.*?)\s*[（(](.*)[）)]$/.exec(label);
+  return match ? [label, match[1]!, ...match[2]!.split(/[、,，]\s*/)] : [label];
 }
 
-export function buildSearchIndex(content: Pick<Content, 'symptoms' | 'diseases' | 'painTypes'>, index: Pick<ContentIndex, 'bySymptom'>, chapterName: (id: string) => string): SearchEntry[] {
+export function buildSearchIndex(
+  content: Pick<Content, 'symptoms' | 'diseases' | 'painTypes'>,
+  index: Pick<ContentIndex, 'bySymptom'>,
+  chapterName: (id: string) => string,
+  locale: Locale,
+): SearchEntry[] {
   const words = (list: readonly string[]) => [...new Set(list.map(normalise).filter(Boolean))];
   return [
     ...content.symptoms.map((s): SearchEntry => ({
@@ -36,7 +42,7 @@ export function buildSearchIndex(content: Pick<Content, 'symptoms' | 'diseases' 
       id: s.id,
       label: s.name,
       hint: (index.bySymptom.get(s.id) ?? []).slice(0, 3).map((d) => nameParts(d.name)[1] ?? d.name).join(' · '),
-      href: `/find/?s=${s.id}`,
+      href: localePath(locale, `/find/?s=${s.id}`),
       terms: words([...nameParts(s.name), ...s.aliases]),
     })),
     ...content.diseases.map((d): SearchEntry => ({
@@ -44,7 +50,7 @@ export function buildSearchIndex(content: Pick<Content, 'symptoms' | 'diseases' 
       id: d.id,
       label: d.name,
       hint: chapterName(d.chapter),
-      href: `/disease/${d.id}/`,
+      href: localePath(locale, `/disease/${d.id}/`),
       terms: words([...nameParts(d.name), d.en]),
     })),
     ...content.painTypes.map((p): SearchEntry => ({
@@ -52,7 +58,7 @@ export function buildSearchIndex(content: Pick<Content, 'symptoms' | 'diseases' 
       id: p.id,
       label: p.name,
       hint: p.plain.card.join('，'),
-      href: `/pain/${p.id}/`,
+      href: localePath(locale, `/pain/${p.id}/`),
       terms: words([p.name, p.en]),
     })),
   ];

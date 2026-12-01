@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { z } from 'zod';
 import { DEPARTMENT_IDS } from '../domain/departments';
 import { loadContent } from '../i18n/content';
+import { ENABLED_LOCALES, localePath } from '../i18n/locales';
 import { departmentLanding, examLanding, symptomLanding } from './landing';
 import {
   breadcrumbList,
@@ -25,6 +26,7 @@ const MEDICAL_SPECIALTIES = [
   'Surgical', 'Urologic',
 ];
 const siteUrl = z.string().startsWith(`${SITE}/`);
+const HOMES = ENABLED_LOCALES.map((locale) => `${SITE}${localePath(locale, '/')}`) as [string, ...string[]];
 const name = z.string().min(1);
 const date = z.iso.date();
 const specialty = z.string().refine((v) => MEDICAL_SPECIALTIES.some((s) => v === `https://schema.org/${s}`), 'a schema.org MedicalSpecialty');
@@ -66,8 +68,8 @@ const WebPage = z.strictObject({
   url: siteUrl,
   name,
   description: name,
-  inLanguage: z.literal('zh-CN'),
-  isPartOf: z.strictObject({ '@id': z.literal(`${SITE}/#website`) }),
+  inLanguage: z.enum(['en', 'zh-CN']),
+  isPartOf: z.strictObject({ '@id': siteUrl.endsWith('/#website') }),
   publisher: z.strictObject({ '@id': z.literal(`${SITE}/#organization`) }),
   breadcrumb: z.strictObject({ '@id': siteUrl.endsWith('#breadcrumb') }).optional(),
   dateModified: date.optional(),
@@ -85,13 +87,13 @@ const BreadcrumbList = z.strictObject({
     .array(z.strictObject({ '@type': typed('ListItem'), position: z.number().int().positive(), name, item: siteUrl }))
     .min(2)
     .refine((items) => items.every((item, i) => item.position === i + 1), 'positions count up from 1')
-    .refine((items) => items[0]!.item === `${SITE}/`, 'starts at the home page'),
+    .refine((items) => (HOMES as readonly string[]).includes(items[0]!.item), 'starts at a home page'),
 });
 
 const Organization = z.strictObject({
   '@type': typed('Organization'),
   '@id': z.literal(`${SITE}/#organization`),
-  name: z.literal('身体信号图鉴'),
+  name,
   url: z.literal(`${SITE}/`),
   logo: siteUrl,
   email: z.email(),
@@ -100,14 +102,14 @@ const Organization = z.strictObject({
 
 const WebSite = z.strictObject({
   '@type': typed('WebSite'),
-  '@id': z.literal(`${SITE}/#website`),
-  url: z.literal(`${SITE}/`),
+  '@id': siteUrl.endsWith('/#website'),
+  url: z.enum(HOMES),
   name,
-  inLanguage: z.literal('zh-CN'),
+  inLanguage: z.enum(['en', 'zh-CN']),
   publisher: z.strictObject({ '@id': z.literal(`${SITE}/#organization`) }),
   potentialAction: z.strictObject({
     '@type': typed('SearchAction'),
-    target: z.strictObject({ '@type': typed('EntryPoint'), urlTemplate: z.literal(`${SITE}/find/?q={search_term_string}`) }),
+    target: z.strictObject({ '@type': typed('EntryPoint'), urlTemplate: siteUrl.endsWith('/find/?q={search_term_string}') }),
     'query-input': z.literal('required name=search_term_string'),
   }),
 });
@@ -118,20 +120,20 @@ const Graph = z.strictObject({
   '@graph': z.array(z.union([WebPage, BreadcrumbList, Organization, WebSite])).min(1),
 });
 
-const content = loadContent('zh');
-const facts = (path: string): PageFacts => ({ path, title: '标题 · 身体信号图鉴', description: '描述', hasBreadcrumb: true, dateModified: '2026-12-01', review: null });
-const crumbs = (path: string) => breadcrumbList(path, [{ name: '上级', path: '/symptoms/' }, { name: '本页', path }]);
+describe.each(ENABLED_LOCALES)('%s structured data', (locale) => {
+  const content = loadContent(locale);
+  const facts = (path: string): PageFacts => ({ path, locale, title: 'Title', description: 'Description', hasBreadcrumb: true, dateModified: '2026-12-01', review: null });
+  const crumbs = (path: string) => breadcrumbList(path, [{ name: 'Up', path: '/symptoms/' }, { name: 'This page', path }], locale);
 
-describe('structured data', () => {
   it('describes the home page as a searchable WebSite published by the site organization', () => {
-    expect(() => Graph.parse(graph([webPage({ ...facts('/'), hasBreadcrumb: false }, { type: 'WebPage' }), webSite(), organization()]))).not.toThrow();
+    expect(() => Graph.parse(graph([webPage({ ...facts('/'), hasBreadcrumb: false }, { type: 'WebPage' }), webSite(locale), organization(locale)]))).not.toThrow();
   });
 
   it.each(content.diseases)('describes disease $id as a MedicalWebPage about a MedicalCondition', (disease) => {
     const symptoms = disease.symptoms.map((s) => content.symptoms.find((x) => x.id === s.symptom)!);
     const exams = disease.exams.map((id) => content.exams.find((x) => x.id === id)!);
     const path = `/disease/${disease.id}/`;
-    const about = medicalCondition(disease, symptoms, exams);
+    const about = medicalCondition(disease, symptoms, exams, locale);
     Graph.parse(graph([webPage(facts(path), { type: 'MedicalWebPage', about, sources: disease.sources }), crumbs(path)]));
     if (disease.icd11) expect(about.code).toEqual({ '@type': 'MedicalCode', code: disease.icd11, codingSystem: 'ICD-11' });
   });
@@ -139,7 +141,7 @@ describe('structured data', () => {
   it.each(content.symptoms)('describes symptom $id as a MedicalWebPage about a MedicalSymptom', (symptom) => {
     const page = symptomLanding(symptom, content);
     const path = `/symptom/${symptom.id}/`;
-    const about = medicalSymptom(symptom, page.departments.map((t) => t.item.id));
+    const about = medicalSymptom(symptom, page.departments.map((t) => t.item.id), locale);
     Graph.parse(graph([webPage(facts(path), { type: 'MedicalWebPage', about }), crumbs(path)]));
     expect(about).not.toHaveProperty('possibleTreatment');
   });
@@ -147,13 +149,13 @@ describe('structured data', () => {
   it.each(content.exams)('describes exam $id as a MedicalWebPage about a MedicalTest', (exam) => {
     const page = examLanding(exam, content);
     const path = `/exam/${exam.id}/`;
-    const about = medicalTest(exam, page.diseases.map((x) => x.disease), page.departments.map((t) => t.item.id));
+    const about = medicalTest(exam, page.diseases.map((x) => x.disease), page.departments.map((t) => t.item.id), locale);
     Graph.parse(graph([webPage(facts(path), { type: 'MedicalWebPage', about }), crumbs(path)]));
   });
 
   it.each([...DEPARTMENT_IDS])('describes department %s as a MedicalWebPage with its specialty', (id) => {
     const path = `/department/${id}/`;
-    const about = departmentAbout(id, departmentLanding(id, content).diseases.map((x) => x.disease));
+    const about = departmentAbout(id, departmentLanding(id, content).diseases.map((x) => x.disease), locale);
     Graph.parse(graph([webPage(facts(path), { type: 'MedicalWebPage', ...about }), crumbs(path)]));
   });
 
@@ -167,5 +169,22 @@ describe('structured data', () => {
   it('rejects a breadcrumb that skips the home page', () => {
     const list = BreadcrumbList.parse(crumbs('/symptom/headache/'));
     expect(() => BreadcrumbList.parse({ ...list, itemListElement: list.itemListElement.slice(1) })).toThrow();
+  });
+});
+
+describe('structured data per language', () => {
+  const facts = (locale: 'en' | 'zh'): PageFacts => ({ path: '/pain/colic/', locale, title: 't', description: 'd', hasBreadcrumb: true, dateModified: null, review: null });
+
+  it('puts each language version at its own URL, in its own language, under its own WebSite', () => {
+    expect(webPage(facts('en'), { type: 'WebPage' })).toMatchObject({ url: `${SITE}/pain/colic/`, inLanguage: 'en', isPartOf: { '@id': `${SITE}/#website` } });
+    expect(webPage(facts('zh'), { type: 'WebPage' })).toMatchObject({ url: `${SITE}/zh/pain/colic/`, inLanguage: 'zh-CN', isPartOf: { '@id': `${SITE}/zh/#website` } });
+  });
+
+  it('starts the breadcrumb at the home page of the same language', () => {
+    const list = breadcrumbList('/pain/colic/', [{ name: '绞痛', path: '/pain/colic/' }], 'zh');
+    expect(list.itemListElement).toEqual([
+      { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE}/zh/` },
+      { '@type': 'ListItem', position: 2, name: '绞痛', item: `${SITE}/zh/pain/colic/` },
+    ]);
   });
 });

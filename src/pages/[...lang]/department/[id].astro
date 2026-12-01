@@ -1,32 +1,34 @@
 ---
-import { ui } from '../../i18n/ui';
-import PageTrust from '../../components/PageTrust.astro';
-import Block from '../../components/landing/Block.astro';
-import ChipLinks from '../../components/landing/ChipLinks.astro';
-import DerivedSources from '../../components/landing/DerivedSources.astro';
-import DiseaseRows from '../../components/landing/DiseaseRows.astro';
-import LandingShell from '../../components/landing/LandingShell.astro';
-import LinkList from '../../components/landing/LinkList.astro';
-import Panel from '../../components/landing/Panel.astro';
-import SignList from '../../components/landing/SignList.astro';
-import Layout from '../../layouts/Layout.astro';
-import { DEPARTMENT_IDS, type DepartmentId } from '../../domain/departments';
-import { loadContent } from '../../i18n/content';
-import type { Disease } from '../../domain/types';
-import { departmentLanding, type DepartmentRole } from '../../lib/landing';
-import { shortName } from '../../lib/names';
-import { departmentDescription, departmentHeading, departmentTitle } from '../../lib/seo';
-import { departmentAbout } from '../../lib/structured-data';
+import { localizedPaths, type Locale } from '../../../i18n/locales';
+import { ui } from '../../../i18n/ui';
+import PageTrust from '../../../components/PageTrust.astro';
+import Block from '../../../components/landing/Block.astro';
+import ChipLinks from '../../../components/landing/ChipLinks.astro';
+import DerivedSources from '../../../components/landing/DerivedSources.astro';
+import DiseaseRows from '../../../components/landing/DiseaseRows.astro';
+import LandingShell from '../../../components/landing/LandingShell.astro';
+import LinkList from '../../../components/landing/LinkList.astro';
+import Panel from '../../../components/landing/Panel.astro';
+import SignList from '../../../components/landing/SignList.astro';
+import Layout from '../../../layouts/Layout.astro';
+import { DEPARTMENT_IDS, type DepartmentId } from '../../../domain/departments';
+import { loadContent } from '../../../i18n/content';
+import type { Disease } from '../../../domain/types';
+import { departmentLanding, type DepartmentRole } from '../../../lib/landing';
+import { shortName } from '../../../lib/names';
+import { seo } from '../../../lib/seo';
+import { departmentAbout } from '../../../lib/structured-data';
 
 export function getStaticPaths() {
-  return DEPARTMENT_IDS.map((id) => ({ params: { id } }));
+  return localizedPaths(() => DEPARTMENT_IDS.map((id) => ({ params: { id }, props: {} })));
 }
 
 const id = Astro.params.id as DepartmentId;
-const content = loadContent('zh');
+const { locale } = Astro.props as { locale: Locale };
+const content = loadContent(locale);
 const page = departmentLanding(id, content);
 const diseases = page.diseases.map((x) => x.disease);
-const name = ui('zh').terms.departments[id];
+const name = ui(locale).terms.departments[id];
 const total = content.diseases.length;
 const symptomById = new Map(content.symptoms.map((s) => [s.id, s]));
 const names = (list: readonly Disease[]) => list.map((d) => shortName(d.name)).join('、');
@@ -56,28 +58,28 @@ const rows = page.diseases.map(({ disease, role }) => ({
     .slice(0, 4)
     .map((s) => symptomById.get(s.symptom)!.name)
     .join('、'),
-  details: [`挂号顺序：${disease.departments.map((d) => ui('zh').terms.departments[d]).join(' → ')}`],
+  details: [`挂号顺序：${disease.departments.map((d) => ui(locale).terms.departments[d]).join(' → ')}`],
 }));
 
 const usedFor = (examId: string) => diseases.filter((d) => d.exams.includes(examId));
 const examItems = page.exams.slice(0, 10).map(({ item }) => ({ href: `/exam/${item.id}/`, label: item.name, meta: `用于查${names(usedFor(item.id))}` }));
 const alongside = page.alongside.map(({ item, count }) => ({
   href: `/department/${item.id}/`,
-  label: ui('zh').terms.departments[item.id],
+  label: ui(locale).terms.departments[item.id],
   meta: names(diseases.filter((d) => d.departments.includes(item.id))),
   count: `${count} 种`,
 }));
 ---
 
 <Layout
-  title={departmentTitle(id)}
-  description={departmentDescription(id, diseases, page.symptoms.map((t) => t.item), page.exams.map((t) => t.item))}
+  title={seo(locale).departmentTitle(id)}
+  description={seo(locale).departmentDescription(id, diseases, page.symptoms.map((t) => t.item), page.exams.map((t) => t.item))}
   current="disease"
   type="article"
   crumbs={crumbs}
-  schema={{ type: 'MedicalWebPage', ...departmentAbout(id, diseases) }}
+  schema={{ type: 'MedicalWebPage', ...departmentAbout(id, diseases, locale) }}
 >
-  <LandingShell crumbs={crumbs} heading={departmentHeading(id)}>
+  <LandingShell crumbs={crumbs} heading={seo(locale).departmentHeading(id)}>
     <p class="lede" slot="lede">{lede}</p>
 
     <Block title={`${name}常看的病`} intro="每种病旁边写着它和这个科的关系：先挂这里，还是别的科之外也可以来。小字是这种病常见的表现。">

@@ -33,9 +33,3 @@ export function restamp(pages: readonly SitePage[], stored: Stamps, today: strin
 export function lastModified(path: string): string | null {
   return STAMPS[path]?.date ?? null;
 }
-
-/** 2026-12-01 -> 2026年12月1日 */
-export function chineseDate(date: string): string {
-  const [y, m, d] = date.split('-').map(Number);
-  return `${y}年${m}月${d}日`;
-}

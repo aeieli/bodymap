@@ -4,7 +4,7 @@
 //   node scripts/seo/baidu-push.mjs --send --token-file ~/.config/bodymap/baidu-token --limit 7
 //   BAIDU_PUSH_TOKEN=… node scripts/seo/baidu-push.mjs --send --since 2026-12-01
 //
-// URLs come from dist/sitemap*.xml. URLs already in the sent log (.seo/baidu-sent.tsv) are skipped unless their lastmod
+// URLs come from dist/sitemap*.xml, Chinese pages (/zh/) only. URLs already in the sent log (.seo/baidu-sent.tsv) are skipped unless their lastmod
 // is newer than when they were sent, because Baidu counts resubmitted links against the quota and may cut it.
 // Limits (ziyuan.baidu.com 普通收录 API docs): at most 2000 URLs per request; the daily quota differs per site and the
 // API returns what is left as `remain`. This script sends one request per second, stops at once on "over quota", a bad
@@ -17,6 +17,8 @@ export const SITE = 'https://bodymap.safafish.com';
 const ENDPOINT = 'http://data.zz.baidu.com/urls';
 const MAX_PER_REQUEST = 2000;
 export const GAP_MS = 1000;
+// Baidu serves Chinese searchers, so only the Simplified Chinese pages are pushed; English and other languages are not.
+export const BAIDU_PREFIX = '/zh/';
 // New sites usually start with a quota of 10 a day; leave room for the pages published later that day.
 const DEFAULT_LIMIT = 7;
 
@@ -24,7 +26,7 @@ const DEFAULT_LIMIT = 7;
 function readSitemaps(dist) {
   const index = readFileSync(join(dist, 'sitemap.xml'), 'utf8');
   return [...index.matchAll(/<loc>([^<]+)<\/loc>/g)].flatMap(([, child]) =>
-    [...readFileSync(join(dist, child.replace(SITE, '')), 'utf8').matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?<\/url>/g)].map(
+    [...readFileSync(join(dist, child.replace(SITE, '')), 'utf8').matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?/g)].map(
       ([, loc, lastmod]) => ({ loc, lastmod: lastmod ?? null }),
     ),
   );
@@ -51,7 +53,7 @@ function readSentLog(file) {
  */
 export function selectUrls(entries, { sent, since = null, limit }) {
   return entries
-    .filter(({ loc }) => loc.startsWith(`${SITE}/`))
+    .filter(({ loc }) => loc.startsWith(`${SITE}${BAIDU_PREFIX}`))
     .filter(({ lastmod }) => since === null || (lastmod !== null && lastmod >= since))
     .filter(({ loc, lastmod }) => !sent.has(loc) || (lastmod ?? '') > sent.get(loc))
     .slice(0, limit);

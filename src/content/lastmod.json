@@ -1,929 +1,1857 @@
 {
   "/department/cardiology/": {
-    "sha": "64f492b08eb49bd2",
+    "sha": "9c834d4a7d1732b8",
     "date": "2026-12-01"
   },
   "/department/dermatology/": {
-    "sha": "8ea949c927a7835a",
+    "sha": "4a1d8d28debded6a",
     "date": "2026-12-01"
   },
   "/department/emergency/": {
-    "sha": "dc8f9fb7c5a70ffe",
+    "sha": "86c4bc4b00c227f4",
     "date": "2026-12-01"
   },
   "/department/endocrinology/": {
-    "sha": "ee22650ea7342800",
+    "sha": "88214bd5cbd34c3a",
     "date": "2026-12-01"
   },
   "/department/ent/": {
-    "sha": "acbc4885fcb2e88e",
+    "sha": "5beff65815971001",
     "date": "2026-12-01"
   },
   "/department/fever-clinic/": {
-    "sha": "196d3ed6f2b4bd25",
+    "sha": "f12fad674c5f6bbb",
     "date": "2026-12-01"
   },
   "/department/gastroenterology/": {
-    "sha": "8f3bedee79d66747",
+    "sha": "7e27341dcde85cf6",
     "date": "2026-12-01"
   },
   "/department/general-practice/": {
-    "sha": "833a6eb8f01a9c7f",
+    "sha": "24aa7412449f8740",
     "date": "2026-12-01"
   },
   "/department/general-surgery/": {
-    "sha": "2c51412793c8cbb0",
+    "sha": "058154c4d93ff735",
     "date": "2026-12-01"
   },
   "/department/gynecology/": {
-    "sha": "97732bdf67bd5951",
+    "sha": "b95d9dc3707f3f92",
     "date": "2026-12-01"
   },
   "/department/hematology/": {
-    "sha": "d82731ce892f6bed",
+    "sha": "5850e9109fcbe2ea",
     "date": "2026-12-01"
   },
   "/department/hepatobiliary-surgery/": {
-    "sha": "ea5b4d09c0a41164",
+    "sha": "51ee44436b1adbe0",
     "date": "2026-12-01"
   },
   "/department/nephrology/": {
-    "sha": "cc9484100b3a0506",
+    "sha": "eed7c5a5bab76b77",
     "date": "2026-12-01"
   },
   "/department/neurology/": {
-    "sha": "ccc19e62eca1f1d9",
+    "sha": "328b020982e76557",
     "date": "2026-12-01"
   },
   "/department/ophthalmology/": {
-    "sha": "f9c1d21d0f650a3e",
+    "sha": "adb626e9c301fa20",
     "date": "2026-12-01"
   },
   "/department/orthopedics/": {
-    "sha": "5a51c87ffc8ad9cf",
+    "sha": "513f6020c0124fd6",
     "date": "2026-12-01"
   },
   "/department/pain-management/": {
-    "sha": "97763ba68c00a872",
+    "sha": "6b42237196e6cd38",
     "date": "2026-12-01"
   },
   "/department/rehabilitation/": {
-    "sha": "d4f7db064d8ecf08",
+    "sha": "904696b22fbdc4f0",
     "date": "2026-12-01"
   },
   "/department/respiratory/": {
-    "sha": "e9a75f0fb13bdac0",
+    "sha": "7f43098fdeeafaf6",
     "date": "2026-12-01"
   },
   "/department/rheumatology/": {
-    "sha": "8a1956da4c3288e9",
+    "sha": "c40316bfcac90932",
     "date": "2026-12-01"
   },
   "/department/spine-surgery/": {
-    "sha": "8d65b5fa2b49cab3",
+    "sha": "54af99be507bbdff",
     "date": "2026-12-01"
   },
   "/department/urology/": {
-    "sha": "26a02196e3c95fe2",
+    "sha": "8a120697182151bc",
     "date": "2026-12-01"
   },
   "/department/vascular-surgery/": {
-    "sha": "c790bc1b9158d5a0",
+    "sha": "2518dbb880112288",
     "date": "2026-12-01"
   },
   "/disease/acute-angle-closure-glaucoma/": {
-    "sha": "539d47ff8fa44192",
+    "sha": "880250623d9a9671",
     "date": "2026-12-01"
   },
   "/disease/acute-otitis-media/": {
-    "sha": "2c1b8d72694810bb",
+    "sha": "ce5ba630a51e5792",
     "date": "2026-12-01"
   },
   "/disease/acute-pancreatitis/": {
-    "sha": "63866d09baa5fc75",
+    "sha": "a988172706f7e0bd",
     "date": "2026-12-01"
   },
   "/disease/angina/": {
-    "sha": "8316cdf4933416fe",
+    "sha": "a65748c21fbb5e02",
     "date": "2026-12-01"
   },
   "/disease/aortic-dissection/": {
-    "sha": "d83de285139cbbf2",
+    "sha": "53c639112461f80c",
     "date": "2026-12-01"
   },
   "/disease/appendicitis/": {
-    "sha": "6572f232cdd3dea4",
+    "sha": "730dd0512bba795f",
     "date": "2026-12-01"
   },
   "/disease/asthma/": {
-    "sha": "ed7123f16ceacd09",
+    "sha": "4fdb2b3cb28db627",
     "date": "2026-12-01"
   },
   "/disease/atrial-fibrillation/": {
-    "sha": "d34df2cbd08bee05",
+    "sha": "816141a03d46fea4",
     "date": "2026-12-01"
   },
   "/disease/bells-palsy/": {
-    "sha": "924d8626d37b78f7",
+    "sha": "eeb1771b9e7f2071",
     "date": "2026-12-01"
   },
   "/disease/bppv/": {
-    "sha": "66bef39120ef08c2",
+    "sha": "08c99e01361f8c50",
     "date": "2026-12-01"
   },
   "/disease/carpal-tunnel-syndrome/": {
-    "sha": "7534d9372082f9ea",
+    "sha": "8f1f9b8a38cdeecc",
     "date": "2026-12-01"
   },
   "/disease/cervical-spondylosis/": {
-    "sha": "6c5d0d994d45d0cb",
+    "sha": "dc34a9c354c2e96b",
     "date": "2026-12-01"
   },
   "/disease/common-cold/": {
-    "sha": "225bd7484a40b169",
+    "sha": "c1c37138cc2a03f5",
     "date": "2026-12-01"
   },
   "/disease/conjunctivitis/": {
-    "sha": "409e389b15af6fef",
+    "sha": "22664fa0d3d4c162",
     "date": "2026-12-01"
   },
   "/disease/copd/": {
-    "sha": "66a935f3ce3c6ff8",
+    "sha": "7219a0bdb3f4dd08",
     "date": "2026-12-01"
   },
   "/disease/costochondritis/": {
-    "sha": "7a82e53cb8b7e436",
+    "sha": "252d75246d7fe2ff",
     "date": "2026-12-01"
   },
   "/disease/deep-vein-thrombosis/": {
-    "sha": "07aea6d250e59c5a",
+    "sha": "5f99a3c5be295db2",
     "date": "2026-12-01"
   },
   "/disease/dysmenorrhea/": {
-    "sha": "268993befc7e6b65",
+    "sha": "e39d714166a162d1",
     "date": "2026-12-01"
   },
   "/disease/frozen-shoulder/": {
-    "sha": "5bd310ead32d274f",
+    "sha": "5058b93d586e598f",
     "date": "2026-12-01"
   },
   "/disease/gallstones-cholecystitis/": {
-    "sha": "93459c24f3a2bbeb",
+    "sha": "d7d012890d2283a2",
     "date": "2026-12-01"
   },
   "/disease/gastritis/": {
-    "sha": "1232a13cb841df55",
+    "sha": "b63ba327fa97814c",
     "date": "2026-12-01"
   },
   "/disease/gerd/": {
-    "sha": "532e41feaa4552df",
+    "sha": "0c61234ee411d33d",
     "date": "2026-12-01"
   },
   "/disease/gout/": {
-    "sha": "e99fa2063006ca70",
+    "sha": "066a0f6b50c2f0d8",
     "date": "2026-12-01"
   },
   "/disease/herpes-zoster/": {
-    "sha": "a64890fb251ba44d",
+    "sha": "a0d71d27a818faa3",
     "date": "2026-12-01"
   },
   "/disease/hypertension/": {
-    "sha": "c7756df6bd02d69a",
+    "sha": "9a1d40e3a223d609",
     "date": "2026-12-01"
   },
   "/disease/hyperthyroidism/": {
-    "sha": "18b7ddeb68ddc37d",
+    "sha": "28c1b653fb64d51b",
     "date": "2026-12-01"
   },
   "/disease/ibs/": {
-    "sha": "4734e50f5b0ca95e",
+    "sha": "62eeac564e43b698",
     "date": "2026-12-01"
   },
   "/disease/iron-deficiency-anaemia/": {
-    "sha": "3afcb4ce82f76df6",
+    "sha": "973d74809d822fb4",
     "date": "2026-12-01"
   },
   "/disease/kidney-stone/": {
-    "sha": "20190df37a72b81b",
+    "sha": "c141af1e1faaa74f",
     "date": "2026-12-01"
   },
   "/disease/knee-osteoarthritis/": {
-    "sha": "53419f239e35acf8",
+    "sha": "79074daaaf04cfa3",
     "date": "2026-12-01"
   },
   "/disease/low-back-strain/": {
-    "sha": "90314f90a287389e",
+    "sha": "c90628be344cde76",
     "date": "2026-12-01"
   },
   "/disease/lumbar-disc-herniation/": {
-    "sha": "73d540ae6876cf3a",
+    "sha": "d45e69c9a8d27622",
     "date": "2026-12-01"
   },
   "/disease/migraine/": {
-    "sha": "5d39e82d5758f6d7",
+    "sha": "e8d6498e20c63cb3",
     "date": "2026-12-01"
   },
   "/disease/myocardial-infarction/": {
-    "sha": "e12c9d43a0d0fb39",
+    "sha": "cc879113b747f404",
     "date": "2026-12-01"
   },
   "/disease/obstructive-sleep-apnoea/": {
-    "sha": "6c8b5fd317b170b5",
+    "sha": "33abf3abbec94de0",
     "date": "2026-12-01"
   },
   "/disease/peptic-ulcer/": {
-    "sha": "f975f449aa6da3d8",
+    "sha": "23badacb96e2e544",
     "date": "2026-12-01"
   },
   "/disease/plantar-fasciitis/": {
-    "sha": "3c68781e5cb9d154",
+    "sha": "a6bb3bdc47b94565",
     "date": "2026-12-01"
   },
   "/disease/pneumonia/": {
-    "sha": "cbd0f182dbc210fa",
+    "sha": "f34ff5210fdbcc7b",
     "date": "2026-12-01"
   },
   "/disease/postherpetic-neuralgia/": {
-    "sha": "05f7ec35384c4817",
+    "sha": "8ad16b1c9154618b",
     "date": "2026-12-01"
   },
   "/disease/sinusitis/": {
-    "sha": "d953673d367b3137",
+    "sha": "d2feeee6d28964cf",
     "date": "2026-12-01"
   },
   "/disease/stroke/": {
-    "sha": "93b4d08d6ada1a2f",
+    "sha": "7ea334f928e2685a",
     "date": "2026-12-01"
   },
   "/disease/tennis-elbow/": {
-    "sha": "a115e89847e4841c",
+    "sha": "521cb839a59acd79",
     "date": "2026-12-01"
   },
   "/disease/tension-headache/": {
-    "sha": "4b43f1579f7a71d6",
+    "sha": "6a43330affd16e61",
     "date": "2026-12-01"
   },
   "/disease/tonsillitis/": {
-    "sha": "54c5697411b2ae8c",
+    "sha": "1cb25e5fac28b095",
     "date": "2026-12-01"
   },
   "/disease/trigeminal-neuralgia/": {
-    "sha": "6cb91e5a3def2f49",
+    "sha": "aaad09f342cfa796",
     "date": "2026-12-01"
   },
   "/disease/type-2-diabetes/": {
-    "sha": "f0bbeb1ae0782cbf",
+    "sha": "2c3017444f06f89c",
     "date": "2026-12-01"
   },
   "/disease/uti/": {
-    "sha": "998e0c00657a5ee8",
+    "sha": "52c777c39cee62b5",
     "date": "2026-12-01"
   },
   "/exam/abdominal-ct/": {
-    "sha": "3015f0bf93260f4b",
+    "sha": "d65c392afb94d021",
     "date": "2026-12-01"
   },
   "/exam/abdominal-ultrasound/": {
-    "sha": "7a619d401ddca4de",
+    "sha": "49e084700ee091de",
     "date": "2026-12-01"
   },
   "/exam/ambulatory-bp/": {
-    "sha": "7f0c9cc890efe432",
+    "sha": "8e93680a44d767cc",
     "date": "2026-12-01"
   },
   "/exam/amylase-lipase/": {
-    "sha": "8041263bd6a19f1f",
+    "sha": "2a25084671b53c3e",
     "date": "2026-12-01"
   },
   "/exam/aortic-cta/": {
-    "sha": "deea7164ed0e690e",
+    "sha": "86429ec800536f37",
     "date": "2026-12-01"
   },
   "/exam/blood-biochemistry/": {
-    "sha": "3ae873d4e3cfa157",
+    "sha": "941275e35c8dc75c",
     "date": "2026-12-01"
   },
   "/exam/blood-glucose/": {
-    "sha": "871ea54e4d3184e7",
+    "sha": "db76495a5eae5c37",
     "date": "2026-12-01"
   },
   "/exam/blood-routine/": {
-    "sha": "d113e1b544fb386d",
+    "sha": "89b05a7d51ca9413",
     "date": "2026-12-01"
   },
   "/exam/cervical-mri/": {
-    "sha": "dbb3c1b8abcbb728",
+    "sha": "9d8fa69b38dd6a64",
     "date": "2026-12-01"
   },
   "/exam/chest-ct/": {
-    "sha": "00694e837edf450b",
+    "sha": "bc9b484977e16a27",
     "date": "2026-12-01"
   },
   "/exam/chest-xray/": {
-    "sha": "420dcf129b1e65ba",
+    "sha": "0257662adb90a726",
     "date": "2026-12-01"
   },
   "/exam/colonoscopy/": {
-    "sha": "88a92b21ad3d4318",
+    "sha": "a80d14a135268c41",
     "date": "2026-12-01"
   },
   "/exam/coronary-angiography/": {
-    "sha": "7bbdac87db7fabfd",
+    "sha": "3dd9a3187d695a89",
     "date": "2026-12-01"
   },
   "/exam/coronary-cta/": {
-    "sha": "72b2217806ad1527",
+    "sha": "f625ca2c6d3ead4c",
     "date": "2026-12-01"
   },
   "/exam/d-dimer/": {
-    "sha": "6f9785085b4a9bda",
+    "sha": "bd46acd364968be1",
     "date": "2026-12-01"
   },
   "/exam/ecg/": {
-    "sha": "0b4838bf4168d1c2",
+    "sha": "773fdbccedbaf621",
     "date": "2026-12-01"
   },
   "/exam/echocardiography/": {
-    "sha": "b885734e07f8e963",
+    "sha": "6379bc587091175a",
     "date": "2026-12-01"
   },
   "/exam/emg/": {
-    "sha": "9743ddf6fbc57144",
+    "sha": "6e60ef30a2bc00b1",
     "date": "2026-12-01"
   },
   "/exam/exercise-ecg/": {
-    "sha": "83ec956ac34dc06c",
+    "sha": "e6053baf64fce632",
     "date": "2026-12-01"
   },
   "/exam/eye-pressure/": {
-    "sha": "90e58659b6d45716",
+    "sha": "d685adeb73a8e3a8",
     "date": "2026-12-01"
   },
   "/exam/feno/": {
-    "sha": "40f8033abf80e3a3",
+    "sha": "8d2174d92c72b73a",
     "date": "2026-12-01"
   },
   "/exam/gastroscopy/": {
-    "sha": "8285437ab9acbdd8",
+    "sha": "cca3f9b829681ab8",
     "date": "2026-12-01"
   },
   "/exam/gonioscopy/": {
-    "sha": "1d4d3fa66f51c87b",
+    "sha": "80768a5baa38ed5b",
     "date": "2026-12-01"
   },
   "/exam/h-pylori-breath-test/": {
-    "sha": "7057a549fee00b23",
+    "sha": "409e059b7c92fd55",
     "date": "2026-12-01"
   },
   "/exam/head-ct/": {
-    "sha": "04e6597b9f487c06",
+    "sha": "5d3cf5ef506879cd",
     "date": "2026-12-01"
   },
   "/exam/head-mri/": {
-    "sha": "7f1ed12ea3e5b30a",
+    "sha": "2c991c3cdcc6dfa8",
     "date": "2026-12-01"
   },
   "/exam/holter/": {
-    "sha": "e708cc6d5866399a",
+    "sha": "c23db30a8e529ae8",
     "date": "2026-12-01"
   },
   "/exam/iron-studies/": {
-    "sha": "d7d351b5e6c5bc2b",
+    "sha": "8c43861843ea3a6f",
     "date": "2026-12-01"
   },
   "/exam/joint-aspiration/": {
-    "sha": "66c2a498b9fea12b",
+    "sha": "3db48ad3967df4f5",
     "date": "2026-12-01"
   },
   "/exam/joint-xray/": {
-    "sha": "a65e802d30af4ee7",
+    "sha": "a80114c810619e2d",
     "date": "2026-12-01"
   },
   "/exam/leg-vein-ultrasound/": {
-    "sha": "4665af9025f2d3df",
+    "sha": "e588897296bbc074",
     "date": "2026-12-01"
   },
   "/exam/lumbar-mri/": {
-    "sha": "004d9e6a9c919267",
+    "sha": "eed2154bd6cf93c4",
     "date": "2026-12-01"
   },
   "/exam/msk-ultrasound/": {
-    "sha": "979583d38a266e6e",
+    "sha": "cb03a9bb29125acc",
     "date": "2026-12-01"
   },
   "/exam/nasal-endoscopy/": {
-    "sha": "60ed23f63f50aa60",
+    "sha": "2e854882660bd746",
     "date": "2026-12-01"
   },
   "/exam/office-bp/": {
-    "sha": "186e20ee06b0ca3d",
+    "sha": "204f8f1b25af3f97",
     "date": "2026-12-01"
   },
   "/exam/otoscopy/": {
-    "sha": "63b8e0c8d02d0395",
+    "sha": "879163f32a8306b7",
     "date": "2026-12-01"
   },
   "/exam/pelvic-ultrasound/": {
-    "sha": "e4b9586a33ecd85b",
+    "sha": "439055436eda650f",
     "date": "2026-12-01"
   },
   "/exam/ph-monitoring/": {
-    "sha": "b3ab921342bb0339",
+    "sha": "bb7b1553d76a9a49",
     "date": "2026-12-01"
   },
   "/exam/physical-exam/": {
-    "sha": "44c1dd6e5d35b412",
+    "sha": "b2cd27d062d19ced",
     "date": "2026-12-01"
   },
   "/exam/positional-test/": {
-    "sha": "7c43827e6b09db88",
+    "sha": "158c64e3f84d4a1b",
     "date": "2026-12-01"
   },
   "/exam/sinus-ct/": {
-    "sha": "1f0647ecf27bd50e",
+    "sha": "7997bf6851484b4b",
     "date": "2026-12-01"
   },
   "/exam/sleep-study/": {
-    "sha": "ea01fa14d01b4197",
+    "sha": "4916562b848d4d26",
     "date": "2026-12-01"
   },
   "/exam/slit-lamp/": {
-    "sha": "f79097bdb6588ba0",
+    "sha": "06647af3f8b106a5",
     "date": "2026-12-01"
   },
   "/exam/spine-xray/": {
-    "sha": "66b2ef0467f1e2bc",
+    "sha": "98a6045e9d8d9bf5",
     "date": "2026-12-01"
   },
   "/exam/spirometry/": {
-    "sha": "b6d21d2a21962fb5",
+    "sha": "8ac3a816f8d79181",
     "date": "2026-12-01"
   },
   "/exam/stool-test/": {
-    "sha": "66dc6bf021a735b2",
+    "sha": "f694518b01d39997",
     "date": "2026-12-01"
   },
   "/exam/throat-swab/": {
-    "sha": "8e0c88d0b76a875c",
+    "sha": "685010bcc65d7f30",
     "date": "2026-12-01"
   },
   "/exam/thyroid-function/": {
-    "sha": "218b920f76d0b231",
+    "sha": "fc75e1d8fefb6eca",
     "date": "2026-12-01"
   },
   "/exam/thyroid-ultrasound/": {
-    "sha": "3b41a4f2df2362f6",
+    "sha": "936f3fc8f8249eed",
     "date": "2026-12-01"
   },
   "/exam/thyroid-uptake/": {
-    "sha": "476fefb9ffd463ac",
+    "sha": "c6c96f85cc754389",
     "date": "2026-12-01"
   },
   "/exam/troponin/": {
-    "sha": "57e5b74bb0b98e48",
+    "sha": "5ca17d1d052869c5",
     "date": "2026-12-01"
   },
   "/exam/uric-acid/": {
-    "sha": "98e2ceb7e3479d6f",
+    "sha": "347f28cd8ef916d3",
     "date": "2026-12-01"
   },
   "/exam/urinary-ct/": {
-    "sha": "5c560c13ef06d79f",
+    "sha": "507314c24f45b1b8",
     "date": "2026-12-01"
   },
   "/exam/urinary-ultrasound/": {
-    "sha": "97128baf91b4842c",
+    "sha": "3891212c31df268a",
     "date": "2026-12-01"
   },
   "/exam/urine-culture/": {
-    "sha": "cf081b5f21670b58",
+    "sha": "026773fd891c4313",
     "date": "2026-12-01"
   },
   "/exam/urine-routine/": {
-    "sha": "9fb3007153b24ddb",
+    "sha": "6caf6790822820e3",
     "date": "2026-12-01"
   },
   "/pain/aching-pain/": {
-    "sha": "9acaf5ec17d5ae1b",
+    "sha": "f51357b261bd931e",
     "date": "2026-12-01"
   },
   "/pain/allodynia/": {
-    "sha": "2390d696423cd2e3",
+    "sha": "26e7b3b1d5e2f02c",
     "date": "2026-12-01"
   },
   "/pain/burning-pain/": {
-    "sha": "9a82464dcff01a85",
+    "sha": "882b72d9b4b22097",
     "date": "2026-12-01"
   },
   "/pain/colic/": {
-    "sha": "c42705db8317450c",
+    "sha": "b046313d22f7069a",
     "date": "2026-12-01"
   },
   "/pain/cramping-pain/": {
-    "sha": "41547bdacfd5e4ba",
+    "sha": "0147751e69498894",
     "date": "2026-12-01"
   },
   "/pain/crushing-pain/": {
-    "sha": "16ea14245808c210",
+    "sha": "9814422a647ee9a4",
     "date": "2026-12-01"
   },
   "/pain/distending-pain/": {
-    "sha": "c78929c7b588f3d3",
+    "sha": "281ea60b1da5c110",
     "date": "2026-12-01"
   },
   "/pain/dull-pain/": {
-    "sha": "87a4c51e0800fb35",
+    "sha": "e80868b70123ed92",
     "date": "2026-12-01"
   },
   "/pain/hyperalgesia/": {
-    "sha": "078e0a103a4f1bad",
+    "sha": "bc8a2794bf8dde64",
     "date": "2026-12-01"
   },
   "/pain/lancinating-pain/": {
-    "sha": "f51615bc9f77ddc5",
+    "sha": "2207c9027ecda3db",
     "date": "2026-12-01"
   },
   "/pain/migratory-shifting-pain/": {
-    "sha": "ac7a03cbbc53d85e",
+    "sha": "8a281316a2ced721",
     "date": "2026-12-01"
   },
   "/pain/neuropathic-pain/": {
-    "sha": "eba166265b4b572f",
+    "sha": "d5c4316e70af9d89",
     "date": "2026-12-01"
   },
   "/pain/percussion-tenderness/": {
-    "sha": "cb46d7d0199f0fec",
+    "sha": "dd845f56cdbacb4d",
     "date": "2026-12-01"
   },
   "/pain/phantom-limb-pain/": {
-    "sha": "cf7214c0b78861b0",
+    "sha": "78ab2c70d78ea349",
     "date": "2026-12-01"
   },
   "/pain/radiating-pain/": {
-    "sha": "d0449656c06c546a",
+    "sha": "41f914fb4deaa6e4",
     "date": "2026-12-01"
   },
   "/pain/rebound-tenderness/": {
-    "sha": "5d4737fcbfc5ecb1",
+    "sha": "a750203a62389297",
     "date": "2026-12-01"
   },
   "/pain/referred-pain/": {
-    "sha": "ddaa4ce15bc8cd00",
+    "sha": "1dc6045dc92b35c1",
     "date": "2026-12-01"
   },
   "/pain/sharp-pain/": {
-    "sha": "2811f8204dd0c282",
+    "sha": "1fbd7dfa3397c143",
     "date": "2026-12-01"
   },
   "/pain/spreading-pain/": {
-    "sha": "a102a444670f7ba0",
+    "sha": "17db80797dd2dd48",
     "date": "2026-12-01"
   },
   "/pain/stabbing-pain/": {
-    "sha": "efc77420fbbd830f",
+    "sha": "1c42f990a1e91382",
     "date": "2026-12-01"
   },
   "/pain/tearing-pain/": {
-    "sha": "67cf80fe18138912",
+    "sha": "505f9a235aea5c50",
     "date": "2026-12-01"
   },
   "/pain/tenderness/": {
-    "sha": "b7cf9aa842ff817d",
+    "sha": "934cb0419eb19956",
     "date": "2026-12-01"
   },
   "/pain/throbbing-pain/": {
-    "sha": "c24ab5d2a0698943",
+    "sha": "cb16f5b7ea710236",
     "date": "2026-12-01"
   },
   "/pain/traction-pain/": {
-    "sha": "86d0d6703e2f8873",
+    "sha": "fa29ee565f2668db",
     "date": "2026-12-01"
   },
   "/pain/vague-pain/": {
-    "sha": "7fec7297ced57052",
+    "sha": "b85a4db94101908c",
     "date": "2026-12-01"
   },
   "/pain/wandering-pain/": {
-    "sha": "8afd0fd86255a85f",
+    "sha": "9fbc5615d4cac574",
     "date": "2026-12-01"
   },
   "/symptom/appetite-loss/": {
-    "sha": "0e3ff515dea49536",
+    "sha": "77691a8cbcd1b8fc",
     "date": "2026-12-01"
   },
   "/symptom/arm-hand-pain/": {
-    "sha": "c9c1fc4aeab7d902",
+    "sha": "2a2c9e087a972040",
     "date": "2026-12-01"
   },
   "/symptom/bladder-bowel-control/": {
-    "sha": "d8809c5b77576b88",
+    "sha": "039c1b9fc311871c",
     "date": "2026-12-01"
   },
   "/symptom/bloating/": {
-    "sha": "60c26284d237dda7",
+    "sha": "b2af82bee9c7eda3",
     "date": "2026-12-01"
   },
   "/symptom/blurred-vision/": {
-    "sha": "69df25c22e72ad1d",
+    "sha": "3c6e2daa295e49ed",
     "date": "2026-12-01"
   },
   "/symptom/body-aches/": {
-    "sha": "dd552742a7b32546",
+    "sha": "bf63fe13b29a6db9",
     "date": "2026-12-01"
   },
   "/symptom/chest-pain/": {
-    "sha": "293217ccbd4282c8",
+    "sha": "6338adffef3524d7",
     "date": "2026-12-01"
   },
   "/symptom/chest-tightness/": {
-    "sha": "bdbd00c363b8f505",
+    "sha": "39c4b0b733b4a50d",
     "date": "2026-12-01"
   },
   "/symptom/confusion/": {
-    "sha": "11721d2247370659",
+    "sha": "971abf28f83e9181",
     "date": "2026-12-01"
   },
   "/symptom/constipation/": {
-    "sha": "fbe5b9a2648b1c0d",
+    "sha": "17cfde1016a79672",
     "date": "2026-12-01"
   },
   "/symptom/cough/": {
-    "sha": "df9c74136525d58e",
+    "sha": "abebf89dd9d558ed",
     "date": "2026-12-01"
   },
   "/symptom/daytime-sleepiness/": {
-    "sha": "8a6a16949d7708fa",
+    "sha": "ba4ec28acadb30e6",
     "date": "2026-12-01"
   },
   "/symptom/diarrhea/": {
-    "sha": "04b6a693cfe175f8",
+    "sha": "ea0acd2f6a827eb6",
     "date": "2026-12-01"
   },
   "/symptom/difficulty-swallowing/": {
-    "sha": "3d1d7d045c2788e7",
+    "sha": "3acbc01928a3340a",
     "date": "2026-12-01"
   },
   "/symptom/dizziness/": {
-    "sha": "82e2798a97ddf577",
+    "sha": "c56c693ae8e8742d",
     "date": "2026-12-01"
   },
   "/symptom/ear-pain/": {
-    "sha": "efe8cbc284513b90",
+    "sha": "78ecf7e39826015a",
     "date": "2026-12-01"
   },
   "/symptom/epigastric-pain/": {
-    "sha": "90a4f7823eb31868",
+    "sha": "f74275a607930862",
     "date": "2026-12-01"
   },
   "/symptom/eye-irritation/": {
-    "sha": "54b5cd2cec5fe8e8",
+    "sha": "ef3af9359fdda704",
     "date": "2026-12-01"
   },
   "/symptom/eye-pain/": {
-    "sha": "9239057c18ccef1d",
+    "sha": "4ff752ee0bf2559b",
     "date": "2026-12-01"
   },
   "/symptom/face-pain/": {
-    "sha": "0769f1851381c9ad",
+    "sha": "85968652485ee81f",
     "date": "2026-12-01"
   },
   "/symptom/facial-droop/": {
-    "sha": "bc290ab2823f2b2d",
+    "sha": "0c74a8d3f1ca088f",
     "date": "2026-12-01"
   },
   "/symptom/fainting/": {
-    "sha": "50935c7ac5f9d842",
+    "sha": "21136f6a6956d2a6",
     "date": "2026-12-01"
   },
   "/symptom/fatigue/": {
-    "sha": "435cd90f3ebd39f6",
+    "sha": "ce178470b510153d",
     "date": "2026-12-01"
   },
   "/symptom/fever/": {
-    "sha": "a214f0e2f0bafb9c",
+    "sha": "d569ae93c2a44a27",
     "date": "2026-12-01"
   },
   "/symptom/flank-pain/": {
-    "sha": "cc7988015a3f0fbd",
+    "sha": "fe9242f9320ab27b",
     "date": "2026-12-01"
   },
   "/symptom/foot-pain/": {
-    "sha": "d12497db2d377985",
+    "sha": "07c50b1098751073",
     "date": "2026-12-01"
   },
   "/symptom/frequent-urination/": {
-    "sha": "506539dc5fbcefc1",
+    "sha": "05a7a5659c59d7c7",
     "date": "2026-12-01"
   },
   "/symptom/gi-bleeding/": {
-    "sha": "851148d285d06d0b",
+    "sha": "d5e20baa68aac0b3",
     "date": "2026-12-01"
   },
   "/symptom/headache/": {
-    "sha": "857b6d7fd4858ffb",
+    "sha": "526b041e52198663",
     "date": "2026-12-01"
   },
   "/symptom/hearing-loss/": {
-    "sha": "9c56c2218bdcd6f4",
+    "sha": "c78e202104b04dd4",
     "date": "2026-12-01"
   },
   "/symptom/heartburn/": {
-    "sha": "f8f98bad0c97e739",
+    "sha": "2770a133ba0472b3",
     "date": "2026-12-01"
   },
   "/symptom/itching/": {
-    "sha": "e1f7e48138953d44",
+    "sha": "5ff7ae63058bfd1f",
     "date": "2026-12-01"
   },
   "/symptom/jaundice/": {
-    "sha": "5780efd822e56347",
+    "sha": "83ee1a73520148fd",
     "date": "2026-12-01"
   },
   "/symptom/joint-pain/": {
-    "sha": "3fa87b0d0e97aff6",
+    "sha": "c367da1f17dc6d2d",
     "date": "2026-12-01"
   },
   "/symptom/joint-swelling/": {
-    "sha": "76c3e64d4eaf6171",
+    "sha": "8acec71840fe0a9e",
     "date": "2026-12-01"
   },
   "/symptom/leg-pain/": {
-    "sha": "341caed9162fdf6f",
+    "sha": "09cf175791ff657b",
     "date": "2026-12-01"
   },
   "/symptom/leg-swelling/": {
-    "sha": "e337ed1af393d18c",
+    "sha": "7ebcc541bd91b965",
     "date": "2026-12-01"
   },
   "/symptom/low-back-pain/": {
-    "sha": "f491bde3256db60a",
+    "sha": "53ed4f60b33efb64",
     "date": "2026-12-01"
   },
   "/symptom/lower-abdominal-pain/": {
-    "sha": "e4025e9f0cb83597",
+    "sha": "1a0fa5bf6dd3825e",
     "date": "2026-12-01"
   },
   "/symptom/menstrual-pain/": {
-    "sha": "37bf51fd395327bd",
+    "sha": "3fdfe7d042bd00e4",
     "date": "2026-12-01"
   },
   "/symptom/nasal-congestion/": {
-    "sha": "4b412db3f3576ac7",
+    "sha": "7f8e68a3372dcff2",
     "date": "2026-12-01"
   },
   "/symptom/nausea-vomiting/": {
-    "sha": "ba89b8c451295ed7",
+    "sha": "4d3692be063a69b0",
     "date": "2026-12-01"
   },
   "/symptom/neck-pain/": {
-    "sha": "74839849826ca4c7",
+    "sha": "85a2e6dccd3437ac",
     "date": "2026-12-01"
   },
   "/symptom/neck-swelling/": {
-    "sha": "032404813482a843",
+    "sha": "ecdf3b04ae4c1fed",
     "date": "2026-12-01"
   },
   "/symptom/numbness/": {
-    "sha": "2b8f648c2bdb75ac",
+    "sha": "f36cb91e95d68631",
     "date": "2026-12-01"
   },
   "/symptom/painful-urination/": {
-    "sha": "63f2ead660243cab",
+    "sha": "74fae956f5248374",
     "date": "2026-12-01"
   },
   "/symptom/pale-skin/": {
-    "sha": "6976aceb575c8e7d",
+    "sha": "b553c2bef4d51be2",
     "date": "2026-12-01"
   },
   "/symptom/palpitations/": {
-    "sha": "365d5de221bbb3c1",
+    "sha": "f87555a1a878c8f1",
     "date": "2026-12-01"
   },
   "/symptom/periumbilical-pain/": {
-    "sha": "e8b50cc3c7a9a094",
+    "sha": "fc07fb11240106b0",
     "date": "2026-12-01"
   },
   "/symptom/poor-sleep/": {
-    "sha": "49e5a8bf73afa280",
+    "sha": "31c93c8ddb7ff605",
     "date": "2026-12-01"
   },
   "/symptom/rash-blisters/": {
-    "sha": "54bfa3a12771fe2d",
+    "sha": "846a1635bf807729",
     "date": "2026-12-01"
   },
   "/symptom/red-eye/": {
-    "sha": "526205d9154386ca",
+    "sha": "2dd44442030f87eb",
     "date": "2026-12-01"
   },
   "/symptom/rlq-pain/": {
-    "sha": "74e759251a8cdf3a",
+    "sha": "6b5d47a291905b6b",
     "date": "2026-12-01"
   },
   "/symptom/ruq-pain/": {
-    "sha": "3fb79b462a86beaa",
+    "sha": "5a4ef2f95f32675a",
     "date": "2026-12-01"
   },
   "/symptom/shortness-of-breath/": {
-    "sha": "731e2e8afed9ebef",
+    "sha": "0ad645887a395a65",
     "date": "2026-12-01"
   },
   "/symptom/shoulder-pain/": {
-    "sha": "957d42d14ce563e9",
+    "sha": "ecf08243d757d0de",
     "date": "2026-12-01"
   },
   "/symptom/skin-band-pain/": {
-    "sha": "4809dfef51c1be3b",
+    "sha": "2e69114c911d9bb1",
     "date": "2026-12-01"
   },
   "/symptom/slurred-speech/": {
-    "sha": "33617c2bb5577433",
+    "sha": "e8bf22d0b5698c9b",
     "date": "2026-12-01"
   },
   "/symptom/smell-taste-loss/": {
-    "sha": "d0d6a0ed5b4dc8cb",
+    "sha": "8ad9d9bdadd314db",
     "date": "2026-12-01"
   },
   "/symptom/snoring/": {
-    "sha": "fb2066b25614f20d",
+    "sha": "d6ebdd987ba1539f",
     "date": "2026-12-01"
   },
   "/symptom/sore-throat/": {
-    "sha": "9be06319198b0c45",
+    "sha": "e68d1fce1c44541f",
     "date": "2026-12-01"
   },
   "/symptom/stiffness/": {
-    "sha": "692611cfecb41eaf",
+    "sha": "44719b3f315edc66",
     "date": "2026-12-01"
   },
   "/symptom/sweating/": {
-    "sha": "e37d11a86cfb6a73",
+    "sha": "4fa8e768fe9ce3ad",
     "date": "2026-12-01"
   },
   "/symptom/thirst/": {
-    "sha": "b09b5ed17e463cc9",
+    "sha": "8096a6817bcce68e",
     "date": "2026-12-01"
   },
   "/symptom/upper-back-pain/": {
-    "sha": "1e1b00970acadb2e",
+    "sha": "76bd13e3335a8bdc",
     "date": "2026-12-01"
   },
   "/symptom/urine-change/": {
-    "sha": "fa46628bc57bb7c7",
+    "sha": "38c9b21c38e62640",
     "date": "2026-12-01"
   },
   "/symptom/vertigo/": {
-    "sha": "d4a99b17549d1f03",
+    "sha": "f958666294dc9bc3",
     "date": "2026-12-01"
   },
   "/symptom/weakness/": {
-    "sha": "7ad316eeb3ba0711",
+    "sha": "cdc3ee71bacdd295",
     "date": "2026-12-01"
   },
   "/symptom/weight-loss/": {
-    "sha": "8cf66a3cb8da7d9e",
+    "sha": "89053d55a8228839",
     "date": "2026-12-01"
   },
   "/symptom/wheezing/": {
-    "sha": "c2c527b50153320b",
+    "sha": "dca9d96d9b70b9df",
     "date": "2026-12-01"
   },
   "/vital/blood-glucose/": {
-    "sha": "567dfeaa2badefeb",
+    "sha": "db1ff71176f87e2b",
     "date": "2026-12-01"
   },
   "/vital/blood-pressure/": {
-    "sha": "c283bdd70419aed3",
+    "sha": "92940e733ee4896c",
     "date": "2026-12-01"
   },
   "/vital/body-temperature/": {
-    "sha": "a3e4cd27a3dd185c",
+    "sha": "b55179e59ebb4aaa",
     "date": "2026-12-01"
   },
   "/vital/body-weight/": {
-    "sha": "1ec00e638a851533",
+    "sha": "bb15d06ddeeffbbe",
     "date": "2026-12-01"
   },
   "/vital/heart-rate/": {
-    "sha": "900f07065f1b1630",
+    "sha": "30fd5de2300d899e",
     "date": "2026-12-01"
   },
   "/vital/heart-rhythm/": {
-    "sha": "3703496a212e8d57",
+    "sha": "40f09829d002fabe",
     "date": "2026-12-01"
   },
   "/vital/hrv/": {
-    "sha": "30f0324c984c3699",
+    "sha": "212c3630af9289b8",
     "date": "2026-12-01"
   },
   "/vital/respiratory-rate/": {
-    "sha": "d90caaaffea7eb69",
+    "sha": "a2364f2d36d75044",
     "date": "2026-12-01"
   },
   "/vital/sleep-breathing/": {
-    "sha": "f32020b8bc650b20",
+    "sha": "3c849361cfe1a862",
     "date": "2026-12-01"
   },
   "/vital/spo2/": {
+    "sha": "af24b94eb173ad70",
+    "date": "2026-12-01"
+  },
+  "/zh/department/cardiology/": {
+    "sha": "64f492b08eb49bd2",
+    "date": "2026-12-01"
+  },
+  "/zh/department/dermatology/": {
+    "sha": "8ea949c927a7835a",
+    "date": "2026-12-01"
+  },
+  "/zh/department/emergency/": {
+    "sha": "dc8f9fb7c5a70ffe",
+    "date": "2026-12-01"
+  },
+  "/zh/department/endocrinology/": {
+    "sha": "ee22650ea7342800",
+    "date": "2026-12-01"
+  },
+  "/zh/department/ent/": {
+    "sha": "acbc4885fcb2e88e",
+    "date": "2026-12-01"
+  },
+  "/zh/department/fever-clinic/": {
+    "sha": "196d3ed6f2b4bd25",
+    "date": "2026-12-01"
+  },
+  "/zh/department/gastroenterology/": {
+    "sha": "8f3bedee79d66747",
+    "date": "2026-12-01"
+  },
+  "/zh/department/general-practice/": {
+    "sha": "833a6eb8f01a9c7f",
+    "date": "2026-12-01"
+  },
+  "/zh/department/general-surgery/": {
+    "sha": "2c51412793c8cbb0",
+    "date": "2026-12-01"
+  },
+  "/zh/department/gynecology/": {
+    "sha": "97732bdf67bd5951",
+    "date": "2026-12-01"
+  },
+  "/zh/department/hematology/": {
+    "sha": "d82731ce892f6bed",
+    "date": "2026-12-01"
+  },
+  "/zh/department/hepatobiliary-surgery/": {
+    "sha": "ea5b4d09c0a41164",
+    "date": "2026-12-01"
+  },
+  "/zh/department/nephrology/": {
+    "sha": "cc9484100b3a0506",
+    "date": "2026-12-01"
+  },
+  "/zh/department/neurology/": {
+    "sha": "ccc19e62eca1f1d9",
+    "date": "2026-12-01"
+  },
+  "/zh/department/ophthalmology/": {
+    "sha": "f9c1d21d0f650a3e",
+    "date": "2026-12-01"
+  },
+  "/zh/department/orthopedics/": {
+    "sha": "5a51c87ffc8ad9cf",
+    "date": "2026-12-01"
+  },
+  "/zh/department/pain-management/": {
+    "sha": "97763ba68c00a872",
+    "date": "2026-12-01"
+  },
+  "/zh/department/rehabilitation/": {
+    "sha": "d4f7db064d8ecf08",
+    "date": "2026-12-01"
+  },
+  "/zh/department/respiratory/": {
+    "sha": "e9a75f0fb13bdac0",
+    "date": "2026-12-01"
+  },
+  "/zh/department/rheumatology/": {
+    "sha": "8a1956da4c3288e9",
+    "date": "2026-12-01"
+  },
+  "/zh/department/spine-surgery/": {
+    "sha": "8d65b5fa2b49cab3",
+    "date": "2026-12-01"
+  },
+  "/zh/department/urology/": {
+    "sha": "26a02196e3c95fe2",
+    "date": "2026-12-01"
+  },
+  "/zh/department/vascular-surgery/": {
+    "sha": "c790bc1b9158d5a0",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/acute-angle-closure-glaucoma/": {
+    "sha": "539d47ff8fa44192",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/acute-otitis-media/": {
+    "sha": "2c1b8d72694810bb",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/acute-pancreatitis/": {
+    "sha": "63866d09baa5fc75",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/angina/": {
+    "sha": "8316cdf4933416fe",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/aortic-dissection/": {
+    "sha": "d83de285139cbbf2",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/appendicitis/": {
+    "sha": "6572f232cdd3dea4",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/asthma/": {
+    "sha": "ed7123f16ceacd09",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/atrial-fibrillation/": {
+    "sha": "d34df2cbd08bee05",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/bells-palsy/": {
+    "sha": "924d8626d37b78f7",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/bppv/": {
+    "sha": "66bef39120ef08c2",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/carpal-tunnel-syndrome/": {
+    "sha": "7534d9372082f9ea",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/cervical-spondylosis/": {
+    "sha": "6c5d0d994d45d0cb",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/common-cold/": {
+    "sha": "225bd7484a40b169",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/conjunctivitis/": {
+    "sha": "409e389b15af6fef",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/copd/": {
+    "sha": "66a935f3ce3c6ff8",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/costochondritis/": {
+    "sha": "7a82e53cb8b7e436",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/deep-vein-thrombosis/": {
+    "sha": "07aea6d250e59c5a",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/dysmenorrhea/": {
+    "sha": "268993befc7e6b65",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/frozen-shoulder/": {
+    "sha": "5bd310ead32d274f",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/gallstones-cholecystitis/": {
+    "sha": "93459c24f3a2bbeb",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/gastritis/": {
+    "sha": "1232a13cb841df55",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/gerd/": {
+    "sha": "532e41feaa4552df",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/gout/": {
+    "sha": "e99fa2063006ca70",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/herpes-zoster/": {
+    "sha": "a64890fb251ba44d",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/hypertension/": {
+    "sha": "c7756df6bd02d69a",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/hyperthyroidism/": {
+    "sha": "18b7ddeb68ddc37d",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/ibs/": {
+    "sha": "4734e50f5b0ca95e",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/iron-deficiency-anaemia/": {
+    "sha": "3afcb4ce82f76df6",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/kidney-stone/": {
+    "sha": "20190df37a72b81b",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/knee-osteoarthritis/": {
+    "sha": "53419f239e35acf8",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/low-back-strain/": {
+    "sha": "90314f90a287389e",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/lumbar-disc-herniation/": {
+    "sha": "73d540ae6876cf3a",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/migraine/": {
+    "sha": "5d39e82d5758f6d7",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/myocardial-infarction/": {
+    "sha": "e12c9d43a0d0fb39",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/obstructive-sleep-apnoea/": {
+    "sha": "6c8b5fd317b170b5",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/peptic-ulcer/": {
+    "sha": "f975f449aa6da3d8",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/plantar-fasciitis/": {
+    "sha": "3c68781e5cb9d154",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/pneumonia/": {
+    "sha": "cbd0f182dbc210fa",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/postherpetic-neuralgia/": {
+    "sha": "05f7ec35384c4817",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/sinusitis/": {
+    "sha": "d953673d367b3137",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/stroke/": {
+    "sha": "93b4d08d6ada1a2f",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/tennis-elbow/": {
+    "sha": "a115e89847e4841c",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/tension-headache/": {
+    "sha": "4b43f1579f7a71d6",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/tonsillitis/": {
+    "sha": "54c5697411b2ae8c",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/trigeminal-neuralgia/": {
+    "sha": "6cb91e5a3def2f49",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/type-2-diabetes/": {
+    "sha": "f0bbeb1ae0782cbf",
+    "date": "2026-12-01"
+  },
+  "/zh/disease/uti/": {
+    "sha": "998e0c00657a5ee8",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/abdominal-ct/": {
+    "sha": "3015f0bf93260f4b",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/abdominal-ultrasound/": {
+    "sha": "7a619d401ddca4de",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/ambulatory-bp/": {
+    "sha": "7f0c9cc890efe432",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/amylase-lipase/": {
+    "sha": "8041263bd6a19f1f",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/aortic-cta/": {
+    "sha": "deea7164ed0e690e",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/blood-biochemistry/": {
+    "sha": "3ae873d4e3cfa157",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/blood-glucose/": {
+    "sha": "871ea54e4d3184e7",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/blood-routine/": {
+    "sha": "d113e1b544fb386d",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/cervical-mri/": {
+    "sha": "dbb3c1b8abcbb728",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/chest-ct/": {
+    "sha": "00694e837edf450b",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/chest-xray/": {
+    "sha": "420dcf129b1e65ba",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/colonoscopy/": {
+    "sha": "88a92b21ad3d4318",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/coronary-angiography/": {
+    "sha": "7bbdac87db7fabfd",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/coronary-cta/": {
+    "sha": "72b2217806ad1527",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/d-dimer/": {
+    "sha": "6f9785085b4a9bda",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/ecg/": {
+    "sha": "0b4838bf4168d1c2",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/echocardiography/": {
+    "sha": "b885734e07f8e963",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/emg/": {
+    "sha": "9743ddf6fbc57144",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/exercise-ecg/": {
+    "sha": "83ec956ac34dc06c",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/eye-pressure/": {
+    "sha": "90e58659b6d45716",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/feno/": {
+    "sha": "40f8033abf80e3a3",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/gastroscopy/": {
+    "sha": "8285437ab9acbdd8",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/gonioscopy/": {
+    "sha": "1d4d3fa66f51c87b",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/h-pylori-breath-test/": {
+    "sha": "7057a549fee00b23",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/head-ct/": {
+    "sha": "04e6597b9f487c06",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/head-mri/": {
+    "sha": "7f1ed12ea3e5b30a",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/holter/": {
+    "sha": "e708cc6d5866399a",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/iron-studies/": {
+    "sha": "d7d351b5e6c5bc2b",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/joint-aspiration/": {
+    "sha": "66c2a498b9fea12b",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/joint-xray/": {
+    "sha": "a65e802d30af4ee7",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/leg-vein-ultrasound/": {
+    "sha": "4665af9025f2d3df",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/lumbar-mri/": {
+    "sha": "004d9e6a9c919267",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/msk-ultrasound/": {
+    "sha": "979583d38a266e6e",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/nasal-endoscopy/": {
+    "sha": "60ed23f63f50aa60",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/office-bp/": {
+    "sha": "186e20ee06b0ca3d",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/otoscopy/": {
+    "sha": "63b8e0c8d02d0395",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/pelvic-ultrasound/": {
+    "sha": "e4b9586a33ecd85b",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/ph-monitoring/": {
+    "sha": "b3ab921342bb0339",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/physical-exam/": {
+    "sha": "44c1dd6e5d35b412",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/positional-test/": {
+    "sha": "7c43827e6b09db88",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/sinus-ct/": {
+    "sha": "1f0647ecf27bd50e",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/sleep-study/": {
+    "sha": "ea01fa14d01b4197",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/slit-lamp/": {
+    "sha": "f79097bdb6588ba0",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/spine-xray/": {
+    "sha": "66b2ef0467f1e2bc",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/spirometry/": {
+    "sha": "b6d21d2a21962fb5",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/stool-test/": {
+    "sha": "66dc6bf021a735b2",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/throat-swab/": {
+    "sha": "8e0c88d0b76a875c",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/thyroid-function/": {
+    "sha": "218b920f76d0b231",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/thyroid-ultrasound/": {
+    "sha": "3b41a4f2df2362f6",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/thyroid-uptake/": {
+    "sha": "476fefb9ffd463ac",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/troponin/": {
+    "sha": "57e5b74bb0b98e48",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/uric-acid/": {
+    "sha": "98e2ceb7e3479d6f",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/urinary-ct/": {
+    "sha": "5c560c13ef06d79f",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/urinary-ultrasound/": {
+    "sha": "97128baf91b4842c",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/urine-culture/": {
+    "sha": "cf081b5f21670b58",
+    "date": "2026-12-01"
+  },
+  "/zh/exam/urine-routine/": {
+    "sha": "9fb3007153b24ddb",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/aching-pain/": {
+    "sha": "9acaf5ec17d5ae1b",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/allodynia/": {
+    "sha": "2390d696423cd2e3",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/burning-pain/": {
+    "sha": "9a82464dcff01a85",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/colic/": {
+    "sha": "c42705db8317450c",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/cramping-pain/": {
+    "sha": "41547bdacfd5e4ba",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/crushing-pain/": {
+    "sha": "16ea14245808c210",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/distending-pain/": {
+    "sha": "c78929c7b588f3d3",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/dull-pain/": {
+    "sha": "87a4c51e0800fb35",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/hyperalgesia/": {
+    "sha": "078e0a103a4f1bad",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/lancinating-pain/": {
+    "sha": "f51615bc9f77ddc5",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/migratory-shifting-pain/": {
+    "sha": "ac7a03cbbc53d85e",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/neuropathic-pain/": {
+    "sha": "eba166265b4b572f",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/percussion-tenderness/": {
+    "sha": "cb46d7d0199f0fec",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/phantom-limb-pain/": {
+    "sha": "cf7214c0b78861b0",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/radiating-pain/": {
+    "sha": "d0449656c06c546a",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/rebound-tenderness/": {
+    "sha": "5d4737fcbfc5ecb1",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/referred-pain/": {
+    "sha": "ddaa4ce15bc8cd00",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/sharp-pain/": {
+    "sha": "2811f8204dd0c282",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/spreading-pain/": {
+    "sha": "a102a444670f7ba0",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/stabbing-pain/": {
+    "sha": "efc77420fbbd830f",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/tearing-pain/": {
+    "sha": "67cf80fe18138912",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/tenderness/": {
+    "sha": "b7cf9aa842ff817d",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/throbbing-pain/": {
+    "sha": "c24ab5d2a0698943",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/traction-pain/": {
+    "sha": "86d0d6703e2f8873",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/vague-pain/": {
+    "sha": "7fec7297ced57052",
+    "date": "2026-12-01"
+  },
+  "/zh/pain/wandering-pain/": {
+    "sha": "8afd0fd86255a85f",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/appetite-loss/": {
+    "sha": "0e3ff515dea49536",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/arm-hand-pain/": {
+    "sha": "c9c1fc4aeab7d902",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/bladder-bowel-control/": {
+    "sha": "d8809c5b77576b88",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/bloating/": {
+    "sha": "60c26284d237dda7",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/blurred-vision/": {
+    "sha": "69df25c22e72ad1d",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/body-aches/": {
+    "sha": "dd552742a7b32546",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/chest-pain/": {
+    "sha": "293217ccbd4282c8",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/chest-tightness/": {
+    "sha": "bdbd00c363b8f505",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/confusion/": {
+    "sha": "11721d2247370659",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/constipation/": {
+    "sha": "fbe5b9a2648b1c0d",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/cough/": {
+    "sha": "df9c74136525d58e",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/daytime-sleepiness/": {
+    "sha": "8a6a16949d7708fa",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/diarrhea/": {
+    "sha": "04b6a693cfe175f8",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/difficulty-swallowing/": {
+    "sha": "3d1d7d045c2788e7",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/dizziness/": {
+    "sha": "82e2798a97ddf577",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/ear-pain/": {
+    "sha": "efe8cbc284513b90",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/epigastric-pain/": {
+    "sha": "90a4f7823eb31868",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/eye-irritation/": {
+    "sha": "54b5cd2cec5fe8e8",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/eye-pain/": {
+    "sha": "9239057c18ccef1d",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/face-pain/": {
+    "sha": "0769f1851381c9ad",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/facial-droop/": {
+    "sha": "bc290ab2823f2b2d",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/fainting/": {
+    "sha": "50935c7ac5f9d842",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/fatigue/": {
+    "sha": "435cd90f3ebd39f6",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/fever/": {
+    "sha": "a214f0e2f0bafb9c",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/flank-pain/": {
+    "sha": "cc7988015a3f0fbd",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/foot-pain/": {
+    "sha": "d12497db2d377985",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/frequent-urination/": {
+    "sha": "506539dc5fbcefc1",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/gi-bleeding/": {
+    "sha": "851148d285d06d0b",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/headache/": {
+    "sha": "857b6d7fd4858ffb",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/hearing-loss/": {
+    "sha": "9c56c2218bdcd6f4",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/heartburn/": {
+    "sha": "f8f98bad0c97e739",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/itching/": {
+    "sha": "e1f7e48138953d44",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/jaundice/": {
+    "sha": "5780efd822e56347",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/joint-pain/": {
+    "sha": "3fa87b0d0e97aff6",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/joint-swelling/": {
+    "sha": "76c3e64d4eaf6171",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/leg-pain/": {
+    "sha": "341caed9162fdf6f",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/leg-swelling/": {
+    "sha": "e337ed1af393d18c",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/low-back-pain/": {
+    "sha": "f491bde3256db60a",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/lower-abdominal-pain/": {
+    "sha": "e4025e9f0cb83597",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/menstrual-pain/": {
+    "sha": "37bf51fd395327bd",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/nasal-congestion/": {
+    "sha": "4b412db3f3576ac7",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/nausea-vomiting/": {
+    "sha": "ba89b8c451295ed7",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/neck-pain/": {
+    "sha": "74839849826ca4c7",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/neck-swelling/": {
+    "sha": "032404813482a843",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/numbness/": {
+    "sha": "2b8f648c2bdb75ac",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/painful-urination/": {
+    "sha": "63f2ead660243cab",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/pale-skin/": {
+    "sha": "6976aceb575c8e7d",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/palpitations/": {
+    "sha": "365d5de221bbb3c1",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/periumbilical-pain/": {
+    "sha": "e8b50cc3c7a9a094",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/poor-sleep/": {
+    "sha": "49e5a8bf73afa280",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/rash-blisters/": {
+    "sha": "54bfa3a12771fe2d",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/red-eye/": {
+    "sha": "526205d9154386ca",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/rlq-pain/": {
+    "sha": "74e759251a8cdf3a",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/ruq-pain/": {
+    "sha": "3fb79b462a86beaa",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/shortness-of-breath/": {
+    "sha": "731e2e8afed9ebef",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/shoulder-pain/": {
+    "sha": "957d42d14ce563e9",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/skin-band-pain/": {
+    "sha": "4809dfef51c1be3b",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/slurred-speech/": {
+    "sha": "33617c2bb5577433",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/smell-taste-loss/": {
+    "sha": "d0d6a0ed5b4dc8cb",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/snoring/": {
+    "sha": "fb2066b25614f20d",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/sore-throat/": {
+    "sha": "9be06319198b0c45",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/stiffness/": {
+    "sha": "692611cfecb41eaf",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/sweating/": {
+    "sha": "e37d11a86cfb6a73",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/thirst/": {
+    "sha": "b09b5ed17e463cc9",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/upper-back-pain/": {
+    "sha": "1e1b00970acadb2e",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/urine-change/": {
+    "sha": "fa46628bc57bb7c7",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/vertigo/": {
+    "sha": "d4a99b17549d1f03",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/weakness/": {
+    "sha": "7ad316eeb3ba0711",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/weight-loss/": {
+    "sha": "8cf66a3cb8da7d9e",
+    "date": "2026-12-01"
+  },
+  "/zh/symptom/wheezing/": {
+    "sha": "c2c527b50153320b",
+    "date": "2026-12-01"
+  },
+  "/zh/vital/blood-glucose/": {
+    "sha": "567dfeaa2badefeb",
+    "date": "2026-12-01"
+  },
+  "/zh/vital/blood-pressure/": {
+    "sha": "c283bdd70419aed3",
+    "date": "2026-12-01"
+  },
+  "/zh/vital/body-temperature/": {
+    "sha": "a3e4cd27a3dd185c",
+    "date": "2026-12-01"
+  },
+  "/zh/vital/body-weight/": {
+    "sha": "1ec00e638a851533",
+    "date": "2026-12-01"
+  },
+  "/zh/vital/heart-rate/": {
+    "sha": "900f07065f1b1630",
+    "date": "2026-12-01"
+  },
+  "/zh/vital/heart-rhythm/": {
+    "sha": "3703496a212e8d57",
+    "date": "2026-12-01"
+  },
+  "/zh/vital/hrv/": {
+    "sha": "30f0324c984c3699",
+    "date": "2026-12-01"
+  },
+  "/zh/vital/respiratory-rate/": {
+    "sha": "d90caaaffea7eb69",
+    "date": "2026-12-01"
+  },
+  "/zh/vital/sleep-breathing/": {
+    "sha": "f32020b8bc650b20",
+    "date": "2026-12-01"
+  },
+  "/zh/vital/spo2/": {
     "sha": "c8c8a8cbb768b328",
     "date": "2026-12-01"
   }

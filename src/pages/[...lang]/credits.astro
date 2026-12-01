@@ -1,10 +1,15 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import { loadContent } from '../i18n/content';
-import type { Source } from '../domain/types';
-import { shortName } from '../lib/names';
+import { langParams, type Locale } from '../../i18n/locales';
+import Layout from '../../layouts/Layout.astro';
+import { loadContent } from '../../i18n/content';
+import type { Source } from '../../domain/types';
+import { shortName } from '../../lib/names';
 
-const { painTypes, diseases, vitals } = loadContent('zh');
+export const getStaticPaths = () => langParams();
+
+const { locale } = Astro.props as { locale: Locale };
+
+const { painTypes, diseases, vitals } = loadContent(locale);
 const sections: { title: string; entries: { anchor: string; name: string; href: string; sources: readonly Source[] }[] }[] = [
   { title: '疾病', entries: diseases.map((d) => ({ anchor: `disease-${d.id}`, name: shortName(d.name), href: `/disease/${d.id}/`, sources: d.sources })) },
   { title: '疼痛词典', entries: painTypes.map((p) => ({ anchor: `pain-${p.id}`, name: p.name, href: `/pain/${p.id}/`, sources: p.sources })) },

@@ -1,20 +1,23 @@
 ---
+import { localePath, splitLocale } from '../i18n/locales';
+import { ui } from '../i18n/ui';
 import type { Crumb } from '../lib/structured-data';
 
 interface Props {
-  /** The same trail Layout turns into the BreadcrumbList; the last item is this page and is not a link. */
+  /** The same trail Layout turns into the BreadcrumbList, in language-neutral paths; the last item is this page. */
   trail: readonly Crumb[];
 }
 const { trail } = Astro.props;
 const last = trail.length - 1;
+const { locale } = splitLocale(Astro.url.pathname);
 ---
 
-<nav aria-label="位置" class="crumbs">
+<nav aria-label={ui(locale).site.crumbs} class="crumbs">
   {
     trail.map((crumb, i) => (
       <>
         {i > 0 && <span aria-hidden="true">/</span>}
-        {i === last ? <span aria-current="page">{crumb.name}</span> : <a href={crumb.path}>{crumb.name}</a>}
+        {i === last ? <span aria-current="page">{crumb.name}</span> : <a href={localePath(locale, crumb.path)}>{crumb.name}</a>}
       </>
     ))
   }

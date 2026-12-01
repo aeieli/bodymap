@@ -17,6 +17,13 @@ export interface LocaleInfo {
   bar: { message: string; link: string; close: string };
   /** Longest everyday pain words, in characters: the finder card lines and the tag. CJK words are shorter. */
   plainMax: { short: number; line: number };
+  /** The site's name in this language, the fixed suffix of every title. */
+  siteName: string;
+  /** Search-result limits in characters: the title before the site name, and the description. */
+  titleMax: number;
+  description: { min: number; max: number };
+  /** Link texts that say nothing about where they go; check:pages rejects them. */
+  genericLinks: readonly string[];
 }
 
 export const LOCALES: Readonly<Record<Locale, LocaleInfo>> = {
@@ -28,6 +35,10 @@ export const LOCALES: Readonly<Record<Locale, LocaleInfo>> = {
     native: 'English',
     bar: { message: 'This page is available in English.', link: 'View English version', close: 'Close' },
     plainMax: { short: 24, line: 22 },
+    siteName: 'BodyMap',
+    titleMax: 60,
+    description: { min: 110, max: 160 },
+    genericLinks: ['Click here', 'Here', 'More', 'Read more', 'Learn more', 'Details', 'View', 'See more', 'This condition'],
   },
   zh: {
     code: 'zh',
@@ -37,6 +48,10 @@ export const LOCALES: Readonly<Record<Locale, LocaleInfo>> = {
     native: '简体中文',
     bar: { message: '此页面提供中文版本。', link: '查看中文版', close: '关闭' },
     plainMax: { short: 6, line: 8 },
+    siteName: '身体信号图鉴',
+    titleMax: 30,
+    description: { min: 70, max: 120 },
+    genericLinks: ['看这个病', '查看', '更多', '点击这里', '这里', '详情', '查看来源'],
   },
   fr: {
     code: 'fr',
@@ -46,6 +61,10 @@ export const LOCALES: Readonly<Record<Locale, LocaleInfo>> = {
     native: 'Français',
     bar: { message: 'Cette page est disponible en français.', link: 'Voir la version française', close: 'Fermer' },
     plainMax: { short: 26, line: 24 },
+    siteName: 'BodyMap',
+    titleMax: 60,
+    description: { min: 110, max: 160 },
+    genericLinks: ['Cliquez ici', 'Ici', 'Plus', 'En savoir plus', 'Détails'],
   },
   es: {
     code: 'es',
@@ -55,6 +74,10 @@ export const LOCALES: Readonly<Record<Locale, LocaleInfo>> = {
     native: 'Español',
     bar: { message: 'Esta página está disponible en español.', link: 'Ver versión en español', close: 'Cerrar' },
     plainMax: { short: 26, line: 24 },
+    siteName: 'BodyMap',
+    titleMax: 60,
+    description: { min: 110, max: 160 },
+    genericLinks: ['Haz clic aquí', 'Aquí', 'Más', 'Leer más', 'Detalles'],
   },
   de: {
     code: 'de',
@@ -64,6 +87,10 @@ export const LOCALES: Readonly<Record<Locale, LocaleInfo>> = {
     native: 'Deutsch',
     bar: { message: 'Diese Seite ist auf Deutsch verfügbar.', link: 'Deutsche Version ansehen', close: 'Schließen' },
     plainMax: { short: 26, line: 24 },
+    siteName: 'BodyMap',
+    titleMax: 60,
+    description: { min: 110, max: 160 },
+    genericLinks: ['Hier klicken', 'Hier', 'Mehr', 'Weiterlesen', 'Details'],
   },
   ja: {
     code: 'ja',
@@ -73,6 +100,10 @@ export const LOCALES: Readonly<Record<Locale, LocaleInfo>> = {
     native: '日本語',
     bar: { message: 'このページは日本語でご覧いただけます。', link: '日本語版を見る', close: '閉じる' },
     plainMax: { short: 8, line: 10 },
+    siteName: 'BodyMap',
+    titleMax: 30,
+    description: { min: 70, max: 120 },
+    genericLinks: ['こちら', 'ここ', '詳細', 'もっと見る'],
   },
   ko: {
     code: 'ko',
@@ -82,6 +113,10 @@ export const LOCALES: Readonly<Record<Locale, LocaleInfo>> = {
     native: '한국어',
     bar: { message: '이 페이지는 한국어로 볼 수 있습니다.', link: '한국어 버전 보기', close: '닫기' },
     plainMax: { short: 10, line: 12 },
+    siteName: 'BodyMap',
+    titleMax: 30,
+    description: { min: 70, max: 120 },
+    genericLinks: ['여기', '더 보기', '자세히'],
   },
 };
 

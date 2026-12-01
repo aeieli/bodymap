@@ -1,28 +1,32 @@
 ---
+import { localePath, splitLocale } from '../../i18n/locales';
+import { ui } from '../../i18n/ui';
 import type { Section } from './nav';
 
 interface Props {
   current?: Section | 'home';
 }
 const { current } = Astro.props;
+const { locale } = splitLocale(Astro.url.pathname);
+const t = ui(locale);
 const tabs = [
-  { key: 'home', zh: '首页', href: '/', icon: 'M4 11l8-6 8 6v8H4z' },
-  { key: 'symptom', zh: '症状', href: '/find/', icon: 'M15.5 15.5L20 20M17 11a6 6 0 1 1-12 0 6 6 0 0 1 12 0z' },
-  { key: 'disease', zh: '疾病', href: '/diseases/', icon: 'M5 5h6v6H5zM13 5h6v6h-6zM5 13h6v6H5zM13 13h6v6h-6z' },
-  { key: 'pain', zh: '词典', href: '/pain/', icon: 'M4 13c2.5-5 5 5 8 0s5.5 5 8 0' },
-  { key: 'vital', zh: '数值', href: '/vitals/', icon: 'M3 12h4l2-5 4 10 2-5h6' },
+  { key: 'home', href: '/', icon: 'M4 11l8-6 8 6v8H4z' },
+  { key: 'symptom', href: '/find/', icon: 'M15.5 15.5L20 20M17 11a6 6 0 1 1-12 0 6 6 0 0 1 12 0z' },
+  { key: 'disease', href: '/diseases/', icon: 'M5 5h6v6H5zM13 5h6v6h-6zM5 13h6v6H5zM13 13h6v6h-6z' },
+  { key: 'pain', href: '/pain/', icon: 'M4 13c2.5-5 5 5 8 0s5.5 5 8 0' },
+  { key: 'vital', href: '/vitals/', icon: 'M3 12h4l2-5 4 10 2-5h6' },
 ] as const;
 const active = current === 'region' ? 'symptom' : current;
 ---
 
-<nav class="tab-bar" aria-label="底部导航">
+<nav class="tab-bar" aria-label={t.site.tabs.label}>
   {
     tabs.map((tab) => (
-      <a href={tab.href} aria-current={tab.key === active ? 'page' : undefined}>
+      <a href={localePath(locale, tab.href)} aria-current={tab.key === active ? 'page' : undefined}>
         <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
           <path d={tab.icon} fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
         </svg>
-        {tab.zh}
+        {t.site.tabs[tab.key]}
       </a>
     ))
   }

@@ -1,11 +1,15 @@
 ---
+import { splitLocale } from '../../i18n/locales';
+import { ui } from '../../i18n/ui';
+
 interface Props {
   id: string;
   placeholder: string;
   size?: 'sm' | 'lg';
   label?: string;
 }
-const { id, placeholder, size = 'sm', label = '搜索症状或疾病' } = Astro.props;
+const t = ui(splitLocale(Astro.url.pathname).locale);
+const { id, placeholder, size = 'sm', label = t.site.search.label } = Astro.props;
 ---
 
 <div class="search" data-search data-size={size}>
@@ -26,7 +30,7 @@ const { id, placeholder, size = 'sm', label = '搜索症状或疾病' } = Astro.
       enterkeyhint="search"
     />
   </label>
-  <ul id={`${id}-list`} role="listbox" aria-label="搜索结果" hidden></ul>
+  <ul id={`${id}-list`} role="listbox" aria-label={t.site.search.results} hidden></ul>
 </div>
 
 <script>

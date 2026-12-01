@@ -1,36 +1,38 @@
 ---
-import { ui } from '../../i18n/ui';
-import BodyViewer from '../../components/BodyViewer.astro';
-import PainDemo from '../../components/PainDemo.astro';
-import PageTrust from '../../components/PageTrust.astro';
-import SourcesLine from '../../components/SourcesLine.astro';
-import Layout from '../../layouts/Layout.astro';
-import { finderHref } from '../../domain/finder';
-import { patternRegions } from '../../domain/pattern-regions';
-import { loadContent } from '../../i18n/content';
-import type { Disease } from '../../domain/types';
-import { aliasName, shortName } from '../../lib/names';
-import { diseaseDescription, diseaseTitle } from '../../lib/seo';
-import { ogImage } from '../../lib/og';
-import { medicalCondition } from '../../lib/structured-data';
+import { localizedPaths, type Locale } from '../../../i18n/locales';
+import { ui } from '../../../i18n/ui';
+import BodyViewer from '../../../components/BodyViewer.astro';
+import PainDemo from '../../../components/PainDemo.astro';
+import PageTrust from '../../../components/PageTrust.astro';
+import SourcesLine from '../../../components/SourcesLine.astro';
+import Layout from '../../../layouts/Layout.astro';
+import { finderHref } from '../../../domain/finder';
+import { patternRegions } from '../../../domain/pattern-regions';
+import { loadContent } from '../../../i18n/content';
+import type { Disease } from '../../../domain/types';
+import { aliasName, shortName } from '../../../lib/names';
+import { seo } from '../../../lib/seo';
+import { ogImage } from '../../../lib/og';
+import { medicalCondition } from '../../../lib/structured-data';
 
 export function getStaticPaths() {
-  return loadContent('zh').diseases.map((disease) => ({ params: { id: disease.id }, props: { disease } }));
+  return localizedPaths((locale) => loadContent(locale).diseases.map((disease) => ({ params: { id: disease.id }, props: { disease } })));
 }
 
 interface Props {
+  locale: Locale;
   disease: Disease;
 }
 
-const { disease } = Astro.props;
-const { painTypes, symptoms, exams, vitals, diseases } = loadContent('zh');
+const { disease, locale } = Astro.props;
+const { painTypes, symptoms, exams, vitals, diseases } = loadContent(locale);
 const painById = new Map(painTypes.map((p) => [p.id, p]));
 const symptomById = new Map(symptoms.map((s) => [s.id, s]));
 const examById = new Map(exams.map((e) => [e.id, e]));
 
 const name = shortName(disease.name);
 const alias = aliasName(disease.name);
-const regionList = (ids: readonly string[]) => [...new Set(ids)].map((id) => ui('zh').terms.regions[id as Disease['regions'][number]]).join('、');
+const regionList = (ids: readonly string[]) => [...new Set(ids)].map((id) => ui(locale).terms.regions[id as Disease['regions'][number]]).join('、');
 
 const pains = disease.pain.map(({ painType, pattern }) => {
   const type = painById.get(painType)!;
@@ -60,17 +62,18 @@ const about = medicalCondition(
   disease,
   disease.symptoms.map((s) => symptomById.get(s.symptom)!),
   disease.exams.map((id) => examById.get(id)!),
+  locale,
 );
 ---
 
-<Layout title={diseaseTitle(disease, symptomById, painById)} description={diseaseDescription(disease, symptomById, examById, painById)} current="disease"
+<Layout title={seo(locale).diseaseTitle(disease, symptomById, painById)} description={seo(locale).diseaseDescription(disease, symptomById, examById, painById)} current="disease"
   type="article"
   crumbs={crumbs}
   schema={{ type: 'MedicalWebPage', about, sources: disease.sources }}
   ogImage={ogImage('disease', disease.id)}>
   <div class="wrap top">
     <nav aria-label="位置" class="crumbs">
-      <a href="/diseases/">按疾病</a><span aria-hidden="true">/</span><a href={`/diseases/#${disease.chapter}`}>{ui('zh').terms.chapters[disease.chapter]}</a><span aria-hidden="true">/</span><span>{name}</span>
+      <a href="/diseases/">按疾病</a><span aria-hidden="true">/</span><a href={`/diseases/#${disease.chapter}`}>{ui(locale).terms.chapters[disease.chapter]}</a><span aria-hidden="true">/</span><span>{name}</span>
     </nav>
     <div class="title-row">
       <div class="title">
@@ -78,9 +81,9 @@ const about = medicalCondition(
         <p class="sub">{disease.en}{alias && ` · 也叫${alias}`}</p>
       </div>
       <div class="chips">
-        <a class="chip" href={`/diseases/#${disease.chapter}`}>{ui('zh').terms.chapters[disease.chapter]}</a>
+        <a class="chip" href={`/diseases/#${disease.chapter}`}>{ui(locale).terms.chapters[disease.chapter]}</a>
         {painKinds.map((p) => <a class="chip pain" href={`/pain/${p.id}/`}>{p.plain.short}</a>)}
-        <span class="pill big" data-urgency={disease.urgency}>{ui('zh').terms.urgency[disease.urgency]}</span>
+        <span class="pill big" data-urgency={disease.urgency}>{ui(locale).terms.urgency[disease.urgency]}</span>
       </div>
     </div>
   </div>
@@ -241,7 +244,7 @@ const about = medicalCondition(
             {
               disease.departments.map((d, i) => (
                 <a class={departmentClass(d)} href={`/department/${d}/`}>
-                  {d === 'emergency' && i > 0 ? `痛得厉害 · ${ui('zh').terms.departments[d]}` : ui('zh').terms.departments[d]}
+                  {d === 'emergency' && i > 0 ? `痛得厉害 · ${ui(locale).terms.departments[d]}` : ui(locale).terms.departments[d]}
                 </a>
               ))
             }
@@ -312,8 +315,8 @@ const about = medicalCondition(
 </Layout>
 
 <script>
-  import { whenViewer } from '../../client/viewer-ready';
-  import type { Pattern, RegionId } from '../../domain/types';
+  import { whenViewer } from '../../../client/viewer-ready';
+  import type { Pattern, RegionId } from '../../../domain/types';
 
   type Switch = { pattern: Pattern; tag: string; line: string };
   const raw = JSON.parse(document.getElementById('disease-pains')!.textContent!) as Switch[] | { highlight: RegionId[] };

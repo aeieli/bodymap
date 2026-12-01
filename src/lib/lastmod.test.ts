@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '../i18n/content';
-import { chineseDate, fingerprint, restamp, STAMPS } from './lastmod';
+import { fingerprint, restamp, STAMPS } from './lastmod';
+import { ENABLED_LOCALES } from '../i18n/locales';
 import { sitePages } from './site-pages';
 
-const pages = sitePages(loadContent('zh'));
+const pages = ENABLED_LOCALES.flatMap((locale) => sitePages(loadContent(locale), locale));
 
 describe('src/content/lastmod.json', () => {
   it('matches the current content; run npm run seo:lastmod after a content change', () => {
@@ -12,7 +13,7 @@ describe('src/content/lastmod.json', () => {
 });
 
 describe('restamp', () => {
-  const page = { path: '/disease/x/', section: 'diseases' as const, source: { zh: '甲' } };
+  const page = { path: '/disease/x/', neutral: '/disease/x/', section: 'diseases' as const, source: { zh: '甲' } };
 
   it('keeps the date while the content is unchanged and moves it when the content changes', () => {
     const first = restamp([page], {}, '2026-01-01');
@@ -25,11 +26,7 @@ describe('restamp', () => {
   });
 
   it('stamps only pages with content and drops pages that are gone', () => {
-    const stamped = restamp([page, { path: '/about/', section: 'pages' }], { '/gone/': { sha: 'x', date: '2026-01-01' } }, '2026-01-01');
+    const stamped = restamp([page, { path: '/about/', neutral: '/about/', section: 'pages' }], { '/gone/': { sha: 'x', date: '2026-01-01' } }, '2026-01-01');
     expect(Object.keys(stamped)).toEqual(['/disease/x/']);
   });
-});
-
-it('writes dates the Chinese way', () => {
-  expect(chineseDate('2026-12-01')).toBe('2026年12月1日');
 });

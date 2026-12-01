@@ -1,5 +1,7 @@
 ---
 import type { Source } from '../domain/types';
+import { localePath, splitLocale } from '../i18n/locales';
+import { ui } from '../i18n/ui';
 import { publishers } from '../lib/sources';
 
 interface Props {
@@ -9,10 +11,12 @@ interface Props {
 const { sources, anchor } = Astro.props;
 const names = publishers(sources);
 const shown = names.slice(0, 4);
+const { locale } = splitLocale(Astro.url.pathname);
+const t = ui(locale).site.sources;
 ---
 
 <p class="sources-line">
-  本页参考：{shown.join('、')}{names.length > shown.length && ` 等 ${names.length} 个来源`}。<a href={`/credits/#${anchor}`}>本页的全部参考来源</a>
+  {t.line(shown, names.length)}<a href={localePath(locale, `/credits/#${anchor}`)}>{t.all}</a>
 </p>
 
 <style>

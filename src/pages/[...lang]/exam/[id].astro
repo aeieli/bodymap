@@ -1,31 +1,33 @@
 ---
-import { ui } from '../../i18n/ui';
-import PageTrust from '../../components/PageTrust.astro';
-import Block from '../../components/landing/Block.astro';
-import ChipLinks from '../../components/landing/ChipLinks.astro';
-import DerivedSources from '../../components/landing/DerivedSources.astro';
-import DiseaseRows from '../../components/landing/DiseaseRows.astro';
-import LandingShell from '../../components/landing/LandingShell.astro';
-import LinkList from '../../components/landing/LinkList.astro';
-import Panel from '../../components/landing/Panel.astro';
-import Layout from '../../layouts/Layout.astro';
-import { loadContent } from '../../i18n/content';
-import type { Disease, Exam } from '../../domain/types';
-import { examLanding } from '../../lib/landing';
-import { shortName } from '../../lib/names';
-import { examDescription, examHeading, examTitle } from '../../lib/seo';
-import { medicalTest } from '../../lib/structured-data';
+import { localizedPaths, type Locale } from '../../../i18n/locales';
+import { ui } from '../../../i18n/ui';
+import PageTrust from '../../../components/PageTrust.astro';
+import Block from '../../../components/landing/Block.astro';
+import ChipLinks from '../../../components/landing/ChipLinks.astro';
+import DerivedSources from '../../../components/landing/DerivedSources.astro';
+import DiseaseRows from '../../../components/landing/DiseaseRows.astro';
+import LandingShell from '../../../components/landing/LandingShell.astro';
+import LinkList from '../../../components/landing/LinkList.astro';
+import Panel from '../../../components/landing/Panel.astro';
+import Layout from '../../../layouts/Layout.astro';
+import { loadContent } from '../../../i18n/content';
+import type { Disease, Exam } from '../../../domain/types';
+import { examLanding } from '../../../lib/landing';
+import { shortName } from '../../../lib/names';
+import { seo } from '../../../lib/seo';
+import { medicalTest } from '../../../lib/structured-data';
 
 export function getStaticPaths() {
-  return loadContent('zh').exams.map((exam) => ({ params: { id: exam.id }, props: { exam } }));
+  return localizedPaths((locale) => loadContent(locale).exams.map((exam) => ({ params: { id: exam.id }, props: { exam } })));
 }
 
 interface Props {
+  locale: Locale;
   exam: Exam;
 }
 
-const { exam } = Astro.props;
-const content = loadContent('zh');
+const { exam, locale } = Astro.props;
+const content = loadContent(locale);
 const page = examLanding(exam, content);
 const diseases = page.diseases.map((x) => x.disease);
 const total = content.diseases.length;
@@ -66,7 +68,7 @@ const rows = page.diseases.map(({ disease, first }) => ({
 
 const departments = page.departments.map(({ item, count }) => ({
   href: `/department/${item.id}/`,
-  label: ui('zh').terms.departments[item.id],
+  label: ui(locale).terms.departments[item.id],
   meta: names(diseases.filter((d) => d.departments.includes(item.id))),
   count: diseases.length > 1 ? `${count} 种` : undefined,
 }));
@@ -75,14 +77,14 @@ const alongside = page.alongside.slice(0, 8).map(({ item }) => ({ href: `/exam/$
 ---
 
 <Layout
-  title={examTitle(exam)}
-  description={examDescription(exam, diseases, departmentIds)}
+  title={seo(locale).examTitle(exam)}
+  description={seo(locale).examDescription(exam, diseases, departmentIds)}
   current="disease"
   type="article"
   crumbs={crumbs}
-  schema={{ type: 'MedicalWebPage', about: medicalTest(exam, diseases, departmentIds) }}
+  schema={{ type: 'MedicalWebPage', about: medicalTest(exam, diseases, departmentIds, locale) }}
 >
-  <LandingShell crumbs={crumbs} heading={examHeading(exam)}>
+  <LandingShell crumbs={crumbs} heading={seo(locale).examHeading(exam)}>
     <p class="lede" slot="lede">{exam.plain}</p>
 
     <ul class="facts">

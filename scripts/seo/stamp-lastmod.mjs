@@ -16,7 +16,9 @@ try {
   const { loadContent } = await vite.ssrLoadModule('/src/i18n/content.ts');
   const { sitePages } = await vite.ssrLoadModule('/src/lib/site-pages.ts');
   const { restamp, STAMPS } = await vite.ssrLoadModule('/src/lib/lastmod.ts');
-  const next = restamp(sitePages(loadContent('zh')), STAMPS, today);
+  const { ENABLED_LOCALES } = await vite.ssrLoadModule('/src/i18n/locales.ts');
+  const pages = ENABLED_LOCALES.flatMap((locale) => sitePages(loadContent(locale), locale));
+  const next = restamp(pages, STAMPS, today);
   const changed = Object.keys(next).filter((path) => STAMPS[path]?.sha !== next[path].sha);
   const removed = Object.keys(STAMPS).filter((path) => !(path in next));
   const sorted = Object.fromEntries(Object.keys(next).sort().map((path) => [path, next[path]]));

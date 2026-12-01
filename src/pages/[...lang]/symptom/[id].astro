@@ -1,36 +1,38 @@
 ---
-import { ui } from '../../i18n/ui';
-import BodyViewer from '../../components/BodyViewer.astro';
-import PageTrust from '../../components/PageTrust.astro';
-import Block from '../../components/landing/Block.astro';
-import ChipLinks from '../../components/landing/ChipLinks.astro';
-import DerivedSources from '../../components/landing/DerivedSources.astro';
-import DiseaseRows from '../../components/landing/DiseaseRows.astro';
-import LandingShell from '../../components/landing/LandingShell.astro';
-import LinkList from '../../components/landing/LinkList.astro';
-import Panel from '../../components/landing/Panel.astro';
-import SignList from '../../components/landing/SignList.astro';
-import Layout from '../../layouts/Layout.astro';
-import { finderHref } from '../../domain/finder';
-import { PICKABLE_REGIONS } from '../../domain/region-pick';
-import { loadContent } from '../../i18n/content';
-import type { Disease, Symptom } from '../../domain/types';
-import { symptomLanding, symptomNote } from '../../lib/landing';
-import { shortName } from '../../lib/names';
-import { ogImage } from '../../lib/og';
-import { symptomDescription, symptomHeading, symptomTitle } from '../../lib/seo';
-import { medicalSymptom } from '../../lib/structured-data';
+import { localizedPaths, type Locale } from '../../../i18n/locales';
+import { ui } from '../../../i18n/ui';
+import BodyViewer from '../../../components/BodyViewer.astro';
+import PageTrust from '../../../components/PageTrust.astro';
+import Block from '../../../components/landing/Block.astro';
+import ChipLinks from '../../../components/landing/ChipLinks.astro';
+import DerivedSources from '../../../components/landing/DerivedSources.astro';
+import DiseaseRows from '../../../components/landing/DiseaseRows.astro';
+import LandingShell from '../../../components/landing/LandingShell.astro';
+import LinkList from '../../../components/landing/LinkList.astro';
+import Panel from '../../../components/landing/Panel.astro';
+import SignList from '../../../components/landing/SignList.astro';
+import Layout from '../../../layouts/Layout.astro';
+import { finderHref } from '../../../domain/finder';
+import { PICKABLE_REGIONS } from '../../../domain/region-pick';
+import { loadContent } from '../../../i18n/content';
+import type { Disease, Symptom } from '../../../domain/types';
+import { symptomLanding, symptomNote } from '../../../lib/landing';
+import { shortName } from '../../../lib/names';
+import { ogImage } from '../../../lib/og';
+import { seo } from '../../../lib/seo';
+import { medicalSymptom } from '../../../lib/structured-data';
 
 export function getStaticPaths() {
-  return loadContent('zh').symptoms.map((symptom) => ({ params: { id: symptom.id }, props: { symptom } }));
+  return localizedPaths((locale) => loadContent(locale).symptoms.map((symptom) => ({ params: { id: symptom.id }, props: { symptom } })));
 }
 
 interface Props {
+  locale: Locale;
   symptom: Symptom;
 }
 
-const { symptom } = Astro.props;
-const content = loadContent('zh');
+const { symptom, locale } = Astro.props;
+const content = loadContent(locale);
 const page = symptomLanding(symptom, content);
 const { diseases } = page;
 const total = content.diseases.length;
@@ -39,13 +41,13 @@ const painById = new Map(content.painTypes.map((p) => [p.id, p]));
 const names = (list: readonly Disease[]) => list.map((d) => shortName(d.name)).join('、');
 const departmentIds = page.departments.map((t) => t.item.id);
 
-const heading = symptomHeading(symptom);
+const heading = seo(locale).symptomHeading(symptom);
 const crumbs = [
   { name: '症状', path: '/symptoms/' },
   { name: symptom.name, path: `/symptom/${symptom.id}/` },
 ];
 const aliases = symptom.aliases.filter((a) => a !== symptom.name);
-const where = symptom.regions.map((id) => ui('zh').terms.regions[id]).join('、');
+const where = symptom.regions.map((id) => ui(locale).terms.regions[id]).join('、');
 const intro =
   diseases.length === 1
     ? `本站收录的 ${total} 种常见病里，只有${names(diseases)}把${symptom.name}列为常见表现。别的病也可能引起${symptom.name}，本站还没有收录，不能据此排除。`
@@ -61,7 +63,7 @@ const answer =
 const rows = diseases.map((d) => ({
   disease: d,
   note: symptomNote(d, symptom.id),
-  details: [`挂号：${d.departments.map((id) => ui('zh').terms.departments[id]).join('、')}`, `常做：${d.exams.slice(0, 3).map((id) => examById.get(id)!.name).join('、')}`],
+  details: [`挂号：${d.departments.map((id) => ui(locale).terms.departments[id]).join('、')}`, `常做：${d.exams.slice(0, 3).map((id) => examById.get(id)!.name).join('、')}`],
 }));
 
 const usedFor = (examId: string) => diseases.filter((d) => d.exams.includes(examId));
@@ -72,7 +74,7 @@ const examItems = page.exams.map(({ item }) => ({
 }));
 const departmentItems = page.departments.map(({ item, count }) => ({
   href: `/department/${item.id}/`,
-  label: ui('zh').terms.departments[item.id],
+  label: ui(locale).terms.departments[item.id],
   meta: names(diseases.filter((d) => d.departments.includes(item.id))),
   count: diseases.length > 1 ? `${count} 种` : undefined,
 }));
@@ -85,12 +87,12 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
 ---
 
 <Layout
-  title={symptomTitle(symptom)}
-  description={symptomDescription(symptom, diseases, departmentIds)}
+  title={seo(locale).symptomTitle(symptom)}
+  description={seo(locale).symptomDescription(symptom, diseases, departmentIds)}
   current="symptom"
   type="article"
   crumbs={crumbs}
-  schema={{ type: 'MedicalWebPage', about: medicalSymptom(symptom, departmentIds) }}
+  schema={{ type: 'MedicalWebPage', about: medicalSymptom(symptom, departmentIds, locale) }}
   ogImage={ogImage('symptom', symptom.id)}
 >
   <LandingShell crumbs={crumbs} heading={heading} asideFirst>
@@ -166,8 +168,8 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
 </Layout>
 
 <script>
-  import { whenViewer } from '../../client/viewer-ready';
-  import type { RegionId } from '../../domain/types';
+  import { whenViewer } from '../../../client/viewer-ready';
+  import type { RegionId } from '../../../domain/types';
 
   const highlight = JSON.parse(document.getElementById('symptom-highlight')!.textContent!) as { region: RegionId; level: number }[];
   const figure = document.querySelector<HTMLElement>('figure.symptom-viewer')!;

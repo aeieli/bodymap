@@ -1,19 +1,24 @@
 ---
-import { ui } from '../i18n/ui';
-import BodyViewer from '../components/BodyViewer.astro';
-import PainDemo from '../components/PainDemo.astro';
-import Search from '../components/site/Search.astro';
-import Layout from '../layouts/Layout.astro';
-import { finderHref, rankDiseases } from '../domain/finder';
-import { PICKABLE_REGIONS } from '../domain/region-pick';
-import { forSex, type Sex } from '../domain/sex';
-import { loadContent } from '../i18n/content';
-import type { SymptomGroup } from '../domain/types';
-import { shortName, withoutAside } from '../lib/names';
-import { normalBand } from '../lib/severity';
-import { organization, webSite } from '../lib/structured-data';
+import { langParams, type Locale } from '../../i18n/locales';
+import { ui } from '../../i18n/ui';
+import BodyViewer from '../../components/BodyViewer.astro';
+import PainDemo from '../../components/PainDemo.astro';
+import Search from '../../components/site/Search.astro';
+import Layout from '../../layouts/Layout.astro';
+import { finderHref, rankDiseases } from '../../domain/finder';
+import { PICKABLE_REGIONS } from '../../domain/region-pick';
+import { forSex, type Sex } from '../../domain/sex';
+import { loadContent } from '../../i18n/content';
+import type { SymptomGroup } from '../../domain/types';
+import { shortName, withoutAside } from '../../lib/names';
+import { normalBand } from '../../lib/severity';
+import { organization, webSite } from '../../lib/structured-data';
 
-const content = loadContent('zh');
+export const getStaticPaths = () => langParams();
+
+const { locale } = Astro.props as { locale: Locale };
+
+const content = loadContent(locale);
 const { diseases, painTypes, symptoms, vitals, index } = content;
 const byId = <T extends { id: string }>(list: readonly T[], id: string) => list.find((item) => item.id === id)!;
 const diseaseNames = (list: readonly { name: string }[], n: number) => list.slice(0, n).map((d) => shortName(d.name));
@@ -25,7 +30,7 @@ const heroRegions = Object.fromEntries(
       return found.length ? `这里不舒服，常见于${diseaseNames(found, 3).join('、')}` : '';
     };
     if (!line(null)) return [];
-    return [[region, { name: ui('zh').terms.regions[region], line: line(null), lines: { male: line('male'), female: line('female') }, href: `${finderHref({ region })}&step=region` }]];
+    return [[region, { name: ui(locale).terms.regions[region], line: line(null), lines: { male: line('male'), female: line('female') }, href: `${finderHref({ region })}&step=region` }]];
   }),
 );
 const firstDemo = heroRegions.rlq!;
@@ -95,7 +100,7 @@ const entries = [
   title="哪里痛查什么病：点人体查症状、科室和检查"
   description="哪里不舒服就在三维人体上点哪里，或者输入肚子疼、头晕、胸闷这样的症状，看它可能和哪些常见病有关、该挂哪个科、通常要做哪些检查；也能从一种病看它一般怎么痛。"
   current="home"
-  jsonLd={[webSite(), organization()]}
+  jsonLd={[webSite(locale), organization(locale)]}
 >
   <main>
     <section class="hero">
@@ -157,7 +162,7 @@ const entries = [
         {
           commonSymptoms.map(({ group, items }) => (
             <div class="symptom-col">
-              <h3>{ui('zh').terms.symptomGroups[group]}</h3>
+              <h3>{ui(locale).terms.symptomGroups[group]}</h3>
               {items.map(({ symptom, diseases: found }) => (
                 <a class="tile" href={`/symptom/${symptom.id}/`}>
                   <span class="tile-name">{symptom.name}</span>
@@ -254,7 +259,7 @@ const entries = [
 </Layout>
 
 <script>
-  import '../client/pages/home';
+  import '../../client/pages/home';
 </script>
 
 <style>

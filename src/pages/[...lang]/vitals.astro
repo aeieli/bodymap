@@ -1,10 +1,15 @@
 ---
-import { ui } from '../i18n/ui';
-import Layout from '../layouts/Layout.astro';
-import { loadContent } from '../i18n/content';
-import { normalBand } from '../lib/severity';
+import { langParams, type Locale } from '../../i18n/locales';
+import { ui } from '../../i18n/ui';
+import Layout from '../../layouts/Layout.astro';
+import { loadContent } from '../../i18n/content';
+import { normalBand } from '../../lib/severity';
 
-const { vitals } = loadContent('zh');
+export const getStaticPaths = () => langParams();
+
+const { locale } = Astro.props as { locale: Locale };
+
+const { vitals } = loadContent(locale);
 ---
 
 <Layout
@@ -41,7 +46,7 @@ const { vitals } = loadContent('zh');
                 {v.bands.map((b) => (
                   <span class="band" data-severity={b.severity} title={`${b.label}：${b.range}`}>
                     <span class="visually-hidden">
-                      {b.label}（{ui('zh').terms.severity[b.severity]}）
+                      {b.label}（{ui(locale).terms.severity[b.severity]}）
                     </span>
                   </span>
                 ))}
