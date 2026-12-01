@@ -42,9 +42,12 @@ export interface BodyViewerOptions {
   onHover?: (region: RegionId | null, clientX: number, clientY: number) => void;
   /** Called when the side of the body facing the camera changes: from the view buttons, an orbit, or a reframe. */
   onFacingChange?: (facing: Facing) => void;
-  /** Called when a body or layer someone asked for starts and stops downloading, so the page can say it is coming. */
-  onBusyChange?: (busy: boolean) => void;
+  /** Called when a body or layer someone asked for starts or stops downloading, or fails to, so the page can say so. */
+  onLoadStateChange?: (state: LoadState) => void;
 }
+
+/** Whether something the reader asked for (the other body, the muscles layer) is still on its way. */
+export type LoadState = 'idle' | 'loading' | 'failed';
 
 /** A region lit steadily, independent of the pain pattern: the finder's chosen region, a hovered one. */
 export interface Highlight {
@@ -192,8 +195,10 @@ export class BodyViewer implements Surface {
   /** Camera angles during a drag, for the release velocity; the spin that carries on after the finger lifts. */
   private dragSamples: { ms: number; theta: number; phi: number }[] | null = null;
   private spin: { theta: number; phi: number } | null = null;
-  private busyLoads = 0;
-  private onBusyChange: (busy: boolean) => void = () => {};
+  private musclesShown = false;
+  private loadFailed = false;
+  private reportedLoad: LoadState = 'idle';
+  private onLoadStateChange: (state: LoadState) => void = () => {};
   private userPaused = false;
   private pointerDown: { x: number; y: number; ms: number } | null = null;
   private hoverFrame = 0;
@@ -220,7 +225,7 @@ export class BodyViewer implements Surface {
     this.onPick = options.onPick ?? null;
     this.onHover = options.onHover ?? null;
     if (options.onFacingChange) this.onFacingChange = options.onFacingChange;
-    if (options.onBusyChange) this.onBusyChange = options.onBusyChange;
+    if (options.onLoadStateChange) this.onLoadStateChange = options.onLoadStateChange;
 
     this.buildScene();
     this.listen(canvas);
@@ -274,11 +279,12 @@ export class BodyViewer implements Surface {
   setLayers(layers: Partial<Layers>): void {
     this.usedAtMs = performance.now();
     this.layers = { ...this.layers, ...layers };
-    // Parts that appear or vanish crossfade from the last frame instead of popping.
-    this.startFade(DURATION.base);
+    // Parts that appear or vanish crossfade from the last frame instead of popping; muscles still on their way fade
+    // in when they arrive.
+    if (!(this.layers.muscles && !this.musclesShown)) this.startFade(DURATION.base);
     this.applyVisibility();
-    const loading = this.ensureMuscles();
-    if (this.layers.muscles) this.track(loading);
+    this.ensureMuscles();
+    this.reportLoad();
     this.markDirty();
   }
 
@@ -333,13 +339,13 @@ export class BodyViewer implements Surface {
     return true;
   }
 
-  /** Counts a download someone is waiting for, so the page can say the body is on its way. */
-  private track(load: Promise<void> | null): void {
-    if (!load) return;
-    if (this.busyLoads++ === 0) this.onBusyChange(true);
-    void load.finally(() => {
-      if (--this.busyLoads === 0) this.onBusyChange(false);
-    });
+  /** Tells the page when the body or layer the reader last asked for is still downloading, has arrived, or failed. */
+  private reportLoad(): void {
+    const waiting = (this.mounted && this.modelSex !== this.shownSex) || (this.layers.muscles && !this.musclesShown);
+    const state: LoadState = this.loadFailed ? 'failed' : waiting ? 'loading' : 'idle';
+    if (state === this.reportedLoad) return;
+    this.reportedLoad = state;
+    this.onLoadStateChange(state);
   }
 
   /**
@@ -351,9 +357,17 @@ export class BodyViewer implements Surface {
     this.modelSex = sex;
     if (!this.mounted) return;
     const hub = getHub();
-    const loading = hub.load('core', sex);
-    this.track(loading.then(() => undefined));
-    const parts = await loading;
+    this.reportLoad();
+    let parts: readonly Part[];
+    try {
+      parts = await hub.load('core', sex);
+    } catch (error) {
+      if (this.modelSex === sex) {
+        this.loadFailed = true;
+        this.reportLoad();
+      }
+      throw error;
+    }
     // A newer choice, or the same body already shown after a quick back-and-forth, supersedes this load.
     if (this.disposed || this.modelSex !== sex || this.shownSex === sex) return;
     this.startFade(DURATION.slow);
@@ -363,10 +377,12 @@ export class BodyViewer implements Surface {
     for (const mesh of this.meshes.values()) this.scene.remove(mesh);
     this.meshes.clear();
     this.musclesLoaded = null;
+    this.musclesShown = false;
     this.useRegionsOf(sex);
     this.addParts(parts);
     this.applyVisibility();
     this.ensureMuscles();
+    this.reportLoad();
     this.markDirty();
   }
 
@@ -496,6 +512,11 @@ export class BodyViewer implements Surface {
    * ignoring the wall clock and the hub's choice of which viewer animates.
    */
   renderAt(frame: ScriptedFrame): void {
+    // A capture shows the finished state, never a light still fading.
+    this.settleLights();
+    this.highlightSpots = this.evaluateHighlights();
+    Object.assign(this.patternLight, spring(1));
+    if (this.pattern?.kind === 'steady') Object.assign(this.steadyLevel, spring(this.pattern.level));
     this.clock = frame.t;
     this.input = frame.input;
     Object.assign(this.pressAmount, spring(frame.press));
@@ -748,9 +769,10 @@ export class BodyViewer implements Surface {
     this.applyCamera();
     const settled =
       Math.abs(springs.azimuth.value - azimuth) < 1e-4 &&
+      Math.abs(springs.polar.value - polar) < 1e-4 &&
       Math.abs(springs.distance.value - distance) < 1e-4 &&
       Math.abs(springs.y.value - target[1]) < 1e-4 &&
-      Math.abs(springs.azimuth.velocity) + Math.abs(springs.distance.velocity) < 1e-3;
+      Math.abs(springs.azimuth.velocity) + Math.abs(springs.polar.velocity) + Math.abs(springs.distance.velocity) < 1e-3;
     if (settled) this.transitioning = false;
   }
 
@@ -778,10 +800,15 @@ export class BodyViewer implements Surface {
       this.transitioning = false;
       this.userMoved = true;
       this.spin = null;
+      // A crossfade still running would hold the old pose over the body the finger is turning.
+      this.fade = null;
       this.dragSamples = [];
       this.sampleDrag();
     });
+    // Without damping the controls move the camera inside their own pointer handler, so the frame has to be redrawn here.
+    controls.addEventListener('change', () => this.markDirty());
     controls.addEventListener('end', () => {
+      this.sampleDrag();
       this.spin = this.reducedMotion ? null : this.releaseVelocity();
       this.dragSamples = null;
       this.wake();
@@ -790,10 +817,13 @@ export class BodyViewer implements Surface {
   }
 
   private sampleDrag(): void {
-    const samples = this.dragSamples!;
+    const samples = this.dragSamples;
+    if (!samples) return;
     const { spherical } = this.currentCamera();
     const ms = performance.now();
-    samples.push({ ms, theta: spherical.theta, phi: spherical.phi });
+    // Unwrapped against the last sample, so a turn across the back of the body (where the angle wraps) stays one way.
+    const theta = samples.length ? nearestAngle(samples.at(-1)!.theta, spherical.theta) : spherical.theta;
+    samples.push({ ms, theta, phi: spherical.phi });
     while (samples.length > 2 && ms - samples[0]!.ms > SPIN_SAMPLE_MS) samples.shift();
   }
 
@@ -933,22 +963,29 @@ export class BodyViewer implements Surface {
     }
   }
 
-  /** Starts loading muscles.glb when the muscles layer or a focused region needs it; returns that load, if it started now. */
-  private ensureMuscles(): Promise<void> | null {
+  /** Starts loading muscles.glb when the muscles layer or a focused region needs it. */
+  private ensureMuscles(): void {
     const sex = this.shownSex;
-    if (this.musclesLoaded || !sex) return null;
+    if (this.musclesLoaded || !sex) return;
     const deepMissing = this.focusRegions().some((region) => region.deep.some((name) => !this.meshes.has(name)));
-    if (!this.layers.muscles && !deepMissing) return null;
+    if (!this.layers.muscles && !deepMissing) return;
     this.musclesLoaded = getHub()
       .load('muscles', sex)
       .then((parts) => {
         if (this.disposed || this.shownSex !== sex) return;
         this.startFade(DURATION.base);
         this.addParts(parts);
+        this.musclesShown = true;
         this.applyVisibility();
+        this.reportLoad();
         this.markDirty();
+      })
+      .catch((error: unknown) => {
+        if (this.shownSex !== sex) return;
+        this.loadFailed = true;
+        this.reportLoad();
+        throw error;
       });
-    return this.musclesLoaded;
   }
 
   private applyTheme(): void {
@@ -1109,6 +1146,14 @@ export class BodyViewer implements Surface {
     this.reducedMotion = motion.matches;
     on(motion, 'change', () => {
       this.reducedMotion = motion.matches;
+      // Asked for less motion mid-way: whatever is moving arrives now.
+      if (this.reducedMotion) {
+        this.spin = null;
+        this.pulseAt = null;
+        this.settleLights();
+        Object.assign(this.patternLight, spring(1));
+        if (this.transitioning) this.reframe(false);
+      }
       this.markDirty();
     });
     on(matchMedia('(prefers-color-scheme: dark)'), 'change', () => this.applyTheme());

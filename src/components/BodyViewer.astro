@@ -149,7 +149,7 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
   import { markViewerReady } from '../client/viewer-ready';
   import type { Facing } from '../domain/finder-regions';
   import type { Sex } from '../domain/sex';
-  import type { BodyViewerOptions, ViewName } from '../client/viewer/body-viewer';
+  import type { BodyViewerOptions, LoadState, ViewName } from '../client/viewer/body-viewer';
   import type { Layers } from '../client/viewer/layers';
 
   const VIEW_OF_FACING: Readonly<Record<Facing, ViewName>> = { front: 'front', back: 'back', left: 'side', right: 'side' };
@@ -195,17 +195,17 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     };
     const emit = (type: string, detail: unknown) => figure.dispatchEvent(new CustomEvent(type, { detail, bubbles: true }));
     let busyTimer = 0;
-    const showBusy = (busy: boolean) => {
+    const showLoad = (state: LoadState) => {
       clearTimeout(busyTimer);
-      if (busy) busyTimer = window.setTimeout(() => (status.textContent = strings.loading), BUSY_GRACE_MS);
-      else if (status.textContent === strings.loading) status.textContent = '';
+      if (state === 'loading') busyTimer = window.setTimeout(() => (status.textContent = strings.loading), BUSY_GRACE_MS);
+      else status.textContent = state === 'failed' ? strings.loadFailed : '';
     };
     try {
       await viewer.mount(canvas, {
         ...config,
         sex: currentSex() ?? 'male',
         onPressChange: showPress,
-        onBusyChange: showBusy,
+        onLoadStateChange: showLoad,
         onFacingChange: (facing) => {
           showView();
           emit('bodyviewer:facing', facing);
@@ -519,7 +519,7 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
   }
 
   .views button:active:not([aria-pressed='true']),
-  .sex button:active:not([aria-pressed='true']),
+  .sex button:active,
   .tool:active:not(.press) {
     background: var(--tint-2);
     transition-duration: 0s;
@@ -568,6 +568,11 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     .sex button:hover {
       color: var(--ink);
     }
+  }
+
+  .sex button[aria-pressed='true']:active {
+    background: var(--line-2);
+    transition-duration: 0s;
   }
 
   .sex button[aria-pressed='true'] {
