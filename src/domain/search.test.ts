@@ -1,0 +1,40 @@
+import { describe, expect, it } from 'vitest';
+import { CHAPTER_ZH, type ChapterId } from './chapters';
+import { loadContent } from './schema';
+import { buildSearchIndex, search } from './search';
+
+const content = loadContent();
+const entries = buildSearchIndex(content, content.index, (id) => CHAPTER_ZH[id as ChapterId]);
+const top = (text: string, n = 3) => search(entries, text).slice(0, n).map((e) => `${e.kind}:${e.id}`);
+
+describe('search', () => {
+  it('treats 疼 and 痛 as the same word', () => {
+    expect(top('胃疼', 1)).toEqual(['symptom:epigastric-pain']);
+    expect(top('胃痛', 1)).toEqual(['symptom:epigastric-pain']);
+    expect(top('腰子痛', 1)).toEqual(['symptom:flank-pain']);
+  });
+
+  it('finds a symptom named inside a sentence', () => {
+    expect(top('右下腹痛了两天', 1)).toEqual(['symptom:rlq-pain']);
+  });
+
+  it('finds a disease by a name inside its brackets and links to its page', () => {
+    const [hit] = search(entries, '冻结肩');
+    expect(hit).toMatchObject({ kind: 'disease', id: 'frozen-shoulder', href: '/disease/frozen-shoulder/' });
+  });
+
+  it('lists an exact symptom before diseases that merely contain the word', () => {
+    expect(top('头痛', 1)).toEqual(['symptom:headache']);
+    expect(search(entries, '头痛')[0]?.href).toBe('/find/?s=headache');
+    expect(top('下腹痛', 1)).toEqual(['symptom:lower-abdominal-pain']);
+  });
+
+  it('finds a pain term by its Chinese name', () => {
+    expect(top('放射痛')).toContain('pain:radiating-pain');
+  });
+
+  it('returns nothing for blank input or text no entry contains', () => {
+    expect(search(entries, '  ')).toEqual([]);
+    expect(search(entries, '量子纠缠')).toEqual([]);
+  });
+});

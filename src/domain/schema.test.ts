@@ -109,7 +109,7 @@ describe('parseContent', () => {
 
   it('rejects two pain types that claim the same finder slot', () => {
     const raw = fixture();
-    raw.painTypes.push({ ...structuredClone(painType), id: 'referred-pain', zh: '牵涉痛', variants: undefined, pickable: 2 });
+    raw.painTypes.push({ ...structuredClone(painType), id: 'referred-pain', zh: '牵涉痛', pickable: 2 });
     expect(() => parseContent(raw)).toThrow(/pickable 2 is already "radiating-pain"/);
   });
 
