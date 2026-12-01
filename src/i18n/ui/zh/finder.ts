@@ -91,6 +91,8 @@ export const finder = {
     matches: '符合你选的 {n} 项',
     noMatch: '这里收录的是家庭常见病，你选的组合不在其中。少选几项再看看；不舒服持续或加重，请去看医生。',
     noPicks: '你没有选部位、痛法或其他情况，还没法缩小范围。从部位开始选一下吧。',
+    modelMismatch: '你选的这些情况和当前人体模型不符：{symptoms}。可以回到第一步切换模型。',
+    changeModel: '切换人体模型',
     headingAt: '{name}不舒服，可能和这些有关',
     headingPicked: '和你选的情况有关的病',
     next: '下一步',

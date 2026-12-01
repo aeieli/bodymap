@@ -378,7 +378,9 @@ function renderUrgent() {
 
 function renderResults() {
   const sex = currentSex();
-  const results = rankDiseases(diseasesForSex(), state);
+  const mismatched = state.symptoms.filter((id) => !symptomFitsBody(id, sex));
+  const compatibleSymptoms = state.symptoms.filter((id) => symptomFitsBody(id, sex));
+  const results = rankDiseases(diseasesForSex(), { ...state, symptoms: compatibleSymptoms });
   for (const article of articles.values()) article.hidden = true;
   const answerWords = courseWords();
   for (const { disease, painTypes, symptoms, matches, course } of results) {
@@ -401,8 +403,12 @@ function renderResults() {
     }
   }
   const notice = $<HTMLElement>('[data-notice]');
-  notice.hidden = results.length > 0;
+  notice.hidden = results.length > 0 || mismatched.length > 0;
   $<HTMLElement>('[data-notice-text]').textContent = hasPicks(state) ? t.noMatch : t.noPicks;
+  $<HTMLElement>('[data-model-mismatch]').hidden = mismatched.length === 0;
+  $<HTMLElement>('[data-model-mismatch-text]').textContent = mismatched.length
+    ? fill(t.modelMismatch, { symptoms: mismatched.map((id) => data.symptoms[id]).join(t.symptomJoin) })
+    : '';
   // The emergency notice already says to go now; the general warning would repeat it.
   $<HTMLElement>('[data-alarm]').hidden = urgentShown || !results.some((r) => r.disease.urgency === 'emergency');
   $<HTMLElement>('[data-heading]').textContent = state.region ? fill(t.headingAt, { name: name(state.region) }) : t.headingPicked;
@@ -426,12 +432,6 @@ function renderActions() {
   }
 }
 
-function restrictSymptoms() {
-  const sex = currentSex();
-  const symptoms = state.symptoms.filter((id) => symptomFitsBody(id, sex));
-  if (symptoms.length !== state.symptoms.length) state = { ...state, symptoms };
-}
-
 function render() {
   // A new step comes in from the side of the stepper it sits on: after the old one going forward, before it going back.
   if (shownStep && shownStep !== state.step) main.dataset.dir = STEPS.indexOf(state.step) > STEPS.indexOf(shownStep) ? 'forward' : 'back';
@@ -451,7 +451,6 @@ function render() {
 function dispatch(action: FlowAction) {
   const before = state.step;
   state = flowReducer(state, action);
-  restrictSymptoms();
   if (state.step !== before) {
     history.pushState({ flow: state }, '', flowUrl(state));
     render();
@@ -561,7 +560,6 @@ addEventListener('popstate', (event) => {
   const next = new URLSearchParams(location.search);
   const step = next.get('step');
   state = saved ?? initialFlow(parseFinderQuery(next, known), isStep(step) ? step : null);
-  restrictSymptoms();
   render();
   arrive();
 });
@@ -581,12 +579,10 @@ void whenViewer(courseFigure).then((ready) => {
 onSexChange((sex) => {
   void courseViewer?.setSex(sex ?? 'male');
   renderRegionList();
-  restrictSymptoms();
   render();
   history.replaceState({ flow: state }, '', flowUrl(state));
 });
 
-restrictSymptoms();
 render();
 if (typed) {
   const start = state;

@@ -148,17 +148,13 @@ describe('site search', () => {
   });
 });
 
-describe('finder SearchAction', () => {
-  it.each([
-    ['en', '/find/?q=gout', '/search-index/en.json', '/disease/gout/'],
-    ['zh-CN', '/zh/find/?q=胸痛&sex=f', '/search-index/zh.json', '/zh/find/?s=chest-pain&sex=f'],
-    ['en', '/find/?q=150%2F95', null, '/vital/blood-pressure/?reading=150/95'],
-    ['en', '/find/?q=', null, null],
-  ])('initializes %s at %s with the index used by site search', async (lang, path, indexUrl, target) => {
+describe('finder search', () => {
+  function openFinder(lang: string, path: string, indexUrl: string | null = null, rememberedSex: string | null = null) {
     const page = new URL(path, 'https://bodymap.test');
     vi.stubGlobal('location', { href: page.href, search: page.search, replace });
     const replaceState = vi.fn();
     vi.stubGlobal('history', { replaceState });
+    vi.stubGlobal('localStorage', { getItem: () => rememberedSex });
     vi.stubGlobal('addEventListener', vi.fn());
     vi.stubGlobal('matchMedia', () => ({ matches: false }));
     const rails = STEPS.map((step) => {
@@ -167,7 +163,10 @@ describe('finder SearchAction', () => {
       new ElementStub().append(rail);
       return rail;
     });
-    const finderData = { diseases: [], regions: {}, painTypes: {}, symptoms: {}, symptomOrder: [], strings: ui('en').finder.client };
+    const symptoms = { 'testicle-pain': 'Testicle pain', 'menstrual-pain': 'Period pain' };
+    const finderData = { diseases: [], regions: {}, painTypes: {}, symptoms, symptomOrder: Object.keys(symptoms), strings: ui('en').finder.client };
+    const mismatch = new ElementStub();
+    const mismatchText = new ElementStub();
     vi.stubGlobal('document', {
       documentElement: { lang },
       getElementById: (id: string) => {
@@ -175,9 +174,21 @@ describe('finder SearchAction', () => {
         if (id === 'search-strings') return { textContent: JSON.stringify({ ...strings, indexUrl }) };
         return null;
       },
-      querySelector: () => new ElementStub(),
+      querySelector: (selector: string) =>
+        selector === '[data-model-mismatch]' ? mismatch :
+        selector === '[data-model-mismatch-text]' ? mismatchText : new ElementStub(),
       querySelectorAll: (selector: string) => selector === '[data-rail]' ? rails : [],
     });
+    return { page, replaceState, mismatch, mismatchText, symptoms };
+  }
+
+  it.each([
+    ['en', '/find/?q=gout', '/search-index/en.json', '/disease/gout/'],
+    ['zh-CN', '/zh/find/?q=胸痛&sex=f', '/search-index/zh.json', '/zh/find/?s=chest-pain&sex=f'],
+    ['en', '/find/?q=150%2F95', null, '/vital/blood-pressure/?reading=150/95'],
+    ['en', '/find/?q=', null, null],
+  ])('initializes %s at %s with the index used by site search', async (lang, path, indexUrl, target) => {
+    const { page, replaceState } = openFinder(lang, path, indexUrl);
     fetchIndex.mockResolvedValueOnce(lang === 'zh-CN'
       ? new Response(JSON.stringify([{ ...entries[0], href: '/zh/find/?s=chest-pain', terms: ['胸痛'] }]))
       : indexResponse());
@@ -187,5 +198,21 @@ describe('finder SearchAction', () => {
     else expect(replaceState).toHaveBeenCalledWith(expect.objectContaining({ flow: expect.any(Object) }), '', '/find/');
     if (indexUrl) expect(fetchIndex).toHaveBeenCalledExactlyOnceWith(indexUrl);
     else expect(fetchIndex).not.toHaveBeenCalled();
+  });
+
+  it.each([
+    ['?s=testicle-pain&sex=f', null, 'testicle-pain', 'f'],
+    ['?s=testicle-pain', 'female', 'testicle-pain', 'f'],
+    ['?s=menstrual-pain&sex=m', null, 'menstrual-pain', 'm'],
+  ] as const)('keeps the explicit symptom at %s with a mismatched model', async (query, rememberedSex, symptom, sex) => {
+    const { replaceState, mismatch, mismatchText, symptoms } = openFinder('en', `/find/${query}`, null, rememberedSex);
+    await import('./pages/finder');
+    expect(replaceState).toHaveBeenCalledWith(
+      { flow: expect.objectContaining({ step: 'results', symptoms: [symptom] }) },
+      '',
+      `/find/?s=${symptom}&sex=${sex}`,
+    );
+    expect(mismatch.hidden).toBe(false);
+    expect(mismatchText.textContent).toContain(symptoms[symptom]);
   });
 });

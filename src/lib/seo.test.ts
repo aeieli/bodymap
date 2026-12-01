@@ -98,6 +98,28 @@ describe('page copy', () => {
     expect(en.find((p) => p.id === 'symptom chest-pain')!.description).toContain('chest hurts');
   });
 
+  it('gives chest-pain emergency advice for the symptom itself', () => {
+    const english = en.find((p) => p.id === 'symptom chest-pain')!.description;
+    const chinese = zh.find((p) => p.id === 'symptom chest-pain')!.description;
+    expect(english).toMatch(/if your chest hurts suddenly or the pain lasts, get emergency care right away/i);
+    expect(chinese).toContain('胸痛突然发作或一直不缓解，请立即拨打 120');
+    for (const cause of ['heart attack', 'aortic dissection', 'pulmonary embolism']) expect(english).toContain(cause);
+    for (const cause of ['心梗', '主动脉夹层', '肺栓塞']) expect(chinese).toContain(cause);
+  });
+
+  it.each(ENABLED_LOCALES)('covers all named emergencies in %s symptom descriptions', (locale) => {
+    const { diseases } = loadContent(locale);
+    const emergencies = diseases.filter((d) => d.urgency === 'emergency').map((d) => shortName(d.name).toLowerCase());
+    const pages = locale === 'zh' ? zh : en;
+    for (const { id, description } of pages.filter((p) => p.id.startsWith('symptom ') && p.id !== 'symptom chest-pain')) {
+      const named = emergencies.filter((name) => description.toLowerCase().includes(name));
+      if (named.length < 2) continue;
+      expect(description, id).toMatch(locale === 'zh'
+        ? /(?:出现这种症状时，如有任何危险信号|突然说话含糊时)，请立即拨打 120/
+        : /Get emergency care right away for (?:any warning signs|sudden slurred speech)\./);
+    }
+  });
+
   it('uses doctor names in English department titles where they fit', () => {
     for (const [id, doctor] of Object.entries({ cardiology: 'a cardiologist', gastroenterology: 'a gastroenterologist', neurology: 'a neurologist', ent: 'an ENT doctor', 'fever-clinic': 'the fever clinic' })) {
       expect(en.find((p) => p.id === `department ${id}`)!.title).toContain(`What does ${doctor} treat?`);

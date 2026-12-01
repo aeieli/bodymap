@@ -20,7 +20,7 @@ export const doctor: Dict['doctor'] = {
       'Pain that has not improved after a few days, or keeps getting worse',
       'Pain with a fever',
       'Pain that wakes you at night',
-      'The painful skin is red, hot and swollen; if the redness is spreading, or you also have a fever, see a doctor today',
+      'If your skin is red, hot, swollen and painful, see a doctor today. If the redness spreads or you have a fever, get medical help right away.',
     ],
   },
 };

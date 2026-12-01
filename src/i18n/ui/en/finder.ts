@@ -88,6 +88,8 @@ export const finder: Dict['finder'] = {
     noMatch:
       'We cover common everyday conditions, and none match this combination. Try picking fewer. If you keep feeling unwell or it gets worse, see a doctor.',
     noPicks: 'You haven’t picked a place, a kind of pain or anything else, so there’s nothing to narrow down yet. Start by picking a place.',
+    modelMismatch: 'Your current body model can’t use these picks: {symptoms}. You can switch models in the first step.',
+    changeModel: 'Change body model',
     headingAt: '{name}: possible causes',
     headingPicked: 'Conditions linked to what you picked',
     next: 'Next',

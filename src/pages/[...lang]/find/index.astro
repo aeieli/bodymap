@@ -404,6 +404,11 @@ const posters = manifest?.body ?? null;
           <span>{f.results.alarm}</span>
         </div>
 
+        <div class="notice" data-model-mismatch hidden>
+          <p data-model-mismatch-text></p>
+          <button type="button" class="secondary" data-edit="region">{f.client.changeModel}</button>
+        </div>
+
         <div class="notice" data-notice hidden>
           <p data-notice-text></p>
           <button type="button" class="secondary" data-edit="region">{f.results.restartRegion}</button>

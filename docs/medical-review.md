@@ -4571,7 +4571,7 @@
 - [ ] 痛了几天没有好转，或者越来越重
 - [ ] 痛的同时发烧
 - [ ] 夜里痛醒
-- [ ] 痛的地方皮肤红、肿、发烫；红的范围在扩大，或者同时发烧，要当天就去看医生
+- [ ] 皮肤又红又肿，摸着发烫，还会痛，当天就去看医生。如果发红的地方变大了，或者你发烧了，马上就去看医生。
 
 ## English text (awaiting clinician review)
 
@@ -7453,7 +7453,7 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Pain that has not improved after a few days, or keeps getting worse
 - [ ] Pain with a fever
 - [ ] Pain that wakes you at night
-- [ ] The painful skin is red, hot and swollen; if the redness is spreading, or you also have a fever, see a doctor today
+- [ ] If your skin is red, hot, swollen and painful, see a doctor today. If the redness spreads or you have a fever, get medical help right away.
 
 ### Symptoms
 
