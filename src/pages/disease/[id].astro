@@ -1,0 +1,57 @@
+---
+import BodyCanvas from '../../components/BodyCanvas.astro';
+import Sources from '../../components/Sources.astro';
+import Layout from '../../layouts/Layout.astro';
+import { REGIONS } from '../../domain/regions';
+import { loadContent } from '../../domain/schema';
+import type { Disease, Pattern } from '../../domain/types';
+
+export function getStaticPaths() {
+  return loadContent().diseases.map((disease) => ({ params: { id: disease.id }, props: { disease } }));
+}
+
+interface Props {
+  disease: Disease;
+}
+
+const { disease } = Astro.props;
+const content = loadContent();
+const painTypes = content.painTypes.filter((p) => disease.painTypes.includes(p.id));
+const vitals = content.vitals.filter((v) => disease.vitals.includes(v.id));
+const patterns: Pattern[] = [
+  ...disease.regions.map((region): Pattern => ({ kind: 'steady', region, level: 0.3, breatheSec: 4 })),
+  ...painTypes.map((p) => p.pattern),
+];
+const interactive = painTypes.some((p) => p.pattern.kind === 'tender' || p.pattern.kind === 'rebound');
+---
+
+<Layout title={disease.zh} description={disease.signs.join('；')}>
+  <h1>{disease.zh}<small>（{disease.en}）</small></h1>
+  <p>所属系统：{disease.system}。涉及部位：{disease.regions.map((r) => REGIONS[r].zh).join('、')}。</p>
+  <BodyCanvas patterns={patterns} label={`${disease.zh}的疼痛部位演示`} interactive={interactive} />
+  {
+    painTypes.length > 0 && (
+      <p>
+        疼痛类型：
+        {painTypes.map((p, i) => (
+          <>
+            {i > 0 && '、'}
+            <a href={`/pain/${p.id}/`}>{p.zh}</a>
+          </>
+        ))}
+      </p>
+    )
+  }
+  <h2>识别要点</h2>
+  <ul>{disease.signs.map((s) => <li>{s}</li>)}</ul>
+  {
+    disease.redFlags.length > 0 && (
+      <>
+        <h2>出现这些情况请立即就医</h2>
+        <ul>{disease.redFlags.map((s) => <li>{s}</li>)}</ul>
+      </>
+    )
+  }
+  {vitals.length > 0 && <p>相关体征：{vitals.map((v) => v.zh).join('、')}</p>}
+  <Sources sources={disease.sources} />
+</Layout>

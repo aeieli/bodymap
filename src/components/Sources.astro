@@ -1,0 +1,14 @@
+---
+import type { Source } from '../domain/types';
+
+interface Props {
+  sources: readonly Source[];
+}
+
+const { sources } = Astro.props;
+---
+
+<h2>参考来源</h2>
+<ul>
+  {sources.map((s) => <li><a href={s.url} rel="noopener" target="_blank">{s.title}</a></li>)}
+</ul>

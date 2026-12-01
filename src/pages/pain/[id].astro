@@ -1,0 +1,38 @@
+---
+import BodyCanvas from '../../components/BodyCanvas.astro';
+import Sources from '../../components/Sources.astro';
+import Layout from '../../layouts/Layout.astro';
+import { loadContent } from '../../domain/schema';
+import type { PainType } from '../../domain/types';
+
+export function getStaticPaths() {
+  return loadContent().painTypes.map((painType) => ({ params: { id: painType.id }, props: { painType } }));
+}
+
+interface Props {
+  painType: PainType;
+}
+
+const { painType } = Astro.props;
+const related = loadContent().diseases.filter((d) => d.painTypes.includes(painType.id));
+const interactive = painType.pattern.kind === 'tender' || painType.pattern.kind === 'rebound';
+---
+
+<Layout title={painType.zh} description={painType.definition}>
+  <h1>{painType.zh}<small>（{painType.en}）</small></h1>
+  <p>{painType.definition}</p>
+  <BodyCanvas patterns={[painType.pattern]} label={`${painType.zh}的动画演示`} interactive={interactive} />
+  <h2>为什么会这样</h2>
+  <p>{painType.mechanism}</p>
+  <h2>常见于</h2>
+  <ul>{painType.examples.map((e) => <li>{e}</li>)}</ul>
+  {
+    related.length > 0 && (
+      <>
+        <h2>相关疾病</h2>
+        <ul>{related.map((d) => <li><a href={`/disease/${d.id}/`}>{d.zh}</a></li>)}</ul>
+      </>
+    )
+  }
+  <Sources sources={painType.sources} />
+</Layout>

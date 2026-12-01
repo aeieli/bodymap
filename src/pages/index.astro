@@ -1,3 +1,26 @@
 ---
+import Layout from '../layouts/Layout.astro';
+import { loadContent } from '../domain/schema';
+
+const { painTypes, diseases, vitals } = loadContent();
 ---
-<html lang="zh-CN"><head><meta charset="utf-8" /><title>人体疼痛地图</title></head><body><h1>人体疼痛地图</h1></body></html>
+
+<Layout title="人体疼痛地图" description="用人体图演示放射痛、绞痛、反跳痛等疼痛在身体上的表现，并把常见病和血压、心率等体征对应到身体部位。">
+  <h1>人体疼痛地图</h1>
+  <p>看懂医生说的“放射痛”“绞痛”“反跳痛”：每种痛在身体上怎么出现、怎么移动。</p>
+
+  <h2>疼痛类型</h2>
+  <ul>
+    {painTypes.map((p) => <li><a href={`/pain/${p.id}/`}>{p.zh}</a>（{p.en}）</li>)}
+  </ul>
+
+  <h2>常见疾病</h2>
+  <ul>
+    {diseases.map((d) => <li><a href={`/disease/${d.id}/`}>{d.zh}</a>（{d.system}）</li>)}
+  </ul>
+
+  <h2>体征</h2>
+  <ul>
+    {vitals.map((v) => <li>{v.zh}（{v.unit}）</li>)}
+  </ul>
+</Layout>

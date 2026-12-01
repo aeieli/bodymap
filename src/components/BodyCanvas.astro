@@ -1,0 +1,52 @@
+---
+import type { Pattern } from '../domain/types';
+
+interface Props {
+  patterns: readonly Pattern[];
+  label: string;
+  interactive?: boolean;
+}
+
+const { patterns, label, interactive = false } = Astro.props;
+---
+
+<figure class="body-canvas">
+  <canvas width="640" height="520" data-patterns={JSON.stringify(patterns)} role="img" aria-label={label}></canvas>
+  <figcaption>
+    <span>正面</span><span>背面</span>
+  </figcaption>
+  {interactive && <p class="hint">在图上按住发光的部位，再松开，看看两种状态下疼痛有什么不同。</p>}
+  <button type="button" data-replay>重播</button>
+</figure>
+
+<script>
+  import { mountBodyCanvas } from '../client/body-canvas';
+
+  for (const figure of document.querySelectorAll<HTMLElement>('figure.body-canvas')) {
+    const canvas = figure.querySelector('canvas');
+    if (canvas) mountBodyCanvas(canvas, figure.querySelector<HTMLButtonElement>('[data-replay]'));
+  }
+</script>
+
+<style>
+  .body-canvas {
+    margin: 1.5rem 0;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: var(--wash);
+    border-radius: 0.75rem;
+    touch-action: none;
+  }
+  figcaption {
+    display: flex;
+    justify-content: space-around;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .hint {
+    color: var(--muted);
+  }
+</style>
