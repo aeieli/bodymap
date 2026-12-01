@@ -109,12 +109,14 @@ const t = ui(locale);
     color: var(--ink);
     display: flex;
     flex-direction: column;
-    transition: border-color 150ms var(--ease-out);
+    transition: border-color var(--dur-fast) var(--ease-out);
   }
 
-  .card:hover {
-    border-color: var(--hover-line);
-    color: var(--ink);
+  @media (hover: hover) {
+    .card:hover {
+      border-color: var(--hover-line);
+      color: var(--ink);
+    }
   }
 
   .art {

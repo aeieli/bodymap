@@ -7,7 +7,7 @@ const { locale } = splitLocale(Astro.url.pathname);
 const t = ui(locale).site.credits;
 ---
 
-<div id="credits" class="credits" popover role="dialog" aria-labelledby="credits-title">
+<div id="credits" class="credits pop" popover role="dialog" aria-labelledby="credits-title">
   <div class="head">
     <h2 id="credits-title">{t.button}</h2>
     <button type="button" class="icon-button" popovertarget="credits" popovertargetaction="hide" aria-label={t.close}>
@@ -49,27 +49,10 @@ const t = ui(locale).site.credits;
     box-shadow: var(--shadow-pop);
     flex-direction: column;
     gap: 12px;
-    opacity: 0;
-    transform: translateY(6px) scale(0.98);
-    transform-origin: bottom right;
-    transition:
-      opacity 180ms var(--ease-out),
-      transform 180ms var(--ease-out),
-      overlay 180ms allow-discrete,
-      display 180ms allow-discrete;
   }
 
   .credits:popover-open {
     display: flex;
-    opacity: 1;
-    transform: none;
-  }
-
-  @starting-style {
-    .credits:popover-open {
-      opacity: 0;
-      transform: translateY(6px) scale(0.98);
-    }
   }
 
   @media (max-width: 560px) {
@@ -78,7 +61,7 @@ const t = ui(locale).site.credits;
       right: 8px;
       bottom: 8px;
       width: auto;
-      transform-origin: bottom center;
+      --pop-origin: bottom center;
     }
   }
 

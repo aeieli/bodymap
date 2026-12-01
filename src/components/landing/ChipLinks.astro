@@ -38,11 +38,13 @@ const { locale } = splitLocale(Astro.url.pathname);
     background: var(--tag);
     color: var(--text);
     font-size: 14px;
-    transition: background-color 150ms var(--ease-out);
+    transition: background-color var(--dur-fast) var(--ease-out);
   }
 
-  a:hover {
-    background: var(--tint);
-    color: var(--link-strong);
+  @media (hover: hover) {
+    a:hover {
+      background: var(--tint);
+      color: var(--link-strong);
+    }
   }
 </style>

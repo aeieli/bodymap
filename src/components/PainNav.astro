@@ -69,11 +69,13 @@ const t = ui(locale);
     border-radius: 8px;
     font-size: 15px;
     color: var(--text);
-    transition: background-color 150ms var(--ease-out);
+    transition: background-color var(--dur-fast) var(--ease-out);
   }
 
-  .terms a:hover {
-    background: var(--row-hover);
+  @media (hover: hover) {
+    .terms a:hover {
+      background: var(--row-hover);
+    }
   }
 
   .terms a[aria-current='page'] {

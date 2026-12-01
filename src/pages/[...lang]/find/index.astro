@@ -210,10 +210,12 @@ const posters = manifest?.body ?? null;
               </div>
             </div>
             <section class="region-panel" data-region-panel aria-labelledby="region-panel-title" hidden>
-              <div class="sheet-grip" aria-hidden="true"></div>
-              <div class="rp-head">
-                <h3 id="region-panel-title" data-rp-name></h3>
-                <button type="button" class="change" data-browse>{f.region.browse}</button>
+              <div class="sheet-grab">
+                <div class="sheet-grip" aria-hidden="true"></div>
+                <div class="rp-head">
+                  <h3 id="region-panel-title" data-rp-name tabindex="-1"></h3>
+                  <button type="button" class="change" data-browse>{f.region.browse}</button>
+                </div>
               </div>
               <div class="rp-diseases">
                 <h4>{f.region.diseases}<span class="rp-count" data-rp-count></span></h4>
@@ -532,9 +534,9 @@ const posters = manifest?.body ?? null;
     border-radius: 14px;
     border: 1px solid transparent;
     transition:
-      background-color 200ms var(--ease-out),
-      border-color 200ms var(--ease-out),
-      opacity 200ms var(--ease-out);
+      background-color var(--dur-base) var(--ease-out),
+      border-color var(--dur-base) var(--ease-out),
+      opacity var(--dur-base) var(--ease-out);
   }
 
   .stepper li[data-status='active'] {
@@ -597,6 +599,16 @@ const posters = manifest?.body ?? null;
 
   .summary[hidden] {
     display: none;
+  }
+
+  .summary {
+    transition: opacity var(--dur-base) var(--ease-out);
+  }
+
+  @starting-style {
+    .summary {
+      opacity: 0;
+    }
   }
 
   .summary-text {
@@ -665,10 +677,15 @@ const posters = manifest?.body ?? null;
     background: #ffffff;
     font-size: 13px;
     color: var(--link);
+    transition:
+      border-color var(--dur-fast) var(--ease-out),
+      background-color var(--dur-fast) var(--ease-out);
   }
 
-  .edit:hover {
-    border-color: var(--hover-line);
+  @media (hover: hover) {
+    .edit:hover {
+      border-color: var(--hover-line);
+    }
   }
 
   .stepper li:not([data-status='done']) .edit {
@@ -688,18 +705,28 @@ const posters = manifest?.body ?? null;
     flex-direction: column;
     gap: 20px;
     transition:
-      opacity 220ms var(--ease-out),
-      transform 220ms var(--ease-out);
+      opacity var(--dur-base) var(--ease-out),
+      transform var(--dur-base) var(--ease-out);
   }
 
   .panel[hidden] {
     display: none;
   }
 
+  /* A step comes in from where it sits on the stepper: below the last one going forward, above it going back. */
+  .finder {
+    --dir: 1;
+    --step-from: translateY(calc(var(--rise) * var(--dir)));
+  }
+
+  .finder[data-dir='back'] {
+    --dir: -1;
+  }
+
   @starting-style {
     .panel {
       opacity: 0;
-      transform: translateY(10px);
+      transform: var(--step-from);
     }
   }
 
@@ -776,6 +803,10 @@ const posters = manifest?.body ?? null;
     font-size: 13px;
     color: var(--muted);
     pointer-events: none;
+    transition:
+      background-color var(--dur-fast) var(--ease-out),
+      border-color var(--dur-fast) var(--ease-out),
+      color var(--dur-fast) var(--ease-out);
   }
 
   .picked[data-on='true'] {
@@ -806,6 +837,14 @@ const posters = manifest?.body ?? null;
     max-height: var(--viewer-height);
     overflow: auto;
     padding-right: 4px;
+    transition: opacity var(--dur-base) var(--ease-out);
+  }
+
+  /* Back from the panel with "Pick another place": the list fades back where the panel was. */
+  @starting-style {
+    .region-list {
+      opacity: 0;
+    }
   }
 
   .region-group {
@@ -848,14 +887,20 @@ const posters = manifest?.body ?? null;
   @starting-style {
     .region-panel {
       opacity: 0;
-      transform: translateY(6px);
+      transform: translateY(var(--rise));
     }
   }
 
   .region-panel {
     transition:
-      opacity 200ms var(--ease-out),
-      transform 200ms var(--ease-out);
+      opacity var(--dur-base) var(--ease-out),
+      transform var(--dur-base) var(--ease-out);
+  }
+
+  .sheet-grab {
+    display: flex;
+    flex-direction: column;
+    gap: inherit;
   }
 
   .sheet-grip {
@@ -889,11 +934,15 @@ const posters = manifest?.body ?? null;
     background: #ffffff;
     font-size: 14px;
     color: var(--link);
-    transition: border-color 150ms var(--ease-out);
+    transition:
+      border-color var(--dur-fast) var(--ease-out),
+      background-color var(--dur-fast) var(--ease-out);
   }
 
-  .change:hover {
-    border-color: var(--hover-line);
+  @media (hover: hover) {
+    .change:hover {
+      border-color: var(--hover-line);
+    }
   }
 
 
@@ -934,8 +983,10 @@ const posters = manifest?.body ?? null;
     color: var(--ink);
   }
 
-  .rp-diseases :global(li a):hover {
-    color: var(--link-strong);
+  @media (hover: hover) {
+    .rp-diseases :global(li a):hover {
+      color: var(--link-strong);
+    }
   }
 
   .rp-diseases :global(.pill) {
@@ -985,9 +1036,10 @@ const posters = manifest?.body ?? null;
     color: var(--text);
     font-size: 14px;
     transition:
-      background-color 150ms var(--ease-out),
-      border-color 150ms var(--ease-out),
-      color 150ms var(--ease-out);
+      background-color var(--dur-fast) var(--ease-out),
+      border-color var(--dur-fast) var(--ease-out),
+      color var(--dur-fast) var(--ease-out),
+      opacity var(--dur-base) var(--ease-out);
   }
 
   .region-chip {
@@ -999,11 +1051,29 @@ const posters = manifest?.body ?? null;
     border-radius: 999px;
   }
 
-  .region-chip:hover,
-  .symptom-chip:hover,
-  .starters a:hover {
-    border-color: var(--hover-line);
-    color: var(--ink);
+  @media (hover: hover) {
+    .region-chip:hover,
+    .symptom-chip:hover,
+    .starters a:hover {
+      border-color: var(--hover-line);
+      color: var(--ink);
+    }
+  }
+
+  /* Flat chips answer a press with their tint, at once; scaling them would shimmer their thin borders. */
+  .symptom-chip[aria-pressed='true']:active {
+    background: var(--link-strong);
+    border-color: var(--link-strong);
+    transition-duration: 0s;
+  }
+
+  .region-chip:active:not([aria-current='true']),
+  .symptom-chip:active:not([aria-pressed='true']),
+  .starters a:active,
+  .edit:active,
+  .change:active {
+    background: var(--tint-2);
+    transition-duration: 0s;
   }
 
   .region-chip[aria-current='true'] {
@@ -1049,9 +1119,10 @@ const posters = manifest?.body ?? null;
     color: var(--ink);
     text-align: center;
     transition:
-      border-color 150ms var(--ease-out),
-      background-color 150ms var(--ease-out),
-      transform 100ms ease-out;
+      border-color var(--dur-fast) var(--ease-out),
+      background-color var(--dur-fast) var(--ease-out),
+      transform var(--dur-fast) var(--ease-out),
+      opacity var(--dur-base) var(--ease-out);
   }
 
   .pain-card :global(.pain-demo) {
@@ -1059,12 +1130,14 @@ const posters = manifest?.body ?? null;
     max-width: 200px;
   }
 
-  .pain-card:hover {
-    border-color: var(--hover-line);
+  @media (hover: hover) {
+    .pain-card:hover {
+      border-color: var(--hover-line);
+    }
   }
 
   .pain-card:active {
-    transform: scale(0.98);
+    transform: scale(var(--press));
   }
 
   .pain-card[aria-pressed='true'] {
@@ -1081,12 +1154,17 @@ const posters = manifest?.body ?? null;
 
   .pain-term {
     visibility: hidden;
+    opacity: 0;
     font-size: 12px;
     color: var(--muted);
+    transition:
+      opacity var(--dur-fast) var(--ease-out),
+      visibility var(--dur-fast) allow-discrete;
   }
 
   .pain-card[aria-pressed='true'] .pain-term {
     visibility: visible;
+    opacity: 1;
   }
 
   .more {
@@ -1102,6 +1180,14 @@ const posters = manifest?.body ?? null;
   .more[hidden],
   .pain-card[hidden] {
     display: none;
+  }
+
+  /* Cards and chips that "Other kinds of pain" or "More" reveal fade in together where they land. */
+  @starting-style {
+    .pain-card,
+    .symptom-chip {
+      opacity: 0;
+    }
   }
 
   .actions {
@@ -1120,9 +1206,9 @@ const posters = manifest?.body ?? null;
     font-size: 16px;
     font-weight: 600;
     transition:
-      background-color 150ms var(--ease-out),
-      border-color 150ms var(--ease-out),
-      transform 100ms ease-out;
+      background-color var(--dur-fast) var(--ease-out),
+      border-color var(--dur-fast) var(--ease-out),
+      transform var(--dur-fast) var(--ease-out);
   }
 
   .primary {
@@ -1131,8 +1217,10 @@ const posters = manifest?.body ?? null;
     color: #ffffff;
   }
 
-  .primary:hover {
-    background: var(--link-strong);
+  @media (hover: hover) {
+    .primary:hover {
+      background: var(--link-strong);
+    }
   }
 
   .primary:disabled {
@@ -1148,13 +1236,15 @@ const posters = manifest?.body ?? null;
     font-weight: 500;
   }
 
-  .secondary:hover {
-    border-color: var(--hover-line);
+  @media (hover: hover) {
+    .secondary:hover {
+      border-color: var(--hover-line);
+    }
   }
 
   .primary:active:not(:disabled),
   .secondary:active {
-    transform: scale(0.98);
+    transform: scale(var(--press));
   }
 
 
@@ -1260,7 +1350,7 @@ const posters = manifest?.body ?? null;
     border: 3px solid #ffffff;
     background: var(--pain-strong);
     box-shadow: 0 1px 4px rgb(15 42 61 / 0.3);
-    transition: opacity 150ms var(--ease-out);
+    transition: opacity var(--dur-fast) var(--ease-out);
   }
 
   input[type='range']::-moz-range-thumb {
@@ -1270,6 +1360,7 @@ const posters = manifest?.body ?? null;
     border: 3px solid #ffffff;
     background: var(--pain-strong);
     box-shadow: 0 1px 4px rgb(15 42 61 / 0.3);
+    transition: opacity var(--dur-fast) var(--ease-out);
   }
 
   /* 说不清: an empty track with no thumb, so no level looks chosen. */
@@ -1327,9 +1418,9 @@ const posters = manifest?.body ?? null;
     line-height: 1.45;
     color: var(--text-2);
     transition:
-      background-color 150ms var(--ease-out),
-      border-color 150ms var(--ease-out),
-      color 150ms var(--ease-out);
+      background-color var(--dur-fast) var(--ease-out),
+      border-color var(--dur-fast) var(--ease-out),
+      color var(--dur-fast) var(--ease-out);
   }
 
   .bands li[data-on='true'] {
@@ -1360,19 +1451,21 @@ const posters = manifest?.body ?? null;
     font-size: 14px;
     text-align: left;
     transition:
-      background-color 150ms var(--ease-out),
-      border-color 150ms var(--ease-out),
-      color 150ms var(--ease-out),
-      transform 100ms ease-out;
+      background-color var(--dur-fast) var(--ease-out),
+      border-color var(--dur-fast) var(--ease-out),
+      color var(--dur-fast) var(--ease-out),
+      transform var(--dur-fast) var(--ease-out);
   }
 
-  .choice:hover {
-    border-color: var(--hover-line);
-    color: var(--ink);
+  @media (hover: hover) {
+    .choice:hover {
+      border-color: var(--hover-line);
+      color: var(--ink);
+    }
   }
 
   .choice:active {
-    transform: scale(0.98);
+    transform: scale(var(--press));
   }
 
   .choice[aria-pressed='true'] {
@@ -1400,14 +1493,14 @@ const posters = manifest?.body ?? null;
     font-size: 15px;
     line-height: 1.6;
     transition:
-      opacity 220ms var(--ease-out),
-      transform 220ms var(--ease-out);
+      opacity var(--dur-base) var(--ease-out),
+      transform var(--dur-base) var(--ease-out);
   }
 
   @starting-style {
     .urgent {
       opacity: 0;
-      transform: translateY(6px);
+      transform: translateY(var(--rise));
     }
   }
 
@@ -1526,11 +1619,13 @@ const posters = manifest?.body ?? null;
     display: flex;
     flex-direction: column;
     gap: 14px;
-    transition: border-color 150ms var(--ease-out);
+    transition: border-color var(--dur-fast) var(--ease-out);
   }
 
-  .result:hover {
-    border-color: var(--hover-line);
+  @media (hover: hover) {
+    .result:hover {
+      border-color: var(--hover-line);
+    }
   }
 
   .result-head {
@@ -1642,6 +1737,8 @@ const posters = manifest?.body ?? null;
     .finder {
       --viewer-height: 340px;
       --course-viewer-height: 220px;
+      /* On a phone the stepper is a row, so steps arrive from the right going forward and from the left going back. */
+      --step-from: translateX(calc(var(--rise) * 1.5 * var(--dir)));
       grid-template-columns: minmax(0, 1fr);
       padding-top: 12px;
       padding-bottom: 96px;
@@ -1822,6 +1919,12 @@ const posters = manifest?.body ?? null;
     }
   }
 
+  @media (max-width: 900px) {
+    .main {
+      overflow-x: clip;
+    }
+  }
+
   @media (max-width: 820px) {
     .region-layout :global(.finder-viewer) {
       scroll-margin-top: 132px;
@@ -1842,17 +1945,43 @@ const posters = manifest?.body ?? null;
       border-top: 1px solid var(--line);
       border-radius: 20px 20px 0 0;
       box-shadow: 0 -12px 32px rgb(15 42 61 / 0.12);
+      /* Rises from the bottom edge and goes back down the same way; with less motion it fades in place. */
+      opacity: 1;
+      transform: none;
+      transition:
+        transform var(--dur-base) var(--ease-out),
+        opacity var(--dur-base) var(--ease-out),
+        display var(--dur-base) allow-discrete;
+    }
+    .finder[data-region-sheet='true'] .region-panel {
+      transition-duration: var(--dur-slow);
+      transition-timing-function: var(--ease-sheet);
     }
     @starting-style {
-      .region-panel {
-        transform: translateY(40px);
+      .finder[data-region-sheet='true'] .region-panel {
+        opacity: var(--sheet-fade, 1);
+        transform: translateY(var(--sheet-off, 100%));
       }
     }
     .finder:not([data-region-sheet='true']) .region-panel {
       display: none;
+      opacity: var(--sheet-fade, 1);
+      transform: translateY(var(--sheet-off, 100%));
+    }
+    /* Room to scroll the body above the sheet; it goes only after the sheet has gone, so nothing jumps under it. */
+    .finder {
+      transition: padding-bottom 0s var(--dur-base);
     }
     .finder[data-region-sheet='true'] {
       padding-bottom: min(56vh, 460px);
+      transition-delay: 0s;
+      /* A moving step would carry the fixed sheet inside it along; with the sheet open the step only fades. */
+      --step-from: none;
+    }
+    .sheet-grab {
+      margin: -8px -16px 0;
+      padding: 8px 16px 0;
+      touch-action: none;
     }
     /* The sheet's heading names the picked place, so the label over the body would only cover it. */
     .finder[data-region-sheet='true'] .picked[data-on='true'] {
@@ -1865,6 +1994,7 @@ const posters = manifest?.body ?? null;
       height: 4px;
       border-radius: 2px;
       background: var(--line-2);
+      cursor: grab;
     }
     .rp-head h3 {
       font-size: 18px;
@@ -1878,6 +2008,13 @@ const posters = manifest?.body ?? null;
       margin: 0 -16px -14px;
       padding: 10px 16px 14px;
       background: #ffffff;
+    }
+  }
+
+  @media (max-width: 820px) and (prefers-reduced-motion: reduce) {
+    .finder {
+      --sheet-off: 0px;
+      --sheet-fade: 0;
     }
   }
 </style>

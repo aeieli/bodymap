@@ -110,7 +110,7 @@ const signs = emergencySigns.map(([id, i]) => {
             <span class="region-go">{t.home.regionGo}</span>
           </a>
           <p class="hover-tip" data-hover-tip hidden></p>
-          <p class="hint" data-hint>{t.home.hint}</p>
+          <p class="hint" data-hint aria-live="polite">{t.home.hint}</p>
         </BodyViewer>
       </div>
     </section>
@@ -282,16 +282,18 @@ const signs = emergencySigns.map(([id, i]) => {
     font-size: 17px;
     font-weight: 600;
     transition:
-      background-color 150ms var(--ease-out),
-      transform 100ms ease-out;
+      background-color var(--dur-fast) var(--ease-out),
+      transform var(--dur-fast) var(--ease-out);
   }
 
-  .go:hover {
-    background: var(--link-strong);
+  @media (hover: hover) {
+    .go:hover {
+      background: var(--link-strong);
+    }
   }
 
   .go:active {
-    transform: scale(0.97);
+    transform: scale(var(--press));
   }
 
   .popular {
@@ -320,11 +322,13 @@ const signs = emergencySigns.map(([id, i]) => {
     background: var(--tint);
     color: var(--link-strong);
     font-size: 14px;
-    transition: background-color 150ms var(--ease-out);
+    transition: background-color var(--dur-fast) var(--ease-out);
   }
 
-  .chip:hover {
-    background: #dceefa;
+  @media (hover: hover) {
+    .chip:hover {
+      background: #dceefa;
+    }
   }
 
   .hero :global(.hero-viewer) {
@@ -348,12 +352,14 @@ const signs = emergencySigns.map(([id, i]) => {
     display: flex;
     flex-direction: column;
     gap: 8px;
-    transition: border-color 150ms var(--ease-out);
+    transition: border-color var(--dur-fast) var(--ease-out);
   }
 
-  .region-card:hover {
-    border-color: var(--hover-line);
-    color: var(--ink);
+  @media (hover: hover) {
+    .region-card:hover {
+      border-color: var(--hover-line);
+      color: var(--ink);
+    }
   }
 
   .region-name {
@@ -445,12 +451,14 @@ const signs = emergencySigns.map(([id, i]) => {
     border: 1px solid var(--line);
     background: #ffffff;
     color: var(--ink);
-    transition: border-color 150ms var(--ease-out);
+    transition: border-color var(--dur-fast) var(--ease-out);
   }
 
-  .card:hover {
-    border-color: var(--hover-line);
-    color: var(--ink);
+  @media (hover: hover) {
+    .card:hover {
+      border-color: var(--hover-line);
+      color: var(--ink);
+    }
   }
 
   .symptom-grid,
@@ -488,12 +496,14 @@ const signs = emergencySigns.map(([id, i]) => {
     padding: 14px 12px;
     border-radius: 10px;
     color: var(--ink);
-    transition: background-color 150ms var(--ease-out);
+    transition: background-color var(--dur-fast) var(--ease-out);
   }
 
-  .tile:hover {
-    background: var(--row-hover);
-    color: var(--ink);
+  @media (hover: hover) {
+    .tile:hover {
+      background: var(--row-hover);
+      color: var(--ink);
+    }
   }
 
   .tile-name {

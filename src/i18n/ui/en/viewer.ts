@@ -14,6 +14,7 @@ export const viewer: Dict['viewer'] = {
   release: 'Let go',
   pause: 'Pause animation',
   play: 'Play animation',
+  loading: 'Loading the body…',
   noWebgl: 'This device can’t show the 3D model.',
   loadFailed: 'The 3D model didn’t load. Refresh the page to try again.',
 };

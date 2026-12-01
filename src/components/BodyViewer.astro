@@ -48,7 +48,7 @@ const poster = loadClipManifest()?.body[view ?? 'front'] ?? null;
 const views = ['front', 'back', 'side'] as const;
 const layerNames = ['skin', 'skeleton', 'organs', 'nerves', 'muscles'] as const;
 const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pickable });
-const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.release, pause: t.viewer.pause, play: t.viewer.play, noWebgl: t.viewer.noWebgl, loadFailed: t.viewer.loadFailed });
+const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.release, pause: t.viewer.pause, play: t.viewer.play, noWebgl: t.viewer.noWebgl, loadFailed: t.viewer.loadFailed, loading: t.viewer.loading });
 ---
 
 <figure class:list={['body-viewer', className]} data-body-viewer data-state="idle" data-config={config} data-strings={strings} data-pickable={pickable ? 'true' : undefined}>
@@ -131,7 +131,7 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
 
   {
     controls === 'full' && (
-      <div class="layers" popover data-layers-panel role="group" aria-label={t.viewer.layers.panel}>
+      <div class="layers pop" popover data-layers-panel role="group" aria-label={t.viewer.layers.panel}>
         {layerNames.map((layer) => (
           <button type="button" data-layer={layer} aria-pressed={initialLayers[layer] ? 'true' : 'false'}>
             <span class="check" aria-hidden="true" />
@@ -149,7 +149,7 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
   import { markViewerReady } from '../client/viewer-ready';
   import type { Facing } from '../domain/finder-regions';
   import type { Sex } from '../domain/sex';
-  import type { BodyViewerOptions, ViewName } from '../client/viewer/body-viewer';
+  import type { BodyViewerOptions, LoadState, ViewName } from '../client/viewer/body-viewer';
   import type { Layers } from '../client/viewer/layers';
 
   const VIEW_OF_FACING: Readonly<Record<Facing, ViewName>> = { front: 'front', back: 'back', left: 'side', right: 'side' };
@@ -162,7 +162,11 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     play: string;
     noWebgl: string;
     loadFailed: string;
+    loading: string;
   }
+
+  // A download someone waits for gets words only if it takes long enough to notice; a quick one shows nothing.
+  const BUSY_GRACE_MS = 300;
 
   function unavailable(figure: HTMLElement, message: string) {
     figure.dataset.state = 'fallback';
@@ -190,11 +194,18 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
       pressButton.textContent = pressed ? strings.release : strings.press;
     };
     const emit = (type: string, detail: unknown) => figure.dispatchEvent(new CustomEvent(type, { detail, bubbles: true }));
+    let busyTimer = 0;
+    const showLoad = (state: LoadState) => {
+      clearTimeout(busyTimer);
+      if (state === 'loading') busyTimer = window.setTimeout(() => (status.textContent = strings.loading), BUSY_GRACE_MS);
+      else status.textContent = state === 'failed' ? strings.loadFailed : '';
+    };
     try {
       await viewer.mount(canvas, {
         ...config,
         sex: currentSex() ?? 'male',
         onPressChange: showPress,
+        onLoadStateChange: showLoad,
         onFacingChange: (facing) => {
           showView();
           emit('bodyviewer:facing', facing);
@@ -332,7 +343,7 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     width: 100%;
     height: 100%;
     opacity: 0;
-    transition: opacity 320ms var(--ease-out);
+    transition: opacity var(--dur-slow) var(--ease-out);
     cursor: grab;
     touch-action: pan-y;
   }
@@ -355,7 +366,7 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     display: grid;
     place-items: center;
     pointer-events: none;
-    transition: opacity 320ms var(--ease-out);
+    transition: opacity var(--dur-slow) var(--ease-out);
   }
 
   .placeholder svg,
@@ -383,14 +394,18 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     color: var(--muted);
   }
 
+  .status {
+    transition: opacity var(--dur-base) var(--ease-out);
+  }
+
   .status:empty {
-    display: none;
+    opacity: 0;
   }
 
   .controls {
     visibility: hidden;
     opacity: 0;
-    transition: opacity 200ms var(--ease-out);
+    transition: opacity var(--dur-base) var(--ease-out);
   }
 
   [data-state='ready'] .controls {
@@ -423,20 +438,36 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     background: transparent;
     color: var(--text);
     font-size: 14px;
-    transition: background-color 150ms var(--ease-out);
+    transition: background-color var(--dur-fast) var(--ease-out);
   }
 
-  .tool:hover {
-    background: var(--tint-2);
+  @media (hover: hover) {
+    .tool:hover {
+      background: var(--tint-2);
+    }
+  }
+
+  /* Pause and play share one spot and swap with a quick fade and shrink, so the button reads as one control changing. */
+  [data-pause] {
+    display: inline-grid;
+  }
+
+  [data-pause] svg {
+    grid-area: 1 / 1;
+    transition:
+      opacity var(--dur-fast) var(--ease-out),
+      transform var(--dur-fast) var(--ease-out);
   }
 
   .tool .when-paused,
   .tool[aria-pressed='true'] .when-playing {
-    display: none;
+    opacity: 0;
+    transform: scale(var(--pop-scale));
   }
 
   .tool[aria-pressed='true'] .when-paused {
-    display: block;
+    opacity: 1;
+    transform: none;
   }
 
   .press[hidden] {
@@ -450,8 +481,10 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     font-weight: 600;
   }
 
-  .press:hover {
-    background: var(--link-strong);
+  @media (hover: hover) {
+    .press:hover {
+      background: var(--link-strong);
+    }
   }
 
   .press[aria-pressed='true'] {
@@ -475,12 +508,21 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     color: var(--muted);
     font-size: 13px;
     transition:
-      background-color 150ms var(--ease-out),
-      color 150ms var(--ease-out);
+      background-color var(--dur-fast) var(--ease-out),
+      color var(--dur-fast) var(--ease-out);
   }
 
-  .views button:hover {
-    color: var(--ink);
+  @media (hover: hover) {
+    .views button:hover {
+      color: var(--ink);
+    }
+  }
+
+  .views button:active:not([aria-pressed='true']),
+  .sex button:active,
+  .tool:active:not(.press) {
+    background: var(--tint-2);
+    transition-duration: 0s;
   }
 
   .views button[aria-pressed='true'] {
@@ -518,12 +560,19 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     color: var(--muted);
     font-size: 14px;
     transition:
-      background-color 150ms var(--ease-out),
-      color 150ms var(--ease-out);
+      background-color var(--dur-fast) var(--ease-out),
+      color var(--dur-fast) var(--ease-out);
   }
 
-  .sex button:hover {
-    color: var(--ink);
+  @media (hover: hover) {
+    .sex button:hover {
+      color: var(--ink);
+    }
+  }
+
+  .sex button[aria-pressed='true']:active {
+    background: var(--line-2);
+    transition-duration: 0s;
   }
 
   .sex button[aria-pressed='true'] {
@@ -542,22 +591,10 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     border-radius: 12px;
     background: #ffffff;
     box-shadow: var(--shadow-pop);
-    opacity: 0;
-    transition:
-      opacity 160ms var(--ease-out),
-      overlay 160ms allow-discrete,
-      display 160ms allow-discrete;
   }
 
   .layers:popover-open {
     display: grid;
-    opacity: 1;
-  }
-
-  @starting-style {
-    .layers:popover-open {
-      opacity: 0;
-    }
   }
 
   .layers button {
@@ -573,8 +610,10 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     text-align: left;
   }
 
-  .layers button:hover {
-    background: var(--tint-2);
+  @media (hover: hover) {
+    .layers button:hover {
+      background: var(--tint-2);
+    }
   }
 
   .check {
@@ -582,6 +621,9 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     height: 16px;
     border: 1.5px solid var(--muted);
     border-radius: 4px;
+    transition:
+      background-color var(--dur-fast) var(--ease-out),
+      border-color var(--dur-fast) var(--ease-out);
   }
 
   .layers button[aria-pressed='true'] .check {

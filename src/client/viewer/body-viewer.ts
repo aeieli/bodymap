@@ -15,7 +15,8 @@ import { DEFAULT_LAYERS, LAYER_OF, type Layers } from './layers';
 import { organTint, THEMES, type Theme, type ThemeColors } from './palette';
 import { patternRegions } from '../../domain/pattern-regions';
 import { playbackTime, pressRegion, stillSpots } from './playback';
-import { nearestAngle, stepSpring, type Spring } from './spring';
+import { nearestAngle, noOvershoot, stepSpring, type Spring } from './spring';
+import { DURATION, SPRING } from '../motion';
 
 export type { ViewName } from './framing';
 export { webglAvailable } from './hub';
@@ -41,7 +42,12 @@ export interface BodyViewerOptions {
   onHover?: (region: RegionId | null, clientX: number, clientY: number) => void;
   /** Called when the side of the body facing the camera changes: from the view buttons, an orbit, or a reframe. */
   onFacingChange?: (facing: Facing) => void;
+  /** Called when a body or layer someone asked for starts or stops downloading, or fails to, so the page can say so. */
+  onLoadStateChange?: (state: LoadState) => void;
 }
+
+/** Whether something the reader asked for (the other body, the muscles layer) is still on its way. */
+export type LoadState = 'idle' | 'loading' | 'failed';
 
 /** A region lit steadily, independent of the pain pattern: the finder's chosen region, a hovered one. */
 export interface Highlight {
@@ -57,8 +63,12 @@ export interface ScriptedFrame {
 }
 
 const FOV = 30;
-const CAMERA_RESPONSE = 0.55;
-export const PRESS_RESPONSE = 0.12;
+export const PRESS_RESPONSE = SPRING.press;
+// After a drag the body keeps turning at the finger's speed and loses about two thirds of it every SPIN_DECAY_SEC, so a
+// fast flick carries on for about 60 degrees at most (SPIN_MAX radians per second times the decay time).
+const SPIN_DECAY_SEC = 0.18;
+const SPIN_MAX = 6;
+const SPIN_SAMPLE_MS = 100;
 const FLOOR_CLEARANCE = 0.03;
 const MAX_DPR = 2;
 const HIT_SLACK = 1.25;
@@ -67,7 +77,7 @@ const REBOUND_ACTIVE_SEC = 2 * REBOUND_DECAY_SEC;
 // A pointer that moves less than this between down and up, and lifts within CLICK_MS, clicked instead of orbiting.
 const CLICK_SLOP_PX = 6;
 const CLICK_MS = 600;
-const SEX_FADE_MS = 320;
+const LIGHT_EPSILON = 1e-3;
 const PULSE_SEC = 0.7;
 const REGIONS_OF: Readonly<Record<Sex, RegionMap>> = { male: regionsFor('male'), female: regionsFor('female') };
 
@@ -175,16 +185,28 @@ export class BodyViewer implements Surface {
   private facingNow: Facing = 'front';
   /** A one-off swell on a region, to confirm a pick: when it started on the performance clock. */
   private pulseAt: { region: RegionId; startMs: number } | null = null;
-  private highlights: readonly Highlight[] = [];
+  /** Each lit region's light, easing toward its goal so a pick, a hover or a clear fades instead of switching. */
+  private readonly lights = new Map<RegionId, { level: Spring; goal: number }>();
   private highlightSpots: HotSpot[] = [];
+  /** A steady pattern's level, gliding to the new level when only the level or the breathing rate changed. */
+  private readonly steadyLevel = spring(0);
+  /** How far a newly chosen pattern's light has come up; it fades in rather than switching on. */
+  private readonly patternLight = spring(1);
+  /** Camera angles during a drag, for the release velocity; the spin that carries on after the finger lifts. */
+  private dragSamples: { ms: number; theta: number; phi: number }[] | null = null;
+  private spin: { theta: number; phi: number } | null = null;
+  private musclesShown = false;
+  private loadFailed = false;
+  private reportedLoad: LoadState = 'idle';
+  private onLoadStateChange: (state: LoadState) => void = () => {};
   private userPaused = false;
   private pointerDown: { x: number; y: number; ms: number } | null = null;
   private hoverFrame = 0;
   /** The body asked for; the one in the scene is shownSex, which lags behind while the new body loads. */
   private modelSex: Sex = 'male';
   private shownSex: Sex | null = null;
-  /** The previous body's last frame, drawn over the new one with falling opacity after a sex switch. */
-  private fade: { frame: HTMLCanvasElement; startMs: number } | null = null;
+  /** The previous frame, drawn over the new one with falling opacity after a sex switch or a layer change. */
+  private fade: { frame: HTMLCanvasElement; startMs: number; ms: number } | null = null;
   private readonly cleanups: (() => void)[] = [];
 
   /** Resolves once body-core.glb is in and the first frame is drawn. Throws if WebGL is unavailable. */
@@ -203,6 +225,7 @@ export class BodyViewer implements Surface {
     this.onPick = options.onPick ?? null;
     this.onHover = options.onHover ?? null;
     if (options.onFacingChange) this.onFacingChange = options.onFacingChange;
+    if (options.onLoadStateChange) this.onLoadStateChange = options.onLoadStateChange;
 
     this.buildScene();
     this.listen(canvas);
@@ -232,7 +255,9 @@ export class BodyViewer implements Surface {
 
   setPattern(pattern: Pattern | null): void {
     this.usedAtMs = performance.now();
+    if (this.retune(pattern)) return;
     this.pattern = pattern;
+    if (!this.reducedMotion && this.visibleRatio > 0) Object.assign(this.patternLight, spring(0));
     this.fixedView = null;
     this.patternChanged();
     this.applyVisibility();
@@ -254,16 +279,73 @@ export class BodyViewer implements Surface {
   setLayers(layers: Partial<Layers>): void {
     this.usedAtMs = performance.now();
     this.layers = { ...this.layers, ...layers };
+    // Parts that appear or vanish crossfade from the last frame instead of popping; muscles still on their way fade
+    // in when they arrive.
+    if (!(this.layers.muscles && !this.musclesShown)) this.startFade(DURATION.base);
     this.applyVisibility();
     this.ensureMuscles();
+    this.reportLoad();
     this.markDirty();
   }
 
-  /** Lights these regions steadily on top of the pain pattern; an empty list clears them. */
+  /** Lights these regions steadily on top of the pain pattern; an empty list clears them. Each light fades in or out. */
   setHighlight(highlights: readonly Highlight[]): void {
-    this.highlights = highlights;
+    const goals = new Map(highlights.map(({ region, level }) => [region, level]));
+    for (const [region, light] of this.lights) light.goal = goals.get(region) ?? 0;
+    for (const [region, goal] of goals) if (!this.lights.has(region)) this.lights.set(region, { level: spring(0), goal });
+    // A viewer off screen has no frames to fade in; it shows the new light when it comes back.
+    if (this.visibleRatio === 0 || this.reducedMotion) this.settleLights();
     this.highlightSpots = this.evaluateHighlights();
     this.markDirty();
+  }
+
+  private settleLights(): void {
+    for (const [region, light] of this.lights) {
+      if (light.goal === 0) this.lights.delete(region);
+      else Object.assign(light.level, spring(light.goal));
+    }
+  }
+
+  /** Moves every light one step toward its goal; true while any is still moving. */
+  private stepLights(dt: number): boolean {
+    let moving = false;
+    for (const [region, light] of this.lights) {
+      const { level, goal } = light;
+      if (Math.abs(level.value - goal) < LIGHT_EPSILON && Math.abs(level.velocity) < LIGHT_EPSILON) {
+        if (goal === 0) this.lights.delete(region);
+        else Object.assign(level, spring(goal));
+        continue;
+      }
+      stepSpring(level, goal, dt, SPRING.light);
+      moving = true;
+    }
+    if (moving || this.highlightSpots.length !== this.lights.size) this.highlightSpots = this.evaluateHighlights();
+    return moving;
+  }
+
+  /**
+   * A steady glow on the same region with a new level or breathing rate keeps its place in the breath and glides to the
+   * new level, so dragging the pain level slider brightens the light instead of restarting it.
+   */
+  private retune(next: Pattern | null): boolean {
+    const now = this.pattern;
+    if (!now || !next || now.kind !== 'steady' || next.kind !== 'steady' || now.region !== next.region) return false;
+    const phase = (this.clock / now.breatheSec) % 1;
+    this.clock = phase * next.breatheSec;
+    this.pattern = next;
+    this.stills = stillSpots(next, this.regions);
+    if (this.reducedMotion) Object.assign(this.steadyLevel, spring(next.level));
+    this.markDirty();
+    return true;
+  }
+
+  /** Tells the page when the body or layer the reader last asked for is still downloading, has arrived, or failed. */
+  private reportLoad(): void {
+    const waiting = (this.mounted && this.modelSex !== this.shownSex) || (this.layers.muscles && !this.musclesShown);
+    const state: LoadState = this.loadFailed ? 'failed' : waiting ? 'loading' : 'idle';
+    if (state === this.reportedLoad) return;
+    this.reportedLoad = state;
+    this.onLoadStateChange(state);
   }
 
   /**
@@ -275,20 +357,32 @@ export class BodyViewer implements Surface {
     this.modelSex = sex;
     if (!this.mounted) return;
     const hub = getHub();
-    const parts = await hub.load('core', sex);
+    this.reportLoad();
+    let parts: readonly Part[];
+    try {
+      parts = await hub.load('core', sex);
+    } catch (error) {
+      if (this.modelSex === sex) {
+        this.loadFailed = true;
+        this.reportLoad();
+      }
+      throw error;
+    }
     // A newer choice, or the same body already shown after a quick back-and-forth, supersedes this load.
     if (this.disposed || this.modelSex !== sex || this.shownSex === sex) return;
-    this.startFade();
+    this.startFade(DURATION.slow);
     if (this.shownSex) hub.release(this.shownSex);
     hub.acquire(sex);
     this.shownSex = sex;
     for (const mesh of this.meshes.values()) this.scene.remove(mesh);
     this.meshes.clear();
     this.musclesLoaded = null;
+    this.musclesShown = false;
     this.useRegionsOf(sex);
     this.addParts(parts);
     this.applyVisibility();
     this.ensureMuscles();
+    this.reportLoad();
     this.markDirty();
   }
 
@@ -304,18 +398,21 @@ export class BodyViewer implements Surface {
   }
 
   private evaluateHighlights(): HotSpot[] {
-    return this.highlights.flatMap(({ region, level }) =>
-      evaluate({ kind: 'steady', region, level, breatheSec: 1 }, this.regions, 0, { pressing: null, releasedAtSec: null }),
+    return [...this.lights].flatMap(([region, { level }]) =>
+      level.value < LIGHT_EPSILON
+        ? []
+        : evaluate({ kind: 'steady', region, level: level.value, breatheSec: 1 }, this.regions, 0, { pressing: null, releasedAtSec: null }),
     );
   }
 
-  private startFade(): void {
-    if (this.reducedMotion || !this.canvas || this.visibleRatio === 0) return;
+  /** Keeps the frame on screen now and fades it out over the frames that follow. A crossfade is not movement, so it stays with less motion. */
+  private startFade(ms: number): void {
+    if (!this.canvas || !this.mounted || this.visibleRatio === 0) return;
     const frame = this.fade?.frame ?? document.createElement('canvas');
     frame.width = this.canvas.width;
     frame.height = this.canvas.height;
     frame.getContext('2d')!.drawImage(this.canvas, 0, 0);
-    this.fade = { frame, startMs: performance.now() };
+    this.fade = { frame, startMs: performance.now(), ms };
   }
 
   /** Swells a region's light once (none with reduced motion); pair it with setHighlight to leave the region lit. */
@@ -415,6 +512,11 @@ export class BodyViewer implements Surface {
    * ignoring the wall clock and the hub's choice of which viewer animates.
    */
   renderAt(frame: ScriptedFrame): void {
+    // A capture shows the finished state, never a light still fading.
+    this.settleLights();
+    this.highlightSpots = this.evaluateHighlights();
+    Object.assign(this.patternLight, spring(1));
+    if (this.pattern?.kind === 'steady') Object.assign(this.steadyLevel, spring(this.pattern.level));
     this.clock = frame.t;
     this.input = frame.input;
     Object.assign(this.pressAmount, spring(frame.press));
@@ -461,7 +563,23 @@ export class BodyViewer implements Surface {
       this.stepCamera(dt);
       changed = true;
     }
+    if (this.spin) {
+      this.coast(dt);
+      changed = true;
+    }
     if (this.controls?.update()) changed = true;
+    if (this.dragSamples) this.sampleDrag();
+    if (this.stepLights(dt)) changed = true;
+    if (this.patternLight.value < 1) {
+      stepSpring(this.patternLight, 1, dt, SPRING.light);
+      if (1 - this.patternLight.value < LIGHT_EPSILON) Object.assign(this.patternLight, spring(1));
+      changed = true;
+    }
+    if (this.pattern?.kind === 'steady' && this.steadyLevel.value !== this.pattern.level) {
+      stepSpring(this.steadyLevel, this.pattern.level, dt, SPRING.light);
+      if (Math.abs(this.steadyLevel.value - this.pattern.level) < LIGHT_EPSILON) Object.assign(this.steadyLevel, spring(this.pattern.level));
+      changed = true;
+    }
     if (this.fade || this.pulseAt) changed = true;
     this.trackFacing();
     if (this.camera.position.y < FLOOR_CLEARANCE) {
@@ -471,7 +589,7 @@ export class BodyViewer implements Surface {
     const pressGoal = this.input.pressing === null ? 0 : 1;
     if (Math.abs(this.pressAmount.value - pressGoal) > 1e-3 || Math.abs(this.pressAmount.velocity) > 1e-3) {
       if (this.reducedMotion) Object.assign(this.pressAmount, spring(pressGoal));
-      else stepSpring(this.pressAmount, pressGoal, dt, PRESS_RESPONSE);
+      else stepSpring(this.pressAmount, pressGoal, dt, SPRING.press);
       changed = true;
     }
     if (!changed) return false;
@@ -486,7 +604,7 @@ export class BodyViewer implements Surface {
     if (!context) return;
     drawInto(renderer, this.scene, this.camera, context, this.pixelWidth, this.pixelHeight);
     if (!this.fade) return;
-    const left = 1 - (performance.now() - this.fade.startMs) / SEX_FADE_MS;
+    const left = 1 - (performance.now() - this.fade.startMs) / this.fade.ms;
     if (left <= 0) {
       this.fade = null;
       return;
@@ -529,10 +647,13 @@ export class BodyViewer implements Surface {
     } else if (animating) {
       const playback = playbackTime(pattern, this.clock);
       gain = playback.gain;
-      this.spots = evaluate(pattern, this.regions, playback.t, this.input);
+      const shown = pattern.kind === 'steady' ? { ...pattern, level: this.steadyLevel.value } : pattern;
+      this.spots = evaluate(shown, this.regions, playback.t, this.input);
     } else {
       this.spots = this.stills;
     }
+    const light = this.patternLight.value;
+    if (light < 1) this.spots = this.spots.map((spot) => ({ ...spot, intensity: spot.intensity * light }));
     if (this.highlightSpots.length > 0) this.spots = [...this.spots, ...this.highlightSpots];
     const pulse = this.pulseSpot();
     if (pulse) this.spots = [...this.spots, pulse];
@@ -571,6 +692,7 @@ export class BodyViewer implements Surface {
   }
 
   private patternChanged(): void {
+    if (this.pattern?.kind === 'steady') Object.assign(this.steadyLevel, spring(this.pattern.level));
     this.input = { pressing: null, releasedAtSec: null };
     this.pressPointer = null;
     this.clock = 0;
@@ -604,7 +726,8 @@ export class BodyViewer implements Surface {
       this.transitioning = false;
       return;
     }
-    // Start from where the camera is now, keeping any velocity, so a reframe mid-flight or after an orbit never jumps.
+    // Start from where the camera is now, keeping any velocity, so a reframe mid-flight or after an orbit never jumps. A
+    // spin left over from a drag carries into the turn, but never so fast that the turn overshoots its view.
     const springs = this.springs;
     if (!this.transitioning) {
       springs.x = spring(current.target.x);
@@ -615,6 +738,11 @@ export class BodyViewer implements Surface {
       springs.distance = spring(current.spherical.radius);
     }
     this.framing = { ...this.framing, azimuth: nearestAngle(springs.azimuth.value, azimuth) };
+    if (this.spin) {
+      springs.azimuth.velocity = noOvershoot(this.spin.theta, springs.azimuth.value - this.framing.azimuth, SPRING.camera);
+      springs.polar.velocity = noOvershoot(this.spin.phi, springs.polar.value - polar, SPRING.camera);
+      this.spin = null;
+    }
     this.transitioning = true;
     this.wake();
   }
@@ -628,18 +756,23 @@ export class BodyViewer implements Surface {
   private stepCamera(dt: number): void {
     const springs = this.springs!;
     const { target, azimuth, polar, distance } = this.framing!;
-    stepSpring(springs.x, target[0], dt, CAMERA_RESPONSE);
-    stepSpring(springs.y, target[1], dt, CAMERA_RESPONSE);
-    stepSpring(springs.z, target[2], dt, CAMERA_RESPONSE);
-    stepSpring(springs.azimuth, azimuth, dt, CAMERA_RESPONSE);
-    stepSpring(springs.polar, polar, dt, CAMERA_RESPONSE);
-    stepSpring(springs.distance, distance, dt, CAMERA_RESPONSE);
+    for (const [s, goal] of [
+      [springs.x, target[0]],
+      [springs.y, target[1]],
+      [springs.z, target[2]],
+      [springs.azimuth, azimuth],
+      [springs.polar, polar],
+      [springs.distance, distance],
+    ] as const) {
+      stepSpring(s, goal, dt, SPRING.camera);
+    }
     this.applyCamera();
     const settled =
       Math.abs(springs.azimuth.value - azimuth) < 1e-4 &&
+      Math.abs(springs.polar.value - polar) < 1e-4 &&
       Math.abs(springs.distance.value - distance) < 1e-4 &&
       Math.abs(springs.y.value - target[1]) < 1e-4 &&
-      Math.abs(springs.azimuth.velocity) + Math.abs(springs.distance.velocity) < 1e-3;
+      Math.abs(springs.azimuth.velocity) + Math.abs(springs.polar.velocity) + Math.abs(springs.distance.velocity) < 1e-3;
     if (settled) this.transitioning = false;
   }
 
@@ -653,8 +786,8 @@ export class BodyViewer implements Surface {
 
   private createControls(canvas: HTMLCanvasElement): OrbitControls {
     const controls = new OrbitControls(this.camera, canvas);
-    controls.enableDamping = true;
-    controls.dampingFactor = 0.12;
+    // No damping: the body turns exactly as far as the finger moves, and coast() carries the release speed on.
+    controls.enableDamping = false;
     controls.enablePan = false;
     // The page scrolls under the wheel; ctrl+wheel and trackpad pinch zoom instead (the wheel listener in listen()).
     controls.enableZoom = false;
@@ -666,8 +799,55 @@ export class BodyViewer implements Surface {
     controls.addEventListener('start', () => {
       this.transitioning = false;
       this.userMoved = true;
+      this.spin = null;
+      // A crossfade still running would hold the old pose over the body the finger is turning.
+      this.fade = null;
+      this.dragSamples = [];
+      this.sampleDrag();
+    });
+    // Without damping the controls move the camera inside their own pointer handler, so the frame has to be redrawn here.
+    controls.addEventListener('change', () => this.markDirty());
+    controls.addEventListener('end', () => {
+      this.sampleDrag();
+      this.spin = this.reducedMotion ? null : this.releaseVelocity();
+      this.dragSamples = null;
+      this.wake();
     });
     return controls;
+  }
+
+  private sampleDrag(): void {
+    const samples = this.dragSamples;
+    if (!samples) return;
+    const { spherical } = this.currentCamera();
+    const ms = performance.now();
+    // Unwrapped against the last sample, so a turn across the back of the body (where the angle wraps) stays one way.
+    const theta = samples.length ? nearestAngle(samples.at(-1)!.theta, spherical.theta) : spherical.theta;
+    samples.push({ ms, theta, phi: spherical.phi });
+    while (samples.length > 2 && ms - samples[0]!.ms > SPIN_SAMPLE_MS) samples.shift();
+  }
+
+  /** The camera's angular speed over the drag's last moments, in radians per second; none if the finger had stopped. */
+  private releaseVelocity(): { theta: number; phi: number } | null {
+    const samples = this.dragSamples ?? [];
+    const first = samples[0];
+    const last = samples.at(-1);
+    if (!first || !last || last.ms - first.ms < 8 || performance.now() - last.ms > SPIN_SAMPLE_MS / 2) return null;
+    const seconds = (last.ms - first.ms) / 1000;
+    const clamp = (v: number) => Math.max(-SPIN_MAX, Math.min(SPIN_MAX, v));
+    const velocity = { theta: clamp((last.theta - first.theta) / seconds), phi: clamp((last.phi - first.phi) / seconds) };
+    return Math.hypot(velocity.theta, velocity.phi) < 0.3 ? null : velocity;
+  }
+
+  /** One frame of the spin after a drag: turn by the current speed, then slow down. */
+  private coast(dt: number): void {
+    const spin = this.spin!;
+    this.controls!.rotateLeft(-spin.theta * dt);
+    this.controls!.rotateUp(-spin.phi * dt);
+    const decay = Math.exp(-dt / SPIN_DECAY_SEC);
+    spin.theta *= decay;
+    spin.phi *= decay;
+    if (Math.hypot(spin.theta, spin.phi) < 0.05) this.spin = null;
   }
 
   private buildScene(): void {
@@ -783,6 +963,7 @@ export class BodyViewer implements Surface {
     }
   }
 
+  /** Starts loading muscles.glb when the muscles layer or a focused region needs it. */
   private ensureMuscles(): void {
     const sex = this.shownSex;
     if (this.musclesLoaded || !sex) return;
@@ -792,9 +973,18 @@ export class BodyViewer implements Surface {
       .load('muscles', sex)
       .then((parts) => {
         if (this.disposed || this.shownSex !== sex) return;
+        this.startFade(DURATION.base);
         this.addParts(parts);
+        this.musclesShown = true;
         this.applyVisibility();
+        this.reportLoad();
         this.markDirty();
+      })
+      .catch((error: unknown) => {
+        if (this.shownSex !== sex) return;
+        this.loadFailed = true;
+        this.reportLoad();
+        throw error;
       });
   }
 
@@ -956,6 +1146,14 @@ export class BodyViewer implements Surface {
     this.reducedMotion = motion.matches;
     on(motion, 'change', () => {
       this.reducedMotion = motion.matches;
+      // Asked for less motion mid-way: whatever is moving arrives now.
+      if (this.reducedMotion) {
+        this.spin = null;
+        this.pulseAt = null;
+        this.settleLights();
+        Object.assign(this.patternLight, spring(1));
+        if (this.transitioning) this.reframe(false);
+      }
       this.markDirty();
     });
     on(matchMedia('(prefers-color-scheme: dark)'), 'change', () => this.applyTheme());
