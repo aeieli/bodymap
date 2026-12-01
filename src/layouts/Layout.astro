@@ -9,6 +9,10 @@ import type { Section } from '../components/site/nav';
 import { CHAPTER_ZH, type ChapterId } from '../domain/chapters';
 import { loadContent } from '../domain/schema';
 import { buildSearchIndex } from '../domain/search';
+import { lastModified } from '../lib/lastmod';
+import { REVIEWS } from '../lib/reviews';
+import { fullTitle } from '../lib/seo';
+import { breadcrumbList, graph, webPage, type Crumb, type JsonLdNode, type PageSchema } from '../lib/structured-data';
 
 interface Props {
   /** The page's own title; Seo adds the site name. */
@@ -16,11 +20,23 @@ interface Props {
   description: string;
   current?: Section | 'home';
   ogImage?: string;
-  jsonLd?: Record<string, unknown> | readonly Record<string, unknown>[];
+  /** The trail after 首页 for the BreadcrumbList, ending with this page. Every page but the home page has one. */
+  crumbs?: readonly Crumb[];
+  /** The page node's type and what it is about; a plain WebPage when left out. */
+  schema?: PageSchema;
+  /** Further structured-data nodes, such as the home page's WebSite and Organization. */
+  jsonLd?: readonly JsonLdNode[];
   type?: 'website' | 'article';
+  noindex?: boolean;
 }
 
-const { title, description, current, ogImage, jsonLd, type } = Astro.props;
+const { title, description, current, ogImage, crumbs, schema = { type: 'WebPage' }, jsonLd = [], type, noindex } = Astro.props;
+const path = Astro.url.pathname;
+const page = webPage(
+  { path, title: fullTitle(title), description, hasBreadcrumb: Boolean(crumbs), dateModified: lastModified(path), review: REVIEWS.get(path) ?? null },
+  schema,
+);
+const structured = graph([page, ...(crumbs ? [breadcrumbList(path, crumbs)] : []), ...jsonLd]);
 const content = loadContent();
 const searchIndex = JSON.stringify(buildSearchIndex(content, content.index, (id) => CHAPTER_ZH[id as ChapterId]));
 ---
@@ -30,9 +46,8 @@ const searchIndex = JSON.stringify(buildSearchIndex(content, content.index, (id)
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <Seo title={title} description={description} ogImage={ogImage} jsonLd={jsonLd} type={type} />
+    <Seo title={title} description={description} ogImage={ogImage} jsonLd={structured} type={type} noindex={noindex} />
     <meta name="theme-color" content="#ffffff" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <slot name="head" />
   </head>
   <body>

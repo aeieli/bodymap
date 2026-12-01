@@ -1,4 +1,4 @@
-import { DEPARTMENT_ZH } from '../domain/departments';
+import { DEPARTMENT_ZH, type DepartmentId } from '../domain/departments';
 import type { Disease, Exam, PainType, Symptom, Vital } from '../domain/types';
 import { shortName } from './names';
 
@@ -68,4 +68,72 @@ export function vitalDescription(vital: Vital): string {
   return clipDescription(
     `${vital.zh}怎么分段、多少算正常、偏高偏低时身上会有什么感觉，在三维人体上看感觉出现在哪里。每项只按一个标准分段，中国指南优先。${tools}，手表的读数哪些只能当提示。`,
   );
+}
+
+const names = (diseases: readonly Disease[], n: number) => diseases.slice(0, n).map((d) => shortName(d.zh)).join('、');
+const more = (diseases: readonly Disease[], shown: number) => (diseases.length > shown ? `等 ${diseases.length} 种病` : '');
+
+/** Pads a description that came out short with a line that is true of every landing page. */
+function landingDescription(text: string, tail: string): string {
+  return clipDescription(len(text) < DESCRIPTION_MIN ? `${text}${tail}` : text);
+}
+
+export function symptomHeading(symptom: Symptom): string {
+  return `${symptom.zh}是怎么回事`;
+}
+
+export function symptomTitle(symptom: Symptom): string {
+  const full = `${symptomHeading(symptom)}，挂什么科、做什么检查`;
+  return len(full) <= TITLE_MAX ? full : symptomHeading(symptom);
+}
+
+// Departments and exams come from the related diseases, not from the symptom, so the description names departments
+// (where the diseases are seen) but leaves exams to the page, which says which disease each exam is for.
+export function symptomDescription(symptom: Symptom, diseases: readonly Disease[], departments: readonly DepartmentId[]): string {
+  const aliases = symptom.aliases.filter((a) => !symptom.zh.includes(a)).slice(0, 2);
+  const said = aliases.length ? `，也有人说${aliases.join('、')}，` : '';
+  const cause =
+    diseases.length === 1
+      ? `${symptom.zh}${said}在本站收录的常见病里主要见于${names(diseases, 1)}。`
+      : `${symptom.zh}${said}可能和${names(diseases, 3)}${more(diseases, 3)}有关。`;
+  const urgent = diseases.filter((d) => d.urgency === 'emergency');
+  const emergency = urgent.length ? `其中${names(urgent, 2)}可能要立即急诊。` : '';
+  const visit = `一般挂${departments.slice(0, 2).map((d) => DEPARTMENT_ZH[d]).join('或')}。`;
+  const when = diseases.some((d) => d.redFlags.length) ? '看哪些情况要马上打 120，医生一般安排哪些检查。' : '看什么时候该尽快去医院，医生一般安排哪些检查。';
+  return landingDescription(`${cause}${emergency}${visit}${when}`, '用三维人体看它在身上的位置。');
+}
+
+export function departmentHeading(id: DepartmentId): string {
+  return `${DEPARTMENT_ZH[id]}看什么病`;
+}
+
+export function departmentTitle(id: DepartmentId): string {
+  return `${departmentHeading(id)}：常见病、症状和检查`;
+}
+
+export function departmentDescription(id: DepartmentId, diseases: readonly Disease[], symptoms: readonly Symptom[], exams: readonly Exam[]): string {
+  const name = DEPARTMENT_ZH[id];
+  const what =
+    diseases.length === 1 ? `本站收录的常见病里，挂${name}的主要是${names(diseases, 1)}。` : `${name}常看${names(diseases, 4)}${more(diseases, 4)}。`;
+  const who = `这些病常见${symptoms.slice(0, 3).map((s) => s.zh).join('、')}，常做${exams.slice(0, 3).map((e) => e.zh).join('、')}。`;
+  const instead = id === 'emergency' ? '也列出哪些情况要马上拨打 120。' : '也写明哪些情况别等门诊、直接去急诊。';
+  return landingDescription(`${what}${who}${instead}`, '每种病都链到它的详细页面。');
+}
+
+export function examHeading(exam: Exam): string {
+  return `${exam.zh}是查什么的`;
+}
+
+export function examTitle(exam: Exam): string {
+  const full = `${examHeading(exam)}：怎么做、能查哪些病`;
+  return len(full) <= TITLE_MAX ? full : examHeading(exam);
+}
+
+// Only diseases name an exam, so the description says which diseases it is for and never ties it to a symptom.
+export function examDescription(exam: Exam, diseases: readonly Disease[], departments: readonly DepartmentId[]): string {
+  const plain = exam.plain.endsWith('。') ? exam.plain : `${exam.plain}。`;
+  const body = `${exam.invasive ? '器械要进入身体。' : ''}${exam.radiation ? '有少量辐射。' : ''}`;
+  const used = diseases.length === 1 ? `本站收录的病里，主要用于查${names(diseases, 1)}。` : `常用于查${names(diseases, 3)}${more(diseases, 3)}。`;
+  const where = `多在${departments.slice(0, 2).map((d) => DEPARTMENT_ZH[d]).join('或')}开这项检查。`;
+  return landingDescription(`${exam.zh}：${plain}${body}${used}${where}`, '页面里写明做之前要知道什么、常和哪些检查一起做。');
 }

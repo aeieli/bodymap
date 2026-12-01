@@ -1,0 +1,171 @@
+import { describe, expect, it } from 'vitest';
+import { z } from 'zod';
+import { DEPARTMENT_IDS } from '../domain/departments';
+import { loadContent } from '../domain/schema';
+import { departmentLanding, examLanding, symptomLanding } from './landing';
+import {
+  breadcrumbList,
+  departmentAbout,
+  graph,
+  medicalCondition,
+  medicalSymptom,
+  medicalTest,
+  organization,
+  SITE,
+  webPage,
+  webSite,
+  type PageFacts,
+} from './structured-data';
+
+// The shapes this site emits, written from schema.org's definitions. A builder that drops a required field, emits a
+// relative URL, or names a specialty that is not a schema.org MedicalSpecialty fails here.
+const MEDICAL_SPECIALTIES = [
+  'Cardiovascular', 'Dermatology', 'Emergency', 'Endocrine', 'Gastroenterologic', 'Gynecologic', 'Hematologic', 'Infectious',
+  'Musculoskeletal', 'Neurologic', 'Otolaryngologic', 'Physiotherapy', 'PrimaryCare', 'Pulmonary', 'Renal', 'Rheumatologic',
+  'Surgical', 'Urologic',
+];
+const siteUrl = z.string().startsWith(`${SITE}/`);
+const name = z.string().min(1);
+const date = z.iso.date();
+const specialty = z.string().refine((v) => MEDICAL_SPECIALTIES.some((s) => v === `https://schema.org/${s}`), 'a schema.org MedicalSpecialty');
+const typed = (type: string) => z.literal(type);
+const refTo = (type: string) => z.strictObject({ '@type': typed(type), name, url: siteUrl });
+
+const MedicalCondition = z.strictObject({
+  '@type': typed('MedicalCondition'),
+  name,
+  alternateName: z.array(name),
+  url: siteUrl,
+  code: z.strictObject({ '@type': typed('MedicalCode'), code: z.string().regex(/^[0-9A-Z]{2}[0-9A-Z.]+$/), codingSystem: typed('ICD-11') }).optional(),
+  signOrSymptom: z.array(refTo('MedicalSymptom')).min(1),
+  typicalTest: z.array(refTo('MedicalTest')).min(1),
+  relevantSpecialty: z.array(specialty).min(1).optional(),
+});
+
+const MedicalSymptom = z.strictObject({
+  '@type': typed('MedicalSymptom'),
+  name,
+  alternateName: z.array(name),
+  url: siteUrl,
+  associatedAnatomy: z.array(z.strictObject({ '@type': typed('AnatomicalStructure'), name })).min(1).optional(),
+  relevantSpecialty: z.array(specialty).min(1).optional(),
+});
+
+const MedicalTest = z.strictObject({
+  '@type': typed('MedicalTest'),
+  name,
+  description: name,
+  url: siteUrl,
+  usedToDiagnose: z.array(refTo('MedicalCondition')).min(1),
+  relevantSpecialty: z.array(specialty).min(1).optional(),
+});
+
+const WebPage = z.strictObject({
+  '@type': z.enum(['WebPage', 'CollectionPage', 'AboutPage', 'MedicalWebPage']),
+  '@id': siteUrl.endsWith('#webpage'),
+  url: siteUrl,
+  name,
+  description: name,
+  inLanguage: z.literal('zh-CN'),
+  isPartOf: z.strictObject({ '@id': z.literal(`${SITE}/#website`) }),
+  publisher: z.strictObject({ '@id': z.literal(`${SITE}/#organization`) }),
+  breadcrumb: z.strictObject({ '@id': siteUrl.endsWith('#breadcrumb') }).optional(),
+  dateModified: date.optional(),
+  lastReviewed: date.optional(),
+  reviewedBy: z.strictObject({ '@type': typed('Person'), name, jobTitle: name }).optional(),
+  specialty: specialty.optional(),
+  about: z.union([MedicalCondition, MedicalSymptom, MedicalTest, z.array(refTo('MedicalCondition')).min(1)]).optional(),
+  citation: z.array(z.strictObject({ '@type': typed('CreativeWork'), name, url: z.url({ protocol: /^https$/ }) })).min(1).optional(),
+});
+
+const BreadcrumbList = z.strictObject({
+  '@type': typed('BreadcrumbList'),
+  '@id': siteUrl.endsWith('#breadcrumb'),
+  itemListElement: z
+    .array(z.strictObject({ '@type': typed('ListItem'), position: z.number().int().positive(), name, item: siteUrl }))
+    .min(2)
+    .refine((items) => items.every((item, i) => item.position === i + 1), 'positions count up from 1')
+    .refine((items) => items[0]!.item === `${SITE}/`, 'starts at the home page'),
+});
+
+const Organization = z.strictObject({
+  '@type': typed('Organization'),
+  '@id': z.literal(`${SITE}/#organization`),
+  name: z.literal('身体信号图鉴'),
+  url: z.literal(`${SITE}/`),
+  logo: siteUrl,
+  email: z.email(),
+  parentOrganization: z.strictObject({ '@type': typed('Organization'), name, url: z.literal('https://safafish.com/') }),
+});
+
+const WebSite = z.strictObject({
+  '@type': typed('WebSite'),
+  '@id': z.literal(`${SITE}/#website`),
+  url: z.literal(`${SITE}/`),
+  name,
+  inLanguage: z.literal('zh-CN'),
+  publisher: z.strictObject({ '@id': z.literal(`${SITE}/#organization`) }),
+  potentialAction: z.strictObject({
+    '@type': typed('SearchAction'),
+    target: z.strictObject({ '@type': typed('EntryPoint'), urlTemplate: z.literal(`${SITE}/find/?q={search_term_string}`) }),
+    'query-input': z.literal('required name=search_term_string'),
+  }),
+});
+
+/** A page's whole @graph. */
+const Graph = z.strictObject({
+  '@context': z.literal('https://schema.org'),
+  '@graph': z.array(z.union([WebPage, BreadcrumbList, Organization, WebSite])).min(1),
+});
+
+const content = loadContent();
+const facts = (path: string): PageFacts => ({ path, title: '标题 · 身体信号图鉴', description: '描述', hasBreadcrumb: true, dateModified: '2026-12-01', review: null });
+const crumbs = (path: string) => breadcrumbList(path, [{ name: '上级', path: '/symptoms/' }, { name: '本页', path }]);
+
+describe('structured data', () => {
+  it('describes the home page as a searchable WebSite published by the site organization', () => {
+    expect(() => Graph.parse(graph([webPage({ ...facts('/'), hasBreadcrumb: false }, { type: 'WebPage' }), webSite(), organization()]))).not.toThrow();
+  });
+
+  it.each(content.diseases)('describes disease $id as a MedicalWebPage about a MedicalCondition', (disease) => {
+    const symptoms = disease.symptoms.map((s) => content.symptoms.find((x) => x.id === s.symptom)!);
+    const exams = disease.exams.map((id) => content.exams.find((x) => x.id === id)!);
+    const path = `/disease/${disease.id}/`;
+    const about = medicalCondition(disease, symptoms, exams);
+    Graph.parse(graph([webPage(facts(path), { type: 'MedicalWebPage', about, sources: disease.sources }), crumbs(path)]));
+    if (disease.icd11) expect(about.code).toEqual({ '@type': 'MedicalCode', code: disease.icd11, codingSystem: 'ICD-11' });
+  });
+
+  it.each(content.symptoms)('describes symptom $id as a MedicalWebPage about a MedicalSymptom', (symptom) => {
+    const page = symptomLanding(symptom, content);
+    const path = `/symptom/${symptom.id}/`;
+    const about = medicalSymptom(symptom, page.departments.map((t) => t.item.id));
+    Graph.parse(graph([webPage(facts(path), { type: 'MedicalWebPage', about }), crumbs(path)]));
+    expect(about).not.toHaveProperty('possibleTreatment');
+  });
+
+  it.each(content.exams)('describes exam $id as a MedicalWebPage about a MedicalTest', (exam) => {
+    const page = examLanding(exam, content);
+    const path = `/exam/${exam.id}/`;
+    const about = medicalTest(exam, page.diseases.map((x) => x.disease), page.departments.map((t) => t.item.id));
+    Graph.parse(graph([webPage(facts(path), { type: 'MedicalWebPage', about }), crumbs(path)]));
+  });
+
+  it.each([...DEPARTMENT_IDS])('describes department %s as a MedicalWebPage with its specialty', (id) => {
+    const path = `/department/${id}/`;
+    const about = departmentAbout(id, departmentLanding(id, content).diseases.map((x) => x.disease));
+    Graph.parse(graph([webPage(facts(path), { type: 'MedicalWebPage', ...about }), crumbs(path)]));
+  });
+
+  it('adds lastReviewed and reviewedBy only when a clinician reviewed the page', () => {
+    const unreviewed = webPage(facts('/disease/gout/'), { type: 'MedicalWebPage' });
+    expect(unreviewed).not.toHaveProperty('lastReviewed');
+    const reviewed = webPage({ ...facts('/disease/gout/'), review: { path: '/disease/gout/', name: '王医生', credential: '主治医师', date: '2026-12-20' } }, { type: 'MedicalWebPage' });
+    expect(WebPage.parse(reviewed)).toMatchObject({ lastReviewed: '2026-12-20', reviewedBy: { name: '王医生' } });
+  });
+
+  it('rejects a breadcrumb that skips the home page', () => {
+    const list = crumbs('/symptom/headache/') as { itemListElement: unknown[] };
+    expect(() => BreadcrumbList.parse({ ...list, itemListElement: list.itemListElement.slice(1) })).toThrow();
+  });
+});

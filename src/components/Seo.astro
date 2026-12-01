@@ -1,5 +1,6 @@
 ---
 import { fullTitle, SITE_NAME } from '../lib/seo';
+import { verificationTags } from '../lib/verification';
 
 interface Props {
   /** The page's own title, without the site name; see src/lib/seo.ts for the per-page builders. */
@@ -8,15 +9,17 @@ interface Props {
   /** Path or absolute URL of the share image. */
   ogImage?: string;
   /** Structured data, rendered as application/ld+json. */
-  jsonLd?: Record<string, unknown> | readonly Record<string, unknown>[];
+  jsonLd?: Record<string, unknown>;
   noindex?: boolean;
   type?: 'website' | 'article';
 }
 
-const { title, description, ogImage = '/clips/body/front.webp', jsonLd, noindex = false, type = 'website' } = Astro.props;
+const { title, description, ogImage = '/og/site.png', jsonLd, noindex = false, type = 'website' } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const image = new URL(ogImage, Astro.site).href;
 const pageTitle = fullTitle(title);
+// Search engines read ownership tags on the home page.
+const verification = Astro.url.pathname === '/' ? verificationTags(import.meta.env) : [];
 ---
 
 <title>{pageTitle}</title>
@@ -24,6 +27,7 @@ const pageTitle = fullTitle(title);
 <link rel="canonical" href={canonical} />
 <meta name="applicable-device" content="pc,mobile" />
 {noindex && <meta name="robots" content="noindex, nofollow" />}
+{verification.map((tag) => <meta name={tag.name} content={tag.content} />)}
 <meta property="og:type" content={type} />
 <meta property="og:site_name" content={SITE_NAME} />
 <meta property="og:locale" content="zh_CN" />
@@ -31,8 +35,13 @@ const pageTitle = fullTitle(title);
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />
 <meta property="og:image" content={image} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={pageTitle} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={image} />
+<link rel="icon" href="/favicon.ico" sizes="32x32" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
