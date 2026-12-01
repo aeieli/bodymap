@@ -75,3 +75,37 @@ describe('page copy', () => {
     expect(len(english)).toBeLessThanOrEqual(LOCALES.en.description.max);
   });
 });
+
+describe('Chinese condition titles', () => {
+  const { diseases, painTypes, symptoms } = loadContent('zh');
+  const copy = seo('zh');
+  const titles = new Map(
+    diseases.map((d) => [d.id, copy.diseaseTitle(d, new Map(symptoms.map((s) => [s.id, s])), new Map(painTypes.map((p) => [p.id, p])))]),
+  );
+
+  it('describes the pain only after a symptom that is a pain, and never says 痛 twice in a row', () => {
+    for (const [id, title] of titles) {
+      const phrase = title.split('：')[1]!.split('，')[0]!;
+      expect(phrase, id).not.toMatch(/痛.*痛/);
+    }
+    expect(titles.get('coccydynia')).toMatch(/：尾巴骨闷闷的痛，/);
+  });
+
+  it('keeps a symptom that is not a pain as it is', () => {
+    const plain = [...titles.values()].map((t) => t.split('：')[1]!.split('，')[0]!);
+    expect(plain.filter((p) => /^(咳嗽|心慌|气短|鼻塞流涕|皮肤和眼白发黄|呼吸有哨音|手脚发麻)./.test(p))).toEqual([]);
+  });
+});
+
+describe.each(ENABLED_LOCALES)('%s condition titles', (locale) => {
+  it('never repeat the condition name as its symptom', () => {
+    const { diseases, painTypes, symptoms } = loadContent(locale);
+    const copy = seo(locale);
+    const symptomById = new Map(symptoms.map((s) => [s.id, s]));
+    const painById = new Map(painTypes.map((p) => [p.id, p]));
+    for (const d of diseases) {
+      const [name, rest = ''] = copy.diseaseTitle(d, symptomById, painById).split(/[：:]\s*/);
+      expect(rest.toLowerCase().startsWith(`${name!.toLowerCase()},`) || rest.startsWith(`${name}，`), d.id).toBe(false);
+    }
+  });
+});

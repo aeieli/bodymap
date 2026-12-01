@@ -29,7 +29,8 @@ function landingDescription(text: string, tail: string): string {
 function diseaseTitle(disease: Disease, symptoms: ReadonlyMap<string, Symptom>): string {
   const name = shortName(disease.name);
   const symptom = lower(shortName(symptoms.get(disease.symptoms[0]!.symptom)!.name));
-  return fits([`${name}: ${symptom}, which doctor and what tests`, `${name}: symptoms, which doctor and what tests`, `${name}: which doctor and what tests`], name);
+  const named = symptom.toLowerCase() === name.toLowerCase();
+  return fits([named ? null : `${name}: ${symptom}, which doctor and what tests`, `${name}: symptoms, which doctor and what tests`, `${name}: which doctor and what tests`], name);
 }
 
 function diseaseDescription(

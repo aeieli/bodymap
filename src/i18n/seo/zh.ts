@@ -11,12 +11,20 @@ const DEPARTMENTS = terms.departments;
 const clip = (text: string) => clipDescription(text, 'zh');
 
 
+// How a pain feels only reads after a symptom that is a pain (头痛像刀割, not 咳嗽发酸发沉); a feeling that ends in 痛
+// takes the place of the symptom's own 痛 (尾巴骨闷闷的痛, not 尾巴骨痛闷闷的痛).
+function painPhrase(symptom: string, pain: string): string | null {
+  if (!/痛$/.test(symptom)) return null;
+  return /痛$/.test(pain) ? `${symptom.replace(/疼?痛$/, '')}${pain}` : `${symptom}${pain}`;
+}
+
 function diseaseTitle(disease: Disease, symptoms: ReadonlyMap<string, Symptom>, painTypes: ReadonlyMap<string, PainType>): string {
   const name = shortName(disease.name);
   const symptom = symptoms.get(disease.symptoms[0]!.symptom)!.name.replace(/（.*）$/, '');
-  const pain = disease.pain[0] ? painTypes.get(disease.pain[0].painType)!.plain.short : null;
+  const pain = disease.pain[0] ? painPhrase(symptom, painTypes.get(disease.pain[0].painType)!.plain.short) : null;
   const tail = '，挂什么科、做什么检查';
-  const candidates = [pain ? `${name}：${symptom}${pain}${tail}` : null, `${name}：${symptom}${tail}`, `${name}：挂什么科、做什么检查`];
+  const named = symptom === name;
+  const candidates = [pain ? `${name}：${pain}${tail}` : null, named ? null : `${name}：${symptom}${tail}`, `${name}：症状${tail}`, `${name}：挂什么科、做什么检查`];
   return candidates.find((c): c is string => c !== null && len(c) <= LIMITS.titleMax) ?? name;
 }
 
