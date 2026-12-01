@@ -1,0 +1,776 @@
+diff --git a/scripts/model/check-model.mjs b/scripts/model/check-model.mjs
+index 6d6ef24..8257bb0 100644
+--- a/scripts/model/check-model.mjs
++++ b/scripts/model/check-model.mjs
+@@ -6,6 +6,8 @@ import { existsSync, readFileSync, statSync } from 'node:fs';
+ import { isDeepStrictEqual, parseArgs } from 'node:util';
+ import { deriveAnchors } from './derive_anchors.mjs';
+ import { deriveFemale, readFemaleInputs } from './derive_female.mjs';
++import { deriveSegments } from './derive_segments.mjs';
++import { nodeSegment } from '../../src/domain/segments.ts';
+ import { dist, MODEL_SETS, readAllModels } from './glb.mjs';
+ 
+ const MAX_ANCHOR_TO_SKIN_M = 0.02;
+@@ -84,6 +86,16 @@ for (const [sex, set] of Object.entries(MODEL_SETS)) {
+     if (!isDeepStrictEqual(derived.binding, binding)) fail(`${paths.binding} is stale: rerun node scripts/model/derive_female.mjs`);
+     if (!isDeepStrictEqual(derived.anchors, anchors)) fail(`${paths.anchors} is stale: rerun node scripts/model/derive_female.mjs`);
+   }
++  for (const node of nodes) {
++    try {
++      nodeSegment(node.name, node.system);
++    } catch (error) {
++      fail(`no body segment for ${node.name}: ${error.message}`);
++    }
++  }
++  const segments = deriveSegments(nodes.filter((n) => n.file === 'body-core'), anchors);
++  if (!isDeepStrictEqual(segments, readJson(set.segments))) fail(`${set.segments} is stale: rerun node scripts/model/derive_segments.mjs`);
++
+   summary.push(`${sex} ${nodes.length} nodes, ${Object.keys(binding).length} regions bound, ${Object.keys(anchors).length} anchors on the skin`);
+ }
+ 
+diff --git a/scripts/model/derive_segments.mjs b/scripts/model/derive_segments.mjs
+new file mode 100644
+index 0000000..ea532a4
+--- /dev/null
++++ b/scripts/model/derive_segments.mjs
+@@ -0,0 +1,109 @@
++// Derives src/domain/region-segments.json (male) and src/domain/region-segments.female.json: for each region, the body
++// segments its glow may light. A glow reaches GLOW_REACH radii from its anchor in 3D, but only skin connected to the
++// anchor along the surface inside that ball belongs to the region; the arm hanging next to the flank is close in 3D
++// and far along the skin. The shader then lights only vertices of those segments (src/domain/segments.ts).
++// check-model.mjs fails when the files are stale.
++//   node scripts/model/derive_segments.mjs
++import { readFileSync, writeFileSync } from 'node:fs';
++import { BODY_SEGMENTS, classifyByNearestBone, nodeSegment } from '../../src/domain/segments.ts';
++import { MODEL_SETS, readMeshNodes } from './glb.mjs';
++
++// The shader's Gaussian falls below 1/255 at 1.6 radii (glow-shader.ts).
++const GLOW_REACH = 1.6;
++// Skin patches are separate meshes decimated on their own, so their seams do not share vertices; corners closer than
++// this are treated as joined. It is well under the gap between an arm and the trunk beside it.
++const WELD_M = 0.0015;
++
++/** Every skin vertex with its segment, and an adjacency list over the welded vertices. */
++export function skinGraph(nodes) {
++  const bones = nodes.filter((n) => n.system === 'skeleton').map((n) => ({ segment: nodeSegment(n.name, n.system), positions: n.positions }));
++  const points = [];
++  const segments = [];
++  const triangles = [];
++  for (const node of nodes.filter((n) => n.system === 'skin')) {
++    const own = nodeSegment(node.name, node.system);
++    const perVertex = own === null ? classifyByNearestBone(node.positions, bones) : null;
++    const base = points.length / 3;
++    for (let v = 0; v < node.positions.length / 3; v++) {
++      points.push(node.positions[3 * v], node.positions[3 * v + 1], node.positions[3 * v + 2]);
++      segments.push(perVertex ? BODY_SEGMENTS[perVertex[v]] : own);
++    }
++    for (const i of node.indices) triangles.push(base + i);
++  }
++  const count = segments.length;
++  // Union-find over vertices within WELD_M of each other, through a grid of WELD_M cells.
++  const parent = Int32Array.from({ length: count }, (_, i) => i);
++  const find = (i) => {
++    while (parent[i] !== i) i = parent[i] = parent[parent[i]];
++    return i;
++  };
++  const cell = (v) => [0, 1, 2].map((a) => Math.floor(points[3 * v + a] / WELD_M));
++  const grid = new Map();
++  for (let v = 0; v < count; v++) {
++    const key = cell(v).join(',');
++    (grid.get(key) ?? grid.set(key, []).get(key)).push(v);
++  }
++  for (let v = 0; v < count; v++) {
++    const [cx, cy, cz] = cell(v);
++    for (let dx = -1; dx <= 1; dx++)
++      for (let dy = -1; dy <= 1; dy++)
++        for (let dz = -1; dz <= 1; dz++) {
++          for (const w of grid.get(`${cx + dx},${cy + dy},${cz + dz}`) ?? []) {
++            if (w <= v) continue;
++            const d = Math.hypot(points[3 * v] - points[3 * w], points[3 * v + 1] - points[3 * w + 1], points[3 * v + 2] - points[3 * w + 2]);
++            if (d <= WELD_M) parent[find(v)] = find(w);
++          }
++        }
++  }
++  const neighbours = Array.from({ length: count }, () => new Set());
++  for (let t = 0; t < triangles.length; t += 3) {
++    const [a, b, c] = [triangles[t], triangles[t + 1], triangles[t + 2]].map(find);
++    neighbours[a].add(b).add(c);
++    neighbours[b].add(a).add(c);
++    neighbours[c].add(a).add(b);
++  }
++  const members = new Map();
++  for (let v = 0; v < count; v++) {
++    const root = find(v);
++    (members.get(root) ?? members.set(root, []).get(root)).push(v);
++  }
++  return { points, segments, find, neighbours, members };
++}
++
++/** The segments of the skin reachable along the surface from the anchor without leaving the glow's reach. */
++export function regionSegments(graph, anchor, radius) {
++  const { points, segments, find, neighbours, members } = graph;
++  const distance = (v) => Math.hypot(points[3 * v] - anchor[0], points[3 * v + 1] - anchor[1], points[3 * v + 2] - anchor[2]);
++  let start = 0;
++  for (let v = 1; v < segments.length; v++) if (distance(v) < distance(start)) start = v;
++  const reach = GLOW_REACH * radius;
++  const seen = new Set([find(start)]);
++  const queue = [find(start)];
++  const found = new Set();
++  while (queue.length > 0) {
++    const root = queue.pop();
++    for (const v of members.get(root)) found.add(segments[v]);
++    for (const next of neighbours[root]) {
++      if (seen.has(next) || distance(next) > reach) continue;
++      seen.add(next);
++      queue.push(next);
++    }
++  }
++  return BODY_SEGMENTS.filter((s) => found.has(s));
++}
++
++/** RegionId -> segments, from one body's core GLB nodes and its anchors. */
++export function deriveSegments(coreNodes, anchors) {
++  const graph = skinGraph(coreNodes);
++  return Object.fromEntries(Object.entries(anchors).map(([id, { anchor, radius }]) => [id, regionSegments(graph, anchor, radius)]));
++}
++
++export const formatSegments = (segments) =>
++  `{\n${Object.entries(segments).map(([id, list]) => `  ${JSON.stringify(id)}: ${JSON.stringify(list)}`).join(',\n')}\n}\n`;
++
++if (import.meta.main) {
++  for (const set of Object.values(MODEL_SETS)) {
++    const anchors = JSON.parse(readFileSync(set.anchors, 'utf8'));
++    writeFileSync(set.segments, formatSegments(deriveSegments(await readMeshNodes(set.files['body-core']), anchors)));
++  }
++}
+diff --git a/scripts/model/glb.mjs b/scripts/model/glb.mjs
+index 789b444..eaf72d8 100644
+--- a/scripts/model/glb.mjs
++++ b/scripts/model/glb.mjs
+@@ -10,6 +10,7 @@ export const MODEL_SETS = {
+     index: 'src/domain/model-index.json',
+     binding: 'src/domain/region-binding.json',
+     anchors: 'src/domain/region-anchors.json',
++    segments: 'src/domain/region-segments.json',
+     license: 'public/models/LICENSE.txt',
+   },
+   female: {
+@@ -18,6 +19,7 @@ export const MODEL_SETS = {
+     index: 'src/domain/model-index.female.json',
+     binding: 'src/domain/region-binding.female.json',
+     anchors: 'src/domain/region-anchors.female.json',
++    segments: 'src/domain/region-segments.female.json',
+     license: 'public/models/female/LICENSE.txt',
+   },
+ };
+diff --git a/src/client/viewer/glow-shader.ts b/src/client/viewer/glow-shader.ts
+index 4c7adf8..725d05e 100644
+--- a/src/client/viewer/glow-shader.ts
++++ b/src/client/viewer/glow-shader.ts
+@@ -47,11 +47,16 @@ export interface GlowOptions {
+   rim: number;
+ }
+ 
++// Every glowing geometry carries a per-vertex body segment (hub.ts); flat, so a triangle across a boundary does not
++// blend two segment numbers into a third.
+ const VERTEX_DECLARATIONS = /* glsl */ `
+-varying vec3 vGlowWorld;`;
++attribute float segment;
++varying vec3 vGlowWorld;
++flat varying float vGlowSegment;`;
+ 
+ const VERTEX_BODY = /* glsl */ `
+-vGlowWorld = (modelMatrix * vec4(transformed, 1.0)).xyz;`;
++vGlowWorld = (modelMatrix * vec4(transformed, 1.0)).xyz;
++vGlowSegment = segment;`;
+ 
+ const FRAGMENT_DECLARATIONS = /* glsl */ `
+ #define GLOW_SPOTS ${MAX_SPOTS}
+@@ -61,7 +66,8 @@ uniform vec4 uSpotParams[GLOW_SPOTS];
+ uniform vec3 uHueBase[3];
+ uniform vec3 uHueCore[3];
+ uniform float uGlowLift;
+-varying vec3 vGlowWorld;`;
++varying vec3 vGlowWorld;
++flat varying float vGlowSegment;`;
+ 
+ // Glow is a tint toward a saturated hue plus a little emission, not pure additive light: on a white page additive light
+ // only pushes a pale surface toward white and loses contrast, while the tint keeps the 3:1 the palette is chosen for.
+@@ -69,10 +75,12 @@ const fragmentBody = ({ rim }: GlowOptions) => /* glsl */ `
+ {
+   float glowSum = 0.0;
+   vec3 glowColor = vec3(0.0);
++  int glowSegment = int(vGlowSegment + 0.5);
+   for (int i = 0; i < GLOW_SPOTS; i++) {
+     if (i >= uSpotCount) break;
+     vec4 at = uSpotPosRadius[i];
+     vec4 p = uSpotParams[i];
++    if (((int(p.w + 0.5) >> glowSegment) & 1) == 0) continue;
+     float d = distance(vGlowWorld, at.xyz);
+     float r = max(at.w, 0.001);
+     float k;
+diff --git a/src/client/viewer/hot-spots.test.ts b/src/client/viewer/hot-spots.test.ts
+index a855e32..9c6bd5d 100644
+--- a/src/client/viewer/hot-spots.test.ts
++++ b/src/client/viewer/hot-spots.test.ts
+@@ -1,5 +1,6 @@
+ import { describe, expect, it } from 'vitest';
+ import type { HotSpot } from '../../domain/types';
++import { segmentMask } from '../../domain/segments';
+ import { createPackedSpots, HUE_INDEX, MAX_SPOTS, packHotSpots, peakIntensity, SHAPE_INDEX } from './hot-spots';
+ 
+ const spot = (intensity: number, x = 0, hue: HotSpot['hue'] = 'ache', shape: HotSpot['shape'] = 'glow'): HotSpot => ({
+@@ -8,6 +9,7 @@ const spot = (intensity: number, x = 0, hue: HotSpot['hue'] = 'ache', shape: Hot
+   intensity,
+   hue,
+   shape,
++  segments: ['trunk'],
+ });
+ 
+ describe('packHotSpots', () => {
+@@ -15,7 +17,7 @@ describe('packHotSpots', () => {
+     const packed = packHotSpots([{ ...spot(0.8, 0.25, 'source', 'ring'), radius: 0.07 }], createPackedSpots());
+     expect(packed.count).toBe(1);
+     expect([...packed.posRadius.slice(0, 4)]).toEqual([0.25, 1, Math.fround(0.1), Math.fround(0.07)]);
+-    expect([...packed.params.slice(0, 4)]).toEqual([Math.fround(0.8), HUE_INDEX.source, SHAPE_INDEX.ring, 0]);
++    expect([...packed.params.slice(0, 4)]).toEqual([Math.fround(0.8), HUE_INDEX.source, SHAPE_INDEX.ring, segmentMask(['trunk'])]);
+   });
+ 
+   it('keeps the brightest spots when there are more than the shader holds', () => {
+diff --git a/src/client/viewer/hot-spots.ts b/src/client/viewer/hot-spots.ts
+index e6aa0a6..8051d47 100644
+--- a/src/client/viewer/hot-spots.ts
++++ b/src/client/viewer/hot-spots.ts
+@@ -1,3 +1,4 @@
++import { segmentMask } from '../../domain/segments';
+ import type { HotSpot } from '../../domain/types';
+ 
+ export const MAX_SPOTS = 16;
+@@ -5,7 +6,11 @@ export const HUE_INDEX: Readonly<Record<HotSpot['hue'], number>> = { ache: 0, sh
+ export const SHAPE_INDEX: Readonly<Record<HotSpot['shape'], number>> = { glow: 0, ring: 1 };
+ const VISIBLE = 1 / 255;
+ 
+-/** The layout of the shader's spot uniforms: vec4(position, radius) and vec4(intensity, hue, shape, 0) per slot. */
++/**
++ * The layout of the shader's spot uniforms: vec4(position, radius) and vec4(intensity, hue, shape, segment mask) per
++ * slot. The mask has bit SEGMENT_INDEX[s] set for each segment the spot may light; integers this small are exact in a
++ * float uniform.
++ */
+ export interface PackedSpots {
+   count: number;
+   posRadius: Float32Array;
+@@ -30,7 +35,7 @@ export function packHotSpots(spots: readonly HotSpot[], out: PackedSpots, gain =
+   out.params.fill(0);
+   kept.forEach(({ spot, intensity }, i) => {
+     out.posRadius.set([...spot.position, spot.radius], i * 4);
+-    out.params.set([intensity, HUE_INDEX[spot.hue], SHAPE_INDEX[spot.shape], 0], i * 4);
++    out.params.set([intensity, HUE_INDEX[spot.hue], SHAPE_INDEX[spot.shape], segmentMask(spot.segments)], i * 4);
+   });
+   out.count = kept.length;
+   return out;
+diff --git a/src/client/viewer/hub.ts b/src/client/viewer/hub.ts
+index d4e578e..2270cff 100644
+--- a/src/client/viewer/hub.ts
++++ b/src/client/viewer/hub.ts
+@@ -2,6 +2,7 @@ import * as THREE from 'three';
+ import { DRACOLoader } from 'three/examples/jsm/loaders/DRACOLoader.js';
+ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+ import { MODELS } from '../../domain/models';
++import { classifyByNearestBone, nodeSegment, SEGMENT_INDEX } from '../../domain/segments';
+ import type { Sex } from '../../domain/sex';
+ 
+ export type System = 'skin' | 'skeleton' | 'organ' | 'nerve' | 'muscle';
+@@ -31,6 +32,24 @@ export interface Surface {
+ }
+ 
+ const MAX_DT = 0.1;
++const GLOWING: ReadonlySet<System> = new Set<System>(['skin', 'organ', 'nerve']);
++
++/**
++ * Gives every glowing geometry a per-vertex `segment` attribute for the glow shader's mask. Most meshes lie in one
++ * segment; a mesh that spans several (the female skin) gets each vertex the segment of the nearest bone in this file.
++ */
++function addSegments(parts: readonly Part[]): void {
++  const bones = parts
++    .filter((part) => part.system === 'skeleton')
++    .map((part) => ({ segment: nodeSegment(part.name, 'skeleton')!, positions: part.geometry.getAttribute('position').array }));
++  for (const part of parts) {
++    if (!GLOWING.has(part.system)) continue;
++    const positions = part.geometry.getAttribute('position').array;
++    const own = nodeSegment(part.name, part.system);
++    const segments = own === null ? classifyByNearestBone(positions, bones) : new Uint8Array(positions.length / 3).fill(SEGMENT_INDEX[own]);
++    part.geometry.setAttribute('segment', new THREE.Uint8BufferAttribute(segments, 1));
++  }
++}
+ 
+ /**
+  * One WebGL context for every viewer on the page. Browsers cap live contexts, and each context would upload its own
+@@ -73,6 +92,7 @@ class Hub {
+             found.push({ name: object.name, system: object.userData.system as System, geometry: object.geometry });
+           }
+         });
++        addSegments(found);
+         return found;
+       });
+       this.assets.set(key, parts);
+diff --git a/src/domain/evaluate.ts b/src/domain/evaluate.ts
+index f336084..aef0a63 100644
+--- a/src/domain/evaluate.ts
++++ b/src/domain/evaluate.ts
+@@ -1,3 +1,4 @@
++import type { BodySegment } from './segments';
+ import type { HotSpot, Pattern, PointerInput, Region, RegionId, Vec3 } from './types';
+ 
+ export type RegionMap = Readonly<Record<RegionId, Region>>;
+@@ -38,14 +39,19 @@ function hash01(n: number): number {
+   return (h >>> 0) / 4294967296;
+ }
+ 
+-function glow(at: { anchor: Vec3; radius: number }, intensity: number, hue: HotSpot['hue']): HotSpot {
+-  return { position: at.anchor, radius: at.radius, intensity: clamp01(intensity), hue, shape: 'glow' };
++type Place = Pick<Region, 'anchor' | 'radius' | 'segments'>;
++
++function glow(at: Place, intensity: number, hue: HotSpot['hue']): HotSpot {
++  return { position: at.anchor, radius: at.radius, intensity: clamp01(intensity), hue, shape: 'glow', segments: at.segments };
+ }
+ 
+ function ring(at: Region, radius: number, intensity: number, hue: HotSpot['hue']): HotSpot {
+-  return { position: at.anchor, radius, intensity: clamp01(intensity), hue, shape: 'ring' };
++  return { position: at.anchor, radius, intensity: clamp01(intensity), hue, shape: 'ring', segments: at.segments };
+ }
+ 
++const union = (a: readonly BodySegment[], b: readonly BodySegment[]): readonly BodySegment[] =>
++  a === b ? a : [...new Set([...a, ...b])];
++
+ type Path = readonly [Region, ...Region[]];
+ 
+ function resolvePath(regions: RegionMap, ids: readonly [RegionId, ...RegionId[]]): Path {
+@@ -54,7 +60,8 @@ function resolvePath(regions: RegionMap, ids: readonly [RegionId, ...RegionId[]]
+ }
+ 
+ // Arc-length parameterized so the travelling peak moves at constant speed however unevenly the anchors are spaced.
+-function pointOnPath(path: Path, u: number): { anchor: Vec3; radius: number } {
++// Between two anchors the spot may light the segments of both, so the glow carries across the hip on its way down a leg.
++function pointOnPath(path: Path, u: number): Place {
+   const [first, ...rest] = path;
+   const segments: { from: Region; to: Region; length: number }[] = [];
+   let previous = first;
+@@ -66,7 +73,7 @@ function pointOnPath(path: Path, u: number): { anchor: Vec3; radius: number } {
+   for (const { from, to, length } of segments) {
+     if (remaining <= length) {
+       const f = length === 0 ? 0 : remaining / length;
+-      return { anchor: lerpVec(from.anchor, to.anchor, f), radius: lerp(from.radius, to.radius, f) };
++      return { anchor: lerpVec(from.anchor, to.anchor, f), radius: lerp(from.radius, to.radius, f), segments: union(from.segments, to.segments) };
+     }
+     remaining -= length;
+   }
+diff --git a/src/domain/models.ts b/src/domain/models.ts
+index 093c2db..6aad204 100644
+--- a/src/domain/models.ts
++++ b/src/domain/models.ts
+@@ -2,7 +2,10 @@ import femaleAnchors from './region-anchors.female.json';
+ import maleAnchors from './region-anchors.json';
+ import femaleBinding from './region-binding.female.json';
+ import maleBinding from './region-binding.json';
++import femaleSegments from './region-segments.female.json';
++import maleSegments from './region-segments.json';
+ import { REGIONS } from './regions';
++import { BODY_SEGMENTS, type BodySegment } from './segments';
+ import { REGION_IDS, type Region, type RegionId, type Vec3 } from './types';
+ 
+ export type ModelSex = 'male' | 'female';
+@@ -27,6 +30,8 @@ export interface BodyModel {
+   muscles: string | null;
+   anchors: Readonly<Record<RegionId, RegionPlacement>>;
+   binding: Readonly<Record<RegionId, RegionBinding>>;
++  /** The body segments each region's glow may light on this body. */
++  segments: Readonly<Record<RegionId, readonly BodySegment[]>>;
+   /** URL of the license and attribution text that has to accompany the model files and renderings of them. */
+   license: string;
+ }
+@@ -57,6 +62,17 @@ function bindings(json: BindingJson, file: string): Record<RegionId, RegionBindi
+   return out;
+ }
+ 
++function segmentLists(json: Readonly<Record<string, readonly string[]>>, file: string): Record<RegionId, readonly BodySegment[]> {
++  const known = new Set<string>(BODY_SEGMENTS);
++  const out = {} as Record<RegionId, readonly BodySegment[]>;
++  for (const id of REGION_IDS) {
++    const list = json[id];
++    if (!list || list.length === 0 || !list.every((s) => known.has(s))) throw new Error(`${file}: ${id} has no valid segments`);
++    out[id] = list as readonly BodySegment[];
++  }
++  return out;
++}
++
+ /** The two bodies the viewer can show. scripts/model/glb.mjs (MODEL_SETS) builds and checks the same files. */
+ export const MODELS: Readonly<Record<ModelSex, BodyModel>> = {
+   male: {
+@@ -64,6 +80,7 @@ export const MODELS: Readonly<Record<ModelSex, BodyModel>> = {
+     muscles: '/models/muscles.glb',
+     anchors: placements(maleAnchors, 'region-anchors.json'),
+     binding: bindings(maleBinding, 'region-binding.json'),
++    segments: segmentLists(maleSegments, 'region-segments.json'),
+     license: '/models/LICENSE.txt',
+   },
+   female: {
+@@ -71,14 +88,15 @@ export const MODELS: Readonly<Record<ModelSex, BodyModel>> = {
+     muscles: '/models/female/muscles.glb',
+     anchors: placements(femaleAnchors, 'region-anchors.female.json'),
+     binding: bindings(femaleBinding, 'region-binding.female.json'),
++    segments: segmentLists(femaleSegments, 'region-segments.female.json'),
+     license: '/models/female/LICENSE.txt',
+   },
+ };
+ 
+ /** REGIONS with one body's anchors, radii and bound nodes; names and sides are shared by both bodies. */
+ export function regionsFor(sex: ModelSex): Readonly<Record<RegionId, Region>> {
+-  const { anchors, binding } = MODELS[sex];
++  const { anchors, binding, segments } = MODELS[sex];
+   const out = {} as Record<RegionId, Region>;
+-  for (const id of REGION_IDS) out[id] = { ...REGIONS[id], ...anchors[id], ...binding[id] };
++  for (const id of REGION_IDS) out[id] = { ...REGIONS[id], ...anchors[id], ...binding[id], segments: segments[id] };
+   return out;
+ }
+diff --git a/src/domain/region-segments.female.json b/src/domain/region-segments.female.json
+new file mode 100644
+index 0000000..4f697f7
+--- /dev/null
++++ b/src/domain/region-segments.female.json
+@@ -0,0 +1,41 @@
++{
++  "head": ["head-neck"],
++  "forehead": ["head-neck"],
++  "temple": ["head-neck"],
++  "occiput": ["head-neck"],
++  "face-jaw": ["head-neck"],
++  "eye": ["head-neck"],
++  "ear": ["head-neck"],
++  "throat": ["head-neck","trunk"],
++  "neck": ["head-neck","trunk"],
++  "shoulder-l": ["trunk","arm-l"],
++  "shoulder-r": ["trunk","arm-r"],
++  "chest-center": ["trunk"],
++  "chest-l": ["trunk","arm-l"],
++  "chest-r": ["trunk","arm-r"],
++  "upper-back": ["trunk"],
++  "arm-l-inner": ["arm-l"],
++  "arm-r": ["trunk","arm-r"],
++  "elbow": ["arm-l"],
++  "wrist-hand-l": ["arm-l"],
++  "wrist-hand-r": ["arm-r"],
++  "epigastrium": ["trunk"],
++  "ruq": ["trunk"],
++  "luq": ["trunk"],
++  "periumbilical": ["trunk"],
++  "rlq": ["trunk","leg-r"],
++  "llq": ["trunk","leg-l"],
++  "suprapubic": ["trunk","leg-l","leg-r"],
++  "flank-l": ["trunk","arm-l","leg-l"],
++  "flank-r": ["trunk","arm-r","leg-r"],
++  "lower-back": ["trunk"],
++  "buttock": ["trunk","leg-l"],
++  "thigh-back": ["trunk","leg-l","leg-r"],
++  "knee": ["leg-l"],
++  "calf": ["leg-l"],
++  "ankle-foot": ["leg-l"],
++  "heel": ["leg-l"],
++  "groin": ["trunk","leg-l"],
++  "skin-dermatome": ["trunk","arm-l"],
++  "whole-body": ["head-neck","trunk","arm-l","arm-r","leg-l","leg-r"]
++}
+diff --git a/src/domain/region-segments.json b/src/domain/region-segments.json
+new file mode 100644
+index 0000000..3177d74
+--- /dev/null
++++ b/src/domain/region-segments.json
+@@ -0,0 +1,41 @@
++{
++  "head": ["head-neck"],
++  "forehead": ["head-neck"],
++  "temple": ["head-neck"],
++  "occiput": ["head-neck"],
++  "face-jaw": ["head-neck"],
++  "eye": ["head-neck"],
++  "ear": ["head-neck"],
++  "throat": ["head-neck"],
++  "neck": ["head-neck","trunk","arm-l","arm-r"],
++  "shoulder-l": ["head-neck","trunk","arm-l"],
++  "shoulder-r": ["head-neck","trunk","arm-r"],
++  "chest-center": ["trunk"],
++  "chest-l": ["head-neck","trunk","arm-l"],
++  "chest-r": ["head-neck","trunk","arm-r"],
++  "upper-back": ["head-neck","trunk"],
++  "arm-l-inner": ["arm-l"],
++  "arm-r": ["trunk","arm-r"],
++  "elbow": ["arm-l"],
++  "wrist-hand-l": ["arm-l"],
++  "wrist-hand-r": ["arm-r"],
++  "epigastrium": ["trunk"],
++  "ruq": ["trunk"],
++  "luq": ["trunk"],
++  "periumbilical": ["trunk"],
++  "rlq": ["trunk","leg-r"],
++  "llq": ["trunk","leg-l"],
++  "suprapubic": ["trunk","leg-l","leg-r"],
++  "flank-l": ["trunk","leg-l"],
++  "flank-r": ["trunk","leg-r"],
++  "lower-back": ["trunk","leg-l","leg-r"],
++  "buttock": ["trunk","leg-l","leg-r"],
++  "thigh-back": ["trunk","leg-l","leg-r"],
++  "knee": ["leg-l"],
++  "calf": ["leg-l"],
++  "ankle-foot": ["leg-l"],
++  "heel": ["leg-l"],
++  "groin": ["trunk","leg-l"],
++  "skin-dermatome": ["trunk","arm-l"],
++  "whole-body": ["head-neck","trunk","arm-l","arm-r","leg-l","leg-r"]
++}
+diff --git a/src/domain/regions.ts b/src/domain/regions.ts
+index f4b6b8d..7028552 100644
+--- a/src/domain/regions.ts
++++ b/src/domain/regions.ts
+@@ -1,6 +1,8 @@
+ import type { Region, RegionId, Side, Vec3 } from './types';
+ import anchors from './region-anchors.json';
+ import binding from './region-binding.json';
++import segmentsJson from './region-segments.json';
++import type { BodySegment } from './segments';
+ 
+ // Body space is the space of public/models/*.glb, in metres: y up, feet at y=0, top of the head at y=1.71 (the
+ // measured skin height of the Z-Anatomy model), +z is the front, +x is the body's left. scripts/model/derive_anchors.mjs
+@@ -8,6 +10,7 @@ import binding from './region-binding.json';
+ // side in their id sit on the body's left so a path (sciatica: buttock -> thigh-back -> calf -> foot) stays on one leg.
+ const ANCHORS: Readonly<Record<RegionId, { anchor: readonly number[]; radius: number }>> = anchors;
+ const BINDING: Readonly<Record<RegionId, { skin: readonly string[]; deep: readonly string[] }>> = binding;
++const SEGMENTS = segmentsJson as Readonly<Record<RegionId, readonly BodySegment[]>>;
+ 
+ function vec3(v: readonly number[], id: RegionId): Vec3 {
+   const [x, y, z] = v;
+@@ -18,7 +21,7 @@ function vec3(v: readonly number[], id: RegionId): Vec3 {
+ function region(id: RegionId, zh: string, en: string, side: Side): Region {
+   const { anchor, radius } = ANCHORS[id];
+   const { skin, deep } = BINDING[id];
+-  return { id, zh, en, anchor: vec3(anchor, id), radius, side, skin, deep };
++  return { id, zh, en, anchor: vec3(anchor, id), radius, side, skin, deep, segments: SEGMENTS[id] };
+ }
+ 
+ export const REGIONS: Readonly<Record<RegionId, Region>> = {
+diff --git a/src/domain/segments.ts b/src/domain/segments.ts
+new file mode 100644
+index 0000000..e5ddcad
+--- /dev/null
++++ b/src/domain/segments.ts
+@@ -0,0 +1,185 @@
++// Body segments keep a hot spot's glow on the part of the body it belongs to. The glow is a distance falloff in 3D, so
++// without them a flank spot also lights the arm hanging beside the trunk. Every glowing vertex carries one segment, every
++// hot spot carries the segments its region reaches along the skin, and the shader lights a vertex only when they match.
++// This module has no runtime imports so the model scripts can load it with Node's type stripping.
++
++export const BODY_SEGMENTS = ['head-neck', 'trunk', 'arm-l', 'arm-r', 'leg-l', 'leg-r'] as const;
++export type BodySegment = (typeof BODY_SEGMENTS)[number];
++
++export const SEGMENT_INDEX: Readonly<Record<BodySegment, number>> = {
++  'head-neck': 0,
++  trunk: 1,
++  'arm-l': 2,
++  'arm-r': 3,
++  'leg-l': 4,
++  'leg-r': 5,
++};
++
++/** One bit per segment, for the shader's per-spot mask. */
++export function segmentMask(segments: readonly BodySegment[]): number {
++  let mask = 0;
++  for (const segment of segments) mask |= 1 << SEGMENT_INDEX[segment];
++  return mask;
++}
++
++type Limb = 'arm' | 'leg';
++type Rule = readonly [RegExp, Limb | 'head-neck' | 'trunk'];
++
++const sided = (name: string, limb: Limb): BodySegment | null => {
++  if (name.endsWith('_L')) return `${limb}-l`;
++  if (name.endsWith('_R')) return `${limb}-r`;
++  return null;
++};
++
++// Bones decide the segments of every mesh that is not a named skin region (see classifyByNearestBone). Anything not
++// matched here is part of the trunk: ribs, sternum, clavicles, scapulae, thoracic and lumbar vertebrae, pelvis.
++const BONE_RULES: readonly Rule[] = [
++  [/^(humerus|radius|ulna|scaphoid_bone|lunate_bone|triquetrum_bone|pisiform_bone|trapezium_bone|trapezoid_bone|capitate_bone|hamate_bone)_|metacarpal|_of_hand_/, 'arm'],
++  [/^(femur|patella|tibia|fibula|talus|calcaneus|navicular_bone|cuboid_bone)_|cuneiform|metatarsal|_of_foot_/, 'leg'],
++  [
++    /^(atlas_c1|axis_c2|vertebra_c\d|hyoid_bone|mandible|maxilla|vomer|ethmoid_bone|frontal_bone|occipital_bone|parietal_bone|sphenoid_bone|temporal_bone|zygomatic_bone|nasal_|palatine_bone|lacrimal_bone|inferior_nasal_concha|sinus_of_|thyroid_cartilage|cricoid_cartilage|arytenoid|corniculate|lateral_process_of_nasal|major_alar|upper_|lower_|(anterior|middle|posterior)_cells_of_ethmoid)/,
++    'head-neck',
++  ],
++];
++
++// The male skin is split into Terminologia Anatomica regions, so each region's segment follows its anatomical part:
++// the deltoid and gluteal regions belong to the limbs, the perineum and the inguinal region to the trunk.
++const SKIN_RULES: readonly Rule[] = [
++  [/_of_arm_|elbow|forearm|wrist|cubital|deltoid_region|bicipital|radial_foveola|_of_hand_|dorsum_of_hand|^palm_|^nail_plate_[LR]$|^perionyx_[LR]$/, 'arm'],
++  [/thigh|knee|_of_leg_|ankle|_foot|heel|sole|malleol|popliteal|hallucial|metatarsal|femoral_triangle|gluteal|hip_region/, 'leg'],
++  [
++    /auricle|auricular|helix|tragus|concha|scapha|fossa_antihelica|triangular_fossa|crura_of|eminentia|intertragic|_of_mouth|buccal|frontal_region|infra_orbital|labial|^mental_region|mentolabial|nasal_region|nasolabial|^oral_region|orbital_region|parietal|parotideomasseteric|philtrum|temporal_region|upper_lip|zygomatic|occipital_region|mastoid|carotid|_of_neck_|muscular_triangle|sternocleidomastoid|submandibular|submental|supraclavicular/,
++    'head-neck',
++  ],
++];
++
++function byRules(name: string, rules: readonly Rule[]): BodySegment {
++  for (const [pattern, part] of rules) {
++    if (!pattern.test(name)) continue;
++    if (part === 'arm' || part === 'leg') {
++      const segment = sided(name, part);
++      if (!segment) throw new Error(`${name} is a limb part without an _L or _R suffix`);
++      return segment;
++    }
++    return part;
++  }
++  return 'trunk';
++}
++
++export function boneSegment(name: string): BodySegment {
++  return byRules(name, BONE_RULES);
++}
++
++/** The segment of a named male skin region. The female skin is one mesh and is classified per vertex instead. */
++export function skinRegionSegment(name: string): BodySegment {
++  return byRules(name, SKIN_RULES);
++}
++
++// Nerves follow the limb they supply; the plexuses, the trunk nerves and the cranial nerves stay with their parts.
++const NERVE_RULES: readonly Rule[] = [
++  [/^(trigeminal|maxillary|ophthalmic|inferior_alveolar)_/, 'head-neck'],
++  [/^(axillary|median|ulnar|radial|musculocutaneous|medial_antebrachial_cutaneous|medial_brachial_cutaneous)_nerve_/, 'arm'],
++  [/^(sciatic|tibial|common_fibular|deep_fibular|superficial_fibular|sural|saphenous|femoral|obturator|lateral_femoral_cutaneous|posterior_femoral_cutaneous)_nerve_/, 'leg'],
++];
++
++/**
++ * The segment of a whole mesh, or null for a mesh that spans segments and is classified per vertex (the female skin,
++ * which is one mesh from head to toe). Organs all sit in the trunk; muscles never glow and are not asked about.
++ */
++export function nodeSegment(name: string, system: string): BodySegment | null {
++  switch (system) {
++    case 'skeleton':
++      return boneSegment(name);
++    case 'skin':
++      return name === 'skin' ? null : skinRegionSegment(name);
++    case 'nerve':
++      return byRules(name, NERVE_RULES);
++    default:
++      return 'trunk';
++  }
++}
++
++export interface BonePoints {
++  segment: BodySegment;
++  /** xyz triples in body space. */
++  positions: ArrayLike<number>;
++}
++
++const CELL = 0.04;
++const SAMPLE = 0.01;
++const OFFSET = 32768;
++
++// Integer cell coordinates packed into one number; body space spans well under OFFSET cells in every direction.
++const pack = (ix: number, iy: number, iz: number) => ((ix + OFFSET) * 65536 + (iy + OFFSET)) * 65536 + (iz + OFFSET);
++
++/**
++ * Gives each point the segment of the nearest bone vertex: rigid skinning without a rig. Bone vertices are thinned to
++ * one per SAMPLE-sized voxel and segment, which moves a boundary by at most a few millimetres, and bucketed into
++ * CELL-sized cells.
++ */
++export function classifyByNearestBone(positions: ArrayLike<number>, bones: readonly BonePoints[]): Uint8Array {
++  const buckets = new Map<number, number[]>();
++  const seen = new Set<number>();
++  for (const bone of bones) {
++    const segment = SEGMENT_INDEX[bone.segment];
++    for (let i = 0; i < bone.positions.length; i += 3) {
++      const x = bone.positions[i]!;
++      const y = bone.positions[i + 1]!;
++      const z = bone.positions[i + 2]!;
++      const voxel = pack(Math.floor(x / SAMPLE), Math.floor(y / SAMPLE), Math.floor(z / SAMPLE)) * 8 + segment;
++      if (seen.has(voxel)) continue;
++      seen.add(voxel);
++      const key = pack(Math.floor(x / CELL), Math.floor(y / CELL), Math.floor(z / CELL));
++      let bucket = buckets.get(key);
++      if (!bucket) buckets.set(key, (bucket = []));
++      bucket.push(x, y, z, segment);
++    }
++  }
++  if (buckets.size === 0) throw new Error('classifyByNearestBone: no bone vertices');
++
++  const out = new Uint8Array(positions.length / 3);
++  // Unwelded meshes repeat each corner several times; one answer per position (to 0.1 mm) serves them all.
++  const memo = new Map<number, number>();
++  for (let v = 0; v < out.length; v++) {
++    const x = positions[3 * v]!;
++    const y = positions[3 * v + 1]!;
++    const z = positions[3 * v + 2]!;
++    const exact = pack(Math.round(x * 1e4), Math.round(y * 1e4), Math.round(z * 1e4));
++    const known = memo.get(exact);
++    if (known !== undefined) {
++      out[v] = known;
++      continue;
++    }
++    const cx = Math.floor(x / CELL);
++    const cy = Math.floor(y / CELL);
++    const cz = Math.floor(z / CELL);
++    let best = Infinity;
++    let segment = SEGMENT_INDEX.trunk;
++    // Grow the search shell until a hit is found and no unsearched cell can hold anything nearer.
++    for (let ring = 0; ring < 64; ring++) {
++      for (let ix = cx - ring; ix <= cx + ring; ix++) {
++        for (let iy = cy - ring; iy <= cy + ring; iy++) {
++          const edge = Math.abs(ix - cx) === ring || Math.abs(iy - cy) === ring;
++          for (let iz = cz - ring; iz <= cz + ring; iz += edge || ring === 0 ? 1 : 2 * ring) {
++            const bucket = buckets.get(pack(ix, iy, iz));
++            if (!bucket) continue;
++            for (let i = 0; i < bucket.length; i += 4) {
++              const dx = bucket[i]! - x;
++              const dy = bucket[i + 1]! - y;
++              const dz = bucket[i + 2]! - z;
++              const d = dx * dx + dy * dy + dz * dz;
++              if (d < best) {
++                best = d;
++                segment = bucket[i + 3]!;
++              }
++            }
++          }
++        }
++      }
++      if (best <= (ring * CELL) ** 2) break;
++    }
++    memo.set(exact, segment);
++    out[v] = segment;
++  }
++  return out;
++}
+diff --git a/src/domain/types.ts b/src/domain/types.ts
+index d129071..0398ee0 100644
+--- a/src/domain/types.ts
++++ b/src/domain/types.ts
+@@ -1,5 +1,6 @@
+ import type { ChapterId } from './chapters';
+ import type { DepartmentId } from './departments';
++import type { BodySegment } from './segments';
+ import type { Sex } from './sex';
+ 
+ export type Vec3 = readonly [number, number, number];
+@@ -27,6 +28,8 @@ export interface Region {
+   skin: readonly string[];
+   /** Organ, muscle, bone and nerve node names to show under the skin; muscles live in muscles.glb. */
+   deep: readonly string[];
++  /** The body segments the region's glow may light: those its skin reaches along the surface (derive_segments.mjs). */
++  segments: readonly BodySegment[];
+ }
+ 
+ export type Pattern =
+@@ -194,4 +197,6 @@ export interface HotSpot {
+   intensity: number;
+   hue: 'ache' | 'sharp' | 'source';
+   shape: 'glow' | 'ring';
++  /** Only meshes of these segments light up, so a flank spot leaves the arm beside it dark. */
++  segments: readonly BodySegment[];
+ }
