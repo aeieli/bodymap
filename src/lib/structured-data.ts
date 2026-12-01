@@ -90,8 +90,7 @@ export function breadcrumbList(path: string, trail: readonly Crumb[]): JsonLdNod
   };
 }
 
-export const PAGE_TYPES = ['WebPage', 'CollectionPage', 'AboutPage', 'MedicalWebPage'] as const;
-export type PageType = (typeof PAGE_TYPES)[number];
+export type PageType = 'WebPage' | 'CollectionPage' | 'AboutPage' | 'MedicalWebPage';
 
 /** What a page adds to its page node beyond what Layout knows (path, title, description, dates, review). */
 export interface PageSchema {

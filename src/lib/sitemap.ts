@@ -6,7 +6,7 @@ import { SITE } from './structured-data';
 // date, so it changes when content changes and never on a rebuild.
 const xml = (body: string) => `<?xml version="1.0" encoding="UTF-8"?>\n${body}\n`;
 
-export const sitemapPath = (section: SitemapSection) => `/sitemap-${section}.xml`;
+const sitemapPath = (section: SitemapSection) => `/sitemap-${section}.xml`;
 
 export function urlset(pages: readonly SitePage[], stamps: Stamps): string {
   const urls = pages.map((page) => {

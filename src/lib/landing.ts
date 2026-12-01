@@ -50,7 +50,7 @@ export function mergeSigns(diseases: readonly Disease[], pick: (d: Disease) => r
 export interface Department {
   id: DepartmentId;
 }
-export const DEPARTMENTS: readonly Department[] = DEPARTMENT_IDS.map((id) => ({ id }));
+const DEPARTMENTS: readonly Department[] = DEPARTMENT_IDS.map((id) => ({ id }));
 
 export interface SymptomLanding {
   diseases: Disease[];

@@ -14,14 +14,14 @@ import { dirname, join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 
 export const SITE = 'https://bodymap.safafish.com';
-export const ENDPOINT = 'http://data.zz.baidu.com/urls';
-export const MAX_PER_REQUEST = 2000;
+const ENDPOINT = 'http://data.zz.baidu.com/urls';
+const MAX_PER_REQUEST = 2000;
 export const GAP_MS = 1000;
 // New sites usually start with a quota of 10 a day; leave room for the pages published later that day.
-export const DEFAULT_LIMIT = 7;
+const DEFAULT_LIMIT = 7;
 
 /** [{ loc, lastmod }] from the sitemaps that dist/sitemap.xml lists, in its order: home and directories first. */
-export function readSitemaps(dist) {
+function readSitemaps(dist) {
   const index = readFileSync(join(dist, 'sitemap.xml'), 'utf8');
   return [...index.matchAll(/<loc>([^<]+)<\/loc>/g)].flatMap(([, child]) =>
     [...readFileSync(join(dist, child.replace(SITE, '')), 'utf8').matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?<\/url>/g)].map(
@@ -31,7 +31,7 @@ export function readSitemaps(dist) {
 }
 
 /** The sent log: url -> the lastmod it had when sent ('' when it had none). */
-export function readSentLog(file) {
+function readSentLog(file) {
   if (!existsSync(file)) return new Map();
   return new Map(
     readFileSync(file, 'utf8')
