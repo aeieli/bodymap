@@ -39,6 +39,12 @@ describe('regionAtPoint', () => {
     expect(pick(at('skin-dermatome'), 'lateral_region_of_thorax_L')).not.toBe('skin-dermatome');
   });
 
+  it('never gives a back region for a click on the front of the body', () => {
+    const [x, y] = at('thigh-back');
+    expect(pick([x, y, 0.06], 'anterior_region_of_thigh_L')).not.toBe('thigh-back');
+    expect(pick([x, y, -0.09], 'unbound_region_L')).toBe('thigh-back');
+  });
+
   it('picks nothing far from every region on unbound skin', () => {
     expect(pick([0.6, 0.5, 0.5], 'unbound_region_L')).toBeNull();
   });

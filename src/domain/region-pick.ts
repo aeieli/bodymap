@@ -14,6 +14,7 @@ export const PICKABLE_REGIONS: readonly RegionId[] = REGION_IDS.filter((id) => i
 const MIN_SCALE = 0.06;
 const MAX_REACH = 2.5;
 const MIN_REACH = 0.12;
+const FACE_SLACK = 0.02;
 
 const distance = (a: Vec3, b: Vec3) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
 const mirrorName = (name: string) => name.replace(/_([LR])$/, (_, side: string) => (side === 'L' ? '_R' : '_L'));
@@ -42,7 +43,13 @@ export function regionAtPoint(
         return skin.includes(skinMesh) || (!SIDED.has(id) && skin.includes(mirrorName(skinMesh)));
       })
     : [];
-  const pool = (bound.length > 0 ? bound : candidates).map(measure).sort((a, b) => a.scaled - b.scaled);
+  // Unbound skin can only fall to a region on the same face of the body: a click on the front of the thigh is not the
+  // back of the thigh just because that anchor is the nearest one.
+  const facing = (id: RegionId) => {
+    const side = regions[id].side;
+    return side === 'both' || (side === 'front' ? point[2] >= -FACE_SLACK : point[2] <= FACE_SLACK);
+  };
+  const pool = (bound.length > 0 ? bound : candidates.filter(facing)).map(measure).sort((a, b) => a.scaled - b.scaled);
   const best = pool[0];
   if (!best) return null;
   if (bound.length > 0) return best.id;

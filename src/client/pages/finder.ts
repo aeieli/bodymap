@@ -1,139 +1,236 @@
-import { finderHref, parseFinderQuery, rankDiseases, type FinderDisease, type FinderQuery } from '../../domain/finder';
+import { finderHref, parseFinderQuery, rankDiseases, type FinderDisease } from '../../domain/finder';
+import { flowReducer, hasPicks, initialFlow, isStep, STEPS, stepStatus, type FlowAction, type FlowState, type Step } from '../../domain/finder-flow';
 import type { RegionId } from '../../domain/types';
+import type { PosterPoint } from '../../lib/poster';
 import { whenViewer } from '../viewer-ready';
 import type { BodyViewer } from '../viewer/body-viewer';
 
 interface FinderData {
   diseases: FinderDisease[];
-  regionNames: Record<string, string>;
-  painTypes: string[];
-  symptoms: string[];
+  regions: Record<string, { name: string; poster: PosterPoint }>;
+  painTypes: Record<string, string>;
+  symptoms: Record<string, string>;
+  symptomOrder: string[];
 }
 
-const SYMPTOMS_SHOWN = 10;
+const SYMPTOMS_SHOWN = 12;
+const STEP_TITLE: Readonly<Record<Step, string>> = {
+  region: '第 1 步：哪里不舒服',
+  pain: '第 2 步：哪个最像你的痛',
+  symptoms: '第 3 步：还有这些情况吗',
+  results: '结果：可能的病',
+};
 
 const data = JSON.parse(document.getElementById('finder-data')!.textContent!) as FinderData;
-const known = { painTypes: new Set(data.painTypes), symptoms: new Set(data.symptoms) };
-const $ = <T extends Element>(selector: string) => document.querySelector<T>(selector)!;
-const $$ = <T extends Element>(selector: string) => [...document.querySelectorAll<T>(selector)];
+const known = { painTypes: new Set(Object.keys(data.painTypes)), symptoms: new Set(data.symptomOrder) };
+const $ = <T extends Element>(selector: string, root: ParentNode = document) => root.querySelector<T>(selector)!;
+const $$ = <T extends Element>(selector: string, root: ParentNode = document) => [...root.querySelectorAll<T>(selector)];
 
+const main = $<HTMLElement>('.finder');
 const figure = $<HTMLElement>('figure.finder-viewer');
 const picked = $<HTMLElement>('[data-picked]');
 const tip = $<HTMLElement>('[data-hover-tip]');
-const heading = $<HTMLElement>('[data-heading]');
-const alarm = $<HTMLElement>('[data-alarm]');
-const empty = $<HTMLElement>('[data-empty]');
+const announce = $<HTMLElement>('[data-announce]');
 const list = $<HTMLElement>('[data-results]');
 const more = $<HTMLButtonElement>('[data-more]');
-const clearRegion = $<HTMLButtonElement>('[data-clear-region]');
-const allRegions = $<HTMLDetailsElement>('[data-all-regions]');
+const panels = new Map($$<HTMLElement>('[data-panel]').map((el) => [el.dataset.panel as Step, el]));
+const rails = new Map($$<HTMLElement>('[data-rail]').map((el) => [el.dataset.rail as Step, el]));
 const articles = new Map($$<HTMLElement>('[data-disease]').map((el) => [el.dataset.disease!, el]));
+const miniClips = $$<HTMLVideoElement>('[data-mini]');
+const still = matchMedia('(prefers-reduced-motion: reduce)');
 
-let query: FinderQuery = parseFinderQuery(new URLSearchParams(location.search), known);
+const name = (region: RegionId) => data.regions[region]?.name ?? region;
+const params = new URLSearchParams(location.search);
+const stepParam = params.get('step');
+let state: FlowState = initialFlow(parseFinderQuery(params, known), isStep(stepParam) ? stepParam : null);
 let showAllSymptoms = false;
 let viewer: BodyViewer | null = null;
 let hovered: RegionId | null = null;
 
-const toggle = (items: readonly string[], id: string) => (items.includes(id) ? items.filter((x) => x !== id) : [...items, id]);
-const name = (region: RegionId) => data.regionNames[region] ?? region;
+function href(flow: FlowState): string {
+  const base = finderHref(flow);
+  if (flow.step === 'results' && hasPicks(flow)) return base;
+  if (flow.step === 'region' && !hasPicks(flow)) return base;
+  return `${base}${base.includes('?') ? '&' : '?'}step=${flow.step}`;
+}
+
+// Symptoms people pick next: those of the diseases at the chosen region, most shared first; every symptom without one.
+function offeredSymptoms(region: RegionId | null): string[] {
+  if (!region) return data.symptomOrder;
+  const counts = new Map<string, number>();
+  for (const d of data.diseases) {
+    if (!d.regions.includes(region)) continue;
+    for (const s of d.symptoms) counts.set(s.symptom, (counts.get(s.symptom) ?? 0) + 1);
+  }
+  return data.symptomOrder.filter((id) => counts.has(id)).sort((a, b) => counts.get(b)! - counts.get(a)!);
+}
 
 function lightBody() {
-  if (!viewer) return;
-  const lights = [
-    ...(query.region ? [{ region: query.region, level: 0.9 }] : []),
-    ...(hovered && hovered !== query.region ? [{ region: hovered, level: 0.45 }] : []),
-  ];
-  viewer.setHighlight(lights);
+  viewer?.setHighlight([
+    ...(state.region ? [{ region: state.region, level: 0.95 }] : []),
+    ...(hovered && hovered !== state.region ? [{ region: hovered, level: 0.45 }] : []),
+  ]);
 }
 
-// Symptoms people pick next: those of the diseases still in view, most shared first; every symptom when nothing narrows.
-function symptomOrder(candidates: readonly FinderDisease[]): string[] {
-  if (!query.region) return data.symptoms;
-  const counts = new Map<string, number>();
-  for (const d of candidates) for (const s of d.symptoms) counts.set(s.symptom, (counts.get(s.symptom) ?? 0) + 1);
-  return data.symptoms.filter((id) => counts.has(id)).sort((a, b) => counts.get(b)! - counts.get(a)!);
+function renderRail() {
+  for (const step of STEPS) {
+    const rail = rails.get(step)!;
+    rail.dataset.status = stepStatus(state, step);
+    rail.toggleAttribute('aria-current', step === state.step);
+  }
+  const fill = (step: Step, text: string) => {
+    const summary = $<HTMLElement>('[data-summary]', rails.get(step)!);
+    if (!summary) return;
+    summary.hidden = stepStatus(state, step) !== 'done';
+    $<HTMLElement>('[data-summary-text]', summary).textContent = text;
+  };
+  fill('region', state.region ? name(state.region) : '没选部位');
+  fill('pain', state.painTypes.length ? state.painTypes.map((id) => data.painTypes[id]).join('；') : '没选痛法');
+  fill('symptoms', state.symptoms.length ? state.symptoms.map((id) => data.symptoms[id]).join('、') : '没有其他情况');
+
+  const regionRail = rails.get('region')!;
+  const dot = regionRail.querySelector<HTMLElement>('[data-thumb-dot]');
+  const thumb = dot?.parentElement;
+  if (dot && thumb) {
+    const poster = state.region ? data.regions[state.region]?.poster : null;
+    thumb.hidden = !poster;
+    if (poster) {
+      for (const img of $$<HTMLImageElement>('[data-thumb]', thumb)) img.hidden = img.dataset.thumb !== poster.view;
+      dot.style.left = `${poster.left}%`;
+      dot.style.top = `${poster.top}%`;
+    }
+  }
+
+  const painDone = stepStatus(state, 'pain') === 'done';
+  for (const clip of miniClips) {
+    const on = painDone && state.painTypes.includes(clip.dataset.mini!);
+    clip.hidden = !on;
+    if (on && !still.matches) void clip.play().catch(() => {});
+    else clip.pause();
+  }
 }
 
-function render() {
-  const results = rankDiseases(data.diseases, query);
-  const picks = query.painTypes.length + query.symptoms.length;
+function renderRegion() {
+  for (const chip of $$<HTMLElement>('[data-region]')) chip.setAttribute('aria-current', String(chip.dataset.region === state.region));
+  picked.textContent = state.region ? `已选：${name(state.region)}` : '点身体上的部位';
+  picked.dataset.on = String(Boolean(state.region));
+  $<HTMLButtonElement>('[data-next]', panels.get('region')!).disabled = !state.region;
+  lightBody();
+}
 
-  for (const article of articles.values()) article.hidden = true;
-  for (const { disease, painTypes, symptoms, matches } of results) {
-    const article = articles.get(disease.id)!;
-    article.hidden = false;
-    list.append(article);
-    article.querySelector('[data-match]')!.textContent = picks ? `符合你选的 ${matches} 项` : '';
-    for (const tag of article.querySelectorAll<HTMLElement>('[data-tag-pain]')) tag.dataset.on = String(painTypes.includes(tag.dataset.tagPain!));
-    for (const tag of article.querySelectorAll<HTMLElement>('[data-tag-symptom]')) tag.dataset.on = String(symptoms.includes(tag.dataset.tagSymptom!));
-  }
+function renderPain() {
+  for (const card of $$<HTMLButtonElement>('[data-pain]')) card.setAttribute('aria-pressed', String(state.painTypes.includes(card.dataset.pain!)));
+}
 
-  const nothing = !query.region && picks === 0;
-  empty.hidden = !nothing && results.length > 0;
-  if (!nothing && results.length === 0) {
-    empty.querySelector('.empty-title')!.textContent = '没有找到对得上的常见病';
-    empty.querySelector('p:last-child')!.textContent = '这里收录的是家庭常见病，你选的组合不在其中。少选几项再看看；不舒服持续或加重，请去看医生。';
-  }
-  alarm.hidden = !results.some((r) => r.disease.urgency === 'emergency');
-  heading.textContent = query.region
-    ? `${name(query.region)}不舒服，可能和这些有关`
-    : nothing
-      ? '按症状查'
-      : '和你选的情况有关的病';
-
-  for (const chip of $$<HTMLButtonElement>('[data-region]')) chip.setAttribute('aria-pressed', String(chip.dataset.region === query.region));
-  // A region picked on the body that has no quick chip shows its chip in the full list.
-  const quick = $$<HTMLButtonElement>('.regions > .chip-row [data-region]').some((chip) => chip.dataset.region === query.region);
-  if (query.region && !quick) allRegions.open = true;
-  for (const card of $$<HTMLButtonElement>('[data-pain]')) card.setAttribute('aria-pressed', String(query.painTypes.includes(card.dataset.pain!)));
-  picked.textContent = query.region ? `已选：${name(query.region)}` : '点身体上的部位';
-  picked.dataset.on = String(Boolean(query.region));
-  clearRegion.hidden = !query.region;
-
-  const order = symptomOrder(query.region ? results.map((r) => r.disease) : data.diseases);
+function renderSymptoms() {
+  const order = offeredSymptoms(state.region);
   const chips = new Map($$<HTMLButtonElement>('[data-symptom]').map((chip) => [chip.dataset.symptom!, chip]));
   const group = chips.values().next().value?.parentElement;
   const visible = new Set(showAllSymptoms ? order : order.slice(0, SYMPTOMS_SHOWN));
-  for (const id of query.symptoms) visible.add(id);
-  for (const id of [...order, ...data.symptoms.filter((id) => !order.includes(id))]) {
-    const chip = chips.get(id)!;
-    group?.append(chip);
-    chip.setAttribute('aria-pressed', String(query.symptoms.includes(id)));
+  for (const id of state.symptoms) visible.add(id);
+  for (const id of order) group?.append(chips.get(id)!);
+  for (const [id, chip] of chips) {
+    chip.setAttribute('aria-pressed', String(state.symptoms.includes(id)));
     chip.dataset.hidden = String(!visible.has(id));
   }
   more.hidden = order.length <= SYMPTOMS_SHOWN;
   more.textContent = showAllSymptoms ? '收起' : `更多情况（${order.length - SYMPTOMS_SHOWN}）`;
   more.setAttribute('aria-expanded', String(showAllSymptoms));
-
-  lightBody();
+  $<HTMLElement>('[data-symptom-note]').textContent = state.region
+    ? `${name(state.region)}不舒服时常一起出现的情况，可以多选。`
+    : '常见的伴随情况，可以多选。';
 }
 
-function update(next: FinderQuery) {
-  query = next;
-  history.replaceState(null, '', finderHref(query) + location.hash);
+function renderResults() {
+  const results = rankDiseases(data.diseases, state);
+  const picks = state.painTypes.length + state.symptoms.length;
+  for (const article of articles.values()) article.hidden = true;
+  for (const { disease, painTypes, symptoms, matches } of results) {
+    const article = articles.get(disease.id)!;
+    article.hidden = false;
+    list.append(article);
+    $<HTMLElement>('[data-match]', article).textContent = picks ? `符合你选的 ${matches} 项` : '';
+    for (const tag of $$<HTMLElement>('[data-tag-pain]', article)) tag.dataset.on = String(painTypes.includes(tag.dataset.tagPain!));
+    for (const tag of $$<HTMLElement>('[data-tag-symptom]', article)) tag.dataset.on = String(symptoms.includes(tag.dataset.tagSymptom!));
+  }
+  const notice = $<HTMLElement>('[data-notice]');
+  notice.hidden = results.length > 0;
+  $<HTMLElement>('[data-notice-text]').textContent = hasPicks(state)
+    ? '这里收录的是家庭常见病，你选的组合不在其中。少选几项再看看；不舒服持续或加重，请去看医生。'
+    : '你没有选部位、痛法或其他情况，还没法缩小范围。从部位开始选一下吧。';
+  $<HTMLElement>('[data-alarm]').hidden = !results.some((r) => r.disease.urgency === 'emergency');
+  $<HTMLElement>('[data-heading]').textContent = state.region ? `${name(state.region)}不舒服，可能和这些有关` : '和你选的情况有关的病';
+}
+
+function renderActions() {
+  const backToResults = state.furthest === 'results' && state.step !== 'results';
+  for (const [step, panel] of panels) {
+    const next = panel.querySelector<HTMLButtonElement>('[data-next]');
+    if (next) next.textContent = backToResults || step === 'symptoms' ? '看结果' : '下一步';
+  }
+}
+
+function render() {
+  main.dataset.step = state.step;
+  for (const [step, panel] of panels) panel.hidden = step !== state.step;
+  renderRail();
+  renderRegion();
+  renderPain();
+  renderSymptoms();
+  renderResults();
+  renderActions();
+}
+
+function dispatch(action: FlowAction) {
+  const before = state.step;
+  state = flowReducer(state, action);
+  if (state.step !== before) {
+    history.pushState({ flow: state }, '', href(state));
+    render();
+    arrive();
+  } else {
+    history.replaceState({ flow: state }, '', href(state));
+    render();
+  }
+}
+
+// A new step takes focus at its heading, so keyboard and screen-reader users land where the content changed.
+function arrive() {
+  const heading = $<HTMLElement>('h2', panels.get(state.step)!);
+  heading.focus({ preventScroll: true });
+  heading.scrollIntoView({ block: 'nearest', behavior: still.matches ? 'auto' : 'smooth' });
+  if (main.getBoundingClientRect().top < 0) main.scrollIntoView({ block: 'start', behavior: still.matches ? 'auto' : 'smooth' });
+  announce.textContent = STEP_TITLE[state.step];
+}
+
+for (const chip of $$<HTMLAnchorElement>('[data-region]')) {
+  chip.addEventListener('click', (event) => {
+    event.preventDefault();
+    const region = chip.dataset.region as RegionId;
+    dispatch({ type: 'pickRegion', region: region === state.region ? null : region, offered: offeredSymptoms(region === state.region ? null : region) });
+  });
+}
+for (const card of $$<HTMLButtonElement>('[data-pain]')) card.addEventListener('click', () => dispatch({ type: 'togglePain', id: card.dataset.pain! }));
+for (const chip of $$<HTMLButtonElement>('[data-symptom]')) chip.addEventListener('click', () => dispatch({ type: 'toggleSymptom', id: chip.dataset.symptom! }));
+for (const button of $$<HTMLButtonElement>('[data-next]')) button.addEventListener('click', () => dispatch({ type: 'next' }));
+for (const button of $$<HTMLButtonElement>('[data-skip]')) button.addEventListener('click', () => dispatch({ type: 'skip' }));
+for (const button of $$<HTMLButtonElement>('[data-edit]')) button.addEventListener('click', () => dispatch({ type: 'edit', step: button.dataset.edit as Step }));
+$<HTMLButtonElement>('[data-restart]').addEventListener('click', () => {
+  state = initialFlow({ region: null, painTypes: [], symptoms: [] });
+  history.pushState({ flow: state }, '', href(state));
   render();
-}
-
-for (const chip of $$<HTMLButtonElement>('[data-region]')) {
-  chip.addEventListener('click', () => update({ ...query, region: chip.dataset.region === query.region ? null : (chip.dataset.region as RegionId) }));
-}
-for (const card of $$<HTMLButtonElement>('[data-pain]')) {
-  card.addEventListener('click', () => update({ ...query, painTypes: toggle(query.painTypes, card.dataset.pain!) }));
-}
-for (const chip of $$<HTMLButtonElement>('[data-symptom]')) {
-  chip.addEventListener('click', () => update({ ...query, symptoms: toggle(query.symptoms, chip.dataset.symptom!) }));
-}
+  arrive();
+});
 more.addEventListener('click', () => {
   showAllSymptoms = !showAllSymptoms;
-  render();
+  renderSymptoms();
 });
-clearRegion.addEventListener('click', () => update({ ...query, region: null }));
 
 figure.addEventListener('bodyviewer:pick', (event) => {
   const region = (event as CustomEvent<RegionId | null>).detail;
-  if (region) update({ ...query, region });
+  if (region) dispatch({ type: 'pickRegion', region, offered: offeredSymptoms(region) });
   else {
-    picked.textContent = '这里还没有收录，换个位置点，或用下面的部位列表';
+    picked.textContent = '这里还没有收录，换个位置点，或者从右边选';
     picked.dataset.on = 'false';
   }
 });
@@ -148,10 +245,19 @@ figure.addEventListener('bodyviewer:hover', (event) => {
     tip.hidden = true;
     return;
   }
-  const box = figure.querySelector('.stage')!.getBoundingClientRect();
-  tip.textContent = name(region);
+  const box = $<HTMLElement>('.stage', figure).getBoundingClientRect();
+  tip.textContent = `${name(region)} · 点一下选它`;
   tip.style.transform = `translate(${x - box.left + 14}px, ${y - box.top + 14}px)`;
   tip.hidden = false;
+});
+
+addEventListener('popstate', (event) => {
+  const saved = (event.state as { flow?: FlowState } | null)?.flow;
+  const next = new URLSearchParams(location.search);
+  const step = next.get('step');
+  state = saved ?? initialFlow(parseFinderQuery(next, known), isStep(step) ? step : null);
+  render();
+  arrive();
 });
 
 void whenViewer(figure).then((ready) => {
@@ -159,4 +265,5 @@ void whenViewer(figure).then((ready) => {
   lightBody();
 });
 
+history.replaceState({ flow: state }, '', href(state));
 render();

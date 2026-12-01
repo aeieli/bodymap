@@ -3,22 +3,26 @@ import BodyViewer from '../../components/BodyViewer.astro';
 import PainDemo from '../../components/PainDemo.astro';
 import Layout from '../../layouts/Layout.astro';
 import { DEPARTMENT_ZH } from '../../domain/departments';
-import type { FinderDisease } from '../../domain/finder';
+import { finderHref, type FinderDisease } from '../../domain/finder';
 import { REGION_GROUPS, regionName } from '../../domain/finder-regions';
+import { REGIONS } from '../../domain/regions';
 import { loadContent } from '../../domain/schema';
-import type { RegionId } from '../../domain/types';
+import { loadClipManifest } from '../../lib/clips';
 import { shortName } from '../../lib/names';
+import { posterPoint } from '../../lib/poster';
 import { URGENCY_PLAIN } from '../../lib/urgency';
 
 const { diseases, painTypes, symptoms, exams, index } = loadContent();
+const manifest = loadClipManifest();
 const pickable = painTypes.filter((p) => p.pickable !== undefined).sort((a, b) => a.pickable! - b.pickable!);
 const painById = new Map(painTypes.map((p) => [p.id, p]));
 const symptomById = new Map(symptoms.map((s) => [s.id, s]));
 const examById = new Map(exams.map((e) => [e.id, e]));
-const QUICK_REGIONS: readonly RegionId[] = ['head', 'chest-center', 'epigastrium', 'rlq', 'lower-back', 'throat', 'knee', 'whole-body'];
 
 // Symptoms ordered by how many diseases mention them, so the first chips are the most telling.
 const symptomOrder = [...symptoms].sort((a, b) => (index.bySymptom.get(b.id)?.length ?? 0) - (index.bySymptom.get(a.id)?.length ?? 0));
+const starters = symptomOrder.slice(0, 10);
+const regionIds = REGION_GROUPS.flatMap((g) => g.regions);
 
 const slim: FinderDisease[] = diseases.map(({ id, zh, regions, urgency, pain, symptoms: own }) => ({
   id,
@@ -30,9 +34,10 @@ const slim: FinderDisease[] = diseases.map(({ id, zh, regions, urgency, pain, sy
 }));
 const finderData = {
   diseases: slim,
-  regionNames: Object.fromEntries(REGION_GROUPS.flatMap((g) => g.regions).map((id) => [id, regionName(id)])),
-  painTypes: pickable.map((p) => p.id),
-  symptoms: symptomOrder.map((s) => s.id),
+  regions: Object.fromEntries(regionIds.map((id) => [id, { name: regionName(id), poster: posterPoint(REGIONS[id]) }])),
+  painTypes: Object.fromEntries(pickable.map((p) => [p.id, p.plain.card.join('，')])),
+  symptoms: Object.fromEntries(symptomOrder.map((s) => [s.id, s.zh])),
+  symptomOrder: symptomOrder.map((s) => s.id),
 };
 
 const results = diseases.map((disease) => {
@@ -50,6 +55,8 @@ const results = diseases.map((disease) => {
     symptomTags,
   };
 });
+
+const posters = manifest?.body ?? null;
 ---
 
 <Layout
@@ -57,57 +64,125 @@ const results = diseases.map((disease) => {
   description="在三维人体上点哪里不舒服，再从动画里选最像你的痛法和伴随的情况，比如一阵一阵地痛、往下传、发烧、恶心，看可能和哪些常见病有关、该挂哪个科、通常做哪些检查。"
   current="symptom"
 >
-  <main class="wrap finder">
-    <aside class="steps">
-      <section class="step" aria-labelledby="step-region">
-        <div class="step-head">
-          <h2 id="step-region"><span class="num">1</span>哪里不舒服</h2>
-          <button type="button" class="clear" data-clear-region hidden>重新选</button>
-        </div>
-        <BodyViewer class="finder-viewer" label="三维人体模型，点一下选择不舒服的部位" pickable controls="views" height="var(--viewer-height)">
-          <p class="picked" data-picked aria-live="polite">点身体上的部位</p>
-          <p class="hover-tip" data-hover-tip hidden></p>
-        </BodyViewer>
-        <div class="regions" role="group" aria-label="部位">
-          <div class="chip-row">
-            {
-              QUICK_REGIONS.map((id) => (
-                <button type="button" class="region-chip" data-region={id} aria-pressed="false">
-                  {regionName(id)}
-                </button>
-              ))
-            }
+  <main class="wrap finder" data-step="region">
+    <aside class="rail" aria-label="查询步骤">
+      <h1>按症状查病</h1>
+      <p class="rail-note">四步查一查，仅供了解，不是诊断</p>
+      <ol class="stepper">
+        <li data-rail="region" data-status="active">
+          <span class="dot" aria-hidden="true"><span class="num">1</span></span>
+          <div class="rail-body">
+            <span class="rail-title">哪里不舒服</span>
+            <div class="summary" data-summary hidden>
+              {
+                posters && (
+                  <span class="thumb" aria-hidden="true">
+                    <img data-thumb="front" src={posters.front.webp} alt="" width="40" height="54" loading="lazy" decoding="async" />
+                    <img data-thumb="back" src={posters.back.webp} alt="" width="40" height="54" loading="lazy" decoding="async" hidden />
+                    <span class="thumb-dot" data-thumb-dot />
+                  </span>
+                )
+              }
+              <span class="summary-text" data-summary-text></span>
+            </div>
           </div>
-          <details class="all-regions" data-all-regions>
-            <summary>全部部位</summary>
+          <button type="button" class="edit" data-edit="region">修改<span class="visually-hidden">：哪里不舒服</span></button>
+        </li>
+        <li data-rail="pain" data-status="upcoming">
+          <span class="dot" aria-hidden="true"><span class="num">2</span></span>
+          <div class="rail-body">
+            <span class="rail-title">哪个最像你的痛</span>
+            <div class="summary" data-summary hidden>
+              <span class="mini-clips" aria-hidden="true">
+                {
+                  pickable.map((p) => {
+                    const clip = manifest?.pain[p.id];
+                    return clip ? (
+                      <video data-mini={p.id} width="56" height="39" poster={clip.poster} muted loop playsinline preload="none" hidden>
+                        <source src={clip.webm} type="video/webm" />
+                        <source src={clip.mp4} type="video/mp4" />
+                      </video>
+                    ) : null;
+                  })
+                }
+              </span>
+              <span class="summary-text" data-summary-text></span>
+            </div>
+          </div>
+          <button type="button" class="edit" data-edit="pain">修改<span class="visually-hidden">：哪个最像你的痛</span></button>
+        </li>
+        <li data-rail="symptoms" data-status="upcoming">
+          <span class="dot" aria-hidden="true"><span class="num">3</span></span>
+          <div class="rail-body">
+            <span class="rail-title">还有这些情况吗</span>
+            <div class="summary" data-summary hidden>
+              <span class="summary-text" data-summary-text></span>
+            </div>
+          </div>
+          <button type="button" class="edit" data-edit="symptoms">修改<span class="visually-hidden">：还有这些情况吗</span></button>
+        </li>
+        <li data-rail="results" data-status="upcoming">
+          <span class="dot" aria-hidden="true"><span class="num">4</span></span>
+          <div class="rail-body">
+            <span class="rail-title">可能的病</span>
+          </div>
+          <button type="button" class="edit" data-edit="results">查看<span class="visually-hidden">：可能的病</span></button>
+        </li>
+      </ol>
+    </aside>
+
+    <div class="main">
+      <p class="visually-hidden" aria-live="polite" data-announce></p>
+
+      <section class="panel" data-panel="region" aria-labelledby="panel-region">
+        <div class="panel-head">
+          <h2 id="panel-region" tabindex="-1"><span class="num">1</span>哪里不舒服</h2>
+          <p>在人体上点一下不舒服的地方，可以转动、换正面背面；也可以从右边的部位里选。</p>
+        </div>
+        <div class="region-layout">
+          <BodyViewer class="finder-viewer" label="三维人体模型，点一下选择不舒服的部位" pickable controls="views" height="var(--viewer-height)">
+            <p class="picked" data-picked aria-live="polite">点身体上的部位</p>
+            <p class="hover-tip" data-hover-tip hidden></p>
+          </BodyViewer>
+          <div class="region-list">
             {
               REGION_GROUPS.map((group) => (
                 <div class="region-group">
-                  <span>{group.zh}</span>
+                  <h3>{group.zh}</h3>
                   <div class="chip-row">
                     {group.regions.map((id) => (
-                      <button type="button" class="region-chip" data-region={id} aria-pressed="false">
+                      <a class="region-chip" href={finderHref({ region: id })} data-region={id}>
                         {regionName(id)}
-                      </button>
+                      </a>
                     ))}
                   </div>
                 </div>
               ))
             }
-          </details>
+          </div>
+        </div>
+        <div class="starters">
+          <h3>也可以从常见症状开始</h3>
+          <div class="chip-row">
+            {starters.map((s) => <a href={finderHref({ symptoms: [s.id] })}>{s.zh}</a>)}
+          </div>
+        </div>
+        <div class="actions">
+          <button type="button" class="primary" data-next disabled>下一步</button>
+          <button type="button" class="secondary" data-skip>说不清部位，跳过</button>
         </div>
       </section>
 
-      <section class="step" aria-labelledby="step-pain">
-        <div class="step-head stack">
-          <h2 id="step-pain"><span class="num">2</span>哪个最像你的痛</h2>
-          <span class="step-note">看动画选，可以多选</span>
+      <section class="panel" data-panel="pain" aria-labelledby="panel-pain" hidden>
+        <div class="panel-head">
+          <h2 id="panel-pain" tabindex="-1"><span class="num">2</span>哪个最像你的痛</h2>
+          <p>看动画，选最像的，可以多选。</p>
         </div>
         <div class="pain-grid">
           {
             pickable.map((p) => (
               <button type="button" class="pain-card" data-pain={p.id} aria-pressed="false">
-                <PainDemo painType={p} />
+                <PainDemo painType={p} width={200} />
                 <span class="pain-words">
                   {p.plain.card[0]}
                   <br />
@@ -118,12 +193,16 @@ const results = diseases.map((disease) => {
             ))
           }
         </div>
+        <div class="actions">
+          <button type="button" class="primary" data-next>下一步</button>
+          <button type="button" class="secondary" data-skip>说不清，跳过</button>
+        </div>
       </section>
 
-      <section class="step" id="symptoms" aria-labelledby="step-symptoms">
-        <div class="step-head stack">
-          <h2 id="step-symptoms"><span class="num">3</span>还有这些情况吗</h2>
-          <span class="step-note" data-symptom-note>常见的伴随情况，可以多选</span>
+      <section class="panel" data-panel="symptoms" aria-labelledby="panel-symptoms" hidden>
+        <div class="panel-head">
+          <h2 id="panel-symptoms" tabindex="-1"><span class="num">3</span>还有这些情况吗</h2>
+          <p data-symptom-note>常见的伴随情况，可以多选。</p>
         </div>
         <div class="chip-row symptom-chips" role="group" aria-label="伴随的情况">
           {
@@ -135,85 +214,92 @@ const results = diseases.map((disease) => {
           }
         </div>
         <button type="button" class="more" data-more aria-expanded="false">更多情况</button>
+        <div class="actions">
+          <button type="button" class="primary" data-next>看结果</button>
+          <button type="button" class="secondary" data-skip>没有，直接看结果</button>
+        </div>
       </section>
-    </aside>
 
-    <section class="results" aria-labelledby="results-title">
-      <div class="results-head">
-        <h1 id="results-title" data-heading>按症状查</h1>
-        <span>按和你的描述的符合程度排序 · 仅供了解，不是诊断</span>
-      </div>
+      <section class="panel" data-panel="results" aria-labelledby="panel-results" hidden>
+        <div class="results-head">
+          <h2 id="panel-results" tabindex="-1" data-heading>可能和这些有关</h2>
+          <span>按和你的描述的符合程度排序 · 仅供了解，不是诊断</span>
+        </div>
 
-      <div class="alarm" role="note" data-alarm hidden>
-        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
-          <circle cx="10" cy="10" r="9" fill="#C8352B"></circle>
-          <path d="M10 5.5v6" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path>
-          <circle cx="10" cy="14.4" r="1.1" fill="#FFFFFF"></circle>
-        </svg>
-        <span>如果痛得剧烈、持续不缓解，或者出冷汗、晕倒、呼吸困难，不用往下看，直接去急诊或拨打 120。</span>
-      </div>
+        <div class="alarm" role="note" data-alarm hidden>
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+            <circle cx="10" cy="10" r="9" fill="#C8352B"></circle>
+            <path d="M10 5.5v6" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path>
+            <circle cx="10" cy="14.4" r="1.1" fill="#FFFFFF"></circle>
+          </svg>
+          <span>如果痛得剧烈、持续不缓解，或者出冷汗、晕倒、呼吸困难，不用往下看，直接去急诊或拨打 120。</span>
+        </div>
 
-      <div class="empty" data-empty>
-        <p class="empty-title">从左边开始</p>
-        <p>在人体上点一下哪里不舒服，或者选一种最像你的痛法、一种伴随的情况，这里会列出可能有关的常见病。</p>
-      </div>
+        <div class="notice" data-notice hidden>
+          <p data-notice-text></p>
+          <button type="button" class="secondary" data-edit="region">从部位重新选</button>
+        </div>
 
-      <div class="result-list" data-results>
-        {
-          results.map(({ disease, why, departments, exams: examText, painTags, symptomTags }) => (
-            <article class="result" data-disease={disease.id} hidden>
-              <div class="result-head">
-                <div class="result-title">
-                  <h3>{shortName(disease.zh)}</h3>
-                  <span class="pill" data-urgency={disease.urgency}>
-                    {URGENCY_PLAIN[disease.urgency]}
-                  </span>
-                </div>
-                <span class="match" data-match />
-              </div>
-              <p class="why">{why}</p>
-              <div class="facts">
-                <div class="fact">
-                  <span class="fact-label">
-                    <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M4 20V9l8-5 8 5v11H4z M10 20v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-                    </svg>
-                    挂号科室
-                  </span>
-                  <span class="fact-dept">{departments}</span>
-                </div>
-                <div class="fact">
-                  <span class="fact-label">
-                    <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-                    </svg>
-                    常做检查
-                  </span>
-                  <span class="fact-exams">{examText}</span>
-                </div>
-              </div>
-              <div class="result-foot">
-                <div class="tags">
-                  {painTags.map((t) => (
-                    <span class="tag" data-tag-pain={t.id}>
-                      {t.label}
+        <div class="result-list" data-results>
+          {
+            results.map(({ disease, why, departments, exams: examText, painTags, symptomTags }) => (
+              <article class="result" data-disease={disease.id} hidden>
+                <div class="result-head">
+                  <div class="result-title">
+                    <h3>{shortName(disease.zh)}</h3>
+                    <span class="pill" data-urgency={disease.urgency}>
+                      {URGENCY_PLAIN[disease.urgency]}
                     </span>
-                  ))}
-                  {symptomTags.map((t) => (
-                    <span class="tag" data-tag-symptom={t.id}>
-                      {t.label}
-                    </span>
-                  ))}
+                  </div>
+                  <span class="match" data-match />
                 </div>
-                <a class="go" href={`/disease/${disease.id}/`}>
-                  看这个病 →
-                </a>
-              </div>
-            </article>
-          ))
-        }
-      </div>
-    </section>
+                <p class="why">{why}</p>
+                <div class="facts">
+                  <div class="fact">
+                    <span class="fact-label">
+                      <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M4 20V9l8-5 8 5v11H4z M10 20v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                      </svg>
+                      挂号科室
+                    </span>
+                    <span class="fact-dept">{departments}</span>
+                  </div>
+                  <div class="fact">
+                    <span class="fact-label">
+                      <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                      </svg>
+                      常做检查
+                    </span>
+                    <span class="fact-exams">{examText}</span>
+                  </div>
+                </div>
+                <div class="result-foot">
+                  <div class="tags">
+                    {painTags.map((t) => (
+                      <span class="tag" data-tag-pain={t.id}>
+                        {t.label}
+                      </span>
+                    ))}
+                    {symptomTags.map((t) => (
+                      <span class="tag" data-tag-symptom={t.id}>
+                        {t.label}
+                      </span>
+                    ))}
+                  </div>
+                  <a class="go" href={`/disease/${disease.id}/`}>
+                    看这个病<span class="visually-hidden">：{shortName(disease.zh)}</span> →
+                  </a>
+                </div>
+              </article>
+            ))
+          }
+        </div>
+        <div class="actions">
+          <button type="button" class="secondary" data-restart>重新查</button>
+        </div>
+      </section>
+    </div>
   </main>
   <script id="finder-data" type="application/json" set:html={JSON.stringify(finderData)} />
 </Layout>
@@ -223,49 +309,230 @@ const results = diseases.map((disease) => {
 </script>
 
 <style>
-  .finder {
-    --viewer-height: 360px;
-    padding-top: 32px;
-    padding-bottom: 64px;
-    display: grid;
-    grid-template-columns: minmax(360px, 440px) minmax(0, 1fr);
-    gap: 24px;
-    align-items: start;
-  }
-
   :global(body) {
     background: var(--wash);
   }
 
-  .steps {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
+  .finder {
+    --viewer-height: 540px;
+    padding-top: 32px;
+    padding-bottom: 64px;
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
   }
 
-  .step {
+  .rail {
+    position: sticky;
+    top: 92px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  .rail-note {
+    margin: 0 0 12px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .stepper {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .stepper li {
+    position: relative;
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr) auto;
+    gap: 10px;
+    align-items: start;
+    padding: 12px;
+    border-radius: 14px;
+    border: 1px solid transparent;
+    transition:
+      background-color 200ms var(--ease-out),
+      border-color 200ms var(--ease-out),
+      opacity 200ms var(--ease-out);
+  }
+
+  .stepper li[data-status='active'] {
+    background: #ffffff;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 1px var(--accent);
+  }
+
+  .stepper li[data-status='done'] {
+    background: #ffffff;
+    border-color: var(--line);
+  }
+
+  .stepper li[data-status='upcoming'] {
+    opacity: 0.55;
+  }
+
+  .dot {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--tag);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  [data-status='active'] .dot {
+    background: var(--accent);
+    color: #ffffff;
+  }
+
+  [data-status='done'] .dot {
+    background: var(--tint);
+    color: var(--link-strong);
+  }
+
+  .rail-body {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 3px;
+  }
+
+  .rail-title {
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  .summary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .summary[hidden] {
+    display: none;
+  }
+
+  .summary-text {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--pain-ink);
+    font-weight: 600;
+  }
+
+  [data-rail='symptoms'] .summary-text {
+    color: var(--link-strong);
+  }
+
+  .thumb {
+    position: relative;
+    flex: none;
+    width: 40px;
+    height: 54px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--wash);
+  }
+
+  .thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .thumb-dot {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    margin: -4px 0 0 -4px;
+    border-radius: 50%;
+    background: var(--pain-strong);
+    box-shadow: 0 0 0 3px rgb(224 88 43 / 0.25);
+  }
+
+  .mini-clips {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+
+  .mini-clips video {
+    width: 56px;
+    height: auto;
+    border-radius: 6px;
+    background: #ffffff;
+  }
+
+  .mini-clips video[hidden] {
+    display: none;
+  }
+
+  .edit {
+    min-height: 36px;
+    padding: 0 12px;
+    border: 1px solid var(--line-2);
+    border-radius: 999px;
+    background: #ffffff;
+    font-size: 13px;
+    color: var(--link);
+  }
+
+  .edit:hover {
+    border-color: var(--hover-line);
+  }
+
+  .stepper li:not([data-status='done']) .edit {
+    display: none;
+  }
+
+  .main {
+    min-width: 0;
+  }
+
+  .panel {
     background: #ffffff;
     border: 1px solid var(--line);
     border-radius: 20px;
-    padding: 20px;
+    padding: 24px;
     display: flex;
     flex-direction: column;
-    gap: 16px;
-    scroll-margin-top: 84px;
+    gap: 20px;
+    transition:
+      opacity 220ms var(--ease-out),
+      transform 220ms var(--ease-out);
   }
 
-  .step-head {
+  .panel[hidden] {
+    display: none;
+  }
+
+  @starting-style {
+    .panel {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+  }
+
+  .panel-head {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-    min-height: 32px;
-  }
-
-  .step-head.stack {
     flex-direction: column;
-    align-items: flex-start;
-    gap: 4px;
+    gap: 6px;
   }
 
   h2 {
@@ -273,52 +540,51 @@ const results = diseases.map((disease) => {
     display: flex;
     align-items: center;
     gap: 10px;
-    font-size: 16px;
-    font-weight: 600;
+    font-size: 24px;
+    font-weight: 700;
+    scroll-margin-top: 96px;
+  }
+
+  h2:focus {
+    outline: none;
+  }
+
+  h2:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 4px;
   }
 
   .num {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 24px;
-    height: 24px;
+    width: 30px;
+    height: 30px;
     border-radius: 50%;
     background: var(--tint);
     color: var(--link-strong);
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 700;
   }
 
-  .step-note {
-    font-size: 13px;
-    color: var(--muted);
+  .panel-head p {
+    margin: 0;
+    font-size: 15px;
+    color: var(--text-2);
   }
 
-  .clear {
-    min-height: 36px;
-    padding: 0 12px;
-    border: 1px solid var(--line-2);
-    border-radius: 999px;
-    background: #ffffff;
-    font-size: 13px;
-    color: var(--text);
+  .region-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
   }
 
-  .steps :global(.finder-viewer) {
-    border-radius: 14px;
+  .region-layout :global(.finder-viewer) {
+    border-radius: 16px;
     overflow: hidden;
     border: 1px solid var(--line);
-  }
-
-  .steps :global(.finder-viewer .toolbar) {
-    left: 8px;
-    bottom: 8px;
-  }
-
-  .steps :global(.finder-viewer .viewer-credit) {
-    right: 8px;
-    bottom: 8px;
   }
 
   .picked {
@@ -356,10 +622,26 @@ const results = diseases.map((disease) => {
     pointer-events: none;
   }
 
-  .regions {
+  .region-list {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 14px;
+    max-height: var(--viewer-height);
+    overflow: auto;
+    padding-right: 4px;
+  }
+
+  .region-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
   }
 
   .chip-row {
@@ -369,7 +651,10 @@ const results = diseases.map((disease) => {
   }
 
   .region-chip,
-  .symptom-chip {
+  .symptom-chip,
+  .starters a {
+    display: inline-flex;
+    align-items: center;
     min-height: 44px;
     padding: 8px 14px;
     border: 1px solid var(--line-2);
@@ -386,16 +671,19 @@ const results = diseases.map((disease) => {
     border-radius: 10px;
   }
 
-  .symptom-chip {
+  .symptom-chip,
+  .starters a {
     border-radius: 999px;
   }
 
   .region-chip:hover,
-  .symptom-chip:hover {
+  .symptom-chip:hover,
+  .starters a:hover {
     border-color: var(--hover-line);
+    color: var(--ink);
   }
 
-  .region-chip[aria-pressed='true'] {
+  .region-chip[aria-current='true'] {
     border-color: var(--pain-strong);
     background: var(--pain-wash);
     color: var(--soon-ink);
@@ -412,46 +700,27 @@ const results = diseases.map((disease) => {
     display: none;
   }
 
-  .all-regions summary {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    font-size: 14px;
-    color: var(--link);
-    cursor: pointer;
-  }
-
-  .all-regions[open] summary {
-    margin-bottom: 4px;
-  }
-
-  .region-group {
+  .starters {
     display: flex;
     flex-direction: column;
-    gap: 6px;
-    margin-bottom: 12px;
-  }
-
-  .region-group > span {
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--muted);
+    gap: 8px;
+    padding-top: 16px;
+    border-top: 1px solid var(--tag);
   }
 
   .pain-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 12px;
   }
 
   .pain-card {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 6px;
-    min-height: 136px;
-    padding: 10px 8px 12px;
-    border-radius: 14px;
+    gap: 8px;
+    padding: 12px 10px 14px;
+    border-radius: 16px;
     border: 1px solid var(--line);
     background: #ffffff;
     color: var(--ink);
@@ -460,6 +729,11 @@ const results = diseases.map((disease) => {
       border-color 150ms var(--ease-out),
       background-color 150ms var(--ease-out),
       transform 100ms ease-out;
+  }
+
+  .pain-card :global(.pain-demo) {
+    width: 100%;
+    max-width: 200px;
   }
 
   .pain-card:hover {
@@ -477,19 +751,19 @@ const results = diseases.map((disease) => {
   }
 
   .pain-words {
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 600;
-    line-height: 1.4;
+    line-height: 1.45;
   }
 
   .pain-term {
-    display: none;
+    visibility: hidden;
     font-size: 12px;
     color: var(--muted);
   }
 
   .pain-card[aria-pressed='true'] .pain-term {
-    display: block;
+    visibility: visible;
   }
 
   .more {
@@ -502,11 +776,61 @@ const results = diseases.map((disease) => {
     color: var(--link);
   }
 
-  .results {
-    min-width: 0;
+  .more[hidden] {
+    display: none;
+  }
+
+  .actions {
     display: flex;
-    flex-direction: column;
-    gap: 16px;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 4px;
+  }
+
+  .primary,
+  .secondary {
+    min-height: 48px;
+    padding: 0 22px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    transition:
+      background-color 150ms var(--ease-out),
+      border-color 150ms var(--ease-out),
+      transform 100ms ease-out;
+  }
+
+  .primary {
+    border: 0;
+    background: var(--accent);
+    color: #ffffff;
+  }
+
+  .primary:hover {
+    background: var(--link-strong);
+  }
+
+  .primary:disabled {
+    background: var(--line-2);
+    color: var(--muted);
+    cursor: not-allowed;
+  }
+
+  .secondary {
+    border: 1px solid var(--line-2);
+    background: #ffffff;
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  .secondary:hover {
+    border-color: var(--hover-line);
+  }
+
+  .primary:active:not(:disabled),
+  .secondary:active {
+    transform: scale(0.98);
   }
 
   .results-head {
@@ -515,12 +839,6 @@ const results = diseases.map((disease) => {
     align-items: baseline;
     gap: 12px;
     flex-wrap: wrap;
-  }
-
-  h1 {
-    margin: 0;
-    font-size: 26px;
-    font-weight: 700;
   }
 
   .results-head span {
@@ -546,40 +864,35 @@ const results = diseases.map((disease) => {
   }
 
   .alarm[hidden],
-  .empty[hidden] {
+  .notice[hidden],
+  .result[hidden] {
     display: none;
   }
 
-  .empty {
-    padding: 40px 28px;
-    border-radius: 18px;
-    border: 1px dashed var(--line-3);
-    background: #ffffff;
-    color: var(--text);
+  .notice {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 20px;
+    border-radius: 14px;
+    background: var(--wash);
     font-size: 15px;
     line-height: 1.7;
+    color: var(--text);
   }
 
-  .empty p {
+  .notice p {
     margin: 0;
-    max-width: 34em;
-  }
-
-  .empty-title {
-    font-size: 18px;
-    font-weight: 700;
-    color: var(--ink);
-    margin-bottom: 6px !important;
   }
 
   .result-list {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 14px;
   }
 
   .result {
-    background: #ffffff;
     border: 1px solid var(--line);
     border-radius: 18px;
     padding: 22px 24px;
@@ -587,10 +900,6 @@ const results = diseases.map((disease) => {
     flex-direction: column;
     gap: 14px;
     transition: border-color 150ms var(--ease-out);
-  }
-
-  .result[hidden] {
-    display: none;
   }
 
   .result:hover {
@@ -613,10 +922,10 @@ const results = diseases.map((disease) => {
     flex-wrap: wrap;
   }
 
-  h3 {
-    margin: 0;
+  .result h3 {
     font-size: 20px;
     font-weight: 700;
+    color: var(--ink);
   }
 
   .match {
@@ -679,37 +988,114 @@ const results = diseases.map((disease) => {
     font-weight: 600;
   }
 
+  @media (max-width: 1080px) {
+    .region-layout {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .region-list {
+      max-height: none;
+      overflow: visible;
+    }
+  }
+
   @media (max-width: 900px) {
     .finder {
-      --viewer-height: 260px;
+      --viewer-height: 340px;
       grid-template-columns: minmax(0, 1fr);
-      padding-top: 16px;
-      gap: 16px;
-    }
-    .step {
-      padding: 16px;
-      border-radius: 16px;
+      padding-top: 12px;
+      padding-bottom: 96px;
       gap: 12px;
     }
-    .pain-grid {
-      display: flex;
+    .rail {
+      position: sticky;
+      top: 56px;
+      z-index: 2;
+      margin: 0 calc(-1 * var(--gutter));
+      padding: 8px var(--gutter);
+      background: rgb(245 249 252 / 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+      gap: 4px;
+    }
+    h1 {
+      font-size: 16px;
+    }
+    .rail-note {
+      display: none;
+    }
+    .stepper {
+      flex-direction: row;
+      gap: 6px;
       overflow-x: auto;
-      margin: 0 -16px;
-      padding: 0 16px 4px;
-      scroll-snap-type: x proximity;
       scrollbar-width: none;
     }
-    .pain-card {
+    .stepper li {
       flex: none;
-      width: 120px;
-      min-height: 0;
-      padding: 8px 6px 10px;
-      scroll-snap-align: start;
+      grid-template-columns: auto auto;
+      gap: 6px;
+      align-items: center;
+      padding: 6px 10px 6px 6px;
+      border-radius: 999px;
+      min-height: 44px;
     }
-    .pain-words {
+    .dot {
+      width: 24px;
+      height: 24px;
+      font-size: 12px;
+    }
+    .rail-body {
+      padding: 0;
+      flex-direction: row;
+      align-items: center;
+    }
+    .stepper li[data-status='done'] .rail-title,
+    .stepper li[data-status='upcoming'] .rail-title {
+      display: none;
+    }
+    .stepper li[data-status='done']:not(:has(.summary:not([hidden]))) .rail-title {
+      display: inline;
+    }
+    .rail-title {
+      font-size: 13px;
+      white-space: nowrap;
+    }
+    .thumb,
+    .mini-clips {
+      display: none;
+    }
+    .summary-text {
+      white-space: nowrap;
+      max-width: 9em;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .edit {
+      position: absolute;
+      inset: 0;
+      min-height: 0;
+      border: 0;
+      background: transparent;
+      color: transparent;
+      font-size: 0;
+    }
+    .panel {
+      padding: 16px;
+      border-radius: 16px;
+      gap: 16px;
+    }
+    h2 {
+      font-size: 20px;
+      scroll-margin-top: 140px;
+    }
+    .num {
+      width: 26px;
+      height: 26px;
       font-size: 13px;
     }
-    .regions > .chip-row {
+    .region-list {
+      gap: 10px;
+    }
+    .region-group .chip-row {
       flex-wrap: nowrap;
       overflow-x: auto;
       margin: 0 -16px;
@@ -719,15 +1105,33 @@ const results = diseases.map((disease) => {
     .region-chip {
       flex: none;
     }
-    h1 {
-      font-size: 20px;
+    .pain-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .pain-words {
+      font-size: 14px;
+    }
+    .actions {
+      position: sticky;
+      bottom: calc(68px + env(safe-area-inset-bottom));
+      z-index: 2;
+      margin: 0 -16px -16px;
+      padding: 12px 16px;
+      background: rgb(255 255 255 / 0.96);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--line);
+      border-radius: 0 0 16px 16px;
+    }
+    .actions .primary {
+      flex: 1;
     }
     .result {
       padding: 16px;
       border-radius: 16px;
       gap: 12px;
     }
-    h3 {
+    .result h3 {
       font-size: 18px;
     }
     .why {
