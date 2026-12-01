@@ -11,7 +11,8 @@
     "preview": "astro preview",
     "test": "vitest run",
     "check": "astro check && tsc --noEmit",
-    "model:build": "sh scripts/model/build.sh"
+    "model:build": "sh scripts/model/build.sh",
+    "check:model": "node scripts/model/check-model.mjs"
   },
   "dependencies": {
     "astro": "^7.4.13",

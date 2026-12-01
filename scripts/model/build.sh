@@ -15,3 +15,4 @@ unzip -o -q "$ZIP" "Z-Anatomy/Startup.blend" -d "$WORK"
 
 node scripts/model/build_index.mjs
 node scripts/model/derive_anchors.mjs
+node scripts/model/check-model.mjs
