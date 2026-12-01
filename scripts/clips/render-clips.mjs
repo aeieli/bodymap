@@ -1,14 +1,13 @@
 // Renders every pain type's loop and the body stills with the live 3D viewer, through /dev/clip/ in headless Chrome,
 // and writes public/clips/ and its manifest.json. Usage: npm run clips:build [-- --only id,id --out dir]
-import { spawn, spawnSync } from 'node:child_process';
 import { mkdtemp, mkdir, readdir, rename, rm, stat, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { chromium } from 'playwright-core';
 import { CLIP_BUDGET as BUDGET, clipManifestSchema } from '../../src/domain/clips.ts';
+import { fit, ROOT, run, startPreview } from '../lib/preview.mjs';
 
-const ROOT = resolve(import.meta.dirname, '../..');
 const PUBLIC = join(ROOT, 'public');
 const FFMPEG = '/opt/homebrew/bin/ffmpeg';
 const CWEBP = '/opt/homebrew/bin/cwebp';
@@ -27,29 +26,6 @@ const { values: args } = parseArgs({ options: { only: { type: 'string' }, out: {
 const only = args.only?.split(',');
 if (only && !args.out) throw new Error('--only renders a subset and needs --out <dir>; the manifest always covers every pain type.');
 
-function run(command, argv) {
-  const result = spawnSync(command, argv, { cwd: ROOT, stdio: ['ignore', 'pipe', 'pipe'], encoding: 'utf8' });
-  if (result.status !== 0) throw new Error(`${command} ${argv.join(' ')} failed:\n${result.stderr || result.stdout}`);
-  return result.stdout;
-}
-
-async function startPreview() {
-  const server = spawn('npx', ['astro', 'preview', '--host', '127.0.0.1', '--port', String(PORT)], {
-    cwd: ROOT,
-    stdio: 'ignore',
-  });
-  for (let attempt = 0; attempt < 100; attempt++) {
-    try {
-      if ((await fetch(`${ORIGIN}/dev/clip/`)).ok) return server;
-    } catch {
-      // Not listening yet.
-    }
-    await new Promise((done) => setTimeout(done, 200));
-  }
-  server.kill();
-  throw new Error(`astro preview did not answer on ${ORIGIN}`);
-}
-
 async function open(browser, query) {
   const page = await browser.newPage({ deviceScaleFactor: 2, viewport: { width: 1200, height: 1600 }, reducedMotion: 'no-preference' });
   await page.goto(`${ORIGIN}/dev/clip/?${query}`);
@@ -62,14 +38,6 @@ async function open(browser, query) {
 async function capture(page, t, file) {
   const url = await page.evaluate((time) => window.clipCapture.render(time), t);
   await writeFile(file, Buffer.from(url.slice(url.indexOf(',') + 1), 'base64'));
-}
-
-async function fit(ladder, budget, encode) {
-  for (const quality of ladder) {
-    const bytes = await encode(quality);
-    if (bytes <= budget) return { bytes, quality };
-  }
-  throw new Error(`Over budget (${budget} B) even at the last quality step ${ladder.at(-1)}`);
 }
 
 // bitexact keeps the WebM muxer from writing random track and segment ids, so a rebuild with no change changes no file.
@@ -163,7 +131,7 @@ async function sizeOf(dir) {
 async function main() {
   console.log('Building the site…');
   run('npx', ['astro', 'build']);
-  const server = await startPreview();
+  const { stop } = await startPreview(PORT, '/dev/clip/');
   const browser = await chromium.launch({ channel: 'chrome', headless: true });
   const scratch = await mkdtemp(join(tmpdir(), 'bodymap-clips-'));
   const out = args.out ? resolve(args.out) : join(PUBLIC, 'clips.next');
@@ -197,7 +165,7 @@ async function main() {
     await rename(out, live);
   } finally {
     await browser.close();
-    server.kill();
+    stop();
     await rm(scratch, { recursive: true, force: true });
     if (!args.out) await rm(join(PUBLIC, 'clips.next'), { recursive: true, force: true });
   }

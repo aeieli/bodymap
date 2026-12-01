@@ -1,0 +1,236 @@
+---
+// Renders one 1200x630 share card at a time for scripts/og/render-og.mjs; not linked from the site.
+// window.og.show(key) draws the card for 'site', 'disease/<id>' or 'symptom/<id>'. Open /dev/og/?card=<key> to look.
+import { clipPlan } from '../../client/viewer/clip-plan';
+import { DEPARTMENT_ZH } from '../../domain/departments';
+import { patternRegions } from '../../domain/pattern-regions';
+import { REGIONS } from '../../domain/regions';
+import { loadContent } from '../../domain/schema';
+import type { Pattern, RegionId } from '../../domain/types';
+import { symptomLanding } from '../../lib/landing';
+import { shortName } from '../../lib/names';
+import { symptomHeading } from '../../lib/seo';
+import { URGENCY_PLAIN } from '../../lib/urgency';
+
+interface Card {
+  /** Pieces the title may wrap between, so a line never breaks inside a word. */
+  title: string[];
+  lines: string[];
+  urgent: string | null;
+  regions: RegionId[];
+  pattern: Pattern | null;
+  /** Clip time of the pattern's poster moment. */
+  t: number;
+}
+
+const content = loadContent();
+const symptomById = new Map(content.symptoms.map((s) => [s.id, s]));
+const join = (list: readonly string[], n: number) => list.slice(0, n).join('、') + (list.length > n ? '等' : '');
+const cards: Record<string, Card> = {
+  site: { title: ['哪里不舒服？', '先看看身体在说什么'], lines: ['点人体查症状、挂号科室和检查'], urgent: null, regions: [], pattern: null, t: 0 },
+};
+for (const d of content.diseases) {
+  const pattern = d.pain[0]?.pattern ?? null;
+  cards[`disease/${d.id}`] = {
+    title: [shortName(d.zh)],
+    lines: [`常见：${join(d.symptoms.map((s) => symptomById.get(s.symptom)!.zh), 3)}`, `挂号：${d.departments.map((id) => DEPARTMENT_ZH[id]).join(' → ')}`],
+    urgent: d.urgency === 'emergency' ? URGENCY_PLAIN.emergency : null,
+    regions: pattern ? patternRegions(pattern) : [...d.regions],
+    pattern,
+    t: pattern ? clipPlan(pattern, REGIONS).posterSec : 0,
+  };
+}
+for (const s of content.symptoms) {
+  const page = symptomLanding(s, content);
+  const names = page.diseases.map((d) => shortName(d.zh));
+  cards[`symptom/${s.id}`] = {
+    title: [s.zh, symptomHeading(s).slice(s.zh.length)],
+    lines: [`可能和${join(names, 3)}有关`, `挂号：${join(page.departments.map((t) => DEPARTMENT_ZH[t.item.id]), 2)}`],
+    urgent: page.diseases.some((d) => d.urgency === 'emergency') ? '有的情况要马上急诊' : null,
+    regions: [...s.regions],
+    pattern: null,
+    t: 0,
+  };
+}
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>分享图渲染</title>
+  </head>
+  <body data-cards={JSON.stringify(cards)}>
+    <div class="card">
+      <div class="copy">
+        <div class="brand">
+          <svg width="44" height="44" viewBox="0 0 30 30" aria-hidden="true">
+            <circle cx="15" cy="15" r="14" fill="#E8F3FB"></circle>
+            <path d="M5 16h5l2.5-6 4 11 3-8 1.5 3H25" fill="none" stroke="#2B8FD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span>身体信号图鉴</span>
+        </div>
+        <div class="main">
+          <p class="urgent" data-urgent hidden></p>
+          <h1 data-title></h1>
+          <p class="line" data-line></p>
+          <p class="line" data-line></p>
+        </div>
+        <p class="url">bodymap.safafish.com</p>
+      </div>
+      <div class="stage">
+        <canvas></canvas>
+      </div>
+    </div>
+    <script>
+      import { BodyViewer, type ScriptedFrame } from '../../client/viewer/body-viewer';
+      import { clipFrame } from '../../client/viewer/clip-plan';
+      import type { Pattern, RegionId } from '../../domain/types';
+
+      interface Card {
+        title: string[];
+        lines: string[];
+        urgent: string | null;
+        regions: RegionId[];
+        pattern: Pattern | null;
+        t: number;
+      }
+
+      const cards = JSON.parse(document.body.dataset.cards!) as Record<string, Card>;
+      const canvas = document.querySelector('canvas')!;
+      const title = document.querySelector<HTMLElement>('[data-title]')!;
+      const lines = [...document.querySelectorAll<HTMLElement>('[data-line]')];
+      const urgent = document.querySelector<HTMLElement>('[data-urgent]')!;
+      const still: ScriptedFrame = { t: 0, input: { pressing: null, releasedAtSec: null }, press: 0 };
+      let frame = still;
+
+      async function start() {
+        const viewer = new BodyViewer();
+        await viewer.mount(canvas, { pattern: null, theme: 'light' });
+        // The hub keeps animating the live viewer, so the chosen frame is drawn again after every hub tick.
+        const hold = () => {
+          viewer.renderAt(frame);
+          requestAnimationFrame(hold);
+        };
+
+        async function show(key: string) {
+          const card = cards[key];
+          if (!card) throw new Error(`No card ${key}`);
+          title.replaceChildren(
+            ...card.title.map((part) => {
+              const span = document.createElement('span');
+              span.textContent = part;
+              return span;
+            }),
+          );
+          lines.forEach((line, i) => (line.textContent = card.lines[i] ?? ''));
+          urgent.hidden = !card.urgent;
+          urgent.textContent = card.urgent ?? '';
+          viewer.setPattern(card.pattern);
+          viewer.setHighlight(card.pattern ? [] : card.regions.map((region) => ({ region, level: 0.9 })));
+          await viewer.loaded();
+          viewer.frameNow(card.regions);
+          frame = card.pattern ? clipFrame(card.pattern, card.t) : still;
+          viewer.renderAt(frame);
+          await document.fonts.ready;
+          await new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
+        }
+
+        hold();
+        Object.assign(window, { og: { keys: Object.keys(cards), show } });
+        const asked = new URLSearchParams(location.search).get('card');
+        if (asked) await show(asked);
+      }
+
+      start().then(
+        () => (document.body.dataset.ready = 'true'),
+        (error: unknown) => (document.body.dataset.error = String(error)),
+      );
+    </script>
+    <style>
+      body {
+        margin: 0;
+        background: #ffffff;
+        font-family: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', system-ui, sans-serif;
+        color: #0f2a3d;
+      }
+
+      .card {
+        width: 1200px;
+        height: 630px;
+        display: grid;
+        grid-template-columns: 680px 520px;
+        overflow: hidden;
+      }
+
+      .copy {
+        padding: 56px 40px 48px 72px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+      }
+
+      .main {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      .urgent {
+        align-self: flex-start;
+        margin: 0;
+        padding: 6px 16px;
+        border-radius: 999px;
+        background: #c8352b;
+        color: #ffffff;
+        font-size: 22px;
+        font-weight: 600;
+      }
+
+      h1 {
+        margin: 0 0 6px;
+        font-size: 68px;
+        line-height: 1.15;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+      }
+
+      h1 :global(span) {
+        display: inline-block;
+      }
+
+      .line {
+        margin: 0;
+        font-size: 28px;
+        line-height: 1.4;
+        color: #33495a;
+      }
+
+      .url {
+        margin: 0;
+        font-size: 22px;
+        color: #1e6fb0;
+      }
+
+      .stage {
+        background: #e8f3fb;
+      }
+
+      canvas {
+        display: block;
+        width: 520px;
+        height: 630px;
+      }
+    </style>
+  </body>
+</html>
