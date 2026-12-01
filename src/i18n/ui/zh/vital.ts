@@ -43,7 +43,7 @@ export const vital = {
       /** {reading} is like 150/95, {band} a band label. */
       result: '{reading} 属于：{band}',
       split: '两个数落在不同档时，按高的那一档算。',
-      invalid: '请再看一下读数：填整数，高压比低压大，和血压计上显示的一样。',
+      invalid: '请再看一下读数：填整数，高压 60–300，低压 30–200，高压比低压大。',
     },
   },
 };

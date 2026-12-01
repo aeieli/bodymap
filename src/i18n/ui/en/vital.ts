@@ -41,7 +41,7 @@ export const vital: Dict['vital'] = {
       bottom: 'Bottom number (diastolic)',
       result: '{reading} is in: {band}',
       split: 'The two numbers fall in different bands; the higher band counts.',
-      invalid: 'Check the numbers: whole numbers, the top one larger, as a home monitor shows them.',
+      invalid: 'Check the numbers: whole numbers, top 60–300, bottom 30–200, the top one larger.',
     },
   },
 };

@@ -11,7 +11,7 @@ export function readingOf(systolic: number, diastolic: number): BloodPressure | 
 }
 
 // 150/95 anywhere in the text; 150 95 or 150-95 only as the whole text, since a dash or space also joins ranges and counts.
-const SLASHED = /(?<![\d.])(\d{2,3})\s*\/\s*(\d{2,3})(?![\d.%])/;
+const SLASHED = /(?<!\d|\d\.)(\d{2,3})\s*\/\s*(\d{2,3})(?!\d|\.\d|%)/;
 const BARE = /^\s*(\d{2,3})\s*[-\s]\s*(\d{2,3})\s*$/;
 
 /** The first blood pressure in what someone typed. The larger number is taken as the top one. */

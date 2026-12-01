@@ -61,7 +61,7 @@ const typed = new URLSearchParams(location.search).get('q')?.trim() || null;
 const reading = typed ? parseBloodPressure(typed) : null;
 if (reading) location.replace(href(`/vital/blood-pressure/?reading=${reading.systolic}/${reading.diastolic}`));
 const target = typed ? searchTarget(JSON.parse(document.getElementById('search-index')!.textContent!) as SearchEntry[], typed) : null;
-if (target && !target.startsWith(href('/find/'))) location.replace(target);
+if (!reading && target && !target.startsWith(href('/find/'))) location.replace(target);
 const params = new URLSearchParams(target ? target.slice(target.indexOf('?') + 1) : typed ? '' : location.search);
 const stepParam = params.get('step');
 let state: FlowState = initialFlow(parseFinderQuery(params, known), isStep(stepParam) ? stepParam : null);
@@ -157,7 +157,7 @@ function fillRegionPanel(region: RegionId) {
   const found = rankDiseases(diseasesForSex(), { region, painTypes: [], symptoms: [] });
   $<HTMLElement>('[data-rp-count]').textContent = found.length ? fill(t.regionCount, { n: found.length }) : '';
   const all = $<HTMLButtonElement>('[data-show-results]');
-  all.hidden = found.length <= REGION_DISEASES_SHOWN;
+  all.hidden = found.length <= REGION_DISEASES_SHOWN || state.furthest === 'results';
   all.textContent = fill(t.allConditions, { n: found.length });
   $<HTMLButtonElement>('[data-rp-next]').textContent = state.furthest === 'results' ? t.seeResults : t.nextPain;
   $<HTMLElement>('[data-rp-list]').replaceChildren(

@@ -6,6 +6,7 @@ describe('parseBloodPressure', () => {
   it('reads a reading written the usual ways, inside a question too', () => {
     expect(parseBloodPressure('150/95')).toEqual({ systolic: 150, diastolic: 95 });
     expect(parseBloodPressure('is 150/95 high?')).toEqual({ systolic: 150, diastolic: 95 });
+    expect(parseBloodPressure('My BP is 150/95.')).toEqual({ systolic: 150, diastolic: 95 });
     expect(parseBloodPressure('血压150／95高吗')).toEqual({ systolic: 150, diastolic: 95 });
     expect(parseBloodPressure('150 95')).toEqual({ systolic: 150, diastolic: 95 });
     expect(parseBloodPressure('150-95')).toEqual({ systolic: 150, diastolic: 95 });
@@ -21,6 +22,7 @@ describe('parseBloodPressure', () => {
 
   it('rejects text that is not a blood pressure', () => {
     expect(parseBloodPressure('180.50/80')).toBeNull();
+    expect(parseBloodPressure('150/95.5')).toBeNull();
     expect(parseBloodPressure('oxygen saturation 95-99%')).toBeNull();
     expect(parseBloodPressure('pain for 10 20 days')).toBeNull();
     expect(parseBloodPressure('colic')).toBeNull();
