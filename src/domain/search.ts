@@ -82,3 +82,11 @@ export function search(entries: readonly SearchEntry[], text: string, limit = 8)
     .slice(0, limit)
     .map((hit) => hit.entry);
 }
+
+/**
+ * Where /find/?q= sends a typed query: the closest entry's page, so a symptom opens the finder on it and a disease or
+ * pain term opens its own page. Null when nothing matches.
+ */
+export function searchTarget(entries: readonly SearchEntry[], text: string): string | null {
+  return search(entries, text, 1)[0]?.href ?? null;
+}

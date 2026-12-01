@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { CHAPTER_ZH, type ChapterId } from './chapters';
 import { loadContent } from './schema';
-import { buildSearchIndex, search } from './search';
+import { buildSearchIndex, search, searchTarget } from './search';
 
 const content = loadContent();
 const entries = buildSearchIndex(content, content.index, (id) => CHAPTER_ZH[id as ChapterId]);
@@ -36,5 +36,17 @@ describe('search', () => {
   it('returns nothing for blank input or text no entry contains', () => {
     expect(search(entries, '  ')).toEqual([]);
     expect(search(entries, '量子纠缠')).toEqual([]);
+  });
+});
+
+describe('searchTarget', () => {
+  it('opens the finder on a symptom someone typed in their own words', () => {
+    expect(searchTarget(entries, '右下腹痛了两天')).toBe('/find/?s=rlq-pain');
+    expect(searchTarget(entries, '右下腹痛')).toBe('/find/?s=rlq-pain');
+  });
+
+  it('opens a disease page for a disease name and gives up on gibberish', () => {
+    expect(searchTarget(entries, '肾结石')).toBe('/disease/kidney-stone/');
+    expect(searchTarget(entries, 'zzzz')).toBeNull();
   });
 });

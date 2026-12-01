@@ -1,5 +1,6 @@
 import { finderHref, parseFinderQuery, rankDiseases, type FinderDisease } from '../../domain/finder';
 import { flowReducer, hasPicks, initialFlow, isStep, STEPS, stepStatus, type FlowAction, type FlowState, type Step } from '../../domain/finder-flow';
+import { searchTarget, type SearchEntry } from '../../domain/search';
 import type { RegionId } from '../../domain/types';
 import type { PosterPoint } from '../../lib/poster';
 import { forSex, sexParam } from '../../domain/sex';
@@ -42,7 +43,12 @@ const miniClips = $$<HTMLVideoElement>('[data-mini]');
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 
 const name = (region: RegionId) => data.regions[region]?.name ?? region;
-const params = new URLSearchParams(location.search);
+// /find/?q= is the site search engines link to (the home page's SearchAction): a symptom opens here, anything else on
+// its own page, and a query that finds nothing opens step 1 with a note.
+const typed = new URLSearchParams(location.search).get('q')?.trim() || null;
+const target = typed ? searchTarget(JSON.parse(document.getElementById('search-index')!.textContent!) as SearchEntry[], typed) : null;
+if (target && !target.startsWith('/find/')) location.replace(target);
+const params = new URLSearchParams(target ? target.slice(target.indexOf('?') + 1) : typed ? '' : location.search);
 const stepParam = params.get('step');
 let state: FlowState = initialFlow(parseFinderQuery(params, known), isStep(stepParam) ? stepParam : null);
 let showAllSymptoms = false;
@@ -274,3 +280,4 @@ onSexChange(() => render());
 
 history.replaceState({ flow: state }, '', href(state));
 render();
+if (typed && !target) picked.textContent = `没找到“${typed}”，在身上点一下哪里不舒服，或者从右边选`;
