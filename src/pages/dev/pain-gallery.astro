@@ -1,0 +1,156 @@
+---
+// One 3D viewer per pattern kind with hand-written patterns; a visual check for Stage 4, not linked from the site.
+import BodyViewer from '../../components/BodyViewer.astro';
+import type { ViewName } from '../../client/viewer/framing';
+import type { Layers } from '../../client/viewer/layers';
+import type { Pattern } from '../../domain/types';
+
+interface Example {
+  title: string;
+  note: string;
+  pattern: Pattern;
+  layers?: Partial<Layers>;
+  view?: ViewName;
+}
+
+const examples: Example[] = [
+  {
+    title: 'radiate 放射痛',
+    note: '腰背 → 臀部 → 大腿后侧 → 小腿，沿坐骨神经走行。',
+    pattern: { kind: 'radiate', path: ['lower-back', 'buttock', 'thigh-back', 'calf'], travelSec: 2.4 },
+    layers: { nerves: true },
+  },
+  {
+    title: 'referred 牵涉痛',
+    note: '源头在心脏（左心室），疼痛出现在左胸和左上臂内侧。',
+    pattern: {
+      kind: 'referred',
+      source: 'chest-center',
+      sourceMesh: 'left_ventricle',
+      targets: ['chest-l', 'arm-l-inner'],
+      periodSec: 3,
+    },
+  },
+  {
+    title: 'colic 绞痛',
+    note: '右侧腰阵发，发作之间有间歇。',
+    pattern: { kind: 'colic', region: 'flank-r', periodSec: 5, restRatio: 0.45 },
+    layers: { organs: true },
+  },
+  {
+    title: 'migrate 转移痛',
+    note: '从脐周移到右下腹。',
+    pattern: { kind: 'migrate', from: 'periumbilical', to: 'rlq', durationSec: 6 },
+  },
+  {
+    title: 'rebound 反跳痛',
+    note: '按下时只有轻微不适，松开的一瞬间最痛。',
+    pattern: { kind: 'rebound', region: 'rlq' },
+  },
+  {
+    title: 'tender 压痛',
+    note: '不按不痛，按下才痛。',
+    pattern: { kind: 'tender', region: 'epigastrium' },
+  },
+  {
+    title: 'lancinate 刺痛（闪电样）',
+    note: '面颊到下颌，短促的电击样发作，间隔不规则。',
+    pattern: { kind: 'lancinate', path: ['temple', 'face-jaw'], meanGapSec: 1.6 },
+    layers: { nerves: true },
+    view: 'side',
+  },
+  {
+    title: 'squeeze 压榨痛',
+    note: '胸骨后一圈向内收紧。',
+    pattern: { kind: 'squeeze', region: 'chest-center', periodSec: 3 },
+  },
+  {
+    title: 'burn 烧灼痛',
+    note: '沿左胸侧一条皮节带，持续并轻微闪烁。',
+    pattern: { kind: 'burn', region: 'skin-dermatome', flicker: 0.6 },
+  },
+  {
+    title: 'spread 扩散痛',
+    note: '从头顶向四周扩散。',
+    pattern: { kind: 'spread', region: 'head', periodSec: 3, maxRadius: 0.16 },
+  },
+  {
+    title: 'pulse 搏动痛',
+    note: '太阳穴随心跳一下一下地跳痛，每分钟 72 次。',
+    pattern: { kind: 'pulse', region: 'temple', bpm: 72 },
+  },
+  {
+    title: 'steady 持续钝痛',
+    note: '腰背部持续存在，强度缓慢起伏。',
+    pattern: { kind: 'steady', region: 'lower-back', level: 0.7, breatheSec: 5 },
+  },
+];
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>疼痛动画样例</title>
+  </head>
+  <body>
+    <main>
+      <h1>疼痛动画样例</h1>
+      <p class="lede">每种动画一个三维视图。同一时间只有最显眼的一个在动，其余停在最强的一帧。</p>
+      <div class="grid">
+        {
+          examples.map(({ title, note, pattern, layers, view }) => (
+            <section id={pattern.kind}>
+              <h2>{title}</h2>
+              <BodyViewer pattern={pattern} layers={layers} view={view} caption={note} height="30rem" />
+            </section>
+          ))
+        }
+      </div>
+    </main>
+    <script>
+      const viewers: unknown[] = [];
+      Object.assign(window, { bodyViewers: viewers });
+      document.addEventListener('bodyviewer:ready', (event) => viewers.push((event as CustomEvent).detail));
+    </script>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, 'PingFang SC', 'Noto Sans SC', sans-serif;
+        line-height: 1.6;
+        color: light-dark(#1d2a36, #e3edf4);
+        background: light-dark(#ffffff, #0f1820);
+      }
+      main {
+        max-width: 76rem;
+        margin: 0 auto;
+        padding: 1.5rem 1rem 4rem;
+      }
+      h1 {
+        margin: 0;
+        font-size: 1.5rem;
+      }
+      .lede {
+        margin: 0.25rem 0 1.5rem;
+        color: light-dark(#52606d, #a3b4c2);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+        gap: 2rem 1.5rem;
+      }
+      h2 {
+        margin: 0;
+        font-size: 1.0625rem;
+      }
+      section :global(.body-viewer) {
+        margin-top: 0.5rem;
+      }
+    </style>
+  </body>
+</html>

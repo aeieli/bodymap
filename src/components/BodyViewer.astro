@@ -1,0 +1,384 @@
+---
+import type { ViewName } from '../client/viewer/framing';
+import { DEFAULT_LAYERS, type Layers } from '../client/viewer/layers';
+import { pressRegion } from '../client/viewer/playback';
+import { REGIONS } from '../domain/regions';
+import type { Pattern, RegionId } from '../domain/types';
+
+interface Props {
+  pattern?: Pattern | null;
+  focus?: readonly RegionId[];
+  layers?: Partial<Layers>;
+  /** Starting view; by default the view follows the sides of the pattern's regions. */
+  view?: ViewName;
+  /** Any CSS length for the 3D stage. */
+  height?: string;
+  caption?: string;
+  /** Text alternative for the canvas; defaults to the caption. */
+  label?: string;
+}
+
+const { pattern = null, focus = [], layers = {}, view, height = 'min(34rem, 72vh)', caption, label } = Astro.props;
+const initialLayers = { ...DEFAULT_LAYERS, ...layers };
+const pressId = pattern ? pressRegion(pattern) : null;
+const pressName = pressId ? REGIONS[pressId].zh : null;
+const views = [
+  ['front', '正面'],
+  ['back', '背面'],
+  ['side', '侧面'],
+] as const;
+const layerNames = [
+  ['skin', '皮肤'],
+  ['skeleton', '骨骼'],
+  ['organs', '器官'],
+  ['nerves', '神经'],
+  ['muscles', '肌肉'],
+] as const;
+const config = JSON.stringify({ pattern, focus, layers: initialLayers, view });
+---
+
+<figure class="body-viewer" data-body-viewer data-state="idle" data-config={config}>
+  <div class="stage" style={`--stage-height: ${height}`}>
+    <canvas class="gl" role="img" aria-label={label ?? caption ?? '三维人体模型'}></canvas>
+    <div class="placeholder" aria-hidden="true">
+      <svg viewBox="0 0 120 300" preserveAspectRatio="xMidYMid meet">
+        <ellipse cx="60" cy="22" rx="15" ry="18"></ellipse>
+        <rect x="53" y="38" width="14" height="12" rx="5"></rect>
+        <path d="M30 52 Q60 44 90 52 L86 140 Q60 150 34 140 Z"></path>
+        <path d="M30 54 L18 140 L26 142 L38 70 Z"></path>
+        <path d="M90 54 L102 140 L94 142 L82 70 Z"></path>
+        <path d="M36 140 L58 142 L54 288 L42 288 Z"></path>
+        <path d="M84 140 L62 142 L66 288 L78 288 Z"></path>
+      </svg>
+    </div>
+    <canvas class="fallback" width="640" height="520" data-patterns={JSON.stringify(pattern ? [pattern] : [])} hidden
+    ></canvas>
+    <p class="status" role="status" aria-live="polite"></p>
+  </div>
+
+  <div class="toolbar">
+    <div class="group" role="group" aria-label="视角">
+      {
+        views.map(([view, name]) => (
+          <button type="button" data-view={view} aria-pressed="false">
+            {name}
+          </button>
+        ))
+      }
+    </div>
+    <div class="group" role="group" aria-label="显示层">
+      {
+        layerNames.map(([layer, name]) => (
+          <button type="button" data-layer={layer} aria-pressed={initialLayers[layer] ? "true" : "false"}>
+            {name}
+          </button>
+        ))
+      }
+    </div>
+    {
+      pressName && (
+        <button type="button" class="press" data-press aria-pressed="false" aria-label={`按压${pressName}`}>
+          按压
+        </button>
+      )
+    }
+  </div>
+
+  {pressName && <p class="hint">按住{pressName}发光圈处再松开，或用“按压”按钮切换按下和松开。</p>}
+  {caption && <figcaption>{caption}</figcaption>}
+  <p class="attribution">
+    三维人体模型改编自 <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy">Z-Anatomy</a>（CC BY-SA
+    4.0），原始几何数据来自 BodyParts3D, © The Database Center for Life Science（CC BY 4.0）。<a
+      href="/models/LICENSE.txt">许可与署名</a
+    >
+  </p>
+</figure>
+
+<script>
+  import { mountBodyCanvas } from '../client/body-canvas';
+  import type { BodyViewerOptions, ViewName } from '../client/viewer/body-viewer';
+  import type { Layers } from '../client/viewer/layers';
+
+  type Config = Required<Pick<BodyViewerOptions, 'pattern' | 'focus'>> & { layers: Layers; view?: ViewName };
+
+  function fallback(figure: HTMLElement, message: string) {
+    figure.dataset.state = 'fallback';
+    figure.querySelector<HTMLElement>('.toolbar')!.hidden = true;
+    figure.querySelector<HTMLElement>('.hint')?.toggleAttribute('hidden', true);
+    figure.querySelector('.status')!.textContent = message;
+    const canvas = figure.querySelector<HTMLCanvasElement>('canvas.fallback')!;
+    canvas.hidden = false;
+    mountBodyCanvas(canvas, null);
+  }
+
+  async function start(figure: HTMLElement) {
+    const config = JSON.parse(figure.dataset.config!) as Config;
+    const canvas = figure.querySelector<HTMLCanvasElement>('canvas.gl')!;
+    const status = figure.querySelector('.status')!;
+    const pressButton = figure.querySelector<HTMLButtonElement>('[data-press]');
+    figure.dataset.state = 'loading';
+    status.textContent = '正在载入三维模型';
+
+    const { BodyViewer, webglAvailable } = await import('../client/viewer/body-viewer');
+    if (!webglAvailable()) {
+      fallback(figure, '这台设备无法显示三维模型，下面是平面示意图。');
+      return;
+    }
+    const viewer = new BodyViewer();
+    const showPress = (pressed: boolean) => {
+      if (!pressButton) return;
+      pressButton.setAttribute('aria-pressed', String(pressed));
+      pressButton.textContent = pressed ? '松开' : '按压';
+    };
+    try {
+      await viewer.mount(canvas, { ...config, onPressChange: showPress });
+    } catch (error) {
+      viewer.dispose();
+      fallback(figure, '三维模型载入失败，下面是平面示意图。');
+      throw error;
+    }
+
+    const viewButtons = [...figure.querySelectorAll<HTMLButtonElement>('[data-view]')];
+    const showView = () => {
+      for (const button of viewButtons) button.setAttribute('aria-pressed', String(button.dataset.view === viewer.view));
+    };
+    for (const button of viewButtons) {
+      button.addEventListener('click', () => {
+        viewer.setView(button.dataset.view as ViewName);
+        showView();
+      });
+    }
+    showView();
+
+    for (const button of figure.querySelectorAll<HTMLButtonElement>('[data-layer]')) {
+      button.addEventListener('click', () => {
+        const layer = button.dataset.layer as keyof Layers;
+        const on = !viewer.getLayers()[layer];
+        viewer.setLayers({ [layer]: on });
+        button.setAttribute('aria-pressed', String(on));
+      });
+    }
+
+    pressButton?.addEventListener('click', () => (viewer.pressed ? viewer.release() : viewer.press()));
+
+    status.textContent = '';
+    figure.dataset.state = 'ready';
+    figure.dispatchEvent(new CustomEvent('bodyviewer:ready', { detail: viewer, bubbles: true }));
+  }
+
+  // three.js and the model load only when a viewer comes near the viewport.
+  const nearby = new IntersectionObserver(
+    (entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        nearby.unobserve(entry.target);
+        void start(entry.target as HTMLElement);
+      }
+    },
+    { rootMargin: '400px 0px' },
+  );
+  for (const figure of document.querySelectorAll<HTMLElement>('[data-body-viewer]')) nearby.observe(figure);
+</script>
+
+<style>
+  .body-viewer {
+    --viewer-ink: light-dark(#1d2a36, #e3edf4);
+    --viewer-muted: light-dark(#52606d, #a3b4c2);
+    --viewer-line: light-dark(#d5e3ee, #2a3b4a);
+    --viewer-accent: light-dark(#1f6fa8, #7cc0ec);
+    --viewer-accent-wash: light-dark(#e6f2fa, #17324a);
+    --viewer-stage: light-dark(#ffffff, #0f1820);
+    --viewer-placeholder: light-dark(#e4eef5, #1c2a36);
+    margin: 1.5rem 0;
+    color: var(--viewer-ink);
+  }
+
+  .stage {
+    position: relative;
+    height: var(--stage-height);
+    border-radius: 0.75rem;
+    overflow: hidden;
+    background: var(--viewer-stage);
+    box-shadow: inset 0 0 0 1px var(--viewer-line);
+  }
+
+  canvas.gl {
+    display: block;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    cursor: grab;
+  }
+
+  canvas.gl:active {
+    cursor: grabbing;
+  }
+
+  [data-state='ready'] canvas.gl {
+    opacity: 1;
+  }
+
+  canvas.fallback {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: var(--viewer-stage);
+  }
+
+  .placeholder {
+    position: absolute;
+    inset: 8% 0 4%;
+    display: grid;
+    place-items: center;
+    pointer-events: none;
+    transition: opacity 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .placeholder svg {
+    height: 100%;
+    fill: var(--viewer-placeholder);
+    animation: breathe 1.6s ease-in-out infinite alternate;
+  }
+
+  [data-state='ready'] .placeholder,
+  [data-state='fallback'] .placeholder {
+    opacity: 0;
+  }
+
+  .status {
+    position: absolute;
+    inset: auto 0 0.75rem;
+    margin: 0;
+    text-align: center;
+    font-size: 0.875rem;
+    color: var(--viewer-muted);
+  }
+
+  .status:empty {
+    display: none;
+  }
+
+  [data-state='fallback'] .status {
+    inset: 0.75rem 0 auto;
+  }
+
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    align-items: center;
+    margin-top: 0.75rem;
+  }
+
+  .group {
+    display: inline-flex;
+    flex-wrap: wrap;
+    border: 1px solid var(--viewer-line);
+    border-radius: 0.5rem;
+    overflow: hidden;
+  }
+
+  button {
+    min-height: 2.25rem;
+    padding: 0 0.8rem;
+    border: 0;
+    font: inherit;
+    font-size: 0.875rem;
+    color: var(--viewer-muted);
+    background: transparent;
+    cursor: pointer;
+    transition:
+      background-color 150ms ease-out,
+      color 150ms ease-out;
+  }
+
+  .group button + button {
+    box-shadow: inset 1px 0 0 var(--viewer-line);
+  }
+
+  button:hover {
+    color: var(--viewer-ink);
+  }
+
+  button[aria-pressed='true'] {
+    color: var(--viewer-accent);
+    background: var(--viewer-accent-wash);
+    font-weight: 600;
+  }
+
+  button:focus-visible {
+    outline: 2px solid var(--viewer-accent);
+    outline-offset: -2px;
+  }
+
+  button:active {
+    transform: scale(0.97);
+  }
+
+  .press {
+    margin-left: auto;
+    min-width: 5.5rem;
+    border-radius: 0.5rem;
+    color: light-dark(#ffffff, #0f1820);
+    background: var(--viewer-accent);
+    font-weight: 600;
+  }
+
+  .press:hover {
+    color: light-dark(#ffffff, #0f1820);
+  }
+
+  .press[aria-pressed='true'] {
+    color: var(--viewer-accent);
+    background: var(--viewer-accent-wash);
+    box-shadow: inset 0 0 0 1px var(--viewer-accent);
+  }
+
+  .press:focus-visible {
+    outline-offset: 2px;
+  }
+
+  .hint,
+  figcaption {
+    margin: 0.5rem 0 0;
+    font-size: 0.9375rem;
+    color: var(--viewer-muted);
+  }
+
+  figcaption {
+    color: var(--viewer-ink);
+  }
+
+  .attribution {
+    margin: 0.5rem 0 0;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    color: var(--viewer-muted);
+  }
+
+  .attribution a {
+    color: inherit;
+  }
+
+  @keyframes breathe {
+    from {
+      opacity: 0.55;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .placeholder svg {
+      animation: none;
+    }
+    canvas.gl,
+    .placeholder {
+      transition: none;
+    }
+  }
+</style>

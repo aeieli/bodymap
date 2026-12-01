@@ -9,7 +9,19 @@ describe('viewFor', () => {
     expect(viewFor([REGIONS.rlq])).toBe('front');
     expect(viewFor([REGIONS['lower-back'], REGIONS.buttock, REGIONS['thigh-back'], REGIONS.calf])).toBe('back');
     expect(viewFor([REGIONS['chest-center'], REGIONS['arm-l-inner']])).toBe('front');
-    expect(viewFor([REGIONS['shoulder-l']])).toBe('front');
+    expect(viewFor([REGIONS.temple])).toBe('side');
+    expect(viewFor([REGIONS['skin-dermatome']])).toBe('side');
+  });
+
+  it('turns to the flank a two-sided region is on', () => {
+    expect(viewFor([REGIONS['flank-r']])).toBe('side');
+    expect(frameRegions([REGIONS['flank-r']], 1, FOV).azimuth).toBe(VIEW_AZIMUTH.right);
+    expect(frameRegions([REGIONS['shoulder-l']], 1, FOV).azimuth).toBe(VIEW_AZIMUTH.left);
+  });
+
+  it('faces front when two-sided regions sit on the body axis', () => {
+    expect(viewFor([REGIONS.head])).toBe('front');
+    expect(viewFor([REGIONS['whole-body']])).toBe('front');
   });
 });
 
@@ -45,7 +57,16 @@ describe('frameRegions', () => {
   });
 
   it('honours an explicit view', () => {
-    expect(frameRegions([REGIONS.rlq], 1, FOV, 'side').azimuth).toBe(VIEW_AZIMUTH.side);
+    expect(frameRegions([REGIONS.rlq], 1, FOV, 'side').azimuth).toBe(VIEW_AZIMUTH.right);
+    expect(frameRegions([REGIONS.rlq], 1, FOV, 'back').azimuth).toBe(VIEW_AZIMUTH.back);
+  });
+
+  it('keeps a region at the crown or the sole framed on the body', () => {
+    const head = frameRegions([REGIONS.head], 1, FOV);
+    const visibleHalfHeight = (head.distance / 1.4) * Math.tan((FOV * Math.PI) / 360);
+    expect(head.target[1] + visibleHalfHeight).toBeLessThan(1.75);
+    const heel = frameRegions([REGIONS.heel], 1, FOV);
+    expect(heel.target[1] - (heel.distance / 1.4) * Math.tan((FOV * Math.PI) / 360)).toBeGreaterThan(-0.04);
   });
 
   it('frames the whole body when nothing is focused', () => {
