@@ -2,8 +2,9 @@ import type { ChapterId } from '../../../domain/chapters';
 import type { DepartmentId } from '../../../domain/departments';
 import type { Facing, RegionGroupId } from '../../../domain/finder-regions';
 import type { PainGroupId } from '../../../domain/pain-groups';
+import type { PainLevelBand } from '../../../domain/pain-course';
 import type { Sex } from '../../../domain/sex';
-import type { RegionId, SymptomGroup, Urgency, VitalBand } from '../../../domain/types';
+import type { Duration, Onset, RegionId, SymptomGroup, Urgency, VitalBand } from '../../../domain/types';
 import type { Section } from '../../../components/site/nav';
 
 // Names for the ids the domain uses. Region names are the words a person uses for their own body, not a textbook's.
@@ -155,6 +156,24 @@ export const terms = {
     soon: '一两天内看医生',
     routine: '普通门诊、长期管理',
   } satisfies Record<Urgency, string> as Record<Urgency, string>,
+  /** The three bands of the 0-10 pain level, by what the pain stops you doing. */
+  painLevel: {
+    mild: '还能正常做事，只是分心',
+    moderate: '影响干活和睡觉',
+    severe: '什么都做不了，坐不住也躺不住',
+  } satisfies Record<PainLevelBand, string> as Record<PainLevelBand, string>,
+  onset: {
+    sudden: '几秒到几分钟内就到最痛',
+    hours: '几个小时里越来越重',
+    gradual: '几天以上慢慢出现',
+  } satisfies Record<Onset, string> as Record<Onset, string>,
+  duration: {
+    minutes: '不到一小时',
+    hours: '几个小时',
+    days: '1–3 天',
+    weeks: '一周以上',
+    months: '一个月以上，反反复复',
+  } satisfies Record<Duration, string> as Record<Duration, string>,
   nav: {
     region: '按部位',
     symptom: '按症状',

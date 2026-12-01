@@ -146,6 +146,23 @@ export const terms: Dict['terms'] = {
     soon: 'See a doctor within a day or two',
     routine: 'Routine appointments and long-term care',
   },
+  painLevel: {
+    mild: 'You can carry on, but it distracts you',
+    moderate: 'It gets in the way of work and sleep',
+    severe: "You can't do anything, and can't sit or lie still",
+  },
+  onset: {
+    sudden: 'At its worst within seconds to minutes',
+    hours: 'Got worse over a few hours',
+    gradual: 'Came on slowly over days or longer',
+  },
+  duration: {
+    minutes: 'Less than an hour',
+    hours: 'A few hours',
+    days: '1 to 3 days',
+    weeks: 'More than a week',
+    months: 'Coming back for more than a month',
+  },
   nav: {
     region: 'By body part',
     symptom: 'By symptom',
