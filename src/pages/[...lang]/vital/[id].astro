@@ -204,27 +204,39 @@ const bands = vital.bands.map((b) => ({
     const top = check.querySelector<HTMLInputElement>('[data-top]')!;
     const bottom = check.querySelector<HTMLInputElement>('[data-bottom]')!;
     const result = check.querySelector<HTMLElement>('[data-check-result]')!;
-    const update = () => {
-      result.hidden = !top.value || !bottom.value;
+    // While a number is still being typed (the 9 on the way to 95) it is not wrong yet: the line keeps its last answer,
+    // and says the reading is invalid only once the field is left.
+    const update = (committed: boolean) => {
+      if (!top.value || !bottom.value) {
+        result.hidden = true;
+        return;
+      }
       const typed = readingOf(Number(top.value), Number(bottom.value));
       if (!typed) {
+        if (!committed) return;
         result.textContent = text.invalid;
+        result.dataset.invalid = 'true';
+        result.hidden = false;
         return;
       }
       const { band, split } = gradeBloodPressure(typed);
       result.textContent = `${fill(text.result, { reading: `${typed.systolic}/${typed.diastolic}`, band: text.bands[band]! })}${split ? ` ${text.split}` : ''}`;
+      result.dataset.invalid = 'false';
+      result.hidden = false;
       current = band;
       void show();
     };
     check.addEventListener('submit', (event) => event.preventDefault());
-    top.addEventListener('input', update);
-    bottom.addEventListener('input', update);
+    for (const field of [top, bottom]) {
+      field.addEventListener('input', () => update(false));
+      field.addEventListener('change', () => update(true));
+    }
     // A reading typed into the site search arrives as ?reading=150/95.
     const arrived = parseBloodPressure(new URLSearchParams(location.search).get('reading') ?? '');
     if (arrived) {
       top.value = String(arrived.systolic);
       bottom.value = String(arrived.diastolic);
-      update();
+      update(true);
     }
   }
 </script>
@@ -353,6 +365,19 @@ const bands = vital.bands.map((b) => ({
     font-size: 15px;
     font-weight: 600;
     color: var(--ink);
+    transition:
+      opacity var(--dur-base) var(--ease-out),
+      color var(--dur-fast) var(--ease-out);
+  }
+
+  @starting-style {
+    .check-result {
+      opacity: 0;
+    }
+  }
+
+  .check-result[data-invalid='true'] {
+    color: var(--red-ink);
   }
 
   .check-result[hidden] {
@@ -387,8 +412,8 @@ const bands = vital.bands.map((b) => ({
     background: #ffffff;
     text-align: left;
     transition:
-      border-color 150ms var(--ease-out),
-      background-color 150ms var(--ease-out);
+      border-color var(--dur-fast) var(--ease-out),
+      background-color var(--dur-fast) var(--ease-out);
   }
 
   .band:hover {
