@@ -21,7 +21,8 @@ const PLAIN_NAMES: Partial<Record<RegionId, string>> = {
   epigastrium: '上腹（心窝）',
   periumbilical: '肚脐周围',
   suprapubic: '小肚子正中',
-  'lower-back': '后腰',
+  'upper-back': '上背（两肩胛之间）',
+  'lower-back': '下背和后腰',
   buttock: '屁股',
   'thigh-back': '大腿后面',
   knee: '膝盖',
@@ -39,12 +40,12 @@ export function regionName(id: RegionId): string {
 // The finder's region list, grouped the way people scan their own body, top to bottom. Every region appears once.
 export const REGION_GROUPS: readonly { zh: string; regions: readonly RegionId[] }[] = [
   { zh: '头和脖子', regions: ['head', 'forehead', 'temple', 'occiput', 'eye', 'ear', 'face-jaw', 'throat', 'neck'] },
-  { zh: '胸和背', regions: ['chest-center', 'chest-l', 'chest-r', 'upper-back', 'skin-dermatome'] },
+  { zh: '胸口', regions: ['chest-center', 'chest-l', 'chest-r'] },
   { zh: '肚子', regions: ['epigastrium', 'ruq', 'luq', 'periumbilical', 'rlq', 'llq', 'suprapubic', 'groin'] },
-  { zh: '腰和屁股', regions: ['flank-l', 'flank-r', 'lower-back', 'buttock'] },
+  { zh: '背和腰', regions: ['upper-back', 'lower-back', 'flank-l', 'flank-r', 'buttock'] },
   { zh: '肩膀和手', regions: ['shoulder-l', 'shoulder-r', 'arm-l-inner', 'arm-r', 'elbow', 'wrist-hand-l', 'wrist-hand-r'] },
   { zh: '腿和脚', regions: ['thigh-back', 'knee', 'calf', 'ankle-foot', 'heel'] },
-  { zh: '全身', regions: ['whole-body'] },
+  { zh: '皮肤和全身', regions: ['skin-dermatome', 'whole-body'] },
 ];
 
 /** Which side of the body the camera looks at: +x is the body's left, so 'left' looks at the body from +x. */

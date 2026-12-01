@@ -47,6 +47,14 @@ describe('finder region list', () => {
     expect(regionsForView('back', 'female').heading).toBe('背面能看到的部位');
   });
 
+  it('keeps the upper and lower back together under one heading', () => {
+    for (const sex of SEXES) {
+      const back = regionsForView('back', sex).groups.find((g) => g.regions.includes('upper-back'));
+      expect(back?.regions, sex).toEqual(expect.arrayContaining<RegionId>(['upper-back', 'lower-back', 'flank-l', 'flank-r', 'buttock']));
+    }
+    expect(regionName('lower-back')).toMatch(/下背/);
+  });
+
   it('shows one flank from the side: the two-sided regions on that side and those that stand for either side', () => {
     expect(shown('left')).toEqual(expect.arrayContaining<RegionId>(['shoulder-l', 'flank-l', 'wrist-hand-l', 'temple', 'elbow', 'head']));
     expect(shown('left')).not.toEqual(expect.arrayContaining<RegionId>(['shoulder-r']));
