@@ -88,7 +88,13 @@
 - 搜索的别名按语言提供；结构化数据、OG 标题、页面标题、描述按语言输出。
 - `check:pages` 覆盖两种语言全部页面；百度推送脚本只推 `/zh/`。
 **Tests**: 语言注册表派生的路由齐全；每个内容 id 在每种已启用语言都有全部文本字段；hreflang 互指且对称；提示条逻辑（偏好、已选、无对应页不弹）的单元测试；浏览器里英文根页、中文页、提示条实测。
-**Status**: Not Started
+**Status**: Complete。
+- 结构：语言注册表 `src/i18n/locales.ts`；界面词典 `src/i18n/ui/<语言>/*.ts`（中文为源，`Dict = typeof zh`，缺键 `npm run check` 和 `src/i18n/ui.test.ts` 都会失败）；内容覆盖 `src/content/i18n/<语言>/*.json`，由 `src/i18n/content.ts` 套在中文记录上，缺 id、缺字段、列表长度不符、非中文页用 msdmanuals.cn 链接、大白话超长都会让构建和测试失败；标题描述 `src/i18n/seo/<语言>.ts`；页面在 `src/pages/[...lang]/`。加语言的步骤见 `docs/i18n.md`。
+- 英文内容：47 种病、70 个症状、26 种疼痛、10 项数值、56 项检查全部有英文；默沙东链接换成 msdmanuals.com 同路径页面，`scripts/content/map-msd-en.mjs` 逐个确认存在（`research/msd-en-map.json`，165 个全部存在）。`docs/medical-review.md` 末尾列出全部英文，标为待医生审核；译者存疑处在 `docs/i18n.md`。
+- 提示条：`src/i18n/suggest.ts`（纯函数，有测试）+ `src/client/lang.ts`；与 safafish.com 同一个 localStorage 键 `safafish_lang`。页头有语言菜单，切换时保留查询参数。
+- SEO：每页 `<html lang>`、本语言 canonical、hreflang（含 x-default→英文）、`og:locale`；sitemap 按语言和类型拆分，每条带 `xhtml:link`；`check:pages` 按语言检查长度、html lang、hreflang 互指、跨语言链接；百度推送只推 `/zh/`。共 484 个公开网址。
+- 浏览器实测（Chrome，1440 和 390）：中文浏览器打开英文页出提示条，关闭后刷新和换页都不再出现；点提示条进中文页并保留查询参数；英文浏览器在中文页看到英文提示条；法语浏览器不出提示条；按症状查四步在两种语言下走通，链接和地址都留在本语言；16 个页面无横向溢出、无控制台错误。中文页可见文字与改动前逐页比对一致（唯一差别是疼痛术语页面包屑原来误显示分组 id，已修正）。
+- 未做：分享图仍是中文一套，两种语言共用，按语言渲染放到 Stage 9；身体数值的分段和设备沿用中国指南和国内设备，英文页是否改用 NHS/AHA 口径待医学审核决定；英文未经医生审核。
 
 ## Stage 8: 部位细分与内容扩充
 **Goal**: 背部不再只有两个区；人体模型里已有、但没有部位使用的皮肤分区补成部位；补上目前空着或只有一种病的部位的常见病。
