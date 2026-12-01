@@ -1,0 +1,488 @@
+[
+  {
+    "id": "radiating-pain",
+    "zh": "放射痛",
+    "en": "Radiating pain (radicular pain)",
+    "definition": "神经根或神经干受到压迫或刺激时，疼痛除在受刺激处出现外，还沿该神经的走行向远端传到它支配的区域。",
+    "mechanism": "神经根或神经干本身被压、被牵拉或发炎，沿这根神经传上去的信号被大脑当成来自整条神经末梢的分布区，所以疼痛像沿一条线往下走。咳嗽、打喷嚏、弯腰等升高椎管内压力或牵拉神经的动作会诱发或加重。",
+    "examples": ["腰椎间盘突出症（坐骨神经痛）", "颈椎病神经根型（颈肩部痛向上肢、手指放射）", "腰椎管狭窄", "梨状肌综合征"],
+    "animation": {
+      "origin": "lower-back",
+      "path": ["lower-back", "buttock", "thigh-back", "calf", "ankle-foot"],
+      "pattern": "traveling-wave：起点持续低亮，叠加沿路径向远端扫过的亮带；可设为咳嗽/弯腰触发一次扫过",
+      "periodSec": 1.5,
+      "intensity": {"base": 0.4, "peak": 0.9, "curve": "起点常亮0.4；亮带从起点出发约1.5秒到足部，经过处峰值0.9，远端略降到0.7；尾迹0.5秒内衰减"},
+      "visual": "沿坐骨神经走行的细线状亮带（带拖尾），不是整片发光。颈椎版本路径：neck -> shoulder-l -> arm-l-inner -> elbow -> wrist-hand-l"
+    },
+    "sources": ["《神经病学》人民卫生出版社 感觉障碍章节（局部痛/放射痛/扩散痛/牵涉痛分类）[未在线核对原文]", "https://en.wikipedia.org/wiki/Referred_pain（放射痛与牵涉痛的区别）"],
+    "unverified": ["本条中文定义按《神经病学》教材通行表述改写，未能在线取得教材原文核对"]
+  },
+  {
+    "id": "referred-pain",
+    "zh": "牵涉痛",
+    "en": "Referred pain",
+    "definition": "内脏或深部组织有病变，疼痛却出现在远离病变器官、由同一脊髓节段支配的体表区域。",
+    "mechanism": "内脏的痛觉纤维少，且与某片皮肤的感觉纤维汇入同一批脊髓后角神经元（会聚-投射学说）。大脑平时很少收到内脏的信号，于是把这股信号错认为来自那片皮肤。在牵涉区按压通常不会让疼痛加重，这一点可用来与局部病变区分。",
+    "examples": ["心绞痛/心肌梗死（左肩、左上臂内侧、颈部、下颌痛）", "胆囊炎（右肩、右肩胛下角痛）", "膈肌受刺激（肩部痛，脾破裂时左肩痛即 Kehr 征）", "肾/输尿管结石（腹股沟、会阴痛）", "急性阑尾炎早期（脐周痛）", "髋关节病变（膝部痛）"],
+    "animation": {
+      "origin": "chest-center",
+      "path": ["chest-center", "shoulder-l", "arm-l-inner", "face-jaw"],
+      "pattern": "jump：病变器官处在体内暗亮，牵涉区在体表同时亮起；两处之间不画连续的移动亮带",
+      "periodSec": 0,
+      "intensity": {"base": 0.3, "peak": 0.8, "curve": "器官处保持0.3（深部、模糊）；牵涉区跟随器官痛的强弱变化，峰值0.8；按压牵涉区不升高"},
+      "visual": "体内深层模糊辉光 + 体表牵涉区清晰发光，两处可用一条虚线或节段标签连接，提示‘信号走同一节段’。具体器官映射见 variants",
+      "variants": [
+        {"organ": "heart", "zh": "心脏（心绞痛/心梗）", "origin": "chest-center", "targets": ["chest-center", "shoulder-l", "arm-l-inner", "neck", "face-jaw", "epigastrium", "upper-back"], "segment": "T1-T5（上臂尺侧对应C8-T1）"},
+        {"organ": "diaphragm-central", "zh": "膈肌中央部（膈神经）", "origin": "chest-center", "targets": ["shoulder-r", "shoulder-l", "neck"], "segment": "C3-C5"},
+        {"organ": "gallbladder-liver", "zh": "胆囊/肝", "origin": "ruq", "targets": ["ruq", "shoulder-r", "upper-back"], "segment": "T7-T9；经膈神经至C3-C5"},
+        {"organ": "spleen", "zh": "脾（破裂出血刺激膈肌，Kehr征）", "origin": "luq", "targets": ["shoulder-l"], "segment": "C3-C5"},
+        {"organ": "stomach-duodenum", "zh": "胃/十二指肠", "origin": "epigastrium", "targets": ["epigastrium", "upper-back"], "segment": "T6-T9"},
+        {"organ": "pancreas", "zh": "胰腺", "origin": "epigastrium", "targets": ["epigastrium", "luq", "upper-back", "lower-back"], "segment": "T6-T10；呈腰带状向背部"},
+        {"organ": "esophagus", "zh": "食管", "origin": "chest-center", "targets": ["chest-center", "throat", "epigastrium"], "segment": "T4-T6"},
+        {"organ": "appendix-early", "zh": "阑尾（早期）", "origin": "rlq", "targets": ["periumbilical", "epigastrium"], "segment": "T10"},
+        {"organ": "small-intestine", "zh": "小肠", "origin": "periumbilical", "targets": ["periumbilical"], "segment": "T9-T11"},
+        {"organ": "colon", "zh": "结肠", "origin": "llq", "targets": ["suprapubic", "llq", "rlq"], "segment": "T10-L1"},
+        {"organ": "kidney-ureter", "zh": "肾/输尿管", "origin": "flank-l", "targets": ["flank-l", "llq", "groin"], "segment": "T10-L1"},
+        {"organ": "bladder", "zh": "膀胱", "origin": "suprapubic", "targets": ["suprapubic", "groin"], "segment": "T11-L2, S2-S4"},
+        {"organ": "uterus", "zh": "子宫", "origin": "suprapubic", "targets": ["suprapubic", "lower-back"], "segment": "T10-L1, S2-S4"},
+        {"organ": "ovary", "zh": "卵巢", "origin": "llq", "targets": ["periumbilical", "llq"], "segment": "T10-T11"},
+        {"organ": "lung-apex", "zh": "肺尖部肿瘤（Pancoast）", "origin": "chest-l", "targets": ["shoulder-l", "arm-l-inner"], "segment": "C8-T1（属臂丛受侵，严格说是神经性放射痛）"},
+        {"organ": "hip", "zh": "髋关节", "origin": "groin", "targets": ["groin", "knee"], "segment": "L2-L4（闭孔神经/股神经）"}
+      ]
+    },
+    "sources": ["https://en.wikipedia.org/wiki/Referred_pain", "https://www.physiotutors.com/zh/wiki/referred-pain-explained/", "https://statpearls.com/point-of-care/895（Visceral Afferent Fibers and Pain；页面403，仅从检索摘要确认心绞痛→胸部与左上臂）", "《诊断学》第9版 症状学 胸痛/腹痛 [未在线核对原文]"],
+    "unverified": ["IASP 术语表没有收录 referred pain 的正式定义（Wikipedia 也指出这一点）", "variants 中的脊髓节段编号来自通行解剖学教材记忆，各教材略有出入，未逐条在线核对"]
+  },
+  {
+    "id": "spreading-pain",
+    "zh": "扩散痛",
+    "en": "Spreading pain",
+    "definition": "某一神经分支受刺激时，疼痛不只停在该分支支配区，还扩散到同一神经其他分支或邻近神经的支配区。",
+    "mechanism": "同一神经的各分支在神经节和脊髓里相邻，强刺激使相邻的神经元也被兴奋（脊髓内兴奋扩散、中枢敏化），疼痛范围随之变大、边界变模糊。与放射痛的区别：放射痛沿一条神经呈线状向远端走；扩散痛从一点向四周晕开。",
+    "examples": ["三叉神经某一支受刺激，疼痛扩散到同侧其他分支区域", "手指远端外伤，疼痛扩散到整个手和前臂", "牙痛扩散到同侧耳、颞部"],
+    "animation": {
+      "origin": "face-jaw",
+      "path": ["face-jaw", "ear", "temple"],
+      "pattern": "constant + spreading ring：疼痛加重时范围向外扩大，减轻时回缩",
+      "periodSec": 6,
+      "intensity": {"base": 0.5, "peak": 0.85, "curve": "中心0.85不变；扩散区随一个6秒的慢周期从0.2升到0.6再回落，边界呈柔和渐变"},
+      "visual": "以起点为中心向外扩张的模糊光晕（ring spreading），边缘柔，不形成线条"
+    },
+    "sources": ["《神经病学》人民卫生出版社 感觉障碍章节 [未在线核对原文]"],
+    "unverified": ["‘扩散痛’作为与局部痛/放射痛/牵涉痛并列的术语出自国内神经病学教材，在线检索未找到教材原文或英文权威对应定义（IASP 无此条），定义与举例按记忆中的教材表述改写"]
+  },
+  {
+    "id": "tenderness",
+    "zh": "压痛",
+    "en": "Tenderness",
+    "definition": "医生用手按压某处时病人感到疼痛，是体格检查发现的体征，不是自发痛。",
+    "mechanism": "按压使发炎、肿胀或受损的组织受力变形，激活局部已被炎症致敏的痛觉感受器。压痛点通常就在病变器官的体表投影处，因此对定位很有用。",
+    "examples": ["急性阑尾炎：麦氏点（右下腹）压痛", "急性胆囊炎：Murphy 征阳性（右上腹按压时深吸气中止）", "消化性溃疡：上腹部压痛", "肋软骨炎：胸壁局部压痛"],
+    "animation": {
+      "origin": "rlq",
+      "path": ["rlq"],
+      "pattern": "trigger-press：用户在区域上按下时出现，按压越久/越用力越亮，松开后0.5秒内回落",
+      "periodSec": 0,
+      "intensity": {"base": 0.0, "peak": 0.8, "curve": "未按压时为0；按下后0.3秒内线性升到与按压力成正比的值（上限0.8）；松开后0.5秒指数衰减到0"},
+      "visual": "按压点出现手指图标 + 局部圆形光斑，光斑大小约为手指接触面积的1.5倍"
+    },
+    "sources": ["《诊断学》第9版 腹部检查·压痛与反跳痛 [未在线核对原文]"],
+    "unverified": []
+  },
+  {
+    "id": "rebound-tenderness",
+    "zh": "反跳痛",
+    "en": "Rebound tenderness (Blumberg sign)",
+    "definition": "手指按压腹部出现压痛后稍停片刻，再突然抬手，此时疼痛骤然加剧。",
+    "mechanism": "突然抬手时腹壁和腹膜迅速弹回，牵动已发炎的壁腹膜。壁腹膜由体神经支配，定位准、痛感锐，所以反跳痛提示炎症已累及腹膜。压痛、反跳痛加腹肌紧张合称腹膜刺激征。",
+    "examples": ["急性阑尾炎合并局限性腹膜炎（右下腹）", "消化道穿孔致弥漫性腹膜炎（全腹）", "宫外孕破裂腹腔出血"],
+    "animation": {
+      "origin": "rlq",
+      "path": ["rlq", "periumbilical", "llq", "suprapubic"],
+      "pattern": "trigger-release：按下时轻度亮起；松手瞬间出现尖峰；弥漫性腹膜炎时尖峰以环形扩散到全腹",
+      "periodSec": 0,
+      "intensity": {"base": 0.0, "peak": 1.0, "curve": "按压中0.4；松开后0.1秒内跳到1.0，随后1.5秒衰减回0；局限型只在origin，弥漫型沿path依次扩散"},
+      "visual": "松手瞬间的白色闪光 + 向外扩散的环（ring spreading），按压期只有暗红光斑"
+    },
+    "sources": ["《诊断学》第9版 腹部检查·压痛与反跳痛 [未在线核对原文]"],
+    "unverified": []
+  },
+  {
+    "id": "percussion-tenderness",
+    "zh": "叩击痛",
+    "en": "Percussion tenderness (e.g. costovertebral angle tenderness)",
+    "definition": "医生用拳或手指叩击某一部位时引出深部疼痛，常用于检查肾区、肝区和脊柱。",
+    "mechanism": "叩击产生的震动传到深部发炎或肿胀的器官（如肾盂、肝包膜），使其受牵拉而痛。体表皮肤本身无病变，所以轻触不痛、叩击才痛。",
+    "examples": ["急性肾盂肾炎、肾结石：肾区（肋脊角）叩击痛", "肝脓肿、肝炎：肝区叩击痛", "脊柱结核、椎体骨折：棘突叩击痛"],
+    "animation": {
+      "origin": "flank-r",
+      "path": ["flank-r"],
+      "pattern": "trigger-tap：每次叩击出现一次短促闪痛",
+      "periodSec": 0,
+      "intensity": {"base": 0.0, "peak": 0.85, "curve": "叩击瞬间0.05秒升到0.85，0.3秒内衰减；连续叩击时每次峰值相同"},
+      "visual": "拳头图标落下时出现一圈由体表向体内收缩的震波，深部器官（肾）短暂亮起"
+    },
+    "sources": ["《诊断学》第9版 肾区叩击痛 [未在线核对原文]"],
+    "unverified": []
+  },
+  {
+    "id": "colic",
+    "zh": "绞痛",
+    "en": "Colic (colicky pain)",
+    "definition": "空腔器官（肠、输尿管等）因梗阻或平滑肌强烈收缩引起的阵发性剧痛，一阵阵加重又缓解。",
+    "mechanism": "管道被结石或粘连堵住时，上游平滑肌一阵阵用力收缩想把内容物推过去，每次收缩时管壁张力骤增，疼痛随之达到高峰，收缩间歇疼痛减轻但不一定消失。",
+    "examples": ["肾/输尿管结石（腰部绞痛向下腹、腹股沟、会阴放射）", "机械性肠梗阻（脐周阵发性绞痛）", "胆道结石（右上腹；注意‘胆绞痛’多为持续性而非真正阵发）", "肠痉挛"],
+    "animation": {
+      "origin": "flank-l",
+      "path": ["flank-l", "llq", "groin"],
+      "pattern": "waves：周期性升到峰值再降到较低基线；肾绞痛时每个峰沿路径向腹股沟推进",
+      "periodSec": 8,
+      "intensity": {"base": 0.25, "peak": 1.0, "curve": "约2秒爬升到1.0，保持1秒，约3秒回落到0.25，间歇2秒（动画压缩值；真实肾绞痛一阵常持续数分钟至数十分钟，肠绞痛间隔数分钟）"},
+      "visual": "沿路径的波浪状推进亮带 + 起点区域随峰值收缩扭紧的效果（contracting squeeze）"
+    },
+    "sources": ["《诊断学》第9版 症状学·腹痛（腹痛性质） [未在线核对原文]"],
+    "unverified": ["绞痛真实周期因病而异，periodSec 为便于演示的压缩值，不代表临床时长"]
+  },
+  {
+    "id": "distending-pain",
+    "zh": "胀痛",
+    "en": "Distending pain (bloating pain)",
+    "definition": "由内向外撑胀、发闷的钝性疼痛，常伴饱胀感。",
+    "mechanism": "空腔器官积气积液，或实质器官（肝、脾）肿大使包膜被撑紧，管壁和包膜上的牵张感受器被激活。痛感深、范围大、定位不清。",
+    "examples": ["肝炎、肝淤血（右上腹胀痛）", "肠胀气、肠梗阻早期（全腹胀痛）", "急性尿潴留（下腹胀痛）", "高血压（头胀痛）", "青光眼急性发作（眼胀痛）"],
+    "animation": {
+      "origin": "ruq",
+      "path": ["ruq"],
+      "pattern": "constant + slow swell：缓慢鼓起再略回落，像充气",
+      "periodSec": 5,
+      "intensity": {"base": 0.4, "peak": 0.6, "curve": "在0.4和0.6之间正弦式起伏，周期5秒，无尖峰"},
+      "visual": "区域网格轻微向外膨胀（缩放1.0到1.05）+ 柔和、边界模糊的暖色光"
+    },
+    "sources": ["《诊断学》第9版 症状学·腹痛/头痛 [未在线核对原文]"],
+    "unverified": []
+  },
+  {
+    "id": "stabbing-pain",
+    "zh": "刺痛（针刺样痛）",
+    "en": "Stabbing / pricking pain",
+    "definition": "像针扎一样、范围很小、来得快的尖锐疼痛，可以反复出现。",
+    "mechanism": "主要由传导快的有髓 Aδ 纤维传入，所以定位精确、起止迅速。胸膜炎时脏层和壁层胸膜互相摩擦，每次吸气都刺激壁层胸膜，因而随呼吸出现。",
+    "examples": ["胸膜炎（随深吸气、咳嗽加重的胸痛）", "带状疱疹（出疹区针刺样痛）", "肋间神经痛", "原发性针刺样头痛"],
+    "animation": {
+      "origin": "chest-r",
+      "path": ["chest-r"],
+      "pattern": "flashes，胸膜炎模式为 breath-synced：每次吸气末出现一次刺痛",
+      "periodSec": 4,
+      "intensity": {"base": 0.0, "peak": 0.9, "curve": "每次0.05秒升到0.9，0.2秒内消失；呼吸同步模式下在吸气末触发"},
+      "visual": "区域内随机分布的2到5个细小亮点同时闪现（sharp flicker），点径小"
+    },
+    "sources": ["《诊断学》第9版 症状学·胸痛 [未在线核对原文]"],
+    "unverified": []
+  },
+  {
+    "id": "burning-pain",
+    "zh": "烧灼痛",
+    "en": "Burning pain",
+    "definition": "像被火烧或被酸灼一样的热辣疼痛。",
+    "mechanism": "两种来源：一是胃酸等化学物质刺激黏膜或食管下段；二是细小的无髓 C 纤维受损后异常放电，属神经病理性痛的典型描述。",
+    "examples": ["胃食管反流病（胸骨后烧灼感向咽部上返，即‘烧心’）", "消化性溃疡（上腹烧灼痛）", "带状疱疹后神经痛", "糖尿病周围神经病（双足烧灼痛）", "复杂性区域疼痛综合征"],
+    "animation": {
+      "origin": "epigastrium",
+      "path": ["epigastrium", "chest-center", "throat"],
+      "pattern": "constant with flicker：持续存在，叠加轻微不规则闪动；反流模式为由上腹沿胸骨后缓慢上升",
+      "periodSec": 3,
+      "intensity": {"base": 0.5, "peak": 0.75, "curve": "基线0.5，噪声起伏±0.15；反流时亮带用3秒从上腹升至咽部后回落"},
+      "visual": "橙红色热浪扭曲效果（heat shimmer），边缘有火焰状轻微抖动"
+    },
+    "sources": ["https://www.iasp-pain.org/resources/terminology/（Causalgia 条目：持续烧灼痛）", "《诊断学》第9版 症状学·腹痛/胸痛 [未在线核对原文]"],
+    "unverified": []
+  },
+  {
+    "id": "dull-pain",
+    "zh": "钝痛",
+    "en": "Dull pain",
+    "definition": "不尖锐、说不清具体点位、范围较大的沉重或闷痛。",
+    "mechanism": "多由传导慢的无髓 C 纤维传入，来自深部肌肉、骨膜、内脏，感受器稀疏，因此定位差、起效慢、持续久。",
+    "examples": ["慢性腰肌劳损", "慢性胃炎", "阑尾炎早期", "骨转移瘤"],
+    "animation": {
+      "origin": "lower-back",
+      "path": ["lower-back"],
+      "pattern": "constant",
+      "periodSec": 0,
+      "intensity": {"base": 0.45, "peak": 0.5, "curve": "几乎恒定，可极缓慢漂移"},
+      "visual": "大范围、低饱和度、边缘非常模糊的辉光，位于体表下一层（深部感）"
+    },
+    "sources": ["《神经痛解剖学图解》清华大学出版社 第一章 https://www.tup.tsinghua.edu.cn/upload/books/yz/079554-01.pdf（神经纤维分类）", "https://www.physiotutors.com/zh/wiki/referred-pain-explained/（深部躯体痛定位不明确）"],
+    "unverified": []
+  },
+  {
+    "id": "sharp-pain",
+    "zh": "锐痛（刀割样痛）",
+    "en": "Sharp pain (cutting pain)",
+    "definition": "边界清楚、强烈、像被刀划开的疼痛，病人能用一根手指指出位置。",
+    "mechanism": "主要由 Aδ 纤维传入，来自皮肤、壁腹膜、骨膜等感受器密集的组织。腹部出现突发刀割样剧痛常提示空腔脏器穿孔，胃酸或肠内容物直接刺激腹膜。",
+    "examples": ["胃十二指肠溃疡穿孔（突发上腹刀割样痛，随后扩至全腹）", "外伤割伤", "骨折", "气胸（突发一侧胸痛）"],
+    "animation": {
+      "origin": "epigastrium",
+      "path": ["epigastrium", "periumbilical", "rlq", "llq", "suprapubic"],
+      "pattern": "sudden onset then constant：瞬间达峰后维持；穿孔时数秒后向全腹扩散",
+      "periodSec": 0,
+      "intensity": {"base": 0.8, "peak": 1.0, "curve": "0.1秒内从0升到1.0，随后维持在0.8到1.0；扩散阶段沿path每区延迟0.5秒亮起"},
+      "visual": "边界锐利、高对比的亮白-红色光斑，无模糊边缘；可加一条短促的切割线"
+    },
+    "sources": ["《诊断学》第9版 症状学·腹痛（刀割样痛与穿孔） [未在线核对原文]"],
+    "unverified": []
+  },
+  {
+    "id": "tearing-pain",
+    "zh": "撕裂样痛",
+    "en": "Tearing / ripping pain",
+    "definition": "突然出现、一开始就达到最剧烈程度、像身体内部被撕开的疼痛，典型见于主动脉夹层。",
+    "mechanism": "主动脉内膜破裂，血液冲入血管壁中层并沿管壁纵向剥离，剥离向哪里延伸，疼痛就向哪里移动。动脉外膜被急剧撑开牵拉，因此痛感剧烈并伴濒死感。",
+    "examples": ["主动脉夹层（胸骨后或肩胛间区剧痛，沿背部向腰部、下腹乃至下肢移动）"],
+    "animation": {
+      "origin": "chest-center",
+      "path": ["chest-center", "upper-back", "lower-back", "flank-l", "thigh-back"],
+      "pattern": "sudden onset + migrating：开场即峰值，随后疼痛最重点沿主动脉向下移动",
+      "periodSec": 0,
+      "intensity": {"base": 0.9, "peak": 1.0, "curve": "第0秒直接1.0（无爬升）；最亮点每1.5秒推进到下一区，已经过的区域保持0.8"},
+      "visual": "沿脊柱前方的锯齿状裂纹线向下延伸（crack propagation），深红色，伴整幅画面短暂震动"
+    },
+    "sources": ["《诊断学》第9版 症状学·胸痛（主动脉夹层） [未在线核对原文]"],
+    "unverified": []
+  },
+  {
+    "id": "throbbing-pain",
+    "zh": "搏动性痛（跳痛）",
+    "en": "Throbbing / pulsating pain",
+    "definition": "疼痛随心跳一跳一跳地加重，节律与脉搏一致。",
+    "mechanism": "发炎或扩张的血管、被炎症致敏的组织在每次心脏射血时受到压力冲击，致敏的感受器随之被激活一次。在封闭空间（如指头、牙髓）里化脓时尤为明显。",
+    "examples": ["偏头痛（单侧颞部搏动性痛）", "牙髓炎、牙周脓肿", "化脓性指头炎、甲沟炎", "高血压（后枕部搏动性痛）"],
+    "animation": {
+      "origin": "temple",
+      "path": ["temple"],
+      "pattern": "pulse-heartbeat：与设定心率同步",
+      "periodSec": 0.8,
+      "intensity": {"base": 0.4, "peak": 0.9, "curve": "每拍0.08秒升到0.9，0.4秒回落到0.4；periodSec = 60 / 心率（默认75次/分）"},
+      "visual": "随心跳的光晕脉冲（glow pulse），每拍光晕外扩一次"
+    },
+    "sources": ["https://ichd-3.org/（偏头痛诊断标准中的搏动性特征）[未逐条核对]", "《诊断学》第9版 症状学·头痛 [未在线核对原文]"],
+    "unverified": ["偏头痛的‘搏动性’来自 ICHD-3 诊断标准，本次未成功打开 ICHD-3 偏头痛页面"]
+  },
+  {
+    "id": "lancinating-pain",
+    "zh": "电击样痛 / 闪电样痛",
+    "en": "Lancinating / electric shock-like / shooting pain",
+    "definition": "像触电一样、一闪而过的剧痛，持续不到一秒到两分钟，常由轻微刺激诱发。",
+    "mechanism": "受损或脱髓鞘的神经纤维变得异常兴奋，相邻纤维之间发生‘串电’，一次触碰就引起一阵高频放电，疼痛沿该神经分布区瞬间射出。",
+    "examples": ["三叉神经痛（洗脸、刷牙、咀嚼诱发的面部电击样痛，多在 V2/V3 分布区）", "脊髓痨闪电样痛（下肢）", "坐骨神经痛的射击样痛", "带状疱疹后神经痛的阵发痛"],
+    "animation": {
+      "origin": "face-jaw",
+      "path": ["face-jaw", "eye", "temple"],
+      "pattern": "flashes：随机间隔的瞬间闪击；可设触碰诱发（触碰脸颊/下颌）",
+      "periodSec": 0,
+      "intensity": {"base": 0.0, "peak": 1.0, "curve": "每次0.03秒升到1.0，持续0.2到0.5秒后骤降为0；两次之间完全不痛；一串可连发2到5次"},
+      "visual": "沿神经分支的闪电折线（lightning bolt），亮白色，伴极短的屏幕闪白"
+    },
+    "sources": ["https://ichd-3.org/13-painful-cranial-neuropathies-and-other-facial-pains/13-1-trigeminal-neuralgia", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8461413"],
+    "unverified": ["‘不到一秒到两分钟’按检索到的 ICHD-3 综述摘要改写，未直接读取 ICHD-3 原页（打开报错）"]
+  },
+  {
+    "id": "crushing-pain",
+    "zh": "压榨性痛（压迫样、紧缩感）",
+    "en": "Crushing / pressure-like / squeezing pain",
+    "definition": "胸骨后像被重物压住或被带子勒紧的闷痛，病人常用整个拳头而不是一个手指来指示位置。",
+    "mechanism": "心肌供血不足时缺氧代谢产物（乳酸、腺苷等）刺激心脏的内脏痛觉纤维，内脏痛定位差，又经同一脊髓节段牵涉到左肩、左臂内侧、颈和下颌。",
+    "examples": ["稳定型心绞痛（多为数分钟，休息或含服硝酸甘油可缓解）", "急性心肌梗死（持续时间更长、更重，休息和硝酸甘油不缓解）", "主动脉瓣狭窄"],
+    "animation": {
+      "origin": "chest-center",
+      "path": ["chest-center", "shoulder-l", "arm-l-inner", "neck", "face-jaw"],
+      "pattern": "constant squeeze：胸骨后持续加压，牵涉区稍后同步亮起",
+      "periodSec": 0,
+      "intensity": {"base": 0.6, "peak": 0.9, "curve": "约20秒逐渐升到0.9后维持（心绞痛演示：维持数十秒后缓慢回落；心梗演示：不回落）；牵涉区为胸部强度的0.6倍，延迟2秒"},
+      "visual": "环绕胸部的一圈光带向内收紧（contracting squeeze），配合胸口沉重下压的阴影"
+    },
+    "sources": ["https://statpearls.com/point-of-care/895（心绞痛牵涉至胸部和左上臂，检索摘要）", "https://en.wikipedia.org/wiki/Referred_pain", "《诊断学》第9版 症状学·胸痛 [未在线核对原文]"],
+    "unverified": ["心绞痛与心梗持续时间的具体分钟数（教材常写心绞痛数分钟、心梗超过30分钟）未在线核对"]
+  },
+  {
+    "id": "vague-pain",
+    "zh": "隐痛",
+    "en": "Vague / mild persistent ache",
+    "definition": "程度轻、能忍受、时有时无或长期存在的模糊疼痛。",
+    "mechanism": "病变轻或进展慢，痛觉信号弱；多为内脏或深部组织的慢性炎症或刺激。",
+    "examples": ["慢性胃炎、消化性溃疡（上腹隐痛）", "慢性肝炎（右上腹隐痛）", "慢性盆腔炎", "部分早期肿瘤"],
+    "animation": {
+      "origin": "epigastrium",
+      "path": ["epigastrium"],
+      "pattern": "constant with fade：微弱存在，偶尔淡出再淡入",
+      "periodSec": 12,
+      "intensity": {"base": 0.15, "peak": 0.3, "curve": "在0.15和0.3之间缓慢起伏，周期约12秒"},
+      "visual": "很淡、很小的柔光，透明度高，几乎要消失"
+    },
+    "sources": ["《诊断学》第9版 症状学·腹痛 [未在线核对原文]"],
+    "unverified": []
+  },
+  {
+    "id": "aching-pain",
+    "zh": "酸痛",
+    "en": "Aching / sore pain",
+    "definition": "肌肉或软组织发酸、发沉的疼痛，活动或受压时更明显。",
+    "mechanism": "肌肉过度使用后出现微小损伤和局部炎症，或代谢产物堆积，使肌肉中的痛觉感受器敏化；全身性感染时炎症因子也会引起全身肌肉酸痛。",
+    "examples": ["运动后延迟性肌肉酸痛", "腰肌劳损", "流感、发热时全身酸痛", "纤维肌痛"],
+    "animation": {
+      "origin": "lower-back",
+      "path": ["lower-back", "thigh-back", "calf"],
+      "pattern": "constant；活动该部位时升高（trigger-movement）",
+      "periodSec": 0,
+      "intensity": {"base": 0.35, "peak": 0.6, "curve": "静止0.35；模型做弯腰、行走动作时升到0.6，停止后3秒回落"},
+      "visual": "沿肌肉纤维方向的条纹状柔光（显示在肌肉层），颜色偏黄橙；全身型 origin 设为 whole-body"
+    },
+    "sources": ["《诊断学》第9版 症状学·腰背痛 [未在线核对原文]"],
+    "unverified": ["酸痛是中文特有的描述词，IASP 无直接对应术语"]
+  },
+  {
+    "id": "migratory-shifting-pain",
+    "zh": "转移性痛（转移性右下腹痛）",
+    "en": "Migratory (shifting) pain",
+    "definition": "疼痛先出现在一个部位，数小时后固定到另一个部位，起点处的疼痛随之减轻或消失。",
+    "mechanism": "急性阑尾炎早期只有阑尾腔内压升高，属内脏痛，经 T10 节段牵涉到脐周或上腹；随后炎症穿透阑尾壁，刺激右下腹的壁腹膜，变成定位清楚的躯体痛。",
+    "examples": ["急性阑尾炎（上腹或脐周痛，常在6到8小时左右转移并固定于右下腹）"],
+    "animation": {
+      "origin": "periumbilical",
+      "path": ["epigastrium", "periumbilical", "rlq"],
+      "pattern": "crossfade-migrate：起点逐渐变暗，终点逐渐变亮并变清晰；时间轴压缩显示‘数小时’",
+      "periodSec": 10,
+      "intensity": {"base": 0.4, "peak": 0.85, "curve": "0到4秒：脐周/上腹0.4、模糊；4到8秒：脐周降到0.1，右下腹升到0.85且边缘变锐；8秒后右下腹维持并出现压痛点"},
+      "visual": "模糊大光斑淡出 + 右下腹锐利小光斑淡入，可在屏幕角落显示‘约6–8小时’时间标签"
+    },
+    "sources": ["《诊断学》第9版 症状学·腹痛 / 外科学 急性阑尾炎 [未在线核对原文]", "https://en.wikipedia.org/wiki/Referred_pain"],
+    "unverified": ["转移所需时间各教材写法不同（6–8小时、数小时至24小时均有）"]
+  },
+  {
+    "id": "wandering-pain",
+    "zh": "游走性痛",
+    "en": "Wandering (migratory) pain",
+    "definition": "疼痛在不同部位之间来回游走，一处好转后另一处出现，没有固定位置。",
+    "mechanism": "多见于全身性免疫炎症，炎症先后累及不同关节或组织，前一个部位消退后下一个部位发作。",
+    "examples": ["风湿热（游走性大关节炎：膝、踝、肘、腕）", "部分病毒感染后关节痛", "中医语境中的‘行痹’"],
+    "animation": {
+      "origin": "knee",
+      "path": ["knee", "ankle-foot", "elbow", "wrist-hand-r", "shoulder-r"],
+      "pattern": "hopping：一次只亮一处，依次跳到下一处，前一处淡出",
+      "periodSec": 3,
+      "intensity": {"base": 0.0, "peak": 0.75, "curve": "每处1秒升到0.75，维持1秒，1秒淡出；同时下一处开始升"},
+      "visual": "关节处的红肿光圈依次跳动，不画连接线（区别于放射痛的连续亮带）"
+    },
+    "sources": ["《诊断学》第9版 症状学·关节痛 [未在线核对原文]"],
+    "unverified": ["用户把‘游走性痛’与‘转移性痛’列在一起；二者临床含义不同，这里分为两条"]
+  },
+  {
+    "id": "traction-pain",
+    "zh": "牵拉痛",
+    "en": "Traction / stretch pain",
+    "definition": "组织或神经被拉长、牵扯时出现或加重的疼痛。",
+    "mechanism": "受压或发炎的神经根在被拉长时张力升高，或内脏系膜、腹膜、肌腱被牵拉时牵张感受器被激活。检查时医生会故意做牵拉动作来诱发，例如直腿抬高试验。",
+    "examples": ["腰椎间盘突出（直腿抬高试验阳性：抬腿时腰腿痛加重）", "肠系膜被牵拉（手术或肠扭转）", "肩周炎（上举、外旋时痛）", "颈神经根受压时臂丛牵拉试验阳性"],
+    "animation": {
+      "origin": "lower-back",
+      "path": ["lower-back", "buttock", "thigh-back", "calf"],
+      "pattern": "trigger-movement：模型做抬腿等牵拉动作时，疼痛随牵拉角度增大",
+      "periodSec": 0,
+      "intensity": {"base": 0.1, "peak": 0.9, "curve": "强度与牵拉角度成正比（直腿抬高约30°–70°区间快速上升），放下后1秒内回落"},
+      "visual": "沿path的线被‘拉紧’的效果：线条变细、变亮并轻微颤动（stretched string）"
+    },
+    "sources": ["《诊断学》第9版 神经系统检查·直腿抬高试验 [未在线核对原文]"],
+    "unverified": ["直腿抬高试验的角度区间按通行教材记忆填写"]
+  },
+  {
+    "id": "cramping-pain",
+    "zh": "痉挛痛（抽筋样痛）",
+    "en": "Cramping / spasmodic pain",
+    "definition": "肌肉突然不自主地强烈收缩、变硬而引起的剧痛，收缩放松后疼痛缓解。",
+    "mechanism": "骨骼肌（如小腿）或平滑肌（如子宫、肠）异常持续收缩，肌肉缺血、代谢产物堆积并直接压迫肌内痛觉感受器。",
+    "examples": ["夜间小腿抽筋（腓肠肌痉挛）", "原发性痛经（下腹痉挛痛，可牵涉腰骶部）", "低钙、低镁引起的手足搐搦", "肠痉挛"],
+    "animation": {
+      "origin": "calf",
+      "path": ["calf"],
+      "pattern": "squeeze-hold-release：突然收紧，保持一段，再放松",
+      "periodSec": 10,
+      "intensity": {"base": 0.0, "peak": 1.0, "curve": "0.3秒升到1.0，维持约5秒，3秒内放松回落到0.1；痛经模式下为反复的慢波（类似绞痛）"},
+      "visual": "肌肉区域向中心收缩成硬结（mesh 局部内缩）+ 中心最亮的打结光斑"
+    },
+    "sources": ["《诊断学》第9版 症状学 [未在线核对原文]"],
+    "unverified": []
+  },
+  {
+    "id": "neuropathic-pain",
+    "zh": "神经病理性痛",
+    "en": "Neuropathic pain",
+    "definition": "由躯体感觉神经系统本身的损伤或疾病引起的疼痛，分为周围性和中枢性。",
+    "mechanism": "神经受损后出现异位放电、离子通道异常和脊髓及大脑的中枢敏化，痛觉系统自身‘短路’，所以常在没有刺激时也痛，并伴麻木、针刺、蚁走感。疼痛范围符合受损神经的解剖分布。",
+    "examples": ["糖尿病周围神经病（双足对称、袜套样分布）", "带状疱疹后神经痛（单侧皮节带状分布）", "三叉神经痛", "脊髓损伤后中枢痛", "卒中后中枢痛"],
+    "animation": {
+      "origin": "ankle-foot",
+      "path": ["ankle-foot", "calf"],
+      "pattern": "constant burning + random flashes：持续烧灼底色上叠加随机电击闪痛和细碎针刺噪点",
+      "periodSec": 0,
+      "intensity": {"base": 0.45, "peak": 0.95, "curve": "底色0.45带噪声；每隔3–10秒随机一次0.95闪击，持续0.3秒"},
+      "visual": "按神经解剖分布着色：袜套样（双足向上渐淡）或单侧皮节带（skin-dermatome）；表面有细小闪烁颗粒表示针刺/蚁走感"
+    },
+    "sources": ["https://www.iasp-pain.org/resources/terminology/", "《神经痛解剖学图解》清华大学出版社 第一章 https://www.tup.tsinghua.edu.cn/upload/books/yz/079554-01.pdf"],
+    "unverified": []
+  },
+  {
+    "id": "allodynia",
+    "zh": "痛觉超敏（触诱发痛、异常性疼痛）",
+    "en": "Allodynia",
+    "definition": "正常情况下不会引起疼痛的刺激（轻触、衣物摩擦、微温）却引起了疼痛。",
+    "mechanism": "神经系统敏化后，本来只传递触觉的粗纤维信号在脊髓里被接到了痛觉通路上，痛阈降低，感觉的性质从‘触’变成了‘痛’。",
+    "examples": ["带状疱疹后神经痛（衣服碰到皮肤就痛）", "偏头痛发作时头皮梳头痛", "复杂性区域疼痛综合征", "纤维肌痛"],
+    "animation": {
+      "origin": "skin-dermatome",
+      "path": ["skin-dermatome"],
+      "pattern": "trigger-touch：鼠标悬停或最轻触碰即触发",
+      "periodSec": 0,
+      "intensity": {"base": 0.1, "peak": 0.8, "curve": "触碰力度为最小值时也直接升到0.8（正常皮肤此时为0）；离开后1秒回落"},
+      "visual": "羽毛或衣物图标扫过皮节带，经过处亮起红色；可并排显示正常侧皮肤不亮作对比"
+    },
+    "sources": ["https://www.iasp-pain.org/resources/terminology/", "《神经痛解剖学图解》清华大学出版社 第一章（痛觉超敏分热、机械、触觉三型）"],
+    "unverified": []
+  },
+  {
+    "id": "hyperalgesia",
+    "zh": "痛觉过敏",
+    "en": "Hyperalgesia",
+    "definition": "本来就会引起疼痛的刺激，现在引起的疼痛比正常更强。",
+    "mechanism": "损伤区及周围的痛觉感受器被前列腺素等炎症介质致敏（外周敏化），脊髓后角神经元兴奋性也升高（中枢敏化），同样的伤害性刺激被放大。损伤区本身的过敏称原发性，周围看似正常皮肤的过敏称继发性。",
+    "examples": ["烧伤、晒伤后皮肤", "炎症关节", "长期大量使用阿片类药物后的阿片诱导痛觉过敏"],
+    "animation": {
+      "origin": "wrist-hand-r",
+      "path": ["wrist-hand-r", "arm-r"],
+      "pattern": "trigger-press：按压时反应被放大，且过敏范围比病灶更大",
+      "periodSec": 0,
+      "intensity": {"base": 0.2, "peak": 1.0, "curve": "同样按压力度下的强度为正常的2倍（上限1.0）；病灶外一圈（继发区）为1.4倍"},
+      "visual": "按压时出现双层光斑：内圈（原发区）亮红，外圈（继发区）橙色；旁边可显示‘正常反应’的灰色对照条"
+    },
+    "sources": ["https://www.iasp-pain.org/resources/terminology/", "《神经痛解剖学图解》清华大学出版社 第一章"],
+    "unverified": ["‘2倍/1.4倍’只是演示用的放大系数，没有临床依据"]
+  },
+  {
+    "id": "phantom-limb-pain",
+    "zh": "幻肢痛",
+    "en": "Phantom limb pain",
+    "definition": "截肢后，在已经不存在的肢体部位感到疼痛。",
+    "mechanism": "截肢后残端神经形成神经瘤异常放电，脊髓失去原有输入后发生重组，大脑感觉皮层的‘肢体地图’也被邻近区域侵占，大脑仍在为缺失的肢体产生感觉，其中包括疼痛。",
+    "examples": ["下肢截肢后感到不存在的脚痉挛、烧灼或电击样痛", "上肢截肢后感到手被攥紧"],
+    "animation": {
+      "origin": "ankle-foot",
+      "path": ["calf", "ankle-foot"],
+      "pattern": "episodic：阵发性发作，性质可选痉挛、烧灼或电击三种",
+      "periodSec": 6,
+      "intensity": {"base": 0.2, "peak": 0.9, "curve": "间歇期0.2；发作时1秒升到0.9，持续2–4秒后回落"},
+      "visual": "截肢部位以半透明‘幽灵肢体’显示，疼痛光效画在幽灵肢体上；残端（knee 附近）保持较暗的残端痛"
+    },
+    "sources": ["https://www.iasp-pain.org/resources/terminology/（神经病理性痛总框架）"],
+    "unverified": ["幻肢痛机制（皮层重组、神经瘤）按通行综述记忆改写，本次未在线核对专门文献"]
+  }
+]

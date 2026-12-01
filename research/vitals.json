@@ -1,0 +1,385 @@
+[
+  {
+    "id": "blood-pressure",
+    "zh": "血压",
+    "en": "Blood pressure",
+    "unit": "mmHg",
+    "normal": "中国：正常血压 <120/<80；正常高值 120–139/80–89（诊室测量）。美国 ACC/AHA：正常 <120/<80；血压升高（elevated）收缩压120–129且舒张压<80。",
+    "abnormal": [
+      {
+        "label": "高血压（中国标准，诊室）",
+        "range": "诊室 ≥140/90；家庭血压平均 ≥135/85；24小时动态平均 ≥130/80，白天 ≥135/85，夜间 ≥120/70。分级：1级 140–159/90–99，2级 160–179/100–109，3级 ≥180/≥110",
+        "feelings": ["多数人没有感觉（‘沉默’）", "头晕", "头胀", "后枕部痛或搏动性痛", "颈项发紧", "耳鸣", "心悸", "视物模糊", "疲劳"],
+        "regions": ["occiput", "head", "neck", "ear", "eye"]
+      },
+      {
+        "label": "高血压（ACC/AHA 2017，2025 版沿用）",
+        "range": "1期 130–139 或 80–89；2期 ≥140 或 ≥90；降压目标多数成人 <130/80",
+        "feelings": ["同上；分期只看数值，不看症状"],
+        "regions": ["occiput", "head", "neck"]
+      },
+      {
+        "label": "严重高血压 / 高血压急症",
+        "range": "AHA：>180 和/或 >120。无症状称严重高血压（尽快联系医生）；伴靶器官损害症状称高血压急症（立即急救）",
+        "feelings": ["剧烈头痛", "胸痛", "背痛", "呼吸困难", "一侧肢体麻木或无力", "视力改变", "说话困难", "意识模糊"],
+        "regions": ["head", "chest-center", "upper-back", "eye", "whole-body"]
+      },
+      {
+        "label": "低血压",
+        "range": "<90/60；体位性低血压：站起3分钟内收缩压下降 ≥20 或舒张压下降 ≥10 [后者未在线核对]",
+        "feelings": ["头晕", "站起时眼前发黑", "乏力", "恶心", "注意力差", "心慌", "晕厥", "视物模糊", "颈背酸痛"],
+        "regions": ["head", "eye", "whole-body", "neck"]
+      }
+    ],
+    "devices": [
+      {"name": "上臂式家用电子血压计", "feature": "示波法测量收缩压、舒张压、脉率", "measuresDirectly": true, "notes": "2024版中国指南推荐使用经过准确性验证的上臂式电子血压计、不再推荐水银血压计；家庭监测建议早晚各测，每次2–3遍，连续7天，去掉第1天取后6天平均"},
+      {"name": "华为 WATCH D2（腕部动态血压记录仪）", "feature": "表带内气囊+微型气泵加压，单次或24小时定时测量", "measuresDirectly": true, "notes": "取得国内二类医疗器械注册（粤械注准20242071034，适用18岁及以上，静止状态测量）；腕式测量对手腕高度和姿势敏感。准确性数据主要来自厂商，未独立核实"},
+      {"name": "Samsung Galaxy Watch（Samsung Health Monitor 血压）", "feature": "光学传感器（PPG）推算血压，需先用上臂袖带校准", "measuresDirectly": false, "notes": "每28天须用上臂袖带校准一次（30分钟内测3次）；需配 Samsung Galaxy 手机；官方声明不用于诊断；2026年3月31日起在美国推出。美国是否为 FDA 许可未查到"},
+      {"name": "Apple Watch 高血压通知", "feature": "用光学心率传感器数据分析血管对每次心跳的反应，按30天周期寻找慢性高血压迹象并通知", "measuresDirectly": false, "notes": "不给出任何血压数值；收到通知后会提示用第三方袖带连续7天记录血压。需 Series 9 及以后或 Ultra 2 及以后（不支持 SE）；22岁以上、未确诊高血压、未怀孕；Apple 明确说并非所有高血压患者都会收到通知。据媒体报道2025年9月获 FDA 510(k) 许可。Apple 功能可用性页面未列中国大陆，apple.com.cn 比较页也没有此功能；Series 12 / Ultra 4 在部分地区仍在等待审批"},
+      {"name": "Apple 健康 App 血压记录", "feature": "存储袖带血压计读数（手动或同步）", "measuresDirectly": false, "notes": "只是记录，不测量"}
+    ],
+    "sources": [
+      "《中国高血压防治指南（2024年修订版）》（中华高血压杂志 2024）[原文未取得，阈值来自 https://www.news.cn/sci-tech/20261105/15cdf5b9045c4a40b1729e3774beb271/c.html 等二次解读]",
+      "《中国高血压防治指南2018年修订版》血压分级表 [未在线核对原文；2024版据解读沿用140/90诊断线]",
+      "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings",
+      "https://www.2minutemedicine.com/guidelines/high-blood-pressure/（2025 AHA/ACC 指南摘要；原文 Jones DW et al., JACC 2025, doi:10.1016/j.jacc.2025.05.007）",
+      "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/low-blood-pressure-when-blood-pressure-is-too-low",
+      "https://support.apple.com/117296",
+      "https://www.apple.com/watchos/feature-availability/",
+      "https://www.apple.com.cn/watch/compare/",
+      "https://consumer.huawei.com/cn/wearables/watch-d2/",
+      "https://www.samsung.com/us/support/answer/ANS10010530/"
+    ]
+  },
+  {
+    "id": "heart-rate",
+    "zh": "心率",
+    "en": "Heart rate",
+    "unit": "次/分 (bpm)",
+    "normal": "成人静息 60–100 次/分；运动员和长期锻炼者可低至 40–50 次/分且无症状",
+    "abnormal": [
+      {
+        "label": "心动过速",
+        "range": "静息 >100 次/分",
+        "feelings": ["心悸", "心慌", "胸闷", "气短", "头晕", "出汗", "乏力"],
+        "regions": ["chest-l", "chest-center", "throat", "head"]
+      },
+      {
+        "label": "心动过缓",
+        "range": "<60 次/分；<40 次/分或伴症状时需就医",
+        "feelings": ["乏力", "头晕", "眼前发黑（黑矇）", "活动后气短", "晕厥"],
+        "regions": ["head", "eye", "whole-body"]
+      }
+    ],
+    "devices": [
+      {"name": "Apple Watch 高/低心率通知", "feature": "静止至少10分钟后心率持续高于或低于用户设定阈值时提醒", "measuresDirectly": true, "notes": "光学心率传感器直接测心率；阈值可调，Apple 医疗页举例为120和40次/分；13岁以上；低电量模式下不提醒。属健康提醒，非诊断"},
+      {"name": "其他智能手表/手环（华为、小米、Garmin、Fitbit 等）", "feature": "光学心率（PPG）连续监测与异常提醒", "measuresDirectly": true, "notes": "剧烈运动、佩戴松动、纹身和低温时误差增大；各品牌提醒规则未逐一核实"},
+      {"name": "指夹式脉搏血氧仪", "feature": "同时显示脉率", "measuresDirectly": true, "notes": "显示的是脉率；房颤时脉率可能低于真实心率（脉搏短绌）"},
+      {"name": "上臂式电子血压计", "feature": "测压时显示脉率", "measuresDirectly": true, "notes": ""}
+    ],
+    "sources": [
+      "《诊断学》第9版 体格检查·脉搏/心率 [未在线核对原文]",
+      "https://support.apple.com/guide/watch/apde39f5426c/watchos",
+      "https://support.apple.com/120276",
+      "https://apple.com/sg/healthcare/apple-watch（120/40 示例值）"
+    ]
+  },
+  {
+    "id": "heart-rhythm-afib",
+    "zh": "心律（心房颤动）",
+    "en": "Heart rhythm (atrial fibrillation)",
+    "unit": "节律分类（窦性心律 / 房颤 / 无法判断）",
+    "normal": "窦性心律：节律规整，心房心室协调跳动",
+    "abnormal": [
+      {
+        "label": "心房颤动（房颤）",
+        "range": "心电图上心律绝对不齐、P波消失；Apple ECG 第2版可在50–150次/分范围内判读房颤",
+        "feelings": ["心跳乱、忽快忽慢", "心悸", "胸闷", "乏力", "活动耐力下降", "气短", "头晕", "相当一部分人没有任何感觉"],
+        "regions": ["chest-l", "chest-center", "whole-body"]
+      },
+      {
+        "label": "房颤并发脑卒中（需立即急救）",
+        "range": "—",
+        "feelings": ["一侧面部下垂", "一侧肢体无力或麻木", "说话含糊", "视物不清", "突发剧烈头痛"],
+        "regions": ["head", "face-jaw", "arm-l-inner", "arm-r", "whole-body"]
+      }
+    ],
+    "devices": [
+      {"name": "Apple Watch 心电图 App", "feature": "单导联（类似 I 导联）心电图，30秒记录后分类为窦性心律、房颤、心率过低/过高、无法判断、记录不佳", "measuresDirectly": true, "notes": "Series 4 及以后和所有 Ultra（不含 SE）；22岁以上；不能发现心梗、血栓、卒中、其他心律失常或高血压。中国大陆可用，国内页面名称为‘移动心电图房颤提示软件’。FDA 于2018年以 De Novo 途径许可 [来自既有公开报道，本次未查 FDA 数据库]"},
+      {"name": "Apple Watch 心律不齐通知", "feature": "后台用光学传感器间歇检查心律，多次提示不规则时通知可能为房颤", "measuresDirectly": false, "notes": "全部现售型号；22岁以上、未确诊房颤者使用；功能可用性页面列有中国大陆。FDA 2018年 De Novo 许可 [同上，未查 FDA 数据库]"},
+      {"name": "Apple Watch 房颤历史", "feature": "已确诊房颤者查看每周房颤负荷估计", "measuresDirectly": false, "notes": "22岁以上已确诊房颤者；可用性页面列有中国大陆"},
+      {"name": "其他品牌手表 ECG / PPG 房颤提示（华为、Samsung、Fitbit、Withings 等）", "feature": "单导联心电或脉搏波节律分析", "measuresDirectly": true, "notes": "各品牌的注册情况和地区限制本次未逐一核实"},
+      {"name": "带房颤筛查的上臂式血压计", "feature": "测压时分析脉搏间期是否不规则", "measuresDirectly": false, "notes": "部分品牌型号有此功能，具体型号与认证未核实"}
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/120278",
+      "https://support.apple.com/120276",
+      "https://www.apple.com/watch/compare/",
+      "https://www.apple.com/watchos/feature-availability/",
+      "https://www.apple.com.cn/watch/compare/"
+    ]
+  },
+  {
+    "id": "spo2",
+    "zh": "血氧饱和度",
+    "en": "Oxygen saturation (SpO2)",
+    "unit": "%",
+    "normal": "海平面静息 95%–100%；高原居民和慢阻肺患者的个人基线可更低",
+    "abnormal": [
+      {
+        "label": "偏低",
+        "range": "91%–94% [分档为常用临床经验值，未找到统一指南出处]",
+        "feelings": ["活动后气短", "轻度乏力", "可无感觉"],
+        "regions": ["chest-center"]
+      },
+      {
+        "label": "低氧血症",
+        "range": "≤90%",
+        "feelings": ["气短", "呼吸急促", "心跳加快", "头痛", "烦躁或意识模糊", "口唇和甲床发绀（发紫）"],
+        "regions": ["chest-center", "chest-l", "chest-r", "face-jaw", "wrist-hand-l", "wrist-hand-r", "head"]
+      },
+      {
+        "label": "严重低氧",
+        "range": "<85%",
+        "feelings": ["明显发绀", "嗜睡", "意识障碍"],
+        "regions": ["whole-body", "head", "face-jaw"]
+      }
+    ],
+    "devices": [
+      {"name": "指夹式脉搏血氧仪", "feature": "红光/红外光透射测 SpO2 与脉率", "measuresDirectly": true, "notes": "手指冰凉、指甲油、活动、深肤色时读数可能偏高或不准 [深肤色偏差为 FDA 公开关注点，本次未打开 FDA 原文]"},
+      {"name": "Apple Watch 血氧 App", "feature": "按需和后台测量血氧", "measuresDirectly": true, "notes": "Series 6 及以后（SE 不支持）；Apple 声明仅用于健康管理、不作医疗用途，非 FDA 许可医疗功能。2024年1月18日后在美国购买、部件号以 LW/A 或 LS/A 结尾的型号，在2025年8月更新后由 iPhone 计算并只在 iPhone 健康 App 显示。中国大陆可用"},
+      {"name": "其他智能手表/戒指", "feature": "反射式 PPG 血氧估计", "measuresDirectly": true, "notes": "多为健康用途，准确性低于指夹式；各品牌认证未核实"}
+    ],
+    "sources": [
+      "WHO Pulse Oximetry Training Manual（正常95–100%、<90%需处理）[本次未在线核对]",
+      "https://www.apple.com/watch/compare/",
+      "https://support.apple.com/120142",
+      "https://www.apple.com/newsroom/2025/08/an-update-on-blood-oxygen-for-apple-watch-in-the-us/",
+      "https://www.apple.com/watchos/feature-availability/"
+    ]
+  },
+  {
+    "id": "body-temperature",
+    "zh": "体温",
+    "en": "Body temperature",
+    "unit": "℃",
+    "normal": "腋温 36.0–37.0；口温 36.3–37.2；肛温 36.5–37.7。一天内波动一般不超过1℃",
+    "abnormal": [
+      {
+        "label": "低热",
+        "range": "口温 37.3–38.0",
+        "feelings": ["乏力", "轻度头痛", "微微怕冷"],
+        "regions": ["head", "whole-body"]
+      },
+      {
+        "label": "中等度热",
+        "range": "口温 38.1–39.0",
+        "feelings": ["发冷或寒战（体温上升期）", "全身肌肉酸痛", "头痛", "面部发红", "口干", "心跳加快"],
+        "regions": ["whole-body", "head", "forehead"]
+      },
+      {
+        "label": "高热",
+        "range": "口温 39.1–41.0",
+        "feelings": ["寒战", "全身酸痛", "剧烈头痛", "呼吸加快", "烦躁", "儿童可有热性惊厥", "退热时大量出汗"],
+        "regions": ["whole-body", "head", "forehead"]
+      },
+      {
+        "label": "超高热",
+        "range": "口温 >41.0",
+        "feelings": ["谵妄", "意识障碍", "抽搐"],
+        "regions": ["whole-body", "head"]
+      },
+      {
+        "label": "低体温",
+        "range": "核心体温 <35.0 [未在线核对]",
+        "feelings": ["寒战", "手脚冰冷麻木", "反应迟钝", "口齿不清"],
+        "regions": ["whole-body", "wrist-hand-l", "wrist-hand-r", "ankle-foot"]
+      }
+    ],
+    "devices": [
+      {"name": "电子体温计 / 耳温枪 / 额温枪", "feature": "测量体温", "measuresDirectly": true, "notes": "额温、耳温受环境与操作影响较大；不同部位正常值不同，需注明测量部位"},
+      {"name": "Apple Watch 手腕温度", "feature": "睡眠时测手腕皮肤温度，显示相对个人基线的偏差", "measuresDirectly": false, "notes": "Series 8 及以后、SE 3、所有 Ultra；需约5晚建立基线；只给偏差值，不是体温，不能用来判断发烧；Apple 声明不作医疗用途"},
+      {"name": "Apple Watch 体征 App", "feature": "夜间心率、呼吸频率、手腕温度、血氧、睡眠时长中至少两项超出个人常态范围时次日早晨提醒", "measuresDirectly": false, "notes": "需佩戴睡眠7天建立基线；Series 12 / Ultra 4 增加日间静息心率和 HRV；Apple 声明不作医疗用途"},
+      {"name": "智能戒指（如 Oura）", "feature": "夜间皮肤温度偏差", "measuresDirectly": false, "notes": "同为相对值 [未核实具体型号]"}
+    ],
+    "sources": [
+      "《诊断学》第9版 症状学·发热（以口测法为准的分度）[原文未取得，数值经 https://bilibili.com/opus/972263192914821155 等多份教材摘录交叉一致]",
+      "https://www.apple.com/watch/compare/",
+      "https://support.apple.com/120142"
+    ]
+  },
+  {
+    "id": "blood-glucose",
+    "zh": "血糖",
+    "en": "Blood glucose",
+    "unit": "mmol/L（mg/dL = mmol/L × 18）",
+    "normal": "空腹 3.9–6.1；餐后2小时 <7.8",
+    "abnormal": [
+      {
+        "label": "低血糖 1级（糖尿病患者）",
+        "range": "<3.9 且 ≥3.0（<70 且 ≥54 mg/dL）；非糖尿病者低血糖诊断线 <2.8",
+        "feelings": ["心慌", "出汗", "手抖", "强烈饥饿感", "焦虑", "面色苍白"],
+        "regions": ["chest-l", "wrist-hand-l", "wrist-hand-r", "epigastrium", "whole-body"]
+      },
+      {
+        "label": "低血糖 2级",
+        "range": "<3.0（<54 mg/dL）",
+        "feelings": ["头晕", "视物模糊", "注意力不集中", "言语含糊", "行为异常", "夜间噩梦、晨起头痛（夜间低血糖）"],
+        "regions": ["head", "eye", "whole-body"]
+      },
+      {
+        "label": "低血糖 3级（严重）",
+        "range": "不论数值，出现意识或身体功能改变、需要他人帮助处理",
+        "feelings": ["意识模糊", "抽搐", "昏迷"],
+        "regions": ["head", "whole-body"]
+      },
+      {
+        "label": "高血糖 / 糖尿病",
+        "range": "空腹 ≥7.0；OGTT 2小时或随机血糖 ≥11.1（伴典型症状）；空腹 6.1–7.0 为空腹血糖受损",
+        "feelings": ["口渴多饮", "多尿", "乏力", "体重下降", "视物模糊", "多数早期无感觉"],
+        "regions": ["throat", "suprapubic", "eye", "whole-body"]
+      },
+      {
+        "label": "高血糖危象（酮症酸中毒、高渗状态）",
+        "range": "酮症酸中毒血糖常 >13.9；高渗状态常 ≥33.3 [国内指南阈值未在线核对]",
+        "feelings": ["恶心呕吐", "腹痛", "呼吸深快、呼气有烂苹果味", "极度口渴", "嗜睡、意识障碍"],
+        "regions": ["epigastrium", "periumbilical", "chest-center", "head", "whole-body"]
+      }
+    ],
+    "devices": [
+      {"name": "指尖血糖仪", "feature": "毛细血管血糖", "measuresDirectly": true, "notes": ""},
+      {"name": "连续血糖监测 CGM（Dexcom、FreeStyle Libre，国内如硅基动感、三诺等）", "feature": "皮下探头测组织间液葡萄糖，每几分钟一个值并可报警", "measuresDirectly": true, "notes": "组织间液比血糖滞后几分钟；数据可同步到手机和手表显示。国内品牌的注册情况未逐一核实"},
+      {"name": "Apple Watch 及其他智能手表/戒指", "feature": "不能测血糖；只能显示 CGM 等外部设备的数据", "measuresDirectly": false, "notes": "FDA 2024年2月21日安全通讯：未授权任何不刺破皮肤、自称能测或估算血糖的手表或戒指，提醒不要购买使用"}
+    ],
+    "sources": [
+      "https://professional.diabetes.org/sites/dpro/files/2025-05/hypoglycemia-hcp-5-27-25.pdf（ADA 低血糖三级分类）",
+      "https://pubmed.ncbi.nlm.nih.gov/39651981/（ADA Standards of Care 2025 第6章）",
+      "https://www.thepaper.cn/newsDetail_forward_31384769（转述中国糖尿病防治指南2024版：糖尿病患者<3.9、非糖尿病者<2.8）",
+      "https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication",
+      "WHO/中国糖尿病防治指南 糖尿病诊断标准（空腹≥7.0、2小时≥11.1）[未在线核对原文]"
+    ]
+  },
+  {
+    "id": "respiratory-rate",
+    "zh": "呼吸频率",
+    "en": "Respiratory rate",
+    "unit": "次/分",
+    "normal": "成人静息 12–20 次/分",
+    "abnormal": [
+      {
+        "label": "呼吸过速",
+        "range": ">20 次/分（>24–30 次/分常提示病情较重）",
+        "feelings": ["气短", "喘不上气", "胸闷", "说话断续", "颈部辅助呼吸肌用力"],
+        "regions": ["chest-center", "chest-l", "chest-r", "throat", "neck"]
+      },
+      {
+        "label": "呼吸过缓",
+        "range": "<12 次/分",
+        "feelings": ["嗜睡", "反应迟钝（常见于镇静药、阿片类药物过量、颅内压增高）"],
+        "regions": ["head", "chest-center"]
+      }
+    ],
+    "devices": [
+      {"name": "Apple Watch 呼吸频率", "feature": "睡眠时通过加速度计估计每分钟呼吸次数，汇入健康 App 和体征 App", "measuresDirectly": true, "notes": "只在睡眠中测量；Apple 声明体征 App 不作医疗用途；Series 6 及以后、SE 2/3、Ultra。‘用加速度计’这一测量原理来自记忆，本次未在 Apple 页面核实"},
+      {"name": "其他手表、戒指、床垫式睡眠监测", "feature": "夜间呼吸频率估计", "measuresDirectly": true, "notes": "各品牌准确性未核实"}
+    ],
+    "sources": [
+      "《诊断学》第9版 体格检查·呼吸 [未在线核对原文]",
+      "https://support.apple.com/120142",
+      "https://www.apple.com/watch/compare/"
+    ],
+    "unverified": ["‘>24–30 次/分提示病情较重’为临床早期预警评分中的常用切点，非诊断学定义"]
+  },
+  {
+    "id": "hrv-stress",
+    "zh": "心率变异性（压力）",
+    "en": "Heart rate variability (stress)",
+    "unit": "ms（Apple 使用 SDNN；多数其他品牌使用 RMSSD）",
+    "normal": "没有公认的人群正常值。HRV 随年龄增长下降，个体差异大，只适合和自己过去的基线比较",
+    "abnormal": [
+      {
+        "label": "明显低于个人基线",
+        "range": "无统一阈值 [不可核实的数值不予给出]",
+        "feelings": ["本身无感觉；常与疲劳、紧张、睡眠不足、饮酒、生病初期同时出现"],
+        "regions": ["chest-center", "whole-body"]
+      }
+    ],
+    "devices": [
+      {"name": "Apple Watch HRV", "feature": "后台和呼吸 App 期间记录 HRV（SDNN）", "measuresDirectly": true, "notes": "Series 12 / Ultra 4 的体征 App 增加日间 HRV；Apple 不提供‘压力分数’ [以 support.apple.com/120142 为准]"},
+      {"name": "Garmin（Body Battery、压力）、华为（压力）、Oura、WHOOP 等", "feature": "用 HRV 推算‘压力’或‘恢复’分数", "measuresDirectly": false, "notes": "分数为厂商算法，不是医学指标，算法和验证未公开或未核实"}
+    ],
+    "sources": [
+      "https://support.apple.com/120142"
+    ],
+    "unverified": ["HRV 无临床异常阈值；本条只给方向性说明"]
+  },
+  {
+    "id": "sleep-breathing",
+    "zh": "睡眠呼吸紊乱（睡眠呼吸暂停）",
+    "en": "Sleep-disordered breathing (sleep apnea)",
+    "unit": "AHI 次/小时（每小时呼吸暂停+低通气次数）",
+    "normal": "AHI <5",
+    "abnormal": [
+      {
+        "label": "轻度",
+        "range": "AHI 5–<15",
+        "feelings": ["打鼾", "睡不解乏", "白天困倦"],
+        "regions": ["throat", "head"]
+      },
+      {
+        "label": "中度",
+        "range": "AHI 15–<30",
+        "feelings": ["响亮且不规律的鼾声", "同床者发现憋气", "夜间憋醒、窒息感", "晨起头痛、口干", "白天嗜睡", "注意力和记忆力下降", "夜尿增多"],
+        "regions": ["throat", "chest-center", "head", "suprapubic"]
+      },
+      {
+        "label": "重度",
+        "range": "AHI ≥30",
+        "feelings": ["开车、开会时也会睡着", "夜间血氧反复下降", "晨起血压高", "心悸"],
+        "regions": ["throat", "chest-center", "head", "whole-body"]
+      }
+    ],
+    "devices": [
+      {"name": "Apple Watch 睡眠呼吸暂停通知", "feature": "睡眠时用加速度计检测手腕细微动作推断‘呼吸紊乱’，每晚分为升高/未升高；30天内至少10晚升高时通知可能为中重度睡眠呼吸暂停", "measuresDirectly": false, "notes": "不计算 AHI，不测血氧；Series 9 及以后、Ultra 2 及以后、SE 3；18岁以上未确诊者；没收到通知不代表没有。功能可用性页面列有中国大陆，apple.com.cn 比较页也列出。FDA 2024年9月许可 [来自公开报道，未查 FDA 数据库]"},
+      {"name": "Samsung Galaxy Watch 睡眠呼吸暂停功能", "feature": "结合血氧等信号评估", "measuresDirectly": false, "notes": "2024年获 FDA De Novo 授权 [记忆，未核实]"},
+      {"name": "家庭睡眠呼吸监测（HSAT）/ 医院多导睡眠监测（PSG）", "feature": "测气流、呼吸努力、血氧，计算 AHI", "measuresDirectly": true, "notes": "PSG 为诊断金标准"},
+      {"name": "指夹式血氧仪（夜间连续记录型）", "feature": "记录夜间血氧下降次数（ODI）", "measuresDirectly": true, "notes": "只能提示，不能替代 AHI"}
+    ],
+    "sources": [
+      "AASM 成人阻塞性睡眠呼吸暂停严重程度分级（AHI 5/15/30）[本次未在线核对]",
+      "https://support.apple.com/en-gb/120031",
+      "https://apple.com/health/pdf/sleep-apnea/Sleep_Apnea_Notifications_on_Apple_Watch_September_2024.pdf",
+      "https://www.apple.com/watchos/feature-availability/",
+      "https://www.apple.com.cn/watch/compare/"
+    ]
+  },
+  {
+    "id": "body-weight",
+    "zh": "体重与体重指数",
+    "en": "Body weight and BMI",
+    "unit": "kg；BMI = kg/m²",
+    "normal": "中国成人 BMI 18.5–23.9",
+    "abnormal": [
+      {
+        "label": "体重过低",
+        "range": "BMI <18.5",
+        "feelings": ["乏力", "怕冷", "易疲劳"],
+        "regions": ["whole-body"]
+      },
+      {
+        "label": "超重 / 肥胖",
+        "range": "超重 24.0–27.9；肥胖 ≥28.0；中心型肥胖腰围男 ≥90 cm、女 ≥85 cm",
+        "feelings": ["本身多无感觉；长期可致膝痛、腰痛、打鼾、活动后气短"],
+        "regions": ["knee", "lower-back", "throat", "periumbilical"]
+      }
+    ],
+    "devices": [
+      {"name": "智能体重秤", "feature": "体重", "measuresDirectly": true, "notes": ""},
+      {"name": "智能体脂秤", "feature": "生物电阻抗（BIA）估计体脂率、肌肉量", "measuresDirectly": false, "notes": "体脂率等为推算值，受饮水、进食、出汗影响大"},
+      {"name": "部分带电极的智能秤（如 Withings Body Scan）", "feature": "站立时测心率，部分型号可做心电", "measuresDirectly": true, "notes": "型号与认证情况未核实"}
+    ],
+    "sources": [
+      "WS/T 428-2013《成人体重判定》（BMI 24/28、腰围 90/85）[本次未在线核对]"
+    ]
+  }
+]

@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "hypertension",
+    "zh": "高血压",
+    "en": "High blood pressure (essential hypertension)",
+    "icd11": "BA00",
+    "icd11Title": "Essential hypertension",
+    "system": "心脏和血管",
+    "locations": ["whole-body", "head"],
+    "painTypes": [],
+    "signs": [
+      "大多数人没有任何感觉，只有量血压才能发现",
+      "少数人会有头痛或看东西模糊",
+      "要靠定期量血压来发现，不能等身体有感觉"
+    ],
+    "redFlags": [
+      "突然胸痛或胸口不适，持续不缓解",
+      "胸痛同时出汗、恶心、头晕或喘不上气",
+      "胸痛向手臂、颈部、下巴、上腹或背部扩散"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/high-blood-pressure/"],
+    "unverified": ["painTypes: 高血压本身通常不痛，故留空"]
+  },
+  {
+    "id": "angina",
+    "zh": "冠心病心绞痛",
+    "en": "Coronary heart disease: angina",
+    "icd11": "BA40",
+    "icd11Title": "Angina pectoris",
+    "system": "心脏和血管",
+    "locations": ["chest-center", "chest-l", "arm-l-inner", "shoulder-l", "neck", "face-jaw", "epigastrium", "upper-back"],
+    "painTypes": ["压榨性痛/压迫感", "钝痛", "放射痛"],
+    "signs": [
+      "胸口发紧、发闷、被挤压，或是一种钝钝的痛",
+      "痛可以传到颈部、下巴、肩膀、手臂、上腹或背部",
+      "多在走路爬楼、情绪激动或受冷时出现",
+      "一般不超过 10 分钟，停下休息或含服硝酸甘油后缓解",
+      "可能同时恶心、气短、头晕或出汗"
+    ],
+    "redFlags": [
+      "休息或用药后胸痛仍不缓解",
+      "第二次含药后 5 分钟仍没好转",
+      "胸痛伴出汗、恶心、头晕或喘不上气",
+      "发作比以往更频繁、更久，或在静息时出现（可能是不稳定型心绞痛）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/angina/"]
+  },
+  {
+    "id": "myocardial-infarction",
+    "zh": "急性心肌梗死（心脏病发作）",
+    "en": "Heart attack (acute myocardial infarction)",
+    "icd11": "BA41",
+    "icd11Title": "Acute myocardial infarction",
+    "system": "心脏和血管",
+    "locations": ["chest-center", "chest-l", "arm-l-inner", "arm-r", "neck", "face-jaw", "epigastrium", "upper-back"],
+    "painTypes": ["压榨性痛/压迫感", "放射痛", "牵涉痛", "烧灼痛"],
+    "signs": [
+      "胸骨后压迫、发沉、被挤紧的感觉，比心绞痛更重、更久",
+      "休息或含硝酸甘油也难缓解",
+      "痛可传到左臂（少数右臂）、颈部、下巴或背部",
+      "可伴出汗、气短、恶心呕吐，有时像胃里烧灼、胀满",
+      "老年人可能主要表现为气短；女性、糖尿病患者和高龄者可以没有明显胸痛"
+    ],
+    "redFlags": [
+      "胸痛持续不缓解，立即拨打 120，不要自己开车去医院",
+      "胸痛伴大汗、气短、晕厥或面色苍白发灰",
+      "病人失去反应且没有正常呼吸时立即开始心肺复苏"
+    ],
+    "sources": [
+      "https://www.nhs.uk/conditions/heart-attack/symptoms/",
+      "https://www.msdmanuals.cn/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+    ],
+    "unverified": ["painTypes: 手臂/下巴痛按教科书属牵涉痛，来源只写“扩散/放射”，未区分两者"]
+  },
+  {
+    "id": "atrial-fibrillation",
+    "zh": "心房颤动（房颤）",
+    "en": "Atrial fibrillation",
+    "icd11": "BC81.3",
+    "icd11Title": "Atrial fibrillation",
+    "system": "心脏和血管",
+    "locations": ["chest-center", "chest-l"],
+    "painTypes": ["压榨性痛/压迫感"],
+    "signs": [
+      "摸脉搏时快慢不齐、强弱不一",
+      "感到心慌、心跳乱、漏跳或扑腾，持续几秒到几分钟",
+      "静息心率常超过每分钟 100 次",
+      "容易累、活动耐力下降、气短或头晕",
+      "有些人完全没有感觉；少数人有胸闷或胸痛"
+    ],
+    "redFlags": [
+      "心跳快而乱，同时胸痛、气短、出汗、恶心、晕倒或头晕",
+      "同时出现剧烈头痛、一侧肢体无力或麻木、看不见、说话不清或意识混乱（可能是卒中）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/atrial-fibrillation/"]
+  },
+  {
+    "id": "aortic-dissection",
+    "zh": "主动脉夹层",
+    "en": "Aortic dissection",
+    "icd11": "BD50",
+    "icd11Title": "Aortic aneurysm or dissection (thoracic dissection: BD50.0–BD50.2)",
+    "system": "心脏和血管",
+    "locations": ["chest-center", "upper-back", "lower-back", "epigastrium"],
+    "painTypes": ["撕裂样痛", "游走性痛", "放射痛"],
+    "signs": [
+      "突然发作的剧烈胸痛或两肩胛之间的背痛，像被撕开",
+      "痛会随着撕裂延伸，移到腹部或腰部",
+      "可能晕倒，两侧手臂血压或脉搏不一样",
+      "多见于高血压患者、男性、40 到 70 岁人群和马凡综合征患者"
+    ],
+    "redFlags": [
+      "突然撕裂样胸背痛，立即拨打 120",
+      "胸背痛伴气短、走路不稳、看不清或说话困难"
+    ],
+    "sources": [
+      "https://www.msdmanuals.cn/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection",
+      "https://www.nhs.uk/conditions/costochondritis/"
+    ],
+    "unverified": ["icd11: 统计表无单独“主动脉夹层”总码，BD50 是“主动脉瘤或夹层”，夹层按部位细分为 BD50.0–BD50.2"]
+  },
+  {
+    "id": "deep-vein-thrombosis",
+    "zh": "下肢深静脉血栓",
+    "en": "Deep vein thrombosis (leg)",
+    "icd11": "BD71.4",
+    "icd11Title": "Lower limb deep vein thrombosis",
+    "system": "心脏和血管",
+    "locations": ["calf", "thigh-back"],
+    "painTypes": ["搏动性痛", "胀痛"],
+    "signs": [
+      "一条腿的小腿或大腿一跳一跳地痛，同时肿",
+      "皮肤发红、发青或颜色变深，静脉鼓起",
+      "高危情况：60 岁以上、肥胖、吸烟、近期手术或住院、长时间卧床、4 小时以上旅程、怀孕或刚生产、口服含雌激素的药"
+    ],
+    "redFlags": [
+      "腿肿痛的同时出现气短或胸痛，可能是血栓到了肺（肺栓塞），立即拨打 120"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"],
+    "unverified": ["painTypes: 来源写 throbbing 和 swelling，“胀痛”为对肿痛的归类"]
+  },
+  {
+    "id": "common-cold",
+    "zh": "普通感冒（急性上呼吸道感染）",
+    "en": "Common cold",
+    "icd11": "CA00",
+    "icd11Title": "Acute nasopharyngitis",
+    "system": "肺和气道",
+    "locations": ["throat", "whole-body"],
+    "painTypes": ["酸痛"],
+    "signs": [
+      "鼻塞流涕、打喷嚏、嗓子痛、声音哑、咳嗽",
+      "症状在两三天内逐渐出现，主要在鼻子和嗓子",
+      "可能低热、肌肉酸、耳朵或脸部发胀",
+      "通常一到两周好转；流感则起病急、全身症状重"
+    ],
+    "redFlags": [
+      "喘不上气或胸痛",
+      "发热超过 3 天，或症状加重、10 天仍不见好（需就医，不一定是急诊）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/common-cold/"]
+  },
+  {
+    "id": "pneumonia",
+    "zh": "肺炎",
+    "en": "Pneumonia",
+    "icd11": "CA40",
+    "icd11Title": "Pneumonia",
+    "system": "肺和气道",
+    "locations": ["chest-l", "chest-r", "whole-body"],
+    "painTypes": ["刺痛", "酸痛"],
+    "signs": [
+      "咳嗽，常咳黄色或绿色痰",
+      "发热、气短",
+      "胸痛时有时无，吸气或咳嗽时出现",
+      "全身酸痛、乏力、没胃口",
+      "老年人常突然糊涂；婴儿可能发出哼哼声"
+    ],
+    "redFlags": [
+      "呼吸非常困难，说不出整句话",
+      "嘴唇、舌头或皮肤发青、发白或出现花斑",
+      "咳血",
+      "突然意识混乱；婴儿叫不醒或全身软"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/pneumonia/"],
+    "unverified": ["painTypes: 来源只写呼吸、咳嗽时胸痛，未描述性质；“刺痛”是对胸膜性痛的常用归类"]
+  },
+  {
+    "id": "asthma",
+    "zh": "支气管哮喘",
+    "en": "Asthma",
+    "icd11": "CA23",
+    "icd11Title": "Asthma",
+    "system": "肺和气道",
+    "locations": ["chest-center"],
+    "painTypes": ["压榨性痛/压迫感"],
+    "signs": [
+      "喘息（呼吸时有哨音）、咳嗽、气短、胸口发紧",
+      "症状时轻时重，夜里和清晨更明显",
+      "运动、冷空气、空气污染、花粉、尘螨、霉菌或动物毛可诱发",
+      "多从儿童期开始，也可以成年后才出现"
+    ],
+    "redFlags": [
+      "用到最大剂量的缓解吸入剂仍不好转，或症状越来越重",
+      "发作时身边没有吸入剂",
+      "呼吸极度困难：立即拨打 120"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/asthma/"]
+  },
+  {
+    "id": "copd",
+    "zh": "慢性阻塞性肺疾病（慢阻肺）",
+    "en": "Chronic obstructive pulmonary disease (COPD)",
+    "icd11": "CA22",
+    "icd11Title": "Chronic obstructive pulmonary disease",
+    "system": "肺和气道",
+    "locations": ["chest-center"],
+    "painTypes": [],
+    "signs": [
+      "以前轻松的活动现在会喘",
+      "长期咳嗽有痰，反复胸部感染",
+      "症状多年慢慢加重，晚期可持续气短",
+      "多见于吸烟或曾吸烟者、长期接触粉尘烟雾化学品的人",
+      "感染、烟雾、异味、极端天气可引起急性加重"
+    ],
+    "redFlags": [
+      "严重呼吸困难",
+      "胸口发紧发沉，或痛向手臂、背部、颈部、下巴扩散",
+      "嘴唇或皮肤发白、发青、发灰",
+      "突然意识混乱",
+      "咳血、腿肿痛或心慌（需尽快就医）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/"]
+  },
+  {
+    "id": "gastritis",
+    "zh": "胃炎",
+    "en": "Gastritis",
+    "icd11": "DA42",
+    "icd11Title": "Gastritis",
+    "system": "消化道",
+    "locations": ["epigastrium"],
+    "painTypes": ["胀痛"],
+    "signs": [
+      "上腹部不适、消化不良、胀气、饱胀",
+      "恶心、呕吐、胃口差",
+      "酸、辣、油腻食物和碳酸饮料可能加重",
+      "常见原因：幽门螺杆菌感染、布洛芬或阿司匹林等止痛药、大量饮酒"
+    ],
+    "redFlags": [
+      "呕鲜血或呕出咖啡渣样物",
+      "大便黑、黏、发臭（柏油样便）",
+      "突然剧烈的腹痛或胸痛",
+      "吃一点就饱、体重不明原因下降、吞咽痛或持续呕吐（需尽快就医）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/gastritis/"],
+    "unverified": ["painTypes: 来源未描述疼痛性质，只写胀气和饱胀"]
+  },
+  {
+    "id": "peptic-ulcer",
+    "zh": "消化性溃疡（胃溃疡、十二指肠溃疡）",
+    "en": "Peptic ulcer (stomach and duodenal ulcer)",
+    "icd11": "DA61",
+    "icd11Title": "Peptic ulcer, site unspecified (gastric DA60, duodenal DA63)",
+    "system": "消化道",
+    "locations": ["epigastrium"],
+    "painTypes": ["烧灼痛", "隐痛", "压痛"],
+    "signs": [
+      "上腹部（胸骨下方）烧灼样痛或隐痛，有时像饿的感觉",
+      "十二指肠溃疡常在上午或夜里痛，能把人痛醒，吃东西或吃抗酸药后缓解，两三个小时后又痛",
+      "可伴消化不良、反酸、胀气、恶心",
+      "油腻、辛辣、咖啡和晚上吃得太晚可能加重"
+    ],
+    "redFlags": [
+      "呕血或呕出咖啡渣样物，或大便发黑（出血）",
+      "突然剧烈腹痛并很快遍及全腹，动一下或深吸气更痛，按肚子很痛（穿孔）",
+      "反复呕吐、饭后腹胀（梗阻，需尽快就医）",
+      "头晕、晕倒"
+    ],
+    "sources": [
+      "https://www.nhs.uk/conditions/stomach-ulcer/",
+      "https://www.msdmanuals.cn/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+    ]
+  },
+  {
+    "id": "appendicitis",
+    "zh": "急性阑尾炎",
+    "en": "Acute appendicitis",
+    "icd11": "DB10.0",
+    "icd11Title": "Acute appendicitis",
+    "system": "消化道",
+    "locations": ["periumbilical", "rlq"],
+    "painTypes": ["游走性痛", "压痛", "反跳痛"],
+    "signs": [
+      "痛常从肚脐周围开始，几小时后移到右下腹并加重",
+      "走动、咳嗽、按压时更痛，蜷起双腿可稍缓解",
+      "恶心、呕吐、没胃口、发热",
+      "孕妇、小孩和老人的痛可能较轻、出现较慢或位置不典型；老人可能突然糊涂"
+    ],
+    "redFlags": [
+      "痛一度减轻后变成全腹剧痛，一动就痛（可能穿孔）",
+      "剧烈腹痛伴意识混乱、皮肤苍白或花斑、呼吸困难（可能败血症）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/appendicitis/"],
+    "unverified": ["painTypes: 反跳痛是阑尾炎的常用临床体征，但所读 NHS 页面只写“按压加重”，未提反跳痛"]
+  },
+  {
+    "id": "gallstones-cholecystitis",
+    "zh": "胆囊结石与急性胆囊炎",
+    "en": "Gallstones and acute cholecystitis",
+    "icd11": "DC11",
+    "icd11Title": "Cholelithiasis (acute cholecystitis DC12.0)",
+    "system": "肝胆胰",
+    "locations": ["ruq", "epigastrium", "shoulder-r", "upper-back"],
+    "painTypes": ["绞痛", "压痛", "牵涉痛", "放射痛"],
+    "signs": [
+      "胆结石发作：上腹中间或右肋下突然剧痛，持续半小时到几个小时，可伴恶心呕吐",
+      "胆囊炎：右上腹痛持续不退，几个小时也不缓解",
+      "痛可传到右肩；深吸气或按压右上腹时很痛",
+      "胆囊炎常伴发热、出汗、没胃口"
+    ],
+    "redFlags": [
+      "腹痛向背部扩散并呕吐",
+      "高热、寒战",
+      "皮肤或眼白发黄，尿色深、大便发白",
+      "突然的剧烈腹痛"
+    ],
+    "sources": [
+      "https://www.nhs.uk/conditions/gallstones/",
+      "https://www.nhs.uk/conditions/acute-cholecystitis/"
+    ],
+    "unverified": ["painTypes: 中文习惯称“胆绞痛”，但 NHS 描述的是持续 30 分钟以上的剧痛，并非一阵一阵"]
+  },
+  {
+    "id": "acute-pancreatitis",
+    "zh": "急性胰腺炎",
+    "en": "Acute pancreatitis",
+    "icd11": "DC31",
+    "icd11Title": "Acute pancreatitis",
+    "system": "肝胆胰",
+    "locations": ["epigastrium", "luq", "flank-l", "flank-r", "upper-back"],
+    "painTypes": ["放射痛"],
+    "signs": [
+      "上腹部或全腹突然剧痛，可偏一侧",
+      "痛向两侧腰部和背部扩散",
+      "吃东西、活动、平躺时加重，身体前倾或抱膝时减轻",
+      "发热、恶心、呕吐",
+      "常见诱因：胆结石、大量饮酒"
+    ],
+    "redFlags": [
+      "腹痛扩散到背部",
+      "持续腹胀、心跳快、呼吸困难",
+      "肚脐周围、腰部或大腿上外侧出现像淤青的变色"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/acute-pancreatitis/"],
+    "unverified": ["painTypes: 来源写 sudden severe sharp，表中无准确对应词，仅标放射痛"]
+  },
+  {
+    "id": "gerd",
+    "zh": "胃食管反流病（烧心、反酸）",
+    "en": "Gastro-oesophageal reflux disease (heartburn)",
+    "icd11": "DA22",
+    "icd11Title": "Gastro-oesophageal reflux disease",
+    "system": "消化道",
+    "locations": ["chest-center", "epigastrium", "throat"],
+    "painTypes": ["烧灼痛"],
+    "signs": [
+      "胸口正中烧灼感（烧心），嘴里发酸",
+      "饭后、躺下或弯腰时更明显",
+      "可伴反复咳嗽、打嗝、声音嘶哑、口臭、胀气、恶心",
+      "体重超标、吸烟、怀孕、压力和某些止痛药会加重"
+    ],
+    "redFlags": [
+      "吞咽时觉得食物卡住",
+      "频繁呕吐或体重不明原因下降（需尽快就医）",
+      "胸口烧灼伴出汗、气短、向手臂下巴扩散时，先按心脏急症处理"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"],
+    "unverified": ["redFlags: 第 3 条（与心梗区分）为编者根据 NHS 心梗页“可像消化不良烧灼”的提示加的，不在反流病页面上"]
+  },
+  {
+    "id": "ibs",
+    "zh": "肠易激综合征",
+    "en": "Irritable bowel syndrome",
+    "icd11": "DD91.0",
+    "icd11Title": "Irritable bowel syndrome",
+    "system": "消化道",
+    "locations": ["periumbilical", "llq", "rlq"],
+    "painTypes": ["绞痛", "胀痛"],
+    "signs": [
+      "肚子痛或一阵阵抽痛，饭后加重，排便后减轻",
+      "腹泻、便秘，或两者交替",
+      "胀气、放屁多",
+      "酒、咖啡、辛辣油腻食物和紧张焦虑可诱发"
+    ],
+    "redFlags": [
+      "体重不明原因下降",
+      "便血或血性腹泻",
+      "肚子里摸到硬块",
+      "气短、心慌或面色异常苍白（需尽快就医）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/"]
+  },
+  {
+    "id": "kidney-stone",
+    "zh": "肾结石（肾绞痛）",
+    "en": "Kidney stone (renal colic)",
+    "icd11": "GB70.0",
+    "icd11Title": "Calculus of kidney (ureter GB70.1)",
+    "system": "肾和尿路",
+    "locations": ["flank-l", "flank-r", "lower-back", "groin"],
+    "painTypes": ["绞痛", "放射痛"],
+    "signs": [
+      "一侧腰部或侧腹痛，可向下传到腹股沟、阴囊或外阴",
+      "痛时轻时重，可以突然变得极其剧烈",
+      "尿频、尿液浑浊，可见血尿",
+      "可伴恶心、呕吐"
+    ],
+    "redFlags": [
+      "剧痛无法忍受",
+      "发热、发冷或寒战（结石合并感染）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/kidney-stones/"],
+    "unverified": ["signs: 血尿为常见表现但所读 NHS 首页未写"]
+  },
+  {
+    "id": "uti",
+    "zh": "尿路感染（膀胱炎、肾盂肾炎）",
+    "en": "Urinary tract infection (cystitis, pyelonephritis)",
+    "icd11": "GC08",
+    "icd11Title": "Urinary tract infection, site not specified (cystitis GC00, acute pyelonephritis GB51)",
+    "system": "肾和尿路",
+    "locations": ["suprapubic", "flank-l", "flank-r"],
+    "painTypes": ["烧灼痛"],
+    "signs": [
+      "排尿时刺痛或烧灼",
+      "尿频、尿急，夜里起夜多",
+      "尿液浑浊，下腹部痛",
+      "如果出现腰背或肋下痛、发热、寒战，说明可能已累及肾脏"
+    ],
+    "redFlags": [
+      "意识混乱、嗜睡或说话困难：立即拨打 120",
+      "尿中带血、症状迅速加重或 48 小时不好转（需尽快就医）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/urinary-tract-infections-utis/"]
+  },
+  {
+    "id": "lumbar-disc-herniation",
+    "zh": "腰椎间盘突出症（坐骨神经痛）",
+    "en": "Lumbar disc herniation with sciatica",
+    "icd11": "FA80.9",
+    "icd11Title": "Intervertebral disc degeneration of lumbar spine with prolapsed disc (sciatica ME84.3)",
+    "system": "骨、关节和肌肉",
+    "locations": ["lower-back", "buttock", "thigh-back", "calf", "ankle-foot"],
+    "painTypes": ["放射痛", "烧灼痛", "电击样痛"],
+    "signs": [
+      "痛从腰或臀部沿一条腿的后侧往下走，可到脚和脚趾",
+      "痛感尖锐、像烧灼或像过电",
+      "腿可能发麻、刺痛或无力",
+      "活动、咳嗽、打喷嚏时加重；腿痛常比腰痛重"
+    ],
+    "redFlags": [
+      "两条腿都痛或都麻、无力，且越来越重",
+      "会阴部或肛门周围发麻",
+      "尿不出来，或大小便失控",
+      "严重外伤后出现的腰痛"
+    ],
+    "sources": [
+      "https://www.nhs.uk/conditions/sciatica/",
+      "https://www.nhs.uk/conditions/slipped-disc/"
+    ]
+  },
+  {
+    "id": "cervical-spondylosis",
+    "zh": "颈椎病",
+    "en": "Cervical spondylosis",
+    "icd11": "FA80.0",
+    "icd11Title": "Intervertebral disc degeneration of cervical spine (FA80.0–FA80.3; radiculopathy due to spondylosis 8B93.8)",
+    "system": "骨、关节和肌肉",
+    "locations": ["neck", "shoulder-l", "shoulder-r", "occiput", "upper-back", "arm-l-inner", "arm-r"],
+    "painTypes": ["酸痛", "放射痛"],
+    "signs": [
+      "颈部和肩部痛、发僵，时好时坏",
+      "头痛常从后脖子开始",
+      "多见于 40 岁以上，是颈椎随年龄的磨损，很多人没有症状",
+      "神经受压时手臂发麻、像针扎"
+    ],
+    "redFlags": [
+      "新出现走路不稳或行走困难",
+      "手突然变笨，比如扣不上扣子",
+      "大小便失控",
+      "出现卒中样症状",
+      "颈痛突然剧烈、手臂或腿无力发沉、两肩胛之间痛（需尽快就医）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/cervical-spondylosis/"],
+    "unverified": ["icd11: ICD-11 统计表没有“颈椎病/cervical spondylosis”标题，按颈椎间盘退变 FA80.0–FA80.3 归类"]
+  },
+  {
+    "id": "frozen-shoulder",
+    "zh": "肩周炎（冻结肩）",
+    "en": "Frozen shoulder (adhesive capsulitis)",
+    "icd11": "FB53.0",
+    "icd11Title": "Adhesive capsulitis of shoulder",
+    "system": "骨、关节和肌肉",
+    "locations": ["shoulder-l", "shoulder-r"],
+    "painTypes": ["钝痛"],
+    "signs": [
+      "肩膀痛，夜里更重，影响睡觉",
+      "肩膀发僵，抬手、转动都困难",
+      "可在肩部受伤或手术后、手臂长期不动之后出现；糖尿病患者更常见",
+      "可持续数月到数年，最终多能缓解"
+    ],
+    "redFlags": [
+      "所读来源没有列出急症信号；肩痛伴胸闷、出汗、气短时按心脏急症处理"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/frozen-shoulder/"],
+    "unverified": [
+      "painTypes: 来源未描述疼痛性质",
+      "redFlags: 来源无急症信号，此条为编者补充的提醒"
+    ]
+  },
+  {
+    "id": "knee-osteoarthritis",
+    "zh": "膝骨关节炎",
+    "en": "Osteoarthritis of the knee",
+    "icd11": "FA01",
+    "icd11Title": "Osteoarthritis of knee",
+    "system": "骨、关节和肌肉",
+    "locations": ["knee"],
+    "painTypes": ["酸痛", "压痛"],
+    "signs": [
+      "膝盖痛，用得越多越痛",
+      "早上发僵不超过半小时（超过半小时要想到类风湿关节炎）",
+      "膝盖肿、按着痛，活动时有摩擦声或咔哒声",
+      "多见于 45 岁以上，女性、超重、膝盖受过伤或有家族史者风险更高"
+    ],
+    "redFlags": [
+      "关节突然红、肿、热并伴发热（来源未列，属一般就医提醒）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/osteoarthritis/"],
+    "unverified": [
+      "painTypes: 来源未描述疼痛性质，“酸痛”为归类",
+      "redFlags: 来源未列急症信号"
+    ]
+  },
+  {
+    "id": "gout",
+    "zh": "痛风",
+    "en": "Gout",
+    "icd11": "FA25",
+    "icd11Title": "Gout",
+    "system": "骨、关节和肌肉",
+    "locations": ["ankle-foot", "knee", "wrist-hand-l", "wrist-hand-r", "elbow"],
+    "painTypes": ["压痛"],
+    "signs": [
+      "最常见在大脚趾根部，也可在脚、踝、膝、手、腕、肘",
+      "突然剧烈疼痛",
+      "关节红、肿、发热，碰一下都很痛",
+      "不治疗一次发作约 1 到 2 周",
+      "喝酒、大餐、脱水、发热性疾病、关节外伤和某些药物可诱发"
+    ],
+    "redFlags": [
+      "高热或寒战（可能是关节感染）",
+      "痛持续加重，或恶心吃不下东西（需尽快就医）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/gout/"],
+    "unverified": ["painTypes: 来源只写 sudden severe，表中无准确对应词，仅标压痛（碰触即痛）"]
+  },
+  {
+    "id": "plantar-fasciitis",
+    "zh": "足底筋膜炎",
+    "en": "Plantar fasciitis",
+    "icd11": "FB40.1",
+    "icd11Title": "Plantar fasciitis",
+    "system": "骨、关节和肌肉",
+    "locations": ["heel", "ankle-foot"],
+    "painTypes": ["刺痛"],
+    "signs": [
+      "脚跟底部和足弓痛",
+      "早上下床或久坐后起身走的头几步最痛，走开后减轻",
+      "久站、久走、跑步后又痛；拉伸脚底时痛",
+      "多见于 40 到 60 岁、超重、常在硬地运动、小腿紧或鞋子支撑差的人"
+    ],
+    "redFlags": [
+      "脚部刺痛或麻木，或有糖尿病（需就医，非急诊）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/plantar-fasciitis/"],
+    "unverified": ["painTypes: 来源未描述性质，“刺痛”为常见描述的归类"]
+  },
+  {
+    "id": "tennis-elbow",
+    "zh": "网球肘（肱骨外上髁炎）",
+    "en": "Tennis elbow (lateral epicondylitis)",
+    "icd11": "FB55.1",
+    "icd11Title": "Lateral epicondylitis of elbow",
+    "system": "骨、关节和肌肉",
+    "locations": ["elbow", "arm-r"],
+    "painTypes": ["压痛", "放射痛"],
+    "signs": [
+      "肘关节外侧痛，可延伸到前臂",
+      "肘外侧按着痛，可能轻度肿",
+      "提东西、握东西、拧东西和转手腕时加重",
+      "多因反复握持和拧转，如打字、用鼠标、拧螺丝、打网球"
+    ],
+    "redFlags": ["所读来源未列急症信号"],
+    "sources": ["https://www.nhs.uk/conditions/tennis-elbow/"]
+  },
+  {
+    "id": "low-back-strain",
+    "zh": "腰肌劳损与非特异性腰痛",
+    "en": "Low back strain (non-specific low back pain)",
+    "icd11": "ME84.2",
+    "icd11Title": "Low back pain (lumbar strain NB53.5)",
+    "system": "骨、关节和肌肉",
+    "locations": ["lower-back"],
+    "painTypes": ["酸痛", "钝痛"],
+    "signs": [
+      "腰痛很常见，多数找不到明确原因，常与拉伤有关",
+      "一般几周内缓解，但可能反复",
+      "痛局限在腰部，不向腿部放射时多为肌肉问题"
+    ],
+    "redFlags": [
+      "双腿麻木、刺痛或无力",
+      "会阴或肛门周围感觉消失，大小便改变",
+      "伴胸痛",
+      "严重外伤后腰痛",
+      "发热寒战、突然剧痛或快速加重、体重不明下降（需尽快就医）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/back-pain/"],
+    "unverified": [
+      "painTypes: 来源未描述性质",
+      "signs: 第 3 条“不向腿放射多为肌肉问题”为编者归纳，不在来源中"
+    ]
+  },
+  {
+    "id": "costochondritis",
+    "zh": "肋软骨炎",
+    "en": "Costochondritis",
+    "icd11": null,
+    "icd11Title": "最接近：ME81 Musculoskeletal chest pain",
+    "system": "骨、关节和肌肉",
+    "locations": ["chest-center", "chest-l", "chest-r"],
+    "painTypes": ["刺痛", "压痛"],
+    "signs": [
+      "胸骨两旁、肋骨与胸骨连接处痛",
+      "胸前或侧胸尖锐的痛",
+      "按压这些部位、深呼吸、躺下或转动上身时加重",
+      "通常几周到几个月好转"
+    ],
+    "redFlags": [
+      "胸痛向手臂、颈部、下巴扩散，或胸口发紧",
+      "胸痛伴呼吸困难、心跳很快或咳血",
+      "突然撕裂样胸背痛，伴气短、走路、看东西或说话困难"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/costochondritis/"],
+    "unverified": ["icd11: WHO 2024-01 统计表中找不到 costochondritis 或 Tietze 的标题，未填编码"]
+  },
+  {
+    "id": "migraine",
+    "zh": "偏头痛",
+    "en": "Migraine",
+    "icd11": "8A80",
+    "icd11Title": "Migraine",
+    "system": "脑、脊髓和神经",
+    "locations": ["temple", "forehead", "head", "eye"],
+    "painTypes": ["搏动性痛"],
+    "signs": [
+      "一侧头部一跳一跳地痛，活动后加重",
+      "每次发作 4 小时到 3 天",
+      "怕光、怕声音、恶心或呕吐",
+      "部分人发作前有先兆：眼前闪光或锯齿线、手脚发麻、说话不利索，先兆不超过 1 小时"
+    ],
+    "redFlags": [
+      "突然发作的极剧烈头痛",
+      "一侧肢体无力、说话或记忆障碍、视力丧失或复视",
+      "嗜睡、意识混乱、抽搐",
+      "高热伴脖子发硬等脑膜炎表现",
+      "近期头部受过伤"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/migraine/"]
+  },
+  {
+    "id": "tension-headache",
+    "zh": "紧张型头痛",
+    "en": "Tension-type headache",
+    "icd11": "8A81",
+    "icd11Title": "Tension-type headache",
+    "system": "脑、脊髓和神经",
+    "locations": ["head", "forehead", "temple", "occiput", "neck"],
+    "painTypes": ["压榨性痛/压迫感", "压痛"],
+    "signs": [
+      "头两侧、脸或颈部像被箍紧、压住",
+      "头皮或颈部有压着更痛的点",
+      "持续至少半小时，可达数天",
+      "常与压力、睡眠差、咖啡因或止痛药用得太多有关",
+      "和偏头痛不同：不跳痛，一般不伴恶心、怕光怕声"
+    ],
+    "redFlags": [
+      "突然发作的极剧烈头痛",
+      "头部外伤后头痛",
+      "视力模糊或吃东西时下巴痛（需尽快就医）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/tension-headaches/"]
+  },
+  {
+    "id": "stroke",
+    "zh": "脑卒中（中风）",
+    "en": "Stroke",
+    "icd11": "8B20",
+    "icd11Title": "Stroke not known if ischaemic or haemorrhagic (ischaemic 8B11, intracerebral haemorrhage 8B00)",
+    "system": "脑、脊髓和神经",
+    "locations": ["head", "face-jaw", "arm-l-inner", "arm-r", "whole-body"],
+    "painTypes": [],
+    "signs": [
+      "脸：一侧嘴角下垂，笑不起来",
+      "手臂：一侧无力或发麻，两只手举不平",
+      "说话：口齿不清或意识混乱",
+      "其他：一侧身体无力麻木、一眼或双眼看不清、头晕摔倒、剧烈头痛、恶心呕吐",
+      "症状短时间内自行消失也必须就医"
+    ],
+    "redFlags": [
+      "出现上述任何一条立即拨打 120，记下发病时间，不要自己开车",
+      "过去 24 小时内出现过、但已消失的症状也要打 120"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/stroke/symptoms/"]
+  },
+  {
+    "id": "trigeminal-neuralgia",
+    "zh": "三叉神经痛",
+    "en": "Trigeminal neuralgia",
+    "icd11": "8B82.0",
+    "icd11Title": "Trigeminal neuralgia",
+    "system": "脑、脊髓和神经",
+    "locations": ["face-jaw"],
+    "painTypes": ["电击样痛", "刺痛"],
+    "signs": [
+      "一侧脸下半部（下巴、脸颊、牙齿、牙龈）突然剧痛，像过电或刀刺",
+      "每次几秒到约 2 分钟，来去都很突然",
+      "洗脸、吃饭、刷牙、风吹、转头都可能诱发",
+      "女性多见，通常 50 到 60 岁开始"
+    ],
+    "redFlags": ["所读来源未列急症信号"],
+    "sources": ["https://www.nhs.uk/conditions/trigeminal-neuralgia/"]
+  },
+  {
+    "id": "herpes-zoster",
+    "zh": "带状疱疹",
+    "en": "Shingles (herpes zoster)",
+    "icd11": "1E91",
+    "icd11Title": "Zoster",
+    "system": "脑、脊髓和神经",
+    "locations": ["skin-dermatome", "chest-l", "chest-r", "upper-back", "face-jaw"],
+    "painTypes": ["烧灼痛", "刺痛"],
+    "signs": [
+      "先在一片皮肤上刺痛或疼，可伴头痛、全身不适",
+      "几天后同一片皮肤出现红斑，变成痒的水疱，再结痂",
+      "皮疹只在身体一侧，常在胸、腹或背部成片；两侧都有一般不是带状疱疹",
+      "极少数只痛不出疹"
+    ],
+    "redFlags": [
+      "皮疹在眼睛或鼻子上，或视力有变化",
+      "孕妇、免疫力严重低下者、17 岁及以下（需尽快就医）",
+      "出疹后尽早（最好 3 天内）用抗病毒药"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/shingles/"],
+    "unverified": ["painTypes: 来源写 tingling or painful，“烧灼痛”为常见描述的归类"]
+  },
+  {
+    "id": "postherpetic-neuralgia",
+    "zh": "带状疱疹后神经痛",
+    "en": "Postherpetic neuralgia",
+    "icd11": "1E91.5",
+    "icd11Title": "Postherpetic polyneuropathy",
+    "system": "脑、脊髓和神经",
+    "locations": ["skin-dermatome", "chest-l", "chest-r", "upper-back"],
+    "painTypes": ["烧灼痛", "刺痛"],
+    "signs": [
+      "带状疱疹好了以后，原来出疹的地方还持续痛",
+      "烧灼样或尖锐的痛，可持续或一阵阵，可能发痒",
+      "皮肤非常敏感，衣服摩擦、轻碰或冷热变化都会痛",
+      "一般几个月到一年多逐渐减轻；高龄、糖尿病、免疫低下、皮疹严重者更易发生"
+    ],
+    "redFlags": ["所读来源未列急症信号"],
+    "sources": ["https://www.nhs.uk/conditions/post-herpetic-neuralgia/"]
+  },
+  {
+    "id": "carpal-tunnel-syndrome",
+    "zh": "腕管综合征",
+    "en": "Carpal tunnel syndrome",
+    "icd11": "8C10.0",
+    "icd11Title": "Carpal tunnel syndrome",
+    "system": "脑、脊髓和神经",
+    "locations": ["wrist-hand-l", "wrist-hand-r"],
+    "painTypes": ["刺痛", "烧灼痛"],
+    "signs": [
+      "拇指、食指、中指和无名指靠拇指那一半发麻、刺痛，可有烧灼感",
+      "夜里加重，常被麻醒，甩甩手能缓解",
+      "严重时拇指无力、握东西困难，拇指根部肌肉变瘦",
+      "孕妇、超重、腕部反复用力、糖尿病或关节炎患者多见"
+    ],
+    "redFlags": ["所读来源未列急症信号；症状加重或不消退时就医"],
+    "sources": [
+      "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/",
+      "https://www.msdmanuals.cn/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome"
+    ]
+  },
+  {
+    "id": "bppv",
+    "zh": "良性阵发性位置性眩晕（耳石症）",
+    "en": "Benign paroxysmal positional vertigo",
+    "icd11": "AB31.2",
+    "icd11Title": "Benign positional paroxysmal vertigo",
+    "system": "耳鼻喉",
+    "locations": ["head", "ear"],
+    "painTypes": [],
+    "signs": [
+      "自己或周围在转，严重到影响站稳，比一般头晕更强烈",
+      "由特定的头部动作（如躺下、翻身、抬头）引起",
+      "眩晕发作可持续几秒到几小时"
+    ],
+    "redFlags": [
+      "眩晕伴复视或看不见",
+      "伴听力突然下降",
+      "伴说话困难，或手脚无力、麻木、刺痛"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/vertigo/"],
+    "unverified": ["signs: “躺下、翻身、抬头”为常见诱发动作举例，来源只写 specific head movements"]
+  },
+  {
+    "id": "bells-palsy",
+    "zh": "面神经炎（贝尔面瘫）",
+    "en": "Bell's palsy",
+    "icd11": "8B88.0",
+    "icd11Title": "Bell palsy",
+    "system": "脑、脊髓和神经",
+    "locations": ["face-jaw", "ear"],
+    "painTypes": [],
+    "signs": [
+      "一侧脸几天内变得无力：眼皮和嘴角下垂，眼睛闭不上",
+      "流口水、口干、味觉减退，眼睛干或流泪",
+      "部分人耳后痛",
+      "多数 6 个月内恢复"
+    ],
+    "redFlags": [
+      "面部下垂同时一侧手臂抬不起或说话困难：按卒中处理，立即拨打 120",
+      "面瘫要尽早就医，72 小时内开始治疗效果最好"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/bells-palsy/"],
+    "unverified": ["painTypes: 来源只提到耳后痛，未描述性质"]
+  },
+  {
+    "id": "type-2-diabetes",
+    "zh": "2 型糖尿病",
+    "en": "Type 2 diabetes",
+    "icd11": "5A11",
+    "icd11Title": "Type 2 diabetes mellitus",
+    "system": "激素和代谢",
+    "locations": ["whole-body"],
+    "painTypes": [],
+    "signs": [
+      "口渴、尿多、总觉得累",
+      "体重不明原因下降",
+      "视物模糊、伤口愈合慢、外阴瘙痒或反复霉菌感染",
+      "起病慢，很多人没有感觉，要靠查血糖发现",
+      "40 岁以上（亚裔 25 岁以上）、有家族史、超重少动、有高血压者应筛查"
+    ],
+    "redFlags": [
+      "极度口渴尿多，同时腹痛、恶心呕吐",
+      "呼吸深快、呼气有烂苹果味",
+      "嗜睡、意识混乱（可能是糖尿病酮症酸中毒）"
+    ],
+    "sources": [
+      "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/",
+      "https://www.nhs.uk/conditions/diabetic-ketoacidosis/"
+    ]
+  },
+  {
+    "id": "hyperthyroidism",
+    "zh": "甲状腺功能亢进症（甲亢）",
+    "en": "Overactive thyroid (hyperthyroidism)",
+    "icd11": "5A02",
+    "icd11Title": "Thyrotoxicosis",
+    "system": "激素和代谢",
+    "locations": ["neck", "whole-body", "eye"],
+    "painTypes": [],
+    "signs": [
+      "心慌、心跳快或不齐，手抖，怕热多汗",
+      "吃得多却变瘦",
+      "紧张、烦躁、失眠、情绪波动、乏力",
+      "脖子前方肿大（甲状腺肿）",
+      "眼睛发红发干或视力改变；老年人可能只表现为消瘦乏力、淡漠"
+    ],
+    "redFlags": [
+      "高热、极度烦躁、意识模糊或昏迷，伴心跳很快（甲状腺危象），立即拨打 120"
+    ],
+    "sources": [
+      "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/symptoms/",
+      "https://www.msdmanuals.cn/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism"
+    ]
+  },
+  {
+    "id": "iron-deficiency-anaemia",
+    "zh": "缺铁性贫血",
+    "en": "Iron deficiency anaemia",
+    "icd11": "3A00",
+    "icd11Title": "Iron deficiency anaemia",
+    "system": "血液",
+    "locations": ["whole-body", "head"],
+    "painTypes": [],
+    "signs": [
+      "乏力、没精神、气短、心慌",
+      "面色苍白、头痛",
+      "少见：耳鸣、舌头痛、掉头发、指甲变成勺状、想吃冰块等非食物",
+      "常见原因：月经量多、怀孕、胃肠道出血"
+    ],
+    "redFlags": [
+      "所读来源未列急症信号；黑便或呕血按消化道出血处理"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/iron-deficiency-anaemia/"],
+    "unverified": ["redFlags: 来源无急症信号，此条为编者补充，依据见胃炎/溃疡条目"]
+  },
+  {
+    "id": "acute-otitis-media",
+    "zh": "急性中耳炎",
+    "en": "Acute middle ear infection (otitis media)",
+    "icd11": "AA90",
+    "icd11Title": "Acute suppurative otitis media",
+    "system": "耳鼻喉",
+    "locations": ["ear"],
+    "painTypes": ["胀痛"],
+    "signs": [
+      "耳朵痛、耳内发胀发堵",
+      "发热、听不清",
+      "耳朵流液",
+      "婴幼儿会抓耳朵、哭闹、吃得少、对声音反应差"
+    ],
+    "redFlags": [
+      "高热或寒战、全身状态差",
+      "耳朵周围肿",
+      "新出现的听力下降、呕吐、眩晕",
+      "1 岁以下婴儿双耳痛（需尽快就医）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/ear-infections/"]
+  },
+  {
+    "id": "tonsillitis",
+    "zh": "急性扁桃体炎",
+    "en": "Acute tonsillitis",
+    "icd11": "CA03",
+    "icd11Title": "Acute tonsillitis (acute pharyngitis CA02)",
+    "system": "耳鼻喉",
+    "locations": ["throat", "neck", "ear"],
+    "painTypes": ["刺痛"],
+    "signs": [
+      "嗓子痛，咽东西痛",
+      "扁桃体红肿，可有白色脓点",
+      "发热、头痛、耳朵痛、口臭，颈部淋巴结肿痛",
+      "一般 3 到 4 天好转"
+    ],
+    "redFlags": [
+      "嗓子痛迅速加重，口腔和咽喉肿起来",
+      "说话困难，张不开嘴，咽不下东西",
+      "呼吸困难（可能是扁桃体周围脓肿）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/tonsillitis/"],
+    "unverified": ["painTypes: 来源未描述性质，“刺痛”为吞咽痛的归类"]
+  },
+  {
+    "id": "sinusitis",
+    "zh": "鼻窦炎",
+    "en": "Sinusitis",
+    "icd11": "CA01",
+    "icd11Title": "Acute sinusitis (chronic rhinosinusitis CA0A)",
+    "system": "耳鼻喉",
+    "locations": ["forehead", "face-jaw", "eye"],
+    "painTypes": ["胀痛", "压痛"],
+    "signs": [
+      "脸颊、眼周或额头胀痛，按着痛，可能肿",
+      "鼻塞、流黄绿色鼻涕、闻不到味",
+      "可伴发热、头痛、牙痛、口臭、耳朵发胀",
+      "一般 4 周左右好"
+    ],
+    "redFlags": [
+      "全身情况很差，或止痛药无效、症状加重（需尽快就医）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/sinusitis-sinus-infection/"],
+    "unverified": ["redFlags: 眼周红肿、视力变化、剧烈头痛、颈部发硬等常见急症信号不在所读 NHS 页面上，未收录"]
+  },
+  {
+    "id": "acute-angle-closure-glaucoma",
+    "zh": "急性闭角型青光眼",
+    "en": "Acute angle-closure glaucoma",
+    "icd11": "9C61.1",
+    "icd11Title": "Primary angle closure and angle closure glaucoma",
+    "system": "眼",
+    "locations": ["eye", "forehead", "head"],
+    "painTypes": ["胀痛"],
+    "signs": [
+      "突然一只眼剧烈疼痛、发红",
+      "看东西模糊，看灯光周围有彩虹样光圈",
+      "头痛，恶心或呕吐，容易被误当成胃病或偏头痛",
+      "慢性青光眼则多年没有症状，只能靠眼科检查发现"
+    ],
+    "redFlags": [
+      "上述症状突然出现：立即去急诊，不要自己开车"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/glaucoma/"],
+    "unverified": ["painTypes: 来源写 intense eye pain，“胀痛”为中文常用描述的归类", "signs: “容易被误当成胃病或偏头痛”为编者补充"]
+  },
+  {
+    "id": "conjunctivitis",
+    "zh": "结膜炎（红眼病）",
+    "en": "Conjunctivitis",
+    "icd11": "9A60",
+    "icd11Title": "Conjunctivitis",
+    "system": "眼",
+    "locations": ["eye"],
+    "painTypes": ["烧灼痛"],
+    "signs": [
+      "眼睛红，有烧灼感或沙子感",
+      "有脓性分泌物粘住睫毛，眼痒、流泪",
+      "常两只眼都受累",
+      "一般不会真正眼痛"
+    ],
+    "redFlags": [
+      "眼睛痛、怕光、视力变化（如看到波浪线或闪光）",
+      "眼睛非常红",
+      "出生不到 30 天的婴儿眼红有分泌物（需尽快就医）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/conjunctivitis/"]
+  },
+  {
+    "id": "dysmenorrhea",
+    "zh": "痛经",
+    "en": "Period pain (dysmenorrhoea)",
+    "icd11": "GA34.3",
+    "icd11Title": "Dysmenorrhoea",
+    "system": "女性健康",
+    "locations": ["suprapubic", "lower-back"],
+    "painTypes": ["绞痛", "放射痛", "钝痛"],
+    "signs": [
+      "下腹一阵阵抽痛，可传到腰背和大腿",
+      "可以是锐痛，也可以是钝痛",
+      "多在月经前或来潮时开始，持续不超过 3 天",
+      "子宫内膜异位症、子宫腺肌病、肌瘤、盆腔炎或宫内节育器也可引起"
+    ],
+    "redFlags": [
+      "痛得比平时重得多且止痛药无效（需尽快就医）",
+      "经量变多、经间期出血、体重下降或腹部肿胀（需就医）"
+    ],
+    "sources": ["https://www.nhs.uk/conditions/period-pain/"],
+    "unverified": ["icd11: GA34.3 不区分原发与继发痛经"]
+  },
+  {
+    "id": "obstructive-sleep-apnoea",
+    "zh": "阻塞性睡眠呼吸暂停",
+    "en": "Obstructive sleep apnoea",
+    "icd11": "7A41",
+    "icd11Title": "Obstructive sleep apnoea",
+    "system": "睡眠",
+    "locations": ["throat", "head", "whole-body"],
+    "painTypes": [],
+    "signs": [
+      "睡觉时呼吸反复停住又恢复，伴喘息、鼾声中断或呛醒",
+      "鼾声很响，夜里常醒",
+      "白天极度困倦、注意力差、情绪波动，早上醒来头痛",
+      "超重、脖子粗、年龄大、饮酒、吸烟、扁桃体大、仰睡者多见",
+      "同床的人往往先发现"
+    ],
+    "redFlags": ["所读来源未列急症信号；有典型表现时就医评估"],
+    "sources": ["https://www.nhs.uk/conditions/sleep-apnoea/"]
+  }
+]
