@@ -67,9 +67,11 @@ const options = ENABLED_LOCALES.map((code) => ({ code, href: localePath(code, pa
     white-space: nowrap;
     cursor: pointer;
   }
-  .lang-button:hover {
-    color: var(--ink);
-    background: var(--wash);
+  @media (hover: hover) {
+    .lang-button:hover {
+      color: var(--ink);
+      background: var(--wash);
+    }
   }
   .lang-menu {
     position: fixed;
@@ -93,9 +95,11 @@ const options = ENABLED_LOCALES.map((code) => ({ code, href: localePath(code, pa
     color: var(--text);
     font-size: 15px;
   }
-  .lang-menu a:hover {
-    background: var(--wash);
-    color: var(--ink);
+  @media (hover: hover) {
+    .lang-menu a:hover {
+      background: var(--wash);
+      color: var(--ink);
+    }
   }
   .lang-menu a[aria-current='true'],
   .lang-row a[aria-current='true'] {

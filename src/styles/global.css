@@ -76,8 +76,10 @@ a {
   text-decoration: none;
 }
 
-a:hover {
-  color: var(--link-strong);
+@media (hover: hover) {
+  a:hover {
+    color: var(--link-strong);
+  }
 }
 
 h1,
@@ -181,8 +183,10 @@ input::placeholder {
   transition: background-color var(--dur-fast) var(--ease-out);
 }
 
-.icon-button:hover {
-  background: var(--tint-2);
+@media (hover: hover) {
+  .icon-button:hover {
+    background: var(--tint-2);
+  }
 }
 
 .round-button {
@@ -202,9 +206,11 @@ input::placeholder {
     transform var(--dur-fast) var(--ease-out);
 }
 
-.round-button:hover {
-  border-color: var(--hover-line);
-  color: var(--ink);
+@media (hover: hover) {
+  .round-button:hover {
+    border-color: var(--hover-line);
+    color: var(--ink);
+  }
 }
 
 .round-button:active,

@@ -72,8 +72,10 @@ const t = ui(locale);
     transition: background-color var(--dur-fast) var(--ease-out);
   }
 
-  .terms a:hover {
-    background: var(--row-hover);
+  @media (hover: hover) {
+    .terms a:hover {
+      background: var(--row-hover);
+    }
   }
 
   .terms a[aria-current='page'] {

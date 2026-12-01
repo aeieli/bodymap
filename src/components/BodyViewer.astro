@@ -441,8 +441,10 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     transition: background-color var(--dur-fast) var(--ease-out);
   }
 
-  .tool:hover {
-    background: var(--tint-2);
+  @media (hover: hover) {
+    .tool:hover {
+      background: var(--tint-2);
+    }
   }
 
   /* Pause and play share one spot and swap with a quick fade and shrink, so the button reads as one control changing. */
@@ -479,8 +481,10 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     font-weight: 600;
   }
 
-  .press:hover {
-    background: var(--link-strong);
+  @media (hover: hover) {
+    .press:hover {
+      background: var(--link-strong);
+    }
   }
 
   .press[aria-pressed='true'] {
@@ -508,8 +512,17 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
       color var(--dur-fast) var(--ease-out);
   }
 
-  .views button:hover {
-    color: var(--ink);
+  @media (hover: hover) {
+    .views button:hover {
+      color: var(--ink);
+    }
+  }
+
+  .views button:active:not([aria-pressed='true']),
+  .sex button:active:not([aria-pressed='true']),
+  .tool:active:not(.press) {
+    background: var(--tint-2);
+    transition-duration: 0s;
   }
 
   .views button[aria-pressed='true'] {
@@ -551,8 +564,10 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
       color var(--dur-fast) var(--ease-out);
   }
 
-  .sex button:hover {
-    color: var(--ink);
+  @media (hover: hover) {
+    .sex button:hover {
+      color: var(--ink);
+    }
   }
 
   .sex button[aria-pressed='true'] {
@@ -590,8 +605,10 @@ const strings = JSON.stringify({ press: t.viewer.press, release: t.viewer.releas
     text-align: left;
   }
 
-  .layers button:hover {
-    background: var(--tint-2);
+  @media (hover: hover) {
+    .layers button:hover {
+      background: var(--tint-2);
+    }
   }
 
   .check {

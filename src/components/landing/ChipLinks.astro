@@ -41,8 +41,10 @@ const { locale } = splitLocale(Astro.url.pathname);
     transition: background-color var(--dur-fast) var(--ease-out);
   }
 
-  a:hover {
-    background: var(--tint);
-    color: var(--link-strong);
+  @media (hover: hover) {
+    a:hover {
+      background: var(--tint);
+      color: var(--link-strong);
+    }
   }
 </style>

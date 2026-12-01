@@ -238,9 +238,11 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
     transition: background-color var(--dur-fast) var(--ease-out);
   }
 
-  .cta:hover {
-    background: var(--link-strong);
-    color: #ffffff;
+  @media (hover: hover) {
+    .cta:hover {
+      background: var(--link-strong);
+      color: #ffffff;
+    }
   }
 
   .cta-title {

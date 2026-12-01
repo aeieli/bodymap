@@ -107,9 +107,11 @@ const siteName = LOCALES[locale].siteName;
     transition: background-color var(--dur-fast) var(--ease-out);
   }
 
-  .nav a:hover {
-    background: var(--wash);
-    color: var(--ink);
+  @media (hover: hover) {
+    .nav a:hover {
+      background: var(--wash);
+      color: var(--ink);
+    }
   }
 
   .nav a[aria-current='page'],

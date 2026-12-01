@@ -335,8 +335,10 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
     transition: color var(--dur-fast) var(--ease-out);
   }
 
-  [role='tab']:hover {
-    color: var(--ink);
+  @media (hover: hover) {
+    [role='tab']:hover {
+      color: var(--ink);
+    }
   }
 
   [role='tab'][aria-selected='true'] {
@@ -360,6 +362,17 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
 
   [role='tabpanel'][hidden] {
     display: none;
+  }
+
+  /* The new tab's list fades in where the old one was. */
+  [role='tabpanel'] {
+    transition: opacity var(--dur-fast) var(--ease-out);
+  }
+
+  @starting-style {
+    [role='tabpanel'] {
+      opacity: 0;
+    }
   }
 
   .legend {
@@ -471,9 +484,11 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
     transition: border-color var(--dur-fast) var(--ease-out);
   }
 
-  .item:hover {
-    border-color: var(--hover-line);
-    color: var(--ink);
+  @media (hover: hover) {
+    .item:hover {
+      border-color: var(--hover-line);
+      color: var(--ink);
+    }
   }
 
   .none {

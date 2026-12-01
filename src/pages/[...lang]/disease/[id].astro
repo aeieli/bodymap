@@ -564,9 +564,11 @@ const about = medicalCondition(
     gap: 6px;
   }
 
-  .device:hover {
-    color: var(--ink);
-    background: var(--row-hover);
+  @media (hover: hover) {
+    .device:hover {
+      color: var(--ink);
+      background: var(--row-hover);
+    }
   }
 
   .device-name {
@@ -606,9 +608,11 @@ const about = medicalCondition(
     gap: 12px;
   }
 
-  .read:hover {
-    color: var(--ink);
-    border-color: var(--hover-line);
+  @media (hover: hover) {
+    .read:hover {
+      color: var(--ink);
+      border-color: var(--hover-line);
+    }
   }
 
   .read > span {
@@ -682,9 +686,11 @@ const about = medicalCondition(
     color: var(--link-strong);
   }
 
-  .dept:hover {
-    background: var(--tint-2);
-    color: var(--link-strong);
+  @media (hover: hover) {
+    .dept:hover {
+      background: var(--tint-2);
+      color: var(--link-strong);
+    }
   }
 
   .dept.emergency {

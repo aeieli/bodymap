@@ -75,10 +75,12 @@ const { locale } = splitLocale(Astro.url.pathname);
       background-color var(--dur-fast) var(--ease-out);
   }
 
-  .entry:hover {
-    border-color: var(--hover-line);
-    background: var(--row-hover);
-    color: var(--ink);
+  @media (hover: hover) {
+    .entry:hover {
+      border-color: var(--hover-line);
+      background: var(--row-hover);
+      color: var(--ink);
+    }
   }
 
   .label {

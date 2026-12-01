@@ -416,8 +416,15 @@ const bands = vital.bands.map((b) => ({
       background-color var(--dur-fast) var(--ease-out);
   }
 
-  .band:hover {
-    border-color: var(--hover-line);
+  @media (hover: hover) {
+    .band:hover {
+      border-color: var(--hover-line);
+    }
+  }
+
+  .band:active:not([aria-checked='true']) {
+    background: var(--tint-2);
+    transition-duration: 0s;
   }
 
   .band[aria-checked='true'] {
@@ -570,8 +577,10 @@ const bands = vital.bands.map((b) => ({
     font-size: 14px;
   }
 
-  .links a:hover {
-    border-color: var(--hover-line);
+  @media (hover: hover) {
+    .links a:hover {
+      border-color: var(--hover-line);
+    }
   }
 
   .side {

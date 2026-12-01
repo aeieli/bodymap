@@ -677,10 +677,15 @@ const posters = manifest?.body ?? null;
     background: #ffffff;
     font-size: 13px;
     color: var(--link);
+    transition:
+      border-color var(--dur-fast) var(--ease-out),
+      background-color var(--dur-fast) var(--ease-out);
   }
 
-  .edit:hover {
-    border-color: var(--hover-line);
+  @media (hover: hover) {
+    .edit:hover {
+      border-color: var(--hover-line);
+    }
   }
 
   .stepper li:not([data-status='done']) .edit {
@@ -929,11 +934,15 @@ const posters = manifest?.body ?? null;
     background: #ffffff;
     font-size: 14px;
     color: var(--link);
-    transition: border-color var(--dur-fast) var(--ease-out);
+    transition:
+      border-color var(--dur-fast) var(--ease-out),
+      background-color var(--dur-fast) var(--ease-out);
   }
 
-  .change:hover {
-    border-color: var(--hover-line);
+  @media (hover: hover) {
+    .change:hover {
+      border-color: var(--hover-line);
+    }
   }
 
 
@@ -974,8 +983,10 @@ const posters = manifest?.body ?? null;
     color: var(--ink);
   }
 
-  .rp-diseases :global(li a):hover {
-    color: var(--link-strong);
+  @media (hover: hover) {
+    .rp-diseases :global(li a):hover {
+      color: var(--link-strong);
+    }
   }
 
   .rp-diseases :global(.pill) {
@@ -1040,11 +1051,23 @@ const posters = manifest?.body ?? null;
     border-radius: 999px;
   }
 
-  .region-chip:hover,
-  .symptom-chip:hover,
-  .starters a:hover {
-    border-color: var(--hover-line);
-    color: var(--ink);
+  @media (hover: hover) {
+    .region-chip:hover,
+    .symptom-chip:hover,
+    .starters a:hover {
+      border-color: var(--hover-line);
+      color: var(--ink);
+    }
+  }
+
+  /* Flat chips answer a press with their tint, at once; scaling them would shimmer their thin borders. */
+  .region-chip:active:not([aria-current='true']),
+  .symptom-chip:active:not([aria-pressed='true']),
+  .starters a:active,
+  .edit:active,
+  .change:active {
+    background: var(--tint-2);
+    transition-duration: 0s;
   }
 
   .region-chip[aria-current='true'] {
@@ -1101,8 +1124,10 @@ const posters = manifest?.body ?? null;
     max-width: 200px;
   }
 
-  .pain-card:hover {
-    border-color: var(--hover-line);
+  @media (hover: hover) {
+    .pain-card:hover {
+      border-color: var(--hover-line);
+    }
   }
 
   .pain-card:active {
@@ -1186,8 +1211,10 @@ const posters = manifest?.body ?? null;
     color: #ffffff;
   }
 
-  .primary:hover {
-    background: var(--link-strong);
+  @media (hover: hover) {
+    .primary:hover {
+      background: var(--link-strong);
+    }
   }
 
   .primary:disabled {
@@ -1203,8 +1230,10 @@ const posters = manifest?.body ?? null;
     font-weight: 500;
   }
 
-  .secondary:hover {
-    border-color: var(--hover-line);
+  @media (hover: hover) {
+    .secondary:hover {
+      border-color: var(--hover-line);
+    }
   }
 
   .primary:active:not(:disabled),
@@ -1422,9 +1451,11 @@ const posters = manifest?.body ?? null;
       transform var(--dur-fast) var(--ease-out);
   }
 
-  .choice:hover {
-    border-color: var(--hover-line);
-    color: var(--ink);
+  @media (hover: hover) {
+    .choice:hover {
+      border-color: var(--hover-line);
+      color: var(--ink);
+    }
   }
 
   .choice:active {
@@ -1585,8 +1616,10 @@ const posters = manifest?.body ?? null;
     transition: border-color var(--dur-fast) var(--ease-out);
   }
 
-  .result:hover {
-    border-color: var(--hover-line);
+  @media (hover: hover) {
+    .result:hover {
+      border-color: var(--hover-line);
+    }
   }
 
   .result-head {
