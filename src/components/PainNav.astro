@@ -12,8 +12,6 @@ const { painTypes, current } = Astro.props;
 const byId = new Map(painTypes.map((p) => [p.id, p]));
 const { locale } = splitLocale(Astro.url.pathname);
 const t = ui(locale);
-// The long middle group reads better as a cloud of chips, as in the design.
-const CHIP_GROUP = 'feel';
 ---
 
 <nav aria-label={t.pain.navLabel} class="pain-nav">
@@ -21,7 +19,7 @@ const CHIP_GROUP = 'feel';
     PAIN_GROUPS.map((group) => (
       <div class="group">
         <span class="group-name">{t.terms.painGroups[group.id]}</span>
-        <div class:list={['terms', { chips: group.id === CHIP_GROUP }]}>
+        <div class="terms">
           {group.painTypes.map((id) => (
             <a href={localePath(locale, `/pain/${id}/`)} aria-current={id === current ? 'page' : undefined}>
               {byId.get(id)!.name}
@@ -32,6 +30,13 @@ const CHIP_GROUP = 'feel';
     ))
   }
 </nav>
+
+<script>
+  // On a phone the list is one sideways strip; start it at the term this page is about.
+  const nav = document.querySelector<HTMLElement>('.pain-nav');
+  const here = nav?.querySelector<HTMLElement>('[aria-current="page"]');
+  if (nav && here && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = here.offsetLeft - nav.offsetLeft - 16;
+</script>
 
 <style>
   .pain-nav {
@@ -71,19 +76,6 @@ const CHIP_GROUP = 'feel';
     background: var(--row-hover);
   }
 
-  .terms.chips {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 6px;
-    padding: 0 6px;
-  }
-
-  .terms.chips a {
-    padding: 8px 10px;
-    font-size: 14px;
-    border: 1px solid var(--line);
-  }
-
   .terms a[aria-current='page'] {
     background: var(--tint);
     color: var(--link-strong);
@@ -109,15 +101,13 @@ const CHIP_GROUP = 'feel';
     .group-name {
       display: none;
     }
-    .terms,
-    .terms.chips {
+    .terms {
       flex-direction: row;
       flex-wrap: nowrap;
       gap: 6px;
       padding: 0;
     }
-    .terms a,
-    .terms.chips a {
+    .terms a {
       flex: none;
       padding: 10px 12px;
       font-size: 14px;

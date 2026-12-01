@@ -16,6 +16,7 @@ export const site: Dict['site'] = {
     results: 'Search results',
     kinds: { symptom: 'Symptom', disease: 'Condition', pain: 'Pain dictionary' },
     empty: 'Nothing found for "{text}". Try other words, or tap the place on the body.',
+    bloodPressure: 'Blood pressure {reading} · {band}',
   },
   links: {
     symptoms: 'Common symptoms',

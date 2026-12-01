@@ -14,7 +14,7 @@ export const vital: Dict['vital'] = {
     title: 'Body readings: normal blood pressure, heart rate and SpO2',
     description:
       'What counts as normal for blood pressure, heart rate, blood oxygen, temperature and blood sugar, how it feels when they are off, and which devices measure them.',
-    lede: 'Does high blood pressure feel like anything? Can a watch catch it? Each reading is graded by one standard, Chinese guidelines first. Other standards are in the notes, never mixed in.',
+    lede: 'Does high blood pressure feel like anything? Can a watch catch it?',
     bandCount: (count) => `${count} ranges`,
     bandTitle: (label, range) => `${label}: ${range}`,
     bandHidden: (label, severity) => `${label} (${lower(severity)})`,
@@ -35,5 +35,13 @@ export const vital: Dict['vital'] = {
     viewerLabel: (name) => `3D body: where you feel it when ${lower(name)} is in the selected range`,
     feltIn: (where) => `Felt in: ${where}`,
     nothingFelt: 'Usually nothing you can feel in this range',
+    check: {
+      heading: 'Check your reading',
+      top: 'Top number (systolic)',
+      bottom: 'Bottom number (diastolic)',
+      result: '{reading} is in: {band}',
+      split: 'The two numbers fall in different bands; the higher band counts.',
+      invalid: 'The top number should be the larger one. Check the reading again.',
+    },
   },
 };

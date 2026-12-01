@@ -36,11 +36,10 @@ export const directory: Dict['directory'] = {
     heading: 'Directory of common conditions',
     lede: (n: number) => `${n} common conditions, sorted several ways`,
     filter: 'Filter the list',
-    placeholder: 'A condition or symptom',
+    placeholder: 'Filter this list',
     tabs: 'Sort by',
     system: {
       label: 'Body system',
-      hint: (n: number) => `${n} groups by body system, matching the chapters of the MSD Manual Consumer Version`,
     },
     department: {
       label: 'Department',
@@ -65,9 +64,7 @@ export const directory: Dict['directory'] = {
         [direct.length ? `Measures it: ${list(direct)}.` : '', flags.length ? `Only flags it: ${list(flags)}.` : ''].filter(Boolean).join(' '),
       term: 'See the ranges',
     },
-    legend: 'Has signs that mean calling emergency services',
     showAll: 'Show all',
-    redFlags: 'Has emergency signs',
     noneBefore: 'No matching conditions. Try other words, or ',
     noneLink: 'look up a symptom',
     noneAfter: '.',

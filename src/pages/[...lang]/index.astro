@@ -57,7 +57,8 @@ const firstSentence = (text: string) => sentences.segment(text)[Symbol.iterator]
 const readings = ['blood-pressure', 'heart-rhythm', 'spo2'].map((id) => {
   const vital = byId(vitals, id);
   const normal = normalBand(vital.bands);
-  const off = vital.bands.find((b) => b.severity === 'high' || b.severity === 'low');
+  // The section asks what a high reading feels like, so a high band answers before a low one.
+  const off = vital.bands.find((b) => b.severity === 'high') ?? vital.bands.find((b) => b.severity === 'low');
   // A device listed twice (it measures one thing and only flags another) shows once, by what it measures.
   const devices = vital.devices.filter((d, i) => vital.devices.findIndex((other) => other.name === d.name) === i);
   return { vital, normal, off, devices: devices.slice(0, 2) };
@@ -333,12 +334,6 @@ const signs = emergencySigns.map(([id, i]) => {
     background: #ffffff;
   }
 
-  .hero :global(.hero-viewer .toolbar) {
-    left: 16px;
-    top: 16px;
-    bottom: auto;
-  }
-
   .region-card {
     position: absolute;
     right: 24px;
@@ -392,12 +387,13 @@ const signs = emergencySigns.map(([id, i]) => {
     pointer-events: none;
   }
 
+  /* Top left, where the finder shows its prompt; the view buttons stay bottom left as on every viewer. */
   .hint {
     position: absolute;
-    left: 24px;
-    bottom: 20px;
+    left: 20px;
+    top: 20px;
     margin: 0;
-    max-width: calc(100% - 100px);
+    max-width: calc(100% - 200px);
     font-size: 13px;
     color: var(--muted);
     pointer-events: none;
@@ -667,7 +663,7 @@ const signs = emergencySigns.map(([id, i]) => {
     }
     .hint {
       left: 14px;
-      bottom: 16px;
+      top: 16px;
       font-size: 12px;
     }
     .block {

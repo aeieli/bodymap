@@ -9,7 +9,7 @@ import type { Section } from '../components/site/nav';
 import type { ChapterId } from '../domain/chapters';
 import { buildSearchIndex } from '../domain/search';
 import { loadContent } from '../i18n/content';
-import { LOCALES, splitLocale } from '../i18n/locales';
+import { LOCALES, localePath, splitLocale } from '../i18n/locales';
 import { ui } from '../i18n/ui';
 import { lastModified } from '../lib/lastmod';
 import { REVIEWS } from '../lib/reviews';
@@ -54,7 +54,17 @@ const page = webPage(
 const structured = graph([page, ...(crumbs ? [breadcrumbList(path, crumbs, locale)] : []), ...jsonLd]);
 const content = loadContent(locale);
 const searchIndex = JSON.stringify(buildSearchIndex(content, content.index, (id) => t.terms.chapters[id as ChapterId], locale));
-const searchStrings = JSON.stringify({ kinds: t.site.search.kinds, empty: t.site.search.empty });
+const bloodPressure = content.vitals.find((v) => v.id === 'blood-pressure')!;
+const searchStrings = JSON.stringify({
+  kinds: t.site.search.kinds,
+  empty: t.site.search.empty,
+  bloodPressure: {
+    label: t.site.search.bloodPressure,
+    kind: t.terms.nav.vital,
+    bands: bloodPressure.bands.map((b) => b.label),
+    href: localePath(locale, '/vital/blood-pressure/'),
+  },
+});
 ---
 
 <!doctype html>

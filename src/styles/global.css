@@ -157,15 +157,6 @@ input::placeholder {
   color: #ffffff;
 }
 
-.emergency-dot {
-  display: inline-block;
-  flex: none;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--red);
-}
-
 .icon-button {
   flex: none;
   display: inline-flex;
