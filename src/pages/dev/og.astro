@@ -32,8 +32,8 @@ const cards: Record<string, Card> = {
 for (const d of content.diseases) {
   const pattern = d.pain[0]?.pattern ?? null;
   cards[`disease/${d.id}`] = {
-    title: [shortName(d.zh)],
-    lines: [`常见：${join(d.symptoms.map((s) => symptomById.get(s.symptom)!.zh), 3)}`, `挂号：${d.departments.map((id) => DEPARTMENT_ZH[id]).join(' → ')}`],
+    title: [shortName(d.name)],
+    lines: [`常见：${join(d.symptoms.map((s) => symptomById.get(s.symptom)!.name), 3)}`, `挂号：${d.departments.map((id) => DEPARTMENT_ZH[id]).join(' → ')}`],
     urgent: d.urgency === 'emergency' ? URGENCY_PLAIN.emergency : null,
     regions: pattern ? patternRegions(pattern) : [...d.regions],
     pattern,
@@ -42,9 +42,9 @@ for (const d of content.diseases) {
 }
 for (const s of content.symptoms) {
   const page = symptomLanding(s, content);
-  const names = page.diseases.map((d) => shortName(d.zh));
+  const names = page.diseases.map((d) => shortName(d.name));
   cards[`symptom/${s.id}`] = {
-    title: [s.zh, symptomHeading(s).slice(s.zh.length)],
+    title: [s.name, symptomHeading(s).slice(s.name.length)],
     lines: [`可能和${join(names, 3)}有关`, `挂号：${join(page.departments.map((t) => DEPARTMENT_ZH[t.item.id]), 2)}`],
     urgent: page.diseases.some((d) => d.urgency === 'emergency') ? '有的情况要马上急诊' : null,
     regions: [...s.regions],

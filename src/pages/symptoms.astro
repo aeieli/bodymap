@@ -15,8 +15,8 @@ const groups = SYMPTOM_GROUPS.map((group) => ({
     .filter((s) => s.group === group)
     .map((s) => {
       const diseases = byUrgency(index.bySymptom.get(s.id) ?? []);
-      const shown = diseases.slice(0, 3).map((d) => shortName(d.zh)).join('、');
-      return { href: `/symptom/${s.id}/`, label: s.zh, hint: diseases.length > 3 ? `${shown} 等 ${diseases.length} 种病` : shown };
+      const shown = diseases.slice(0, 3).map((d) => shortName(d.name)).join('、');
+      return { href: `/symptom/${s.id}/`, label: s.name, hint: diseases.length > 3 ? `${shown} 等 ${diseases.length} 种病` : shown };
     }),
 })).filter((g) => g.entries.length > 0);
 ---
@@ -29,6 +29,6 @@ const groups = SYMPTOM_GROUPS.map((group) => ({
   schema={{ type: 'CollectionPage' }}
 >
   <IndexPage crumbs={crumbs} heading="常见症状" lede={`${symptoms.length} 个常见症状，用平常说的话命名。点开一个，看它可能和哪些病有关、挂什么科、做什么检查，以及哪些情况要马上去急诊。`}>
-    {groups.map(({ group, entries }) => <IndexGroup title={group} entries={entries} />)}
+    {groups.map(({ group, entries }) => <IndexGroup title={SYMPTOM_GROUP_ZH[group]} entries={entries} />)}
   </IndexPage>
 </Layout>

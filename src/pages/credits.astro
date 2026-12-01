@@ -6,9 +6,9 @@ import { shortName } from '../lib/names';
 
 const { painTypes, diseases, vitals } = loadContent();
 const sections: { title: string; entries: { anchor: string; name: string; href: string; sources: readonly Source[] }[] }[] = [
-  { title: '疾病', entries: diseases.map((d) => ({ anchor: `disease-${d.id}`, name: shortName(d.zh), href: `/disease/${d.id}/`, sources: d.sources })) },
-  { title: '疼痛词典', entries: painTypes.map((p) => ({ anchor: `pain-${p.id}`, name: p.zh, href: `/pain/${p.id}/`, sources: p.sources })) },
-  { title: '身体数值', entries: vitals.map((v) => ({ anchor: `vital-${v.id}`, name: v.zh, href: `/vital/${v.id}/`, sources: v.sources })) },
+  { title: '疾病', entries: diseases.map((d) => ({ anchor: `disease-${d.id}`, name: shortName(d.name), href: `/disease/${d.id}/`, sources: d.sources })) },
+  { title: '疼痛词典', entries: painTypes.map((p) => ({ anchor: `pain-${p.id}`, name: p.name, href: `/pain/${p.id}/`, sources: p.sources })) },
+  { title: '身体数值', entries: vitals.map((v) => ({ anchor: `vital-${v.id}`, name: v.name, href: `/vital/${v.id}/`, sources: v.sources })) },
 ];
 ---
 

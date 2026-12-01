@@ -16,7 +16,7 @@ const names = publishers(diseases.flatMap((d) => d.sources));
     diseases.map((d, i) => (
       <>
         {i > 0 && '、'}
-        <a href={`/credits/#disease-${d.id}`}>{shortName(d.zh)}的参考来源</a>
+        <a href={`/credits/#disease-${d.id}`}>{shortName(d.name)}的参考来源</a>
       </>
     ))
   }。来源包括{names.join('、')}。

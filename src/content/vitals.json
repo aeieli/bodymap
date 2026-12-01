@@ -1,7 +1,7 @@
 [
   {
     "id": "blood-pressure",
-    "zh": "血压",
+    "name": "血压",
     "en": "Blood pressure",
     "unit": "mmHg",
     "standard": "分段依据：《中国高血压防治指南（2024 年修订版）》的诊室血压分级；低血压一档用美国心脏协会的常用界值，高血压急症按中国指南和美国心脏协会的共同说法。",
@@ -222,7 +222,7 @@
   },
   {
     "id": "heart-rate",
-    "zh": "心率",
+    "name": "心率",
     "en": "Heart rate",
     "unit": "次/分",
     "standard": "分段依据：美国国家医学图书馆 MedlinePlus 的成人静息心率范围（60–100 次/分，训练有素的运动员 40–60 次/分），快慢的界值与美国心脏协会一致。",
@@ -353,7 +353,7 @@
   },
   {
     "id": "heart-rhythm",
-    "zh": "心律（房颤）",
+    "name": "心律（房颤）",
     "en": "Heart rhythm (atrial fibrillation)",
     "unit": "节律分类（窦性心律 / 房颤 / 无法判断）",
     "standard": "分段依据：Apple Watch 心电图 App 的结果分类（窦性心律、房颤）和 NHS 房颤页的症状与急救提示。",
@@ -477,7 +477,7 @@
   },
   {
     "id": "spo2",
-    "zh": "血氧饱和度",
+    "name": "血氧饱和度",
     "en": "Oxygen saturation (SpO2)",
     "unit": "%",
     "standard": "分段依据：美国国家医学图书馆 MedlinePlus 脉搏血氧检测页（正常 95%–100%，≤ 92% 联系医生，≤ 88% 立即就医）。",
@@ -583,7 +583,7 @@
   },
   {
     "id": "body-temperature",
-    "zh": "体温",
+    "name": "体温",
     "en": "Body temperature",
     "unit": "℃",
     "standard": "分段依据：《诊断学》教材以口腔温度划分的发热分度；低体温一档用 NHS 的界值（体温低于 35℃）。",
@@ -735,7 +735,7 @@
   },
   {
     "id": "blood-glucose",
-    "zh": "血糖",
+    "name": "血糖",
     "en": "Blood glucose",
     "unit": "mmol/L",
     "standard": "分段依据：中华医学会《中国糖尿病防治指南（2024 版）》的糖代谢状态分类（采用 WHO 1999 标准）、糖尿病诊断标准和低血糖分级，数值为静脉血浆葡萄糖。",
@@ -905,7 +905,7 @@
   },
   {
     "id": "respiratory-rate",
-    "zh": "呼吸频率",
+    "name": "呼吸频率",
     "en": "Respiratory rate",
     "unit": "次/分",
     "standard": "分段依据：美国国家医学图书馆 MedlinePlus 的成人静息呼吸频率（12–20 次/分）。",
@@ -1025,7 +1025,7 @@
   },
   {
     "id": "hrv",
-    "zh": "心率变异性",
+    "name": "心率变异性",
     "en": "Heart rate variability (HRV)",
     "unit": "毫秒（ms）",
     "standard": "不分人群界值：HRV 因人而异，并随年龄下降，按克利夫兰医学中心的说明只和自己过去的数值比较。",
@@ -1076,7 +1076,7 @@
   },
   {
     "id": "sleep-breathing",
-    "zh": "睡眠呼吸暂停",
+    "name": "睡眠呼吸暂停",
     "en": "Sleep apnea (AHI)",
     "unit": "AHI 次/小时（睡眠中每小时呼吸暂停和低通气的次数）",
     "standard": "分段依据：默沙东诊疗手册专业版的阻塞性睡眠呼吸暂停严重程度分级（AHI）。",
@@ -1197,7 +1197,7 @@
   },
   {
     "id": "body-weight",
-    "zh": "体重与体重指数",
+    "name": "体重与体重指数",
     "en": "Body weight and BMI",
     "unit": "kg；BMI = 体重（kg）÷ 身高（m）²",
     "standard": "分段依据：国家卫生行业标准 WS/T 428—2013《成人体重判定》的 BMI 分类。",

@@ -1,7 +1,7 @@
 [
   {
     "id": "headache",
-    "zh": "头痛",
+    "name": "头痛",
     "aliases": [
       "头疼",
       "脑袋疼",
@@ -9,7 +9,7 @@
       "头胀痛",
       "太阳穴疼"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "head",
       "forehead",
@@ -25,7 +25,7 @@
   },
   {
     "id": "chest-pain",
-    "zh": "胸痛",
+    "name": "胸痛",
     "aliases": [
       "胸口痛",
       "胸口疼",
@@ -33,7 +33,7 @@
       "心脏疼",
       "前胸疼"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "chest-center",
       "chest-l",
@@ -49,7 +49,7 @@
   },
   {
     "id": "epigastric-pain",
-    "zh": "上腹痛（胃痛）",
+    "name": "上腹痛（胃痛）",
     "aliases": [
       "胃疼",
       "胃痛",
@@ -57,7 +57,7 @@
       "心窝疼",
       "肚子疼"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "epigastrium"
     ],
@@ -70,14 +70,14 @@
   },
   {
     "id": "ruq-pain",
-    "zh": "右上腹痛",
+    "name": "右上腹痛",
     "aliases": [
       "右肋下疼",
       "右边肋骨下面疼",
       "肝区疼",
       "肚子疼"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "ruq"
     ],
@@ -88,13 +88,13 @@
   },
   {
     "id": "periumbilical-pain",
-    "zh": "肚脐周围痛",
+    "name": "肚脐周围痛",
     "aliases": [
       "肚脐疼",
       "脐周疼",
       "肚子疼"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "periumbilical"
     ],
@@ -104,13 +104,13 @@
   },
   {
     "id": "rlq-pain",
-    "zh": "右下腹痛",
+    "name": "右下腹痛",
     "aliases": [
       "右下边肚子疼",
       "右小腹疼",
       "肚子疼"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "rlq"
     ],
@@ -122,14 +122,14 @@
   },
   {
     "id": "lower-abdominal-pain",
-    "zh": "下腹痛",
+    "name": "下腹痛",
     "aliases": [
       "小肚子疼",
       "小腹疼",
       "肚子下面疼",
       "肚子疼"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "suprapubic",
       "llq",
@@ -143,7 +143,7 @@
   },
   {
     "id": "flank-pain",
-    "zh": "侧腰痛",
+    "name": "侧腰痛",
     "aliases": [
       "腰子疼",
       "侧腰疼",
@@ -152,7 +152,7 @@
       "大腿根疼",
       "腹股沟疼"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "flank-l",
       "flank-r",
@@ -165,7 +165,7 @@
   },
   {
     "id": "low-back-pain",
-    "zh": "腰痛",
+    "name": "腰痛",
     "aliases": [
       "腰疼",
       "腰酸",
@@ -173,7 +173,7 @@
       "腰酸背痛",
       "闪了腰"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "lower-back"
     ],
@@ -186,14 +186,14 @@
   },
   {
     "id": "upper-back-pain",
-    "zh": "后背痛",
+    "name": "后背痛",
     "aliases": [
       "背疼",
       "后背疼",
       "肩胛骨中间疼",
       "两肩中间疼"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "upper-back"
     ],
@@ -204,14 +204,14 @@
   },
   {
     "id": "neck-pain",
-    "zh": "脖子痛",
+    "name": "脖子痛",
     "aliases": [
       "脖子疼",
       "颈椎疼",
       "后脖子疼",
       "落枕"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "neck"
     ],
@@ -222,13 +222,13 @@
   },
   {
     "id": "shoulder-pain",
-    "zh": "肩膀痛",
+    "name": "肩膀痛",
     "aliases": [
       "肩膀疼",
       "肩疼",
       "肩周疼"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "shoulder-l",
       "shoulder-r"
@@ -240,7 +240,7 @@
   },
   {
     "id": "arm-hand-pain",
-    "zh": "胳膊或手痛",
+    "name": "胳膊或手痛",
     "aliases": [
       "胳膊疼",
       "胳膊肘疼",
@@ -249,7 +249,7 @@
       "手指疼",
       "左胳膊疼"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "arm-l-inner",
       "arm-r",
@@ -268,7 +268,7 @@
   },
   {
     "id": "leg-pain",
-    "zh": "腿痛",
+    "name": "腿痛",
     "aliases": [
       "腿疼",
       "大腿后面疼",
@@ -276,7 +276,7 @@
       "屁股疼",
       "坐骨神经痛"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "buttock",
       "thigh-back",
@@ -292,14 +292,14 @@
   },
   {
     "id": "joint-pain",
-    "zh": "关节痛",
+    "name": "关节痛",
     "aliases": [
       "关节疼",
       "膝盖疼",
       "骨节疼",
       "大脚趾疼"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "knee",
       "ankle-foot",
@@ -314,14 +314,14 @@
   },
   {
     "id": "foot-pain",
-    "zh": "脚痛",
+    "name": "脚痛",
     "aliases": [
       "脚疼",
       "脚后跟疼",
       "脚底疼",
       "早上下床脚疼"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "ankle-foot",
       "heel"
@@ -329,14 +329,14 @@
   },
   {
     "id": "face-pain",
-    "zh": "脸痛",
+    "name": "脸痛",
     "aliases": [
       "脸疼",
       "面部疼",
       "腮帮子疼",
       "颧骨疼"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "face-jaw",
       "forehead"
@@ -348,7 +348,7 @@
   },
   {
     "id": "skin-band-pain",
-    "zh": "一侧皮肤带状疼痛",
+    "name": "一侧皮肤带状疼痛",
     "aliases": [
       "皮肤刺痛",
       "皮肤烧着疼",
@@ -356,7 +356,7 @@
       "蛇缠腰",
       "缠腰龙"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "skin-dermatome"
     ],
@@ -368,14 +368,14 @@
   },
   {
     "id": "menstrual-pain",
-    "zh": "经期腹痛",
+    "name": "经期腹痛",
     "aliases": [
       "痛经",
       "来月经肚子疼",
       "大姨妈疼",
       "例假疼"
     ],
-    "group": "疼痛",
+    "group": "pain",
     "regions": [
       "suprapubic",
       "lower-back"
@@ -389,14 +389,14 @@
   },
   {
     "id": "body-aches",
-    "zh": "全身酸痛",
+    "name": "全身酸痛",
     "aliases": [
       "浑身疼",
       "浑身酸痛",
       "肌肉酸痛",
       "骨头疼"
     ],
-    "group": "全身感觉",
+    "group": "general",
     "regions": [
       "whole-body"
     ],
@@ -406,7 +406,7 @@
   },
   {
     "id": "fever",
-    "zh": "发热",
+    "name": "发热",
     "aliases": [
       "发烧",
       "体温高",
@@ -414,7 +414,7 @@
       "高烧",
       "发冷发抖"
     ],
-    "group": "全身感觉",
+    "group": "general",
     "regions": [
       "whole-body"
     ],
@@ -422,7 +422,7 @@
   },
   {
     "id": "fatigue",
-    "zh": "乏力",
+    "name": "乏力",
     "aliases": [
       "累",
       "没劲",
@@ -431,35 +431,35 @@
       "容易累",
       "疲劳"
     ],
-    "group": "全身感觉",
+    "group": "general",
     "regions": [
       "whole-body"
     ]
   },
   {
     "id": "sweating",
-    "zh": "出汗多",
+    "name": "出汗多",
     "aliases": [
       "冒冷汗",
       "出虚汗",
       "大汗",
       "怕热"
     ],
-    "group": "全身感觉",
+    "group": "general",
     "regions": [
       "whole-body"
     ]
   },
   {
     "id": "dizziness",
-    "zh": "头晕",
+    "name": "头晕",
     "aliases": [
       "头昏",
       "头晕眼花",
       "发晕",
       "头重脚轻"
     ],
-    "group": "全身感觉",
+    "group": "general",
     "regions": [
       "head"
     ],
@@ -467,14 +467,14 @@
   },
   {
     "id": "vertigo",
-    "zh": "天旋地转（眩晕）",
+    "name": "天旋地转（眩晕）",
     "aliases": [
       "眩晕",
       "房子在转",
       "一翻身就晕",
       "一躺下就晕"
     ],
-    "group": "全身感觉",
+    "group": "general",
     "regions": [
       "head"
     ],
@@ -482,14 +482,14 @@
   },
   {
     "id": "fainting",
-    "zh": "晕倒",
+    "name": "晕倒",
     "aliases": [
       "昏倒",
       "晕过去",
       "眼前一黑",
       "晕厥"
     ],
-    "group": "全身感觉",
+    "group": "general",
     "regions": [
       "whole-body"
     ],
@@ -497,7 +497,7 @@
   },
   {
     "id": "confusion",
-    "zh": "突然糊涂",
+    "name": "突然糊涂",
     "aliases": [
       "意识模糊",
       "犯糊涂",
@@ -505,48 +505,48 @@
       "认不清人",
       "叫不醒"
     ],
-    "group": "全身感觉",
+    "group": "general",
     "regions": [
       "head"
     ]
   },
   {
     "id": "weight-loss",
-    "zh": "没减肥却变瘦",
+    "name": "没减肥却变瘦",
     "aliases": [
       "变瘦",
       "体重下降",
       "掉秤",
       "消瘦"
     ],
-    "group": "全身感觉",
+    "group": "general",
     "regions": [
       "whole-body"
     ]
   },
   {
     "id": "thirst",
-    "zh": "口渴",
+    "name": "口渴",
     "aliases": [
       "老想喝水",
       "口干",
       "喝水多"
     ],
-    "group": "全身感觉",
+    "group": "general",
     "regions": [
       "whole-body"
     ]
   },
   {
     "id": "cough",
-    "zh": "咳嗽",
+    "name": "咳嗽",
     "aliases": [
       "咳痰",
       "干咳",
       "老咳嗽",
       "咳黄痰"
     ],
-    "group": "呼吸与心跳",
+    "group": "breathing-heart",
     "regions": [
       "throat",
       "chest-center"
@@ -555,7 +555,7 @@
   },
   {
     "id": "shortness-of-breath",
-    "zh": "气短",
+    "name": "气短",
     "aliases": [
       "喘不过气",
       "呼吸困难",
@@ -564,7 +564,7 @@
       "上不来气",
       "喘"
     ],
-    "group": "呼吸与心跳",
+    "group": "breathing-heart",
     "regions": [
       "chest-center"
     ],
@@ -572,13 +572,13 @@
   },
   {
     "id": "wheezing",
-    "zh": "呼吸有哨音（哮鸣）",
+    "name": "呼吸有哨音（哮鸣）",
     "aliases": [
       "喘鸣",
       "喘的时候有响声",
       "嗓子里有哨声"
     ],
-    "group": "呼吸与心跳",
+    "group": "breathing-heart",
     "regions": [
       "chest-center"
     ],
@@ -586,14 +586,14 @@
   },
   {
     "id": "chest-tightness",
-    "zh": "胸闷",
+    "name": "胸闷",
     "aliases": [
       "胸口发紧",
       "胸口堵",
       "胸口压得慌",
       "憋闷"
     ],
-    "group": "呼吸与心跳",
+    "group": "breathing-heart",
     "regions": [
       "chest-center"
     ],
@@ -603,7 +603,7 @@
   },
   {
     "id": "palpitations",
-    "zh": "心慌",
+    "name": "心慌",
     "aliases": [
       "心跳快",
       "心悸",
@@ -612,7 +612,7 @@
       "心脏乱跳",
       "漏跳"
     ],
-    "group": "呼吸与心跳",
+    "group": "breathing-heart",
     "regions": [
       "chest-l"
     ],
@@ -620,7 +620,7 @@
   },
   {
     "id": "nausea-vomiting",
-    "zh": "恶心呕吐",
+    "name": "恶心呕吐",
     "aliases": [
       "想吐",
       "反胃",
@@ -628,7 +628,7 @@
       "吐了",
       "干呕"
     ],
-    "group": "消化",
+    "group": "digestion",
     "regions": [
       "epigastrium"
     ],
@@ -636,7 +636,7 @@
   },
   {
     "id": "heartburn",
-    "zh": "烧心反酸",
+    "name": "烧心反酸",
     "aliases": [
       "烧心",
       "反酸",
@@ -645,7 +645,7 @@
       "胃灼热",
       "嘴里发酸"
     ],
-    "group": "消化",
+    "group": "digestion",
     "regions": [
       "chest-center",
       "throat"
@@ -656,7 +656,7 @@
   },
   {
     "id": "bloating",
-    "zh": "腹胀",
+    "name": "腹胀",
     "aliases": [
       "肚子胀",
       "胀气",
@@ -665,7 +665,7 @@
       "饱胀",
       "打嗝"
     ],
-    "group": "消化",
+    "group": "digestion",
     "regions": [
       "epigastrium",
       "periumbilical"
@@ -674,28 +674,28 @@
   },
   {
     "id": "appetite-loss",
-    "zh": "没胃口",
+    "name": "没胃口",
     "aliases": [
       "不想吃饭",
       "食欲差",
       "吃不下",
       "胃口差"
     ],
-    "group": "消化",
+    "group": "digestion",
     "regions": [
       "epigastrium"
     ]
   },
   {
     "id": "diarrhea",
-    "zh": "腹泻",
+    "name": "腹泻",
     "aliases": [
       "拉肚子",
       "拉稀",
       "跑肚",
       "水样便"
     ],
-    "group": "消化",
+    "group": "digestion",
     "regions": [
       "periumbilical"
     ],
@@ -703,14 +703,14 @@
   },
   {
     "id": "constipation",
-    "zh": "便秘",
+    "name": "便秘",
     "aliases": [
       "拉不出",
       "大便干",
       "解大便费劲",
       "排便困难"
     ],
-    "group": "消化",
+    "group": "digestion",
     "regions": [
       "llq"
     ],
@@ -718,7 +718,7 @@
   },
   {
     "id": "gi-bleeding",
-    "zh": "呕血或黑便",
+    "name": "呕血或黑便",
     "aliases": [
       "吐血",
       "大便发黑",
@@ -726,7 +726,7 @@
       "便血",
       "呕吐物像咖啡渣"
     ],
-    "group": "消化",
+    "group": "digestion",
     "regions": [
       "epigastrium"
     ],
@@ -734,13 +734,13 @@
   },
   {
     "id": "difficulty-swallowing",
-    "zh": "吞咽困难",
+    "name": "吞咽困难",
     "aliases": [
       "咽不下",
       "吞东西卡",
       "咽东西费劲"
     ],
-    "group": "消化",
+    "group": "digestion",
     "regions": [
       "throat"
     ],
@@ -748,14 +748,14 @@
   },
   {
     "id": "painful-urination",
-    "zh": "尿痛",
+    "name": "尿痛",
     "aliases": [
       "尿尿疼",
       "小便疼",
       "排尿烧灼",
       "尿道疼"
     ],
-    "group": "泌尿",
+    "group": "urinary",
     "regions": [
       "suprapubic"
     ],
@@ -765,7 +765,7 @@
   },
   {
     "id": "frequent-urination",
-    "zh": "尿频尿多",
+    "name": "尿频尿多",
     "aliases": [
       "老想上厕所",
       "尿多",
@@ -773,7 +773,7 @@
       "尿急",
       "起夜多"
     ],
-    "group": "泌尿",
+    "group": "urinary",
     "regions": [
       "suprapubic"
     ],
@@ -781,7 +781,7 @@
   },
   {
     "id": "urine-change",
-    "zh": "尿液浑浊或带血",
+    "name": "尿液浑浊或带血",
     "aliases": [
       "尿血",
       "尿红",
@@ -789,7 +789,7 @@
       "尿里有血",
       "尿色深"
     ],
-    "group": "泌尿",
+    "group": "urinary",
     "regions": [
       "suprapubic"
     ],
@@ -797,7 +797,7 @@
   },
   {
     "id": "bladder-bowel-control",
-    "zh": "大小便控制不住或排不出",
+    "name": "大小便控制不住或排不出",
     "aliases": [
       "尿裤子",
       "憋不住尿",
@@ -805,7 +805,7 @@
       "拉裤子",
       "尿失禁"
     ],
-    "group": "泌尿",
+    "group": "urinary",
     "regions": [
       "suprapubic"
     ],
@@ -813,7 +813,7 @@
   },
   {
     "id": "blurred-vision",
-    "zh": "看东西模糊",
+    "name": "看东西模糊",
     "aliases": [
       "眼花",
       "视物模糊",
@@ -822,7 +822,7 @@
       "眼前闪光",
       "重影"
     ],
-    "group": "头面与五官",
+    "group": "head-face",
     "regions": [
       "eye"
     ],
@@ -830,13 +830,13 @@
   },
   {
     "id": "red-eye",
-    "zh": "眼睛红",
+    "name": "眼睛红",
     "aliases": [
       "红眼",
       "眼睛充血",
       "眼白发红"
     ],
-    "group": "头面与五官",
+    "group": "head-face",
     "regions": [
       "eye"
     ],
@@ -844,13 +844,13 @@
   },
   {
     "id": "eye-pain",
-    "zh": "眼睛痛",
+    "name": "眼睛痛",
     "aliases": [
       "眼睛疼",
       "眼眶疼",
       "眼珠疼"
     ],
-    "group": "头面与五官",
+    "group": "head-face",
     "regions": [
       "eye"
     ],
@@ -862,7 +862,7 @@
   },
   {
     "id": "eye-irritation",
-    "zh": "眼睛痒、干或流泪",
+    "name": "眼睛痒、干或流泪",
     "aliases": [
       "眼睛痒",
       "眼屎多",
@@ -871,7 +871,7 @@
       "流眼泪",
       "眼里像有沙子"
     ],
-    "group": "头面与五官",
+    "group": "head-face",
     "regions": [
       "eye"
     ],
@@ -879,7 +879,7 @@
   },
   {
     "id": "ear-pain",
-    "zh": "耳朵痛",
+    "name": "耳朵痛",
     "aliases": [
       "耳朵疼",
       "耳根疼",
@@ -887,7 +887,7 @@
       "耳朵流水",
       "耳朵流脓"
     ],
-    "group": "头面与五官",
+    "group": "head-face",
     "regions": [
       "ear"
     ],
@@ -898,7 +898,7 @@
   },
   {
     "id": "hearing-loss",
-    "zh": "听不清、耳朵发闷",
+    "name": "听不清、耳朵发闷",
     "aliases": [
       "耳背",
       "耳朵听不见",
@@ -906,7 +906,7 @@
       "耳朵堵",
       "耳朵发胀"
     ],
-    "group": "头面与五官",
+    "group": "head-face",
     "regions": [
       "ear"
     ],
@@ -914,7 +914,7 @@
   },
   {
     "id": "sore-throat",
-    "zh": "嗓子痛",
+    "name": "嗓子痛",
     "aliases": [
       "喉咙痛",
       "嗓子疼",
@@ -922,7 +922,7 @@
       "咽东西疼",
       "嗓子哑"
     ],
-    "group": "头面与五官",
+    "group": "head-face",
     "regions": [
       "throat"
     ],
@@ -930,7 +930,7 @@
   },
   {
     "id": "nasal-congestion",
-    "zh": "鼻塞流涕",
+    "name": "鼻塞流涕",
     "aliases": [
       "鼻子堵",
       "流鼻涕",
@@ -938,7 +938,7 @@
       "鼻涕黄",
       "鼻子不通气"
     ],
-    "group": "头面与五官",
+    "group": "head-face",
     "regions": [
       "face-jaw"
     ],
@@ -946,14 +946,14 @@
   },
   {
     "id": "smell-taste-loss",
-    "zh": "闻不到或尝不出味道",
+    "name": "闻不到或尝不出味道",
     "aliases": [
       "闻不到味",
       "尝不出味",
       "没味觉",
       "嘴里没味"
     ],
-    "group": "头面与五官",
+    "group": "head-face",
     "regions": [
       "face-jaw"
     ],
@@ -961,7 +961,7 @@
   },
   {
     "id": "facial-droop",
-    "zh": "一侧脸歪或不能动",
+    "name": "一侧脸歪或不能动",
     "aliases": [
       "嘴歪",
       "口眼歪斜",
@@ -969,35 +969,35 @@
       "眼睛闭不上",
       "流口水"
     ],
-    "group": "头面与五官",
+    "group": "head-face",
     "regions": [
       "face-jaw"
     ]
   },
   {
     "id": "slurred-speech",
-    "zh": "说话不清",
+    "name": "说话不清",
     "aliases": [
       "口齿不清",
       "大舌头",
       "说不出话",
       "想不起词"
     ],
-    "group": "头面与五官",
+    "group": "head-face",
     "regions": [
       "face-jaw"
     ]
   },
   {
     "id": "neck-swelling",
-    "zh": "脖子肿或有包块",
+    "name": "脖子肿或有包块",
     "aliases": [
       "脖子粗",
       "脖子有包",
       "淋巴结肿大",
       "甲状腺肿"
     ],
-    "group": "头面与五官",
+    "group": "head-face",
     "regions": [
       "throat"
     ],
@@ -1005,27 +1005,27 @@
   },
   {
     "id": "rash-blisters",
-    "zh": "皮疹和水疱",
+    "name": "皮疹和水疱",
     "aliases": [
       "起疹子",
       "起水疱",
       "长水泡",
       "起红疹"
     ],
-    "group": "皮肤",
+    "group": "skin",
     "regions": [
       "skin-dermatome"
     ]
   },
   {
     "id": "itching",
-    "zh": "皮肤瘙痒",
+    "name": "皮肤瘙痒",
     "aliases": [
       "皮肤痒",
       "身上痒",
       "私处痒"
     ],
-    "group": "皮肤",
+    "group": "skin",
     "regions": [
       "skin-dermatome"
     ],
@@ -1033,13 +1033,13 @@
   },
   {
     "id": "jaundice",
-    "zh": "皮肤和眼白发黄",
+    "name": "皮肤和眼白发黄",
     "aliases": [
       "黄疸",
       "眼白发黄",
       "皮肤发黄"
     ],
-    "group": "皮肤",
+    "group": "skin",
     "regions": [
       "eye",
       "whole-body"
@@ -1048,27 +1048,27 @@
   },
   {
     "id": "pale-skin",
-    "zh": "脸色苍白",
+    "name": "脸色苍白",
     "aliases": [
       "面色苍白",
       "没血色",
       "嘴唇发白"
     ],
-    "group": "皮肤",
+    "group": "skin",
     "regions": [
       "face-jaw"
     ]
   },
   {
     "id": "leg-swelling",
-    "zh": "腿肿",
+    "name": "腿肿",
     "aliases": [
       "小腿肿",
       "脚肿",
       "腿胀",
       "一条腿肿"
     ],
-    "group": "手脚与关节",
+    "group": "limbs-joints",
     "regions": [
       "calf",
       "ankle-foot"
@@ -1077,13 +1077,13 @@
   },
   {
     "id": "joint-swelling",
-    "zh": "关节红肿",
+    "name": "关节红肿",
     "aliases": [
       "关节肿",
       "关节发红发烫",
       "脚趾肿"
     ],
-    "group": "手脚与关节",
+    "group": "limbs-joints",
     "regions": [
       "knee",
       "ankle-foot",
@@ -1094,7 +1094,7 @@
   },
   {
     "id": "stiffness",
-    "zh": "发僵、活动受限",
+    "name": "发僵、活动受限",
     "aliases": [
       "僵硬",
       "发僵",
@@ -1103,7 +1103,7 @@
       "晨僵",
       "脖子转不动"
     ],
-    "group": "手脚与关节",
+    "group": "limbs-joints",
     "regions": [
       "knee",
       "shoulder-l",
@@ -1114,7 +1114,7 @@
   },
   {
     "id": "numbness",
-    "zh": "手脚发麻",
+    "name": "手脚发麻",
     "aliases": [
       "手麻",
       "脚麻",
@@ -1123,7 +1123,7 @@
       "刺麻",
       "没知觉"
     ],
-    "group": "手脚与关节",
+    "group": "limbs-joints",
     "regions": [
       "wrist-hand-l",
       "wrist-hand-r",
@@ -1135,7 +1135,7 @@
   },
   {
     "id": "weakness",
-    "zh": "手脚无力",
+    "name": "手脚无力",
     "aliases": [
       "没力气",
       "手没劲",
@@ -1143,7 +1143,7 @@
       "拿不住东西",
       "半身不遂"
     ],
-    "group": "手脚与关节",
+    "group": "limbs-joints",
     "regions": [
       "arm-l-inner",
       "arm-r",
@@ -1155,7 +1155,7 @@
   },
   {
     "id": "snoring",
-    "zh": "打鼾、睡觉憋气",
+    "name": "打鼾、睡觉憋气",
     "aliases": [
       "打呼噜",
       "呼噜大",
@@ -1163,7 +1163,7 @@
       "呛醒",
       "睡着不喘气"
     ],
-    "group": "睡眠",
+    "group": "sleep",
     "regions": [
       "throat"
     ],
@@ -1171,14 +1171,14 @@
   },
   {
     "id": "daytime-sleepiness",
-    "zh": "白天犯困",
+    "name": "白天犯困",
     "aliases": [
       "嗜睡",
       "白天想睡",
       "打瞌睡",
       "睡不醒"
     ],
-    "group": "睡眠",
+    "group": "sleep",
     "regions": [
       "head"
     ],
@@ -1186,7 +1186,7 @@
   },
   {
     "id": "poor-sleep",
-    "zh": "睡不好",
+    "name": "睡不好",
     "aliases": [
       "失眠",
       "睡不着",
@@ -1194,7 +1194,7 @@
       "夜里疼醒",
       "半夜醒"
     ],
-    "group": "睡眠",
+    "group": "sleep",
     "regions": [
       "head"
     ],

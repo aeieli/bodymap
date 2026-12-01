@@ -1,7 +1,7 @@
 [
   {
     "id": "radiating-pain",
-    "zh": "放射痛",
+    "name": "放射痛",
     "en": "Radiating pain",
     "plain": {
       "short": "往远处传",
@@ -93,7 +93,7 @@
   },
   {
     "id": "referred-pain",
-    "zh": "牵涉痛",
+    "name": "牵涉痛",
     "en": "Referred pain",
     "plain": {
       "short": "痛在别处",
@@ -239,7 +239,7 @@
   },
   {
     "id": "spreading-pain",
-    "zh": "扩散痛",
+    "name": "扩散痛",
     "en": "Spreading pain",
     "plain": {
       "short": "晕开一大片",
@@ -278,7 +278,7 @@
   },
   {
     "id": "tenderness",
-    "zh": "压痛",
+    "name": "压痛",
     "en": "Tenderness",
     "plain": {
       "short": "一按就痛",
@@ -329,7 +329,7 @@
   },
   {
     "id": "rebound-tenderness",
-    "zh": "反跳痛",
+    "name": "反跳痛",
     "en": "Rebound tenderness",
     "plain": {
       "short": "松手更痛",
@@ -375,7 +375,7 @@
   },
   {
     "id": "percussion-tenderness",
-    "zh": "叩击痛",
+    "name": "叩击痛",
     "en": "Percussion tenderness",
     "plain": {
       "short": "一敲就痛",
@@ -416,7 +416,7 @@
   },
   {
     "id": "colic",
-    "zh": "绞痛",
+    "name": "绞痛",
     "en": "Colicky pain",
     "plain": {
       "short": "一阵一阵",
@@ -466,7 +466,7 @@
   },
   {
     "id": "distending-pain",
-    "zh": "胀痛",
+    "name": "胀痛",
     "en": "Distending pain",
     "plain": {
       "short": "胀着痛",
@@ -510,7 +510,7 @@
   },
   {
     "id": "stabbing-pain",
-    "zh": "刺痛",
+    "name": "刺痛",
     "en": "Stabbing pain",
     "plain": {
       "short": "像针扎",
@@ -564,7 +564,7 @@
   },
   {
     "id": "burning-pain",
-    "zh": "烧灼痛",
+    "name": "烧灼痛",
     "en": "Burning pain",
     "plain": {
       "short": "像火烧",
@@ -613,7 +613,7 @@
   },
   {
     "id": "dull-pain",
-    "zh": "钝痛",
+    "name": "钝痛",
     "en": "Dull pain",
     "plain": {
       "short": "闷闷的痛",
@@ -657,7 +657,7 @@
   },
   {
     "id": "sharp-pain",
-    "zh": "锐痛",
+    "name": "锐痛",
     "en": "Sharp pain",
     "plain": {
       "short": "像刀割",
@@ -709,7 +709,7 @@
   },
   {
     "id": "tearing-pain",
-    "zh": "撕裂样痛",
+    "name": "撕裂样痛",
     "en": "Tearing pain",
     "plain": {
       "short": "像被撕开",
@@ -751,7 +751,7 @@
   },
   {
     "id": "throbbing-pain",
-    "zh": "搏动性痛",
+    "name": "搏动性痛",
     "en": "Throbbing pain",
     "plain": {
       "short": "一跳一跳",
@@ -794,7 +794,7 @@
   },
   {
     "id": "lancinating-pain",
-    "zh": "电击样痛",
+    "name": "电击样痛",
     "en": "Lancinating pain",
     "plain": {
       "short": "像过电",
@@ -846,7 +846,7 @@
   },
   {
     "id": "crushing-pain",
-    "zh": "压榨性痛",
+    "name": "压榨性痛",
     "en": "Crushing pain",
     "plain": {
       "short": "压着闷",
@@ -890,7 +890,7 @@
   },
   {
     "id": "vague-pain",
-    "zh": "隐痛",
+    "name": "隐痛",
     "en": "Vague pain",
     "plain": {
       "short": "隐隐的痛",
@@ -934,7 +934,7 @@
   },
   {
     "id": "aching-pain",
-    "zh": "酸痛",
+    "name": "酸痛",
     "en": "Aching pain",
     "plain": {
       "short": "发酸发沉",
@@ -974,7 +974,7 @@
   },
   {
     "id": "migratory-shifting-pain",
-    "zh": "转移性痛",
+    "name": "转移性痛",
     "en": "Migratory pain",
     "plain": {
       "short": "换了地方",
@@ -1018,7 +1018,7 @@
   },
   {
     "id": "wandering-pain",
-    "zh": "游走性痛",
+    "name": "游走性痛",
     "en": "Wandering pain",
     "plain": {
       "short": "到处换地方",
@@ -1057,7 +1057,7 @@
   },
   {
     "id": "traction-pain",
-    "zh": "牵拉痛",
+    "name": "牵拉痛",
     "en": "Traction pain",
     "plain": {
       "short": "一拉就痛",
@@ -1096,7 +1096,7 @@
   },
   {
     "id": "cramping-pain",
-    "zh": "痉挛痛",
+    "name": "痉挛痛",
     "en": "Cramping pain",
     "plain": {
       "short": "像抽筋",
@@ -1135,7 +1135,7 @@
   },
   {
     "id": "neuropathic-pain",
-    "zh": "神经病理性痛",
+    "name": "神经病理性痛",
     "en": "Neuropathic pain",
     "plain": {
       "short": "又烧又麻",
@@ -1179,7 +1179,7 @@
   },
   {
     "id": "allodynia",
-    "zh": "痛觉超敏",
+    "name": "痛觉超敏",
     "en": "Allodynia",
     "plain": {
       "short": "轻碰也痛",
@@ -1226,7 +1226,7 @@
   },
   {
     "id": "hyperalgesia",
-    "zh": "痛觉过敏",
+    "name": "痛觉过敏",
     "en": "Hyperalgesia",
     "plain": {
       "short": "痛被放大",
@@ -1267,7 +1267,7 @@
   },
   {
     "id": "phantom-limb-pain",
-    "zh": "幻肢痛",
+    "name": "幻肢痛",
     "en": "Phantom limb pain",
     "plain": {
       "short": "没了的地方痛",

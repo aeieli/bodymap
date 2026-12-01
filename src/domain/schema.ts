@@ -73,7 +73,7 @@ const plainText = (max: number) => text.max(max, { error: `plain words must be a
 export const PainTypeSchema: z.ZodType<PainType> = z
   .object({
     id,
-    zh: text,
+    name: text,
     en: text,
     plain: z.object({ short: plainText(PLAIN_SHORT_MAX), card: z.tuple([plainText(PLAIN_LINE_MAX), plainText(PLAIN_LINE_MAX)]) }),
     pickable: z.number().int().positive().optional(),
@@ -88,11 +88,11 @@ export const PainTypeSchema: z.ZodType<PainType> = z
   .superRefine((painType, ctx) => {
     const { short, card } = painType.plain;
     [short, ...card].forEach((words, i) => {
-      if (words.includes(painType.zh)) {
+      if (words.includes(painType.name)) {
         ctx.addIssue({
           code: 'custom',
           path: ['plain', ...(i === 0 ? ['short'] : ['card', i - 1])],
-          message: `plain words must not use the term "${painType.zh}" they explain`,
+          message: `plain words must not use the term "${painType.name}" they explain`,
         });
       }
     });
@@ -113,7 +113,7 @@ export const DepartmentIdSchema = z.enum(DEPARTMENT_IDS, {
 
 export const SymptomSchema: z.ZodType<Symptom> = z.object({
   id,
-  zh: text,
+  name: text,
   aliases: z.array(text),
   group: z.enum(SYMPTOM_GROUPS),
   regions: z.array(RegionIdSchema).min(1),
@@ -123,7 +123,7 @@ export const SymptomSchema: z.ZodType<Symptom> = z.object({
 
 export const ExamSchema: z.ZodType<Exam> = z.object({
   id,
-  zh: text,
+  name: text,
   plain: text,
   invasive: z.boolean(),
   radiation: z.boolean(),
@@ -132,7 +132,7 @@ export const ExamSchema: z.ZodType<Exam> = z.object({
 export const DiseaseSchema: z.ZodType<Disease> = z
   .object({
     id,
-    zh: text,
+    name: text,
     en: text,
     icd11: text.optional(),
     chapter: ChapterIdSchema,
@@ -175,7 +175,7 @@ export const DiseaseSchema: z.ZodType<Disease> = z
 
 export const VitalSchema: z.ZodType<Vital> = z.object({
   id,
-  zh: text,
+  name: text,
   en: text,
   unit: text,
   standard: text,

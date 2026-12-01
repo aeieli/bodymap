@@ -8,7 +8,7 @@ const { exams } = loadContent();
 const crumbs = [{ name: '检查', path: '/exams/' }];
 const entries = exams.map((e) => ({
   href: `/exam/${e.id}/`,
-  label: e.zh,
+  label: e.name,
   hint: e.plain,
   tags: [...(e.invasive ? ['要进入身体'] : []), ...(e.radiation ? ['有辐射'] : [])],
 }));

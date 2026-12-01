@@ -3,9 +3,9 @@ import { finderHref, parseFinderQuery, rankDiseases, symptomsAt, type FinderDise
 import { loadContent } from './schema';
 import { forSex } from './sex';
 
-const disease = (id: string, zh: string, urgency: FinderDisease['urgency'], regions: FinderDisease['regions'], pain: string[], symptoms: string[]): FinderDisease => ({
+const disease = (id: string, name: string, urgency: FinderDisease['urgency'], regions: FinderDisease['regions'], pain: string[], symptoms: string[]): FinderDisease => ({
   id,
-  zh,
+  name,
   urgency,
   regions,
   pain: pain.map((painType) => ({ painType })),

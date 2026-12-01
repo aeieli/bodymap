@@ -28,13 +28,13 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
 
 <Layout title={vitalTitle(vital)} description={vitalDescription(vital)} current="vital"
   type="article"
-  crumbs={[{ name: '身体数值', path: '/vitals/' }, { name: vital.zh, path: `/vital/${vital.id}/` }]}
+  crumbs={[{ name: '身体数值', path: '/vitals/' }, { name: vital.name, path: `/vital/${vital.id}/` }]}
   schema={{ type: 'MedicalWebPage', sources: vital.sources }}
 >
   <main class="wrap layout">
     <header class="head">
-      <nav aria-label="位置" class="crumbs"><a href="/vitals/">身体数值</a><span aria-hidden="true">/</span><span>{vital.zh}</span></nav>
-      <h1>{vital.zh} <span class="en">{vital.en}</span></h1>
+      <nav aria-label="位置" class="crumbs"><a href="/vitals/">身体数值</a><span aria-hidden="true">/</span><span>{vital.name}</span></nav>
+      <h1>{vital.name} <span class="en">{vital.en}</span></h1>
       <p class="unit">单位：{vital.unit}</p>
       <p class="standard">{vital.standard}</p>
     </header>
@@ -108,7 +108,7 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
             <h2>和它有关的病</h2>
             <div class="links">
               {related.map((d) => (
-                <a href={`/disease/${d.id}/`}>{shortName(d.zh)}</a>
+                <a href={`/disease/${d.id}/`}>{shortName(d.name)}</a>
               ))}
             </div>
           </section>
@@ -120,7 +120,7 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
     </div>
 
     <aside class="side">
-      <BodyViewer class="vital-viewer" label={`三维人体：${vital.zh}在所选分段时感觉出现的部位`} controls="views" height="var(--viewer-height)">
+      <BodyViewer class="vital-viewer" label={`三维人体：${vital.name}在所选分段时感觉出现的部位`} controls="views" height="var(--viewer-height)">
         <p class="where" data-where aria-live="polite">{bands[start]!.where ? `感觉出现在：${bands[start]!.where}` : '这个范围通常没有感觉'}</p>
       </BodyViewer>
     </aside>

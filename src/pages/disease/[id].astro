@@ -31,8 +31,8 @@ const painById = new Map(painTypes.map((p) => [p.id, p]));
 const symptomById = new Map(symptoms.map((s) => [s.id, s]));
 const examById = new Map(exams.map((e) => [e.id, e]));
 
-const name = shortName(disease.zh);
-const alias = aliasName(disease.zh);
+const name = shortName(disease.name);
+const alias = aliasName(disease.name);
 const regionList = (ids: readonly string[]) => [...new Set(ids)].map((id) => regionName(id as Disease['regions'][number])).join('、');
 
 const pains = disease.pain.map(({ painType, pattern }) => {
@@ -44,7 +44,7 @@ const first = pains[0];
 const viewerLabel = first
   ? `三维人体：${name}的痛，${first.type.plain.card.join('，')}，在${first.where}`
   : `三维人体：${name}常涉及的部位，${regionList(disease.regions)}`;
-const switcher = pains.map((p) => ({ pattern: p.pattern, tag: `${p.type.plain.short} · ${p.where}`, line: `${p.type.plain.card.join('，')}。医生叫它“${p.type.zh}”。` }));
+const switcher = pains.map((p) => ({ pattern: p.pattern, tag: `${p.type.plain.short} · ${p.where}`, line: `${p.type.plain.card.join('，')}。医生叫它“${p.type.name}”。` }));
 
 const ownVitals = vitals.filter((v) => disease.vitals.includes(v.id));
 const related = diseases
@@ -133,9 +133,9 @@ const about = medicalCondition(
                 <div class="row">
                   <span class="row-text">
                     <a class="row-title" href={`/symptom/${s.id}/`}>
-                      {s.zh}
+                      {s.name}
                     </a>
-                    {note && note !== s.zh && <span class="row-note">{note}</span>}
+                    {note && note !== s.name && <span class="row-note">{note}</span>}
                   </span>
                   <a class="row-go" href={finderHref({ symptoms: [s.id] })}>
                     按这个症状查 →
@@ -169,7 +169,7 @@ const about = medicalCondition(
                 <a class="pain-card" href={`/pain/${p.id}/`}>
                   <PainDemo painType={p} width={168} />
                   <span class="pain-plain">{p.plain.card.join('，')}</span>
-                  <span class="pain-term">医生叫它“{p.zh}”</span>
+                  <span class="pain-term">医生叫它“{p.name}”</span>
                   <span class="pain-def">{p.definition.split('。')[0]}。</span>
                 </a>
               ))}
@@ -188,7 +188,7 @@ const about = medicalCondition(
                 const flags = v.devices.filter((d) => !d.measuresDirectly);
                 return (
                   <a class="device" href={`/vital/${v.id}/`}>
-                    <span class="device-name">{v.zh}</span>
+                    <span class="device-name">{v.name}</span>
                     {direct.length > 0 && <span class="device-line">直接测：{[...new Set(direct.map((d) => d.name))].join('、')}</span>}
                     {flags.length > 0 && <span class="device-line muted">只提示、不确诊：{[...new Set(flags.map((d) => d.name))].join('、')}</span>}
                     <span class="device-go">看数值怎么分段 →</span>
@@ -261,7 +261,7 @@ const about = medicalCondition(
                     <span class="step">{i + 1}</span>
                     <span class="exam">
                       <a class="exam-name" href={`/exam/${exam.id}/`}>
-                        {exam.zh}
+                        {exam.name}
                       </a>
                       <span class="exam-plain">{exam.plain}</span>
                     </span>
@@ -304,7 +304,7 @@ const about = medicalCondition(
           <div class="related">
             <span class="side-label">同一部位的其他病</span>
             {related.map((d) => (
-              <a href={`/disease/${d.id}/`}>{shortName(d.zh)}</a>
+              <a href={`/disease/${d.id}/`}>{shortName(d.name)}</a>
             ))}
           </div>
         )

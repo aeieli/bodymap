@@ -28,7 +28,7 @@ const diseases = page.diseases.map((x) => x.disease);
 const name = DEPARTMENT_ZH[id];
 const total = content.diseases.length;
 const symptomById = new Map(content.symptoms.map((s) => [s.id, s]));
-const names = (list: readonly Disease[]) => list.map((d) => shortName(d.zh)).join('、');
+const names = (list: readonly Disease[]) => list.map((d) => shortName(d.name)).join('、');
 const isEmergency = id === 'emergency';
 
 const crumbs = [
@@ -53,13 +53,13 @@ const rows = page.diseases.map(({ disease, role }) => ({
   tag: ROLE[role],
   note: disease.symptoms
     .slice(0, 4)
-    .map((s) => symptomById.get(s.symptom)!.zh)
+    .map((s) => symptomById.get(s.symptom)!.name)
     .join('、'),
   details: [`挂号顺序：${disease.departments.map((d) => DEPARTMENT_ZH[d]).join(' → ')}`],
 }));
 
 const usedFor = (examId: string) => diseases.filter((d) => d.exams.includes(examId));
-const examItems = page.exams.slice(0, 10).map(({ item }) => ({ href: `/exam/${item.id}/`, label: item.zh, meta: `用于查${names(usedFor(item.id))}` }));
+const examItems = page.exams.slice(0, 10).map(({ item }) => ({ href: `/exam/${item.id}/`, label: item.name, meta: `用于查${names(usedFor(item.id))}` }));
 const alongside = page.alongside.map(({ item, count }) => ({
   href: `/department/${item.id}/`,
   label: DEPARTMENT_ZH[item.id],
@@ -84,7 +84,7 @@ const alongside = page.alongside.map(({ item, count }) => ({
     </Block>
 
     <Block title="这些病常见的症状" intro={`点开一个症状，看它还可能和哪些病有关、该挂哪个科。`}>
-      <ChipLinks items={page.symptoms.map(({ item }) => ({ href: `/symptom/${item.id}/`, label: item.zh }))} />
+      <ChipLinks items={page.symptoms.map(({ item }) => ({ href: `/symptom/${item.id}/`, label: item.name }))} />
     </Block>
 
     <Block title="常做的检查" intro="按用到它的病的多少排，每项写明是查哪种病的。">

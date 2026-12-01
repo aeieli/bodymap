@@ -13,7 +13,7 @@ const len = (text: string) => [...text].length;
 
 const pages = [
   ...diseases.map((d) => ({ id: d.id, title: diseaseTitle(d, symptomById, painById), description: diseaseDescription(d, symptomById, examById, painById) })),
-  ...painTypes.map((p) => ({ id: p.id, title: painTitle(p), description: painDescription(p, (index.byPainType.get(p.id) ?? []).map((d) => d.zh)) })),
+  ...painTypes.map((p) => ({ id: p.id, title: painTitle(p), description: painDescription(p, (index.byPainType.get(p.id) ?? []).map((d) => d.name)) })),
   ...vitals.map((v) => ({ id: v.id, title: vitalTitle(v), description: vitalDescription(v) })),
   ...symptoms.map((s) => {
     const page = symptomLanding(s, content);

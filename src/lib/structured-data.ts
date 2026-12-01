@@ -130,16 +130,16 @@ export function webPage(facts: PageFacts, schema: PageSchema): JsonLdNode {
   };
 }
 
-const conditionRef = (d: Disease): JsonLdNode => ({ '@type': 'MedicalCondition', name: shortName(d.zh), url: url(`/disease/${d.id}/`) });
-const symptomRef = (s: Symptom): JsonLdNode => ({ '@type': 'MedicalSymptom', name: s.zh, url: url(`/symptom/${s.id}/`) });
-const testRef = (e: Exam): JsonLdNode => ({ '@type': 'MedicalTest', name: e.zh, url: url(`/exam/${e.id}/`) });
+const conditionRef = (d: Disease): JsonLdNode => ({ '@type': 'MedicalCondition', name: shortName(d.name), url: url(`/disease/${d.id}/`) });
+const symptomRef = (s: Symptom): JsonLdNode => ({ '@type': 'MedicalSymptom', name: s.name, url: url(`/symptom/${s.id}/`) });
+const testRef = (e: Exam): JsonLdNode => ({ '@type': 'MedicalTest', name: e.name, url: url(`/exam/${e.id}/`) });
 
 export function medicalCondition(disease: Disease, symptoms: readonly Symptom[], exams: readonly Exam[]): JsonLdNode {
-  const alternateName = [aliasName(disease.zh), disease.en].filter((n): n is string => Boolean(n));
+  const alternateName = [aliasName(disease.name), disease.en].filter((n): n is string => Boolean(n));
   const specialty = specialties(disease.departments);
   return {
     '@type': 'MedicalCondition',
-    name: shortName(disease.zh),
+    name: shortName(disease.name),
     alternateName,
     url: url(`/disease/${disease.id}/`),
     ...(disease.icd11 ? { code: { '@type': 'MedicalCode', code: disease.icd11, codingSystem: 'ICD-11' } } : {}),
@@ -157,7 +157,7 @@ export function medicalSymptom(symptom: Symptom, departments: readonly Departmen
   const specialty = specialties(departments);
   return {
     '@type': 'MedicalSymptom',
-    name: symptom.zh,
+    name: symptom.name,
     alternateName: [...symptom.aliases],
     url: url(`/symptom/${symptom.id}/`),
     ...(anatomy.length ? { associatedAnatomy: anatomy.map((r) => ({ '@type': 'AnatomicalStructure', name: regionName(r) })) } : {}),
@@ -169,7 +169,7 @@ export function medicalTest(exam: Exam, diseases: readonly Disease[], department
   const specialty = specialties(departments);
   return {
     '@type': 'MedicalTest',
-    name: exam.zh,
+    name: exam.name,
     description: exam.plain,
     url: url(`/exam/${exam.id}/`),
     usedToDiagnose: diseases.map(conditionRef),

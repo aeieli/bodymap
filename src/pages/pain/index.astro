@@ -34,7 +34,7 @@ const byId = new Map(painTypes.map((p) => [p.id, p]));
                     <PainDemo painType={p} width={200} />
                   </div>
                   <div class="body">
-                    <span class="term">{p.zh}</span>
+                    <span class="term">{p.name}</span>
                     <span class="plain">{p.plain.card.join('，')}</span>
                     {count > 0 && <span class="count">本站 {count} 种病会这样痛</span>}
                   </div>

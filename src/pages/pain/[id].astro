@@ -47,9 +47,9 @@ const hint: Partial<Record<Pattern['kind'], string>> = {
 const legendSource = painType.pattern.kind === 'referred';
 ---
 
-<Layout title={painTitle(painType)} description={painDescription(painType, diseases.map((d) => shortName(d.zh)))} current="pain"
+<Layout title={painTitle(painType)} description={painDescription(painType, diseases.map((d) => shortName(d.name)))} current="pain"
   type="article"
-  crumbs={[{ name: '疼痛词典', path: '/pain/' }, { name: painType.zh, path: `/pain/${painType.id}/` }]}
+  crumbs={[{ name: '疼痛词典', path: '/pain/' }, { name: painType.name, path: `/pain/${painType.id}/` }]}
   schema={{ type: 'MedicalWebPage', sources: painType.sources }}
 >
   <main class="wrap layout">
@@ -60,13 +60,13 @@ const legendSource = painType.pattern.kind === 'referred';
     <article class="article">
       <header class="head">
         <p class="eyebrow"><a href="/pain/">疼痛词典</a> · {group}</p>
-        <h1>{painType.zh} <span class="en">{painType.en}</span></h1>
+        <h1>{painType.name} <span class="en">{painType.en}</span></h1>
         <p class="plain">{painType.plain.card.join('，')}</p>
         <p class="definition">{painType.definition}</p>
       </header>
 
       <figure class="demo">
-        <BodyViewer class="pain-viewer" pattern={painType.pattern} label={`${painType.zh}的三维演示：${painType.plain.card.join('，')}`} height="var(--demo-height)">
+        <BodyViewer class="pain-viewer" pattern={painType.pattern} label={`${painType.name}的三维演示：${painType.plain.card.join('，')}`} height="var(--demo-height)">
           <div class="legend" aria-hidden="true">
             <span><span class="dot pain"></span>疼痛</span>
             {legendSource && <span><span class="dot source"></span>出问题的器官</span>}
@@ -103,7 +103,7 @@ const legendSource = painType.pattern.kind === 'referred';
               <div class="disease-links">
                 {diseases.map((d) => (
                   <a href={`/disease/${d.id}/`}>
-                    <span>{shortName(d.zh)}</span>
+                    <span>{shortName(d.name)}</span>
                     <span aria-hidden="true">→</span>
                   </a>
                 ))}
@@ -132,10 +132,10 @@ const legendSource = painType.pattern.kind === 'referred';
                 {
                   compared.map((p, i) =>
                     i === 0 ? (
-                      <th scope="col" class="self">{p.zh}</th>
+                      <th scope="col" class="self">{p.name}</th>
                     ) : (
                       <th scope="col">
-                        <a href={`/pain/${p.id}/`}>{p.zh}</a>
+                        <a href={`/pain/${p.id}/`}>{p.name}</a>
                       </th>
                     ),
                   )

@@ -25,7 +25,7 @@ const { rows } = Astro.props;
       <li class="row">
         <div class="head">
           <a class="name" href={`/disease/${disease.id}/`}>
-            {shortName(disease.zh)}
+            {shortName(disease.name)}
           </a>
           <span class="pill" data-urgency={disease.urgency}>
             {URGENCY_PLAIN[disease.urgency]}

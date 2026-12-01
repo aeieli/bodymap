@@ -5,7 +5,7 @@ import { loadContent, parseContent } from './schema';
 
 const painType = {
   id: 'radiating-pain',
-  zh: '放射痛',
+  name: '放射痛',
   en: 'Radiating pain',
   plain: { short: '往远处传', card: ['从一处开始', '顺着往下传'] } as { short: string; card: string[] },
   pickable: 2 as number | undefined,
@@ -23,7 +23,7 @@ const painType = {
 
 const disease = {
   id: 'lumbar-disc-herniation',
-  zh: '腰椎间盘突出症',
+  name: '腰椎间盘突出症',
   en: 'Lumbar disc herniation',
   chapter: 'bones-joints-muscles',
   regions: ['lower-back', 'thigh-back'],
@@ -49,7 +49,7 @@ const disease = {
 
 const vital = {
   id: 'heart-rate',
-  zh: '心率',
+  name: '心率',
   en: 'Heart rate',
   unit: '次/分',
   standard: '《诊断学》成人静息心率',
@@ -62,14 +62,14 @@ const vital = {
 
 const symptom = {
   id: 'leg-pain',
-  zh: '腿痛',
+  name: '腿痛',
   aliases: ['腿疼'],
-  group: '疼痛',
+  group: 'pain',
   regions: ['thigh-back'],
   painTypes: ['radiating-pain'],
 };
 
-const exam = { id: 'lumbar-mri', zh: '腰椎 MRI', plain: '看椎间盘有没有压到神经。', invasive: false, radiation: false };
+const exam = { id: 'lumbar-mri', name: '腰椎 MRI', plain: '看椎间盘有没有压到神经。', invasive: false, radiation: false };
 
 const fixture = () =>
   structuredClone({ painTypes: [painType], symptoms: [symptom], exams: [exam], diseases: [disease], vitals: [vital] });
@@ -88,7 +88,7 @@ describe('parseContent', () => {
     const content = parseContent(fixture());
     expect(content.painTypes[0]?.pattern).toEqual(painType.pattern);
     expect(content.diseases[0]?.pain[0]?.pattern).toEqual(disease.pain[0]?.pattern);
-    expect(content.symptoms[0]?.group).toBe('疼痛');
+    expect(content.symptoms[0]?.group).toBe('pain');
     expect(content.vitals[0]?.bands[0]?.severity).toBe('normal');
   });
 
@@ -109,7 +109,7 @@ describe('parseContent', () => {
 
   it('rejects two pain types that claim the same finder slot', () => {
     const raw = fixture();
-    raw.painTypes.push({ ...structuredClone(painType), id: 'referred-pain', zh: '牵涉痛', pickable: 2 });
+    raw.painTypes.push({ ...structuredClone(painType), id: 'referred-pain', name: '牵涉痛', pickable: 2 });
     expect(() => parseContent(raw)).toThrow(/pickable 2 is already "radiating-pain"/);
   });
 
@@ -175,7 +175,7 @@ describe('parseContent', () => {
 
   it('rejects a symptom that no disease uses', () => {
     const raw = fixture();
-    raw.symptoms.push({ ...symptom, id: 'hiccups', zh: '打嗝' });
+    raw.symptoms.push({ ...symptom, id: 'hiccups', name: '打嗝' });
     expect(failure(raw)).toMatch(/Symptom "hiccups" is not used by any disease[\s\S]*symptoms\[1\]\.id/);
   });
 

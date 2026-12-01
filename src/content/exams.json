@@ -1,392 +1,392 @@
 [
   {
     "id": "physical-exam",
-    "zh": "医生查体",
+    "name": "医生查体",
     "plain": "医生问清症状，再看、听、按压和活动相关部位；不少病这样就能判断，不一定要做仪器检查。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "blood-routine",
-    "zh": "血常规",
+    "name": "血常规",
     "plain": "抽一管血，数红细胞、白细胞和血小板，看有没有感染或贫血。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "blood-biochemistry",
-    "zh": "血生化",
+    "name": "血生化",
     "plain": "抽一管血，看肝功能、肾功能、血脂和电解质等指标。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "blood-glucose",
-    "zh": "血糖和糖化血红蛋白",
+    "name": "血糖和糖化血红蛋白",
     "plain": "空腹或喝糖水后抽血测血糖；糖化血红蛋白反映最近两三个月的平均血糖。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "uric-acid",
-    "zh": "血尿酸",
+    "name": "血尿酸",
     "plain": "抽血测尿酸，长期偏高是痛风的基础。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "iron-studies",
-    "zh": "铁蛋白和血清铁",
+    "name": "铁蛋白和血清铁",
     "plain": "抽血看身体存的铁够不够，判断贫血是不是缺铁造成的。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "thyroid-function",
-    "zh": "甲状腺功能",
+    "name": "甲状腺功能",
     "plain": "抽血测甲状腺激素和促甲状腺激素，看甲状腺是不是工作过度或不足。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "troponin",
-    "zh": "肌钙蛋白",
+    "name": "肌钙蛋白",
     "plain": "抽血测心肌受损时漏到血里的蛋白，用来判断是不是心肌梗死，常隔几小时复查一次。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "d-dimer",
-    "zh": "D-二聚体",
+    "name": "D-二聚体",
     "plain": "抽血看体内有没有血栓在形成和溶解；结果正常时基本可以排除血栓。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "amylase-lipase",
-    "zh": "血淀粉酶和脂肪酶",
+    "name": "血淀粉酶和脂肪酶",
     "plain": "抽血测胰腺分泌的消化酶，胰腺发炎时会明显升高。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "urine-routine",
-    "zh": "尿常规",
+    "name": "尿常规",
     "plain": "留一点尿，看里面有没有白细胞、红细胞、蛋白和糖。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "urine-culture",
-    "zh": "尿培养",
+    "name": "尿培养",
     "plain": "把尿液里的细菌培养出来，确定是哪种细菌、用哪种抗生素有效。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "stool-test",
-    "zh": "大便常规和潜血",
+    "name": "大便常规和潜血",
     "plain": "留一点大便，看有没有肉眼看不出的出血和感染迹象。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "throat-swab",
-    "zh": "咽拭子检测",
+    "name": "咽拭子检测",
     "plain": "用棉签在咽喉处轻擦取样，查链球菌或流感病毒等。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "ecg",
-    "zh": "心电图",
+    "name": "心电图",
     "plain": "在胸口和手脚贴上电极，几分钟内记下心脏的电活动，看心律和有没有心肌缺血。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "holter",
-    "zh": "24 小时动态心电图",
+    "name": "24 小时动态心电图",
     "plain": "随身带一个小记录仪一到几天，捕捉偶尔才发作的心律异常。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "exercise-ecg",
-    "zh": "运动负荷试验",
+    "name": "运动负荷试验",
     "plain": "在跑步机或功率车上逐渐加大运动量，同时记录心电图，看运动时心脏是否缺血。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "echocardiography",
-    "zh": "心脏超声",
+    "name": "心脏超声",
     "plain": "用超声看心脏的大小、瓣膜和收缩力。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "coronary-cta",
-    "zh": "冠状动脉 CTA",
+    "name": "冠状动脉 CTA",
     "plain": "静脉打入造影剂后做 CT，看给心脏供血的冠状动脉有没有变窄。",
     "invasive": false,
     "radiation": true
   },
   {
     "id": "coronary-angiography",
-    "zh": "冠状动脉造影",
+    "name": "冠状动脉造影",
     "plain": "从手腕或大腿根的动脉送一根导管到心脏，注入造影剂拍片，需要时当场放支架。",
     "invasive": true,
     "radiation": true
   },
   {
     "id": "office-bp",
-    "zh": "诊室和家庭血压测量",
+    "name": "诊室和家庭血压测量",
     "plain": "在医院和家里分几天多次量血压，按平均值判断是不是高血压。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "ambulatory-bp",
-    "zh": "24 小时动态血压",
+    "name": "24 小时动态血压",
     "plain": "戴一个会自动充气的袖带一整天，记录白天和夜里的血压。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "leg-vein-ultrasound",
-    "zh": "下肢静脉超声",
+    "name": "下肢静脉超声",
     "plain": "用超声查看腿部深静脉里有没有血栓。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "aortic-cta",
-    "zh": "主动脉 CTA",
+    "name": "主动脉 CTA",
     "plain": "静脉打入造影剂后做 CT，看主动脉壁有没有撕开、撕到哪里。",
     "invasive": false,
     "radiation": true
   },
   {
     "id": "chest-xray",
-    "zh": "胸片",
+    "name": "胸片",
     "plain": "拍一张胸部 X 光片，看肺里有没有炎症或积液、心脏大不大。",
     "invasive": false,
     "radiation": true
   },
   {
     "id": "chest-ct",
-    "zh": "胸部 CT",
+    "name": "胸部 CT",
     "plain": "用 CT 一层层扫描胸部，比胸片看得更细。",
     "invasive": false,
     "radiation": true
   },
   {
     "id": "spirometry",
-    "zh": "肺功能检查",
+    "name": "肺功能检查",
     "plain": "对着仪器用力吹气，测肺能呼出多少气、呼得多快；常在吸入扩张气道的药前后各测一次。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "feno",
-    "zh": "呼出气一氧化氮",
+    "name": "呼出气一氧化氮",
     "plain": "对着仪器平稳呼一口气，看气道里过敏性炎症的程度。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "gastroscopy",
-    "zh": "胃镜",
+    "name": "胃镜",
     "plain": "从嘴里送进一根带摄像头的软管，直接看食管、胃和十二指肠，可同时取一小块组织化验。",
     "invasive": true,
     "radiation": false
   },
   {
     "id": "colonoscopy",
-    "zh": "肠镜",
+    "name": "肠镜",
     "plain": "从肛门送进一根带摄像头的软管，看完整段大肠，可同时取组织或切掉息肉。",
     "invasive": true,
     "radiation": false
   },
   {
     "id": "h-pylori-breath-test",
-    "zh": "幽门螺杆菌呼气试验",
+    "name": "幽门螺杆菌呼气试验",
     "plain": "喝下或吞下一小份试剂，过一会儿往袋子里吹气，查胃里有没有幽门螺杆菌。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "ph-monitoring",
-    "zh": "24 小时食管 pH 监测",
+    "name": "24 小时食管 pH 监测",
     "plain": "经鼻子放一根细管到食管里留一天，记录胃酸反上来的次数和时间。",
     "invasive": true,
     "radiation": false
   },
   {
     "id": "abdominal-ultrasound",
-    "zh": "腹部超声",
+    "name": "腹部超声",
     "plain": "用超声看肝、胆、胰、脾等腹部器官，查胆结石首选它。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "abdominal-ct",
-    "zh": "腹部 CT",
+    "name": "腹部 CT",
     "plain": "一层层扫描腹部，常需要静脉打造影剂（增强 CT），能看清阑尾、胰腺和周围组织。",
     "invasive": false,
     "radiation": true
   },
   {
     "id": "urinary-ultrasound",
-    "zh": "泌尿系超声",
+    "name": "泌尿系超声",
     "plain": "用超声看肾、输尿管和膀胱，能发现结石和肾积水。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "urinary-ct",
-    "zh": "泌尿系 CT 平扫",
+    "name": "泌尿系 CT 平扫",
     "plain": "不打造影剂的 CT，找泌尿系结石最准。",
     "invasive": false,
     "radiation": true
   },
   {
     "id": "head-ct",
-    "zh": "头颅 CT",
+    "name": "头颅 CT",
     "plain": "几分钟就能做完的头部 CT，能很快看出有没有脑出血。",
     "invasive": false,
     "radiation": true
   },
   {
     "id": "head-mri",
-    "zh": "头颅 MRI",
+    "name": "头颅 MRI",
     "plain": "用磁场给大脑成像，显示早期脑梗死和神经受压比 CT 清楚；没有辐射，但时间较长、噪声大。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "cervical-mri",
-    "zh": "颈椎 MRI",
+    "name": "颈椎 MRI",
     "plain": "用磁场成像看颈椎间盘、脊髓和神经根有没有受压。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "lumbar-mri",
-    "zh": "腰椎 MRI",
+    "name": "腰椎 MRI",
     "plain": "用磁场成像看腰椎间盘有没有突出、神经有没有被压。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "spine-xray",
-    "zh": "颈椎或腰椎 X 光片",
+    "name": "颈椎或腰椎 X 光片",
     "plain": "拍脊柱的 X 光片，看骨质增生、椎间隙变窄和排列是否正常。",
     "invasive": false,
     "radiation": true
   },
   {
     "id": "joint-xray",
-    "zh": "关节 X 光片",
+    "name": "关节 X 光片",
     "plain": "拍膝、肩、脚等部位的 X 光片，看关节间隙和骨头的变化。",
     "invasive": false,
     "radiation": true
   },
   {
     "id": "msk-ultrasound",
-    "zh": "肌骨超声",
+    "name": "肌骨超声",
     "plain": "用超声看肌腱、筋膜和关节腔有没有增厚、积液或结晶。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "joint-aspiration",
-    "zh": "关节穿刺抽液",
+    "name": "关节穿刺抽液",
     "plain": "用针从肿痛的关节里抽出少量液体，在显微镜下找尿酸盐结晶或细菌。",
     "invasive": true,
     "radiation": false
   },
   {
     "id": "emg",
-    "zh": "肌电图和神经传导检查",
+    "name": "肌电图和神经传导检查",
     "plain": "用电极和细针测神经传导的速度和肌肉的电活动，判断神经在哪一段受压或受损。",
     "invasive": true,
     "radiation": false
   },
   {
     "id": "positional-test",
-    "zh": "变位试验",
+    "name": "变位试验",
     "plain": "医生扶你快速躺下并把头转向一侧，看会不会诱发眩晕和特有的眼球跳动。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "thyroid-ultrasound",
-    "zh": "甲状腺超声",
+    "name": "甲状腺超声",
     "plain": "用超声看甲状腺的大小、血流和有没有结节。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "thyroid-uptake",
-    "zh": "甲状腺摄碘率或核素扫描",
+    "name": "甲状腺摄碘率或核素扫描",
     "plain": "口服或注射少量放射性示踪剂，看甲状腺吸收碘的多少和分布。",
     "invasive": false,
     "radiation": true
   },
   {
     "id": "sleep-study",
-    "zh": "睡眠呼吸监测",
+    "name": "睡眠呼吸监测",
     "plain": "睡一晚时身上贴着传感器，记录呼吸、血氧和睡眠，算出每小时呼吸暂停几次。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "eye-pressure",
-    "zh": "眼压测量",
+    "name": "眼压测量",
     "plain": "用仪器测眼球里面的压力，青光眼急性发作时会明显升高。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "slit-lamp",
-    "zh": "裂隙灯检查",
+    "name": "裂隙灯检查",
     "plain": "用一束窄光配合显微镜，看眼睛前部的结膜、角膜、前房和晶状体。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "gonioscopy",
-    "zh": "房角镜检查",
+    "name": "房角镜检查",
     "plain": "把一个特制镜片轻贴在眼球表面，看眼内液体流出的通道是不是关上了。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "otoscopy",
-    "zh": "耳镜检查",
+    "name": "耳镜检查",
     "plain": "用带灯的小镜子看耳道和鼓膜，中耳炎时鼓膜发红、向外鼓。",
     "invasive": false,
     "radiation": false
   },
   {
     "id": "nasal-endoscopy",
-    "zh": "鼻内镜",
+    "name": "鼻内镜",
     "plain": "把一根细镜子伸进鼻腔，看鼻窦开口有没有脓液和堵塞。",
     "invasive": true,
     "radiation": false
   },
   {
     "id": "sinus-ct",
-    "zh": "鼻窦 CT",
+    "name": "鼻窦 CT",
     "plain": "用 CT 看鼻窦里有没有积液和堵塞，多用于久治不好或要手术时。",
     "invasive": false,
     "radiation": true
   },
   {
     "id": "pelvic-ultrasound",
-    "zh": "妇科超声",
+    "name": "妇科超声",
     "plain": "经腹部或阴道做超声，看子宫和卵巢有没有肌瘤、囊肿或子宫内膜异位。",
     "invasive": false,
     "radiation": false

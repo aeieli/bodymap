@@ -73,7 +73,7 @@ const squash = (s) => s.replace(/\s+/g, '').toLowerCase();
 const normalize = (s) => squash(s.replace(/[（(][^）)]*[）)]/g, ''));
 
 function termsFor(disease) {
-  const zhParts = disease.zh.split(/[（）()、，与和]/).map((s) => s.trim()).filter((s) => s.length >= 2);
+  const zhParts = disease.name.split(/[（）()、，与和]/).map((s) => s.trim()).filter((s) => s.length >= 2);
   const enParts = disease.en.split(/[():,]/).map((s) => s.trim()).filter((s) => s.length >= 4);
   return [...new Set([...(TERMS[disease.id] ?? []), ...zhParts, ...enParts])];
 }
@@ -143,7 +143,7 @@ let matched = 0;
 const unmatched = [];
 for (const disease of diseases) {
   const { msd, report } = match(disease, editions);
-  console.log(`\n${disease.id}  ${disease.zh}`);
+  console.log(`\n${disease.id}  ${disease.name}`);
   for (const name of ['consumer', 'professional']) {
     const r = report[name];
     const tag = r.pinned ? 'PINNED' : 'auto  ';

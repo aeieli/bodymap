@@ -1,7 +1,7 @@
 import { REGION_IDS, URGENCIES, type Disease, type RegionId } from './types';
 
 /** The part of a disease the finder reads, so the browser bundle can carry a slim copy. */
-export type FinderDisease = Pick<Disease, 'id' | 'zh' | 'regions' | 'urgency' | 'sex'> & {
+export type FinderDisease = Pick<Disease, 'id' | 'name' | 'regions' | 'urgency' | 'sex'> & {
   pain: readonly { painType: string }[];
   symptoms: readonly { symptom: string }[];
 };
@@ -45,7 +45,7 @@ export function rankDiseases<D extends FinderDisease>(diseases: readonly D[], qu
       (a, b) =>
         b.matches - a.matches ||
         URGENCY_RANK.get(a.disease.urgency)! - URGENCY_RANK.get(b.disease.urgency)! ||
-        byName.compare(a.disease.zh, b.disease.zh),
+        byName.compare(a.disease.name, b.disease.name),
     );
 }
 

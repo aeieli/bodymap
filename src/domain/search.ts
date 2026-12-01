@@ -34,26 +34,26 @@ export function buildSearchIndex(content: Pick<Content, 'symptoms' | 'diseases' 
     ...content.symptoms.map((s): SearchEntry => ({
       kind: 'symptom',
       id: s.id,
-      label: s.zh,
-      hint: (index.bySymptom.get(s.id) ?? []).slice(0, 3).map((d) => nameParts(d.zh)[1] ?? d.zh).join(' · '),
+      label: s.name,
+      hint: (index.bySymptom.get(s.id) ?? []).slice(0, 3).map((d) => nameParts(d.name)[1] ?? d.name).join(' · '),
       href: `/find/?s=${s.id}`,
-      terms: words([...nameParts(s.zh), ...s.aliases]),
+      terms: words([...nameParts(s.name), ...s.aliases]),
     })),
     ...content.diseases.map((d): SearchEntry => ({
       kind: 'disease',
       id: d.id,
-      label: d.zh,
+      label: d.name,
       hint: chapterName(d.chapter),
       href: `/disease/${d.id}/`,
-      terms: words([...nameParts(d.zh), d.en]),
+      terms: words([...nameParts(d.name), d.en]),
     })),
     ...content.painTypes.map((p): SearchEntry => ({
       kind: 'pain',
       id: p.id,
-      label: p.zh,
+      label: p.name,
       hint: p.plain.card.join('，'),
       href: `/pain/${p.id}/`,
-      terms: words([p.zh, p.en]),
+      terms: words([p.name, p.en]),
     })),
   ];
 }

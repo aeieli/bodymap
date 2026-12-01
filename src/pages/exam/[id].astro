@@ -30,12 +30,12 @@ const page = examLanding(exam, content);
 const diseases = page.diseases.map((x) => x.disease);
 const total = content.diseases.length;
 const symptomById = new Map(content.symptoms.map((s) => [s.id, s]));
-const names = (list: readonly Disease[]) => list.map((d) => shortName(d.zh)).join('、');
+const names = (list: readonly Disease[]) => list.map((d) => shortName(d.name)).join('、');
 const departmentIds = page.departments.map((t) => t.item.id);
 
 const crumbs = [
   { name: '检查', path: '/exams/' },
-  { name: exam.zh, path: `/exam/${exam.id}/` },
+  { name: exam.name, path: `/exam/${exam.id}/` },
 ];
 
 // Two facts every exam records; written as what the person will notice, not as yes/no flags.
@@ -59,9 +59,9 @@ const rows = page.diseases.map(({ disease, first }) => ({
   tag: first ? '通常先做这项' : undefined,
   note: disease.symptoms
     .slice(0, 4)
-    .map((s) => symptomById.get(s.symptom)!.zh)
+    .map((s) => symptomById.get(s.symptom)!.name)
     .join('、'),
-  details: [`同一种病还常做：${disease.exams.filter((e) => e !== exam.id).map((e) => content.exams.find((x) => x.id === e)!.zh).join('、') || '无'}`],
+  details: [`同一种病还常做：${disease.exams.filter((e) => e !== exam.id).map((e) => content.exams.find((x) => x.id === e)!.name).join('、') || '无'}`],
 }));
 
 const departments = page.departments.map(({ item, count }) => ({
@@ -71,7 +71,7 @@ const departments = page.departments.map(({ item, count }) => ({
   count: diseases.length > 1 ? `${count} 种` : undefined,
 }));
 const usedWith = (examId: string) => diseases.filter((d) => d.exams.includes(examId));
-const alongside = page.alongside.slice(0, 8).map(({ item }) => ({ href: `/exam/${item.id}/`, label: item.zh, meta: `查${names(usedWith(item.id))}时一起做` }));
+const alongside = page.alongside.slice(0, 8).map(({ item }) => ({ href: `/exam/${item.id}/`, label: item.name, meta: `查${names(usedWith(item.id))}时一起做` }));
 ---
 
 <Layout
@@ -101,7 +101,7 @@ const alongside = page.alongside.slice(0, 8).map(({ item }) => ({ href: `/exam/$
     </Block>
 
     <Block title="这些病常见的症状" intro="有这些情况、医生怀疑上面的病时，可能会开这项检查。">
-      <ChipLinks items={page.symptoms.map(({ item }) => ({ href: `/symptom/${item.id}/`, label: item.zh }))} />
+      <ChipLinks items={page.symptoms.map(({ item }) => ({ href: `/symptom/${item.id}/`, label: item.name }))} />
     </Block>
 
     <div class="footnotes" data-foot>

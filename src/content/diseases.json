@@ -1,7 +1,7 @@
 [
   {
     "id": "hypertension",
-    "zh": "高血压",
+    "name": "高血压",
     "en": "High blood pressure (essential hypertension)",
     "icd11": "BA00",
     "chapter": "heart-vessels",
@@ -81,7 +81,7 @@
   },
   {
     "id": "angina",
-    "zh": "冠心病心绞痛",
+    "name": "冠心病心绞痛",
     "en": "Coronary heart disease: angina",
     "icd11": "BA40",
     "chapter": "heart-vessels",
@@ -222,7 +222,7 @@
   },
   {
     "id": "myocardial-infarction",
-    "zh": "急性心肌梗死（心脏病发作）",
+    "name": "急性心肌梗死（心脏病发作）",
     "en": "Heart attack (acute myocardial infarction)",
     "icd11": "BA41",
     "chapter": "heart-vessels",
@@ -356,7 +356,7 @@
   },
   {
     "id": "atrial-fibrillation",
-    "zh": "心房颤动（房颤）",
+    "name": "心房颤动（房颤）",
     "en": "Atrial fibrillation",
     "icd11": "BC81.3",
     "chapter": "heart-vessels",
@@ -449,7 +449,7 @@
   },
   {
     "id": "aortic-dissection",
-    "zh": "主动脉夹层",
+    "name": "主动脉夹层",
     "en": "Aortic dissection",
     "icd11": "BD50",
     "chapter": "heart-vessels",
@@ -544,7 +544,7 @@
   },
   {
     "id": "deep-vein-thrombosis",
-    "zh": "下肢深静脉血栓",
+    "name": "下肢深静脉血栓",
     "en": "Deep vein thrombosis (leg)",
     "icd11": "BD71.4",
     "chapter": "heart-vessels",
@@ -618,7 +618,7 @@
   },
   {
     "id": "common-cold",
-    "zh": "普通感冒（急性上呼吸道感染）",
+    "name": "普通感冒（急性上呼吸道感染）",
     "en": "Common cold",
     "icd11": "CA00",
     "chapter": "lungs-airways",
@@ -712,7 +712,7 @@
   },
   {
     "id": "pneumonia",
-    "zh": "肺炎",
+    "name": "肺炎",
     "en": "Pneumonia",
     "icd11": "CA40",
     "chapter": "lungs-airways",
@@ -825,7 +825,7 @@
   },
   {
     "id": "asthma",
-    "zh": "支气管哮喘",
+    "name": "支气管哮喘",
     "en": "Asthma",
     "icd11": "CA23",
     "chapter": "lungs-airways",
@@ -906,7 +906,7 @@
   },
   {
     "id": "copd",
-    "zh": "慢性阻塞性肺疾病（慢阻肺）",
+    "name": "慢性阻塞性肺疾病（慢阻肺）",
     "en": "Chronic obstructive pulmonary disease (COPD)",
     "icd11": "CA22",
     "chapter": "lungs-airways",
@@ -977,7 +977,7 @@
   },
   {
     "id": "gastritis",
-    "zh": "胃炎",
+    "name": "胃炎",
     "en": "Gastritis",
     "icd11": "DA42",
     "chapter": "digestive",
@@ -1054,7 +1054,7 @@
   },
   {
     "id": "peptic-ulcer",
-    "zh": "消化性溃疡（胃溃疡、十二指肠溃疡）",
+    "name": "消化性溃疡（胃溃疡、十二指肠溃疡）",
     "en": "Peptic ulcer (stomach and duodenal ulcer)",
     "icd11": "DA61",
     "chapter": "digestive",
@@ -1169,7 +1169,7 @@
   },
   {
     "id": "appendicitis",
-    "zh": "急性阑尾炎",
+    "name": "急性阑尾炎",
     "en": "Acute appendicitis",
     "icd11": "DB10.0",
     "chapter": "digestive",
@@ -1285,7 +1285,7 @@
   },
   {
     "id": "gallstones-cholecystitis",
-    "zh": "胆囊结石与急性胆囊炎",
+    "name": "胆囊结石与急性胆囊炎",
     "en": "Gallstones and acute cholecystitis",
     "icd11": "DC11",
     "chapter": "liver-gallbladder-pancreas",
@@ -1418,7 +1418,7 @@
   },
   {
     "id": "acute-pancreatitis",
-    "zh": "急性胰腺炎",
+    "name": "急性胰腺炎",
     "en": "Acute pancreatitis",
     "icd11": "DC31",
     "chapter": "liver-gallbladder-pancreas",
@@ -1534,7 +1534,7 @@
   },
   {
     "id": "gerd",
-    "zh": "胃食管反流病（烧心、反酸）",
+    "name": "胃食管反流病（烧心、反酸）",
     "en": "Gastro-oesophageal reflux disease (heartburn)",
     "icd11": "DA22",
     "chapter": "digestive",
@@ -1621,7 +1621,7 @@
   },
   {
     "id": "ibs",
-    "zh": "肠易激综合征",
+    "name": "肠易激综合征",
     "en": "Irritable bowel syndrome",
     "icd11": "DD91.0",
     "chapter": "digestive",
@@ -1715,7 +1715,7 @@
   },
   {
     "id": "kidney-stone",
-    "zh": "肾结石（肾绞痛）",
+    "name": "肾结石（肾绞痛）",
     "en": "Kidney stone (renal colic)",
     "icd11": "GB70.0",
     "chapter": "kidney-urinary",
@@ -1821,7 +1821,7 @@
   },
   {
     "id": "uti",
-    "zh": "尿路感染（膀胱炎、肾盂肾炎）",
+    "name": "尿路感染（膀胱炎、肾盂肾炎）",
     "en": "Urinary tract infection (cystitis, pyelonephritis)",
     "icd11": "GC08",
     "chapter": "kidney-urinary",
@@ -1925,7 +1925,7 @@
   },
   {
     "id": "lumbar-disc-herniation",
-    "zh": "腰椎间盘突出症（坐骨神经痛）",
+    "name": "腰椎间盘突出症（坐骨神经痛）",
     "en": "Lumbar disc herniation with sciatica",
     "icd11": "FA80.9",
     "chapter": "bones-joints-muscles",
@@ -2052,7 +2052,7 @@
   },
   {
     "id": "cervical-spondylosis",
-    "zh": "颈椎病",
+    "name": "颈椎病",
     "en": "Cervical spondylosis",
     "icd11": "FA80.0",
     "chapter": "bones-joints-muscles",
@@ -2164,7 +2164,7 @@
   },
   {
     "id": "frozen-shoulder",
-    "zh": "肩周炎（冻结肩）",
+    "name": "肩周炎（冻结肩）",
     "en": "Frozen shoulder (adhesive capsulitis)",
     "icd11": "FB53.0",
     "chapter": "bones-joints-muscles",
@@ -2229,7 +2229,7 @@
   },
   {
     "id": "knee-osteoarthritis",
-    "zh": "膝骨关节炎",
+    "name": "膝骨关节炎",
     "en": "Osteoarthritis of the knee",
     "icd11": "FA01",
     "chapter": "bones-joints-muscles",
@@ -2314,7 +2314,7 @@
   },
   {
     "id": "gout",
-    "zh": "痛风",
+    "name": "痛风",
     "en": "Gout",
     "icd11": "FA25",
     "chapter": "bones-joints-muscles",
@@ -2397,7 +2397,7 @@
   },
   {
     "id": "plantar-fasciitis",
-    "zh": "足底筋膜炎",
+    "name": "足底筋膜炎",
     "en": "Plantar fasciitis",
     "icd11": "FB40.1",
     "chapter": "bones-joints-muscles",
@@ -2458,7 +2458,7 @@
   },
   {
     "id": "tennis-elbow",
-    "zh": "网球肘（肱骨外上髁炎）",
+    "name": "网球肘（肱骨外上髁炎）",
     "en": "Tennis elbow (lateral epicondylitis)",
     "icd11": "FB55.1",
     "chapter": "bones-joints-muscles",
@@ -2529,7 +2529,7 @@
   },
   {
     "id": "low-back-strain",
-    "zh": "腰肌劳损与非特异性腰痛",
+    "name": "腰肌劳损与非特异性腰痛",
     "en": "Low back strain (non-specific low back pain)",
     "icd11": "ME84.2",
     "chapter": "bones-joints-muscles",
@@ -2597,7 +2597,7 @@
   },
   {
     "id": "costochondritis",
-    "zh": "肋软骨炎",
+    "name": "肋软骨炎",
     "en": "Costochondritis",
     "chapter": "bones-joints-muscles",
     "regions": [
@@ -2676,7 +2676,7 @@
   },
   {
     "id": "migraine",
-    "zh": "偏头痛",
+    "name": "偏头痛",
     "en": "Migraine",
     "icd11": "8A80",
     "chapter": "brain-nerves",
@@ -2774,7 +2774,7 @@
   },
   {
     "id": "tension-headache",
-    "zh": "紧张型头痛",
+    "name": "紧张型头痛",
     "en": "Tension-type headache",
     "icd11": "8A81",
     "chapter": "brain-nerves",
@@ -2872,7 +2872,7 @@
   },
   {
     "id": "stroke",
-    "zh": "脑卒中（中风）",
+    "name": "脑卒中（中风）",
     "en": "Stroke",
     "icd11": "8B20",
     "chapter": "brain-nerves",
@@ -2969,7 +2969,7 @@
   },
   {
     "id": "trigeminal-neuralgia",
-    "zh": "三叉神经痛",
+    "name": "三叉神经痛",
     "en": "Trigeminal neuralgia",
     "icd11": "8B82.0",
     "chapter": "brain-nerves",
@@ -3039,7 +3039,7 @@
   },
   {
     "id": "herpes-zoster",
-    "zh": "带状疱疹",
+    "name": "带状疱疹",
     "en": "Shingles (herpes zoster)",
     "icd11": "1E91",
     "chapter": "brain-nerves",
@@ -3110,7 +3110,7 @@
   },
   {
     "id": "postherpetic-neuralgia",
-    "zh": "带状疱疹后神经痛",
+    "name": "带状疱疹后神经痛",
     "en": "Postherpetic neuralgia",
     "icd11": "1E91.5",
     "chapter": "brain-nerves",
@@ -3205,7 +3205,7 @@
   },
   {
     "id": "carpal-tunnel-syndrome",
-    "zh": "腕管综合征",
+    "name": "腕管综合征",
     "en": "Carpal tunnel syndrome",
     "icd11": "8C10.0",
     "chapter": "brain-nerves",
@@ -3295,7 +3295,7 @@
   },
   {
     "id": "bppv",
-    "zh": "良性阵发性位置性眩晕（耳石症）",
+    "name": "良性阵发性位置性眩晕（耳石症）",
     "en": "Benign paroxysmal positional vertigo",
     "icd11": "AB31.2",
     "chapter": "ear-nose-throat",
@@ -3365,7 +3365,7 @@
   },
   {
     "id": "bells-palsy",
-    "zh": "面神经炎（贝尔面瘫）",
+    "name": "面神经炎（贝尔面瘫）",
     "en": "Bell's palsy",
     "icd11": "8B88.0",
     "chapter": "brain-nerves",
@@ -3440,7 +3440,7 @@
   },
   {
     "id": "type-2-diabetes",
-    "zh": "2 型糖尿病",
+    "name": "2 型糖尿病",
     "en": "Type 2 diabetes",
     "icd11": "5A11",
     "chapter": "hormones-metabolism",
@@ -3530,7 +3530,7 @@
   },
   {
     "id": "hyperthyroidism",
-    "zh": "甲状腺功能亢进症（甲亢）",
+    "name": "甲状腺功能亢进症（甲亢）",
     "en": "Overactive thyroid (hyperthyroidism)",
     "icd11": "5A02",
     "chapter": "hormones-metabolism",
@@ -3622,7 +3622,7 @@
   },
   {
     "id": "iron-deficiency-anaemia",
-    "zh": "缺铁性贫血",
+    "name": "缺铁性贫血",
     "en": "Iron deficiency anaemia",
     "icd11": "3A00",
     "chapter": "blood",
@@ -3694,7 +3694,7 @@
   },
   {
     "id": "acute-otitis-media",
-    "zh": "急性中耳炎",
+    "name": "急性中耳炎",
     "en": "Acute middle ear infection (otitis media)",
     "icd11": "AA90",
     "chapter": "ear-nose-throat",
@@ -3783,7 +3783,7 @@
   },
   {
     "id": "tonsillitis",
-    "zh": "急性扁桃体炎",
+    "name": "急性扁桃体炎",
     "en": "Acute tonsillitis",
     "icd11": "CA03",
     "chapter": "ear-nose-throat",
@@ -3867,7 +3867,7 @@
   },
   {
     "id": "sinusitis",
-    "zh": "鼻窦炎",
+    "name": "鼻窦炎",
     "en": "Sinusitis",
     "icd11": "CA01",
     "chapter": "ear-nose-throat",
@@ -3960,7 +3960,7 @@
   },
   {
     "id": "acute-angle-closure-glaucoma",
-    "zh": "急性闭角型青光眼",
+    "name": "急性闭角型青光眼",
     "en": "Acute angle-closure glaucoma",
     "icd11": "9C61.1",
     "chapter": "eye",
@@ -4043,7 +4043,7 @@
   },
   {
     "id": "conjunctivitis",
-    "zh": "结膜炎（红眼病）",
+    "name": "结膜炎（红眼病）",
     "en": "Conjunctivitis",
     "icd11": "9A60",
     "chapter": "eye",
@@ -4116,7 +4116,7 @@
   },
   {
     "id": "dysmenorrhea",
-    "zh": "痛经",
+    "name": "痛经",
     "en": "Period pain (dysmenorrhoea)",
     "icd11": "GA34.3",
     "chapter": "womens-health",
@@ -4213,7 +4213,7 @@
   },
   {
     "id": "obstructive-sleep-apnoea",
-    "zh": "阻塞性睡眠呼吸暂停",
+    "name": "阻塞性睡眠呼吸暂停",
     "en": "Obstructive sleep apnoea",
     "icd11": "7A41",
     "chapter": "sleep",

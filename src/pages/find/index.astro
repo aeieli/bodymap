@@ -28,9 +28,9 @@ const regionIds = REGION_GROUPS.flatMap((g) => g.regions);
 const regionList = regionsForView('front', 'male');
 const REGION_SYMPTOMS_SHOWN = 8;
 
-const slim: FinderDisease[] = diseases.map(({ id, zh, sex, regions, urgency, pain, symptoms: own }) => ({
+const slim: FinderDisease[] = diseases.map(({ id, name, sex, regions, urgency, pain, symptoms: own }) => ({
   id,
-  zh,
+  name,
   ...(sex ? { sex } : {}),
   regions,
   urgency,
@@ -41,7 +41,7 @@ const finderData = {
   diseases: slim,
   regions: Object.fromEntries(regionIds.map((id) => [id, { name: regionName(id), poster: posterPoint(REGIONS[id]) }])),
   painTypes: Object.fromEntries(pickable.map((p) => [p.id, p.plain.card.join('，')])),
-  symptoms: Object.fromEntries(symptomOrder.map((s) => [s.id, s.zh])),
+  symptoms: Object.fromEntries(symptomOrder.map((s) => [s.id, s.name])),
   symptomOrder: symptomOrder.map((s) => s.id),
   regionSymptoms: Object.fromEntries(
     ([null, 'male', 'female'] as const).map((sex) => [
@@ -57,13 +57,13 @@ const results = diseases.map((disease) => {
   const painTags = [...new Set(disease.pain.map((p) => p.painType))].map((id) => ({ id, label: painById.get(id)!.plain.short }));
   const symptomTags = disease.symptoms
     .map((s) => symptomById.get(s.symptom)!)
-    .filter((s) => s.group !== '疼痛')
-    .map((s) => ({ id: s.id, label: s.zh }));
+    .filter((s) => s.group !== 'pain')
+    .map((s) => ({ id: s.id, label: s.name }));
   return {
     disease,
     why: disease.signs.slice(0, 2).join('；') + '。',
     departments: disease.departments.slice(0, 2).map((d) => DEPARTMENT_ZH[d]).join(' · '),
-    exams: disease.exams.slice(0, 3).map((id) => examById.get(id)!.zh).join('、'),
+    exams: disease.exams.slice(0, 3).map((id) => examById.get(id)!.name).join('、'),
     painTags,
     symptomTags,
   };
@@ -210,7 +210,7 @@ const posters = manifest?.body ?? null;
         <div class="starters">
           <h3>也可以从常见症状开始</h3>
           <div class="chip-row">
-            {starters.map((s) => <a href={finderHref({ symptoms: [s.id] })}>{s.zh}</a>)}
+            {starters.map((s) => <a href={finderHref({ symptoms: [s.id] })}>{s.name}</a>)}
           </div>
         </div>
         <div class="actions" data-region-actions>
@@ -234,7 +234,7 @@ const posters = manifest?.body ?? null;
                   <br />
                   {p.plain.card[1]}
                 </span>
-                <span class="pain-term">医生会叫它“{p.zh}”</span>
+                <span class="pain-term">医生会叫它“{p.name}”</span>
               </button>
             ))
           }
@@ -254,7 +254,7 @@ const posters = manifest?.body ?? null;
           {
             symptomOrder.map((s) => (
               <button type="button" class="symptom-chip" data-symptom={s.id} aria-pressed="false">
-                {s.zh}
+                {s.name}
               </button>
             ))
           }
@@ -292,7 +292,7 @@ const posters = manifest?.body ?? null;
               <article class="result" data-disease={disease.id} hidden>
                 <div class="result-head">
                   <div class="result-title">
-                    <h3>{shortName(disease.zh)}</h3>
+                    <h3>{shortName(disease.name)}</h3>
                     <span class="pill" data-urgency={disease.urgency}>
                       {URGENCY_PLAIN[disease.urgency]}
                     </span>
@@ -334,7 +334,7 @@ const posters = manifest?.body ?? null;
                     ))}
                   </div>
                   <a class="go" href={`/disease/${disease.id}/`}>
-                    看这个病<span class="visually-hidden">：{shortName(disease.zh)}</span> →
+                    看这个病<span class="visually-hidden">：{shortName(disease.name)}</span> →
                   </a>
                 </div>
               </article>

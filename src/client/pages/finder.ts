@@ -166,7 +166,7 @@ function fillRegionPanel(region: RegionId) {
       const item = document.createElement('li');
       const link = document.createElement('a');
       link.href = `/disease/${disease.id}/`;
-      link.textContent = disease.zh;
+      link.textContent = disease.name;
       const pill = document.createElement('span');
       pill.className = 'pill';
       pill.dataset.urgency = disease.urgency;

@@ -27,7 +27,7 @@ const { vitals } = loadContent();
           return (
             <a class="card" href={`/vital/${v.id}/`}>
               <span class="label">
-                {v.zh}
+                {v.name}
                 <span class="unit">{v.unit.split('；')[0]}</span>
               </span>
               {normal && (

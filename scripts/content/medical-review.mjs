@@ -8,6 +8,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { CHAPTER_IDS, CHAPTER_ZH } from '../../src/domain/chapters.ts';
 import { DEPARTMENT_ZH } from '../../src/domain/departments.ts';
+import { SYMPTOM_GROUP_ZH } from '../../src/domain/types.ts';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 export const OUTPUT = `${root}docs/medical-review.md`;
@@ -25,7 +26,7 @@ function block(heading, lines) {
 
 function diseaseSection(disease, symptomZh, examZh) {
   return [
-    `### ${disease.zh}（\`${disease.id}\`）`,
+    `### ${disease.name}（\`${disease.id}\`）`,
     '',
     ...block('需确认的说明', checklist(disease.review)),
     ...block('症状（会出现在症状查病的结果里）', checklist(disease.symptoms.map((s) => (s.note ? `${symptomZh.get(s.symptom)}：${s.note}` : symptomZh.get(s.symptom))))),
@@ -46,7 +47,7 @@ function diseaseSection(disease, symptomZh, examZh) {
 
 function painTypeSection(painType) {
   return [
-    `### ${painType.zh}（\`${painType.id}\`）`,
+    `### ${painType.name}（\`${painType.id}\`）`,
     '',
     `大白话（查询页给普通人看的说法，请确认没有说错）：${painType.plain.short}；卡片两行：${painType.plain.card.join(' / ')}`,
     '',
@@ -58,7 +59,7 @@ function painTypeSection(painType) {
 
 function vitalSection(vital) {
   return [
-    `### ${vital.zh}（\`${vital.id}\`）`,
+    `### ${vital.name}（\`${vital.id}\`）`,
     '',
     `分段依据：${vital.standard}`,
     '',
@@ -72,16 +73,16 @@ function vitalSection(vital) {
 }
 
 function symptomLine(symptom) {
-  return `${symptom.zh}（${symptom.group}）：别名 ${symptom.aliases.join('、') || '无'}`;
+  return `${symptom.name}（${SYMPTOM_GROUP_ZH[symptom.group]}）：别名 ${symptom.aliases.join('、') || '无'}`;
 }
 
 function examLine(exam) {
-  return `${exam.zh}：${exam.plain}（有创：${yesNo(exam.invasive)}；有辐射：${yesNo(exam.radiation)}）`;
+  return `${exam.name}：${exam.plain}（有创：${yesNo(exam.invasive)}；有辐射：${yesNo(exam.radiation)}）`;
 }
 
 export function renderMedicalReview({ painTypes, symptoms, exams, diseases, vitals }) {
-  const symptomZh = new Map(symptoms.map((s) => [s.id, s.zh]));
-  const examZh = new Map(exams.map((e) => [e.id, e.zh]));
+  const symptomZh = new Map(symptoms.map((s) => [s.id, s.name]));
+  const examZh = new Map(exams.map((e) => [e.id, e.name]));
   const lines = [
     '# 医学审核清单',
     '',

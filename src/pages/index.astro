@@ -8,7 +8,7 @@ import { regionName } from '../domain/finder-regions';
 import { PICKABLE_REGIONS } from '../domain/region-pick';
 import { forSex, type Sex } from '../domain/sex';
 import { loadContent } from '../domain/schema';
-import type { SymptomGroup } from '../domain/types';
+import { SYMPTOM_GROUP_ZH, type SymptomGroup } from '../domain/types';
 import { shortName, withoutAside } from '../lib/names';
 import { normalBand } from '../lib/severity';
 import { organization, webSite } from '../lib/structured-data';
@@ -16,7 +16,7 @@ import { organization, webSite } from '../lib/structured-data';
 const content = loadContent();
 const { diseases, painTypes, symptoms, vitals, index } = content;
 const byId = <T extends { id: string }>(list: readonly T[], id: string) => list.find((item) => item.id === id)!;
-const diseaseNames = (list: readonly { zh: string }[], n: number) => list.slice(0, n).map((d) => shortName(d.zh));
+const diseaseNames = (list: readonly { name: string }[], n: number) => list.slice(0, n).map((d) => shortName(d.name));
 
 const heroRegions = Object.fromEntries(
   PICKABLE_REGIONS.flatMap((region) => {
@@ -32,7 +32,7 @@ const firstDemo = heroRegions.rlq!;
 
 const popular = ['chest-pain', 'headache', 'rlq-pain', 'low-back-pain', 'dizziness', 'palpitations', 'joint-pain'].map((id) => byId(symptoms, id));
 
-const symptomGroups: SymptomGroup[] = ['疼痛', '全身感觉', '手脚与关节'];
+const symptomGroups: SymptomGroup[] = ['pain', 'general', 'limbs-joints'];
 const commonSymptoms = symptomGroups.map((group) => ({
   group,
   items: symptoms
@@ -113,7 +113,7 @@ const entries = [
           <div class="popular">
             <span>大家常查</span>
             <div class="chips">
-              {popular.map((s) => <a class="chip" href={finderHref({ symptoms: [s.id] })}>{s.zh}</a>)}
+              {popular.map((s) => <a class="chip" href={finderHref({ symptoms: [s.id] })}>{s.name}</a>)}
             </div>
           </div>
         </div>
@@ -157,10 +157,10 @@ const entries = [
         {
           commonSymptoms.map(({ group, items }) => (
             <div class="symptom-col">
-              <h3>{group}</h3>
+              <h3>{SYMPTOM_GROUP_ZH[group]}</h3>
               {items.map(({ symptom, diseases: found }) => (
                 <a class="tile" href={`/symptom/${symptom.id}/`}>
-                  <span class="tile-name">{symptom.zh}</span>
+                  <span class="tile-name">{symptom.name}</span>
                   <span class="tile-hint">{diseaseNames(found, 3).join(' · ')}</span>
                 </a>
               ))}
@@ -183,7 +183,7 @@ const entries = [
                 <PainDemo painType={p} width={240} />
               </div>
               <div class="dict-body">
-                <span class="dict-title">{p.zh}</span>
+                <span class="dict-title">{p.name}</span>
                 <span class="dict-plain">{p.plain.card.join('，')}</span>
                 <span class="dict-text">{firstSentence(p.definition)}</span>
               </div>
@@ -202,7 +202,7 @@ const entries = [
         {
           readings.map(({ vital, normal, off, devices }) => (
             <a class="card reading" href={`/vital/${vital.id}/`}>
-              <span class="reading-label">{vital.zh}</span>
+              <span class="reading-label">{vital.name}</span>
               {normal && (
                 <span class="reading-value">
                   <small>正常</small>
@@ -242,7 +242,7 @@ const entries = [
             signs.map(({ text, disease }) => (
               <li>
                 {text}
-                <a href={`/disease/${disease.id}/`}>{shortName(disease.zh)}</a>
+                <a href={`/disease/${disease.id}/`}>{shortName(disease.name)}</a>
               </li>
             ))
           }

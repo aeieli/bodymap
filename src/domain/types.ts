@@ -65,7 +65,7 @@ export interface PainPlain {
 
 export interface PainType {
   id: string;
-  zh: string;
+  name: string;
   en: string;
   plain: PainPlain;
   // Position in the symptom finder's card grid, for the pain types a layperson can recognise in themselves.
@@ -86,12 +86,12 @@ export interface MsdLinks {
   professional: string | null;
 }
 
-export const SYMPTOM_GROUPS = ['疼痛', '全身感觉', '呼吸与心跳', '消化', '泌尿', '头面与五官', '皮肤', '手脚与关节', '睡眠'] as const;
+export const SYMPTOM_GROUPS = ['pain', 'general', 'breathing-heart', 'digestion', 'urinary', 'head-face', 'skin', 'limbs-joints', 'sleep'] as const;
 export type SymptomGroup = (typeof SYMPTOM_GROUPS)[number];
 
 export interface Symptom {
   id: string;
-  zh: string;
+  name: string;
   // Everyday words people type when searching; an alias may belong to several symptoms (肚子疼).
   aliases: readonly string[];
   group: SymptomGroup;
@@ -103,7 +103,7 @@ export interface Symptom {
 
 export interface Exam {
   id: string;
-  zh: string;
+  name: string;
   plain: string;
   // An instrument goes inside the body (endoscope, catheter, needle into a joint or muscle); a blood draw does not count.
   invasive: boolean;
@@ -128,7 +128,7 @@ export interface DiseasePain {
 
 export interface Disease {
   id: string;
-  zh: string;
+  name: string;
   en: string;
   icd11?: string;
   chapter: ChapterId;
@@ -171,7 +171,7 @@ export interface VitalBand {
 
 export interface Vital {
   id: string;
-  zh: string;
+  name: string;
   en: string;
   unit: string;
   // The one scale `bands` follow; other scales go in `notes` so bands never mix standards.
@@ -195,3 +195,15 @@ export interface HotSpot {
   hue: 'ache' | 'sharp' | 'source';
   shape: 'glow' | 'ring';
 }
+
+export const SYMPTOM_GROUP_ZH: Readonly<Record<SymptomGroup, string>> = {
+  pain: '疼痛',
+  general: '全身感觉',
+  'breathing-heart': '呼吸与心跳',
+  digestion: '消化',
+  urinary: '泌尿',
+  'head-face': '头面与五官',
+  skin: '皮肤',
+  'limbs-joints': '手脚与关节',
+  sleep: '睡眠',
+};

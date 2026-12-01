@@ -11,7 +11,7 @@ const { index } = loadContent();
 const crumbs = [{ name: '挂号科室', path: '/departments/' }];
 const entries = DEPARTMENT_IDS.map((id) => {
   const diseases = byUrgency(index.byDepartment.get(id) ?? []);
-  const shown = diseases.slice(0, 3).map((d) => shortName(d.zh)).join('、');
+  const shown = diseases.slice(0, 3).map((d) => shortName(d.name)).join('、');
   return { href: `/department/${id}/`, label: DEPARTMENT_ZH[id], hint: `${diseases.length} 种病：${shown}${diseases.length > 3 ? ' 等' : ''}` };
 });
 ---

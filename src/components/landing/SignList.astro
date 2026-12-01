@@ -28,7 +28,7 @@ const folded = signs.slice(shown.length);
           {shown.map((sign) => (
             <li>
               {sign.text}
-              {credit && <span class="from">（{sign.diseases.map((d) => shortName(d.zh)).join('、')}）</span>}
+              {credit && <span class="from">（{sign.diseases.map((d) => shortName(d.name)).join('、')}）</span>}
             </li>
           ))}
         </ul>
@@ -39,7 +39,7 @@ const folded = signs.slice(shown.length);
               {folded.map((sign) => (
                 <li>
                   {sign.text}
-                  {credit && <span class="from">（{sign.diseases.map((d) => shortName(d.zh)).join('、')}）</span>}
+                  {credit && <span class="from">（{sign.diseases.map((d) => shortName(d.name)).join('、')}）</span>}
                 </li>
               ))}
             </ul>

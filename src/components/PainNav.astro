@@ -20,7 +20,7 @@ const CHIP_GROUP = '痛起来的感觉';
         <div class:list={['terms', { chips: group.zh === CHIP_GROUP }]}>
           {group.painTypes.map((id) => (
             <a href={`/pain/${id}/`} aria-current={id === current ? 'page' : undefined}>
-              {byId.get(id)!.zh}
+              {byId.get(id)!.name}
             </a>
           ))}
         </div>

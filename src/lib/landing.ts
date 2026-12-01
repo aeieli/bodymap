@@ -24,7 +24,7 @@ const byName = new Intl.Collator('zh-Hans-CN');
 
 /** Emergency first, then soon, then routine; equal urgency by Chinese name, so the order never shuffles. */
 export function byUrgency(diseases: readonly Disease[]): Disease[] {
-  return [...diseases].sort((a, b) => URGENCY_RANK.get(a.urgency)! - URGENCY_RANK.get(b.urgency)! || byName.compare(a.zh, b.zh));
+  return [...diseases].sort((a, b) => URGENCY_RANK.get(a.urgency)! - URGENCY_RANK.get(b.urgency)! || byName.compare(a.name, b.name));
 }
 
 /** Counts each referenced item across the diseases, most first; ties keep the order of `items`. */
