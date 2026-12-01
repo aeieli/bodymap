@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { REGIONS } from '../../domain/regions';
-import { frameRegions, MAX_DISTANCE, MIN_DISTANCE, VIEW_AZIMUTH, viewFor } from './framing';
+import { FACING_HYSTERESIS, facingFor, frameRegions, MAX_DISTANCE, MIN_DISTANCE, VIEW_AZIMUTH, viewFor } from './framing';
 
 const FOV = 30;
 
@@ -73,5 +73,27 @@ describe('frameRegions', () => {
     const framing = frameRegions([], 1, FOV);
     expect(framing.view).toBe('front');
     expect(framing.target[1]).toBeCloseTo(0.9, 6);
+  });
+});
+
+describe('facingFor', () => {
+  const deg = (d: number) => (d * Math.PI) / 180;
+
+  it('names the side the camera looks at', () => {
+    expect(facingFor(0, 'front')).toBe('front');
+    expect(facingFor(Math.PI, 'front')).toBe('back');
+    expect(facingFor(-Math.PI, 'left')).toBe('back');
+    expect(facingFor(VIEW_AZIMUTH.left, 'back')).toBe('left');
+    expect(facingFor(VIEW_AZIMUTH.right, 'front')).toBe('right');
+  });
+
+  it('holds the current facing a little past the diagonal, so an orbit near 45 degrees does not flicker', () => {
+    const justPast = deg(45) + FACING_HYSTERESIS / 2;
+    expect(facingFor(justPast, 'front')).toBe('front');
+    expect(facingFor(justPast, 'left')).toBe('left');
+    expect(facingFor(deg(45) + FACING_HYSTERESIS + 0.01, 'front')).toBe('left');
+    expect(facingFor(deg(180 + 50), 'back')).toBe('back');
+    expect(facingFor(deg(-140), 'right')).toBe('right');
+    expect(facingFor(deg(-160), 'right')).toBe('back');
   });
 });

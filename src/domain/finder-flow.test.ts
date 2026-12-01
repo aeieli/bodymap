@@ -57,4 +57,23 @@ describe('finder flow', () => {
     expect(stepStatus(editing, 'results')).toBe('done');
     expect(stepStatus(editing, 'pain')).toBe('active');
   });
+
+  it('closes the region list on a pick, opens it again on 换个部位 with the pick kept, and on clearing the pick', () => {
+    expect(start.regionList).toBe('open');
+    const picked = flowReducer(start, { type: 'pickRegion', region: 'rlq', offered: [] });
+    expect(picked).toMatchObject({ region: 'rlq', regionList: 'closed', step: 'region' });
+    const browsing = flowReducer(picked, { type: 'browseRegions' });
+    expect(browsing).toMatchObject({ region: 'rlq', regionList: 'open' });
+    expect(flowReducer(browsing, { type: 'pickRegion', region: 'llq', offered: [] }).regionList).toBe('closed');
+    expect(flowReducer(picked, { type: 'pickRegion', region: null, offered: [] }).regionList).toBe('open');
+  });
+
+  it('opens a link that carries a region on that region, list closed', () => {
+    expect(initialFlow({ ...EMPTY_QUERY, region: 'rlq' }, 'region')).toMatchObject({ step: 'region', regionList: 'closed' });
+  });
+
+  it('jumps from step 1 straight to the results', () => {
+    const picked = flowReducer(start, { type: 'pickRegion', region: 'rlq', offered: [] });
+    expect(flowReducer(picked, { type: 'showResults' })).toMatchObject({ step: 'results', furthest: 'results', region: 'rlq' });
+  });
 });

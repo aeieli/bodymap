@@ -1,9 +1,11 @@
 import { finderHref, parseFinderQuery, rankDiseases, type FinderDisease } from '../../domain/finder';
 import { flowReducer, hasPicks, initialFlow, isStep, STEPS, stepStatus, type FlowAction, type FlowState, type Step } from '../../domain/finder-flow';
+import { regionsForView, viewToShow, type Facing } from '../../domain/finder-regions';
+import { regionsFor } from '../../domain/models';
 import { searchTarget, type SearchEntry } from '../../domain/search';
-import type { RegionId } from '../../domain/types';
+import type { RegionId, Urgency } from '../../domain/types';
 import type { PosterPoint } from '../../lib/poster';
-import { forSex, sexParam } from '../../domain/sex';
+import { forSex, sexParam, type Sex } from '../../domain/sex';
 import { currentSex, onSexChange } from '../sex';
 import { whenViewer } from '../viewer-ready';
 import type { BodyViewer } from '../viewer/body-viewer';
@@ -14,9 +16,14 @@ interface FinderData {
   painTypes: Record<string, string>;
   symptoms: Record<string, string>;
   symptomOrder: string[];
+  /** Keyed by the chosen sex, or 'all' before a choice. */
+  regionSymptoms: Record<Sex | 'all', Record<string, string[]>>;
+  departments: Record<string, string>;
+  urgency: Record<Urgency, string>;
 }
 
 const SYMPTOMS_SHOWN = 12;
+const REGION_DISEASES_SHOWN = 5;
 const STEP_TITLE: Readonly<Record<Step, string>> = {
   region: '第 1 步：哪里不舒服',
   pain: '第 2 步：哪个最像你的痛',
@@ -41,6 +48,9 @@ const rails = new Map($$<HTMLElement>('[data-rail]').map((el) => [el.dataset.rai
 const articles = new Map($$<HTMLElement>('[data-disease]').map((el) => [el.dataset.disease!, el]));
 const miniClips = $$<HTMLVideoElement>('[data-mini]');
 const still = matchMedia('(prefers-reduced-motion: reduce)');
+const sheetLayout = matchMedia('(max-width: 820px)');
+const regionList = $<HTMLElement>('[data-region-list]');
+const regionPanel = $<HTMLElement>('[data-region-panel]');
 
 const name = (region: RegionId) => data.regions[region]?.name ?? region;
 // /find/?q= is the site search engines link to (the home page's SearchAction): a symptom opens here, anything else on
@@ -54,6 +64,9 @@ let state: FlowState = initialFlow(parseFinderQuery(params, known), isStep(stepP
 let showAllSymptoms = false;
 let viewer: BodyViewer | null = null;
 let hovered: RegionId | null = null;
+let facing: Facing = 'front';
+// After a pick the tip stays away until the pointer reaches another region, so it never sits on the spot just chosen.
+let tipHeldFor: RegionId | null = null;
 
 function href(flow: FlowState): string {
   const base = finderHref(flow);
@@ -126,7 +139,91 @@ function renderRegion() {
   picked.textContent = state.region ? `已选：${name(state.region)}` : '点身体上的部位';
   picked.dataset.on = String(Boolean(state.region));
   $<HTMLButtonElement>('[data-next]', panels.get('region')!).disabled = !state.region;
+  const showPanel = state.region !== null && state.regionList === 'closed';
+  regionList.hidden = showPanel;
+  regionPanel.hidden = !showPanel;
+  $<HTMLElement>('[data-region-actions]').hidden = showPanel;
+  main.dataset.regionSheet = String(showPanel && state.step === 'region');
+  if (showPanel) fillRegionPanel(state.region!);
   lightBody();
+}
+
+function fillRegionPanel(region: RegionId) {
+  $<HTMLElement>('[data-rp-name]').textContent = name(region);
+  const symptoms = $<HTMLElement>('[data-rp-symptoms]');
+  symptoms.replaceChildren(
+    ...(data.regionSymptoms[currentSex() ?? 'all'][region] ?? []).map((id) => {
+      const link = document.createElement('a');
+      link.href = `/symptom/${id}/`;
+      link.textContent = data.symptoms[id] ?? id;
+      return link;
+    }),
+  );
+  const found = rankDiseases(diseasesForSex(), { region, painTypes: [], symptoms: [] });
+  $<HTMLElement>('[data-rp-count]').textContent = found.length ? ` · 共 ${found.length} 种` : '';
+  $<HTMLElement>('[data-rp-list]').replaceChildren(
+    ...found.slice(0, REGION_DISEASES_SHOWN).map(({ disease }) => {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = `/disease/${disease.id}/`;
+      link.textContent = disease.zh;
+      const pill = document.createElement('span');
+      pill.className = 'pill';
+      pill.dataset.urgency = disease.urgency;
+      pill.textContent = data.urgency[disease.urgency];
+      const dept = document.createElement('span');
+      dept.className = 'rp-dept';
+      dept.textContent = data.departments[disease.id] ?? '';
+      item.append(link, pill, dept);
+      return item;
+    }),
+  );
+}
+
+// The chips follow the side of the body the 3D view shows; regions on the other side stay one tap away below.
+function renderRegionList() {
+  const list = regionsForView(facing, currentSex() ?? 'male');
+  const chips = new Map($$<HTMLElement>('[data-region]', regionList).map((chip) => [chip.dataset.region as RegionId, chip]));
+  $<HTMLElement>('[data-list-heading]').textContent = list.heading;
+  for (const group of $$<HTMLElement>('[data-group]', regionList)) {
+    const regions = list.groups.find((g) => g.zh === group.dataset.group)?.regions ?? [];
+    $<HTMLElement>('.chip-row', group).replaceChildren(...regions.map((id) => chips.get(id)!));
+    group.hidden = regions.length === 0;
+  }
+  const other = $<HTMLElement>('[data-other]', regionList);
+  $<HTMLElement>('[data-other-heading]', other).textContent = list.other.heading;
+  $<HTMLElement>('.chip-row', other).replaceChildren(...list.other.regions.map((id) => chips.get(id)!));
+  other.hidden = list.other.regions.length === 0;
+}
+
+function turnList(next: Facing) {
+  if (next === facing) return;
+  facing = next;
+  if (still.matches || regionList.hidden) {
+    renderRegionList();
+    return;
+  }
+  for (const animation of regionList.getAnimations()) animation.cancel();
+  const out = regionList.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 110, easing: 'ease-in', fill: 'forwards' });
+  out.onfinish = () => {
+    renderRegionList();
+    out.cancel();
+    regionList.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 180, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' });
+  };
+}
+
+/** Picks a region and confirms it on the body: one swell of light, then a steady glow; turns the body if it faces away. */
+function pickRegion(region: RegionId | null) {
+  dispatch({ type: 'pickRegion', region, offered: offeredSymptoms(region) });
+  tip.hidden = true;
+  tipHeldFor = region;
+  if (!region) return;
+  // On a phone the chips sit below the body; bring the body back up so the sheet opens over it.
+  if (sheetLayout.matches && figure.getBoundingClientRect().top < 0) figure.scrollIntoView({ block: 'start', behavior: still.matches ? 'auto' : 'smooth' });
+  if (!viewer) return;
+  const view = viewToShow(regionsFor(currentSex() ?? 'male')[region], viewer.facing);
+  if (view) viewer.setView(view);
+  viewer.pulse(region);
 }
 
 function renderPain() {
@@ -218,9 +315,16 @@ for (const chip of $$<HTMLAnchorElement>('[data-region]')) {
   chip.addEventListener('click', (event) => {
     event.preventDefault();
     const region = chip.dataset.region as RegionId;
-    dispatch({ type: 'pickRegion', region: region === state.region ? null : region, offered: offeredSymptoms(region === state.region ? null : region) });
+    pickRegion(region);
   });
 }
+$<HTMLButtonElement>('[data-browse]').addEventListener('click', () => {
+  dispatch({ type: 'browseRegions' });
+  $<HTMLElement>('[data-region].region-chip[aria-current="true"]', regionList)?.focus({ preventScroll: true });
+});
+$<HTMLButtonElement>('[data-rp-next]').addEventListener('click', () => dispatch({ type: 'next' }));
+$<HTMLButtonElement>('[data-show-results]').addEventListener('click', () => dispatch({ type: 'showResults' }));
+figure.addEventListener('bodyviewer:facing', (event) => turnList((event as CustomEvent<Facing>).detail));
 for (const card of $$<HTMLButtonElement>('[data-pain]')) card.addEventListener('click', () => dispatch({ type: 'togglePain', id: card.dataset.pain! }));
 for (const chip of $$<HTMLButtonElement>('[data-symptom]')) chip.addEventListener('click', () => dispatch({ type: 'toggleSymptom', id: chip.dataset.symptom! }));
 for (const button of $$<HTMLButtonElement>('[data-next]')) button.addEventListener('click', () => dispatch({ type: 'next' }));
@@ -239,7 +343,7 @@ more.addEventListener('click', () => {
 
 figure.addEventListener('bodyviewer:pick', (event) => {
   const region = (event as CustomEvent<RegionId | null>).detail;
-  if (region) dispatch({ type: 'pickRegion', region, offered: offeredSymptoms(region) });
+  if (region) pickRegion(region);
   else {
     picked.textContent = '这里还没有收录，换个位置点，或者从右边选';
     picked.dataset.on = 'false';
@@ -252,14 +356,16 @@ figure.addEventListener('bodyviewer:hover', (event) => {
     hovered = region;
     lightBody();
   }
-  if (!region) {
+  if (region !== tipHeldFor) tipHeldFor = null;
+  if (!region || tipHeldFor) {
     tip.hidden = true;
     return;
   }
+  // Above and left of the pointer, clear of the glow under it.
   const box = $<HTMLElement>('.stage', figure).getBoundingClientRect();
   tip.textContent = `${name(region)} · 点一下选它`;
-  tip.style.transform = `translate(${x - box.left + 14}px, ${y - box.top + 14}px)`;
   tip.hidden = false;
+  tip.style.transform = `translate(${Math.max(8, x - box.left - tip.offsetWidth / 2)}px, ${y - box.top - tip.offsetHeight - 26}px)`;
 });
 
 addEventListener('popstate', (event) => {
@@ -274,9 +380,13 @@ addEventListener('popstate', (event) => {
 void whenViewer(figure).then((ready) => {
   viewer = ready;
   lightBody();
+  turnList(viewer.facing);
 });
 
-onSexChange(() => render());
+onSexChange(() => {
+  renderRegionList();
+  render();
+});
 
 history.replaceState({ flow: state }, '', href(state));
 render();

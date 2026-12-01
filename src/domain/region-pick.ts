@@ -3,7 +3,7 @@ import { REGION_IDS, type RegionId, type Vec3 } from './types';
 
 // Regions whose id or meaning names a side. Every other region with an off-midline anchor is modelled on the body's
 // left only (regions.ts), so a click on the right temple or right knee is mirrored before it is matched.
-const SIDED: ReadonlySet<RegionId> = new Set<RegionId>([
+export const SIDED: ReadonlySet<RegionId> = new Set<RegionId>([
   'shoulder-l', 'shoulder-r', 'chest-l', 'chest-r', 'arm-l-inner', 'arm-r', 'wrist-hand-l', 'wrist-hand-r',
   'ruq', 'luq', 'rlq', 'llq', 'flank-l', 'flank-r',
 ]);

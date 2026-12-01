@@ -3,10 +3,11 @@ import BodyViewer from '../../components/BodyViewer.astro';
 import PainDemo from '../../components/PainDemo.astro';
 import Layout from '../../layouts/Layout.astro';
 import { DEPARTMENT_ZH } from '../../domain/departments';
-import { finderHref, type FinderDisease } from '../../domain/finder';
-import { REGION_GROUPS, regionName } from '../../domain/finder-regions';
+import { finderHref, symptomsAt, type FinderDisease } from '../../domain/finder';
+import { REGION_GROUPS, regionName, regionsForView } from '../../domain/finder-regions';
 import { REGIONS } from '../../domain/regions';
 import { loadContent } from '../../domain/schema';
+import { forSex } from '../../domain/sex';
 import { loadClipManifest } from '../../lib/clips';
 import { shortName } from '../../lib/names';
 import { posterPoint } from '../../lib/poster';
@@ -23,6 +24,9 @@ const examById = new Map(exams.map((e) => [e.id, e]));
 const symptomOrder = [...symptoms].sort((a, b) => (index.bySymptom.get(b.id)?.length ?? 0) - (index.bySymptom.get(a.id)?.length ?? 0));
 const starters = symptomOrder.slice(0, 10);
 const regionIds = REGION_GROUPS.flatMap((g) => g.regions);
+// The static list is the front view's; with scripts the list follows the side the 3D body shows.
+const regionList = regionsForView('front', 'male');
+const REGION_SYMPTOMS_SHOWN = 8;
 
 const slim: FinderDisease[] = diseases.map(({ id, zh, sex, regions, urgency, pain, symptoms: own }) => ({
   id,
@@ -39,6 +43,14 @@ const finderData = {
   painTypes: Object.fromEntries(pickable.map((p) => [p.id, p.plain.card.join('，')])),
   symptoms: Object.fromEntries(symptomOrder.map((s) => [s.id, s.zh])),
   symptomOrder: symptomOrder.map((s) => s.id),
+  regionSymptoms: Object.fromEntries(
+    ([null, 'male', 'female'] as const).map((sex) => [
+      sex ?? 'all',
+      Object.fromEntries(regionIds.map((id) => [id, symptomsAt(id, symptoms, forSex(slim, sex), REGION_SYMPTOMS_SHOWN)])),
+    ]),
+  ),
+  departments: Object.fromEntries(diseases.map((d) => [d.id, d.departments.slice(0, 2).map((dep) => DEPARTMENT_ZH[dep]).join(' · ')])),
+  urgency: URGENCY_PLAIN,
 };
 
 const results = diseases.map((disease) => {
@@ -146,21 +158,53 @@ const posters = manifest?.body ?? null;
             <p class="picked" data-picked aria-live="polite">点身体上的部位</p>
             <p class="hover-tip" data-hover-tip hidden></p>
           </BodyViewer>
-          <div class="region-list">
-            {
-              REGION_GROUPS.map((group) => (
-                <div class="region-group">
-                  <h3>{group.zh}</h3>
-                  <div class="chip-row">
-                    {group.regions.map((id) => (
-                      <a class="region-chip" href={finderHref({ region: id })} data-region={id}>
-                        {regionName(id)}
-                      </a>
-                    ))}
-                  </div>
+          <div class="region-side">
+            <div class="region-list" data-region-list>
+              <p class="list-heading" data-list-heading>{regionList.heading}</p>
+              {
+                REGION_GROUPS.map((group) => {
+                  const shown = regionList.groups.find((g) => g.zh === group.zh)?.regions ?? [];
+                  return (
+                    <div class="region-group" data-group={group.zh} hidden={shown.length === 0}>
+                      <h3>{group.zh}</h3>
+                      <div class="chip-row">
+                        {shown.map((id) => (
+                          <a class="region-chip" href={finderHref({ region: id })} data-region={id}>
+                            {regionName(id)}
+                          </a>
+                        ))}
+                      </div>
+                    </div>
+                  );
+                })
+              }
+              <div class="region-group other" data-other>
+                <h3 data-other-heading>{regionList.other.heading}</h3>
+                <div class="chip-row">
+                  {regionList.other.regions.map((id) => (
+                    <a class="region-chip" href={finderHref({ region: id })} data-region={id}>
+                      {regionName(id)}
+                    </a>
+                  ))}
                 </div>
-              ))
-            }
+              </div>
+            </div>
+            <section class="region-panel" data-region-panel aria-labelledby="region-panel-title" hidden>
+              <div class="sheet-grip" aria-hidden="true"></div>
+              <div class="rp-head">
+                <h3 id="region-panel-title"><span data-rp-name></span>常见的不适</h3>
+                <button type="button" class="change" data-browse>换个部位</button>
+              </div>
+              <div class="chip-row rp-symptoms" data-rp-symptoms></div>
+              <div class="rp-diseases">
+                <h4>可能有关的病<span class="rp-count" data-rp-count></span></h4>
+                <ol data-rp-list></ol>
+              </div>
+              <div class="rp-actions">
+                <button type="button" class="primary" data-rp-next>下一步：怎么个痛法</button>
+                <button type="button" class="secondary" data-show-results>直接看可能的病</button>
+              </div>
+            </section>
           </div>
         </div>
         <div class="starters">
@@ -169,7 +213,7 @@ const posters = manifest?.body ?? null;
             {starters.map((s) => <a href={finderHref({ symptoms: [s.id] })}>{s.zh}</a>)}
           </div>
         </div>
-        <div class="actions">
+        <div class="actions" data-region-actions>
           <button type="button" class="primary" data-next disabled>下一步</button>
           <button type="button" class="secondary" data-skip>说不清部位，跳过</button>
         </div>
@@ -637,6 +681,167 @@ const posters = manifest?.body ?? null;
     display: flex;
     flex-direction: column;
     gap: 6px;
+  }
+
+  .region-group[hidden],
+  .region-list[hidden],
+  .region-panel[hidden],
+  .actions[hidden] {
+    display: none;
+  }
+
+  .region-side {
+    min-width: 0;
+  }
+
+  .list-heading {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .region-group.other {
+    padding-top: 12px;
+    border-top: 1px solid var(--tag);
+  }
+
+  .region-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-height: var(--viewer-height);
+    padding: 4px 0 0;
+  }
+
+  @starting-style {
+    .region-panel {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+  }
+
+  .region-panel {
+    transition:
+      opacity 200ms var(--ease-out),
+      transform 200ms var(--ease-out);
+  }
+
+  .sheet-grip {
+    display: none;
+  }
+
+  .rp-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .rp-head h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+
+  .rp-head h3 span {
+    color: var(--soon-ink);
+  }
+
+  .change {
+    flex: none;
+    min-height: 40px;
+    padding: 0 14px;
+    border: 1px solid var(--line-2);
+    border-radius: 999px;
+    background: #ffffff;
+    font-size: 14px;
+    color: var(--link);
+    transition: border-color 150ms var(--ease-out);
+  }
+
+  .change:hover {
+    border-color: var(--hover-line);
+  }
+
+  .rp-symptoms :global(a) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: var(--tint-2);
+    color: var(--link-strong);
+    font-size: 14px;
+    transition: background-color 150ms var(--ease-out);
+  }
+
+  .rp-symptoms :global(a):hover {
+    background: var(--tint);
+  }
+
+  .rp-diseases {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .rp-diseases h4 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  .rp-diseases ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .rp-diseases :global(li) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: 'name pill' 'dept dept';
+    column-gap: 10px;
+    row-gap: 2px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--tag);
+  }
+
+  .rp-diseases :global(li a) {
+    grid-area: name;
+    min-width: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .rp-diseases :global(li a):hover {
+    color: var(--link-strong);
+  }
+
+  .rp-diseases :global(.pill) {
+    grid-area: pill;
+    align-self: center;
+  }
+
+  .rp-diseases :global(.rp-dept) {
+    grid-area: dept;
+    font-size: 13px;
+    color: var(--text-2);
+  }
+
+  .rp-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: auto;
+  }
+
+  .rp-actions .primary {
+    flex: 1 1 auto;
   }
 
   h3 {
@@ -1158,6 +1363,71 @@ const posters = manifest?.body ?? null;
     .fact-dept,
     .fact-exams {
       font-size: 14px;
+    }
+  }
+
+  @media (max-width: 820px) {
+    .region-layout :global(.finder-viewer) {
+      scroll-margin-top: 132px;
+    }
+    .region-panel {
+      position: fixed;
+      z-index: var(--z-sticky);
+      left: 0;
+      right: 0;
+      bottom: calc(60px + env(safe-area-inset-bottom));
+      min-height: 0;
+      max-height: min(56vh, 460px);
+      overflow: auto;
+      overscroll-behavior: contain;
+      gap: 12px;
+      padding: 8px 16px 14px;
+      background: #ffffff;
+      border-top: 1px solid var(--line);
+      border-radius: 20px 20px 0 0;
+      box-shadow: 0 -12px 32px rgb(15 42 61 / 0.12);
+    }
+    @starting-style {
+      .region-panel {
+        transform: translateY(40px);
+      }
+    }
+    .finder:not([data-region-sheet='true']) .region-panel {
+      display: none;
+    }
+    .finder[data-region-sheet='true'] {
+      padding-bottom: min(56vh, 460px);
+    }
+    .sheet-grip {
+      display: block;
+      align-self: center;
+      width: 36px;
+      height: 4px;
+      border-radius: 2px;
+      background: var(--line-2);
+    }
+    .rp-head h3 {
+      font-size: 18px;
+    }
+    .rp-symptoms {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      margin: 0 -16px;
+      padding: 0 16px;
+      scrollbar-width: none;
+    }
+    .rp-symptoms :global(a) {
+      flex: none;
+    }
+    .rp-diseases :global(li) {
+      padding: 8px 0;
+    }
+    .rp-actions {
+      position: sticky;
+      bottom: -14px;
+      margin: 0 -16px -14px;
+      padding: 10px 16px 14px;
+      background: #ffffff;
     }
   }
 </style>

@@ -54,7 +54,7 @@ export const REGIONS: Readonly<Record<RegionId, Region>> = {
   'lower-back': region('lower-back', '腰背部', 'Lower back', 'back'),
   buttock: region('buttock', '臀部', 'Buttock', 'back'),
   'thigh-back': region('thigh-back', '大腿后侧', 'Back of thigh', 'back'),
-  knee: region('knee', '膝部', 'Knee', 'both'),
+  knee: region('knee', '膝部', 'Knee', 'front'),
   calf: region('calf', '小腿后侧', 'Calf', 'back'),
   'ankle-foot': region('ankle-foot', '踝与足', 'Ankle and foot', 'both'),
   heel: region('heel', '足跟', 'Heel', 'back'),

@@ -78,3 +78,30 @@ export function finderHref(query: Partial<FinderQuery>): string {
   ].filter(Boolean);
   return `/find/${parts.length ? `?${parts.join('&')}` : ''}`;
 }
+
+/**
+ * The symptoms to offer for a region, most telling first: symptoms that name the region, then other symptoms of the
+ * diseases there. Within each, the more of the region's diseases share a symptom, the earlier it comes. Pass the
+ * diseases for the chosen sex.
+ */
+export function symptomsAt(
+  region: RegionId,
+  symptoms: readonly { id: string; regions: readonly RegionId[] }[],
+  diseases: readonly FinderDisease[],
+  limit: number,
+): string[] {
+  const shared = new Map<string, number>();
+  for (const disease of diseases) {
+    if (!disease.regions.includes(region)) continue;
+    for (const { symptom } of disease.symptoms) shared.set(symptom, (shared.get(symptom) ?? 0) + 1);
+  }
+  // A symptom no listed disease has (经期腹痛 once the male body is chosen) leads nowhere.
+  const known = new Set(diseases.flatMap((d) => d.symptoms.map((s) => s.symptom)));
+  const named = new Set(symptoms.filter((s) => s.regions.includes(region) && known.has(s.id)).map((s) => s.id));
+  const rank = (id: string) => (named.has(id) ? 1000 : 0) + (shared.get(id) ?? 0);
+  return symptoms
+    .map((s) => s.id)
+    .filter((id) => named.has(id) || shared.has(id))
+    .sort((a, b) => rank(b) - rank(a))
+    .slice(0, limit);
+}

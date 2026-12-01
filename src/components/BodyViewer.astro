@@ -154,9 +154,12 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
   import { anchorPopover } from '../client/popover';
   import { chooseSex, currentSex, onSexChange } from '../client/sex';
   import { markViewerReady } from '../client/viewer-ready';
+  import type { Facing } from '../domain/finder-regions';
   import type { Sex } from '../domain/sex';
   import type { BodyViewerOptions, ViewName } from '../client/viewer/body-viewer';
   import type { Layers } from '../client/viewer/layers';
+
+  const VIEW_OF_FACING: Readonly<Record<Facing, ViewName>> = { front: 'front', back: 'back', left: 'side', right: 'side' };
 
   type Config = Required<Pick<BodyViewerOptions, 'pattern' | 'focus'>> & { layers: Layers; view?: ViewName; pickable: boolean };
 
@@ -190,6 +193,10 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
         ...config,
         sex: currentSex() ?? 'male',
         onPressChange: showPress,
+        onFacingChange: (facing) => {
+          showView();
+          emit('bodyviewer:facing', facing);
+        },
         ...(config.pickable
           ? {
               onPick: (region) => emit('bodyviewer:pick', region),
@@ -203,10 +210,13 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
       throw error;
     }
 
+    function showView() {
+      const view = VIEW_OF_FACING[viewer.facing];
+      for (const button of figure.querySelectorAll<HTMLButtonElement>('[data-view]')) {
+        button.setAttribute('aria-pressed', String(button.dataset.view === view));
+      }
+    }
     const viewButtons = [...figure.querySelectorAll<HTMLButtonElement>('[data-view]')];
-    const showView = () => {
-      for (const button of viewButtons) button.setAttribute('aria-pressed', String(button.dataset.view === viewer.view));
-    };
     for (const button of viewButtons) {
       button.addEventListener('click', () => {
         viewer.setView(button.dataset.view as ViewName);

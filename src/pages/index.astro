@@ -25,7 +25,7 @@ const heroRegions = Object.fromEntries(
       return found.length ? `这里不舒服，常见于${diseaseNames(found, 3).join('、')}` : '';
     };
     if (!line(null)) return [];
-    return [[region, { name: regionName(region), line: line(null), lines: { male: line('male'), female: line('female') }, href: finderHref({ region }) }]];
+    return [[region, { name: regionName(region), line: line(null), lines: { male: line('male'), female: line('female') }, href: `${finderHref({ region })}&step=region` }]];
   }),
 );
 const firstDemo = heroRegions.rlq!;

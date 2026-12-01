@@ -15,6 +15,8 @@ Props: `pattern`, `focus` (extra regions to frame), `layers` (`{skin, skeleton, 
 
 The component waits for first paint and an idle moment, then loads three.js and `body-core.glb` once the viewer comes within 400 px of the viewport. Until then it shows the Stage 4c body poster from `public/clips/manifest.json`, or a silhouette when there is no manifest. Without WebGL 2 the poster stays and a status line says the model cannot show. The toolbar holds pause, press (for tender and rebound patterns), the three views and the layers popover. The © button opens the page's single attribution popover (`CreditsPopover.astro`).
 
+The figure also dispatches `bodyviewer:facing` with the side of the body the camera looks at (`front`, `back`, `left` or `right`) whenever it changes: from the view buttons, from an orbit past about 55 degrees, or from a reframe. A programmatic turn reports where it is heading, so a turn from front to back never reports a side on the way. `facingFor()` in `framing.ts` holds the current facing 10 degrees past each diagonal so an orbit near one does not flicker. The view buttons follow the facing too.
+
 Page scripts get the viewer with `whenViewer(figure)` from `src/client/viewer-ready.ts`. A page that calls `setPattern` dispatches `bodyviewer:changed` on the figure afterwards, so the view buttons and the press button follow the new pattern.
 
 ## The BodyViewer class
@@ -28,12 +30,13 @@ viewer.setLayers({ nerves: true });
 viewer.setView('back');
 viewer.press(); viewer.release();   // the keyboard path for tender and rebound
 viewer.setHighlight([{ region: 'rlq', level: 0.6 }]);  // steady light on top of the pattern
+viewer.pulse('rlq');             // one swell of light on a region, to confirm a pick
 viewer.setPaused(true);
 await viewer.setSex('female');   // resolves once the female body replaced the male one
 viewer.dispose();
 ```
 
-Read-only: `view`, `pressed`, `pressable`, `paused`, `currentSpots`, `getLayers()`.
+Read-only: `view`, `facing`, `pressed`, `pressable`, `paused`, `currentSpots`, `getLayers()`.
 
 `onPick` fires when a pointer goes down and up within 6 px and 600 ms; the viewer raycasts the visible skin and maps the hit to a region with `regionAtPoint` in `src/domain/region-pick.ts`.
 

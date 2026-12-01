@@ -9,11 +9,19 @@ export interface FlowState extends FinderQuery {
   step: Step;
   /** The furthest step reached; editing an earlier step returns here. */
   furthest: Step;
+  /**
+   * Step 1 shows either the list of region names or, once a region is picked, what that region leads to. Picking closes
+   * the list; "换个部位" opens it again with the pick kept.
+   */
+  regionList: 'open' | 'closed';
 }
 
 export type FlowAction =
   /** `offered` is the symptom list for the new region, so picks that no longer apply are dropped. */
   | { type: 'pickRegion'; region: RegionId | null; offered: readonly string[] }
+  | { type: 'browseRegions' }
+  /** "直接看可能的病": from step 1 straight to the results. */
+  | { type: 'showResults' }
   | { type: 'togglePain'; id: string }
   | { type: 'toggleSymptom'; id: string }
   | { type: 'next' }
@@ -38,7 +46,7 @@ export function isStep(value: string | null): value is Step {
 export function initialFlow(query: FinderQuery, step: Step | null = null): FlowState {
   const picked = query.region !== null || query.painTypes.length > 0 || query.symptoms.length > 0;
   const opening: Step = step ?? (picked ? 'results' : 'region');
-  return { ...query, step: opening, furthest: picked && !step ? 'results' : opening };
+  return { ...query, step: opening, furthest: picked && !step ? 'results' : opening, regionList: query.region ? 'closed' : 'open' };
 }
 
 function advance(state: FlowState): FlowState {
@@ -51,8 +59,17 @@ export function flowReducer(state: FlowState, action: FlowAction): FlowState {
   switch (action.type) {
     case 'pickRegion': {
       const offered = new Set(action.offered);
-      return { ...state, region: action.region, symptoms: state.symptoms.filter((id) => offered.has(id)) };
+      return {
+        ...state,
+        region: action.region,
+        symptoms: state.symptoms.filter((id) => offered.has(id)),
+        regionList: action.region ? 'closed' : 'open',
+      };
     }
+    case 'browseRegions':
+      return { ...state, regionList: 'open' };
+    case 'showResults':
+      return { ...state, step: 'results', furthest: 'results' };
     case 'togglePain':
       return { ...state, painTypes: toggle(state.painTypes, action.id) };
     case 'toggleSymptom':

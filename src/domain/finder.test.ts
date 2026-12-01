@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { finderHref, parseFinderQuery, rankDiseases, type FinderDisease } from './finder';
+import { finderHref, parseFinderQuery, rankDiseases, symptomsAt, type FinderDisease } from './finder';
 import { loadContent } from './schema';
+import { forSex } from './sex';
 
 const disease = (id: string, zh: string, urgency: FinderDisease['urgency'], regions: FinderDisease['regions'], pain: string[], symptoms: string[]): FinderDisease => ({
   id,
@@ -68,5 +69,36 @@ describe('finder URL', () => {
     expect(href).toBe('/find/?region=rlq&pain=colic,burning-pain&s=fever');
     expect(parseFinderQuery(new URL(href, 'https://x').searchParams, known)).toEqual(query);
     expect(finderHref({})).toBe('/find/');
+  });
+});
+
+describe('symptomsAt', () => {
+  const { symptoms, diseases } = loadContent();
+
+  it('offers the symptoms that name the region first, then those its diseases share', () => {
+    const offered = symptomsAt('rlq', symptoms, diseases, 8);
+    expect(offered[0]).toBe('rlq-pain');
+    expect(offered.length).toBe(8);
+    const named = new Set(symptoms.filter((s) => s.regions.includes('rlq')).map((s) => s.id));
+    const firstOther = offered.findIndex((id) => !named.has(id));
+    expect(firstOther === -1 || offered.slice(firstOther).every((id) => !named.has(id))).toBe(true);
+  });
+
+  it('only offers symptoms that belong to the region or to a disease there', () => {
+    const at = new Set(diseases.filter((d) => d.regions.includes('lower-back')).flatMap((d) => d.symptoms.map((s) => s.symptom)));
+    for (const id of symptomsAt('lower-back', symptoms, diseases, 20)) {
+      const named = symptoms.find((s) => s.id === id)!.regions.includes('lower-back');
+      expect(named || at.has(id), id).toBe(true);
+    }
+  });
+
+  it('leaves out symptoms only the other sex has', () => {
+    const female = symptomsAt('lower-back', symptoms, forSex(diseases, 'female'), 20);
+    const male = symptomsAt('lower-back', symptoms, forSex(diseases, 'male'), 20);
+    const femaleOnly = female.filter((id) => !male.includes(id));
+    expect(femaleOnly.length).toBeGreaterThan(0);
+    for (const id of femaleOnly) {
+      expect(forSex(diseases, 'male').some((d) => d.symptoms.some((s) => s.symptom === id))).toBe(false);
+    }
   });
 });

@@ -1,9 +1,25 @@
+import type { Facing } from '../../domain/finder-regions';
 import type { Region, Vec3 } from '../../domain/types';
 
 export type ViewName = 'front' | 'back' | 'side';
 
 /** Camera azimuth around the y axis, as three's Spherical measures it: 0 looks from +z (the front), π/2 from +x. */
 export const VIEW_AZIMUTH = { front: 0, left: Math.PI / 2, back: Math.PI, right: -Math.PI / 2 } as const;
+
+const FACING_AZIMUTH: Readonly<Record<Facing, number>> = VIEW_AZIMUTH;
+const QUARTER = Math.PI / 4;
+// How far past the 45-degree line between two facings the camera must turn before the facing changes, so an orbit that
+// hovers near the diagonal does not flip the finder's list back and forth.
+export const FACING_HYSTERESIS = 0.17;
+
+const angleBetween = (a: number, b: number) => Math.abs(Math.atan2(Math.sin(a - b), Math.cos(a - b)));
+
+/** The side of the body a camera at this azimuth looks at, keeping `previous` until the camera is clearly past it. */
+export function facingFor(azimuth: number, previous: Facing): Facing {
+  if (angleBetween(azimuth, FACING_AZIMUTH[previous]) <= QUARTER + FACING_HYSTERESIS) return previous;
+  const facings = Object.keys(FACING_AZIMUTH) as Facing[];
+  return facings.reduce((best, f) => (angleBetween(azimuth, FACING_AZIMUTH[f]) < angleBetween(azimuth, FACING_AZIMUTH[best]) ? f : best));
+}
 
 export const MIN_DISTANCE = 0.45;
 export const MAX_DISTANCE = 3.4;

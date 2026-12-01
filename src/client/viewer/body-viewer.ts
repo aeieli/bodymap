@@ -5,7 +5,8 @@ import { regionsFor } from '../../domain/models';
 import { PICKABLE_REGIONS, regionAtPoint } from '../../domain/region-pick';
 import type { Sex } from '../../domain/sex';
 import type { HotSpot, Pattern, PointerInput, Region, RegionId, Vec3 } from '../../domain/types';
-import { frameRegions, MAX_DISTANCE, MIN_DISTANCE, type Framing, type ViewName } from './framing';
+import type { Facing } from '../../domain/finder-regions';
+import { facingFor, frameRegions, MAX_DISTANCE, MIN_DISTANCE, type Framing, type ViewName } from './framing';
 import { addGlow, createGlowUniforms, setGlowHues, writeSpots, type GlowUniforms } from './glow-shader';
 import { createPackedSpots, packHotSpots, peakIntensity } from './hot-spots';
 import { drawInto, getHub, type Part, type Surface, type System } from './hub';
@@ -37,6 +38,8 @@ export interface BodyViewerOptions {
   onPick?: (region: RegionId | null) => void;
   /** Called as the pointer moves over the body, with the region under it and the pointer's client position. */
   onHover?: (region: RegionId | null, clientX: number, clientY: number) => void;
+  /** Called when the side of the body facing the camera changes: from the view buttons, an orbit, or a reframe. */
+  onFacingChange?: (facing: Facing) => void;
 }
 
 /** A region lit steadily, independent of the pain pattern: the finder's chosen region, a hovered one. */
@@ -64,6 +67,7 @@ const REBOUND_ACTIVE_SEC = 2 * REBOUND_DECAY_SEC;
 const CLICK_SLOP_PX = 6;
 const CLICK_MS = 600;
 const SEX_FADE_MS = 320;
+const PULSE_SEC = 0.7;
 const REGIONS_OF: Readonly<Record<Sex, RegionMap>> = { male: regionsFor('male'), female: regionsFor('female') };
 
 interface CameraSprings {
@@ -166,6 +170,10 @@ export class BodyViewer implements Surface {
   private onPressChange: (pressed: boolean) => void = () => {};
   private onPick: ((region: RegionId | null) => void) | null = null;
   private onHover: ((region: RegionId | null, clientX: number, clientY: number) => void) | null = null;
+  private onFacingChange: (facing: Facing) => void = () => {};
+  private facingNow: Facing = 'front';
+  /** A one-off swell on a region, to confirm a pick: when it started on the performance clock. */
+  private pulseAt: { region: RegionId; startMs: number } | null = null;
   private highlights: readonly Highlight[] = [];
   private highlightSpots: HotSpot[] = [];
   private userPaused = false;
@@ -193,6 +201,7 @@ export class BodyViewer implements Surface {
     if (options.onPressChange) this.onPressChange = options.onPressChange;
     this.onPick = options.onPick ?? null;
     this.onHover = options.onHover ?? null;
+    if (options.onFacingChange) this.onFacingChange = options.onFacingChange;
 
     this.buildScene();
     this.listen(canvas);
@@ -306,6 +315,18 @@ export class BodyViewer implements Surface {
     frame.height = this.canvas.height;
     frame.getContext('2d')!.drawImage(this.canvas, 0, 0);
     this.fade = { frame, startMs: performance.now() };
+  }
+
+  /** Swells a region's light once (none with reduced motion); pair it with setHighlight to leave the region lit. */
+  pulse(region: RegionId): void {
+    if (this.reducedMotion) return;
+    this.pulseAt = { region, startMs: performance.now() };
+    this.markDirty();
+  }
+
+  /** The side of the body facing the camera, or the side a camera move is heading to. */
+  get facing(): Facing {
+    return this.facingNow;
   }
 
   /** Holds the pain pattern on its still frame, as reduced motion does, until unpaused. */
@@ -440,7 +461,8 @@ export class BodyViewer implements Surface {
       changed = true;
     }
     if (this.controls?.update()) changed = true;
-    if (this.fade) changed = true;
+    if (this.fade || this.pulseAt) changed = true;
+    this.trackFacing();
     if (this.camera.position.y < FLOOR_CLEARANCE) {
       this.camera.position.y = FLOOR_CLEARANCE;
       this.camera.lookAt(this.controls!.target);
@@ -473,6 +495,15 @@ export class BodyViewer implements Surface {
     context.globalAlpha = 1;
   }
 
+  private trackFacing(): void {
+    // A programmatic move reports where it is going, so a turn from front to back does not pass through a side.
+    const azimuth = this.transitioning && this.framing ? this.framing.azimuth : this.currentCamera().spherical.theta;
+    const facing = facingFor(azimuth, this.facingNow);
+    if (facing === this.facingNow) return;
+    this.facingNow = facing;
+    this.onFacingChange(facing);
+  }
+
   /** Whether the pattern changes on its own right now; a still or idle press pattern needs no frames. */
   private moves(): boolean {
     const pattern = this.pattern;
@@ -502,9 +533,24 @@ export class BodyViewer implements Surface {
       this.spots = this.stills;
     }
     if (this.highlightSpots.length > 0) this.spots = [...this.spots, ...this.highlightSpots];
+    const pulse = this.pulseSpot();
+    if (pulse) this.spots = [...this.spots, pulse];
     if (this.uniforms) writeSpots(this.uniforms, packHotSpots(this.spots, this.packed, gain));
     this.paintSource(peakIntensity(this.spots, 'source') * gain);
     this.paintPress();
+  }
+
+  private pulseSpot(): HotSpot | null {
+    if (!this.pulseAt) return null;
+    const u = (performance.now() - this.pulseAt.startMs) / 1000 / PULSE_SEC;
+    if (u >= 1) {
+      this.pulseAt = null;
+      return null;
+    }
+    const region = this.regions[this.pulseAt.region];
+    const swell = Math.sin(Math.PI * u);
+    const [spot] = evaluate({ kind: 'steady', region: region.id, level: 1, breatheSec: 1 }, this.regions, 0, this.input);
+    return spot ? { ...spot, radius: region.radius * (1 + 0.6 * swell), intensity: swell, hue: 'sharp' } : null;
   }
 
   private paintSource(pulse: number): void {
