@@ -14,6 +14,8 @@ import { fill } from '../../i18n/format';
 import type { Dict } from '../../i18n/ui/types';
 import { href } from '../locale';
 import { parseBloodPressure } from '../../lib/blood-pressure';
+import { DURATION, EASE } from '../motion';
+import { followSheet } from '../sheet';
 
 interface FinderData {
   diseases: FinderDisease[];
@@ -82,6 +84,9 @@ let hovered: RegionId | null = null;
 let facing: Facing = 'front';
 // After a pick the tip stays away until the pointer reaches another region, so it never sits on the spot just chosen.
 let tipHeldFor: RegionId | null = null;
+// The step on screen and the region in the side panel, so render() can tell which way the flow moved and what changed.
+let shownStep: Step | null = null;
+let shownPanelRegion: RegionId | null = null;
 
 function flowUrl(flow: FlowState): string {
   const base = href(finderHref(flow));
@@ -168,7 +173,14 @@ function renderRegion() {
   regionPanel.hidden = !showPanel;
   $<HTMLElement>('[data-region-actions]').hidden = showPanel;
   main.dataset.regionSheet = String(showPanel && state.step === 'region');
-  if (showPanel) fillRegionPanel(state.region!);
+  if (showPanel) {
+    // Another place picked while the panel is open: its list changes in place, so the new content fades up.
+    if (shownPanelRegion && shownPanelRegion !== state.region && !still.matches) {
+      regionPanel.animate([{ opacity: 0.3 }, { opacity: 1 }], { duration: DURATION.base, easing: EASE.out });
+    }
+    fillRegionPanel(state.region!);
+  }
+  shownPanelRegion = showPanel ? state.region : null;
   lightBody();
 }
 
@@ -223,11 +235,11 @@ function turnList(next: Facing) {
     return;
   }
   for (const animation of regionList.getAnimations()) animation.cancel();
-  const out = regionList.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 110, easing: 'ease-in', fill: 'forwards' });
+  const out = regionList.animate([{ opacity: 1 }, { opacity: 0 }], { duration: DURATION.fast, easing: EASE.out, fill: 'forwards' });
   out.onfinish = () => {
     renderRegionList();
     out.cancel();
-    regionList.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 180, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' });
+    regionList.animate([{ opacity: 0 }, { opacity: 1 }], { duration: DURATION.base, easing: EASE.out });
   };
 }
 
@@ -237,6 +249,8 @@ function pickRegion(region: RegionId | null) {
   tip.hidden = true;
   tipHeldFor = region;
   if (!region) return;
+  // On a phone the sheet's title names the place and the label over the body hides, so say it here instead.
+  if (sheetLayout.matches) announce.textContent = fill(t.picked, { name: name(region) });
   // On a phone the chips sit below the body; bring the body back up so the sheet opens over it.
   if (sheetLayout.matches && figure.getBoundingClientRect().top < 0) figure.scrollIntoView({ block: 'start', behavior: still.matches ? 'auto' : 'smooth' });
   if (!viewer) return;
@@ -408,6 +422,9 @@ function renderActions() {
 }
 
 function render() {
+  // A new step comes in from the side of the stepper it sits on: after the old one going forward, before it going back.
+  if (shownStep && shownStep !== state.step) main.dataset.dir = STEPS.indexOf(state.step) > STEPS.indexOf(shownStep) ? 'forward' : 'back';
+  shownStep = state.step;
   main.dataset.step = state.step;
   for (const [step, panel] of panels) panel.hidden = step !== state.step;
   renderRail();
@@ -491,6 +508,12 @@ morePains.addEventListener('click', () => {
 more.addEventListener('click', () => {
   showAllSymptoms = !showAllSymptoms;
   renderSymptoms();
+});
+
+// Pulling the phone sheet down by its handle closes it, as "Pick another place" does; the place stays picked.
+followSheet(regionPanel, $<HTMLElement>('.sheet-grab', regionPanel), {
+  active: () => sheetLayout.matches && main.dataset.regionSheet === 'true',
+  dismiss: () => dispatch({ type: 'browseRegions' }),
 });
 
 figure.addEventListener('bodyviewer:pick', (event) => {

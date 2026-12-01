@@ -127,18 +127,26 @@ const kind = painType.id === 'distending-pain' ? 'swell' : painType.id === 'tear
 }
 
 <script>
-  // Clips start only for people who have not asked for less motion; the poster stays otherwise.
+  // Clips play only while on screen and only for people who have not asked for less motion; the poster stays otherwise.
+  // A page of pain cards would otherwise decode every clip at once, including those in steps that are not open.
   const still = matchMedia('(prefers-reduced-motion: reduce)');
   const clips = [...document.querySelectorAll<HTMLVideoElement>('video[data-pain-clip]')];
-  const sync = () => {
-    for (const clip of clips) {
-      if (still.matches) clip.pause();
-      else void clip.play().catch(() => {});
-    }
+  const onScreen = new Set<HTMLVideoElement>();
+  const sync = (clip: HTMLVideoElement) => {
+    if (!still.matches && onScreen.has(clip)) void clip.play().catch(() => {});
+    else clip.pause();
   };
   if (clips.length) {
-    sync();
-    still.addEventListener('change', sync);
+    const seen = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        const clip = entry.target as HTMLVideoElement;
+        if (entry.isIntersecting) onScreen.add(clip);
+        else onScreen.delete(clip);
+        sync(clip);
+      }
+    });
+    for (const clip of clips) seen.observe(clip);
+    still.addEventListener('change', () => clips.forEach(sync));
   }
 </script>
 
