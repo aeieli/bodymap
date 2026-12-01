@@ -1,34 +1,788 @@
 ---
+import BodyViewer from '../components/BodyViewer.astro';
+import PainDemo from '../components/PainDemo.astro';
+import Search from '../components/site/Search.astro';
 import Layout from '../layouts/Layout.astro';
-import { CHAPTER_IDS, CHAPTER_ZH } from '../domain/chapters';
+import { finderHref, rankDiseases } from '../domain/finder';
+import { regionName } from '../domain/finder-regions';
+import { PICKABLE_REGIONS } from '../domain/region-pick';
 import { loadContent } from '../domain/schema';
+import type { SymptomGroup } from '../domain/types';
+import { shortName, withoutAside } from '../lib/names';
 
-const { painTypes, diseases, vitals } = loadContent();
+const content = loadContent();
+const { diseases, painTypes, symptoms, vitals, index } = content;
+const byId = <T extends { id: string }>(list: readonly T[], id: string) => list.find((item) => item.id === id)!;
+const diseaseNames = (list: readonly { zh: string }[], n: number) => list.slice(0, n).map((d) => shortName(d.zh));
+
+const heroRegions = Object.fromEntries(
+  PICKABLE_REGIONS.flatMap((region) => {
+    const found = rankDiseases(diseases, { region, painTypes: [], symptoms: [] }).map((r) => r.disease);
+    if (found.length === 0) return [];
+    return [[region, { name: regionName(region), line: `这里不舒服，常见于${diseaseNames(found, 3).join('、')}`, href: finderHref({ region }) }]];
+  }),
+);
+const firstDemo = heroRegions.rlq!;
+
+const popular = ['chest-pain', 'headache', 'rlq-pain', 'low-back-pain', 'dizziness', 'palpitations', 'joint-pain'].map((id) => byId(symptoms, id));
+
+const symptomGroups: SymptomGroup[] = ['疼痛', '全身感觉', '手脚与关节'];
+const commonSymptoms = symptomGroups.map((group) => ({
+  group,
+  items: symptoms
+    .filter((s) => s.group === group)
+    .map((s) => ({ symptom: s, diseases: index.bySymptom.get(s.id) ?? [] }))
+    .sort((a, b) => b.diseases.length - a.diseases.length)
+    .slice(0, 4),
+}));
+
+const dictionary = ['radiating-pain', 'referred-pain', 'colic'].map((id) => byId(painTypes, id));
+const firstSentence = (text: string) => text.split('。')[0] + '。';
+
+const readings = ['blood-pressure', 'heart-rhythm', 'spo2'].map((id) => {
+  const vital = byId(vitals, id);
+  const normal = vital.bands.find((b) => b.severity === 'normal');
+  const off = vital.bands.find((b) => b.severity === 'high' || b.severity === 'low');
+  return { vital, normal, off, devices: vital.devices.slice(0, 2) };
+});
+
+const emergencySigns = [
+  ['myocardial-infarction', 0],
+  ['stroke', 0],
+  ['aortic-dissection', 0],
+  ['copd', 0],
+] as const;
+const signs = emergencySigns.map(([id, i]) => {
+  const disease = byId(diseases, id);
+  return { text: withoutAside(disease.redFlags[i]!), disease };
+});
+
+const entries = [
+  {
+    href: '/find/',
+    title: '按部位',
+    text: '在人体模型上点一个位置，看这里常见的不适和背后的原因',
+    icon: '<circle cx="20" cy="12" r="4" fill="none" stroke="#1E78C2" stroke-width="1.8"/><path d="M13 30V20a7 7 0 0 1 14 0v10" fill="none" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"/><circle cx="23" cy="22" r="2.4" fill="#E0582B"/>',
+  },
+  {
+    href: '/find/#symptoms',
+    title: '按症状',
+    text: '组合部位、痛起来的样子和伴随症状，缩小范围，看该挂哪个科',
+    icon: '<path d="M11 14h18M11 20h12M11 26h8" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"/><circle cx="27" cy="25" r="4" fill="none" stroke="#1E78C2" stroke-width="1.8"/><path d="M30 28l2.5 2.5" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"/>',
+  },
+  {
+    href: '/diseases/',
+    title: '按疾病',
+    text: `按身体系统、挂号科室或紧急程度浏览 ${diseases.length} 种常见病，看它通常怎么表现`,
+    icon: '<rect x="11" y="11" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"/><rect x="21" y="11" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"/><rect x="11" y="21" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"/><rect x="21" y="21" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"/>',
+  },
+  {
+    href: '/pain/',
+    title: '疼痛词典',
+    text: `放射痛、牵涉痛、绞痛……${painTypes.length} 个术语，用三维动画看清它们的区别`,
+    icon: '<path d="M10 22c3-6 6 6 9 0s6 6 9 0" fill="none" stroke="#E0582B" stroke-width="1.8" stroke-linecap="round"/><path d="M10 14h20" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"/>',
+  },
+];
 ---
 
-<Layout title="人体疼痛地图" description="用人体图演示放射痛、绞痛、反跳痛等疼痛在身体上的表现，并把常见病和血压、心率等体征对应到身体部位。">
-  <h1>人体疼痛地图</h1>
-  <p>看懂医生说的“放射痛”“绞痛”“反跳痛”：每种痛在身体上怎么出现、怎么移动。</p>
+<Layout
+  title="身体信号图鉴"
+  description="点三维人体上的部位，或者输入症状，查它可能和哪些疾病有关、该挂哪个科、通常要做哪些检查；也可以从一种病看它一般怎么表现。"
+  current="home"
+>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">医学常识 · 把疼痛画出来</p>
+          <h1>哪里不舒服？<br />先看看身体在说什么</h1>
+          <p class="lede">
+            点人体上的部位，或者输入症状，查它可能和哪些疾病有关、该挂哪个科、通常要做哪些检查。也可以反过来，从一种病看它一般怎么表现。
+          </p>
+          <form class="hero-search" role="search">
+            <Search id="hero-search" size="lg" placeholder="例如：右下腹痛、头晕、胸闷" label="输入症状" />
+            <button type="submit" class="go">查一查</button>
+          </form>
+          <div class="popular">
+            <span>大家常查</span>
+            <div class="chips">
+              {popular.map((s) => <a class="chip" href={finderHref({ symptoms: [s.id] })}>{s.zh}</a>)}
+            </div>
+          </div>
+        </div>
 
-  <h2>疼痛类型</h2>
-  <ul>
-    {painTypes.map((p) => <li><a href={`/pain/${p.id}/`}>{p.zh}</a>（{p.en}）</li>)}
-  </ul>
+        <BodyViewer class="hero-viewer" label="三维人体模型，点一个部位查这里常见的不适" pickable controls="views" height="var(--hero-height)">
+          <a class="region-card" href={firstDemo.href} data-region-card>
+            <span class="region-name" data-name>{firstDemo.name}</span>
+            <span class="region-line" data-line>{firstDemo.line}</span>
+            <span class="region-go">看可能的原因 →</span>
+          </a>
+          <p class="hover-tip" data-hover-tip hidden></p>
+          <p class="hint" data-hint>点人体上的部位，看这里常见的不适</p>
+        </BodyViewer>
+      </div>
+    </section>
 
-  <h2>常见疾病</h2>
-  {
-    CHAPTER_IDS.filter((c) => diseases.some((d) => d.chapter === c)).map((chapter) => (
-      <>
-        <h3>{CHAPTER_ZH[chapter]}</h3>
+    <section class="wrap block entries">
+      <h2>四种查法</h2>
+      <div class="entry-grid">
+        {
+          entries.map((entry) => (
+            <a class="card entry" href={entry.href}>
+              <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                <rect width="40" height="40" rx="12" fill="#E8F3FB" />
+                <Fragment set:html={entry.icon} />
+              </svg>
+              <span class="entry-title">{entry.title}</span>
+              <span class="entry-text">{entry.text}</span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="wrap block">
+      <div class="block-head">
+        <h2>常见症状</h2>
+        <a href="/find/#symptoms">全部症状 →</a>
+      </div>
+      <div class="symptom-grid">
+        {
+          commonSymptoms.map(({ group, items }) => (
+            <div class="symptom-col">
+              <h3>{group}</h3>
+              {items.map(({ symptom, diseases: found }) => (
+                <a class="tile" href={finderHref({ symptoms: [symptom.id] })}>
+                  <span class="tile-name">{symptom.zh}</span>
+                  <span class="tile-hint">{diseaseNames(found, 3).join(' · ')}</span>
+                </a>
+              ))}
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="wrap block">
+      <div class="block-head">
+        <h2>疼痛词典</h2>
+        <a href="/pain/">{painTypes.length} 个术语 →</a>
+      </div>
+      <div class="dict-grid">
+        {
+          dictionary.map((p) => (
+            <a class="card dict" href={`/pain/${p.id}/`}>
+              <div class="dict-art">
+                <PainDemo painType={p} width={240} />
+              </div>
+              <div class="dict-body">
+                <span class="dict-title">{p.zh}</span>
+                <span class="dict-plain">{p.plain.card.join('，')}</span>
+                <span class="dict-text">{firstSentence(p.definition)}</span>
+              </div>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="wrap block">
+      <div class="block-head stack">
+        <h2>身体数值</h2>
+        <p>血压高了会有什么感觉？手表能发现吗？</p>
+      </div>
+      <div class="reading-grid">
+        {
+          readings.map(({ vital, normal, off, devices }) => (
+            <a class="card reading" href={`/vital/${vital.id}/`}>
+              <span class="reading-label">{vital.zh}</span>
+              {normal && (
+                <span class="reading-value">
+                  <small>正常</small>
+                  {normal.range}
+                </span>
+              )}
+              {off && (
+                <span class="reading-text">
+                  {off.label}：{off.feelings.slice(0, 4).join('、')}。
+                </span>
+              )}
+              <span class="reading-devices">
+                {devices.map((d) => (
+                  <span class="tag">
+                    {d.name}：{d.measuresDirectly ? '直接测' : '只提示，不出数值'}
+                  </span>
+                ))}
+              </span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="wrap block last">
+      <div class="emergency">
+        <div class="emergency-head">
+          <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+            <circle cx="18" cy="18" r="17" fill="#C8352B" />
+            <path d="M18 9v12" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+            <circle cx="18" cy="26.5" r="1.8" fill="#FFFFFF" />
+          </svg>
+          <h2>这些情况别查了，直接去急诊或拨打 120</h2>
+        </div>
         <ul>
-          {diseases.filter((d) => d.chapter === chapter).map((d) => <li><a href={`/disease/${d.id}/`}>{d.zh}</a></li>)}
+          {
+            signs.map(({ text, disease }) => (
+              <li>
+                {text}
+                <a href={`/disease/${disease.id}/`}>{shortName(disease.zh)}</a>
+              </li>
+            ))
+          }
         </ul>
-      </>
-    ))
+      </div>
+    </section>
+  </main>
+  <script id="hero-regions" type="application/json" set:html={JSON.stringify(heroRegions)} />
+</Layout>
+
+<script>
+  import '../client/pages/home';
+</script>
+
+<style>
+  .hero {
+    --hero-height: 560px;
+    background: var(--wash);
+    border-bottom: 1px solid var(--line);
   }
 
-  <h2>体征</h2>
-  <ul>
-    {vitals.map((v) => <li>{v.zh}（{v.unit}）</li>)}
-  </ul>
-</Layout>
+  .hero-grid {
+    padding-top: 64px;
+    padding-bottom: 72px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 48px;
+    align-items: center;
+  }
+
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .kicker {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--link);
+    letter-spacing: 0.08em;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 46px;
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  .lede {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.75;
+    color: #3d5466;
+    max-width: 30em;
+  }
+
+  .hero-search {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .hero-search :global(.search) {
+    flex: 1 1 280px;
+  }
+
+  .go {
+    height: 56px;
+    padding: 0 28px;
+    border: 0;
+    border-radius: 14px;
+    background: var(--accent);
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 600;
+    transition:
+      background-color 150ms var(--ease-out),
+      transform 100ms ease-out;
+  }
+
+  .go:hover {
+    background: var(--link-strong);
+  }
+
+  .go:active {
+    transform: scale(0.97);
+  }
+
+  .popular {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .popular > span {
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: var(--tint);
+    color: var(--link-strong);
+    font-size: 14px;
+    transition: background-color 150ms var(--ease-out);
+  }
+
+  .chip:hover {
+    background: #dceefa;
+  }
+
+  .hero :global(.hero-viewer) {
+    border-radius: 24px;
+    border: 1px solid var(--line);
+    overflow: hidden;
+    background: #ffffff;
+  }
+
+  .hero :global(.hero-viewer .toolbar) {
+    left: 16px;
+    top: 16px;
+    bottom: auto;
+  }
+
+  .region-card {
+    position: absolute;
+    right: 24px;
+    top: 38%;
+    width: 220px;
+    padding: 16px;
+    border-radius: 14px;
+    background: rgb(255 255 255 / 0.96);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow-card);
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: border-color 150ms var(--ease-out);
+  }
+
+  .region-card:hover {
+    border-color: var(--hover-line);
+    color: var(--ink);
+  }
+
+  .region-name {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--pain-ink);
+  }
+
+  .region-line {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  .region-go {
+    font-size: 13px;
+    color: var(--link);
+  }
+
+  .hover-tip {
+    position: absolute;
+    left: 0;
+    top: 0;
+    margin: 0;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: var(--ink);
+    color: #ffffff;
+    font-size: 13px;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+
+  .hint {
+    position: absolute;
+    left: 24px;
+    bottom: 20px;
+    margin: 0;
+    max-width: calc(100% - 100px);
+    font-size: 13px;
+    color: var(--muted);
+    pointer-events: none;
+  }
+
+  .block {
+    padding-top: 48px;
+    padding-bottom: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .entries {
+    padding-top: 72px;
+    padding-bottom: 24px;
+  }
+
+  .last {
+    padding-bottom: 80px;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+  }
+
+  .block-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .block-head a {
+    font-size: 15px;
+  }
+
+  .block-head.stack {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .block-head p {
+    margin: 0;
+    font-size: 16px;
+    color: var(--text-2);
+  }
+
+  .card {
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    background: #ffffff;
+    color: var(--ink);
+    transition: border-color 150ms var(--ease-out);
+  }
+
+  .card:hover {
+    border-color: var(--hover-line);
+    color: var(--ink);
+  }
+
+  .entry-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+  }
+
+  .entry {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .entry-title {
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .entry-text {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--text-2);
+  }
+
+  .symptom-grid,
+  .dict-grid,
+  .reading-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+  }
+
+  .dict-grid,
+  .reading-grid {
+    gap: 16px;
+  }
+
+  .symptom-col {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  h3 {
+    margin: 0 0 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  .tile {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    min-height: 48px;
+    padding: 14px 12px;
+    border-radius: 10px;
+    color: var(--ink);
+    transition: background-color 150ms var(--ease-out);
+  }
+
+  .tile:hover {
+    background: var(--row-hover);
+    color: var(--ink);
+  }
+
+  .tile-name {
+    font-size: 16px;
+    font-weight: 500;
+    flex: none;
+  }
+
+  .tile-hint {
+    font-size: 13px;
+    color: var(--muted);
+    text-align: right;
+  }
+
+  .dict {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .dict-art {
+    height: 150px;
+    background: var(--wash);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .dict-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .dict-title {
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .dict-plain {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--pain-ink);
+  }
+
+  .dict-text,
+  .reading-text {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--text-2);
+  }
+
+  .reading {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .reading-label {
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .reading-value {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.35;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .reading-value small {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--muted);
+  }
+
+  .reading-devices {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: auto;
+  }
+
+  .emergency {
+    border-radius: 20px;
+    background: var(--red-wash);
+    padding: 32px;
+    display: grid;
+    grid-template-columns: minmax(240px, 1fr) minmax(0, 2fr);
+    gap: 24px;
+    align-items: start;
+  }
+
+  .emergency-head {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .emergency h2 {
+    font-size: 22px;
+    color: var(--red-ink);
+  }
+
+  .emergency ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px 24px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--red-text);
+  }
+
+  .emergency li a {
+    display: block;
+    font-size: 13px;
+    color: var(--red-ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  @media (max-width: 980px) {
+    .hero-grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 32px;
+    }
+  }
+
+  @media (max-width: 720px) {
+    .hero {
+      --hero-height: 380px;
+    }
+    .hero-grid {
+      padding-top: 24px;
+      padding-bottom: 20px;
+      gap: 16px;
+    }
+    .hero-copy {
+      gap: 16px;
+    }
+    .kicker,
+    .lede,
+    .go,
+    .popular {
+      display: none;
+    }
+    h1 {
+      font-size: 28px;
+      line-height: 1.3;
+    }
+    h1 br,
+    .h1-rest {
+      display: none;
+    }
+    .hero :global(.hero-viewer) {
+      border-radius: 20px;
+    }
+    .region-card {
+      right: 12px;
+      top: 64px;
+      width: 168px;
+      padding: 12px;
+      gap: 4px;
+    }
+    .region-line {
+      font-size: 13px;
+    }
+    .hint {
+      left: 14px;
+      bottom: 16px;
+      font-size: 12px;
+    }
+    .block {
+      padding-top: 24px;
+      padding-bottom: 24px;
+      gap: 14px;
+    }
+    h2 {
+      font-size: 20px;
+    }
+    .entry-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .entry {
+      padding: 16px;
+      gap: 6px;
+    }
+    .entry svg {
+      display: none;
+    }
+    .entry-title {
+      font-size: 16px;
+    }
+    .entry-text {
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .emergency {
+      grid-template-columns: minmax(0, 1fr);
+      padding: 18px;
+      gap: 12px;
+    }
+    .emergency h2 {
+      font-size: 16px;
+    }
+    .emergency-head {
+      flex-direction: row;
+      align-items: center;
+    }
+    .emergency-head svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+</style>
