@@ -47,7 +47,7 @@ const lede = diseases.length === 1 ? t.ledeOne(total, names(diseases), name) : t
 const rows = page.diseases.map(({ disease, role }) => ({
   disease,
   tag: t.role[role],
-  note: landing.list(disease.symptoms.slice(0, 4).map((s) => symptomById.get(s.symptom)!.name)),
+  note: landing.labels(disease.symptoms.slice(0, 4).map((s) => symptomById.get(s.symptom)!.name)),
   details: [t.order(disease.departments.map((d) => terms.departments[d]))],
 }));
 
@@ -56,7 +56,7 @@ const examItems = page.exams.slice(0, 10).map(({ item }) => ({ href: `/exam/${it
 const alongside = page.alongside.map(({ item, count }) => ({
   href: `/department/${item.id}/`,
   label: terms.departments[item.id],
-  meta: landing.list(names(diseases.filter((d) => d.departments.includes(item.id)))),
+  meta: landing.labels(names(diseases.filter((d) => d.departments.includes(item.id)))),
   count: landing.count(count),
 }));
 ---

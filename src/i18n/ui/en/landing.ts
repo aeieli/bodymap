@@ -1,8 +1,9 @@
 import { shortName } from '../../../lib/names';
 import type { Dict } from '../types';
 
-const list = (items: readonly string[], joiner = 'and') =>
-  items.length <= 1 ? (items[0] ?? '') : `${items.slice(0, -1).join(', ')} ${joiner} ${items.at(-1)}`;
+const list = (items: readonly string[]) => (items.length <= 1 ? (items[0] ?? '') : `${items.slice(0, -1).join(', ')} and ${items.at(-1)}`);
+// Names such as "Nausea and vomiting" make "and" ambiguous in a run of names outside a sentence.
+const labels = (items: readonly string[]) => items.join(', ');
 // "Chest pain" reads "chest pain" mid-sentence; "ECG", "AFib" and "Bell's palsy" keep their capitals.
 const lower = (text: string) => (/^[A-Z][a-z]/.test(text) && !/^[A-Z][a-z]*'s\b/.test(text) ? text[0]!.toLowerCase() + text.slice(1) : text);
 const inText = (name: string) => lower(shortName(name));
@@ -11,6 +12,7 @@ const conditions = (n: number) => (n === 1 ? '1 condition' : `${n} conditions`);
 
 export const landing: Dict['landing'] = {
   list,
+  labels,
   linkSep: (i: number, n: number) => (i === 0 ? '' : i === n - 1 ? ' and ' : ', '),
   count: conditions,
   signs: {
@@ -26,7 +28,7 @@ export const landing: Dict['landing'] = {
   symptomsTitle: 'Common symptoms of these conditions',
   symptom: {
     crumb: 'Symptoms',
-    aliases: (aliases: readonly string[]) => `Also called: ${list(aliases)}`,
+    aliases: (aliases: readonly string[]) => `Also called: ${labels(aliases)}`,
     answerOne: (symptom: string, items: readonly string[]) => `Among the common conditions on this site, ${inText(symptom)} is mainly seen in ${names(items)}.`,
     answerMany: (symptom: string, shown: readonly string[], total: number) =>
       `${shortName(symptom)} may be linked to ${list([...shown.map(inText), ...(total > shown.length ? [`${total - shown.length} other conditions`] : [])])}.`,
@@ -38,8 +40,8 @@ export const landing: Dict['landing'] = {
       `Of the ${total} common conditions on this site, only ${names(items)} lists ${inText(symptom)} as a common sign. Other conditions we have not covered yet can also cause it, so this does not rule them out.`,
     introMany: (total: number, symptom: string, n: number) =>
       `${n} of the ${total} common conditions on this site can cause ${inText(symptom)}. Those that may need emergency care come first; conditions equally urgent are sorted by name.`,
-    departments: (items: readonly string[]) => `Departments: ${list(items)}`,
-    exams: (items: readonly string[]) => `Common tests: ${list(items)}`,
+    departments: (items: readonly string[]) => `Departments: ${labels(items)}`,
+    exams: (items: readonly string[]) => `Common tests: ${labels(items)}`,
     examsTitle: 'Usual tests',
     examsOne: (items: readonly string[]) => `These are the usual tests for ${names(items)}, the ones usually done first at the top.`,
     examsMany: 'Sorted by how many of these conditions use the test. Each one says which condition it checks for. A doctor decides which you need after seeing you.',
@@ -108,7 +110,7 @@ export const landing: Dict['landing'] = {
     coverageMany: (total: number, n: number, firsts: number) =>
       `${n} of the ${total} common conditions on this site often use this test${firsts ? `, and for ${firsts} of them it is usually the first one` : ''}.`,
     first: 'Usually the first test',
-    others: (items: readonly string[]) => `Other usual tests: ${list(items) || 'none'}`,
+    others: (items: readonly string[]) => `Other usual tests: ${labels(items) || 'none'}`,
     alongsideMeta: (items: readonly string[]) => `Done with it when checking for ${names(items)}`,
     diseasesTitle: 'What it checks for',
     symptomsIntro: 'If you have these and a doctor suspects one of the conditions above, they may order this test.',

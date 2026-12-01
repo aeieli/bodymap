@@ -3,7 +3,10 @@
 const list = (items: readonly string[]) => items.join('、');
 
 export const landing = {
+  /** Names inside a sentence. */
   list,
+  /** A run of names on its own, such as a row's symptoms. */
+  labels: list,
   /** What goes before item `i` of `n` links in a run of text. */
   linkSep: (i: number, _n: number): string => (i > 0 ? '、' : ''),
   /** A count of diseases, at the end of a ranked row. */

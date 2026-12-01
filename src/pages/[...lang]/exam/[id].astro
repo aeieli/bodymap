@@ -51,14 +51,14 @@ const coverage = diseases.length === 1 ? t.coverageOne(total, names(diseases)) :
 const rows = page.diseases.map(({ disease, first }) => ({
   disease,
   tag: first ? t.first : undefined,
-  note: landing.list(disease.symptoms.slice(0, 4).map((s) => symptomById.get(s.symptom)!.name)),
+  note: landing.labels(disease.symptoms.slice(0, 4).map((s) => symptomById.get(s.symptom)!.name)),
   details: [t.others(disease.exams.filter((e) => e !== exam.id).map((e) => content.exams.find((x) => x.id === e)!.name))],
 }));
 
 const departments = page.departments.map(({ item, count }) => ({
   href: `/department/${item.id}/`,
   label: terms.departments[item.id],
-  meta: landing.list(names(diseases.filter((d) => d.departments.includes(item.id)))),
+  meta: landing.labels(names(diseases.filter((d) => d.departments.includes(item.id)))),
   count: diseases.length > 1 ? landing.count(count) : undefined,
 }));
 const usedWith = (examId: string) => diseases.filter((d) => d.exams.includes(examId));

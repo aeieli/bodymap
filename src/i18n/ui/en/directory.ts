@@ -10,7 +10,7 @@ export const directory: Dict['directory'] = {
     heading: 'Common symptoms',
     lede: (n: number) =>
       `${n} common symptoms, named in everyday words. Open one to see which conditions it may be linked to, which department to see, which tests are usual and when to get emergency care right away.`,
-    hint: (shown: readonly string[], total: number) => (total > shown.length ? `${shown.join(', ')} and ${total - shown.length} more` : list(shown)),
+    hint: (shown: readonly string[], total: number) => `${shown.join(', ')}${total > shown.length ? ` and ${total - shown.length} more` : ''}`,
   },
   departments: {
     title: (n: number) => `${n} hospital departments and the conditions each one sees`,
@@ -18,7 +18,7 @@ export const directory: Dict['directory'] = {
       `Not sure which department to see? ${n} hospital departments: the conditions each one sees, their symptoms, usual tests and when to skip the clinic for the ER.`,
     lede: 'These are hospital departments and specialties. The list follows how hospitals in mainland China organize their outpatient clinics. A condition can often be seen in several departments, and each department page says whether it is the first choice or another option.',
     hint: (shown: readonly string[], total: number) =>
-      `${total === 1 ? '1 condition' : `${total} conditions`}: ${total > shown.length ? `${shown.join(', ')} and more` : list(shown)}`,
+      `${total === 1 ? '1 condition' : `${total} conditions`}: ${shown.join(', ')}${total > shown.length ? ' and more' : ''}`,
   },
   exams: {
     title: (n: number) => `${n} common hospital tests and what each one checks`,
@@ -36,7 +36,7 @@ export const directory: Dict['directory'] = {
     heading: 'Directory of common conditions',
     lede: (n: number) => `${n} common conditions, sorted several ways`,
     filter: 'Filter the list',
-    placeholder: 'A condition or a symptom, e.g. chest pain',
+    placeholder: 'A condition or symptom',
     tabs: 'Sort by',
     system: {
       label: 'Body system',
