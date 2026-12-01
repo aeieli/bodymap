@@ -1,5 +1,5 @@
 ---
-import { localizedPaths, type Locale } from '../../../i18n/locales';
+import { localePath, localizedPaths, type Locale } from '../../../i18n/locales';
 import { ui } from '../../../i18n/ui';
 import BodyViewer from '../../../components/BodyViewer.astro';
 import PainNav from '../../../components/PainNav.astro';
@@ -24,11 +24,13 @@ interface Props {
 
 const { painType, locale } = Astro.props;
 const { painTypes, index } = loadContent(locale);
+const t = ui(locale);
+const p = t.pain.page;
 const byId = new Map(painTypes.map((p) => [p.id, p]));
-const group = painGroupOf(painType.id);
+const groupId = painGroupOf(painType.id);
+const group = groupId && t.terms.painGroups[groupId];
 const diseases = index.byPainType.get(painType.id) ?? [];
 const compared = [painType, ...confusableWith(painType.id).slice(0, 3).map((id) => byId.get(id)!)];
-const firstSentence = (text: string) => text.split('。')[0] + '。';
 
 const variants = (painType.variants ?? [{ label: '', pattern: painType.pattern }]).map((v) => ({
   label: v.label,
@@ -38,20 +40,17 @@ const variants = (painType.variants ?? [{ label: '', pattern: painType.pattern }
 
 function stopsOf(pattern: Pattern): string[] {
   const ids = pattern.kind === 'radiate' || pattern.kind === 'lancinate' || pattern.kind === 'migrate' ? patternRegions(pattern) : [];
-  return ids.map((id) => ui(locale).terms.regions[id]);
+  return ids.map((id) => t.terms.regions[id]);
 }
 
-const hint: Partial<Record<Pattern['kind'], string>> = {
-  tender: '在模型上按住发光的圆圈，或用左下角的“按压”按钮',
-  rebound: '按住圆圈再松开：松手那一下更亮，这就是反跳痛',
-  referred: '紫色是真正出问题的器官，橙色是感到痛的地方',
-};
+const hint: Partial<Record<Pattern['kind'], string>> = p.hints;
+const card = t.pain.card(painType.plain.card);
 const legendSource = painType.pattern.kind === 'referred';
 ---
 
 <Layout title={seo(locale).painTitle(painType)} description={seo(locale).painDescription(painType, diseases.map((d) => shortName(d.name)))} current="pain"
   type="article"
-  crumbs={[{ name: '疼痛词典', path: '/pain/' }, { name: painType.name, path: `/pain/${painType.id}/` }]}
+  crumbs={[{ name: t.terms.nav.pain, path: '/pain/' }, { name: painType.name, path: `/pain/${painType.id}/` }]}
   schema={{ type: 'MedicalWebPage', sources: painType.sources }}
 >
   <main class="wrap layout">
@@ -61,23 +60,23 @@ const legendSource = painType.pattern.kind === 'referred';
 
     <article class="article">
       <header class="head">
-        <p class="eyebrow"><a href="/pain/">疼痛词典</a> · {group}</p>
-        <h1>{painType.name} <span class="en">{painType.en}</span></h1>
-        <p class="plain">{painType.plain.card.join('，')}</p>
+        <p class="eyebrow"><a href={localePath(locale, '/pain/')}>{t.terms.nav.pain}</a>{group && ` · ${group}`}</p>
+        <h1>{painType.name} {locale !== 'en' && <span class="en">{painType.en}</span>}</h1>
+        <p class="plain">{card}</p>
         <p class="definition">{painType.definition}</p>
       </header>
 
       <figure class="demo">
-        <BodyViewer class="pain-viewer" pattern={painType.pattern} label={`${painType.name}的三维演示：${painType.plain.card.join('，')}`} height="var(--demo-height)">
+        <BodyViewer class="pain-viewer" pattern={painType.pattern} label={p.viewerLabel(painType.name, card)} height="var(--demo-height)">
           <div class="legend" aria-hidden="true">
-            <span><span class="dot pain"></span>疼痛</span>
-            {legendSource && <span><span class="dot source"></span>出问题的器官</span>}
+            <span><span class="dot pain"></span>{p.legendPain}</span>
+            {legendSource && <span><span class="dot source"></span>{p.legendSource}</span>}
           </div>
         </BodyViewer>
         <figcaption class="demo-bar">
           {
             variants.length > 1 && (
-              <div class="variants" role="group" aria-label="几种常见的样子">
+              <div class="variants" role="group" aria-label={p.variants}>
                 {variants.map((v, i) => (
                   <button type="button" data-variant={i} aria-pressed={i === 0 ? 'true' : 'false'}>
                     {v.label}
@@ -95,16 +94,16 @@ const legendSource = painType.pattern.kind === 'referred';
 
       <div class="two">
         <section>
-          <h2>它是怎么来的</h2>
+          <h2>{p.mechanism}</h2>
           <p class="prose">{painType.mechanism}</p>
         </section>
         <section>
-          <h2>常见于</h2>
+          <h2>{p.seenIn}</h2>
           {
             diseases.length > 0 && (
               <div class="disease-links">
                 {diseases.map((d) => (
-                  <a href={`/disease/${d.id}/`}>
+                  <a href={localePath(locale, `/disease/${d.id}/`)}>
                     <span>{shortName(d.name)}</span>
                     <span aria-hidden="true">→</span>
                   </a>
@@ -125,19 +124,19 @@ const legendSource = painType.pattern.kind === 'referred';
       </div>
 
       <section>
-        <h2>和它容易混的</h2>
+        <h2>{p.confusable}</h2>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th scope="col"><span class="visually-hidden">比较项</span></th>
+                <th scope="col"><span class="visually-hidden">{p.compareColumn}</span></th>
                 {
-                  compared.map((p, i) =>
+                  compared.map((c, i) =>
                     i === 0 ? (
-                      <th scope="col" class="self">{p.name}</th>
+                      <th scope="col" class="self">{c.name}</th>
                     ) : (
                       <th scope="col">
-                        <a href={`/pain/${p.id}/`}>{p.name}</a>
+                        <a href={localePath(locale, `/pain/${c.id}/`)}>{c.name}</a>
                       </th>
                     ),
                   )
@@ -146,16 +145,16 @@ const legendSource = painType.pattern.kind === 'referred';
             </thead>
             <tbody>
               <tr>
-                <th scope="row">感觉像</th>
-                {compared.map((p) => <td>{p.plain.card.join('，')}</td>)}
+                <th scope="row">{p.feelsLike}</th>
+                {compared.map((c) => <td>{t.pain.card(c.plain.card)}</td>)}
               </tr>
               <tr>
-                <th scope="row">是什么</th>
-                {compared.map((p) => <td>{firstSentence(p.definition)}</td>)}
+                <th scope="row">{p.whatItIs}</th>
+                {compared.map((c) => <td>{t.pain.firstSentence(c.definition)}</td>)}
               </tr>
               <tr>
-                <th scope="row">例子</th>
-                {compared.map((p) => <td>{p.examples[0] ?? '—'}</td>)}
+                <th scope="row">{p.example}</th>
+                {compared.map((c) => <td>{c.examples[0] ?? '—'}</td>)}
               </tr>
             </tbody>
           </table>

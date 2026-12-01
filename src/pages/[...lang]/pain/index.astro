@@ -1,5 +1,5 @@
 ---
-import { langParams, type Locale } from '../../../i18n/locales';
+import { langParams, localePath, type Locale } from '../../../i18n/locales';
 import { ui } from '../../../i18n/ui';
 import PainDemo from '../../../components/PainDemo.astro';
 import Layout from '../../../layouts/Layout.astro';
@@ -12,37 +12,38 @@ const { locale } = Astro.props as { locale: Locale };
 
 const { painTypes, index } = loadContent(locale);
 const byId = new Map(painTypes.map((p) => [p.id, p]));
+const t = ui(locale);
 ---
 
 <Layout
-  title="疼痛词典：放射痛、绞痛、牵涉痛是什么样的痛"
-  description={`医生说的放射痛、牵涉痛、绞痛、反跳痛到底是什么感觉？${painTypes.length} 个疼痛术语，每个都用三维人体动画和一句大白话说清楚它是什么样、为什么会这样、常见于哪些病。`}
+  title={t.pain.index.title}
+  description={t.pain.index.description(painTypes.length)}
   current="pain"
-  crumbs={[{ name: '疼痛词典', path: '/pain/' }]}
+  crumbs={[{ name: t.terms.nav.pain, path: '/pain/' }]}
   schema={{ type: 'CollectionPage' }}
 >
   <main class="wrap page">
     <header class="head">
-      <h1>疼痛词典</h1>
-      <p>医生说的“放射痛”“绞痛”“反跳痛”到底是什么样？{painTypes.length} 个术语，每个都有三维动画和一句大白话。</p>
+      <h1>{t.terms.nav.pain}</h1>
+      <p>{t.pain.index.lede(painTypes.length)}</p>
     </header>
     {
       PAIN_GROUPS.map((group) => (
         <section>
-          <h2>{ui(locale).terms.painGroups[group.id]}</h2>
+          <h2>{t.terms.painGroups[group.id]}</h2>
           <div class="grid">
             {group.painTypes.map((id) => {
               const p = byId.get(id)!;
               const count = index.byPainType.get(id)?.length ?? 0;
               return (
-                <a class="card" href={`/pain/${id}/`}>
+                <a class="card" href={localePath(locale, `/pain/${id}/`)}>
                   <div class="art">
                     <PainDemo painType={p} width={200} />
                   </div>
                   <div class="body">
                     <span class="term">{p.name}</span>
-                    <span class="plain">{p.plain.card.join('，')}</span>
-                    {count > 0 && <span class="count">本站 {count} 种病会这样痛</span>}
+                    <span class="plain">{t.pain.card(p.plain.card)}</span>
+                    {count > 0 && <span class="count">{t.pain.index.diseaseCount(count)}</span>}
                   </div>
                 </a>
               );
