@@ -13,6 +13,8 @@ const root = fileURLToPath(new URL('../../', import.meta.url));
 export const OUTPUT = `${root}docs/medical-review.md`;
 
 const URGENCY_ZH = { emergency: '立即（拨打 120 或去急诊）', soon: '尽快（一两天内）', routine: '普通门诊' };
+const ONSET_ZH = { sudden: '几秒到几分钟内到最痛', hours: '几个小时里越来越重', gradual: '几天以上慢慢出现' };
+const DURATION_ZH = { minutes: '不到一小时', hours: '几个小时', days: '1–3 天', weeks: '一周以上', months: '一个月以上反复' };
 const yesNo = (value) => (value ? '是' : '否');
 
 const checklist = (items) => items.map((item) => `- [ ] ${item}`);
@@ -22,12 +24,19 @@ function block(heading, lines) {
   return lines.length === 0 ? [] : [`**${heading}**`, '', ...lines, ''];
 }
 
-function diseaseSection(disease, symptomZh, examZh) {
+function painCourseLine(pain, painTypeZh) {
+  const { min, max } = pain.severity;
+  const level = min === max ? `${min}` : `${min}–${max}`;
+  return `${painTypeZh.get(pain.painType)}：痛的程度 ${level} 分；${ONSET_ZH[pain.onset]}；${pain.duration.map((d) => DURATION_ZH[d]).join('、')}`;
+}
+
+function diseaseSection(disease, symptomZh, examZh, painTypeZh) {
   return [
     `### ${disease.name}（\`${disease.id}\`）`,
     '',
     ...block('需确认的说明', checklist(disease.review)),
     ...block('症状（会出现在症状查病的结果里）', checklist(disease.symptoms.map((s) => (s.note ? `${symptomZh.get(s.symptom)}：${s.note}` : symptomZh.get(s.symptom))))),
+    ...block('疼痛（程度按 0–10 分；怎么开始的；痛了多久）', checklist(disease.pain.map((p) => painCourseLine(p, painTypeZh)))),
     ...block(
       '就诊',
       checklist([
@@ -140,6 +149,7 @@ export function renderMedicalReview(content, en) {
   const { painTypes, symptoms, exams, diseases, vitals } = content;
   const symptomZh = new Map(symptoms.map((s) => [s.id, s.name]));
   const examZh = new Map(exams.map((e) => [e.id, e.name]));
+  const painTypeZh = new Map(painTypes.map((p) => [p.id, p.name]));
   const lines = [
     '# 医学审核清单',
     '',
@@ -156,7 +166,7 @@ export function renderMedicalReview(content, en) {
     const inChapter = diseases.filter((d) => d.chapter === chapter);
     if (inChapter.length === 0) continue;
     lines.push(`## ${CHAPTER_IDS.indexOf(chapter) + 1}. ${terms.chapters[chapter]}`, '');
-    for (const disease of inChapter) lines.push(...diseaseSection(disease, symptomZh, examZh));
+    for (const disease of inChapter) lines.push(...diseaseSection(disease, symptomZh, examZh, painTypeZh));
   }
   lines.push('## 症状', '', '别名是读者搜索时可能输入的说法，请确认没有会把人引错方向的词。', '', ...checklist(symptoms.map(symptomLine)), '');
   lines.push('## 检查项目', '', '“说明”会原样显示在网站上。', '', ...checklist(exams.map(examLine)), '');
