@@ -109,11 +109,13 @@ export interface SymptomLanding {
 
 export function symptomLanding(symptom: Symptom, content: Indexed, locale: Locale): SymptomLanding {
   const diseases = byUrgency(content.index.bySymptom.get(symptom.id) ?? [], locale);
+  // The symptom's own signs come first: they name causes the site has no condition for, so no disease is credited.
+  const ownSigns = (symptom.safety?.redFlags ?? []).map((text) => ({ text, diseases: [] }));
   return {
     diseases,
     departments: tally(diseases, (d) => d.departments, DEPARTMENTS),
     exams: tally(diseases, (d) => d.exams, content.exams),
-    emergency: mergeSigns(diseases, (d) => d.redFlags),
+    emergency: [...ownSigns, ...mergeSigns(diseases, (d) => d.redFlags)],
     soon: mergeSigns(diseases, (d) => d.seeDoctorSoon),
     nearby: tally(diseases, (d) => d.symptoms.map((s) => s.symptom), content.symptoms, symptom.id),
     feelings: byFeeling(symptom, diseases, content.painTypes),

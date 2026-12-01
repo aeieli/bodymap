@@ -150,6 +150,15 @@ function englishSection({ painTypes, symptoms, exams, diseases, vitals }, en) {
     ...block('See a doctor soon', checklist(doctorEn.general.soon)),
   );
   lines.push('### Symptoms', '', ...checklist(symptoms.map((s) => `${en.symptoms[s.id].name}: also searched as ${en.symptoms[s.id].aliases.join(', ')}`)), '');
+  for (const symptom of symptoms.filter((s) => s.safety)) {
+    const o = en.symptoms[symptom.id].safety;
+    lines.push(
+      `#### ${en.symptoms[symptom.id].name}: emergency signs for causes this site does not cover (\`${symptom.id}\`)`,
+      '',
+      ...block(`Get help ${EN_URGENCY.emergency}`, checklist(o.redFlags)),
+      ...block('Sources', sourceLines(o.sources)),
+    );
+  }
   lines.push('### Medical tests', '', ...checklist(exams.map((e) => `${en.exams[e.id].name}: ${en.exams[e.id].plain}`)), '');
   return lines;
 }
@@ -178,6 +187,21 @@ export function renderMedicalReview(content, en) {
     for (const disease of inChapter) lines.push(...diseaseSection(disease, symptomZh, examZh, painTypeZh));
   }
   lines.push('## 症状', '', '别名是读者搜索时可能输入的说法，请确认没有会把人引错方向的词。', '', ...checklist(symptoms.map(symptomLine)), '');
+  lines.push(
+    '### 症状页自带的急诊信号',
+    '',
+    '这些信号针对本站没有收录的病，写在症状上（`safety`），排在症状页急诊信号的最前面，不标病名。',
+    '',
+  );
+  for (const symptom of symptoms.filter((s) => s.safety)) {
+    lines.push(
+      `#### ${symptom.name}（\`${symptom.id}\`）`,
+      '',
+      ...block('需确认的说明', checklist(symptom.safety.review)),
+      ...block('立即就医信号（拨打 120 或去急诊）', checklist(symptom.safety.redFlags)),
+      ...block('来源', sourceLines(symptom.safety.sources)),
+    );
+  }
   lines.push('## 检查项目', '', '“说明”会原样显示在网站上。', '', ...checklist(exams.map(examLine)), '');
   lines.push('## 疼痛类型', '');
   for (const painType of painTypes) lines.push(...painTypeSection(painType));

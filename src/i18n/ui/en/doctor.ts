@@ -11,7 +11,8 @@ export const doctor: Dict['doctor'] = {
       'Sudden, severe pain that reaches its worst within minutes',
       'Pain with a heavy or tight chest, trouble breathing, a cold sweat, or fainting',
       'Pain with a drooping face, weakness in an arm or leg, slurred speech, or sudden confusion',
-      'Pain with sudden numbness or weakness in the legs, or losing control of your bladder or bowels',
+      'Pain with sudden numbness or weakness in the legs',
+      'Pain with numbness around your genitals or bottom, new trouble starting to pee or not being able to pee, or losing control of your bladder or bowels',
       'Pain with a high fever and shaking chills',
       'Bad pain after a fall or a blow, with the area out of shape or unable to move',
     ],
@@ -19,7 +20,7 @@ export const doctor: Dict['doctor'] = {
       'Pain that has not improved after a few days, or keeps getting worse',
       'Pain with a fever',
       'Pain that wakes you at night',
-      'The painful area is red, swollen and hot',
+      'The painful skin is red, hot and swollen; if the redness is spreading, or you also have a fever, see a doctor today',
     ],
   },
 };

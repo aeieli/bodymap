@@ -65,7 +65,23 @@
       "right lower tummy pain",
       "appendix pain",
       "stomach ache"
-    ]
+    ],
+    "safety": {
+      "redFlags": [
+        "You might be pregnant (even if you have not done a test or are not sure) and have pain low down on one side of your belly, especially with vaginal bleeding, dizziness or fainting: go to the emergency department now. It can be a pregnancy growing outside the womb (ectopic pregnancy)",
+        "Sudden, severe pain low down on one side of your belly with vomiting: it can be a twisted ovary (ovarian torsion), which is also an emergency. Go to the emergency department now"
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
   },
   "lower-abdominal-pain": {
     "name": "Lower abdominal pain",
@@ -75,7 +91,23 @@
       "pain below belly button",
       "pelvic pain",
       "stomach ache"
-    ]
+    ],
+    "safety": {
+      "redFlags": [
+        "You might be pregnant (even if you have not done a test or are not sure) and have pain low down on one side of your belly, especially with vaginal bleeding, dizziness or fainting: go to the emergency department now. It can be a pregnancy growing outside the womb (ectopic pregnancy)",
+        "Sudden, severe pain low down on one side of your belly with vomiting: it can be a twisted ovary (ovarian torsion), which is also an emergency. Go to the emergency department now"
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
   },
   "flank-pain": {
     "name": "Side pain (flank pain)",
@@ -201,7 +233,23 @@
       "stomach ache during period",
       "cramps on my period"
     ],
-    "msd": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-vaginal-bleeding/menstrual-cramps"
+    "msd": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-vaginal-bleeding/menstrual-cramps",
+    "safety": {
+      "redFlags": [
+        "You might be pregnant (even if you have not done a test or are not sure) and have pain low down on one side of your belly, especially with vaginal bleeding, dizziness or fainting: go to the emergency department now. It can be a pregnancy growing outside the womb (ectopic pregnancy)",
+        "Sudden, severe pain low down on one side of your belly with vomiting: it can be a twisted ovary (ovarian torsion), which is also an emergency. Go to the emergency department now"
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
   },
   "body-aches": {
     "name": "Body aches",
@@ -853,7 +901,23 @@
       "left lower tummy pain",
       "left lower abdominal pain",
       "stomach ache"
-    ]
+    ],
+    "safety": {
+      "redFlags": [
+        "You might be pregnant (even if you have not done a test or are not sure) and have pain low down on one side of your belly, especially with vaginal bleeding, dizziness or fainting: go to the emergency department now. It can be a pregnancy growing outside the womb (ectopic pregnancy)",
+        "Sudden, severe pain low down on one side of your belly with vomiting: it can be a twisted ovary (ovarian torsion), which is also an emergency. Go to the emergency department now"
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
   },
   "knee-pain": {
     "name": "Knee pain",

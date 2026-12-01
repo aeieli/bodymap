@@ -92,6 +92,15 @@ export interface MsdLinks {
 export const SYMPTOM_GROUPS = ['pain', 'general', 'breathing-heart', 'digestion', 'urinary', 'head-face', 'skin', 'limbs-joints', 'sleep'] as const;
 export type SymptomGroup = (typeof SYMPTOM_GROUPS)[number];
 
+// Emergency signs for causes of a symptom that the site has no condition for (ectopic pregnancy behind lower belly
+// pain). The symptom page lists them with the emergency signs of its conditions.
+export interface SymptomSafety {
+  redFlags: readonly string[];
+  sources: readonly Source[];
+  // Internal notes for the clinician reviewer; never rendered.
+  review: readonly string[];
+}
+
 export interface Symptom {
   id: string;
   name: string;
@@ -102,6 +111,7 @@ export interface Symptom {
   painTypes?: readonly string[];
   // Consumer-edition symptom topic on msdmanuals.cn.
   msd?: string;
+  safety?: SymptomSafety;
 }
 
 export interface Exam {

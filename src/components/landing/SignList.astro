@@ -31,7 +31,7 @@ const t = ui(splitLocale(Astro.url.pathname).locale).landing.signs;
           {shown.map((sign) => (
             <li>
               {sign.text}
-              {credit && <span class="from">{t.from(sign.diseases.map((d) => shortName(d.name)))}</span>}
+              {credit && sign.diseases.length > 0 && <span class="from">{t.from(sign.diseases.map((d) => shortName(d.name)))}</span>}
             </li>
           ))}
         </ul>
@@ -42,7 +42,7 @@ const t = ui(splitLocale(Astro.url.pathname).locale).landing.signs;
               {folded.map((sign) => (
                 <li>
                   {sign.text}
-                  {credit && <span class="from">{t.from(sign.diseases.map((d) => shortName(d.name)))}</span>}
+                  {credit && sign.diseases.length > 0 && <span class="from">{t.from(sign.diseases.map((d) => shortName(d.name)))}</span>}
                 </li>
               ))}
             </ul>
