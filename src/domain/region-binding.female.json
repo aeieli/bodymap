@@ -1,0 +1,158 @@
+{
+  "head": {
+    "skin": [],
+    "deep": ["parietal_bone_L","parietal_bone_R","frontal_bone","occipital_bone"]
+  },
+  "forehead": {
+    "skin": [],
+    "deep": ["frontal_bone","sinus_of_frontal_bone","frontalis_muscle_L","frontalis_muscle_R","ophthalmic_nerve_L","ophthalmic_nerve_R"]
+  },
+  "temple": {
+    "skin": [],
+    "deep": ["temporalis_muscle_L","temporal_bone_L"]
+  },
+  "occiput": {
+    "skin": [],
+    "deep": ["occipital_bone","splenius_capitis_muscle_L","splenius_capitis_muscle_R"]
+  },
+  "face-jaw": {
+    "skin": [],
+    "deep": ["mandible","superficial_part_of_masseter_L","deep_part_of_masseter_L","trigeminal_nerve_v_L","maxillary_nerve_L","inferior_alveolar_nerve_L"]
+  },
+  "eye": {
+    "skin": [],
+    "deep": ["orbital_part_of_orbicularis_oculi_L","palpebral_part_of_orbicularis_oculi_L","ophthalmic_nerve_L"]
+  },
+  "ear": {
+    "skin": [],
+    "deep": ["temporal_bone_L"]
+  },
+  "throat": {
+    "skin": [],
+    "deep": ["trachea","oesophagus","thyroid_cartilage","hyoid_bone"]
+  },
+  "neck": {
+    "skin": [],
+    "deep": ["vertebra_c3","vertebra_c4","vertebra_c5","vertebra_c6","vertebra_c7","descending_part_of_trapezius_muscle_L","descending_part_of_trapezius_muscle_R","splenius_colli_muscle_L","splenius_colli_muscle_R","roots_of_brachial_plexus_L","roots_of_brachial_plexus_R"]
+  },
+  "shoulder-l": {
+    "skin": [],
+    "deep": ["acromial_part_of_deltoid_muscle_L","clavicular_part_of_deltoid_muscle_L","scapular_spinal_part_of_deltoid_muscle_L","supraspinatus_muscle_L","humerus_L","scapula_L","clavicle_L","axillary_nerve_L"]
+  },
+  "shoulder-r": {
+    "skin": [],
+    "deep": ["acromial_part_of_deltoid_muscle_R","clavicular_part_of_deltoid_muscle_R","scapular_spinal_part_of_deltoid_muscle_R","supraspinatus_muscle_R","humerus_R","scapula_R","clavicle_R","axillary_nerve_R"]
+  },
+  "chest-center": {
+    "skin": [],
+    "deep": ["left_atrium","right_atrium","left_ventricle","right_ventricle","body_of_sternum","manubrium_of_sternum","oesophagus"]
+  },
+  "chest-l": {
+    "skin": [],
+    "deep": ["superior_lobe_of_left_lung","inferior_lobe_of_left_lung","left_ventricle","clavicular_head_of_pectoralis_major_muscle_L","sternocostal_head_of_pectoralis_major_muscle_L","abdominal_part_of_pectoralis_major_muscle_L"]
+  },
+  "chest-r": {
+    "skin": [],
+    "deep": ["superior_lobe_of_right_lung","middle_lobe_of_right_lung","inferior_lobe_of_right_lung","clavicular_head_of_pectoralis_major_muscle_R","sternocostal_head_of_pectoralis_major_muscle_R","abdominal_part_of_pectoralis_major_muscle_R"]
+  },
+  "upper-back": {
+    "skin": [],
+    "deep": ["vertebra_t2","vertebra_t3","vertebra_t4","vertebra_t5","vertebra_t6","vertebra_t7","rhomboid_major_muscle_L","rhomboid_major_muscle_R","rhomboid_minor_muscle_L","rhomboid_minor_muscle_R","transverse_part_of_trapezius_muscle_L","transverse_part_of_trapezius_muscle_R"]
+  },
+  "arm-l-inner": {
+    "skin": [],
+    "deep": ["medial_brachial_cutaneous_nerve_L","medial_antebrachial_cutaneous_nerve_L","ulnar_nerve_L","median_nerve_L","humerus_L"]
+  },
+  "arm-r": {
+    "skin": [],
+    "deep": ["humerus_R","long_head_of_biceps_brachii_R","short_head_of_biceps_brachii_R","radial_nerve_R","musculocutaneous_nerve_R"]
+  },
+  "elbow": {
+    "skin": [],
+    "deep": ["humerus_L","ulna_L","radius_L","extensor_carpi_radialis_brevis_L","brachioradialis_muscle_L","ulnar_nerve_L"]
+  },
+  "wrist-hand-l": {
+    "skin": [],
+    "deep": ["median_nerve_L","ulnar_nerve_L","radius_L","ulna_L","scaphoid_bone_L"]
+  },
+  "wrist-hand-r": {
+    "skin": [],
+    "deep": ["median_nerve_R","ulnar_nerve_R","radius_R","ulna_R","scaphoid_bone_R"]
+  },
+  "epigastrium": {
+    "skin": [],
+    "deep": ["stomach","duodenum","pancreas"]
+  },
+  "ruq": {
+    "skin": [],
+    "deep": ["liver","gallbladder"]
+  },
+  "luq": {
+    "skin": [],
+    "deep": ["spleen","stomach"]
+  },
+  "periumbilical": {
+    "skin": [],
+    "deep": ["jejunum","transverse_colon"]
+  },
+  "rlq": {
+    "skin": [],
+    "deep": ["vermiform_appendix","ascending_colon","ovary_R","uterine_tube_R"]
+  },
+  "llq": {
+    "skin": [],
+    "deep": ["sigmoid_colon","descending_colon","ovary_L","uterine_tube_L"]
+  },
+  "suprapubic": {
+    "skin": [],
+    "deep": ["urinary_bladder","uterus"]
+  },
+  "flank-l": {
+    "skin": [],
+    "deep": ["kidney_L","ureter_L","descending_colon"]
+  },
+  "flank-r": {
+    "skin": [],
+    "deep": ["kidney_R","ureter_R","ascending_colon"]
+  },
+  "lower-back": {
+    "skin": [],
+    "deep": ["vertebra_l1","vertebra_l2","vertebra_l3","vertebra_l4","vertebra_l5","quadratus_lumborum_muscle_L","quadratus_lumborum_muscle_R","iliocostalis_lumborum_muscle_L","iliocostalis_lumborum_muscle_R","multifidus_lumborum_muscle_L","multifidus_lumborum_muscle_R"]
+  },
+  "buttock": {
+    "skin": [],
+    "deep": ["gluteus_maximus_muscle_L","gluteus_medius_muscle_L","piriformis_muscle_L","sciatic_nerve_L","hip_bone_L"]
+  },
+  "thigh-back": {
+    "skin": [],
+    "deep": ["sciatic_nerve_L","posterior_femoral_cutaneous_nerve_L","long_head_of_biceps_femoris_L","short_head_of_biceps_femoris_L","semitendinosus_muscle_L","semimembranosus_muscle_L","femur_L"]
+  },
+  "knee": {
+    "skin": [],
+    "deep": ["patella_L","femur_L","tibia_L"]
+  },
+  "calf": {
+    "skin": [],
+    "deep": ["medial_head_of_gastrocnemius_L","lateral_head_of_gastrocnemius_L","soleus_muscle_L","tibial_nerve_L","sural_nerve_L"]
+  },
+  "ankle-foot": {
+    "skin": [],
+    "deep": ["talus_L","navicular_bone_L","superficial_fibular_nerve_L","deep_fibular_nerve_L"]
+  },
+  "heel": {
+    "skin": [],
+    "deep": ["calcaneus_L"]
+  },
+  "groin": {
+    "skin": [],
+    "deep": ["femoral_nerve_L","genitofemoral_nerve_L","ilio_inguinal_nerve_L","psoas_major_L","adductor_longus_L"]
+  },
+  "skin-dermatome": {
+    "skin": [],
+    "deep": ["intercostal_nerves_L"]
+  },
+  "whole-body": {
+    "skin": [],
+    "deep": []
+  }
+}

@@ -2,7 +2,7 @@
 // anchor: the skin point nearest to the area-weighted centroid of the region's skin meshes, moved 5 mm out along
 // that triangle's normal. radius: the radius of a disc with the same area as those meshes.
 import { readFileSync, writeFileSync } from 'node:fs';
-import { add, cross, dist, dot, forEachTriangle, MODEL_FILES, readMeshNodes, round, scale, sub } from './glb.mjs';
+import { add, cross, dist, dot, forEachTriangle, MODEL_SETS, readMeshNodes, round, scale, sub } from './glb.mjs';
 
 const OFFSET_M = 0.005;
 
@@ -34,7 +34,7 @@ function closestOnTriangle(p, a, b, c) {
   return add(a, add(scale(ab, vb * denom), scale(ac, vc * denom)));
 }
 
-function centroidAndArea(meshes) {
+export function centroidAndArea(meshes) {
   let weighted = [0, 0, 0];
   let area = 0;
   for (const mesh of meshes) {
@@ -46,7 +46,7 @@ function centroidAndArea(meshes) {
   return { centroid: scale(weighted, 1 / area), area };
 }
 
-function nearestSurfacePoint(meshes, target) {
+export function nearestSurfacePoint(meshes, target) {
   let best = { d: Infinity, point: target, normal: [0, 0, 1] };
   for (const mesh of meshes) {
     forEachTriangle(mesh, (a, b, c, triArea) => {
@@ -73,7 +73,8 @@ export function deriveAnchors(skinNodes, binding) {
       const all = [...byName.values()];
       const { centroid } = centroidAndArea(all);
       const { point, normal } = nearestSurfacePoint(all, add(centroid, [0, 0, 1]));
-      const top = Math.max(...all.flatMap((n) => [...n.positions].filter((_, i) => i % 3 === 1)));
+      let top = -Infinity;
+      for (const { positions } of all) for (let i = 1; i < positions.length; i += 3) top = Math.max(top, positions[i]);
       anchors[id] = { anchor: add(point, scale(normal, OFFSET_M)), radius: top / 2 };
       continue;
     }
@@ -93,7 +94,7 @@ export function deriveAnchors(skinNodes, binding) {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const binding = JSON.parse(readFileSync('src/domain/region-binding.json', 'utf8'));
-  const skin = (await readMeshNodes(MODEL_FILES['body-core'])).filter((n) => n.system === 'skin');
+  const skin = (await readMeshNodes(MODEL_SETS.male.files['body-core'])).filter((n) => n.system === 'skin');
   const anchors = deriveAnchors(skin, binding);
   const body = Object.entries(anchors).map(([id, a]) => `  ${JSON.stringify(id)}: ${JSON.stringify(a)}`);
   writeFileSync('src/domain/region-anchors.json', `{\n${body.join(',\n')}\n}\n`);
