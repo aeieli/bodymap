@@ -118,6 +118,28 @@ export interface Exam {
 export const URGENCIES = ['emergency', 'soon', 'routine'] as const;
 export type Urgency = (typeof URGENCIES)[number];
 
+// How a pain started. 'sudden': at its worst within seconds to minutes. 'hours': got worse over a few hours.
+// 'gradual': came on over days or longer.
+export const ONSETS = ['sudden', 'hours', 'gradual'] as const;
+export type Onset = (typeof ONSETS)[number];
+
+// How long the pain has lasted so far. 'minutes': under an hour. 'hours': a few hours. 'days': one to three days.
+// 'weeks': over a week. 'months': coming back, or never quite gone, for over a month.
+export const DURATIONS = ['minutes', 'hours', 'days', 'weeks', 'months'] as const;
+export type Duration = (typeof DURATIONS)[number];
+
+/** The top of the 0-10 pain scale: 0 is no pain, 10 the worst pain imaginable. */
+export const PAIN_LEVEL_MAX = 10;
+
+/** How a disease's pain typically behaves, for matching what someone says about their own pain. */
+export interface PainCourse {
+  /** The typical range on the 0-10 scale, both ends included. */
+  severity: { min: number; max: number };
+  onset: Onset;
+  /** Every duration the typical course fits; pain that comes back in attacks can fit a short one and 'months'. */
+  duration: readonly Duration[];
+}
+
 export interface DiseaseSymptom {
   symptom: string;
   note?: string;
