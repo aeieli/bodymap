@@ -26,13 +26,14 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
 
 <Layout title={vital.zh} description={`${vital.zh}怎么分段、不同范围会有什么感觉、哪些设备能直接测。`} current="vital">
   <main class="wrap layout">
+    <header class="head">
+      <nav aria-label="位置" class="crumbs"><a href="/vitals/">身体数值</a><span aria-hidden="true">/</span><span>{vital.zh}</span></nav>
+      <h1>{vital.zh} <span class="en">{vital.en}</span></h1>
+      <p class="unit">单位：{vital.unit}</p>
+      <p class="standard">{vital.standard}</p>
+    </header>
+
     <div class="main-col">
-      <header class="head">
-        <nav aria-label="位置" class="crumbs"><a href="/vitals/">身体数值</a><span aria-hidden="true">/</span><span>{vital.zh}</span></nav>
-        <h1>{vital.zh} <span class="en">{vital.en}</span></h1>
-        <p class="unit">单位：{vital.unit}</p>
-        <p class="standard">{vital.standard}</p>
-      </header>
 
       <section>
         <h2>分段，以及每段会有什么感觉</h2>
@@ -138,7 +139,7 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
     where.textContent = band.where ? `感觉出现在：${band.where}` : '这个范围通常没有感觉';
     for (const b of buttons) b.setAttribute('aria-checked', String(Number(b.dataset.band) === current));
     const viewer = await whenViewer(figure);
-    viewer.setHighlight(band.regions.map((region) => ({ region, level: region === 'whole-body' ? 0.35 : 0.85 })));
+    viewer.setHighlight(band.regions.map((region) => ({ region, level: region === 'whole-body' ? 0.25 : 0.85 })));
   };
 
   buttons.forEach((button, i) => {
@@ -167,6 +168,15 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
     grid-template-columns: minmax(0, 1fr) minmax(320px, 420px);
     gap: 32px;
     align-items: start;
+  }
+
+  .head {
+    grid-column: 1;
+  }
+
+  .side {
+    grid-column: 2;
+    grid-row: 1 / span 2;
   }
 
   .main-col {
@@ -439,11 +449,13 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
       --viewer-height: 380px;
       grid-template-columns: minmax(0, 1fr);
     }
+    .head,
     .side {
-      position: sticky;
-      top: 56px;
-      order: -1;
-      z-index: 1;
+      grid-column: 1;
+      grid-row: auto;
+    }
+    .side {
+      position: static;
     }
   }
 
@@ -455,9 +467,6 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
     }
     h1 {
       font-size: 30px;
-    }
-    .side {
-      position: static;
     }
   }
 </style>

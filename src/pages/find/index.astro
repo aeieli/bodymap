@@ -78,7 +78,7 @@ const results = diseases.map((disease) => {
               ))
             }
           </div>
-          <details class="all-regions">
+          <details class="all-regions" data-all-regions>
             <summary>全部部位</summary>
             {
               REGION_GROUPS.map((group) => (
@@ -681,7 +681,7 @@ const results = diseases.map((disease) => {
 
   @media (max-width: 900px) {
     .finder {
-      --viewer-height: 300px;
+      --viewer-height: 260px;
       grid-template-columns: minmax(0, 1fr);
       padding-top: 16px;
       gap: 16px;
@@ -697,6 +697,7 @@ const results = diseases.map((disease) => {
       margin: 0 -16px;
       padding: 0 16px 4px;
       scroll-snap-type: x proximity;
+      scrollbar-width: none;
     }
     .pain-card {
       flex: none;
@@ -713,6 +714,7 @@ const results = diseases.map((disease) => {
       overflow-x: auto;
       margin: 0 -16px;
       padding: 0 16px;
+      scrollbar-width: none;
     }
     .region-chip {
       flex: none;

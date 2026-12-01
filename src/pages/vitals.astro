@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { loadContent } from '../domain/schema';
-import { SEVERITY_ZH } from '../lib/severity';
+import { normalBand, SEVERITY_ZH } from '../lib/severity';
 
 const { vitals } = loadContent();
 ---
@@ -17,7 +17,7 @@ const { vitals } = loadContent();
         vitals.map((v) => {
           const direct = [...new Set(v.devices.filter((d) => d.measuresDirectly).map((d) => d.name))];
           const flags = [...new Set(v.devices.filter((d) => !d.measuresDirectly).map((d) => d.name))].filter((n) => !direct.includes(n));
-          const normal = v.bands.find((b) => b.severity === 'normal');
+          const normal = normalBand(v.bands);
           return (
             <a class="card" href={`/vital/${v.id}/`}>
               <span class="label">

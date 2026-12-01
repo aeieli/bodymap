@@ -26,6 +26,7 @@ const empty = $<HTMLElement>('[data-empty]');
 const list = $<HTMLElement>('[data-results]');
 const more = $<HTMLButtonElement>('[data-more]');
 const clearRegion = $<HTMLButtonElement>('[data-clear-region]');
+const allRegions = $<HTMLDetailsElement>('[data-all-regions]');
 const articles = new Map($$<HTMLElement>('[data-disease]').map((el) => [el.dataset.disease!, el]));
 
 let query: FinderQuery = parseFinderQuery(new URLSearchParams(location.search), known);
@@ -81,6 +82,9 @@ function render() {
       : '和你选的情况有关的病';
 
   for (const chip of $$<HTMLButtonElement>('[data-region]')) chip.setAttribute('aria-pressed', String(chip.dataset.region === query.region));
+  // A region picked on the body that has no quick chip shows its chip in the full list.
+  const quick = $$<HTMLButtonElement>('.regions > .chip-row [data-region]').some((chip) => chip.dataset.region === query.region);
+  if (query.region && !quick) allRegions.open = true;
   for (const card of $$<HTMLButtonElement>('[data-pain]')) card.setAttribute('aria-pressed', String(query.painTypes.includes(card.dataset.pain!)));
   picked.textContent = query.region ? `已选：${name(query.region)}` : '点身体上的部位';
   picked.dataset.on = String(Boolean(query.region));

@@ -33,7 +33,7 @@ if (figure) {
     let timer = 0;
     const demo = () => {
       const region = DEMO[step % DEMO.length]!;
-      viewer.setHighlight([{ region, level: 0.75 }]);
+      viewer.setHighlight([{ region, level: 1 }]);
       show(region);
       step++;
     };
@@ -48,7 +48,7 @@ if (figure) {
         return;
       }
       stopDemo();
-      viewer.setHighlight([{ region, level: 0.75 }]);
+      viewer.setHighlight([{ region, level: 1 }]);
       show(region);
       const box = figure.querySelector('.stage')!.getBoundingClientRect();
       tip.textContent = `${cards[region].name} · 点一下查`;

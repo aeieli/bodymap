@@ -9,6 +9,7 @@ import { PICKABLE_REGIONS } from '../domain/region-pick';
 import { loadContent } from '../domain/schema';
 import type { SymptomGroup } from '../domain/types';
 import { shortName, withoutAside } from '../lib/names';
+import { normalBand } from '../lib/severity';
 
 const content = loadContent();
 const { diseases, painTypes, symptoms, vitals, index } = content;
@@ -41,7 +42,7 @@ const firstSentence = (text: string) => text.split('。')[0] + '。';
 
 const readings = ['blood-pressure', 'heart-rhythm', 'spo2'].map((id) => {
   const vital = byId(vitals, id);
-  const normal = vital.bands.find((b) => b.severity === 'normal');
+  const normal = normalBand(vital.bands);
   const off = vital.bands.find((b) => b.severity === 'high' || b.severity === 'low');
   return { vital, normal, off, devices: vital.devices.slice(0, 2) };
 });
@@ -95,7 +96,7 @@ const entries = [
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="kicker">医学常识 · 把疼痛画出来</p>
-          <h1>哪里不舒服？<br />先看看身体在说什么</h1>
+          <h1>哪里不舒服？<span class="h1-rest"><br />先看看身体在说什么</span></h1>
           <p class="lede">
             点人体上的部位，或者输入症状，查它可能和哪些疾病有关、该挂哪个科、通常要做哪些检查。也可以反过来，从一种病看它一般怎么表现。
           </p>
@@ -720,7 +721,6 @@ const entries = [
       font-size: 28px;
       line-height: 1.3;
     }
-    h1 br,
     .h1-rest {
       display: none;
     }
@@ -728,14 +728,7 @@ const entries = [
       border-radius: 20px;
     }
     .region-card {
-      right: 12px;
-      top: 64px;
-      width: 168px;
-      padding: 12px;
-      gap: 4px;
-    }
-    .region-line {
-      font-size: 13px;
+      display: none;
     }
     .hint {
       left: 14px;
