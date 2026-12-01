@@ -1,0 +1,43 @@
+# bodymap 实施计划
+
+子站：`bodymap.safafish.com`（Cloudflare Workers 静态资源，照 safafish `deploy/tastedna-worker` 的做法，但不需要 D1 和 Worker 脚本）。
+
+技术栈：Astro（静态输出，每个疾病、每种疼痛一个页面，便于收录）+ TypeScript + three.js（只在 3D 视图里加载）+ zod（构建时校验内容数据）+ vitest。
+
+## 数据形状
+
+所有内容和 3D 之间只通过 `RegionId` 连接。
+
+- `Region`：身体表面的一个部位。`anchor` 是模型坐标系里的表面点，`radius` 是高亮半径，`meshes` 是可选的肌肉、器官、神经网格名。皮肤高亮只依赖 `anchor`，不依赖模型怎么分件，换模型只改 `regions.ts` 一处。
+- `PainType`：疼痛术语。`animation` 是一个按 `kind` 区分的联合类型（`steady`、`pulse`、`colic`、`radiate`、`referred`、`migrate`、`tender`、`rebound`、`lancinate`、`squeeze`、`burn`、`spread`），每种只带自己需要的字段。
+- `Disease`：疾病。引用 `RegionId[]`、`PainTypeId[]`、`VitalId[]`。
+- `Vital`：测量指标（血压、心率、血氧……），分段 `bands`，每段对应感受、部位和能测它的设备。
+- `evaluate(animation, regions, t, input) -> HotSpot[]`：纯函数，把动画规格和时间变成一组发光点（位置、半径、强度、颜色）。渲染层只消费 `HotSpot[]`，可单测。
+
+## Stage 1: 骨架与动画内核
+**Goal**: Astro 项目、内容 schema、`evaluate()`、Cloudflare 部署配置。
+**Success Criteria**: `npm run build` 产出 `dist/`；`npm test` 通过；`wrangler.jsonc` 指向 `bodymap.safafish.com`，未部署。
+**Tests**: 每种 `kind` 至少一条行为测试（放射痛的峰值随时间沿路径移动；绞痛强度有周期；反跳痛在松开时强度高于按下时；牵涉痛同时点亮源器官和远处皮肤）。schema 拒绝引用不存在的 `RegionId`。
+**Status**: Not Started
+
+## Stage 2: 3D 模型管线
+**Goal**: 从开源解剖模型生成一个网页用的 GLB（皮肤、主要肌群、骨骼、主要器官、坐骨神经，节点有名字），以及可重跑的转换脚本。
+**Success Criteria**: GLB 压缩后不超过 15 MB；`regions.ts` 的每个 `anchor` 落在皮肤表面附近（脚本校验）；页脚有许可证署名。
+**Tests**: 校验脚本检查所需节点名都存在、每个 anchor 到皮肤的距离小于阈值。
+**Status**: Not Started（等 `research/3d-models.md`）
+
+## Stage 3: 内容数据
+**Goal**: 约 20 种疼痛术语、约 40 种常见病、约 9 项生命体征，来源于 `research/` 下的调研，转成 `src/content/` 下经 schema 校验的数据。
+**Success Criteria**: 构建时 schema 全部通过；每条都有来源链接；文字为转述而非照抄。
+**Tests**: schema 校验；交叉引用检查。
+**Status**: Not Started
+
+## Stage 4: 页面与视觉
+**Goal**: 首页（人体 + 部位点选）、疼痛类型页（动画演示）、疾病页（部位、疼痛动画、识别要点、急症信号）、体征页（数值 → 感受 → 设备）。白、天蓝医疗配色，移动端可用，`prefers-reduced-motion` 降级。
+**Success Criteria**: 在 Chrome 里实际打开每类页面，动画正常，无控制台错误；Lighthouse 性能可接受。
+**Tests**: 浏览器验收截图。
+**Status**: Not Started
+
+## Stage 5: 部署准备
+**Goal**: 部署说明、sitemap、robots、免责声明。真正部署和绑定域名需要用户确认。
+**Status**: Not Started

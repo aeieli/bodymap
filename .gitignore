@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.astro/
+.wrangler/
+research/samples/
+assets-src/
+.DS_Store
