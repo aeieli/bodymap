@@ -6,6 +6,7 @@ import painTypesJson from '../content/pain-types.json';
 import symptomsJson from '../content/symptoms.json';
 import vitalsJson from '../content/vitals.json';
 import { CHAPTER_IDS } from './chapters';
+import { indexContent, type ContentIndex } from './content-index';
 import { DEPARTMENT_IDS } from './departments';
 import { LANCINATE_FLASH_SEC } from './evaluate';
 import {
@@ -259,12 +260,13 @@ export function parseContent(raw: unknown): Content {
   return result.data;
 }
 
-export function loadContent(): Content {
-  return parseContent({
+export function loadContent(): Content & { index: ContentIndex } {
+  const content = parseContent({
     painTypes: painTypesJson,
     symptoms: symptomsJson,
     exams: examsJson,
     diseases: diseasesJson,
     vitals: vitalsJson,
   });
+  return { ...content, index: indexContent(content) };
 }
