@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
+import { regionsFor, type ModelSex } from './models';
 import { PICKABLE_REGIONS, regionAtPoint } from './region-pick';
 import { REGIONS } from './regions';
-import type { Vec3 } from './types';
+import type { RegionId, Vec3 } from './types';
 
 const at = (id: keyof typeof REGIONS): Vec3 => REGIONS[id].anchor;
 const mirror = ([x, y, z]: Vec3): Vec3 => [-x, y, z];
@@ -47,5 +48,50 @@ describe('regionAtPoint', () => {
 
   it('picks nothing far from every region on unbound skin', () => {
     expect(pick([0.6, 0.5, 0.5], 'unbound_region_L')).toBeNull();
+  });
+
+  it('splits the spine midline strip by height into the upper, middle and lower back', () => {
+    const midline = (id: RegionId): Vec3 => [0, at(id)[1], at(id)[2]];
+    for (const id of ['upper-back', 'mid-back', 'lower-back'] as const) {
+      expect(pick(midline(id), 'vertebral_region_L'), id).toBe(id);
+      expect(pick(midline(id), 'vertebral_region_R'), id).toBe(id);
+    }
+  });
+
+  // Without the shared strip, the ends of the spine would go to the nearer neck and tailbone anchors.
+  it('keeps both ends of the spine midline strip on the back regions beside them', () => {
+    expect(pick([0, 1.43, -0.11], 'vertebral_region_L')).toBe('upper-back');
+    expect(pick([0, 0.975, -0.11], 'vertebral_region_R')).toBe('lower-back');
+  });
+
+  it('keeps the shared midline strip out of the patch the anchor and radius come from', () => {
+    for (const id of ['upper-back', 'mid-back', 'lower-back'] as const) {
+      expect(REGIONS[id].pick).toEqual(['vertebral_region_L', 'vertebral_region_R']);
+      expect(REGIONS[id].skin).not.toContain('vertebral_region_L');
+    }
+  });
+});
+
+// The female skin is one mesh named "skin"; the male skin is split into patches, so a click names the patch it hit.
+const NEW_REGIONS: readonly RegionId[] = ['breast', 'scapula', 'mid-back', 'forearm', 'sacrum', 'hip', 'thigh-front', 'knee-back', 'shin'];
+const SEXES: readonly ModelSex[] = ['male', 'female'];
+const hitMesh = (sex: ModelSex, id: RegionId) => (sex === 'female' ? 'skin' : REGIONS[id].skin[0]!);
+
+describe('regionAtPoint on both bodies', () => {
+  it('picks every region from a click on its own anchor, on either body', () => {
+    for (const sex of SEXES) {
+      const regions = regionsFor(sex);
+      for (const id of PICKABLE_REGIONS) expect(regionAtPoint(regions[id].anchor, hitMesh(sex, id), regions, PICKABLE_REGIONS), `${sex} ${id}`).toBe(id);
+    }
+  });
+
+  it('picks the new regions on the right side of the body by mirroring, on either body', () => {
+    for (const sex of SEXES) {
+      const regions = regionsFor(sex);
+      for (const id of NEW_REGIONS) {
+        const mesh = sex === 'female' ? 'skin' : REGIONS[id].skin.at(-1)!.replace(/_L$/, '_R');
+        expect(regionAtPoint(mirror(regions[id].anchor), mesh, regions, PICKABLE_REGIONS), `${sex} ${id}`).toBe(id);
+      }
+    }
   });
 });

@@ -55,7 +55,7 @@ The pipeline is deterministic. A second run on the same zip leaves `git status` 
 
 `body-core.glb` holds 37,031 skin, 175,677 skeleton, 68,348 organ, and 181,037 nerve triangles.
 
-`src/domain/region-binding.json` is the hand-maintained input: for each `RegionId`, the `skin` region nodes that cover it and the `deep` organ, muscle, bone, and nerve nodes under it. `regions.ts` reads `anchor` and `radius` from `region-anchors.json` and `skin` and `deep` from `region-binding.json`. Names and `side` stay in TypeScript.
+`src/domain/region-binding.json` is the hand-maintained input: for each `RegionId`, the `skin` region nodes that cover it and the `deep` organ, muscle, bone, and nerve nodes under it. A region can also list `pick` nodes: skin strips it shares with other regions. A click on a `pick` strip chooses the nearest anchor among the regions that list it. `pick` nodes are not part of the region's patch, so they change neither its anchor nor its radius, and the female binding has none. `regions.ts` reads `anchor` and `radius` from `region-anchors.json` and `skin` and `deep` from `region-binding.json`. Names and `side` stay in TypeScript.
 
 Both GLBs use Draco compression. Blender's glTF exporter writes Draco directly. Meshopt from the same meshes measured 3.27 MB for `body-core.glb`, over its budget. three's `DRACOLoader` finds its decoder through `import.meta.url`, so Vite copies the decoder from `node_modules/three` into `/_astro/`. The site loads it from its own origin with no CDN and no files under `public/`.
 
@@ -107,11 +107,28 @@ Two regions need a rule of their own:
 - `whole-body` has no skin meshes. Its anchor is the front skin point straight ahead of the centroid of all skin, at `y = 0.98`, 4 cm below the navel. Its radius is half the body height.
 - `skin-dermatome` uses `lateral_region_of_thorax_L`: a thoracic dermatome band on the body's left, with `intercostal_nerves_L` as its deep node.
 
-Regions without a side in their id bind to the body's left: `temple`, `face-jaw`, `eye`, `ear`, `elbow`, `buttock`, `thigh-back`, `knee`, `calf`, `ankle-foot`, `heel`, and `groin`.
+Regions without a side in their id bind to the body's left: `temple`, `face-jaw`, `eye`, `ear`, `breast`, `scapula`, `elbow`, `forearm`, `buttock`, `hip`, `thigh-front`, `thigh-back`, `knee`, `knee-back`, `shin`, `calf`, `ankle-foot`, `heel`, and `groin`.
+
+The regions added in Stage 8 use skin patches that no region used before:
+
+| Region | `skin` |
+|---|---|
+| `breast` | `mammary_region_L` |
+| `scapula` | `scapular_region_L` |
+| `mid-back` | `infrascapular_region_L`, `infrascapular_region_R` |
+| `forearm` | `anterior_region_of_forearm_L`, `posterior_region_of_forearm_L`, `medial_border_of_forearm_L`, `lateral_border_of_forearm_L` |
+| `sacrum` | `sacral_region_L`, `sacral_region_R` |
+| `hip` | `hip_region_L` |
+| `thigh-front` | `anterior_region_of_thigh_L` |
+| `knee-back` | `posterior_region_of_knee_L`, `popliteal_fossa_L` |
+| `shin` | `anterior_region_of_leg_L` |
+
+The spine has no region of its own. Z-Anatomy's `vertebral_region_L` and `vertebral_region_R` form a strip about 3 cm wide on each side of the midline, from the top of the shoulder blades (`y = 1.436`) to the top of the sacrum (`y = 0.971`). A region has one anchor and one radius, so a spine region would glow at mid-back height for a neck, chest-level or low-back problem. The strip is instead a `pick` strip of `upper-back`, `mid-back`, and `lower-back`: a click on it chooses the one of those three at the height of the click. Without it, clicks at the top of the strip went to `neck` and clicks at the bottom to `sacrum`.
 
 Known limits of the current binding:
 
-- `lower-back` covers `lumbar_region_L` and `lumbar_region_R`. Z-Anatomy separates them with a midline `vertebral_region` that runs the length of the spine, so the anchor lands on the medial edge of the left patch, 3 cm left of the spine.
+- `upper-back`, `mid-back`, and `lower-back` each cover a left and a right patch with the midline `vertebral_region` strip between them, so each anchor lands on the medial edge of one patch, about 3 cm from the spine.
+- `shin` uses `anterior_region_of_leg_L`, which wraps round to the inner side of the leg. Its anchor is on the inner front of the shin, where the tibia lies under the skin, and its `z` is just below 0, because the lower leg stands behind the body's `z = 0` plane.
 - `flank-l` and `flank-r` combine `lateral_region_of_abdomen_*` with `lumbar_region_*`. Z-Anatomy has no posterolateral flank region, and the lateral abdomen alone sits in front of the kidney.
 - `heel` uses `heel_region_L`. Its closest point to the centroid is on the sole, so the anchor sits under the heel at `y = -0.0006`.
 - `arm-l-inner` uses `medial_bicipital_groove_L`. The model's arms hang with that groove facing the trunk, so its `side` is `both`.

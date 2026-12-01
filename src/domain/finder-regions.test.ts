@@ -15,9 +15,9 @@ describe('finder region list', () => {
 
   it('gives every region the side of the body it is on', () => {
     const bySide = (side: string) => REGION_IDS.filter((id) => REGIONS[id].side === side).sort();
-    expect(bySide('back')).toEqual(['calf', 'heel', 'lower-back', 'neck', 'occiput', 'thigh-back', 'upper-back', 'buttock'].sort());
+    expect(bySide('back')).toEqual(['calf', 'heel', 'lower-back', 'neck', 'occiput', 'thigh-back', 'upper-back', 'buttock', 'scapula', 'mid-back', 'sacrum', 'knee-back'].sort());
     expect(bySide('front')).toEqual(
-      ['forehead', 'face-jaw', 'eye', 'throat', 'chest-center', 'chest-l', 'chest-r', 'epigastrium', 'ruq', 'luq', 'periumbilical', 'rlq', 'llq', 'suprapubic', 'groin', 'knee'].sort(),
+      ['forehead', 'face-jaw', 'eye', 'throat', 'chest-center', 'chest-l', 'chest-r', 'epigastrium', 'ruq', 'luq', 'periumbilical', 'rlq', 'llq', 'suprapubic', 'groin', 'knee', 'breast', 'thigh-front', 'shin'].sort(),
     );
   });
 

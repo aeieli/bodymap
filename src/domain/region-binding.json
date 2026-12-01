@@ -55,9 +55,23 @@
     "skin": ["pectoral_region_R"],
     "deep": ["superior_lobe_of_right_lung","middle_lobe_of_right_lung","inferior_lobe_of_right_lung","clavicular_head_of_pectoralis_major_muscle_R","sternocostal_head_of_pectoralis_major_muscle_R","abdominal_part_of_pectoralis_major_muscle_R"]
   },
+  "breast": {
+    "skin": ["mammary_region_L"],
+    "deep": ["clavicular_head_of_pectoralis_major_muscle_L","sternocostal_head_of_pectoralis_major_muscle_L","abdominal_part_of_pectoralis_major_muscle_L","pectoralis_minor_muscle_L"]
+  },
   "upper-back": {
     "skin": ["interscapular_region_L","interscapular_region_R"],
-    "deep": ["vertebra_t2","vertebra_t3","vertebra_t4","vertebra_t5","vertebra_t6","vertebra_t7","rhomboid_major_muscle_L","rhomboid_major_muscle_R","rhomboid_minor_muscle_L","rhomboid_minor_muscle_R","transverse_part_of_trapezius_muscle_L","transverse_part_of_trapezius_muscle_R"]
+    "deep": ["vertebra_t2","vertebra_t3","vertebra_t4","vertebra_t5","vertebra_t6","vertebra_t7","rhomboid_major_muscle_L","rhomboid_major_muscle_R","rhomboid_minor_muscle_L","rhomboid_minor_muscle_R","transverse_part_of_trapezius_muscle_L","transverse_part_of_trapezius_muscle_R"],
+    "pick": ["vertebral_region_L","vertebral_region_R"]
+  },
+  "scapula": {
+    "skin": ["scapular_region_L"],
+    "deep": ["scapula_L","infraspinatus_muscle_L","teres_major_muscle_L","teres_minor_muscle_L","rhomboid_major_muscle_L","levator_scapulae_L","ascending_part_of_trapezius_muscle_L"]
+  },
+  "mid-back": {
+    "skin": ["infrascapular_region_L","infrascapular_region_R"],
+    "deep": ["vertebra_t8","vertebra_t9","vertebra_t10","vertebra_t11","vertebra_t12","latissimus_dorsi_muscle_L","latissimus_dorsi_muscle_R","ascending_part_of_trapezius_muscle_L","ascending_part_of_trapezius_muscle_R","iliocostalis_thoracis_muscle_L","iliocostalis_thoracis_muscle_R","longissimus_thoracis_muscle_L","longissimus_thoracis_muscle_R","intercostal_nerves_L","intercostal_nerves_R"],
+    "pick": ["vertebral_region_L","vertebral_region_R"]
   },
   "arm-l-inner": {
     "skin": ["medial_bicipital_groove_L"],
@@ -70,6 +84,10 @@
   "elbow": {
     "skin": ["anterior_region_of_elbow_L","posterior_region_of_elbow_L"],
     "deep": ["humerus_L","ulna_L","radius_L","extensor_carpi_radialis_brevis_L","brachioradialis_muscle_L","ulnar_nerve_L"]
+  },
+  "forearm": {
+    "skin": ["anterior_region_of_forearm_L","posterior_region_of_forearm_L","medial_border_of_forearm_L","lateral_border_of_forearm_L"],
+    "deep": ["radius_L","ulna_L","brachioradialis_muscle_L","flexor_carpi_radialis_L","extensor_digitorum_L","extensor_carpi_radialis_longus_L","median_nerve_L","ulnar_nerve_L","radial_nerve_L"]
   },
   "wrist-hand-l": {
     "skin": ["anterior_region_of_wrist_L","posterior_region_of_wrist_L","palm_L","dorsum_of_hand_L"],
@@ -117,11 +135,24 @@
   },
   "lower-back": {
     "skin": ["lumbar_region_L","lumbar_region_R"],
-    "deep": ["vertebra_l1","vertebra_l2","vertebra_l3","vertebra_l4","vertebra_l5","quadratus_lumborum_muscle_L","quadratus_lumborum_muscle_R","iliocostalis_lumborum_muscle_L","iliocostalis_lumborum_muscle_R","multifidus_lumborum_muscle_L","multifidus_lumborum_muscle_R"]
+    "deep": ["vertebra_l1","vertebra_l2","vertebra_l3","vertebra_l4","vertebra_l5","quadratus_lumborum_muscle_L","quadratus_lumborum_muscle_R","iliocostalis_lumborum_muscle_L","iliocostalis_lumborum_muscle_R","multifidus_lumborum_muscle_L","multifidus_lumborum_muscle_R"],
+    "pick": ["vertebral_region_L","vertebral_region_R"]
+  },
+  "sacrum": {
+    "skin": ["sacral_region_L","sacral_region_R"],
+    "deep": ["sacrum","coccyx","gluteus_maximus_muscle_L","gluteus_maximus_muscle_R"]
   },
   "buttock": {
     "skin": ["gluteal_region_L"],
     "deep": ["gluteus_maximus_muscle_L","gluteus_medius_muscle_L","piriformis_muscle_L","sciatic_nerve_L","hip_bone_L"]
+  },
+  "hip": {
+    "skin": ["hip_region_L"],
+    "deep": ["hip_bone_L","femur_L","gluteus_medius_muscle_L","gluteus_minimus_muscle_L","iliotibial_tract_L"]
+  },
+  "thigh-front": {
+    "skin": ["anterior_region_of_thigh_L"],
+    "deep": ["femur_L","rectus_femoris_muscle_L","vastus_lateralis_muscle_L","vastus_medialis_muscle_L","vastus_intermedius_muscle_L","sartorius_muscle_L","femoral_nerve_L","lateral_femoral_cutaneous_nerve_L"]
   },
   "thigh-back": {
     "skin": ["posterior_region_of_thigh_L"],
@@ -130,6 +161,14 @@
   "knee": {
     "skin": ["anterior_region_of_knee_L"],
     "deep": ["patella_L","femur_L","tibia_L"]
+  },
+  "knee-back": {
+    "skin": ["posterior_region_of_knee_L","popliteal_fossa_L"],
+    "deep": ["femur_L","tibia_L","popliteus_muscle_L","medial_head_of_gastrocnemius_L","lateral_head_of_gastrocnemius_L","semimembranosus_muscle_L","long_head_of_biceps_femoris_L","tibial_nerve_L","common_fibular_nerve_L"]
+  },
+  "shin": {
+    "skin": ["anterior_region_of_leg_L"],
+    "deep": ["tibia_L","fibula_L","tibialis_anterior_muscle_L","extensor_digitorum_longus_L","deep_fibular_nerve_L"]
   },
   "calf": {
     "skin": ["posterior_region_of_leg_L"],

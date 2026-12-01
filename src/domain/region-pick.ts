@@ -21,8 +21,8 @@ const mirrorName = (name: string) => name.replace(/_([LR])$/, (_, side: string) 
 
 /**
  * The region under a point on the skin. The skin mesh that was hit decides when region-binding.json binds it to a
- * candidate region (lumbar_region_L belongs to both the left flank and the lower back, so the nearer anchor of those
- * wins); otherwise the nearest anchor wins if it is within reach of the point. Distances are scaled by each region's
+ * candidate region, as skin or as a shared `pick` strip (lumbar_region_L belongs to both the left flank and the lower
+ * back, and the spine's midline strip to the upper, middle and lower back, so the nearer anchor of those wins); otherwise the nearest anchor wins if it is within reach of the point. Distances are scaled by each region's
  * radius, floored so a thin strip like the inner arm still wins clicks near it.
  */
 export function regionAtPoint(
@@ -39,8 +39,9 @@ export function regionAtPoint(
   };
   const bound = skinMesh
     ? candidates.filter((id) => {
-        const skin = regions[id].skin;
-        return skin.includes(skinMesh) || (!SIDED.has(id) && skin.includes(mirrorName(skinMesh)));
+        const { skin, pick } = regions[id];
+        const binds = (name: string) => skin.includes(name) || pick.includes(name);
+        return binds(skinMesh) || (!SIDED.has(id) && binds(mirrorName(skinMesh)));
       })
     : [];
   // Unbound skin can only fall to a region on the same face of the body: a click on the front of the thigh is not the
