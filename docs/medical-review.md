@@ -4,7 +4,7 @@
 
 请审核医生逐条确认：每条打勾表示内容正确、适合给普通读者看；不正确的请在条目后写明改法。“需确认的说明”是编写时记录的存疑点，不在网站上显示；“立即就医信号”和“尽快就医”会原样显示在疾病页上。
 
-共 3 种疾病、26 种疼痛类型、2 项体征。
+共 3 种疾病、26 种疼痛类型、10 项体征。
 
 ## 3. 消化道
 
@@ -440,33 +440,289 @@
 
 ### 血压（`blood-pressure`）
 
-分段依据：美国心脏协会血压分级
+分段依据：分段依据：《中国高血压防治指南（2024 年修订版）》的诊室血压分级；低血压一档用美国心脏协会的常用界值，高血压急症按中国指南和美国心脏协会的共同说法。
 
 **分段与感受**
 
-- [ ] 正常（美国心脏协会分级）（正常）：收缩压 < 120 且舒张压 < 80。感受：通常没有感觉
-- [ ] 血压偏高（偏高）：收缩压 120–129 且舒张压 < 80。感受：通常没有感觉
-- [ ] 高血压 1 期（高）：收缩压 130–139 或舒张压 80–89。感受：通常没有感觉
-- [ ] 高血压 2 期（高）：收缩压 ≥ 140 或舒张压 ≥ 90。感受：通常没有感觉
-- [ ] 高血压急症（危急）：收缩压 > 180 和/或舒张压 > 120，并伴有症状。感受：胸痛、气短、背痛、麻木或无力、视物改变、说话困难
+- [ ] 低血压（偏低）：收缩压 < 90 或舒张压 < 60。感受：头晕、恶心、乏力、晕倒、头痛、视物模糊、心慌、颈部或背部酸痛、意识混乱
+- [ ] 正常血压（正常）：收缩压 < 120 且舒张压 < 80。感受：通常没有感觉
+- [ ] 正常高值（偏高）：收缩压 120–139 和/或舒张压 80–89。感受：通常没有感觉
+- [ ] 1 级高血压（轻度）（高）：收缩压 140–159 和/或舒张压 90–99。感受：通常没有感觉、少数人有头痛、视物模糊或胸痛
+- [ ] 2 级高血压（中度）（高）：收缩压 160–179 和/或舒张压 100–109。感受：通常没有感觉、少数人有头痛、视物模糊或胸痛
+- [ ] 3 级高血压（重度）（高）：收缩压 ≥ 180 和/或舒张压 ≥ 110。感受：可能没有感觉、头痛、胸闷、鼻出血、烦躁不安
+- [ ] 高血压急症（危急）：血压突然明显升高（通常收缩压 > 180 和/或舒张压 > 120），并出现下面这些症状。感受：头痛、胸痛、背痛、气短、麻木或无力、视物改变、说话困难、恶心呕吐、意识模糊或抽搐
+
+**需确认的说明**
+
+- [ ] 中国指南阈值核对的是指南幻灯版（第 38 页分级表、诊断标准页、要点 3A 测量步骤、第 11 章高血压急症定义），托管在第三方 OSS 链接上；《中华高血压杂志》全文未打开。请确认幻灯版与期刊正文一致。
+- [ ] bands『低血压 < 90/60』来自美国心脏协会，中国指南幻灯版未见低血压数值界值。
+- [ ] bands『3 级高血压』的感受（头痛、胸闷、鼻出血、烦躁不安）取自中国指南对『高血压亚急症』的描述（血压显著升高但无靶器官损害），把它放在 3 级是编辑归类，请确认。
+- [ ] bands『1、2 级高血压』的『少数人有头痛、视物模糊或胸痛』来自 NHS，属编辑归类到这两级。
+- [ ] bands『高血压急症』的症状合并了美国心脏协会的列表和中国指南『可疑高血压急症评价表』中的头痛、恶心呕吐、胸/背痛；原调研写的『一侧肢体麻木或无力』『剧烈头痛』『意识模糊』在已打开的来源中没有逐字出现，改成了『麻木或无力』『头痛』，删去了『意识模糊』。
+- [ ] 已删除：原调研家庭血压『早晚各测，每次 2–3 遍，连续 7 天，去掉第 1 天取后 6 天平均』的方案，幻灯版只写『连续 5–7 天』，未见具体方案。
+- [ ] 已删除：三星手表『光学传感器（PPG）推算血压』的原理说明和『2026 年 3 月 31 日起在美国推出』，三星支持页未写原理和上市日期；该页一处还写美国不能用此功能监测血压，与正文矛盾，在国内是否提供也未核实。measuresDirectly 设为 false 是基于『需袖带校准』的编辑判断。
+- [ ] 已删除：华为 WATCH D2『准确性数据主要来自厂商』一句（未打开准确性资料）；Apple 高血压通知『2025 年 9 月获 FDA 510(k)』（未查 FDA 数据库）；『Apple 健康 App 血压记录』单独一条（并入高血压通知说明）。
+- [ ] Apple 高血压通知：支持页写明 Series 12 和 Ultra 4 在部分地区仍在等待监管批准，但没有写『不给出血压数值』；『不测血压』是根据支持页只描述通知、不描述读数得出的。
+- [ ] regions 映射（低血压的颈背痛 -> neck、upper-back；心慌 -> chest-center；鼻出血 -> face-jaw）为编辑归类。
 
 **来源**
 
+- 中国高血压防治指南（2024年修订版）（中华高血压杂志 2024;32(7)，指南幻灯版）: https://umed.oss-cn-hangzhou.aliyuncs.com/other/guideline_2024.pdf
+- 新华网：《中国高血压防治指南（2024年修订版）》正式发布: https://www.news.cn/health/20240812/32ac2d4a596d4efa91f468040022103d/c.html
 - American Heart Association: Understanding Blood Pressure Readings: https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings
-- Apple Support: Hypertension notifications on your Apple Watch: https://support.apple.com/117296
+- American Heart Association: Low Blood Pressure - When Blood Pressure Is Too Low: https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/low-blood-pressure-when-blood-pressure-is-too-low
+- MSD Manual Professional Edition: Orthostatic Hypotension: https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/orthostatic-hypotension
+- 默沙东诊疗手册大众版：高血压: https://www.msdmanuals.cn/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure
+- NHS: High blood pressure (hypertension): https://www.nhs.uk/conditions/high-blood-pressure/
+- Apple Support: Hypertension notifications on Apple Watch: https://support.apple.com/117296
+- Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
+- Apple（中国大陆）：比较 Apple Watch 机型: https://www.apple.com.cn/watch/compare/
+- 华为：HUAWEI WATCH D2 腕部血压记录仪: https://consumer.huawei.com/cn/wearables/watch-d2/
+- Samsung US Support: Galaxy Watch blood pressure measurement: https://www.samsung.com/us/support/answer/ANS10010530/
 
 ### 心率（`heart-rate`）
 
-分段依据：成人静息心率
+分段依据：分段依据：美国国家医学图书馆 MedlinePlus 的成人静息心率范围（60–100 次/分，训练有素的运动员 40–60 次/分），快慢的界值与美国心脏协会一致。
 
 **分段与感受**
 
-- [ ] 训练有素的运动员（正常）：静息 40–60。感受：无
-- [ ] 成人正常静息心率（正常）：静息 60–100。感受：无
-- [ ] 静息心率持续偏快（偏高）：静息时持续 > 100。感受：无
-- [ ] 静息心率持续偏慢（非运动员）（偏低）：静息时持续 < 60。感受：无
+- [ ] 静息心率偏慢（非运动员）（偏低）：静息时 < 60。感受：乏力、头晕、意识混乱、晕倒或快要晕倒、气短、运动时容易累、胸痛
+- [ ] 训练有素的运动员（正常）：静息 40–60。感受：通常没有感觉
+- [ ] 成人正常静息心率（正常）：静息 60–100。感受：通常没有感觉
+- [ ] 静息心率偏快（偏高）：静息时 > 100。感受：心跳很快，可能一阵一阵、胸口扑腾或怦怦跳、颈部搏动明显、乏力、胸部不适、呼吸困难、头晕、出汗、晕倒或快要晕倒、恶心
+
+**需确认的说明**
+
+- [ ] bands 中运动员 40–60 和非运动员 < 60 两档有重叠，按来源原样保留；美国心脏协会说运动员『有时』低于 60，没有说一定没有问题。
+- [ ] bands『静息心率偏快』的感受来自美国心脏协会对室上性和室性心动过速的症状列表，没有区分类型；『偏慢』的感受来自美国心脏协会心动过缓页。
+- [ ] 已删除：原调研『< 40 次/分或伴症状时需就医』的分档（未找到来源）；Apple 高/低心率通知『静止至少 10 分钟后』的触发条件和 120/40 次/分示例阈值（本次打开的 Apple 支持页未写）。
+- [ ] 已删除：『其他智能手表/手环（华为、小米、Garmin、Fitbit）』一条和『剧烈运动、佩戴松动、纹身、低温时误差增大』的说法，未打开来源。
+- [ ] 已删除：『上臂式电子血压计测压时显示脉率』一条和指夹式血氧仪『房颤时脉率可能低于真实心率（脉搏短绌）』，未找到来源。
+- [ ] regions 映射（正常心率的摸脉位置 wrist-hand-l、throat；心慌 -> chest-center、chest-l；颈部搏动 -> throat）为编辑归类。
 
 **来源**
 
 - MedlinePlus: Pulse: https://medlineplus.gov/ency/article/003399.htm
+- American Heart Association: Tachycardia - Fast Heart Rate: https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate
+- American Heart Association: Bradycardia - Slow Heart Rate: https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/bradycardia--slow-heart-rate
 - Apple Support: Heart health notifications on your Apple Watch: https://support.apple.com/en-us/120276
+- MedlinePlus: Pulse Oximetry: https://medlineplus.gov/lab-tests/pulse-oximetry/
+
+### 心律（房颤）（`heart-rhythm`）
+
+分段依据：分段依据：Apple Watch 心电图 App 的结果分类（窦性心律、房颤）和 NHS 房颤页的症状与急救提示。
+
+**分段与感受**
+
+- [ ] 窦性心律（正常）：心跳规整，心率 50–100 次/分。感受：通常没有感觉
+- [ ] 心房颤动（房颤）（高）：心跳不规律；心电图 App 判为房颤。感受：部分人没有任何感觉、脉搏不规律、突然心慌：心跳快、扑腾、漏跳，持续几秒到几分钟、心率超过 100 次/分、疲倦、运动吃力、胸痛或胸闷、气短、头晕或快要晕倒
+- [ ] 房颤伴急症症状（危急）：心跳快或不规律，同时出现下面任一症状。感受：胸痛、气短、出汗、恶心或呕吐、晕倒或头晕、剧烈头痛、一侧身体无力或麻木、视物模糊或看不见、意识混乱或说话困难
+
+**需确认的说明**
+
+- [ ] bands 用的是 Apple 心电图 App 的分类和 NHS 症状，不是医学指南的分级；『窦性心律 50–100 次/分』取自 Apple 对结果的说明。
+- [ ] bands『房颤伴急症症状』整体取自 NHS 的拨打急救条件；原调研的『房颤并发脑卒中』一档改为这一档，删去了『一侧面部下垂』（NHS 该页未列）。
+- [ ] 已删除：心电图 App 和心律不齐通知『FDA 2018 年 De Novo 许可』（未查 FDA 数据库）。
+- [ ] 已删除：『其他品牌手表 ECG/PPG 房颤提示（华为、Samsung、Fitbit、Withings）』和『带房颤筛查的上臂式血压计』两条，未打开来源。
+- [ ] 已删除：『心电图上 P 波消失』等心电图定义，未打开来源。
+- [ ] regions 映射（脉搏不规律 -> wrist-hand-l；一侧无力麻木 -> whole-body；视物模糊 -> eye）为编辑归类。
+
+**来源**
+
+- NHS: Atrial fibrillation: https://www.nhs.uk/conditions/atrial-fibrillation/
+- Apple Support: Take an ECG with the ECG app on Apple Watch: https://support.apple.com/en-us/120278
+- Apple Support: Heart health notifications on your Apple Watch: https://support.apple.com/en-us/120276
+- Apple Support: Track your AFib History with Apple Watch: https://support.apple.com/en-us/108375
+- Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
+- Apple（中国大陆）：比较 Apple Watch 机型: https://www.apple.com.cn/watch/compare/
+
+### 血氧饱和度（`spo2`）
+
+分段依据：分段依据：美国国家医学图书馆 MedlinePlus 脉搏血氧检测页（正常 95%–100%，≤ 92% 联系医生，≤ 88% 立即就医）。
+
+**分段与感受**
+
+- [ ] 需要立即就医（危急）：≤ 88%。感受：嘴唇、指甲或脸发青发紫、呼吸困难或气短、胸痛或胸闷、心跳快
+- [ ] 偏低，联系医生（偏低）：89%–92%。感受：嘴唇、指甲或脸发青发紫、呼吸困难或气短、胸痛或胸闷、心跳快
+- [ ] 低于正常范围（偏低）：93%–94%。感受：无
+- [ ] 正常（正常）：95%–100%。感受：通常没有感觉
+
+**需确认的说明**
+
+- [ ] bands『93%–94% 低于正常范围』是根据 MedlinePlus『正常 95%–100%』推出来的，来源没有给这一档单独的处理建议，feelings 留空；请医生决定是否补充处理建议。
+- [ ] 已删除：原调研『91%–94% 偏低』分档、『≤ 90% 低氧血症』和『< 85% 严重低氧』分档（WHO 手册未打开，91–94 与 < 85 无统一出处），改用 MedlinePlus 的 92% 和 88% 两个处理界值。
+- [ ] 已删除：低氧感受中的『头痛』『烦躁或意识模糊』『嗜睡』，MedlinePlus 只列了发绀、气短、胸痛胸闷、心跳快。
+- [ ] 已删除：『其他智能手表/戒指，反射式 PPG，准确性低于指夹式』一条，未打开来源。
+- [ ] Apple 血氧 App measuresDirectly 设为 true（光学测量血氧本身），但 Apple 声明非医疗用途；请确认这样标注是否合适。
+- [ ] regions 映射（发绀 -> face-jaw、wrist-hand；胸闷心跳快 -> chest-center、chest-l）为编辑归类。
+
+**来源**
+
+- MedlinePlus: Pulse Oximetry: https://medlineplus.gov/lab-tests/pulse-oximetry/
+- Apple Support: How to use the Blood Oxygen app on Apple Watch: https://support.apple.com/en-us/120358
+- Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
+- Apple（中国大陆）：比较 Apple Watch 机型: https://www.apple.com.cn/watch/compare/
+
+### 体温（`body-temperature`）
+
+分段依据：分段依据：《诊断学》教材以口腔温度划分的发热分度；低体温一档用 NHS 的界值（体温低于 35℃）。
+
+**分段与感受**
+
+- [ ] 低体温（危急）：体温 < 35.0。感受：打寒战、皮肤苍白、发冷、发干、嘴唇或皮肤发青发灰、疲倦、严重时口齿不清、呼吸变慢、意识混乱
+- [ ] 正常（口温）（正常）：36.3–37.2。感受：通常没有感觉
+- [ ] 低热（偏高）：口温 37.3–38.0。感受：感觉发热或发冷、打寒战
+- [ ] 中等度热（高）：口温 38.1–39.0。感受：胸口或后背摸起来比平时热、忽冷忽热或打寒战、出汗、皮肤发热发红
+- [ ] 高热（高）：口温 39.1–41.0。感受：胸口或后背摸起来比平时热、忽冷忽热或打寒战、出汗、皮肤发热发红
+- [ ] 超高热（危急）：口温 > 41.0。感受：胸口或后背摸起来比平时热、皮肤发热发红
+
+**需确认的说明**
+
+- [ ] 发热分度来源是掌阅上的《诊断学》（詹华奎 主编）电子书章节，页面未显示版次和出版社；原调研引用的人卫第 9 版《诊断学》原文未取得。两者数值一致，请确认引用哪本教材。
+- [ ] bands『低体温 < 35℃』来自 NHS，指的是体温而非口温，和其余各档的口温口径不同；severity 设为 critical 是因为 NHS 建议怀疑低体温时直接去急诊。
+- [ ] bands 发热各档的感受来自 NHS 对 38℃ 及以上发烧的描述，分配到中等度热、高热、超高热是编辑归类；低热一档用的是 NHS『低于 38℃ 也可能发烧』那句。
+- [ ] 已删除：原调研各档的『乏力』『头痛』『全身肌肉酸痛』『口干』『心跳加快』『呼吸加快』『烦躁』『儿童热性惊厥』，以及超高热的『谵妄、意识障碍、抽搐』，已打开的来源未列。超高热 severity 设为 critical 属编辑判断，请医生确认并考虑补回神经系统症状。
+- [ ] 已删除：『额温、耳温受环境与操作影响较大』和『智能戒指（如 Oura）夜间皮肤温度偏差』，未打开来源。
+- [ ] 苹果功能可用性页面未单独列出手腕温度；国行比较页列有『手腕温度感应』。
+
+**来源**
+
+- 《诊断学》（詹华奎 主编）：发热（掌阅电子书）: https://s.zhangyue.com/read?bid=13013882&cid=36
+- NHS: Hypothermia: https://www.nhs.uk/conditions/hypothermia/
+- NHS: High temperature (fever) in adults: https://www.nhs.uk/symptoms/fever-in-adults/
+- Apple Support: Track your nightly wrist temperature changes with Apple Watch: https://support.apple.com/en-us/102674
+- Apple Support: Track your overnight and daytime vitals with Apple Watch: https://support.apple.com/120142
+- Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
+
+### 血糖（`blood-glucose`）
+
+分段依据：分段依据：中华医学会《中国糖尿病防治指南（2024 版）》的糖代谢状态分类（采用 WHO 1999 标准）、糖尿病诊断标准和低血糖分级，数值为静脉血浆葡萄糖。
+
+**分段与感受**
+
+- [ ] 3 级低血糖（严重）（危急）：不看具体数值：出现意识或行为改变，需要别人帮助处理。感受：神志改变、抽搐、昏迷
+- [ ] 2 级低血糖（偏低）：< 3.0。感受：心悸、出汗、手抖、头晕、神志改变、思考和判断变慢
+- [ ] 1 级低血糖（用降糖药的糖尿病患者）（偏低）：3.0–3.9（不含 3.9）。感受：心悸、焦虑、出汗、头晕、手抖、饥饿感
+- [ ] 正常空腹血糖（正常）：空腹 3.9–6.1（不含 6.1），且糖负荷后 2 小时 < 7.8。感受：通常没有感觉
+- [ ] 空腹血糖受损（糖尿病前期）（偏高）：空腹 6.1–7.0（不含 7.0），且糖负荷后 2 小时 < 7.8。感受：无
+- [ ] 糖尿病（高）：空腹 ≥ 7.0；或糖负荷后 2 小时 ≥ 11.1；或有典型症状时随机血糖 ≥ 11.1。感受：烦渴、喝水多、尿多、吃得多、不明原因体重下降、视力模糊
+- [ ] 高血糖危象（酮症酸中毒、高渗状态）（危急）：血糖明显升高（高渗状态 ≥ 33.3；酮症酸中毒时血糖常 ≥ 11.1 并有酮体升高）。感受：食欲差、恶心呕吐、腹痛、头痛、烦躁、嗜睡、呼吸深而大，呼气有烂苹果味、严重时尿少、皮肤发干、意识不清
+
+**需确认的说明**
+
+- [ ] 中国糖尿病指南全文 PDF 托管在 files.sciconf.cn，已打开并核对表 2（糖代谢状态分类）、表 3（诊断标准）、低血糖分级表、DKA 和 HHS 诊断标准。
+- [ ] bands 低血糖各级的感受：指南只把症状分成交感神经兴奋（心悸、焦虑、出汗、头晕、手抖、饥饿感）和中枢神经症状（神志改变、认知障碍、抽搐、昏迷），没有按级别对应；按级别分配是编辑归类。
+- [ ] bands『高血糖危象』的界值：高渗状态 ≥ 33.3 是指南诊断标准之一；酮症酸中毒的诊断还需要血酮/尿酮和血 pH 或碳酸氢根，这里只写了血糖部分。原调研写的『酮症酸中毒血糖常 > 13.9』已改为指南的 ≥ 11.1。
+- [ ] 已删除：『非糖尿病者低血糖诊断线 < 2.8』，来源只有澎湃号转载的公众号文章，本次打开的 2024 版指南中没找到这一界值。请医生确认是否补回。
+- [ ] 已删除：『mg/dL = mmol/L × 18』的换算和 ADA 低血糖分级的 mg/dL 数值（ADA 资料本次未打开；指南分级与 ADA 一致）。
+- [ ] 已删除：低血糖『夜间噩梦、晨起头痛』『面色苍白』和糖尿病『多数早期无感觉』，未在已打开来源中找到。
+- [ ] 已删除：CGM 品牌名（Dexcom、FreeStyle Libre、硅基动感、三诺）和『组织间液比血糖滞后几分钟』，未打开来源。
+- [ ] 空腹血糖受损一档 feelings 留空：来源未描述感受。
+- [ ] regions 映射（口渴 -> throat；尿多 -> suprapubic；饥饿 -> epigastrium；呼吸深大 -> chest-center）为编辑归类。
+
+**来源**
+
+- 中华医学会糖尿病学分会：中国糖尿病防治指南（2024版）（中华糖尿病杂志 2025;17(1):16-139）: https://files.sciconf.cn/master/50/33230/202501/20250120111901_47273.pdf
+- FDA: Do Not Use Smartwatches or Smart Rings to Measure Blood Glucose Levels (Safety Communication, 2024-02-21): https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication
+
+### 呼吸频率（`respiratory-rate`）
+
+分段依据：分段依据：美国国家医学图书馆 MedlinePlus 的成人静息呼吸频率（12–20 次/分）。
+
+**分段与感受**
+
+- [ ] 呼吸过慢（偏低）：静息时 < 12。感受：头晕、极度疲倦、活动时很快就累、气短、无力、胸痛、意识混乱
+- [ ] 正常（正常）：静息 12–20。感受：通常没有感觉
+- [ ] 呼吸过快（偏高）：静息时 > 20。感受：呼吸又快又浅
+- [ ] 呼吸过快伴危险信号（危急）：呼吸快，同时出现下面任一情况。感受：皮肤、指甲、牙龈、嘴唇或眼周发青发灰、胸痛、每次吸气时胸壁往里凹、发热、呼吸费力、以前从没这样快过、症状越来越重
+
+**需确认的说明**
+
+- [ ] bands『呼吸过慢 < 12』：MedlinePlus 只给了正常范围 12–20；克利夫兰医学中心说低于正常范围（如 18–50 岁低于 12）可能是呼吸过慢，但它把呼吸过慢定义为『相对年龄和活动水平异常地慢』，没有固定界值。
+- [ ] bands『呼吸过快伴危险信号』取自 MedlinePlus 的拨打急救条件。
+- [ ] 已删除：原调研『> 24–30 次/分常提示病情较重』（早期预警评分切点，未找到来源）和呼吸过速感受中的『说话断续』『颈部辅助呼吸肌用力』。
+- [ ] 已删除：Apple 呼吸频率『通过加速度计估计』（Apple 页面未写原理）和支持机型列表（未在已打开页面核对）；『其他手表、戒指、床垫式睡眠监测』一条，未打开来源。
+- [ ] 已删除：『常见于镇静药、颅内压增高』，克利夫兰页面未列镇静药；改为该页列出的病因。
+- [ ] Apple 呼吸频率 measuresDirectly 设为 true 是编辑判断（它记录的是呼吸次数本身，但原理未公开）。
+- [ ] regions 映射为编辑归类。
+
+**来源**
+
+- MedlinePlus: Rapid shallow breathing: https://medlineplus.gov/ency/article/007198.htm
+- Cleveland Clinic: Bradypnea: https://my.clevelandclinic.org/health/symptoms/24832-bradypnea
+- Apple Support: Track your sleep with Apple Watch: https://support.apple.com/guide/watch/track-your-sleep-apd830528336/26/watchos/26
+- Apple Support: Track your overnight and daytime vitals with Apple Watch: https://support.apple.com/120142
+
+### 心率变异性（`hrv`）
+
+分段依据：不分人群界值：HRV 因人而异，并随年龄下降，按克利夫兰医学中心的说明只和自己过去的数值比较。
+
+**分段与感受**
+
+- [ ] 和自己的基线比较（正常）：没有统一的正常值；看自己一段时间的趋势。感受：HRV 本身没有感觉
+
+**需确认的说明**
+
+- [ ] 克利夫兰医学中心页面给出了 24 小时记录的心跳间期标准差（SDNN）参考值：< 50 ms 不健康，50–100 ms 受损，> 100 ms 健康。手表的短时读数与 24 小时记录不同，本条未采用这组数值；请医生判断是否以说明形式补充。
+- [ ] 已删除：unit 中『Apple 使用 SDNN，多数其他品牌使用 RMSSD』，已打开的 Apple 页面未写算法。
+- [ ] 已删除：『Garmin、华为、Oura、WHOOP 等用 HRV 推算压力或恢复分数』一条，未打开来源。
+- [ ] 已删除：『常与饮酒、生病初期同时出现』，克利夫兰页面未提饮酒和生病。
+- [ ] Apple HRV measuresDirectly 设为 true 是编辑判断；克利夫兰页面说腕戴设备通常不够灵敏。
+- [ ] 单一 band 的 severity 设为 normal 只表示『比较方法』，不代表任何读数正常。
+
+**来源**
+
+- Cleveland Clinic: Heart Rate Variability (HRV): https://my.clevelandclinic.org/health/symptoms/21773-heart-rate-variability-hrv
+- Apple Support: Track your overnight and daytime vitals with Apple Watch: https://support.apple.com/120142
+
+### 睡眠呼吸暂停（`sleep-breathing`）
+
+分段依据：分段依据：默沙东诊疗手册专业版的阻塞性睡眠呼吸暂停严重程度分级（AHI）。
+
+**分段与感受**
+
+- [ ] 未达到诊断标准（正常）：AHI < 5。感受：通常没有感觉
+- [ ] 轻度（偏高）：AHI 5–15（不含 15）。感受：打鼾、睡醒后仍觉得没休息好、白天疲倦、犯困
+- [ ] 中度（高）：AHI 15–30。感受：打鼾响亮、睡眠中憋醒、喘气，或同床的人看到呼吸停顿、难以维持睡眠、白天困倦、注意力不集中、早上起来嗓子痛、口干或头痛
+- [ ] 重度（高）：AHI > 30。感受：打鼾响亮、睡眠中憋醒、喘气，或同床的人看到呼吸停顿、难以维持睡眠、白天困倦、注意力不集中、早上起来嗓子痛、口干或头痛
+
+**需确认的说明**
+
+- [ ] AHI 分级原调研引用 AASM（未打开），现改为默沙东专业版；默沙东写法为轻度 ≥ 5 且 < 15、中度 ≥ 15 且 ≤ 30、重度 > 30，本条按此写。中国成人 OSA 指南未打开。
+- [ ] bands 各级感受：默沙东列的是 OSA 的一般症状，没有按严重程度对应；轻、中、重各档的分配是编辑归类。『AHI < 5 未达到诊断标准』是由诊断界值推出的。
+- [ ] 重度 severity 设为 high 而非 critical：重度 OSA 本身不属于急症，属编辑判断。
+- [ ] 已删除：『夜尿增多』『开车开会时也会睡着』『夜间血氧反复下降』『晨起血压高』『心悸』，默沙东该页未列。
+- [ ] 已删除：Apple 通知『30 天内至少 10 晚升高时通知』的说法，Apple 页面实际写的是每 30 天至少戴表睡 10 晚，以及『持续』升高时通知；已按 Apple 原文改写。
+- [ ] 已删除：『Samsung Galaxy Watch 睡眠呼吸暂停功能，2024 年获 FDA De Novo 授权』（来自记忆，未核实）；Apple 通知『FDA 2024 年 9 月许可』（未查 FDA 数据库）；『夜间连续记录型指夹血氧仪（ODI）』一条（未找到来源）。
+- [ ] regions 映射为编辑归类。
+
+**来源**
+
+- 默沙东诊疗手册专业版：阻塞性睡眠呼吸暂停: https://www.msdmanuals.cn/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea
+- Apple Support: Sleep apnoea notifications on Apple Watch: https://support.apple.com/en-gb/120031
+- Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
+- Apple（中国大陆）：比较 Apple Watch 机型: https://www.apple.com.cn/watch/compare/
+
+### 体重与体重指数（`body-weight`）
+
+分段依据：分段依据：国家卫生行业标准 WS/T 428—2013《成人体重判定》的 BMI 分类。
+
+**分段与感受**
+
+- [ ] 低体重（偏低）：BMI < 18.5。感受：无
+- [ ] 正常体重（正常）：18.5 ≤ BMI < 24.0。感受：通常没有感觉
+- [ ] 超重（偏高）：24.0 ≤ BMI < 28.0。感受：无
+- [ ] 肥胖（高）：BMI ≥ 28.0。感受：气短、活动不便、非常疲倦、关节痛和背痛、打鼾、情绪低落
+
+**需确认的说明**
+
+- [ ] BMI 和腰围界值核对的是国家卫生健康委卫生标准网的科普海报（2025 年世界标准日），海报注明参考 WS/T 428—2013；标准原文未打开。
+- [ ] bands『肥胖』的感受来自 NHS 肥胖页，原调研的『长期可致膝痛、腰痛、打鼾、活动后气短』大体一致；把『关节痛』映射到 knee 是编辑归类。
+- [ ] bands『低体重』『超重』feelings 留空：已删除原调研低体重的『乏力、怕冷、易疲劳』，未找到来源；超重没有来源描述感受。
+- [ ] 已删除：『智能体脂秤（生物电阻抗估计体脂率，受饮水、进食、出汗影响大）』和『带电极的智能秤（如 Withings Body Scan）』两条，未打开可靠来源。
+- [ ] 原调研写『超重 24.0–27.9』，标准写法是 24.0 ≤ BMI < 28.0，已按标准写法。
+
+**来源**
+
+- 国家卫生健康委卫生标准网：健康体重管理相关标准（含 WS/T 428—2013《成人体重判定》）: https://wsbz.nhc.gov.cn/wsbzw/upload/news/0c786e8e45394fdb9e471f02bf48cbcc.pdf
+- NHS: Obesity: https://www.nhs.uk/conditions/obesity/
