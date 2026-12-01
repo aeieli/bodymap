@@ -1,10 +1,21 @@
 import { search, type SearchEntry, type SearchKind } from '../domain/search';
 import { fill } from '../i18n/format';
+import { gradeBloodPressure, parseBloodPressure } from '../lib/blood-pressure';
 
 // Layout writes the search box's strings for the page's language into #search-strings.
 interface SearchStrings {
   kinds: Record<SearchKind, string>;
   empty: string;
+  /** label is a template with {reading} and {band}; bands are the blood pressure page's band labels in order. */
+  bloodPressure: { label: string; kind: string; bands: string[]; href: string };
+}
+
+/** One row of the result list. */
+interface Hit {
+  label: string;
+  kind: string;
+  hint: string;
+  href: string;
 }
 const strings = JSON.parse(document.getElementById('search-strings')?.textContent ?? '{}') as SearchStrings;
 
@@ -15,7 +26,19 @@ function index(): SearchEntry[] {
   return entries;
 }
 
-function option(entry: SearchEntry, id: string): HTMLLIElement {
+const hitOf = (entry: SearchEntry): Hit => ({ label: entry.label, kind: strings.kinds[entry.kind], hint: entry.hint, href: entry.href });
+
+// A typed reading like 150/95 is answered on the spot: which band it falls in, opening the blood pressure page on it.
+function readingHit(text: string): Hit | null {
+  const reading = parseBloodPressure(text);
+  if (!reading) return null;
+  const { band } = gradeBloodPressure(reading);
+  const shown = `${reading.systolic}/${reading.diastolic}`;
+  const bp = strings.bloodPressure;
+  return { label: fill(bp.label, { reading: shown, band: bp.bands[band] ?? '' }), kind: bp.kind, hint: '', href: `${bp.href}?reading=${shown}` };
+}
+
+function option(entry: Hit, id: string): HTMLLIElement {
   const item = document.createElement('li');
   item.role = 'option';
   item.id = id;
@@ -30,7 +53,7 @@ function option(entry: SearchEntry, id: string): HTMLLIElement {
   label.textContent = entry.label;
   const kind = document.createElement('span');
   kind.className = 'kind';
-  kind.textContent = strings.kinds[entry.kind];
+  kind.textContent = entry.kind;
   main.append(label, kind);
   link.append(main);
   if (entry.hint) {
@@ -48,7 +71,7 @@ export function mountSearch(root: HTMLElement): void {
   const input = root.querySelector('input')!;
   const list = root.querySelector<HTMLUListElement>('[role="listbox"]')!;
   const form = root.closest('form');
-  let results: SearchEntry[] = [];
+  let results: Hit[] = [];
   let active = -1;
 
   const setActive = (next: number) => {
@@ -67,7 +90,8 @@ export function mountSearch(root: HTMLElement): void {
 
   const render = () => {
     const text = input.value.trim();
-    results = search(index(), text);
+    const reading = readingHit(text);
+    results = [...(reading ? [reading] : []), ...search(index(), text).map(hitOf)];
     list.replaceChildren();
     if (!text) return close();
     if (results.length === 0) {

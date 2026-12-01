@@ -72,15 +72,15 @@ const alongside = page.alongside.map(({ item, count }) => ({
   <LandingShell crumbs={crumbs} heading={seo(locale).departmentHeading(id)}>
     <p class="lede" slot="lede">{lede}</p>
 
-    <Block title={t.diseasesTitle(name)} intro={t.diseasesIntro}>
+    <Block title={t.diseasesTitle(name)}>
       <DiseaseRows rows={rows} />
     </Block>
 
-    <Block title={landing.symptomsTitle} intro={t.symptomsIntro}>
+    <Block title={landing.symptomsTitle}>
       <ChipLinks items={page.symptoms.map(({ item }) => ({ href: `/symptom/${item.id}/`, label: item.name }))} />
     </Block>
 
-    <Block title={t.examsTitle} intro={t.examsIntro}>
+    <Block title={t.examsTitle}>
       <LinkList items={examItems} />
     </Block>
 
@@ -99,7 +99,7 @@ const alongside = page.alongside.map(({ item, count }) => ({
       />
       {
         alongside.length > 0 && (
-          <Panel title={t.alongsideTitle} note={t.alongsideNote}>
+          <Panel title={t.alongsideTitle}>
             <LinkList items={alongside} />
           </Panel>
         )

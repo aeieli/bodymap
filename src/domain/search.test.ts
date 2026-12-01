@@ -65,4 +65,11 @@ describe('English search', () => {
     expect(searchTarget(english, 'heart attack')).toBe('/disease/myocardial-infarction/');
     expect(searchTarget(english, 'renal colic')).toBe('/disease/kidney-stone/');
   });
+
+  it('finds what a question is about when the whole question matches nothing', () => {
+    expect(searchTarget(english, 'what is colic')).toBe('/pain/colic/');
+    expect(searchTarget(english, 'what’s colic?')).toBe('/pain/colic/');
+    expect(searchTarget(english, 'What does referred pain mean?')).toBe('/pain/referred-pain/');
+    expect(search(english, 'what is the')).toEqual([]);
+  });
 });

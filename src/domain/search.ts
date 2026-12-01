@@ -77,8 +77,28 @@ function score(terms: readonly string[], query: string): number {
   return best;
 }
 
+// Words a question wraps around what it asks about (what is colic, what does referred pain mean).
+const QUESTION_WORDS = new Set(
+  'what whats is are was a an the does do did mean means meaning of i my me have has it its why how when should can could about define called'.split(' '),
+);
+
+function withoutQuestionWords(text: string): string {
+  return text
+    .replace(/['’]s\b/gi, '')
+    .split(/[\s?!.,;:'’]+/)
+    .filter((word) => word && !QUESTION_WORDS.has(word.toLowerCase()))
+    .join(' ');
+}
+
 /** Entries for what someone typed, closest first; symptoms before diseases before pain terms on equal closeness. */
 export function search(entries: readonly SearchEntry[], text: string, limit = 8): SearchEntry[] {
+  const hits = rank(entries, text, limit);
+  if (hits.length > 0) return hits;
+  const asked = withoutQuestionWords(text);
+  return asked && asked !== text.trim() ? rank(entries, asked, limit) : [];
+}
+
+function rank(entries: readonly SearchEntry[], text: string, limit: number): SearchEntry[] {
   const query = normalise(text);
   if (!query) return [];
   return entries

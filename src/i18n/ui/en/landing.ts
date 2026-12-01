@@ -74,17 +74,12 @@ export const landing: Dict['landing'] = {
       `${n} of the ${total} common conditions on this site can be seen in this department, and for ${firsts} of them it is the first choice.`,
     order: (departments: readonly string[]) => `Order to try: ${departments.join(' → ')}`,
     diseasesTitle: (department: string) => `${department}: common conditions`,
-    diseasesIntro:
-      'Next to each condition is how it relates to this department: go here first, or come here as well as to another department. The small text lists its common signs.',
-    symptomsIntro: 'Open a symptom to see which other conditions it may be linked to and which department to see.',
     examsTitle: 'Common tests',
-    examsIntro: 'Sorted by how many of these conditions use the test. Each one says which condition it checks for.',
     emergencyTitle: 'Call emergency services right away for these',
     skipClinicTitle: 'Skip the clinic and go to the emergency department for these',
     emergencyEmpty:
       'On this site, these conditions list no sign that means calling emergency services right away. If symptoms suddenly get worse, or something feels wrong, you can still go straight to the emergency department.',
     alongsideTitle: 'Other departments that see these conditions',
-    alongsideNote: 'A condition can often be seen in several departments. Sorted by how many conditions they share.',
     emergencyLink: 'What the emergency department sees',
   },
   exam: {

@@ -32,11 +32,10 @@ export const directory = {
     heading: '常见病目录',
     lede: (n: number) => `${n} 种家庭常见病，换一个角度找`,
     filter: '在目录中筛选',
-    placeholder: '病名或一个症状，如 胸痛',
+    placeholder: '在这页里筛选，如 胸痛',
     tabs: '分类方式',
     system: {
       label: '身体系统',
-      hint: (n: number) => `按器官系统分 ${n} 类，和默沙东诊疗手册大众版的章节一致`,
     },
     department: {
       label: '挂号科室',
@@ -61,9 +60,7 @@ export const directory = {
         [direct.length ? `直接测：${direct.join('、')}` : '', flags.length ? `只提示：${flags.join('、')}` : ''].filter(Boolean).join('；'),
       term: '看数值怎么分段',
     },
-    legend: '有要立即拨打 120 的信号',
     showAll: '显示全部',
-    redFlags: '有急症信号',
     noneBefore: '没有对得上的病。换个说法，或者去',
     noneLink: '按症状查',
     noneAfter: '。',

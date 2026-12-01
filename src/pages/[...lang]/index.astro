@@ -57,8 +57,11 @@ const firstSentence = (text: string) => sentences.segment(text)[Symbol.iterator]
 const readings = ['blood-pressure', 'heart-rhythm', 'spo2'].map((id) => {
   const vital = byId(vitals, id);
   const normal = normalBand(vital.bands);
-  const off = vital.bands.find((b) => b.severity === 'high' || b.severity === 'low');
-  return { vital, normal, off, devices: vital.devices.slice(0, 2) };
+  // The section asks what a high reading feels like, so a high band answers before a low one.
+  const off = vital.bands.find((b) => b.severity === 'high') ?? vital.bands.find((b) => b.severity === 'low');
+  // A device listed twice (it measures one thing and only flags another) shows once, by what it measures.
+  const devices = vital.devices.filter((d, i) => vital.devices.findIndex((other) => other.name === d.name) === i);
+  return { vital, normal, off, devices: devices.slice(0, 2) };
 });
 
 const emergencySigns = [
@@ -72,32 +75,6 @@ const signs = emergencySigns.map(([id, i]) => {
   return { text: withoutAside(disease.redFlags[i]!), disease };
 });
 
-const entries = [
-  {
-    href: '/find/',
-    title: t.terms.nav.region,
-    text: t.home.ways.region,
-    icon: '<circle cx="20" cy="12" r="4" fill="none" stroke="#1E78C2" stroke-width="1.8"/><path d="M13 30V20a7 7 0 0 1 14 0v10" fill="none" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"/><circle cx="23" cy="22" r="2.4" fill="#E0582B"/>',
-  },
-  {
-    href: '/find/?step=symptoms',
-    title: t.terms.nav.symptom,
-    text: t.home.ways.symptom,
-    icon: '<path d="M11 14h18M11 20h12M11 26h8" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"/><circle cx="27" cy="25" r="4" fill="none" stroke="#1E78C2" stroke-width="1.8"/><path d="M30 28l2.5 2.5" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"/>',
-  },
-  {
-    href: '/diseases/',
-    title: t.terms.nav.disease,
-    text: t.home.ways.disease(diseases.length),
-    icon: '<rect x="11" y="11" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"/><rect x="21" y="11" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"/><rect x="11" y="21" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"/><rect x="21" y="21" width="8" height="8" rx="2" fill="none" stroke="#1E78C2" stroke-width="1.8"/>',
-  },
-  {
-    href: '/pain/',
-    title: t.terms.nav.pain,
-    text: t.home.ways.pain(painTypes.length),
-    icon: '<path d="M10 22c3-6 6 6 9 0s6 6 9 0" fill="none" stroke="#E0582B" stroke-width="1.8" stroke-linecap="round"/><path d="M10 14h20" stroke="#1E78C2" stroke-width="1.8" stroke-linecap="round"/>',
-  },
-];
 ---
 
 <Layout
@@ -110,7 +87,6 @@ const entries = [
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="kicker">{t.home.kicker}</p>
           <h1>{t.home.heading.first}<span class="h1-rest"><br />{t.home.heading.rest}</span></h1>
           <p class="lede">
             {t.home.lede}
@@ -136,24 +112,6 @@ const entries = [
           <p class="hover-tip" data-hover-tip hidden></p>
           <p class="hint" data-hint>{t.home.hint}</p>
         </BodyViewer>
-      </div>
-    </section>
-
-    <section class="wrap block entries">
-      <h2>{t.home.waysHeading}</h2>
-      <div class="entry-grid">
-        {
-          entries.map((entry) => (
-            <a class="card entry" href={to(entry.href)}>
-              <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
-                <rect width="40" height="40" rx="12" fill="#E8F3FB" />
-                <Fragment set:html={entry.icon} />
-              </svg>
-              <span class="entry-title">{entry.title}</span>
-              <span class="entry-text">{entry.text}</span>
-            </a>
-          ))
-        }
       </div>
     </section>
 
@@ -263,6 +221,10 @@ const entries = [
 </script>
 
 <style>
+  :global(html[data-hero-search] .header-search) {
+    visibility: hidden;
+  }
+
   .hero {
     --hero-height: 560px;
     background: var(--wash);
@@ -282,14 +244,6 @@ const entries = [
     display: flex;
     flex-direction: column;
     gap: 24px;
-  }
-
-  .kicker {
-    margin: 0;
-    font-size: 14px;
-    font-weight: 600;
-    color: var(--link);
-    letter-spacing: 0.08em;
   }
 
   h1 {
@@ -380,12 +334,6 @@ const entries = [
     background: #ffffff;
   }
 
-  .hero :global(.hero-viewer .toolbar) {
-    left: 16px;
-    top: 16px;
-    bottom: auto;
-  }
-
   .region-card {
     position: absolute;
     right: 24px;
@@ -439,12 +387,13 @@ const entries = [
     pointer-events: none;
   }
 
+  /* Top left, where the finder shows its prompt; the view buttons stay bottom left as on every viewer. */
   .hint {
     position: absolute;
-    left: 24px;
-    bottom: 20px;
+    left: 20px;
+    top: 20px;
     margin: 0;
-    max-width: calc(100% - 100px);
+    max-width: calc(100% - 200px);
     font-size: 13px;
     color: var(--muted);
     pointer-events: none;
@@ -456,11 +405,6 @@ const entries = [
     display: flex;
     flex-direction: column;
     gap: 28px;
-  }
-
-  .entries {
-    padding-top: 72px;
-    padding-bottom: 24px;
   }
 
   .last {
@@ -507,30 +451,6 @@ const entries = [
   .card:hover {
     border-color: var(--hover-line);
     color: var(--ink);
-  }
-
-  .entry-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 16px;
-  }
-
-  .entry {
-    padding: 24px;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  .entry-title {
-    font-size: 18px;
-    font-weight: 600;
-  }
-
-  .entry-text {
-    font-size: 14px;
-    line-height: 1.7;
-    color: var(--text-2);
   }
 
   .symptom-grid,
@@ -723,7 +643,6 @@ const entries = [
     .hero-copy {
       gap: 16px;
     }
-    .kicker,
     .lede,
     .go,
     .popular {
@@ -744,7 +663,7 @@ const entries = [
     }
     .hint {
       left: 14px;
-      bottom: 16px;
+      top: 16px;
       font-size: 12px;
     }
     .block {
@@ -754,24 +673,6 @@ const entries = [
     }
     h2 {
       font-size: 20px;
-    }
-    .entry-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-    }
-    .entry {
-      padding: 16px;
-      gap: 6px;
-    }
-    .entry svg {
-      display: none;
-    }
-    .entry-title {
-      font-size: 16px;
-    }
-    .entry-text {
-      font-size: 13px;
-      line-height: 1.5;
     }
     .emergency {
       grid-template-columns: minmax(0, 1fr);

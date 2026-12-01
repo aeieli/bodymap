@@ -14,7 +14,7 @@ export const vital = {
     title: '身体数值：血压、心率、血氧多少算正常',
     description:
       '血压、心率、血氧、体温、血糖等身体数值多少算正常、怎么分段，偏高偏低时身上会有什么感觉；家里的血压计、血氧仪和智能手表哪些能直接测，哪些只能提示。',
-    lede: '血压高了会有什么感觉？手表能发现吗？每项数值按一个标准分段，中国指南优先；其他标准写在备注里，不混用。',
+    lede: '血压高了会有什么感觉？手表能发现吗？',
     bandCount: (count: number) => `${count} 个分段`,
     bandTitle: (label: string, range: string) => `${label}：${range}`,
     bandHidden: (label: string, severity: string) => `${label}（${severity}）`,
@@ -35,5 +35,15 @@ export const vital = {
     viewerLabel: (name: string) => `三维人体：${name}在所选分段时感觉出现的部位`,
     feltIn: (where: string) => `感觉出现在：${where}`,
     nothingFelt: '这个范围通常没有感觉',
+    /** The blood pressure page's own check: two numbers in, the band they fall in out. */
+    check: {
+      heading: '查查你的血压',
+      top: '高压（收缩压）',
+      bottom: '低压（舒张压）',
+      /** {reading} is like 150/95, {band} a band label. */
+      result: '{reading} 属于：{band}',
+      split: '两个数落在不同档时，按高的那一档算。',
+      invalid: '请再看一下读数：填整数，高压 60–300，低压 30–200，高压比低压大。',
+    },
   },
 };

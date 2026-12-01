@@ -18,8 +18,7 @@ interface HeroData {
   missing: string;
 }
 
-const DEMO: readonly RegionId[] = ['rlq', 'chest-center', 'head', 'lower-back'];
-const DEMO_MS = 4200;
+const EXAMPLE: RegionId = 'rlq';
 
 const figure = document.querySelector<HTMLElement>('figure.hero-viewer');
 const hero = JSON.parse(document.getElementById('hero-data')?.textContent ?? 'null') as HeroData | null;
@@ -31,7 +30,7 @@ if (figure && hero) {
   const hint = figure.querySelector<HTMLElement>('[data-hint]')!;
   const defaultHint = hint.textContent ?? '';
 
-  let shown: RegionId = 'rlq';
+  let shown: RegionId = EXAMPLE;
   const show = (region: RegionId) => {
     const info = cards[region];
     if (!info) return;
@@ -44,18 +43,8 @@ if (figure && hero) {
   onSexChange(() => show(shown));
 
   void whenViewer(figure).then((viewer) => {
-    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let step = 0;
-    let timer = 0;
-    const demo = () => {
-      const region = DEMO[step % DEMO.length]!;
-      viewer.setHighlight([{ region, level: 1 }]);
-      show(region);
-      step++;
-    };
-    const stopDemo = () => window.clearInterval(timer);
-    demo();
-    if (!still) timer = window.setInterval(demo, DEMO_MS);
+    // One example region lit at rest; it changes only when the pointer moves to another region.
+    viewer.setHighlight([{ region: EXAMPLE, level: 1 }]);
 
     figure.addEventListener('bodyviewer:hover', (event) => {
       const { region, x, y } = (event as CustomEvent<{ region: RegionId | null; x: number; y: number }>).detail;
@@ -63,7 +52,6 @@ if (figure && hero) {
         tip.hidden = true;
         return;
       }
-      stopDemo();
       viewer.setHighlight([{ region, level: 1 }]);
       show(region);
       const box = figure.querySelector('.stage')!.getBoundingClientRect();
@@ -74,7 +62,6 @@ if (figure && hero) {
 
     figure.addEventListener('bodyviewer:pick', (event) => {
       const region = (event as CustomEvent<RegionId | null>).detail;
-      stopDemo();
       if (region && cards[region]) {
         location.assign(cards[region].href);
         return;
@@ -83,4 +70,12 @@ if (figure && hero) {
       window.setTimeout(() => (hint.textContent = defaultHint), 2600);
     });
   });
+}
+
+// The hero has its own search box; while it is on screen the header's copy stays out of sight.
+const heroSearch = document.querySelector('.hero-search');
+if (heroSearch) {
+  new IntersectionObserver(([entry]) => {
+    document.documentElement.toggleAttribute('data-hero-search', entry!.isIntersecting);
+  }).observe(heroSearch);
 }

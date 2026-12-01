@@ -29,7 +29,7 @@ const tabs: { id: string; label: string; hint: string; groups: Group[] }[] = [
   {
     id: 'system',
     label: t.system.label,
-    hint: t.system.hint(CHAPTER_IDS.length),
+    hint: '',
     groups: CHAPTER_IDS.map((id) => ({ id, title: terms.chapters[id], items: diseases.filter((d) => d.chapter === id) })),
   },
   {
@@ -124,11 +124,7 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
       tabs.map((tab, i) => (
         <div role="tabpanel" id={`panel-${tab.id}`} aria-labelledby={`tab-${tab.id}`} hidden={i !== 0} data-panel={tab.id}>
           <div class="legend">
-            <span>{tab.hint}</span>
-            <span class="legend-dot">
-              <span class="emergency-dot" />
-              {t.legend}
-            </span>
+            {tab.hint && <span>{tab.hint}</span>}
             <span class="sex-filter" data-sex-filter hidden>
               <span data-sex-filter-text />
               <button type="button" data-sex-clear>
@@ -155,7 +151,6 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
                   {group.items.map((d) => (
                     <a class="item" href={localePath(locale, `/disease/${d.id}/`)} data-terms={searchTerms(d)} data-sex={d.sex}>
                       {shortName(d.name)}
-                      {d.redFlags.length > 0 && <span class="emergency-dot" role="img" aria-label={t.redFlags} />}
                     </a>
                   ))}
                 </div>
@@ -394,12 +389,6 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
     background: #ffffff;
     font-size: 13px;
     color: var(--link);
-  }
-
-  .legend-dot {
-    display: flex;
-    align-items: center;
-    gap: 6px;
   }
 
   .groups {
