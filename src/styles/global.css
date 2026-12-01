@@ -246,6 +246,29 @@ input::placeholder {
   }
 }
 
+/*
+ * Moving between pages: the header and the phone tab bar stay where they are while the page under them crossfades,
+ * instead of the whole window flashing white. Browsers without cross-document view transitions just load the page.
+ */
+@view-transition {
+  navigation: auto;
+}
+
+.site-header {
+  view-transition-name: site-header;
+}
+
+.tab-bar {
+  view-transition-name: tab-bar;
+}
+
+::view-transition-group(*),
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation-duration: var(--dur-fast);
+  animation-timing-function: var(--ease-out);
+}
+
 /* Less motion: nothing slides, scales or loops; colour and opacity changes stay, because they still say what changed. */
 @media (prefers-reduced-motion: reduce) {
   :root {
@@ -259,5 +282,11 @@ input::placeholder {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
   }
 }
