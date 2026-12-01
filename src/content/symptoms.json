@@ -195,7 +195,9 @@
     ],
     "group": "pain",
     "regions": [
-      "upper-back"
+      "upper-back",
+      "scapula",
+      "mid-back"
     ],
     "painTypes": [
       "tearing-pain",
@@ -255,7 +257,8 @@
       "arm-r",
       "elbow",
       "wrist-hand-l",
-      "wrist-hand-r"
+      "wrist-hand-r",
+      "forearm"
     ],
     "painTypes": [
       "referred-pain",
@@ -280,7 +283,10 @@
     "regions": [
       "buttock",
       "thigh-back",
-      "calf"
+      "calf",
+      "thigh-front",
+      "knee-back",
+      "shin"
     ],
     "painTypes": [
       "radiating-pain",
@@ -305,7 +311,8 @@
       "ankle-foot",
       "wrist-hand-l",
       "wrist-hand-r",
-      "elbow"
+      "elbow",
+      "hip"
     ],
     "painTypes": [
       "tenderness"
@@ -1129,7 +1136,8 @@
       "wrist-hand-r",
       "arm-l-inner",
       "arm-r",
-      "ankle-foot"
+      "ankle-foot",
+      "forearm"
     ],
     "msd": "https://www.msdmanuals.cn/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/numbness"
   },

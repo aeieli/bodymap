@@ -100,15 +100,15 @@
     "date": "2026-12-01"
   },
   "/disease/acute-pancreatitis/": {
-    "sha": "a988172706f7e0bd",
+    "sha": "a81a7eb021938bcf",
     "date": "2026-12-01"
   },
   "/disease/angina/": {
-    "sha": "a65748c21fbb5e02",
+    "sha": "03500ce0e6104ec1",
     "date": "2026-12-01"
   },
   "/disease/aortic-dissection/": {
-    "sha": "53c639112461f80c",
+    "sha": "7b2a775080e413f7",
     "date": "2026-12-01"
   },
   "/disease/appendicitis/": {
@@ -132,11 +132,11 @@
     "date": "2026-12-01"
   },
   "/disease/carpal-tunnel-syndrome/": {
-    "sha": "8f1f9b8a38cdeecc",
+    "sha": "2f0720e945ab158e",
     "date": "2026-12-01"
   },
   "/disease/cervical-spondylosis/": {
-    "sha": "dc34a9c354c2e96b",
+    "sha": "a3a883201adf593b",
     "date": "2026-12-01"
   },
   "/disease/common-cold/": {
@@ -156,7 +156,7 @@
     "date": "2026-12-01"
   },
   "/disease/deep-vein-thrombosis/": {
-    "sha": "5f99a3c5be295db2",
+    "sha": "18323127e24a2656",
     "date": "2026-12-01"
   },
   "/disease/dysmenorrhea/": {
@@ -180,7 +180,7 @@
     "date": "2026-12-01"
   },
   "/disease/gout/": {
-    "sha": "066a0f6b50c2f0d8",
+    "sha": "993d9b26415563af",
     "date": "2026-12-01"
   },
   "/disease/herpes-zoster/": {
@@ -208,7 +208,7 @@
     "date": "2026-12-01"
   },
   "/disease/knee-osteoarthritis/": {
-    "sha": "79074daaaf04cfa3",
+    "sha": "461fc0999380bca5",
     "date": "2026-12-01"
   },
   "/disease/low-back-strain/": {
@@ -216,15 +216,15 @@
     "date": "2026-12-01"
   },
   "/disease/lumbar-disc-herniation/": {
-    "sha": "d45e69c9a8d27622",
+    "sha": "b17e08e9915131ad",
     "date": "2026-12-01"
   },
   "/disease/migraine/": {
-    "sha": "e8d6498e20c63cb3",
+    "sha": "99914a3a31526b78",
     "date": "2026-12-01"
   },
   "/disease/myocardial-infarction/": {
-    "sha": "cc879113b747f404",
+    "sha": "7f9b1ae0cfe05e2f",
     "date": "2026-12-01"
   },
   "/disease/obstructive-sleep-apnoea/": {
@@ -252,11 +252,11 @@
     "date": "2026-12-01"
   },
   "/disease/stroke/": {
-    "sha": "7ea334f928e2685a",
+    "sha": "9d902eebdc181618",
     "date": "2026-12-01"
   },
   "/disease/tennis-elbow/": {
-    "sha": "521cb839a59acd79",
+    "sha": "f0070863f33607bc",
     "date": "2026-12-01"
   },
   "/disease/tension-headache/": {
@@ -612,7 +612,7 @@
     "date": "2026-12-01"
   },
   "/symptom/arm-hand-pain/": {
-    "sha": "2a2c9e087a972040",
+    "sha": "e301fb6fb0155117",
     "date": "2026-12-01"
   },
   "/symptom/bladder-bowel-control/": {
@@ -740,7 +740,7 @@
     "date": "2026-12-01"
   },
   "/symptom/joint-pain/": {
-    "sha": "c367da1f17dc6d2d",
+    "sha": "63614ad0a4adfa62",
     "date": "2026-12-01"
   },
   "/symptom/joint-swelling/": {
@@ -748,7 +748,7 @@
     "date": "2026-12-01"
   },
   "/symptom/leg-pain/": {
-    "sha": "09cf175791ff657b",
+    "sha": "fdceed8ae88de072",
     "date": "2026-12-01"
   },
   "/symptom/leg-swelling/": {
@@ -784,7 +784,7 @@
     "date": "2026-12-01"
   },
   "/symptom/numbness/": {
-    "sha": "f36cb91e95d68631",
+    "sha": "6526968567ff7bd6",
     "date": "2026-12-01"
   },
   "/symptom/painful-urination/": {
@@ -864,7 +864,7 @@
     "date": "2026-12-01"
   },
   "/symptom/upper-back-pain/": {
-    "sha": "76bd13e3335a8bdc",
+    "sha": "3c41f4b12d5b1c98",
     "date": "2026-12-01"
   },
   "/symptom/urine-change/": {
@@ -1028,15 +1028,15 @@
     "date": "2026-12-01"
   },
   "/zh/disease/acute-pancreatitis/": {
-    "sha": "63866d09baa5fc75",
+    "sha": "9e044e255b09f18f",
     "date": "2026-12-01"
   },
   "/zh/disease/angina/": {
-    "sha": "8316cdf4933416fe",
+    "sha": "82531cd0aa83fb34",
     "date": "2026-12-01"
   },
   "/zh/disease/aortic-dissection/": {
-    "sha": "d83de285139cbbf2",
+    "sha": "50d9e7f06d5f5809",
     "date": "2026-12-01"
   },
   "/zh/disease/appendicitis/": {
@@ -1060,11 +1060,11 @@
     "date": "2026-12-01"
   },
   "/zh/disease/carpal-tunnel-syndrome/": {
-    "sha": "7534d9372082f9ea",
+    "sha": "f85edfcecd6eb6fb",
     "date": "2026-12-01"
   },
   "/zh/disease/cervical-spondylosis/": {
-    "sha": "6c5d0d994d45d0cb",
+    "sha": "fa238d45e23aa4fb",
     "date": "2026-12-01"
   },
   "/zh/disease/common-cold/": {
@@ -1084,7 +1084,7 @@
     "date": "2026-12-01"
   },
   "/zh/disease/deep-vein-thrombosis/": {
-    "sha": "07aea6d250e59c5a",
+    "sha": "11b0349e1dafb38d",
     "date": "2026-12-01"
   },
   "/zh/disease/dysmenorrhea/": {
@@ -1108,7 +1108,7 @@
     "date": "2026-12-01"
   },
   "/zh/disease/gout/": {
-    "sha": "e99fa2063006ca70",
+    "sha": "3b09153afc3afe19",
     "date": "2026-12-01"
   },
   "/zh/disease/herpes-zoster/": {
@@ -1136,7 +1136,7 @@
     "date": "2026-12-01"
   },
   "/zh/disease/knee-osteoarthritis/": {
-    "sha": "53419f239e35acf8",
+    "sha": "a0c9ccfb7c4296f7",
     "date": "2026-12-01"
   },
   "/zh/disease/low-back-strain/": {
@@ -1144,15 +1144,15 @@
     "date": "2026-12-01"
   },
   "/zh/disease/lumbar-disc-herniation/": {
-    "sha": "73d540ae6876cf3a",
+    "sha": "eaa1c19e80418170",
     "date": "2026-12-01"
   },
   "/zh/disease/migraine/": {
-    "sha": "5d39e82d5758f6d7",
+    "sha": "d7ed0e7f26abaa32",
     "date": "2026-12-01"
   },
   "/zh/disease/myocardial-infarction/": {
-    "sha": "e12c9d43a0d0fb39",
+    "sha": "89153879036f841e",
     "date": "2026-12-01"
   },
   "/zh/disease/obstructive-sleep-apnoea/": {
@@ -1180,11 +1180,11 @@
     "date": "2026-12-01"
   },
   "/zh/disease/stroke/": {
-    "sha": "93b4d08d6ada1a2f",
+    "sha": "e734c3316233ad5b",
     "date": "2026-12-01"
   },
   "/zh/disease/tennis-elbow/": {
-    "sha": "a115e89847e4841c",
+    "sha": "3c3b00ddfd8ced16",
     "date": "2026-12-01"
   },
   "/zh/disease/tension-headache/": {
@@ -1540,7 +1540,7 @@
     "date": "2026-12-01"
   },
   "/zh/symptom/arm-hand-pain/": {
-    "sha": "c9c1fc4aeab7d902",
+    "sha": "d893c70d1971e323",
     "date": "2026-12-01"
   },
   "/zh/symptom/bladder-bowel-control/": {
@@ -1668,7 +1668,7 @@
     "date": "2026-12-01"
   },
   "/zh/symptom/joint-pain/": {
-    "sha": "3fa87b0d0e97aff6",
+    "sha": "6b07835d81b99bf9",
     "date": "2026-12-01"
   },
   "/zh/symptom/joint-swelling/": {
@@ -1676,7 +1676,7 @@
     "date": "2026-12-01"
   },
   "/zh/symptom/leg-pain/": {
-    "sha": "341caed9162fdf6f",
+    "sha": "4ac9b599afc01839",
     "date": "2026-12-01"
   },
   "/zh/symptom/leg-swelling/": {
@@ -1712,7 +1712,7 @@
     "date": "2026-12-01"
   },
   "/zh/symptom/numbness/": {
-    "sha": "2b8f648c2bdb75ac",
+    "sha": "7cf47e0025d73599",
     "date": "2026-12-01"
   },
   "/zh/symptom/painful-urination/": {
@@ -1792,7 +1792,7 @@
     "date": "2026-12-01"
   },
   "/zh/symptom/upper-back-pain/": {
-    "sha": "1e1b00970acadb2e",
+    "sha": "2e036c566a8811fe",
     "date": "2026-12-01"
   },
   "/zh/symptom/urine-change/": {
