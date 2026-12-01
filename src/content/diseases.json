@@ -4120,6 +4120,7 @@
     "en": "Period pain (dysmenorrhoea)",
     "icd11": "GA34.3",
     "chapter": "womens-health",
+    "sex": "female",
     "regions": [
       "suprapubic",
       "lower-back"

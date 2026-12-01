@@ -1,13 +1,15 @@
 import * as THREE from 'three';
 import { DRACOLoader } from 'three/examples/jsm/loaders/DRACOLoader.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import type { Sex } from '../../domain/sex';
 
 export type System = 'skin' | 'skeleton' | 'organ' | 'nerve' | 'muscle';
 export type Asset = 'core' | 'muscles';
 
-const ASSET_URL: Readonly<Record<Asset, string>> = {
-  core: '/models/body-core.glb',
-  muscles: '/models/muscles.glb',
+// The female files arrive from a separate model pipeline under public/models/female/ with the same file names.
+const ASSET_URL: Readonly<Record<Sex, Record<Asset, string>>> = {
+  male: { core: '/models/body-core.glb', muscles: '/models/muscles.glb' },
+  female: { core: '/models/female/body-core.glb', muscles: '/models/female/muscles.glb' },
 };
 
 /** A mesh as loaded: the geometry is uploaded once and shared by every viewer's own Mesh. */
@@ -45,7 +47,7 @@ class Hub {
   readonly renderer: THREE.WebGLRenderer;
   private readonly loader: GLTFLoader;
   private readonly draco: DRACOLoader;
-  private readonly assets = new Map<Asset, Promise<Part[]>>();
+  private readonly assets = new Map<string, Promise<Part[]>>();
   private readonly surfaces = new Set<Surface>();
   private lastMs: number | null = null;
 
@@ -61,10 +63,11 @@ class Hub {
     document.addEventListener('visibilitychange', this.onVisibility);
   }
 
-  load(asset: Asset): Promise<Part[]> {
-    let parts = this.assets.get(asset);
+  load(asset: Asset, sex: Sex = 'male'): Promise<Part[]> {
+    const key = `${sex}:${asset}`;
+    let parts = this.assets.get(key);
     if (!parts) {
-      parts = this.loader.loadAsync(ASSET_URL[asset]).then((gltf) => {
+      parts = this.loader.loadAsync(ASSET_URL[sex][asset]).then((gltf) => {
         const found: Part[] = [];
         gltf.scene.traverse((object) => {
           if (object instanceof THREE.Mesh) {
@@ -73,7 +76,7 @@ class Hub {
         });
         return found;
       });
-      this.assets.set(asset, parts);
+      this.assets.set(key, parts);
     }
     return parts;
   }

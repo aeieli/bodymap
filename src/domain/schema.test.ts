@@ -121,6 +121,15 @@ describe('parseContent', () => {
     expect(() => parseContent(raw)).toThrow(/"itchy-pain" is in 0 pain groups/);
   });
 
+  it('accepts a sex-specific disease and rejects a sex it does not know', () => {
+    const female = fixture();
+    Object.assign(female.diseases[0]!, { sex: 'female' });
+    expect(parseContent(female).diseases[0]?.sex).toBe('female');
+    const unknown = fixture();
+    Object.assign(unknown.diseases[0]!, { sex: 'f' });
+    expect(() => parseContent(unknown)).toThrow(/diseases\[0\]\.sex/);
+  });
+
   it('rejects an unknown RegionId in a disease and names it', () => {
     const raw = fixture();
     raw.diseases[0]!.regions.push('left-pinky');

@@ -6,6 +6,7 @@ import Layout from '../layouts/Layout.astro';
 import { finderHref, rankDiseases } from '../domain/finder';
 import { regionName } from '../domain/finder-regions';
 import { PICKABLE_REGIONS } from '../domain/region-pick';
+import { forSex, type Sex } from '../domain/sex';
 import { loadContent } from '../domain/schema';
 import type { SymptomGroup } from '../domain/types';
 import { shortName, withoutAside } from '../lib/names';
@@ -18,9 +19,12 @@ const diseaseNames = (list: readonly { zh: string }[], n: number) => list.slice(
 
 const heroRegions = Object.fromEntries(
   PICKABLE_REGIONS.flatMap((region) => {
-    const found = rankDiseases(diseases, { region, painTypes: [], symptoms: [] }).map((r) => r.disease);
-    if (found.length === 0) return [];
-    return [[region, { name: regionName(region), line: `这里不舒服，常见于${diseaseNames(found, 3).join('、')}`, href: finderHref({ region }) }]];
+    const line = (sex: Sex | null) => {
+      const found = rankDiseases(forSex(diseases, sex), { region, painTypes: [], symptoms: [] }).map((r) => r.disease);
+      return found.length ? `这里不舒服，常见于${diseaseNames(found, 3).join('、')}` : '';
+    };
+    if (!line(null)) return [];
+    return [[region, { name: regionName(region), line: line(null), lines: { male: line('male'), female: line('female') }, href: finderHref({ region }) }]];
   }),
 );
 const firstDemo = heroRegions.rlq!;
@@ -112,7 +116,7 @@ const entries = [
           </div>
         </div>
 
-        <BodyViewer class="hero-viewer" label="三维人体模型，点一个部位查这里常见的不适" pickable controls="views" height="var(--hero-height)">
+        <BodyViewer class="hero-viewer" label="三维人体模型，点一个部位查这里常见的不适" pickable controls="views" sexToggle height="var(--hero-height)">
           <a class="region-card" href={firstDemo.href} data-region-card>
             <span class="region-name" data-name>{firstDemo.name}</span>
             <span class="region-line" data-line>{firstDemo.line}</span>

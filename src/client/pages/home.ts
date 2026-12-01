@@ -1,9 +1,12 @@
 import type { RegionId } from '../../domain/types';
+import type { Sex } from '../../domain/sex';
+import { currentSex, onSexChange } from '../sex';
 import { whenViewer } from '../viewer-ready';
 
 interface RegionCard {
   name: string;
   line: string;
+  lines: Record<Sex, string>;
   href: string;
 }
 
@@ -19,13 +22,17 @@ if (figure) {
   const hint = figure.querySelector<HTMLElement>('[data-hint]')!;
   const defaultHint = hint.textContent ?? '';
 
+  let shown: RegionId = 'rlq';
   const show = (region: RegionId) => {
     const info = cards[region];
     if (!info) return;
+    shown = region;
+    const sex = currentSex();
     card.href = info.href;
     card.querySelector('[data-name]')!.textContent = info.name;
-    card.querySelector('[data-line]')!.textContent = info.line;
+    card.querySelector('[data-line]')!.textContent = (sex && info.lines[sex]) || info.line;
   };
+  onSexChange(() => show(shown));
 
   void whenViewer(figure).then((viewer) => {
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches;

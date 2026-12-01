@@ -11,7 +11,7 @@ import BodyViewer from '../components/BodyViewer.astro';
 <BodyViewer pattern={painType.pattern} label="放射痛的三维演示" />
 ```
 
-Props: `pattern`, `focus` (extra regions to frame), `layers` (`{skin, skeleton, organs, nerves, muscles}`), `view` (`front`, `back` or `side`), `height` (CSS length), `label` (canvas text alternative, required), `pickable` (a click on the skin dispatches `bodyviewer:pick` with a `RegionId` or `null`, and pointer movement dispatches `bodyviewer:hover`), `controls` (`full` or `views`). Children render over the canvas, for captions and cards.
+Props: `pattern`, `focus` (extra regions to frame), `layers` (`{skin, skeleton, organs, nerves, muscles}`), `view` (`front`, `back` or `side`), `height` (CSS length), `label` (canvas text alternative, required), `pickable` (a click on the skin dispatches `bodyviewer:pick` with a `RegionId` or `null`, and pointer movement dispatches `bodyviewer:hover`), `controls` (`full` or `views`), `sexToggle` (the 男 / 女 switch, shared across pages through `src/client/sex.ts`: URL `sex=m|f`, then localStorage). Children render over the canvas, for captions and cards.
 
 The component waits for first paint and an idle moment, then loads three.js and `body-core.glb` once the viewer comes within 400 px of the viewport. Until then it shows the Stage 4c body poster from `public/clips/manifest.json`, or a silhouette when there is no manifest. Without WebGL 2 the poster stays and a status line says the model cannot show. The toolbar holds pause, press (for tender and rebound patterns), the three views and the layers popover. The © button opens the page's single attribution popover (`CreditsPopover.astro`).
 
@@ -29,6 +29,7 @@ viewer.setView('back');
 viewer.press(); viewer.release();   // the keyboard path for tender and rebound
 viewer.setHighlight([{ region: 'rlq', level: 0.6 }]);  // steady light on top of the pattern
 viewer.setPaused(true);
+await viewer.setSex('female');   // false while public/models/female/ is missing; the male model stays
 viewer.dispose();
 ```
 

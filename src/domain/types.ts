@@ -1,5 +1,6 @@
 import type { ChapterId } from './chapters';
 import type { DepartmentId } from './departments';
+import type { Sex } from './sex';
 
 export type Vec3 = readonly [number, number, number];
 
@@ -131,6 +132,8 @@ export interface Disease {
   en: string;
   icd11?: string;
   chapter: ChapterId;
+  // Only for diseases one sex alone can have (痛经); filters the finder and directory once a sex is chosen.
+  sex?: Sex;
   regions: readonly RegionId[];
   symptoms: readonly DiseaseSymptom[];
   // Free-text detail that is not a symptom: triggers, course, who gets it.

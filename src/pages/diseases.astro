@@ -120,6 +120,12 @@ const searchTerms = (d: Disease) => normalise([d.zh, d.en, ...d.symptoms.map((s)
               <span class="emergency-dot" />
               有要立即拨打 120 的信号
             </span>
+            <span class="sex-filter" data-sex-filter hidden>
+              <span data-sex-filter-text />
+              <button type="button" data-sex-clear>
+                显示全部
+              </button>
+            </span>
           </div>
           <div class="groups">
             {tab.groups.map((group) => (
@@ -138,7 +144,7 @@ const searchTerms = (d: Disease) => normalise([d.zh, d.en, ...d.symptoms.map((s)
                 {group.note && <p class="note">{group.note}</p>}
                 <div class="items">
                   {group.items.map((d) => (
-                    <a class="item" href={`/disease/${d.id}/`} data-terms={searchTerms(d)}>
+                    <a class="item" href={`/disease/${d.id}/`} data-terms={searchTerms(d)} data-sex={d.sex}>
                       {shortName(d.zh)}
                       {d.redFlags.length > 0 && <span class="emergency-dot" role="img" aria-label="有急症信号" />}
                     </a>
@@ -157,6 +163,7 @@ const searchTerms = (d: Disease) => normalise([d.zh, d.en, ...d.symptoms.map((s)
 </Layout>
 
 <script>
+  import { chooseSex, currentSex, onSexChange } from '../client/sex';
   import { normalise } from '../domain/search';
 
   const tabs = [...document.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
@@ -189,12 +196,19 @@ const searchTerms = (d: Disease) => normalise([d.zh, d.en, ...d.symptoms.map((s)
 
   function applyFilter() {
     const query = normalise(filter.value);
+    const sex = currentSex();
+    const hiddenBySex = sex ? new Set([...document.querySelectorAll<HTMLElement>('[data-sex]')].filter((el) => el.dataset.sex !== sex).map((el) => el.getAttribute('href'))).size : 0;
+    for (const note of document.querySelectorAll<HTMLElement>('[data-sex-filter]')) {
+      note.hidden = hiddenBySex === 0;
+      note.querySelector('[data-sex-filter-text]')!.textContent = `按你选的“${sex === 'female' ? '女' : '男'}”隐藏了 ${hiddenBySex} 种病`;
+    }
     for (const panel of panels) {
       let shown = 0;
       for (const group of panel.querySelectorAll<HTMLElement>('[data-group]')) {
         let count = 0;
         for (const item of group.querySelectorAll<HTMLElement>('[data-terms]')) {
-          const match = !query || item.dataset.terms!.includes(query);
+          const otherSex = sex !== null && item.dataset.sex !== undefined && item.dataset.sex !== sex;
+          const match = !otherSex && (!query || item.dataset.terms!.includes(query));
           item.hidden = !match;
           if (match) count++;
         }
@@ -206,6 +220,9 @@ const searchTerms = (d: Disease) => normalise([d.zh, d.en, ...d.symptoms.map((s)
     }
   }
   filter.addEventListener('input', applyFilter);
+  for (const button of document.querySelectorAll('[data-sex-clear]')) button.addEventListener('click', () => chooseSex(null));
+  onSexChange(applyFilter);
+  applyFilter();
 
   const by = new URLSearchParams(location.search).get('by');
   if (by && tabs.some((t) => t.dataset.tab === by)) select(by);
@@ -333,6 +350,26 @@ const searchTerms = (d: Disease) => normalise([d.zh, d.en, ...d.symptoms.map((s)
     align-items: center;
     font-size: 13px;
     color: var(--muted);
+  }
+
+  .sex-filter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .sex-filter[hidden] {
+    display: none;
+  }
+
+  .sex-filter button {
+    min-height: 36px;
+    padding: 0 12px;
+    border: 1px solid var(--line-2);
+    border-radius: 999px;
+    background: #ffffff;
+    font-size: 13px;
+    color: var(--link);
   }
 
   .legend-dot {

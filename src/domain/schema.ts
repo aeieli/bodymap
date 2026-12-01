@@ -10,6 +10,7 @@ import { DEPARTMENT_IDS } from './departments';
 import { LANCINATE_FLASH_SEC } from './evaluate';
 import { confusableWith, PAIN_GROUPS } from './pain-groups';
 import { patternRegions } from './pattern-regions';
+import { SEXES } from './sex';
 import {
   REGION_IDS,
   SYMPTOM_GROUPS,
@@ -135,6 +136,7 @@ export const DiseaseSchema: z.ZodType<Disease> = z
     en: text,
     icd11: text.optional(),
     chapter: ChapterIdSchema,
+    sex: z.enum(SEXES).optional(),
     regions: z.array(RegionIdSchema).min(1),
     symptoms: z.array(z.object({ symptom: id, note: text.optional() })).min(1),
     signs: z.array(text),

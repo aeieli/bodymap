@@ -1,7 +1,7 @@
 import { REGION_IDS, URGENCIES, type Disease, type RegionId } from './types';
 
 /** The part of a disease the finder reads, so the browser bundle can carry a slim copy. */
-export type FinderDisease = Pick<Disease, 'id' | 'zh' | 'regions' | 'urgency'> & {
+export type FinderDisease = Pick<Disease, 'id' | 'zh' | 'regions' | 'urgency' | 'sex'> & {
   pain: readonly { painType: string }[];
   symptoms: readonly { symptom: string }[];
 };

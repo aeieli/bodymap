@@ -4,6 +4,8 @@ import { DEFAULT_LAYERS, type Layers } from '../client/viewer/layers';
 import { pressRegion } from '../client/viewer/playback';
 import { REGIONS } from '../domain/regions';
 import type { Pattern, RegionId } from '../domain/types';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { loadClipManifest } from '../lib/clips';
 import CreditsButton from './site/CreditsButton.astro';
 
@@ -21,10 +23,25 @@ interface Props {
   pickable?: boolean;
   /** Which controls float over the canvas: all of them, or only the views and the © button. */
   controls?: 'full' | 'views';
+  /** Shows the 男 / 女 switch in the top-right corner; the choice is shared by every page. */
+  sexToggle?: boolean;
   class?: string;
 }
 
-const { pattern = null, focus = [], layers = {}, view, height = 'min(34rem, 72vh)', label, pickable = false, controls = 'full', class: className } = Astro.props;
+const {
+  pattern = null,
+  focus = [],
+  layers = {},
+  view,
+  height = 'min(34rem, 72vh)',
+  label,
+  pickable = false,
+  controls = 'full',
+  sexToggle = false,
+  class: className,
+} = Astro.props;
+// A model counts as available only when its files are in the build, so a missing model never costs a failed request.
+const sexes = ['male', ...(existsSync(join(process.cwd(), 'public', 'models', 'female', 'body-core.glb')) ? ['female'] : [])];
 const initialLayers = { ...DEFAULT_LAYERS, ...layers };
 const pressId = pattern ? pressRegion(pattern) : null;
 const pressName = pressId ? REGIONS[pressId].zh : null;
@@ -42,7 +59,7 @@ const layerNames = [
   ['nerves', '神经'],
   ['muscles', '肌肉'],
 ] as const;
-const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pickable });
+const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pickable, sexes });
 ---
 
 <figure class:list={['body-viewer', className]} data-body-viewer data-state="idle" data-config={config} data-pickable={pickable ? 'true' : undefined}>
@@ -109,6 +126,21 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
       }
     </div>
     <CreditsButton class="viewer-credit" />
+    {
+      sexToggle && (
+        <div class="sex" role="group" aria-label="人体模型的性别" data-sex-toggle>
+          <button type="button" data-sex="male" aria-pressed="false">
+            男
+          </button>
+          <button type="button" data-sex="female" aria-pressed="false">
+            女
+          </button>
+          <span class="sex-note" data-sex-note hidden>
+            女性模型制作中
+          </span>
+        </div>
+      )
+    }
   </div>
 
   {
@@ -127,11 +159,13 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
 
 <script>
   import { anchorPopover } from '../client/popover';
+  import { chooseSex, currentSex, onSexChange } from '../client/sex';
   import { markViewerReady } from '../client/viewer-ready';
+  import type { Sex } from '../domain/sex';
   import type { BodyViewerOptions, ViewName } from '../client/viewer/body-viewer';
   import type { Layers } from '../client/viewer/layers';
 
-  type Config = Required<Pick<BodyViewerOptions, 'pattern' | 'focus'>> & { layers: Layers; view?: ViewName; pickable: boolean };
+  type Config = Required<Pick<BodyViewerOptions, 'pattern' | 'focus' | 'sexes'>> & { layers: Layers; view?: ViewName; pickable: boolean };
 
   function unavailable(figure: HTMLElement, message: string) {
     figure.dataset.state = 'fallback';
@@ -208,10 +242,39 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
       pauseButton.setAttribute('aria-label', viewer.paused ? '播放动画' : '暂停动画');
     });
 
+    const toggle = figure.querySelector<HTMLElement>('[data-sex-toggle]');
+    if (toggle) {
+      const note = toggle.querySelector<HTMLElement>('[data-sex-note]')!;
+      const follow = async (sex: Sex | null) => {
+        const shown = await viewer.setSex(sex ?? 'male');
+        note.hidden = shown || sex !== 'female';
+      };
+      onSexChange((sex) => void follow(sex));
+      void follow(currentSex());
+    }
+
     status.textContent = '';
     figure.dataset.state = 'ready';
     markViewerReady(figure, viewer);
   }
+
+  // The switch works before the model loads: it filters content at once and the model follows when it is ready.
+  const toggles = [...document.querySelectorAll<HTMLElement>('[data-sex-toggle]')];
+  const showSex = (sex: Sex | null) => {
+    for (const button of toggles.flatMap((t) => [...t.querySelectorAll<HTMLButtonElement>('[data-sex]')])) {
+      button.setAttribute('aria-pressed', String(button.dataset.sex === sex));
+    }
+  };
+  for (const toggle of toggles) {
+    for (const button of toggle.querySelectorAll<HTMLButtonElement>('[data-sex]')) {
+      button.addEventListener('click', () => {
+        const sex = button.dataset.sex as Sex;
+        chooseSex(currentSex() === sex ? null : sex);
+      });
+    }
+  }
+  onSexChange(showSex);
+  showSex(currentSex());
 
   for (const figure of document.querySelectorAll<HTMLElement>('[data-body-viewer]')) {
     const button = figure.querySelector<HTMLButtonElement>('[data-layers-button]');
@@ -430,6 +493,60 @@ const config = JSON.stringify({ pattern, focus, layers: initialLayers, view, pic
     position: absolute;
     right: 12px;
     bottom: 12px;
+  }
+
+  .sex {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    padding: 3px;
+    background: rgb(255 255 255 / 0.94);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+
+  .sex button {
+    min-width: 44px;
+    height: 38px;
+    padding: 0 10px;
+    border: 0;
+    border-radius: 9px;
+    background: transparent;
+    color: var(--muted);
+    font-size: 14px;
+    transition:
+      background-color 150ms var(--ease-out),
+      color 150ms var(--ease-out);
+  }
+
+  .sex button:hover {
+    color: var(--ink);
+  }
+
+  .sex button[aria-pressed='true'] {
+    background: var(--tint);
+    color: var(--link-strong);
+    font-weight: 600;
+  }
+
+  .sex-note {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    padding: 4px 8px;
+    border-radius: 8px;
+    background: rgb(255 255 255 / 0.94);
+    border: 1px solid var(--line);
+    font-size: 12px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .sex-note[hidden] {
+    display: none;
   }
 
   .layers {

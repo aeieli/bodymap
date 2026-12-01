@@ -2,6 +2,8 @@ import { finderHref, parseFinderQuery, rankDiseases, type FinderDisease } from '
 import { flowReducer, hasPicks, initialFlow, isStep, STEPS, stepStatus, type FlowAction, type FlowState, type Step } from '../../domain/finder-flow';
 import type { RegionId } from '../../domain/types';
 import type { PosterPoint } from '../../lib/poster';
+import { forSex, sexParam } from '../../domain/sex';
+import { currentSex, onSexChange } from '../sex';
 import { whenViewer } from '../viewer-ready';
 import type { BodyViewer } from '../viewer/body-viewer';
 
@@ -49,21 +51,24 @@ let hovered: RegionId | null = null;
 
 function href(flow: FlowState): string {
   const base = finderHref(flow);
-  if (flow.step === 'results' && hasPicks(flow)) return base;
-  if (flow.step === 'region' && !hasPicks(flow)) return base;
-  return `${base}${base.includes('?') ? '&' : '?'}step=${flow.step}`;
+  const showStep = !(flow.step === 'results' && hasPicks(flow)) && !(flow.step === 'region' && !hasPicks(flow));
+  const sex = currentSex();
+  const extra = [showStep ? `step=${flow.step}` : '', sex ? `sex=${sexParam(sex)}` : ''].filter(Boolean).join('&');
+  return extra ? `${base}${base.includes('?') ? '&' : '?'}${extra}` : base;
 }
 
 // Symptoms people pick next: those of the diseases at the chosen region, most shared first; every symptom without one.
 function offeredSymptoms(region: RegionId | null): string[] {
   if (!region) return data.symptomOrder;
   const counts = new Map<string, number>();
-  for (const d of data.diseases) {
+  for (const d of diseasesForSex()) {
     if (!d.regions.includes(region)) continue;
     for (const s of d.symptoms) counts.set(s.symptom, (counts.get(s.symptom) ?? 0) + 1);
   }
   return data.symptomOrder.filter((id) => counts.has(id)).sort((a, b) => counts.get(b)! - counts.get(a)!);
 }
+
+const diseasesForSex = () => forSex(data.diseases, currentSex());
 
 function lightBody() {
   viewer?.setHighlight([
@@ -142,7 +147,7 @@ function renderSymptoms() {
 }
 
 function renderResults() {
-  const results = rankDiseases(data.diseases, state);
+  const results = rankDiseases(diseasesForSex(), state);
   const picks = state.painTypes.length + state.symptoms.length;
   for (const article of articles.values()) article.hidden = true;
   for (const { disease, painTypes, symptoms, matches } of results) {
@@ -264,6 +269,8 @@ void whenViewer(figure).then((ready) => {
   viewer = ready;
   lightBody();
 });
+
+onSexChange(() => render());
 
 history.replaceState({ flow: state }, '', href(state));
 render();

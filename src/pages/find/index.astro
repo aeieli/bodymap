@@ -24,9 +24,10 @@ const symptomOrder = [...symptoms].sort((a, b) => (index.bySymptom.get(b.id)?.le
 const starters = symptomOrder.slice(0, 10);
 const regionIds = REGION_GROUPS.flatMap((g) => g.regions);
 
-const slim: FinderDisease[] = diseases.map(({ id, zh, regions, urgency, pain, symptoms: own }) => ({
+const slim: FinderDisease[] = diseases.map(({ id, zh, sex, regions, urgency, pain, symptoms: own }) => ({
   id,
   zh,
+  ...(sex ? { sex } : {}),
   regions,
   urgency,
   pain: pain.map((p) => ({ painType: p.painType })),
@@ -137,10 +138,10 @@ const posters = manifest?.body ?? null;
       <section class="panel" data-panel="region" aria-labelledby="panel-region">
         <div class="panel-head">
           <h2 id="panel-region" tabindex="-1"><span class="num">1</span>哪里不舒服</h2>
-          <p>在人体上点一下不舒服的地方，可以转动、换正面背面；也可以从右边的部位里选。</p>
+          <p>在人体上点一下不舒服的地方，可以转动、换正面背面；也可以直接选部位名称。</p>
         </div>
         <div class="region-layout">
-          <BodyViewer class="finder-viewer" label="三维人体模型，点一下选择不舒服的部位" pickable controls="views" height="var(--viewer-height)">
+          <BodyViewer class="finder-viewer" label="三维人体模型，点一下选择不舒服的部位" pickable controls="views" sexToggle height="var(--viewer-height)">
             <p class="picked" data-picked aria-live="polite">点身体上的部位</p>
             <p class="hover-tip" data-hover-tip hidden></p>
           </BodyViewer>
@@ -1125,6 +1126,14 @@ const posters = manifest?.body ?? null;
     }
     .actions .primary {
       flex: 1;
+    }
+    [data-panel='results'] .actions {
+      position: static;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      background: none;
+      backdrop-filter: none;
     }
     .result {
       padding: 16px;

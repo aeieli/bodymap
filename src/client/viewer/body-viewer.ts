@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { evaluate, REBOUND_DECAY_SEC, type RegionMap } from '../../domain/evaluate';
 import { PICKABLE_REGIONS, regionAtPoint } from '../../domain/region-pick';
+import type { Sex } from '../../domain/sex';
 import { REGIONS } from '../../domain/regions';
 import type { HotSpot, Pattern, PointerInput, Region, RegionId, Vec3 } from '../../domain/types';
 import { frameRegions, MAX_DISTANCE, MIN_DISTANCE, type Framing, type ViewName } from './framing';
@@ -34,6 +35,8 @@ export interface BodyViewerOptions {
   onPressChange?: (pressed: boolean) => void;
   /** Makes a click on the skin choose a region; called with null when the click lands on no region. */
   onPick?: (region: RegionId | null) => void;
+  /** The sexes whose model files exist; a choice outside this list keeps the male model. */
+  sexes?: readonly Sex[];
   /** Called as the pointer moves over the body, with the region under it and the pointer's client position. */
   onHover?: (region: RegionId | null, clientX: number, clientY: number) => void;
 }
@@ -167,6 +170,8 @@ export class BodyViewer implements Surface {
   private userPaused = false;
   private pointerDown: { x: number; y: number; ms: number } | null = null;
   private hoverFrame = 0;
+  private sexes: readonly Sex[] = ['male'];
+  private modelSex: Sex = 'male';
   private readonly cleanups: (() => void)[] = [];
 
   /** Resolves once body-core.glb is in and the first frame is drawn. Throws if WebGL is unavailable. */
@@ -183,6 +188,7 @@ export class BodyViewer implements Surface {
     if (options.onPressChange) this.onPressChange = options.onPressChange;
     this.onPick = options.onPick ?? null;
     this.onHover = options.onHover ?? null;
+    this.sexes = options.sexes ?? ['male'];
 
     this.buildScene();
     this.listen(canvas);
@@ -191,7 +197,7 @@ export class BodyViewer implements Surface {
     this.patternChanged();
     this.resize();
 
-    const parts = await hub.load('core');
+    const parts = await hub.load('core', this.modelSex);
     if (this.disposed) return;
     this.addParts(parts);
     this.applyVisibility();
@@ -236,6 +242,27 @@ export class BodyViewer implements Surface {
       evaluate({ kind: 'steady', region, level, breatheSec: 1 }, this.regions, 0, { pressing: null, releasedAtSec: null }),
     );
     this.markDirty();
+  }
+
+  /**
+   * Shows the model for this sex. Resolves true once that model is drawn, or false when its files are not available and
+   * the male model stays.
+   */
+  async setSex(sex: Sex): Promise<boolean> {
+    const target: Sex = this.sexes.includes(sex) ? sex : 'male';
+    if (target === this.modelSex) return target === sex;
+    this.modelSex = target;
+    if (!this.mounted) return target === sex;
+    const parts = await getHub().load('core', target);
+    if (this.disposed || this.modelSex !== target) return target === sex;
+    for (const mesh of this.meshes.values()) this.scene.remove(mesh);
+    this.meshes.clear();
+    this.musclesLoaded = null;
+    this.addParts(parts);
+    this.applyVisibility();
+    this.ensureMuscles();
+    this.markDirty();
+    return true;
   }
 
   /** Holds the pain pattern on its still frame, as reduced motion does, until unpaused. */
@@ -659,7 +686,7 @@ export class BodyViewer implements Surface {
     const deepMissing = this.focusRegions().some((region) => region.deep.some((name) => !this.meshes.has(name)));
     if (!this.layers.muscles && !deepMissing) return;
     this.musclesLoaded = getHub()
-      .load('muscles')
+      .load('muscles', this.modelSex)
       .then((parts) => {
         if (this.disposed) return;
         this.addParts(parts);
