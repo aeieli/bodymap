@@ -1,6 +1,7 @@
 // Shared by the offline renderers in scripts/clips and scripts/og: run a command, and serve dist/ with astro preview.
 import { spawn, spawnSync } from 'node:child_process';
 import { stat } from 'node:fs/promises';
+import { createServer } from 'node:net';
 import { resolve } from 'node:path';
 
 export const ROOT = resolve(import.meta.dirname, '../..');
@@ -15,8 +16,20 @@ export function run(command, argv) {
 // any server left from an earlier run, and stop() goes through astro rather than killing the npx wrapper.
 const stopPreview = () => spawnSync('npx', ['astro', 'preview', 'stop'], { cwd: ROOT, stdio: 'ignore' });
 
-/** Starts astro preview on `port` and resolves once `readyPath` answers; call stop() when done. */
-export async function startPreview(port, readyPath) {
+// A port the OS just handed out, so a preview in another worktree on a fixed port never collides with this one.
+function freePort() {
+  return new Promise((done, fail) => {
+    const probe = createServer().once('error', fail);
+    probe.listen(0, '127.0.0.1', () => {
+      const { port } = probe.address();
+      probe.close(() => done(port));
+    });
+  });
+}
+
+/** Starts astro preview on a free port and resolves once `readyPath` answers; call stop() when done. */
+export async function startPreview(readyPath) {
+  const port = await freePort();
   const origin = `http://127.0.0.1:${port}`;
   stopPreview();
   const server = spawn('npx', ['astro', 'preview', '--host', '127.0.0.1', '--port', String(port)], { cwd: ROOT, stdio: 'ignore' });

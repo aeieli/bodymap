@@ -11,8 +11,6 @@ import { fit, ROOT, run, startPreview } from '../lib/preview.mjs';
 const PUBLIC = join(ROOT, 'public');
 const FFMPEG = '/opt/homebrew/bin/ffmpeg';
 const CWEBP = '/opt/homebrew/bin/cwebp';
-const PORT = 4329;
-const ORIGIN = `http://127.0.0.1:${PORT}`;
 const PAGES = 3;
 const KB = 1024;
 
@@ -26,9 +24,10 @@ const { values: args } = parseArgs({ options: { only: { type: 'string' }, out: {
 const only = args.only?.split(',');
 if (only && !args.out) throw new Error('--only renders a subset and needs --out <dir>; the manifest always covers every pain type.');
 
-async function open(browser, query) {
-  const page = await browser.newPage({ deviceScaleFactor: 2, viewport: { width: 1200, height: 1600 }, reducedMotion: 'no-preference' });
-  await page.goto(`${ORIGIN}/dev/clip/?${query}`);
+/** `site` is the browser and the preview origin it reads /dev/clip/ from. */
+async function open(site, query) {
+  const page = await site.browser.newPage({ deviceScaleFactor: 2, viewport: { width: 1200, height: 1600 }, reducedMotion: 'no-preference' });
+  await page.goto(`${site.origin}/dev/clip/?${query}`);
   await page.waitForFunction(() => document.body.dataset.ready || document.body.dataset.error, null, { timeout: 60_000 });
   const error = await page.evaluate(() => document.body.dataset.error);
   if (error) throw new Error(`/dev/clip/?${query}: ${error}`);
@@ -64,8 +63,8 @@ async function encodeWebp(png, file, ladder, budget) {
   });
 }
 
-async function renderPain(browser, id, out, scratch) {
-  const page = await open(browser, `pain=${encodeURIComponent(id)}`);
+async function renderPain(site, id, out, scratch) {
+  const page = await open(site, `pain=${encodeURIComponent(id)}`);
   const { plan, pixelWidth, pixelHeight } = await page.evaluate(() => window.clipCapture);
   const frames = join(scratch, id);
   await mkdir(frames);
@@ -94,8 +93,8 @@ async function renderPain(browser, id, out, scratch) {
   };
 }
 
-async function renderStill(browser, view, out, scratch) {
-  const page = await open(browser, `body=${view}`);
+async function renderStill(site, view, out, scratch) {
+  const page = await open(site, `body=${view}`);
   const { pixelWidth, pixelHeight } = await page.evaluate(() => window.clipCapture);
   const png = join(scratch, `body-${view}.png`);
   await capture(page, 0, png);
@@ -131,8 +130,9 @@ async function sizeOf(dir) {
 async function main() {
   console.log('Building the site…');
   run('npx', ['astro', 'build']);
-  const { stop } = await startPreview(PORT, '/dev/clip/');
+  const { stop, origin } = await startPreview('/dev/clip/');
   const browser = await chromium.launch({ channel: 'chrome', headless: true });
+  const site = { browser, origin };
   const scratch = await mkdtemp(join(tmpdir(), 'bodymap-clips-'));
   const out = args.out ? resolve(args.out) : join(PUBLIC, 'clips.next');
   try {
@@ -140,15 +140,15 @@ async function main() {
     await mkdir(join(out, 'pain'), { recursive: true });
     await mkdir(join(out, 'body'), { recursive: true });
 
-    const index = await open(browser, '');
+    const index = await open(site, '');
     const { ids, body } = await index.evaluate(() => window.clipCapture);
     await index.close();
     const wanted = only ?? ids;
     const unknown = wanted.filter((id) => !ids.includes(id));
     if (unknown.length > 0) throw new Error(`Unknown pain types: ${unknown.join(', ')}`);
 
-    const clips = await pool(wanted, PAGES, (id) => renderPain(browser, id, out, scratch));
-    const stills = await pool(body, PAGES, (view) => renderStill(browser, view, out, scratch));
+    const clips = await pool(wanted, PAGES, (id) => renderPain(site, id, out, scratch));
+    const stills = await pool(body, PAGES, (view) => renderStill(site, view, out, scratch));
     if (only) return;
 
     const manifest = clipManifestSchema.parse({

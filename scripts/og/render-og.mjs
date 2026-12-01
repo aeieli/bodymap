@@ -12,7 +12,6 @@ import { fit, ROOT, run, sizeOf, startPreview } from '../lib/preview.mjs';
 const PUBLIC = join(ROOT, 'public');
 const CWEBP = '/opt/homebrew/bin/cwebp';
 const MAGICK = '/opt/homebrew/bin/magick';
-const PORT = 4331;
 const KB = 1024;
 const CARD_Q = [84, 78, 72, 66, 60];
 
@@ -76,7 +75,7 @@ async function renderIcons(browser, out, scratch) {
 async function main() {
   console.log('Building the site…');
   run('npx', ['astro', 'build']);
-  const { stop, origin } = await startPreview(PORT, '/dev/og/');
+  const { stop, origin } = await startPreview('/dev/og/');
   const browser = await chromium.launch({ channel: 'chrome', headless: true });
   const scratch = await mkdtemp(join(tmpdir(), 'bodymap-og-'));
   const out = args.out ? resolve(args.out) : join(PUBLIC, 'og.next');
