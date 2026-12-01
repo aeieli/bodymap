@@ -51,7 +51,7 @@
 ## Stage 4b: 真实页面
 **Goal**: 按 `docs/design/*.dc.html`（Claude Design 画布 https://claude.ai/artifact/7SooUadXHiC2G9mZPwNzdz 的导出）实现首页、按症状查、疾病页、疼痛词典、目录、身体数值页。设计稿里所有 2D 人体剪影都换成 three.js 实时渲染的 3D 模型。查询流程只用大白话和动画，医学术语只作小字。版权收进 © 图标弹层。
 **Success Criteria**: 每类页面桌面和手机在 Chrome 里截图对照设计；控制台无错误；一页只有一个 WebGL 渲染器；减少动态效果时降级。
-**Status**: In Progress
+**Status**: Complete。路由：首页、按症状查（四步流程）、47 个疾病页、疼痛词典首页和 26 个术语页、疾病目录、身体数值首页和 10 个数值页、版权与来源页、404。疼痛类型有 `plain` 大白话和 `pickable` 查询卡片；排序、查询流程、搜索、点选部位、性别筛选是 `src/domain` 里的纯函数并有测试。页面截图在 `docs/img/pages/`。`npm run check:pages` 检查构建后的每页标题、描述、h1、标题层级和链接文字。男/女切换已做内容筛选；女性模型文件放进 `public/models/female/` 后视图自动换模型，在此之前显示“女性模型制作中”。
 
 ## Stage 4c: 预渲染 3D 动画片段
 **Goal**: 用同一套 3D 引擎离线渲染每种疼痛的循环短片（WebM/MP4 + 海报帧）和人体海报图，供卡片、缩略图和首屏占位使用。

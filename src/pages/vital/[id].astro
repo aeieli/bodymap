@@ -451,9 +451,18 @@ const bands = vital.bands.map((b) => ({ regions: b.regions, where: b.regions.map
       grid-template-columns: minmax(0, 1fr);
     }
     .head,
-    .side {
+    .side,
+    .main-col {
       grid-column: 1;
-      grid-row: auto;
+    }
+    .head {
+      grid-row: 1;
+    }
+    .side {
+      grid-row: 2;
+    }
+    .main-col {
+      grid-row: 3;
     }
     .side {
       position: static;
