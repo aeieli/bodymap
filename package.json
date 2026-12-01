@@ -14,7 +14,8 @@
     "model:build": "sh scripts/model/build.sh",
     "check:model": "node scripts/model/check-model.mjs",
     "clips:build": "node scripts/clips/render-clips.mjs",
-    "model:build:female": "sh scripts/model/build_female.sh"
+    "model:build:female": "sh scripts/model/build_female.sh",
+    "model:previews:female": "sh scripts/model/render_female_previews.sh"
   },
   "dependencies": {
     "astro": "^7.4.13",

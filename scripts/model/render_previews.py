@@ -1,14 +1,15 @@
 # Renders front, back and side PNGs of a body GLB with a see-through skin, for checking proportions and organ placement
 # without a browser. Run:
-#   Blender --background --factory-startup --disable-autoexec --python render_previews.py -- <out_dir> <prefix> <glb>... [--anchors anchors.json] [--focus x,y,z,size] [--hide skin,muscle]
-import bpy, json, math, os, sys
+#   Blender --background --factory-startup --disable-autoexec --python render_previews.py -- <out_dir> <prefix> <glb>... [--anchors anchors.json] [--focus x,y,z,size] [--hide skin,muscle] [--only node-name-regex]
+import bpy, json, math, os, re, sys
 from mathutils import Vector
 
 argv = sys.argv[sys.argv.index("--") + 1:]
 anchors_path = argv[argv.index("--anchors") + 1] if "--anchors" in argv else None
 focus = argv[argv.index("--focus") + 1] if "--focus" in argv else None
 hidden = set(argv[argv.index("--hide") + 1].split(",")) if "--hide" in argv else {"muscle"}
-args = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] not in ("--anchors", "--focus", "--hide"))]
+only = re.compile(argv[argv.index("--only") + 1]) if "--only" in argv else None
+args = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] not in ("--anchors", "--focus", "--hide", "--only"))]
 out_dir, prefix, files = args[0], args[1], args[2:]
 
 COLORS = {"skin": (0.85, 0.72, 0.66, 1), "skeleton": (0.80, 0.78, 0.70, 1), "organ": (0.80, 0.30, 0.30, 1),
@@ -35,7 +36,7 @@ for o in bpy.data.objects:
     o.data.materials.append(mats["repro" if o.name.startswith(REPRO) else system])
     if system == "skin":
         skin_objects.append(o)
-    if system in hidden:
+    if system in hidden or (only and not only.search(o.name)):
         o.hide_render = True
 
 if anchors_path:
@@ -62,7 +63,12 @@ shading.light = "STUDIO"
 shading.color_type = "MATERIAL"
 shading.show_xray = True
 shading.xray_alpha = 0.55
-scene.render.resolution_x, scene.render.resolution_y = (800, 800) if focus else (700, 1000)
+scene.render.resolution_x, scene.render.resolution_y = (600, 600) if focus else (560, 800)
+scene.render.image_settings.file_format = "PNG"
+scene.render.image_settings.color_mode = "RGB"
+scene.render.image_settings.color_depth = "8"
+scene.render.image_settings.compression = 100
+scene.render.dither_intensity = 0
 shading.background_type = "VIEWPORT"
 shading.background_color = (1, 1, 1)
 cam = bpy.data.objects.new("cam", bpy.data.cameras.new("cam"))

@@ -26,6 +26,12 @@
 **Tests**: 校验脚本检查所需节点名都存在、每个 anchor 到皮肤的距离小于阈值。
 **Status**: Complete。模型拆成 `body-core.glb`（1.88 MB）和 `muscles.glb`（2.04 MB），流程、预算和许可见 `docs/model-pipeline.md`。页脚署名留给 Stage 4。
 
+## Stage 2b: 女性模型
+**Goal**: 供“男 / 女”切换用的女性人体：`public/models/female/` 下的 `body-core.glb`（体表、骨骼、器官含子宫卵巢输卵管、神经含坐骨神经）和 `muscles.glb`，女性锚点与绑定，`src/domain/models.ts` 按性别登记模型文件。
+**Success Criteria**: 来源只用 CC0 / CC BY / CC BY-SA；`npm run check:model` 同时校验男女两个模型（节点名、锚点到各自体表 ≤ 2 cm、预算、LICENSE、内耳和女性外生殖器不出现）；管线重跑后 `git status` 不变；预览图里器官在盆腔内、没有部件露出体表。
+**Tests**: `check-model.test.ts` 的女性绑定缺节点、女性锚点离体表两个失败用例；`models.test.ts` 检查文件存在、两个模型覆盖所有部位、女性下腹部位含子宫和卵巢、女性锚点前后左右方向正确。
+**Status**: Complete。女性体表和盆腔、泌尿器官取自 HRA VH_F（CC BY 4.0），其余为 Z-Anatomy 经薄板样条拟合，合成文件按 CC BY-SA 4.0 发布。调研见 `research/female-model.md`，流程见 `docs/model-pipeline.md` 的 Female model 一节，预览图在 `docs/img/female/`。疼痛短片仍只有男性版本。
+
 ## Stage 3: 内容数据
 **Goal**: 约 20 种疼痛术语、约 40 种常见病、约 9 项生命体征，来源于 `research/` 下的调研，转成 `src/content/` 下经 schema 校验的数据。
 **Success Criteria**: 构建时 schema 全部通过；每条都有来源链接；文字为转述而非照抄。
