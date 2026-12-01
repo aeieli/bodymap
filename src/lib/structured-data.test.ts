@@ -100,7 +100,7 @@ const Organization = z.strictObject({
   name,
   alternateName: name,
   description: name,
-  sameAs: z.tuple([z.literal('https://github.com/aeieli/bodymap'), z.literal('https://safafish.com/')]),
+  sameAs: z.tuple([z.literal('https://github.com/aeieli/bodymap')]),
   url: z.literal(`${SITE}/`),
   logo: siteUrl,
   email: z.email(),

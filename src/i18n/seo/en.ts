@@ -1,6 +1,6 @@
 import type { DepartmentId } from '../../domain/departments';
 import type { Disease, Exam, PainType, Symptom, Vital } from '../../domain/types';
-import { aliasName, shortName } from '../../lib/names';
+import { inSentence as lower, shortName } from '../../lib/names';
 import { LOCALES } from '../locales';
 import { terms } from '../ui/en/terms';
 import { descriptionFrom, textLength as len } from './text';
@@ -31,11 +31,6 @@ const DOCTORS: Partial<Record<DepartmentId, string>> = {
   ent: 'an ENT doctor',
 };
 
-// "Chest pain" reads "chest pain" mid-sentence; "ECG" and "AFib" keep their capitals.
-const lower = (text: string) =>
-  /^[A-Z](?:[a-z]| )/.test(text) && !/^(?:Achilles|Apple Watch|Baker's|Bell's|FeNO)\b/.test(text)
-    ? text[0]!.toLowerCase() + text.slice(1)
-    : text;
 const upper = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
 const list = (items: readonly string[], joiner = 'and') => {
   if (items.length < 2) return items[0] ?? '';
@@ -69,10 +64,7 @@ function examples(diseases: readonly Disease[], max: number): string[] {
 }
 
 function diseaseTitle(disease: Disease, symptoms: ReadonlyMap<string, Symptom>): string {
-  const alias = aliasName(disease.name);
-  const name = disease.id === 'bppv'
-    ? 'Benign paroxysmal positional vertigo (BPPV)'
-    : fits([disease.name, alias ? upper(alias) : disease.name], shortName(disease.name));
+  const name = fits([disease.name], shortName(disease.name));
   const symptom = lower(shortName(symptoms.get(disease.symptoms[0]!.symptom)!.name));
   const nameWords = new Set(words(name));
   const repeats = words(symptom).some((word) => nameWords.has(word) && !['a', 'an', 'the', 'in', 'of', 'on', 'and', 'or'].includes(word));
@@ -86,19 +78,27 @@ function diseaseTitle(disease: Disease, symptoms: ReadonlyMap<string, Symptom>):
 
 function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symptom>, exams: ReadonlyMap<string, Exam>): string {
   const name = shortName(disease.name);
-  const signs = disease.symptoms.slice(0, 3).map((s) => lower(shortName(symptoms.get(s.symptom)!.name)));
-  const examNames = disease.exams.slice(0, 2).map((id) => exams.get(id)!.name);
-  const urgent = disease.redFlags.length ? 'Learn which signs need emergency care.' : 'Learn when to see a doctor.';
-  return describe(
-    signs.map((_, i) => {
-      const shown = signs.slice(0, signs.length - i);
-      return `${name} can cause ${examplesList(shown)}.`;
-    }),
-    [`Common tests include ${examplesList(examNames.map((name) => lower(shortName(name))))}.`, `The guide explains ${lower(shortName(examNames[0]!))}.`],
-    [`The guide covers care in ${departmentList(disease.departments)}.`],
-    [urgent, 'Explore it in 3D.'],
-    ['See where symptoms can appear on a 3D body.'],
-  );
+  const signs = disease.symptoms.slice(0, 3).map(({ symptom }) => {
+    if (disease.id === 'acute-hepatitis' && symptom === 'urine-change') return 'dark brown urine';
+    if (disease.id === 'diverticulitis' && symptom === 'gi-bleeding') return 'blood in the stool';
+    return lower(shortName(symptoms.get(symptom)!.name));
+  });
+  const examNames = disease.exams.filter((id) => id !== 'physical-exam').slice(0, 2)
+    .map((id) => lower(shortName(exams.get(id)!.name)));
+  const facts = disease.signs.map((sign) => sentence(firstSentence(sign))).filter((fact) => len(fact) >= 28);
+  const shortFacts = facts.flatMap((fact) => fact.includes(';') ? [sentence(fact.split(';')[0]!)] : []);
+  const emergency = disease.urgency === 'emergency';
+  const distinctSigns = signs.filter((sign) => sign !== lower(name));
+  const symptomLeads = distinctSigns.length
+    ? distinctSigns.map((_, i) => `${name} can cause ${examplesList(distinctSigns.slice(0, distinctSigns.length - i))}.`)
+    : [`This guide covers ${lower(name)} and how doctors evaluate it.`];
+  const leads = emergency ? symptomLeads.map((lead) => `${lead} Get emergency care right away.`) : symptomLeads;
+  const tests = examNames.map((_, i) => `Tests may include ${examplesList(examNames.slice(0, examNames.length - i))}.`);
+  const care = `Usually seen in ${departmentList(disease.departments.filter((id) => id !== 'emergency'))}.`;
+  const details = [...facts, ...shortFacts];
+  return describe(leads, ...(emergency ? [details, tests] : [tests, details, [care]]),
+    ['The guide lists warning signs and when to get medical help.'],
+    ['It also shows where symptoms can appear.']);
 }
 
 function painTitle(painType: PainType): string {
@@ -127,6 +127,10 @@ function painDescription(painType: PainType, diseaseNames: readonly string[]): s
 }
 
 const VITAL_TOPICS: Partial<Record<string, { title: string; lead: string }>> = {
+  'blood-pressure': {
+    title: 'Blood pressure: normal ranges',
+    lead: 'See which blood pressure readings are normal, high or low.',
+  },
   'heart-rhythm': {
     title: 'Heart rhythm and atrial fibrillation: what to look for',
     lead: 'Learn what atrial fibrillation can feel like and how devices can help detect an irregular heart rhythm.',
@@ -147,16 +151,15 @@ function vitalTitle(vital: Vital): string {
 
 function vitalDescription(vital: Vital): string {
   const lead = VITAL_TOPICS[vital.id]?.lead
-    ?? `Learn what counts as a normal ${lower(shortName(vital.name))} reading and what symptoms can come with readings outside that range.`;
-  return describe(
-    [lead],
-    ['See where symptoms can appear on a 3D body.'],
-    ['Learn what home devices can measure.'],
-  );
+    ?? `See the normal range for ${lower(shortName(vital.name))} and what symptoms can come with highs or lows.`;
+  const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly).map((d) => lower(d.name)))].slice(0, 2);
+  const tools = devices.map((_, i) => `Measurement options include ${examplesList(devices.slice(i))}.`);
+  return describe([lead, `See how ${lower(vital.name)} is measured and what the results mean.`], tools,
+    ['See which readings need medical attention.']);
 }
 
 function symptomHeading(symptom: Symptom): string {
-  return `What causes ${lower(shortName(symptom.name))}?`;
+  return `What causes ${SYMPTOM_PHRASES[symptom.id] ?? lower(symptom.name)}?`;
 }
 
 const SYMPTOM_PHRASES: Partial<Record<string, string>> = {
@@ -176,24 +179,36 @@ const SYMPTOM_PHRASES: Partial<Record<string, string>> = {
 
 function symptomTitle(symptom: Symptom): string {
   const name = SYMPTOM_PHRASES[symptom.id] ?? lower(symptom.name);
-  const question = `What causes ${name}?`;
+  const question = symptomHeading(symptom);
   return fits([`${question} When to seek care`, question, upper(name)], symptomHeading(symptom));
 }
 
 function symptomDescription(symptom: Symptom, diseases: readonly Disease[], departments: readonly DepartmentId[]): string {
   const name = SYMPTOM_PHRASES[symptom.id] ?? shortName(symptom.name);
-  const alias = symptom.aliases.find((a) => !symptom.name.toLowerCase().includes(a.toLowerCase()));
-  const subjects = alias ? [`${name} (sometimes described as “${alias}”)`, name] : [name];
+  // These umbrella symptom records link different presentations to different conditions.
+  if (symptom.id === 'urine-change') {
+    return 'Kidney stones can cause blood in urine. Acute viral hepatitis can turn urine dark brown. Cloudy urine can occur with a urinary tract infection.';
+  }
+  if (symptom.id === 'gi-bleeding') {
+    return 'Vomiting blood or passing black stools can signal a bleeding ulcer. Get emergency care right away. Diverticulitis can cause blood in the stool.';
+  }
+  const subjects = symptom.id === 'chest-pain' ? [`${name} (when your chest hurts)`, name] : [name];
   const causes = examples(diseases, 2);
-  const leads = subjects.flatMap((subject) => causes.map((cause) => diseases.length === 1
-    ? `Among the conditions covered here, ${lower(subject)} mainly points to ${cause}.`
-    : `${upper(subject)} can occur with ${cause}.`));
-  return describe(
-    leads,
-    [`Learn when to seek care in ${departmentList(departments)}.`, 'See which doctor to consult.'],
+  const leads = subjects.flatMap((subject) => causes.map((cause) =>
+    diseases.length === 1 && lower(name) === cause
+      ? `This guide to ${lower(name)} explains how it can feel and what doctors check.`
+      : `${upper(subject)} can occur with ${cause}.`));
+  if (diseases[0]?.urgency === 'emergency') {
+    const action = symptom.id === 'slurred-speech'
+      ? 'Get emergency care right away for sudden slurred speech.'
+      : `Get emergency care right away if you suspect ${conditionName(diseases[0]!)}.`;
+    return describe(leads.map((lead) => `${lead} ${action}`),
+      ['See the warning signs and what doctors check.']);
+  }
+  return describe(leads,
+    [`Learn when to seek care in ${departmentList(departments.filter((id) => id !== 'emergency'))}.`, 'See which doctor to consult.'],
     [diseases.some((d) => d.redFlags.length) ? 'Learn which signs need emergency care.' : 'Learn when to see a doctor.'],
-    ['See which tests doctors may order.', 'Explore it in 3D.'],
-  );
+    ['See which tests doctors may order.']);
 }
 
 function departmentHeading(id: DepartmentId): string {
@@ -228,6 +243,9 @@ function examTitle(exam: Exam): string {
 }
 
 const EXAM_LEADS: Partial<Record<string, string>> = {
+  'head-cta': 'A CT angiogram of the head and neck uses contrast dye to check blood vessels for aneurysms or narrowing.',
+  'hepatitis-serology': 'Hepatitis blood tests look for viral antigens or antibodies to tell which virus is present and whether the infection is recent.',
+  'office-bp': 'Your blood pressure is measured at the clinic and at home over several days. The average helps tell whether you have high blood pressure.',
   'exercise-ecg': 'During an exercise stress test, an ECG records your heart activity while you pedal a bike or walk on a treadmill.',
   gastroscopy: 'In a gastroscopy, doctors use a flexible tube with a camera to examine your esophagus, stomach, and duodenum.',
   'lumbar-puncture': 'In a lumbar puncture, a thin needle collects fluid from your lower back so it can be checked for blood or infection.',
@@ -243,11 +261,11 @@ function examDescription(exam: Exam, diseases: readonly Disease[], departments: 
     .replace(/^A scan that uses /, 'This scan uses ')
     .replace(/^(An ultrasound scan|An MRI scan|An X-ray|A (?:CT|magnetic) scan|A single X-ray picture) (?=of|for|that|done|after)/, (_, method: string) => `This exam uses ${lower(method)} `);
   return describe(
-    [definition, `Learn what to expect from a test called ${lower(exam.name)} and what the results can show.`],
-    examples(diseases, 2).map((conditions) => `Learn how it helps doctors evaluate ${conditions}.`),
+    [definition, `See how doctors carry out a test called ${lower(exam.name)}.`],
+    examples(diseases.filter((d) => !definition.toLowerCase().includes(conditionName(d))), 2)
+      .map((conditions) => `Doctors use it to evaluate ${conditions}.`),
     [`Doctors in ${departmentList(departments)} may order it.`],
-    ['See what to expect during the test.'],
-    ['Learn which other tests doctors may order.'],
+    [exam.radiation ? 'The test uses ionizing radiation.' : 'The test does not use ionizing radiation.'],
   );
 }
 

@@ -9,7 +9,7 @@ import { loadContent } from '../../i18n/content';
 import { ENABLED_LOCALES, LOCALES } from '../../i18n/locales';
 import type { Pattern, RegionId } from '../../domain/types';
 import { symptomLanding } from '../../lib/landing';
-import { shortName } from '../../lib/names';
+import { inSentence, shortName } from '../../lib/names';
 import { ogCardKey } from '../../lib/og';
 import { seo } from '../../lib/seo';
 
@@ -34,7 +34,7 @@ for (const locale of ENABLED_LOCALES) {
   const identity = { lang: LOCALES[locale].tag, brand: LOCALES[locale].siteName };
   const symptomById = new Map(content.symptoms.map((s) => [s.id, s]));
   const join = (list: readonly string[], n: number) =>
-    list.slice(0, n).join(chinese ? '、' : ', ') + (list.length > n ? (chinese ? '等' : ' and others') : '');
+    (chinese ? list.slice(0, n) : list.slice(0, n).map(inSentence)).join(chinese ? '、' : ', ') + (list.length > n ? (chinese ? '等' : ' and others') : '');
   const departments = (names: string) => chinese ? `挂号：${names}` : `Specialties: ${names}`;
   cards[ogCardKey(locale, 'site')] = {
     ...identity,
@@ -53,7 +53,7 @@ for (const locale of ENABLED_LOCALES) {
       title: [shortName(d.name)],
       lines: [
         chinese ? `常见：${symptoms}` : `Common symptoms: ${symptoms}`,
-        departments(d.departments.map((id) => terms.departments[id]).join(' → ')),
+        departments(d.departments.map((id) => chinese ? terms.departments[id] : inSentence(terms.departments[id])).join(' → ')),
       ],
       urgent: d.urgency === 'emergency' ? terms.urgency.emergency : null,
       regions: pattern ? patternRegions(pattern) : [...d.regions],

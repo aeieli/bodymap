@@ -62,7 +62,7 @@ function siteIdentity(locale: Locale) {
     description: locale === 'zh'
       ? '身体信号图鉴是 Safafish 的互动健康科普网站，用三维人体解释症状、疼痛和常见检查。'
       : 'BodyMap is Safafish’s interactive 3D guide to symptoms, pain, and common medical tests.',
-    sameAs: ['https://github.com/aeieli/bodymap', 'https://safafish.com/'],
+    sameAs: ['https://github.com/aeieli/bodymap'],
   };
 }
 

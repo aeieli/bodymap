@@ -1,12 +1,13 @@
 import { search, type SearchEntry, type SearchKind } from '../domain/search';
+import { loadSearchIndex } from './search-index';
 import { fill } from '../i18n/format';
 import { gradeBloodPressure, parseBloodPressure } from '../lib/blood-pressure';
 
 // Layout writes the search box's strings for the page's language into #search-strings.
 interface SearchStrings {
-  indexUrl: string;
   kinds: Record<SearchKind, string>;
   empty: string;
+  unavailable: string;
   /** label is a template with {reading} and {band}; bands are the blood pressure page's band labels in order. */
   bloodPressure: { label: string; kind: string; bands: string[]; href: string };
 }
@@ -19,19 +20,6 @@ interface Hit {
   href: string;
 }
 const strings = JSON.parse(document.getElementById('search-strings')?.textContent ?? '{}') as SearchStrings;
-
-let entries: SearchEntry[] | null = null;
-let pendingIndex: Promise<SearchEntry[]> | null = null;
-
-function loadIndex(): Promise<SearchEntry[]> {
-  return pendingIndex ??= fetch(strings.indexUrl)
-    .then(async (response) => {
-      if (!response.ok) throw new Error(`Search index returned ${response.status}`);
-      entries = (await response.json()) as SearchEntry[];
-      return entries;
-    })
-    .finally(() => { pendingIndex = null; });
-}
 
 const hitOf = (entry: SearchEntry): Hit => ({ label: entry.label, kind: strings.kinds[entry.kind], hint: entry.hint, href: entry.href });
 
@@ -80,6 +68,9 @@ export function mountSearch(root: HTMLElement): void {
   const form = root.closest('form');
   let results: Hit[] = [];
   let active = -1;
+  let query = '';
+  let pending: Promise<void> | null = null;
+  let movement = 0;
   let revision = 0;
 
   const setActive = (next: number) => {
@@ -92,61 +83,92 @@ export function mountSearch(root: HTMLElement): void {
 
   const close = () => {
     revision++;
+    query = '';
+    pending = null;
+    movement = 0;
     results = [];
+    list.replaceChildren();
     list.hidden = true;
     input.setAttribute('aria-expanded', 'false');
     setActive(-1);
   };
 
-  const render = async () => {
-    const text = input.value.trim();
-    if (!text) {
-      close();
-      return;
-    }
-    const current = ++revision;
-    const index = entries ?? await loadIndex().catch(() => null);
-    if (current !== revision) return;
-
-    const reading = readingHit(text);
-    if (!index && !reading) return;
-    results = [...(reading ? [reading] : []), ...search(index ?? [], text).map(hitOf)];
+  const show = (hits: Hit[], message?: string) => {
+    results = hits;
     list.replaceChildren();
-    if (results.length === 0) {
+    if (message) {
       const empty = document.createElement('li');
       empty.className = 'empty';
       empty.role = 'presentation';
-      empty.textContent = fill(strings.empty, { text });
+      empty.textContent = message;
       list.append(empty);
     } else {
       results.forEach((entry, i) => list.append(option(entry, `${list.id}-${i}`)));
     }
     list.hidden = false;
     input.setAttribute('aria-expanded', 'true');
-    setActive(results.length ? 0 : -1);
+    setActive(results.length ? (movement % results.length + results.length) % results.length : -1);
+    movement = 0;
+  };
+
+  const render = (text: string) => {
+    close();
+    if (!text) return;
+    query = text;
+    const reading = readingHit(text);
+    if (reading) {
+      show([reading]);
+      return;
+    }
+
+    const current = revision;
+    pending = loadSearchIndex().then(
+      (index) => {
+        if (current !== revision) return;
+        pending = null;
+        const hits = search(index, text).map(hitOf);
+        show(hits, hits.length ? undefined : fill(strings.empty, { text }));
+      },
+      () => {
+        if (current !== revision) return;
+        pending = null;
+        query = ''; // Let the next input, focus or submit retry.
+        show([], strings.unavailable);
+      },
+    );
+  };
+
+  const ensureCurrent = () => {
+    const text = input.value.trim();
+    if (text !== query) render(text);
   };
 
   const go = async () => {
-    if (!results.length) {
-      const next = revision + 1;
-      await render();
-      if (next !== revision) return;
-    }
-    const target = results[Math.max(active, 0)];
+    ensureCurrent();
+    const submitted = revision;
+    const request = pending;
+    if (request) await request;
+    if (revision !== submitted || query !== input.value.trim() || pending) return;
+    const target = results[active];
     if (target) location.assign(target.href);
   };
 
-  input.addEventListener('input', () => void render());
-  input.addEventListener('focus', () => { if (input.value.trim()) void render(); });
+  input.addEventListener('input', ensureCurrent);
+  input.addEventListener('focus', ensureCurrent);
   input.addEventListener('keydown', (event) => {
     if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
-      if (list.hidden) void render();
-      if (!results.length) return;
-      event.preventDefault();
+      if (!input.value.trim()) return;
+      ensureCurrent();
       const step = event.key === 'ArrowDown' ? 1 : -1;
-      setActive((active + step + results.length) % results.length);
+      if (pending) {
+        event.preventDefault();
+        movement += step;
+      } else if (results.length) {
+        event.preventDefault();
+        setActive((active + step + results.length) % results.length);
+      }
     } else if (event.key === 'Escape') {
-      if (!list.hidden) event.preventDefault();
+      if (!list.hidden || pending) event.preventDefault();
       close();
     } else if (event.key === 'Enter' && !form) {
       event.preventDefault();
@@ -158,8 +180,9 @@ export function mountSearch(root: HTMLElement): void {
     void go();
   });
   list.addEventListener('pointerdown', (event) => event.preventDefault());
-  root.addEventListener('focusout', (event) => {
-    if (!root.contains(event.relatedTarget as Node | null)) close();
+  const scope = form ?? root;
+  scope.addEventListener('focusout', (event) => {
+    if (!scope.contains(event.relatedTarget as Node | null)) close();
   });
 }
 

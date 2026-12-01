@@ -104,16 +104,38 @@ describe('page copy', () => {
     }
   });
 
-  it('say so plainly when only one disease leads to a symptom', () => {
+  it('describes single-condition symptom pages without repeating the symptom as its own cause', () => {
     const rlq = zh.find((p) => p.id === 'symptom rlq-pain')!;
     expect(rlq.title).toBe('右下腹痛是怎么回事，挂什么科、做什么检查');
     expect(zh.find((p) => p.id === 'symptom tailbone-pain')!.description).toContain('在本站收录的常见病里主要见于尾骨痛');
-    expect(en.find((p) => p.id === 'symptom tailbone-pain')!.description).toMatch(/mainly points to tailbone pain/i);
+    expect(en.find((p) => p.id === 'symptom tailbone-pain')!.description).toContain('This guide to tailbone pain explains how it can feel');
+    expect(en.find((p) => p.id === 'symptom snoring')!.description).toMatch(/can occur with obstructive sleep apnea/i);
   });
 
   it('name the disease with a phrase people search', () => {
     expect(zh.find((p) => p.id === 'kidney-stone')!.title).toBe('肾结石（肾绞痛）：侧腰痛一阵一阵，挂什么科、做什么检查');
     expect(en.find((p) => p.id === 'kidney-stone')!.title).toMatch(/^Kidney stones (\(renal colic\))?: .*which doctor and what tests$/);
+  });
+
+  it('puts emergency care in emergency symptom and disease descriptions', () => {
+    for (const id of ['symptom slurred-speech', 'myocardial-infarction']) {
+      const english = en.find((p) => p.id === id)!.description;
+      const chinese = zh.find((p) => p.id === id)!.description;
+      expect(english).toContain('Get emergency care right away');
+      expect(english).not.toMatch(/Usually seen in|which doctor|seek care in/i);
+      expect(chinese).toContain('立即拨打 120');
+      expect(chinese).not.toContain('挂');
+    }
+  });
+
+  it('keeps the everyday Chinese pain title and direct-measurement devices', () => {
+    expect(zh.find((p) => p.id === 'colic')!.title).toBe('绞痛是什么感觉：一阵一阵，紧了又松');
+    expect(en.find((p) => p.id === 'heart-rhythm')!.description).toContain('Apple Watch');
+    for (const pages of [zh, en]) {
+      const pressure = pages.find((p) => p.id === 'blood-pressure')!.description;
+      expect(pressure).toContain('WATCH D2');
+      expect(pressure).not.toContain('Apple Watch');
+    }
   });
 
   it('selects shorter sentences when longer copy would exceed the limit', () => {

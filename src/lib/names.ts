@@ -15,3 +15,10 @@ export function aliasName(name: string): string | null {
 export function withoutAside(text: string): string {
   return text.replace(TRAILING, '');
 }
+
+/** Lowercase an English label in running text, preserving initialisms and proper names. */
+export function inSentence(text: string): string {
+  return /^[A-Z](?:[a-z]| )/.test(text) && !/^(?:Achilles|Apple Watch|Baker's|Bell's|FeNO|Crohn's|Dix-Hallpike|HUAWEI)\b/.test(text)
+    ? text[0]!.toLowerCase() + text.slice(1)
+    : text;
+}

@@ -3,17 +3,16 @@ import { flowReducer, hasPicks, initialFlow, isStep, STEPS, stepStatus, type Flo
 import { regionsForView, viewToShow, type Facing } from '../../domain/finder-regions';
 import { COURSE_QUESTIONS, courseGlow, emergencyNotice, isDuration, isOnset, painLevelBand, type CourseQuestion, type PainLevelBand } from '../../domain/pain-course';
 import { regionsFor } from '../../domain/models';
-import { searchTarget, type SearchEntry } from '../../domain/search';
+import { finderSearchTarget } from '../finder-search';
 import { PAIN_LEVEL_MAX, type Duration, type RegionId, type Urgency } from '../../domain/types';
 import type { PosterPoint } from '../../lib/poster';
-import { forSex, sexParam } from '../../domain/sex';
+import { forSex, sexParam, type Sex } from '../../domain/sex';
 import { currentSex, onSexChange } from '../sex';
 import { whenViewer } from '../viewer-ready';
 import type { BodyViewer } from '../viewer/body-viewer';
 import { fill } from '../../i18n/format';
 import type { Dict } from '../../i18n/ui/types';
 import { href } from '../locale';
-import { parseBloodPressure } from '../../lib/blood-pressure';
 import { DURATION, EASE } from '../motion';
 import { followSheet } from '../sheet';
 
@@ -30,6 +29,7 @@ interface FinderData {
   facingHeading: Record<Facing, string>;
   otherHeading: Record<Facing, string>;
   strings: Dict['finder']['client'];
+  searchUnavailable: string;
 }
 
 const SYMPTOMS_SHOWN = 12;
@@ -63,17 +63,10 @@ const regionList = $<HTMLElement>('[data-region-list]');
 const regionPanel = $<HTMLElement>('[data-region-panel]');
 
 const name = (region: RegionId) => data.regions[region]?.name ?? region;
-// /find/?q= is the site search engines link to (the home page's SearchAction): a symptom opens here, anything else on
-// its own page, and a query that finds nothing opens step 1 with a note.
-const typed = new URLSearchParams(location.search).get('q')?.trim() || null;
-// A blood pressure reading in the query belongs on the blood pressure page, opened on its band.
-const reading = typed ? parseBloodPressure(typed) : null;
-if (reading) location.replace(href(`/vital/blood-pressure/?reading=${reading.systolic}/${reading.diastolic}`));
-const target = typed ? searchTarget(JSON.parse(document.getElementById('search-index')!.textContent!) as SearchEntry[], typed) : null;
-if (!reading && target && !target.startsWith(href('/find/'))) location.replace(target);
-const params = new URLSearchParams(target ? target.slice(target.indexOf('?') + 1) : typed ? '' : location.search);
+const params = new URLSearchParams(location.search);
+const typed = params.get('q')?.trim();
 const stepParam = params.get('step');
-let state: FlowState = initialFlow(parseFinderQuery(params, known), isStep(stepParam) ? stepParam : null);
+let state: FlowState = initialFlow(parseFinderQuery(typed ? new URLSearchParams() : params, known), isStep(stepParam) ? stepParam : null);
 let showAllSymptoms = false;
 let showAllPains = false;
 let viewer: BodyViewer | null = null;
@@ -96,18 +89,22 @@ function flowUrl(flow: FlowState): string {
   return extra ? `${base}${base.includes('?') ? '&' : '?'}${extra}` : base;
 }
 
-// Symptoms people pick next: those of the diseases at the chosen region, most shared first; every symptom without one.
+const symptomSex: Readonly<Partial<Record<string, Sex>>> = { 'testicle-pain': 'male', 'menstrual-pain': 'female' };
+const symptomFitsBody = (id: string, sex: Sex | null) => !sex || !symptomSex[id] || symptomSex[id] === sex;
+const diseasesForSex = () => forSex(data.diseases, currentSex());
+
+// With a region, suggest the symptoms shared by the most conditions there.
 function offeredSymptoms(region: RegionId | null): string[] {
-  if (!region) return data.symptomOrder;
+  const sex = currentSex();
+  const order = data.symptomOrder.filter((id) => symptomFitsBody(id, sex));
+  if (!region) return order;
   const counts = new Map<string, number>();
   for (const d of diseasesForSex()) {
     if (!d.regions.includes(region)) continue;
     for (const s of d.symptoms) counts.set(s.symptom, (counts.get(s.symptom) ?? 0) + 1);
   }
-  return data.symptomOrder.filter((id) => counts.has(id)).sort((a, b) => counts.get(b)! - counts.get(a)!);
+  return order.filter((id) => counts.has(id)).sort((a, b) => counts.get(b)! - counts.get(a)!);
 }
-
-const diseasesForSex = () => forSex(data.diseases, currentSex());
 
 function lightBody() {
   viewer?.setHighlight([
@@ -156,12 +153,7 @@ function renderRail() {
   }
 
   const painDone = stepStatus(state, 'pain') === 'done';
-  for (const clip of miniClips) {
-    const on = painDone && state.painTypes.includes(clip.dataset.mini!);
-    clip.hidden = !on;
-    if (on && !still.matches) void clip.play().catch(() => {});
-    else clip.pause();
-  }
+  for (const clip of miniClips) clip.hidden = !painDone || !state.painTypes.includes(clip.dataset.mini!);
 }
 
 function renderRegion() {
@@ -385,6 +377,7 @@ function renderUrgent() {
 }
 
 function renderResults() {
+  const sex = currentSex();
   const results = rankDiseases(diseasesForSex(), state);
   for (const article of articles.values()) article.hidden = true;
   const answerWords = courseWords();
@@ -396,7 +389,11 @@ function renderResults() {
     const fits = matches + fitting.length;
     $<HTMLElement>('[data-match]', article).textContent = fits > 0 ? fill(t.matches, { n: fits }) : '';
     for (const tag of $$<HTMLElement>('[data-tag-pain]', article)) tag.dataset.on = String(painTypes.includes(tag.dataset.tagPain!));
-    for (const tag of $$<HTMLElement>('[data-tag-symptom]', article)) tag.dataset.on = String(symptoms.includes(tag.dataset.tagSymptom!));
+    for (const tag of $$<HTMLElement>('[data-tag-symptom]', article)) {
+      const id = tag.dataset.tagSymptom!;
+      tag.hidden = !symptomFitsBody(id, sex);
+      tag.dataset.on = String(symptoms.includes(id));
+    }
     for (const tag of $$<HTMLElement>('[data-tag-course]', article)) {
       const question = tag.dataset.tagCourse as CourseQuestion;
       tag.hidden = !fitting.includes(question);
@@ -429,6 +426,12 @@ function renderActions() {
   }
 }
 
+function restrictSymptoms() {
+  const sex = currentSex();
+  const symptoms = state.symptoms.filter((id) => symptomFitsBody(id, sex));
+  if (symptoms.length !== state.symptoms.length) state = { ...state, symptoms };
+}
+
 function render() {
   // A new step comes in from the side of the stepper it sits on: after the old one going forward, before it going back.
   if (shownStep && shownStep !== state.step) main.dataset.dir = STEPS.indexOf(state.step) > STEPS.indexOf(shownStep) ? 'forward' : 'back';
@@ -448,6 +451,7 @@ function render() {
 function dispatch(action: FlowAction) {
   const before = state.step;
   state = flowReducer(state, action);
+  restrictSymptoms();
   if (state.step !== before) {
     history.pushState({ flow: state }, '', flowUrl(state));
     render();
@@ -557,6 +561,7 @@ addEventListener('popstate', (event) => {
   const next = new URLSearchParams(location.search);
   const step = next.get('step');
   state = saved ?? initialFlow(parseFinderQuery(next, known), isStep(step) ? step : null);
+  restrictSymptoms();
   render();
   arrive();
 });
@@ -573,15 +578,37 @@ void whenViewer(courseFigure).then((ready) => {
   glowCourse();
 });
 
-// Asked for less motion while a step summary's clips play: they stop now, not at the next change.
-still.addEventListener('change', renderRail);
-
 onSexChange((sex) => {
   void courseViewer?.setSex(sex ?? 'male');
   renderRegionList();
+  restrictSymptoms();
   render();
+  history.replaceState({ flow: state }, '', flowUrl(state));
 });
 
-history.replaceState({ flow: state }, '', flowUrl(state));
+restrictSymptoms();
 render();
-if (typed && !target) picked.textContent = fill(t.notFound, { text: typed });
+if (typed) {
+  const start = state;
+  const url = location.href;
+  const finishSearch = (target: string | null, message?: string) => {
+    if (state !== start || location.href !== url) return;
+    if (target) {
+      const next = new URL(target, url);
+      if (next.pathname === href('/find/')) {
+        const sex = currentSex();
+        if (sex) next.searchParams.set('sex', sexParam(sex));
+      }
+      location.replace(next.href);
+    } else {
+      history.replaceState({ flow: state }, '', flowUrl(state));
+      picked.textContent = message ?? fill(t.notFound, { text: typed });
+    }
+  };
+  void finderSearchTarget(params, href).then(
+    (target) => finishSearch(target),
+    () => finishSearch(null, data.searchUnavailable),
+  );
+} else {
+  history.replaceState({ flow: state }, '', flowUrl(state));
+}

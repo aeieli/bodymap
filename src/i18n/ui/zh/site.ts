@@ -14,6 +14,7 @@ export const site = {
     kinds: { symptom: '症状', disease: '疾病', pain: '疼痛词典' },
     /** {text} is what the reader typed. */
     empty: '没找到“{text}”。换个说法，或者在人体图上点一下部位。',
+    unavailable: '搜索暂时不可用，请重试。',
     /** A typed blood pressure such as 150/95 and the band it falls in. */
     bloodPressure: '血压 {reading} · {band}',
   },

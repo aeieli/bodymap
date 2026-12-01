@@ -31,22 +31,30 @@ function diseaseTitle(disease: Disease, symptoms: ReadonlyMap<string, Symptom>, 
 
 function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symptom>, exams: ReadonlyMap<string, Exam>): string {
   const name = shortName(disease.name);
-  const signs = disease.symptoms.slice(0, 3).map((s) => shortName(symptoms.get(s.symptom)!.name));
-  const departments = disease.departments.slice(0, 2).map((d) => DEPARTMENTS[d]).join('或');
+  const signs = disease.symptoms.slice(0, 3).map(({ symptom }) => {
+    if (disease.id === 'acute-hepatitis' && symptom === 'urine-change') return '尿色深如浓茶';
+    if (disease.id === 'diverticulitis' && symptom === 'gi-bleeding') return '大便带血';
+    return shortName(symptoms.get(symptom)!.name);
+  });
+  const departments = disease.departments.filter((d) => d !== 'emergency').slice(0, 2).map((d) => DEPARTMENTS[d]).join('或');
   const examNames = disease.exams.slice(0, 3).map((id) => exams.get(id)!.name);
-  const urgent = disease.redFlags.length > 0 ? '了解哪些情况需要马上拨打 120。' : '了解什么时候该尽快就医。';
-  const sign = disease.signs[0] ? [`${disease.signs[0].replace(/。$/, '')}。`] : [];
+  const facts = disease.signs.map((sign) => `${sign.split('。')[0]}。`);
+  const emergency = disease.urgency === 'emergency';
+  const lead = `${name}常见的症状有${signs.join('、')}。`;
+  const tests = [`常用检查包括${examNames.join('、')}。`, `常用检查包括${examNames[0]}。`];
   return describe(
-    [`${name}常见的症状有${signs.join('、')}。`],
-    [`就诊可挂${departments}，常用检查包括${examNames.join('、')}。`, `就诊可挂${departments}，常用检查包括${examNames[0]}。`],
-    sign,
-    [urgent],
-    ['用三维人体查看症状可能出现的位置。'],
+    [emergency ? `怀疑${name}时，请立即拨打 120。${lead}` : lead],
+    facts,
+    tests,
+    emergency ? [] : [`就诊可挂${departments}。`],
+    [disease.redFlags.length ? '页面列出需要立即拨打 120 的危险信号。' : '页面列出了需要尽快就医的症状。'],
+    ['还可以在三维人体上查看症状可能出现的位置。'],
   );
 }
 
 function painTitle(painType: PainType): string {
-  return `${painType.name}是什么感觉`;
+  const heading = `${painType.name}是什么感觉`;
+  return fits([`${heading}：${painType.plain.card.join('，')}`], heading);
 }
 
 const PAIN_LEADS: Partial<Record<string, string>> = {
@@ -79,10 +87,12 @@ function vitalDescription(vital: Vital): string {
     'sleep-breathing': '了解睡眠呼吸暂停如何划分严重程度，以及夜间和白天可能出现哪些症状。',
   };
   const lead = leads[vital.id] ?? `了解${vital.name}的正常范围，以及数值偏高或偏低时可能出现的症状。`;
+  const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly).map((d) => d.name))].slice(0, 2);
   return describe(
     [lead],
+    devices.length ? [`能直接测的有${devices.join('、')}。`] : [],
+    ['说明怎样解读读数，以及哪些结果需要到医院进一步检查。'],
     ['用三维人体查看症状可能出现的位置。'],
-    ['了解家用设备能测什么，怎样解读读数，以及哪些结果需要到医院进一步检查。'],
   );
 }
 
@@ -101,17 +111,24 @@ function symptomTitle(symptom: Symptom): string {
 // Departments and exams come from the related diseases, not from the symptom, so the description names departments
 // (where the diseases are seen) but leaves exams to the page, which says which disease each exam is for.
 function symptomDescription(symptom: Symptom, diseases: readonly Disease[], departments: readonly DepartmentId[]): string {
-  const aliases = symptom.aliases.filter((a) => !symptom.name.includes(a)).slice(0, 2);
-  const said = aliases.length ? `（也有人说“${aliases.join('”、“')}”）` : '';
-  const cause =
-    diseases.length === 1
-      ? `${symptom.name}${said}在本站收录的常见病里主要见于${names(diseases, 1)}。`
-      : `${symptom.name}${said}可能和${names(diseases, 3)}${more(diseases, 3)}有关。`;
-  const urgent = diseases.filter((d) => d.urgency === 'emergency');
-  const emergency = urgent.length ? [`其中${names(urgent, 2)}可能需要立即就医。`] : [];
-  const visit = `一般挂${departments.slice(0, 2).map((d) => DEPARTMENTS[d]).join('或')}。`;
+  if (symptom.id === 'urine-change') {
+    return '尿里带血可能和肾结石有关，急性病毒性肝炎可使尿色像浓茶，尿浑浊也可见于尿路感染。这里介绍各自还会有哪些症状，以及就诊时医生可能安排哪些检查。';
+  }
+  if (symptom.id === 'gi-bleeding') {
+    return '消化性溃疡出血时可能出现呕血或黑便，出现其中一种就要立即去急诊。憩室炎也可能引起肛门出血或大便带血，页面介绍这些情况还会伴随哪些症状，以及医生可能安排的检查。';
+  }
+  const cause = diseases.length === 1
+    ? `${symptom.name}在本站收录的常见病里主要见于${names(diseases, 1)}。`
+    : `${symptom.name}可能和${names(diseases, 3)}${more(diseases, 3)}有关。`;
+  const leading = diseases[0]!;
+  if (leading.urgency === 'emergency') {
+    const action = symptom.id === 'slurred-speech' ? '突然说话含糊时，请立即拨打 120。' : `怀疑${shortName(leading.name)}时，请立即拨打 120。`;
+    return describe([`${cause}${action}`],
+      ['页面列出了需要急救的危险信号。'], ['还有医生可能安排的检查，以及症状可能出现的位置。']);
+  }
+  const visit = `一般挂${departments.filter((d) => d !== 'emergency').slice(0, 2).map((d) => DEPARTMENTS[d]).join('或')}。`;
   const when = diseases.some((d) => d.redFlags.length) ? '看哪些情况要马上打 120，医生一般安排哪些检查。' : '看什么时候该尽快去医院，医生一般安排哪些检查。';
-  return describe([cause], emergency, [visit], [when], ['用三维人体查看症状可能出现的位置。']);
+  return describe([cause], [visit], [when], ['用三维人体查看症状可能出现的位置。'], ['也可以对照相关疾病的其他表现。']);
 }
 
 function departmentHeading(id: DepartmentId): string {
@@ -146,7 +163,7 @@ function examDescription(exam: Exam, diseases: readonly Disease[], departments: 
   const plain = exam.plain.endsWith('。') ? exam.plain : `${exam.plain}。`;
   const used = diseases.length === 1 ? `本站收录的病里，主要用于查${names(diseases, 1)}。` : `常用于查${names(diseases, 3)}${more(diseases, 3)}。`;
   const where = `多在${departments.slice(0, 2).map((d) => DEPARTMENTS[d]).join('或')}开这项检查。`;
-  return describe([`${exam.name}：${plain}`, `了解${exam.name}怎么做、能查什么。`], [used], [where], ['了解检查前要做哪些准备，以及还可能安排哪些检查。']);
+  return describe([`${exam.name}：${plain}`, `了解${exam.name}怎么做、能查什么。`], [used], [where], [exam.radiation ? '这项检查会用到电离辐射。' : '这项检查不使用电离辐射。'], ['页面也列出了医生可能搭配安排的检查。']);
 }
 
 export const zh: SeoCopy = {
