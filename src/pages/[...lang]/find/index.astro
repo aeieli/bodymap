@@ -213,7 +213,7 @@ const posters = manifest?.body ?? null;
               <div class="sheet-grab">
                 <div class="sheet-grip" aria-hidden="true"></div>
                 <div class="rp-head">
-                  <h3 id="region-panel-title" data-rp-name></h3>
+                  <h3 id="region-panel-title" data-rp-name tabindex="-1"></h3>
                   <button type="button" class="change" data-browse>{f.region.browse}</button>
                 </div>
               </div>
@@ -1061,6 +1061,12 @@ const posters = manifest?.body ?? null;
   }
 
   /* Flat chips answer a press with their tint, at once; scaling them would shimmer their thin borders. */
+  .symptom-chip[aria-pressed='true']:active {
+    background: var(--link-strong);
+    border-color: var(--link-strong);
+    transition-duration: 0s;
+  }
+
   .region-chip:active:not([aria-current='true']),
   .symptom-chip:active:not([aria-pressed='true']),
   .starters a:active,
@@ -1969,6 +1975,8 @@ const posters = manifest?.body ?? null;
     .finder[data-region-sheet='true'] {
       padding-bottom: min(56vh, 460px);
       transition-delay: 0s;
+      /* A moving step would carry the fixed sheet inside it along; with the sheet open the step only fades. */
+      --step-from: none;
     }
     .sheet-grab {
       margin: -8px -16px 0;

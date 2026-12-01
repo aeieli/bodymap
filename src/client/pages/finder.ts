@@ -169,16 +169,24 @@ function renderRegion() {
   picked.textContent = state.region ? fill(t.picked, { name: name(state.region) }) : t.pickPrompt;
   picked.dataset.on = String(Boolean(state.region));
   const showPanel = state.region !== null && state.regionList === 'closed';
+  // A chip picked from the keyboard is about to be hidden with its list; focus goes to the panel that replaces it.
+  const focusPanel = showPanel && regionList.contains(document.activeElement);
   regionList.hidden = showPanel;
   regionPanel.hidden = !showPanel;
   $<HTMLElement>('[data-region-actions]').hidden = showPanel;
   main.dataset.regionSheet = String(showPanel && state.step === 'region');
   if (showPanel) {
-    // Another place picked while the panel is open: its list changes in place, so the new content fades up.
+    // Another place picked while the panel is open: its list of conditions changes in place, so that list fades up,
+    // continuing from wherever a previous fade had got to.
     if (shownPanelRegion && shownPanelRegion !== state.region && !still.matches) {
-      regionPanel.animate([{ opacity: 0.3 }, { opacity: 1 }], { duration: DURATION.base, easing: EASE.out });
+      const changed = $<HTMLElement>('.rp-diseases', regionPanel);
+      const running = changed.getAnimations();
+      const from = running.length ? Number(getComputedStyle(changed).opacity) : 0.4;
+      for (const animation of running) animation.cancel();
+      changed.animate([{ opacity: from }, { opacity: 1 }], { duration: DURATION.fast, easing: EASE.out });
     }
     fillRegionPanel(state.region!);
+    if (focusPanel) $<HTMLElement>('[data-rp-name]').focus({ preventScroll: true });
   }
   shownPanelRegion = showPanel ? state.region : null;
   lightBody();
@@ -564,6 +572,9 @@ void whenViewer(courseFigure).then((ready) => {
   void courseViewer.setSex(currentSex() ?? 'male');
   glowCourse();
 });
+
+// Asked for less motion while a step summary's clips play: they stop now, not at the next change.
+still.addEventListener('change', renderRail);
 
 onSexChange((sex) => {
   void courseViewer?.setSex(sex ?? 'male');

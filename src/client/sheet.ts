@@ -2,6 +2,8 @@
 // or closes, judged by where the drag was heading, not only where it stopped. The CSS transition does the settling, so
 // it starts from wherever the finger left the sheet.
 
+import { DURATION, reducedMotion } from './motion';
+
 const SAMPLE_MS = 100;
 // Apple's projection of where a flick comes to rest (the scroll view's normal deceleration rate, per millisecond).
 const DECELERATION = 0.998;
@@ -30,18 +32,24 @@ interface SheetOptions {
 
 export function followSheet(sheet: HTMLElement, handle: HTMLElement, { active, dismiss }: SheetOptions): void {
   let drag: { id: number; startY: number; samples: { y: number; ms: number }[] } | null = null;
+  const place = (offset: number) => {
+    sheet.style.transform = `translateY(${offset >= 0 ? offset : -rubberband(-offset, sheet.offsetHeight)}px)`;
+  };
 
   handle.addEventListener('pointerdown', (event) => {
     if (drag || !active() || event.button !== 0 || (event.target as Element).closest('button, a')) return;
-    drag = { id: event.pointerId, startY: event.clientY, samples: [{ y: event.clientY, ms: event.timeStamp }] };
+    // Caught while still rising or settling: hold it where it is on screen, and let the finger carry it from there.
+    const caught = new DOMMatrixReadOnly(getComputedStyle(sheet).transform).m42;
+    sheet.style.transition = 'none';
+    place(caught);
+    const startY = event.clientY - caught;
+    drag = { id: event.pointerId, startY, samples: [{ y: event.clientY, ms: event.timeStamp }] };
     handle.setPointerCapture(event.pointerId);
   });
 
   handle.addEventListener('pointermove', (event) => {
     if (!drag || event.pointerId !== drag.id) return;
-    const dy = event.clientY - drag.startY;
-    sheet.style.transition = 'none';
-    sheet.style.transform = `translateY(${dy >= 0 ? dy : -rubberband(-dy, sheet.offsetHeight)}px)`;
+    place(event.clientY - drag.startY);
     drag.samples.push({ y: event.clientY, ms: event.timeStamp });
     while (drag.samples.length > 2 && event.timeStamp - drag.samples[0]!.ms > SAMPLE_MS) drag.samples.shift();
   });
@@ -54,11 +62,25 @@ export function followSheet(sheet: HTMLElement, handle: HTMLElement, { active, d
     const seconds = (event.timeStamp - first.ms) / 1000;
     const velocity = seconds > 0.008 && event.timeStamp - samples.at(-1)!.ms < SAMPLE_MS / 2 ? (event.clientY - first.y) / seconds : 0;
     const offset = event.clientY - startY;
-    // Hand the sheet back to its stylesheet transition, which runs from where the finger left it.
+    const closing = event.type === 'pointerup' && closesSheet(offset, velocity, sheet.offsetHeight);
+    // Hand the sheet back to its stylesheet transition, which runs from where the finger left it. With less motion it
+    // does not glide: it is put back at once, or fades out where it was let go.
+    if (reducedMotion()) {
+      if (closing) {
+        sheet.style.transition = '';
+        dismiss();
+        window.setTimeout(() => (sheet.style.transform = ''), DURATION.base);
+      } else {
+        sheet.style.transform = '';
+        requestAnimationFrame(() => (sheet.style.transition = ''));
+      }
+      return;
+    }
     sheet.style.transition = '';
     sheet.style.transform = '';
-    if (event.type === 'pointerup' && closesSheet(offset, velocity, sheet.offsetHeight)) dismiss();
+    if (closing) dismiss();
   };
   handle.addEventListener('pointerup', end);
   handle.addEventListener('pointercancel', end);
+  handle.addEventListener('lostpointercapture', end);
 }
