@@ -8,10 +8,11 @@ describe('REGIONS', () => {
     for (const id of REGION_IDS) expect(REGIONS[id].id).toBe(id);
   });
 
-  it('keeps anchors inside an adult body box with names filled', () => {
+  // The model stands 1.71 m tall; anchors sit 5 mm outside the skin, so the heel's sole anchor dips just below y=0.
+  it('keeps anchors inside the model body box with names filled', () => {
     for (const r of Object.values(REGIONS)) {
-      expect(r.anchor[1]).toBeGreaterThanOrEqual(0);
-      expect(r.anchor[1]).toBeLessThanOrEqual(1.75);
+      expect(r.anchor[1]).toBeGreaterThanOrEqual(-0.01);
+      expect(r.anchor[1]).toBeLessThanOrEqual(1.72);
       expect(Math.abs(r.anchor[0])).toBeLessThan(0.35);
       expect(r.zh.length).toBeGreaterThan(0);
       expect(r.en.length).toBeGreaterThan(0);

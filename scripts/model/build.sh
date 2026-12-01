@@ -14,3 +14,4 @@ unzip -o -q "$ZIP" "Z-Anatomy/Startup.blend" -d "$WORK"
   --python-exit-code 1 --python scripts/model/export_body.py -- public/models
 
 node scripts/model/build_index.mjs
+node scripts/model/derive_anchors.mjs

@@ -8,7 +8,7 @@
 
 所有内容和 3D 之间只通过 `RegionId` 连接。
 
-- `Region`：身体表面的一个部位。`anchor` 是模型坐标系里的表面点，`radius` 是高亮半径，`meshes` 是可选的肌肉、器官、神经网格名。皮肤高亮只依赖 `anchor`，不依赖模型怎么分件，换模型只改 `regions.ts` 一处。
+- `Region`：身体表面的一个部位。`anchor` 是模型坐标系里的表面点，`radius` 是高亮半径，`skin` 是对应的体表分区节点名，`deep` 是该部位下面要显示的器官、肌肉、骨骼、神经节点名。`skin`、`deep` 写在 `src/domain/region-binding.json`，`anchor`、`radius` 由脚本从模型算出写进 `src/domain/region-anchors.json`；`regions.ts` 只维护中英文名和朝向。换模型只改绑定文件再重跑脚本。
 - `PainType`：疼痛术语。`animation` 是一个按 `kind` 区分的联合类型（`steady`、`pulse`、`colic`、`radiate`、`referred`、`migrate`、`tender`、`rebound`、`lancinate`、`squeeze`、`burn`、`spread`），每种只带自己需要的字段。
 - `Disease`：疾病。引用 `RegionId[]`、`PainTypeId[]`、`VitalId[]`。
 - `Vital`：测量指标（血压、心率、血氧……），分段 `bands`，每段对应感受、部位和能测它的设备。

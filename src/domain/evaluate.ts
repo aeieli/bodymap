@@ -14,7 +14,8 @@ const LANCINATE_SAMPLES_PER_SEGMENT = 3;
 const TAU = 2 * Math.PI;
 
 const clamp01 = (v: number): number => Math.min(1, Math.max(0, v));
-const lerp = (a: number, b: number, u: number): number => a + (b - a) * u;
+// This form returns b exactly at u = 1, so a path's last spot sits exactly on its last anchor.
+const lerp = (a: number, b: number, u: number): number => (1 - u) * a + u * b;
 const lerpVec = (a: Vec3, b: Vec3, u: number): Vec3 => [lerp(a[0], b[0], u), lerp(a[1], b[1], u), lerp(a[2], b[2], u)];
 const distance = (a: Vec3, b: Vec3): number => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
 
