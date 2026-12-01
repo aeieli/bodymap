@@ -16,7 +16,8 @@
     "clips:build": "node scripts/clips/render-clips.mjs",
     "check:pages": "node scripts/seo/check-pages.mjs",
     "seo:lastmod": "node scripts/seo/stamp-lastmod.mjs",
-    "og:build": "node scripts/og/render-og.mjs"
+    "og:build": "node scripts/og/render-og.mjs",
+    "seo:baidu-push": "node scripts/seo/baidu-push.mjs"
   },
   "dependencies": {
     "astro": "^7.4.13",
