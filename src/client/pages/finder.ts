@@ -20,6 +20,8 @@ interface FinderData {
   regionSymptoms: Record<Sex | 'all', Record<string, string[]>>;
   departments: Record<string, string>;
   urgency: Record<Urgency, string>;
+  facingHeading: Record<Facing, string>;
+  otherHeading: Record<Facing, string>;
 }
 
 const SYMPTOMS_SHOWN = 12;
@@ -184,16 +186,16 @@ function fillRegionPanel(region: RegionId) {
 function renderRegionList() {
   const list = regionsForView(facing, currentSex() ?? 'male');
   const chips = new Map($$<HTMLElement>('[data-region]', regionList).map((chip) => [chip.dataset.region as RegionId, chip]));
-  $<HTMLElement>('[data-list-heading]').textContent = list.heading;
+  $<HTMLElement>('[data-list-heading]').textContent = data.facingHeading[list.facing];
   for (const group of $$<HTMLElement>('[data-group]', regionList)) {
-    const regions = list.groups.find((g) => g.zh === group.dataset.group)?.regions ?? [];
+    const regions = list.groups.find((g) => g.id === group.dataset.group)?.regions ?? [];
     $<HTMLElement>('.chip-row', group).replaceChildren(...regions.map((id) => chips.get(id)!));
     group.hidden = regions.length === 0;
   }
   const other = $<HTMLElement>('[data-other]', regionList);
-  $<HTMLElement>('[data-other-heading]', other).textContent = list.other.heading;
-  $<HTMLElement>('.chip-row', other).replaceChildren(...list.other.regions.map((id) => chips.get(id)!));
-  other.hidden = list.other.regions.length === 0;
+  $<HTMLElement>('[data-other-heading]', other).textContent = data.otherHeading[list.facing];
+  $<HTMLElement>('.chip-row', other).replaceChildren(...list.other.map((id) => chips.get(id)!));
+  other.hidden = list.other.length === 0;
 }
 
 function turnList(next: Facing) {

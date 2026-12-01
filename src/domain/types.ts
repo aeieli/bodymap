@@ -18,8 +18,6 @@ export type Side = 'front' | 'back' | 'both';
 
 export interface Region {
   id: RegionId;
-  zh: string;
-  en: string;
   anchor: Vec3;
   radius: number;
   side: Side;
@@ -165,6 +163,8 @@ export interface VitalBand {
   label: string;
   range: string;
   severity: 'low' | 'normal' | 'elevated' | 'high' | 'critical';
+  // Marks the band most people mean by normal when a reading has several normal bands (heart rate: athletes, adults).
+  usual?: true;
   feelings: readonly string[];
   regions: readonly RegionId[];
 }
@@ -195,15 +195,3 @@ export interface HotSpot {
   hue: 'ache' | 'sharp' | 'source';
   shape: 'glow' | 'ring';
 }
-
-export const SYMPTOM_GROUP_ZH: Readonly<Record<SymptomGroup, string>> = {
-  pain: '疼痛',
-  general: '全身感觉',
-  'breathing-heart': '呼吸与心跳',
-  digestion: '消化',
-  urinary: '泌尿',
-  'head-face': '头面与五官',
-  skin: '皮肤',
-  'limbs-joints': '手脚与关节',
-  sleep: '睡眠',
-};

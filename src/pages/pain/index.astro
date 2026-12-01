@@ -1,4 +1,5 @@
 ---
+import { ui } from '../../i18n/ui';
 import PainDemo from '../../components/PainDemo.astro';
 import Layout from '../../layouts/Layout.astro';
 import { PAIN_GROUPS } from '../../domain/pain-groups';
@@ -23,7 +24,7 @@ const byId = new Map(painTypes.map((p) => [p.id, p]));
     {
       PAIN_GROUPS.map((group) => (
         <section>
-          <h2>{group.zh}</h2>
+          <h2>{ui('zh').terms.painGroups[group.id]}</h2>
           <div class="grid">
             {group.painTypes.map((id) => {
               const p = byId.get(id)!;

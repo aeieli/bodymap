@@ -1,7 +1,7 @@
 ---
+import { ui } from '../../i18n/ui';
 import type { Disease } from '../../domain/types';
 import { shortName } from '../../lib/names';
-import { URGENCY_PLAIN } from '../../lib/urgency';
 
 export interface DiseaseRow {
   disease: Disease;
@@ -28,7 +28,7 @@ const { rows } = Astro.props;
             {shortName(disease.name)}
           </a>
           <span class="pill" data-urgency={disease.urgency}>
-            {URGENCY_PLAIN[disease.urgency]}
+            {ui('zh').terms.urgency[disease.urgency]}
           </span>
           {tag && <span class="tag">{tag}</span>}
         </div>

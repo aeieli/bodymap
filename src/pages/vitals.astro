@@ -1,7 +1,8 @@
 ---
+import { ui } from '../i18n/ui';
 import Layout from '../layouts/Layout.astro';
 import { loadContent } from '../domain/schema';
-import { normalBand, SEVERITY_ZH } from '../lib/severity';
+import { normalBand } from '../lib/severity';
 
 const { vitals } = loadContent();
 ---
@@ -40,7 +41,7 @@ const { vitals } = loadContent();
                 {v.bands.map((b) => (
                   <span class="band" data-severity={b.severity} title={`${b.label}：${b.range}`}>
                     <span class="visually-hidden">
-                      {b.label}（{SEVERITY_ZH[b.severity]}）
+                      {b.label}（{ui('zh').terms.severity[b.severity]}）
                     </span>
                   </span>
                 ))}

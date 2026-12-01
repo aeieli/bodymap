@@ -1,13 +1,11 @@
 ---
+import { ui } from '../../i18n/ui';
 import BodyViewer from '../../components/BodyViewer.astro';
 import PainDemo from '../../components/PainDemo.astro';
 import PageTrust from '../../components/PageTrust.astro';
 import SourcesLine from '../../components/SourcesLine.astro';
 import Layout from '../../layouts/Layout.astro';
-import { CHAPTER_ZH } from '../../domain/chapters';
-import { DEPARTMENT_ZH } from '../../domain/departments';
 import { finderHref } from '../../domain/finder';
-import { regionName } from '../../domain/finder-regions';
 import { patternRegions } from '../../domain/pattern-regions';
 import { loadContent } from '../../domain/schema';
 import type { Disease } from '../../domain/types';
@@ -15,7 +13,6 @@ import { aliasName, shortName } from '../../lib/names';
 import { diseaseDescription, diseaseTitle } from '../../lib/seo';
 import { ogImage } from '../../lib/og';
 import { medicalCondition } from '../../lib/structured-data';
-import { URGENCY_PLAIN } from '../../lib/urgency';
 
 export function getStaticPaths() {
   return loadContent().diseases.map((disease) => ({ params: { id: disease.id }, props: { disease } }));
@@ -33,7 +30,7 @@ const examById = new Map(exams.map((e) => [e.id, e]));
 
 const name = shortName(disease.name);
 const alias = aliasName(disease.name);
-const regionList = (ids: readonly string[]) => [...new Set(ids)].map((id) => regionName(id as Disease['regions'][number])).join('、');
+const regionList = (ids: readonly string[]) => [...new Set(ids)].map((id) => ui('zh').terms.regions[id as Disease['regions'][number]]).join('、');
 
 const pains = disease.pain.map(({ painType, pattern }) => {
   const type = painById.get(painType)!;
@@ -73,7 +70,7 @@ const about = medicalCondition(
   ogImage={ogImage('disease', disease.id)}>
   <div class="wrap top">
     <nav aria-label="位置" class="crumbs">
-      <a href="/diseases/">按疾病</a><span aria-hidden="true">/</span><a href={`/diseases/#${disease.chapter}`}>{CHAPTER_ZH[disease.chapter]}</a><span aria-hidden="true">/</span><span>{name}</span>
+      <a href="/diseases/">按疾病</a><span aria-hidden="true">/</span><a href={`/diseases/#${disease.chapter}`}>{ui('zh').terms.chapters[disease.chapter]}</a><span aria-hidden="true">/</span><span>{name}</span>
     </nav>
     <div class="title-row">
       <div class="title">
@@ -81,9 +78,9 @@ const about = medicalCondition(
         <p class="sub">{disease.en}{alias && ` · 也叫${alias}`}</p>
       </div>
       <div class="chips">
-        <a class="chip" href={`/diseases/#${disease.chapter}`}>{CHAPTER_ZH[disease.chapter]}</a>
+        <a class="chip" href={`/diseases/#${disease.chapter}`}>{ui('zh').terms.chapters[disease.chapter]}</a>
         {painKinds.map((p) => <a class="chip pain" href={`/pain/${p.id}/`}>{p.plain.short}</a>)}
-        <span class="pill big" data-urgency={disease.urgency}>{URGENCY_PLAIN[disease.urgency]}</span>
+        <span class="pill big" data-urgency={disease.urgency}>{ui('zh').terms.urgency[disease.urgency]}</span>
       </div>
     </div>
   </div>
@@ -244,7 +241,7 @@ const about = medicalCondition(
             {
               disease.departments.map((d, i) => (
                 <a class={departmentClass(d)} href={`/department/${d}/`}>
-                  {d === 'emergency' && i > 0 ? `痛得厉害 · ${DEPARTMENT_ZH[d]}` : DEPARTMENT_ZH[d]}
+                  {d === 'emergency' && i > 0 ? `痛得厉害 · ${ui('zh').terms.departments[d]}` : ui('zh').terms.departments[d]}
                 </a>
               ))
             }

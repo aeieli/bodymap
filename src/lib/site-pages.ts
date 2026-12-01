@@ -1,4 +1,5 @@
-import { DEPARTMENT_IDS, DEPARTMENT_ZH } from '../domain/departments';
+import { ui } from '../i18n/ui';
+import { DEPARTMENT_IDS } from '../domain/departments';
 import type { Content } from '../domain/schema';
 import type { ContentIndex } from '../domain/content-index';
 import type { Disease } from '../domain/types';
@@ -36,7 +37,7 @@ export function sitePages(content: Content & { index: ContentIndex }): SitePage[
       }),
     ),
     ...symptoms.map((s) => page('symptoms', `/symptom/${s.id}/`, { symptom: s, diseases: related(index.bySymptom.get(s.id)) })),
-    ...DEPARTMENT_IDS.map((id) => page('departments', `/department/${id}/`, { name: DEPARTMENT_ZH[id], diseases: related(index.byDepartment.get(id)) })),
+    ...DEPARTMENT_IDS.map((id) => page('departments', `/department/${id}/`, { name: ui('zh').terms.departments[id], diseases: related(index.byDepartment.get(id)) })),
     ...exams.map((e) => page('exams', `/exam/${e.id}/`, { exam: e, diseases: related(index.byExam.get(e.id)) })),
     ...painTypes.map((p) => page('pain', `/pain/${p.id}/`, { painType: p, diseases: related(index.byPainType.get(p.id)) })),
     ...vitals.map((v) => page('vitals', `/vital/${v.id}/`, { vital: v, diseases: diseases.filter((d) => d.vitals.includes(v.id)) })),

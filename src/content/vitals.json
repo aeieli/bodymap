@@ -259,6 +259,7 @@
         "label": "成人正常静息心率",
         "range": "静息 60–100",
         "severity": "normal",
+        "usual": true,
         "feelings": [
           "通常没有感觉"
         ],

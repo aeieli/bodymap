@@ -1,8 +1,8 @@
 ---
+import { ui } from '../i18n/ui';
 import type { ViewName } from '../client/viewer/framing';
 import { DEFAULT_LAYERS, type Layers } from '../client/viewer/layers';
 import { pressRegion } from '../client/viewer/playback';
-import { REGIONS } from '../domain/regions';
 import type { Pattern, RegionId } from '../domain/types';
 import { loadClipManifest } from '../lib/clips';
 import CreditsButton from './site/CreditsButton.astro';
@@ -40,7 +40,7 @@ const {
 } = Astro.props;
 const initialLayers = { ...DEFAULT_LAYERS, ...layers };
 const pressId = pattern ? pressRegion(pattern) : null;
-const pressName = pressId ? REGIONS[pressId].zh : null;
+const pressName = pressId ? ui('zh').terms.regions[pressId] : null;
 const moving = pattern !== null && pressId === null;
 const poster = loadClipManifest()?.body[view ?? 'front'] ?? null;
 const views = [

@@ -6,14 +6,12 @@
 // a test fails when the committed file is stale.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { CHAPTER_IDS, CHAPTER_ZH } from '../../src/domain/chapters.ts';
-import { DEPARTMENT_ZH } from '../../src/domain/departments.ts';
-import { SYMPTOM_GROUP_ZH } from '../../src/domain/types.ts';
+import { CHAPTER_IDS } from '../../src/domain/chapters.ts';
+import { terms } from '../../src/i18n/ui/zh/terms.ts';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 export const OUTPUT = `${root}docs/medical-review.md`;
 
-const SEVERITY_ZH = { low: '偏低', normal: '正常', elevated: '偏高', high: '高', critical: '危急' };
 const URGENCY_ZH = { emergency: '立即（拨打 120 或去急诊）', soon: '尽快（一两天内）', routine: '普通门诊' };
 const yesNo = (value) => (value ? '是' : '否');
 
@@ -34,7 +32,7 @@ function diseaseSection(disease, symptomZh, examZh) {
       '就诊',
       checklist([
         `紧急程度：${URGENCY_ZH[disease.urgency]}`,
-        `挂号科室（按先后）：${disease.departments.map((d) => DEPARTMENT_ZH[d]).join('、')}`,
+        `挂号科室（按先后）：${disease.departments.map((d) => terms.departments[d]).join('、')}`,
         `常做检查（常先做的在前）：${disease.exams.map((e) => examZh.get(e)).join('、')}`,
       ]),
     ),
@@ -65,7 +63,7 @@ function vitalSection(vital) {
     '',
     ...block(
       '分段与感受',
-      checklist(vital.bands.map((b) => `${b.label}（${SEVERITY_ZH[b.severity]}）：${b.range}。感受：${b.feelings.join('、') || '无'}`)),
+      checklist(vital.bands.map((b) => `${b.label}（${terms.severity[b.severity]}）：${b.range}。感受：${b.feelings.join('、') || '无'}`)),
     ),
     ...block('需确认的说明', checklist(vital.review)),
     ...block('来源', sourceLines(vital.sources)),
@@ -73,7 +71,7 @@ function vitalSection(vital) {
 }
 
 function symptomLine(symptom) {
-  return `${symptom.name}（${SYMPTOM_GROUP_ZH[symptom.group]}）：别名 ${symptom.aliases.join('、') || '无'}`;
+  return `${symptom.name}（${terms.symptomGroups[symptom.group]}）：别名 ${symptom.aliases.join('、') || '无'}`;
 }
 
 function examLine(exam) {
@@ -98,7 +96,7 @@ export function renderMedicalReview({ painTypes, symptoms, exams, diseases, vita
   for (const chapter of CHAPTER_IDS) {
     const inChapter = diseases.filter((d) => d.chapter === chapter);
     if (inChapter.length === 0) continue;
-    lines.push(`## ${CHAPTER_IDS.indexOf(chapter) + 1}. ${CHAPTER_ZH[chapter]}`, '');
+    lines.push(`## ${CHAPTER_IDS.indexOf(chapter) + 1}. ${terms.chapters[chapter]}`, '');
     for (const disease of inChapter) lines.push(...diseaseSection(disease, symptomZh, examZh));
   }
   lines.push('## 症状', '', '别名是读者搜索时可能输入的说法，请确认没有会把人引错方向的词。', '', ...checklist(symptoms.map(symptomLine)), '');

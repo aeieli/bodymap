@@ -1,4 +1,5 @@
 ---
+import { ui } from '../../i18n/ui';
 import PageTrust from '../../components/PageTrust.astro';
 import Block from '../../components/landing/Block.astro';
 import ChipLinks from '../../components/landing/ChipLinks.astro';
@@ -9,7 +10,7 @@ import LinkList from '../../components/landing/LinkList.astro';
 import Panel from '../../components/landing/Panel.astro';
 import SignList from '../../components/landing/SignList.astro';
 import Layout from '../../layouts/Layout.astro';
-import { DEPARTMENT_IDS, DEPARTMENT_ZH, type DepartmentId } from '../../domain/departments';
+import { DEPARTMENT_IDS, type DepartmentId } from '../../domain/departments';
 import { loadContent } from '../../domain/schema';
 import type { Disease } from '../../domain/types';
 import { departmentLanding, type DepartmentRole } from '../../lib/landing';
@@ -25,7 +26,7 @@ const id = Astro.params.id as DepartmentId;
 const content = loadContent();
 const page = departmentLanding(id, content);
 const diseases = page.diseases.map((x) => x.disease);
-const name = DEPARTMENT_ZH[id];
+const name = ui('zh').terms.departments[id];
 const total = content.diseases.length;
 const symptomById = new Map(content.symptoms.map((s) => [s.id, s]));
 const names = (list: readonly Disease[]) => list.map((d) => shortName(d.name)).join('、');
@@ -55,14 +56,14 @@ const rows = page.diseases.map(({ disease, role }) => ({
     .slice(0, 4)
     .map((s) => symptomById.get(s.symptom)!.name)
     .join('、'),
-  details: [`挂号顺序：${disease.departments.map((d) => DEPARTMENT_ZH[d]).join(' → ')}`],
+  details: [`挂号顺序：${disease.departments.map((d) => ui('zh').terms.departments[d]).join(' → ')}`],
 }));
 
 const usedFor = (examId: string) => diseases.filter((d) => d.exams.includes(examId));
 const examItems = page.exams.slice(0, 10).map(({ item }) => ({ href: `/exam/${item.id}/`, label: item.name, meta: `用于查${names(usedFor(item.id))}` }));
 const alongside = page.alongside.map(({ item, count }) => ({
   href: `/department/${item.id}/`,
-  label: DEPARTMENT_ZH[item.id],
+  label: ui('zh').terms.departments[item.id],
   meta: names(diseases.filter((d) => d.departments.includes(item.id))),
   count: `${count} 种`,
 }));

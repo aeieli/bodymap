@@ -1,12 +1,12 @@
 ---
+import { ui } from '../i18n/ui';
 import Layout from '../layouts/Layout.astro';
-import { CHAPTER_IDS, CHAPTER_ZH } from '../domain/chapters';
-import { DEPARTMENT_IDS, DEPARTMENT_ZH } from '../domain/departments';
+import { CHAPTER_IDS } from '../domain/chapters';
+import { DEPARTMENT_IDS } from '../domain/departments';
 import { loadContent } from '../domain/schema';
 import { normalise } from '../domain/search';
 import { URGENCIES, type Disease } from '../domain/types';
 import { shortName } from '../lib/names';
-import { URGENCY_GROUP } from '../lib/urgency';
 
 const { diseases, painTypes, vitals, index } = loadContent();
 
@@ -23,7 +23,7 @@ const tabs: { id: string; label: string; hint: string; groups: Group[] }[] = [
     id: 'system',
     label: '身体系统',
     hint: `按器官系统分 ${CHAPTER_IDS.length} 类，和默沙东诊疗手册大众版的章节一致`,
-    groups: CHAPTER_IDS.map((id) => ({ id, title: CHAPTER_ZH[id], items: diseases.filter((d) => d.chapter === id) })),
+    groups: CHAPTER_IDS.map((id) => ({ id, title: ui('zh').terms.chapters[id], items: diseases.filter((d) => d.chapter === id) })),
   },
   {
     id: 'department',
@@ -31,7 +31,7 @@ const tabs: { id: string; label: string; hint: string; groups: Group[] }[] = [
     hint: '先想好挂哪个科；一种病可能在几个科都能看，痛得厉害或有急症信号直接挂急诊',
     groups: DEPARTMENT_IDS.map((id) => ({
       id: `department-${id}`,
-      title: DEPARTMENT_ZH[id],
+      title: ui('zh').terms.departments[id],
       note: id === 'emergency' ? '这些病先到急诊，再由急诊分到专科' : undefined,
       items: index.byDepartment.get(id) ?? [],
     })),
@@ -55,7 +55,7 @@ const tabs: { id: string; label: string; hint: string; groups: Group[] }[] = [
     hint: '同一种病轻重不同，去处也不同；以每个病页上的急症信号为准',
     groups: URGENCIES.map((u) => ({
       id: `urgency-${u}`,
-      title: URGENCY_GROUP[u],
+      title: ui('zh').terms.urgencyGroup[u],
       note: u === 'emergency' ? '出现急症信号时拨打 120 或直接去急诊' : undefined,
       items: diseases.filter((d) => d.urgency === u),
     })),

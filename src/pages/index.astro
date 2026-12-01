@@ -1,14 +1,14 @@
 ---
+import { ui } from '../i18n/ui';
 import BodyViewer from '../components/BodyViewer.astro';
 import PainDemo from '../components/PainDemo.astro';
 import Search from '../components/site/Search.astro';
 import Layout from '../layouts/Layout.astro';
 import { finderHref, rankDiseases } from '../domain/finder';
-import { regionName } from '../domain/finder-regions';
 import { PICKABLE_REGIONS } from '../domain/region-pick';
 import { forSex, type Sex } from '../domain/sex';
 import { loadContent } from '../domain/schema';
-import { SYMPTOM_GROUP_ZH, type SymptomGroup } from '../domain/types';
+import type { SymptomGroup } from '../domain/types';
 import { shortName, withoutAside } from '../lib/names';
 import { normalBand } from '../lib/severity';
 import { organization, webSite } from '../lib/structured-data';
@@ -25,7 +25,7 @@ const heroRegions = Object.fromEntries(
       return found.length ? `这里不舒服，常见于${diseaseNames(found, 3).join('、')}` : '';
     };
     if (!line(null)) return [];
-    return [[region, { name: regionName(region), line: line(null), lines: { male: line('male'), female: line('female') }, href: `${finderHref({ region })}&step=region` }]];
+    return [[region, { name: ui('zh').terms.regions[region], line: line(null), lines: { male: line('male'), female: line('female') }, href: `${finderHref({ region })}&step=region` }]];
   }),
 );
 const firstDemo = heroRegions.rlq!;
@@ -157,7 +157,7 @@ const entries = [
         {
           commonSymptoms.map(({ group, items }) => (
             <div class="symptom-col">
-              <h3>{SYMPTOM_GROUP_ZH[group]}</h3>
+              <h3>{ui('zh').terms.symptomGroups[group]}</h3>
               {items.map(({ symptom, diseases: found }) => (
                 <a class="tile" href={`/symptom/${symptom.id}/`}>
                   <span class="tile-name">{symptom.name}</span>

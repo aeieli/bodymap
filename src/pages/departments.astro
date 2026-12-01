@@ -1,8 +1,9 @@
 ---
+import { ui } from '../i18n/ui';
 import IndexGroup from '../components/landing/IndexGroup.astro';
 import IndexPage from '../components/landing/IndexPage.astro';
 import Layout from '../layouts/Layout.astro';
-import { DEPARTMENT_IDS, DEPARTMENT_ZH } from '../domain/departments';
+import { DEPARTMENT_IDS } from '../domain/departments';
 import { loadContent } from '../domain/schema';
 import { byUrgency } from '../lib/landing';
 import { shortName } from '../lib/names';
@@ -12,7 +13,7 @@ const crumbs = [{ name: '挂号科室', path: '/departments/' }];
 const entries = DEPARTMENT_IDS.map((id) => {
   const diseases = byUrgency(index.byDepartment.get(id) ?? []);
   const shown = diseases.slice(0, 3).map((d) => shortName(d.name)).join('、');
-  return { href: `/department/${id}/`, label: DEPARTMENT_ZH[id], hint: `${diseases.length} 种病：${shown}${diseases.length > 3 ? ' 等' : ''}` };
+  return { href: `/department/${id}/`, label: ui('zh').terms.departments[id], hint: `${diseases.length} 种病：${shown}${diseases.length > 3 ? ' 等' : ''}` };
 });
 ---
 

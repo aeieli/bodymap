@@ -1,5 +1,5 @@
+import { ui } from '../i18n/ui';
 import type { DepartmentId } from '../domain/departments';
-import { regionName } from '../domain/finder-regions';
 import type { Disease, Exam, RegionId, Source, Symptom } from '../domain/types';
 import { aliasName, shortName } from './names';
 import type { Review } from './reviews';
@@ -160,7 +160,7 @@ export function medicalSymptom(symptom: Symptom, departments: readonly Departmen
     name: symptom.name,
     alternateName: [...symptom.aliases],
     url: url(`/symptom/${symptom.id}/`),
-    ...(anatomy.length ? { associatedAnatomy: anatomy.map((r) => ({ '@type': 'AnatomicalStructure', name: regionName(r) })) } : {}),
+    ...(anatomy.length ? { associatedAnatomy: anatomy.map((r) => ({ '@type': 'AnatomicalStructure', name: ui('zh').terms.regions[r] })) } : {}),
     ...(specialty.length ? { relevantSpecialty: specialty } : {}),
   };
 }

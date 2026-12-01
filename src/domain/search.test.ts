@@ -1,10 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { CHAPTER_ZH, type ChapterId } from './chapters';
+import { ui } from '../i18n/ui';
+import type { ChapterId } from './chapters';
 import { loadContent } from './schema';
 import { buildSearchIndex, search, searchTarget } from './search';
 
 const content = loadContent();
-const entries = buildSearchIndex(content, content.index, (id) => CHAPTER_ZH[id as ChapterId]);
+const entries = buildSearchIndex(content, content.index, (id) => ui('zh').terms.chapters[id as ChapterId]);
 const top = (text: string, n = 3) => search(entries, text).slice(0, n).map((e) => `${e.kind}:${e.id}`);
 
 describe('search', () => {

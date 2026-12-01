@@ -1,15 +1,15 @@
 // How the pain dictionary lists its terms. Array order is display order; every pain type sits in exactly one group.
 export const PAIN_GROUPS = [
   {
-    zh: '位置会变',
+    id: 'moves',
     painTypes: ['radiating-pain', 'referred-pain', 'spreading-pain', 'migratory-shifting-pain', 'wandering-pain'],
   },
   {
-    zh: '按一按才知道',
+    id: 'pressing',
     painTypes: ['tenderness', 'rebound-tenderness', 'percussion-tenderness', 'allodynia', 'hyperalgesia'],
   },
   {
-    zh: '痛起来的感觉',
+    id: 'feel',
     painTypes: [
       'colic',
       'distending-pain',
@@ -27,8 +27,9 @@ export const PAIN_GROUPS = [
       'traction-pain',
     ],
   },
-  { zh: '神经本身出了问题', painTypes: ['neuropathic-pain', 'phantom-limb-pain'] },
-] as const satisfies readonly { zh: string; painTypes: readonly string[] }[];
+  { id: 'nerves', painTypes: ['neuropathic-pain', 'phantom-limb-pain'] },
+] as const satisfies readonly { id: string; painTypes: readonly string[] }[];
+export type PainGroupId = (typeof PAIN_GROUPS)[number]['id'];
 
 // Terms people mix up, compared side by side on each term's page. A term may sit in several sets.
 export const CONFUSABLE_SETS: readonly (readonly string[])[] = [
@@ -46,8 +47,8 @@ export const CONFUSABLE_SETS: readonly (readonly string[])[] = [
   ['traction-pain', 'radiating-pain'],
 ];
 
-export function painGroupOf(id: string): string | null {
-  return PAIN_GROUPS.find((g) => (g.painTypes as readonly string[]).includes(id))?.zh ?? null;
+export function painGroupOf(id: string): PainGroupId | null {
+  return PAIN_GROUPS.find((g) => (g.painTypes as readonly string[]).includes(id))?.id ?? null;
 }
 
 /** The other terms that share a set with this one, nearest set first, without repeats. */

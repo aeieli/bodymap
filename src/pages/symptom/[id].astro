@@ -1,4 +1,5 @@
 ---
+import { ui } from '../../i18n/ui';
 import BodyViewer from '../../components/BodyViewer.astro';
 import PageTrust from '../../components/PageTrust.astro';
 import Block from '../../components/landing/Block.astro';
@@ -10,9 +11,7 @@ import LinkList from '../../components/landing/LinkList.astro';
 import Panel from '../../components/landing/Panel.astro';
 import SignList from '../../components/landing/SignList.astro';
 import Layout from '../../layouts/Layout.astro';
-import { DEPARTMENT_ZH } from '../../domain/departments';
 import { finderHref } from '../../domain/finder';
-import { regionName } from '../../domain/finder-regions';
 import { PICKABLE_REGIONS } from '../../domain/region-pick';
 import { loadContent } from '../../domain/schema';
 import type { Disease, Symptom } from '../../domain/types';
@@ -46,7 +45,7 @@ const crumbs = [
   { name: symptom.name, path: `/symptom/${symptom.id}/` },
 ];
 const aliases = symptom.aliases.filter((a) => a !== symptom.name);
-const where = symptom.regions.map(regionName).join('、');
+const where = symptom.regions.map((id) => ui('zh').terms.regions[id]).join('、');
 const intro =
   diseases.length === 1
     ? `本站收录的 ${total} 种常见病里，只有${names(diseases)}把${symptom.name}列为常见表现。别的病也可能引起${symptom.name}，本站还没有收录，不能据此排除。`
@@ -62,7 +61,7 @@ const answer =
 const rows = diseases.map((d) => ({
   disease: d,
   note: symptomNote(d, symptom.id),
-  details: [`挂号：${d.departments.map((id) => DEPARTMENT_ZH[id]).join('、')}`, `常做：${d.exams.slice(0, 3).map((id) => examById.get(id)!.name).join('、')}`],
+  details: [`挂号：${d.departments.map((id) => ui('zh').terms.departments[id]).join('、')}`, `常做：${d.exams.slice(0, 3).map((id) => examById.get(id)!.name).join('、')}`],
 }));
 
 const usedFor = (examId: string) => diseases.filter((d) => d.exams.includes(examId));
@@ -73,7 +72,7 @@ const examItems = page.exams.map(({ item }) => ({
 }));
 const departmentItems = page.departments.map(({ item, count }) => ({
   href: `/department/${item.id}/`,
-  label: DEPARTMENT_ZH[item.id],
+  label: ui('zh').terms.departments[item.id],
   meta: names(diseases.filter((d) => d.departments.includes(item.id))),
   count: diseases.length > 1 ? `${count} 种` : undefined,
 }));

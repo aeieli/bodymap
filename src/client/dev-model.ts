@@ -106,13 +106,13 @@ export async function mountDevModel(root: HTMLElement) {
 
     const missing = [...region.skin, ...region.deep].filter((name) => !meshes.has(name));
     status.textContent =
-      `${region.zh}（${region.id}）：皮肤 ${region.skin.length} 个，深部 ${region.deep.length} 个，` +
+      `${region.id}：皮肤 ${region.skin.length} 个，深部 ${region.deep.length} 个，` +
       `锚点 [${region.anchor.join(', ')}]，半径 ${region.radius} m，缺失节点 ${missing.length} 个` +
       (missing.length ? `：${missing.join('、')}` : '');
     root.dataset.ready = region.id;
   };
 
-  for (const id of REGION_IDS) select.add(new Option(`${REGIONS[id].zh} · ${id}`, id));
+  for (const id of REGION_IDS) select.add(new Option(id, id));
   const initial = new URLSearchParams(location.search).get('region');
   select.value = initial && (REGION_IDS as readonly string[]).includes(initial) ? initial : 'rlq';
   select.addEventListener('change', () => {

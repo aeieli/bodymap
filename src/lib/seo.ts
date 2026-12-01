@@ -1,4 +1,5 @@
-import { DEPARTMENT_ZH, type DepartmentId } from '../domain/departments';
+import { ui } from '../i18n/ui';
+import type { DepartmentId } from '../domain/departments';
 import type { Disease, Exam, PainType, Symptom, Vital } from '../domain/types';
 import { shortName } from './names';
 
@@ -39,7 +40,7 @@ export function diseaseDescription(
 ): string {
   const name = shortName(disease.name);
   const signs = disease.symptoms.slice(0, 3).map((s) => symptoms.get(s.symptom)!.name.replace(/（.*）$/, ''));
-  const departments = disease.departments.slice(0, 2).map((d) => DEPARTMENT_ZH[d]).join('或');
+  const departments = disease.departments.slice(0, 2).map((d) => ui('zh').terms.departments[d]).join('或');
   const examNames = disease.exams.slice(0, 3).map((id) => exams.get(id)!.name).join('、');
   const urgent = disease.redFlags.length > 0 ? '出现哪些情况要马上打 120' : '什么时候该尽快去医院';
   const pain = disease.pain[0] ? `痛起来${painTypes.get(disease.pain[0].painType)!.plain.card.join('，')}。` : '';
@@ -98,13 +99,13 @@ export function symptomDescription(symptom: Symptom, diseases: readonly Disease[
       : `${symptom.name}${said}可能和${names(diseases, 3)}${more(diseases, 3)}有关。`;
   const urgent = diseases.filter((d) => d.urgency === 'emergency');
   const emergency = urgent.length ? `其中${names(urgent, 2)}可能要立即急诊。` : '';
-  const visit = `一般挂${departments.slice(0, 2).map((d) => DEPARTMENT_ZH[d]).join('或')}。`;
+  const visit = `一般挂${departments.slice(0, 2).map((d) => ui('zh').terms.departments[d]).join('或')}。`;
   const when = diseases.some((d) => d.redFlags.length) ? '看哪些情况要马上打 120，医生一般安排哪些检查。' : '看什么时候该尽快去医院，医生一般安排哪些检查。';
   return landingDescription(`${cause}${emergency}${visit}${when}`, '用三维人体看它在身上的位置。');
 }
 
 export function departmentHeading(id: DepartmentId): string {
-  return `${DEPARTMENT_ZH[id]}看什么病`;
+  return `${ui('zh').terms.departments[id]}看什么病`;
 }
 
 export function departmentTitle(id: DepartmentId): string {
@@ -112,7 +113,7 @@ export function departmentTitle(id: DepartmentId): string {
 }
 
 export function departmentDescription(id: DepartmentId, diseases: readonly Disease[], symptoms: readonly Symptom[], exams: readonly Exam[]): string {
-  const name = DEPARTMENT_ZH[id];
+  const name = ui('zh').terms.departments[id];
   const what =
     diseases.length === 1 ? `本站收录的常见病里，挂${name}的主要是${names(diseases, 1)}。` : `${name}常看${names(diseases, 4)}${more(diseases, 4)}。`;
   const who = `这些病常见${symptoms.slice(0, 3).map((s) => s.name).join('、')}，常做${exams.slice(0, 3).map((e) => e.name).join('、')}。`;
@@ -134,6 +135,6 @@ export function examDescription(exam: Exam, diseases: readonly Disease[], depart
   const plain = exam.plain.endsWith('。') ? exam.plain : `${exam.plain}。`;
   const body = `${exam.invasive ? '器械要进入身体。' : ''}${exam.radiation ? '有少量辐射。' : ''}`;
   const used = diseases.length === 1 ? `本站收录的病里，主要用于查${names(diseases, 1)}。` : `常用于查${names(diseases, 3)}${more(diseases, 3)}。`;
-  const where = `多在${departments.slice(0, 2).map((d) => DEPARTMENT_ZH[d]).join('或')}开这项检查。`;
+  const where = `多在${departments.slice(0, 2).map((d) => ui('zh').terms.departments[d]).join('或')}开这项检查。`;
   return landingDescription(`${exam.name}：${plain}${body}${used}${where}`, '页面里写明做之前要知道什么、常和哪些检查一起做。');
 }

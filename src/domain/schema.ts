@@ -185,6 +185,7 @@ export const VitalSchema: z.ZodType<Vital> = z.object({
         label: text,
         range: text,
         severity: z.enum(['low', 'normal', 'elevated', 'high', 'critical']),
+        usual: z.literal(true).optional(),
         feelings: z.array(text),
         regions: z.array(RegionIdSchema),
       }),

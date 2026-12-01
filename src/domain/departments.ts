@@ -25,29 +25,3 @@ export const DEPARTMENT_IDS = [
   'ent',
 ] as const;
 export type DepartmentId = (typeof DEPARTMENT_IDS)[number];
-
-export const DEPARTMENT_ZH: Readonly<Record<DepartmentId, string>> = {
-  emergency: '急诊科',
-  'fever-clinic': '发热门诊',
-  'general-practice': '全科医学科',
-  cardiology: '心血管内科',
-  respiratory: '呼吸内科',
-  gastroenterology: '消化内科',
-  neurology: '神经内科',
-  endocrinology: '内分泌科',
-  nephrology: '肾内科',
-  hematology: '血液科',
-  rheumatology: '风湿免疫科',
-  'general-surgery': '普外科',
-  'hepatobiliary-surgery': '肝胆外科',
-  'vascular-surgery': '血管外科',
-  urology: '泌尿外科',
-  orthopedics: '骨科',
-  'spine-surgery': '脊柱外科',
-  'pain-management': '疼痛科',
-  rehabilitation: '康复医学科',
-  dermatology: '皮肤科',
-  gynecology: '妇科',
-  ophthalmology: '眼科',
-  ent: '耳鼻喉科',
-};

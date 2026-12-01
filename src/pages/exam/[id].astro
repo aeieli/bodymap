@@ -1,4 +1,5 @@
 ---
+import { ui } from '../../i18n/ui';
 import PageTrust from '../../components/PageTrust.astro';
 import Block from '../../components/landing/Block.astro';
 import ChipLinks from '../../components/landing/ChipLinks.astro';
@@ -8,7 +9,6 @@ import LandingShell from '../../components/landing/LandingShell.astro';
 import LinkList from '../../components/landing/LinkList.astro';
 import Panel from '../../components/landing/Panel.astro';
 import Layout from '../../layouts/Layout.astro';
-import { DEPARTMENT_ZH } from '../../domain/departments';
 import { loadContent } from '../../domain/schema';
 import type { Disease, Exam } from '../../domain/types';
 import { examLanding } from '../../lib/landing';
@@ -66,7 +66,7 @@ const rows = page.diseases.map(({ disease, first }) => ({
 
 const departments = page.departments.map(({ item, count }) => ({
   href: `/department/${item.id}/`,
-  label: DEPARTMENT_ZH[item.id],
+  label: ui('zh').terms.departments[item.id],
   meta: names(diseases.filter((d) => d.departments.includes(item.id))),
   count: diseases.length > 1 ? `${count} 种` : undefined,
 }));
