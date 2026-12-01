@@ -14,6 +14,7 @@ import { ui } from '../i18n/ui';
 import { lastModified } from '../lib/lastmod';
 import { REVIEWS } from '../lib/reviews';
 import { fullTitle } from '../lib/seo';
+import { suggestionScript } from '../i18n/suggest';
 import { breadcrumbList, graph, webPage, type Crumb, type JsonLdNode, type PageSchema } from '../lib/structured-data';
 
 interface Props {
@@ -77,6 +78,7 @@ const searchStrings = JSON.stringify({
     <slot name="head" />
   </head>
   <body>
+    <script is:inline set:html={suggestionScript(locale)} />
     <SiteHeader current={current === 'home' ? undefined : current} />
     <slot />
     <SiteFooter />
@@ -124,8 +126,10 @@ const searchStrings = JSON.stringify({
     line-height: 1;
     cursor: pointer;
   }
-  .lang-bar button:hover {
-    background: rgb(255 255 255 / 0.6);
-    color: var(--ink);
+  @media (hover: hover) {
+    .lang-bar button:hover {
+      background: rgb(255 255 255 / 0.6);
+      color: var(--ink);
+    }
   }
 </style>

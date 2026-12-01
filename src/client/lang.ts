@@ -1,20 +1,13 @@
-import { LOCALES, type Locale } from '../i18n/locales';
-import { CHOICE_KEY, localeOfTag, suggestion } from '../i18n/suggest';
+import type { Locale } from '../i18n/locales';
+import { CHOICE_KEY, localeOfTag } from '../i18n/suggest';
+import { DURATION, EASE, reducedMotion } from './motion';
 
-// The DOM side of src/i18n/suggest.ts: read the page's language and alternates, show the bar, remember choices.
+// The DOM side of src/i18n/suggest.ts: remember the reader's language choices and take the suggestion bar away.
 function remember(locale: Locale | null): void {
   try {
     if (locale) localStorage.setItem(CHOICE_KEY, locale);
   } catch {
     // Storage can be blocked; the bar then simply shows again next time.
-  }
-}
-
-function stored(): string | null {
-  try {
-    return localStorage.getItem(CHOICE_KEY);
-  } catch {
-    return null;
   }
 }
 
@@ -28,33 +21,31 @@ for (const link of document.querySelectorAll<HTMLAnchorElement>('a[data-lang]'))
   });
 }
 
-const alternates = Object.fromEntries(
-  [...document.querySelectorAll<HTMLLinkElement>('link[rel="alternate"][hreflang]')].map((link) => [link.hreflang, link.href]),
-);
-const offer = suggestion({ current, stored: stored(), browser: navigator.languages ?? [navigator.language], alternates });
-
-if (offer) {
-  const text = LOCALES[offer.locale].bar;
-  const bar = document.createElement('div');
-  bar.className = 'lang-bar';
-  bar.lang = LOCALES[offer.locale].tag;
-  bar.setAttribute('role', 'region');
-  bar.setAttribute('aria-label', text.message);
-  const message = document.createElement('span');
-  message.textContent = text.message;
-  const link = document.createElement('a');
-  link.href = `${new URL(offer.href).pathname}${location.search}${location.hash}`;
-  link.hreflang = LOCALES[offer.locale].tag;
-  link.textContent = text.link;
-  const close = document.createElement('button');
-  close.type = 'button';
-  close.setAttribute('aria-label', text.close);
-  close.textContent = '×';
-  bar.append(message, link, close);
-  document.body.prepend(bar);
-  link.addEventListener('click', () => remember(offer.locale));
-  close.addEventListener('click', () => {
+// The bar itself is put on the page before its first paint by the inline script from suggestionScript().
+const bar = document.querySelector<HTMLElement>('.lang-bar');
+const offered = localeOfTag(bar?.dataset.offer);
+if (bar && offered) {
+  bar.querySelector('a')!.addEventListener('click', () => remember(offered));
+  bar.querySelector('button')!.addEventListener('click', () => {
     remember(current);
-    bar.remove();
+    close(bar);
   });
+}
+
+// The bar fades and the page closes the gap it leaves, instead of jumping up by its height.
+function close(bar: HTMLElement): void {
+  if (reducedMotion()) {
+    bar.remove();
+    return;
+  }
+  const height = bar.offsetHeight;
+  bar.style.overflow = 'hidden';
+  bar.animate([{ opacity: 1 }, { opacity: 0 }], { duration: DURATION.fast, easing: EASE.out, fill: 'forwards' });
+  bar
+    .animate([{ height: `${height}px`, paddingTop: getComputedStyle(bar).paddingTop, paddingBottom: getComputedStyle(bar).paddingBottom }, { height: '0px', paddingTop: '0px', paddingBottom: '0px' }], {
+      duration: DURATION.base,
+      easing: EASE.inOut,
+      fill: 'forwards',
+    })
+    .finished.then(() => bar.remove(), () => bar.remove());
 }
