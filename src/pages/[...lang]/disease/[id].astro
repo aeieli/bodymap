@@ -93,41 +93,116 @@ const about = medicalCondition(
   </div>
 
   <main class="wrap layout">
-    <div class="main-col">
-      <div class="viewer-wrap">
-        <BodyViewer
-          class="disease-viewer"
-          pattern={first?.pattern ?? null}
-          focus={disease.regions}
-          label={viewerLabel}
-          height="var(--hero-height)"
-        />
-        <div class="caption">
-          {
-            first ? (
-              <>
-                <span class="caption-tag" data-caption-tag>{switcher[0]!.tag}</span>
-                <span class="caption-line" data-caption-line>{switcher[0]!.line}</span>
-                <a class="caption-term" data-caption-term href={switcher[0]!.href}>{switcher[0]!.term}</a>
-                {switcher.length > 1 && (
-                  <div class="switch" role="group" aria-label={c.switchPains}>
-                    {pains.map((p, i) => (
-                      <button type="button" data-pain-index={i} aria-pressed={i === 0 ? 'true' : 'false'}>
-                        {p.type.plain.short}
-                      </button>
-                    ))}
-                  </div>
-                )}
-              </>
-            ) : (
-              <>
-                <span class="caption-tag">{c.regionsTag}</span>
-                <span class="caption-line">{c.regionsLine(regionList(disease.regions))}</span>
-              </>
-            )
-          }
+    <div class="viewer-wrap">
+      <BodyViewer
+        class="disease-viewer"
+        pattern={first?.pattern ?? null}
+        focus={disease.regions}
+        label={viewerLabel}
+        height="var(--hero-height)"
+      />
+      <div class="caption">
+        {
+          first ? (
+            <>
+              <span class="caption-tag" data-caption-tag>{switcher[0]!.tag}</span>
+              <span class="caption-line" data-caption-line>{switcher[0]!.line}</span>
+              <a class="caption-term" data-caption-term href={switcher[0]!.href}>{switcher[0]!.term}</a>
+              {switcher.length > 1 && (
+                <div class="switch" role="group" aria-label={c.switchPains}>
+                  {pains.map((p, i) => (
+                    <button type="button" data-pain-index={i} aria-pressed={i === 0 ? 'true' : 'false'}>
+                      {p.type.plain.short}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </>
+          ) : (
+            <>
+              <span class="caption-tag">{c.regionsTag}</span>
+              <span class="caption-line">{c.regionsLine(regionList(disease.regions))}</span>
+            </>
+          )
+        }
+      </div>
+    </div>
+    <aside class="side">
+      <div class="panel">
+        <h2>{c.hospital}</h2>
+        <div class="side-block">
+          <span class="side-label">{c.departments}</span>
+          <div class="depts">
+            {
+              disease.departments.map((d, i) => (
+                <a class={departmentClass(d)} href={localePath(locale, `/department/${d}/`)}>
+                  {d === 'emergency' && i > 0 ? c.severePain(t.terms.departments[d]) : t.terms.departments[d]}
+                </a>
+              ))
+            }
+          </div>
+        </div>
+        <div class="side-block">
+          <span class="side-label">{c.exams}</span>
+          <ol class="exams">
+            {
+              disease.exams.map((id, i) => {
+                const exam = examById.get(id)!;
+                return (
+                  <li>
+                    <span class="step">{i + 1}</span>
+                    <span class="exam">
+                      <a class="exam-name" href={localePath(locale, `/exam/${exam.id}/`)}>
+                        {exam.name}
+                      </a>
+                      <span class="exam-plain">{exam.plain}</span>
+                    </span>
+                  </li>
+                );
+              })
+            }
+          </ol>
         </div>
       </div>
+
+      {
+        disease.redFlags.length > 0 && (
+          <div class="flags">
+            <h2>{c.redFlags}</h2>
+            <ul>
+              {disease.redFlags.map((f) => (
+                <li>{f}</li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
+
+      {
+        disease.seeDoctorSoon.length > 0 && (
+          <div class="soon">
+            <h2>{c.seeDoctorSoon}</h2>
+            <ul>
+              {disease.seeDoctorSoon.map((f) => (
+                <li>{f}</li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
+
+      {
+        related.length > 0 && (
+          <div class="related">
+            <span class="side-label">{c.related}</span>
+            {related.map((d) => (
+              <a href={localePath(locale, `/disease/${d.id}/`)}>{shortName(d.name)}</a>
+            ))}
+          </div>
+        )
+      }
+    </aside>
+    <div class="main-col">
       <section>
         <h2>{c.symptoms}</h2>
         <div class="rows">
@@ -217,81 +292,6 @@ const about = medicalCondition(
       </div>
     </div>
 
-    <aside class="side">
-      <div class="panel">
-        <h2>{c.hospital}</h2>
-        <div class="side-block">
-          <span class="side-label">{c.departments}</span>
-          <div class="depts">
-            {
-              disease.departments.map((d, i) => (
-                <a class={departmentClass(d)} href={localePath(locale, `/department/${d}/`)}>
-                  {d === 'emergency' && i > 0 ? c.severePain(t.terms.departments[d]) : t.terms.departments[d]}
-                </a>
-              ))
-            }
-          </div>
-        </div>
-        <div class="side-block">
-          <span class="side-label">{c.exams}</span>
-          <ol class="exams">
-            {
-              disease.exams.map((id, i) => {
-                const exam = examById.get(id)!;
-                return (
-                  <li>
-                    <span class="step">{i + 1}</span>
-                    <span class="exam">
-                      <a class="exam-name" href={localePath(locale, `/exam/${exam.id}/`)}>
-                        {exam.name}
-                      </a>
-                      <span class="exam-plain">{exam.plain}</span>
-                    </span>
-                  </li>
-                );
-              })
-            }
-          </ol>
-        </div>
-      </div>
-
-      {
-        disease.redFlags.length > 0 && (
-          <div class="flags">
-            <h2>{c.redFlags}</h2>
-            <ul>
-              {disease.redFlags.map((f) => (
-                <li>{f}</li>
-              ))}
-            </ul>
-          </div>
-        )
-      }
-
-      {
-        disease.seeDoctorSoon.length > 0 && (
-          <div class="soon">
-            <h2>{c.seeDoctorSoon}</h2>
-            <ul>
-              {disease.seeDoctorSoon.map((f) => (
-                <li>{f}</li>
-              ))}
-            </ul>
-          </div>
-        )
-      }
-
-      {
-        related.length > 0 && (
-          <div class="related">
-            <span class="side-label">{c.related}</span>
-            {related.map((d) => (
-              <a href={localePath(locale, `/disease/${d.id}/`)}>{shortName(d.name)}</a>
-            ))}
-          </div>
-        )
-      }
-    </aside>
   </main>
   <script id="disease-pains" type="application/json" set:html={JSON.stringify(first ? switcher : { highlight: disease.regions })} />
 </Layout>
@@ -400,18 +400,25 @@ const about = medicalCondition(
     padding-bottom: 72px;
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(300px, 380px);
-    gap: 28px;
+    gap: 40px 28px;
     align-items: start;
   }
 
+  .viewer-wrap {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
   .main-col {
+    grid-column: 1;
+    grid-row: 2;
     min-width: 0;
     display: flex;
     flex-direction: column;
     gap: 40px;
   }
 
-  .main-col :global(.disease-viewer) {
+  .viewer-wrap :global(.disease-viewer) {
     border-radius: 24px;
     border: 1px solid var(--line);
     overflow: hidden;
@@ -626,6 +633,8 @@ const about = medicalCondition(
   }
 
   .side {
+    grid-column: 2;
+    grid-row: 1 / span 2;
     display: flex;
     flex-direction: column;
     gap: 16px;
@@ -790,15 +799,7 @@ const about = medicalCondition(
       flex-direction: column;
       gap: 36px;
     }
-    /* Which doctor, which tests and when to call for help come right after the body, before the reading. */
-    .main-col {
-      display: contents;
-    }
-    .viewer-wrap {
-      order: -2;
-    }
     .side {
-      order: -1;
       position: static;
     }
   }
@@ -814,7 +815,7 @@ const about = medicalCondition(
     .main-col {
       gap: 32px;
     }
-    .main-col :global(.disease-viewer) {
+    .viewer-wrap :global(.disease-viewer) {
       border-radius: 18px;
     }
     /* On a phone the caption would cover the body it describes, so it sits below it. */

@@ -84,6 +84,7 @@ const QUESTION_WORDS = new Set(
 
 function withoutQuestionWords(text: string): string {
   return text
+    .replace(/['’]s\b/gi, '')
     .split(/[\s?!.,;:'’]+/)
     .filter((word) => word && !QUESTION_WORDS.has(word.toLowerCase()))
     .join(' ');

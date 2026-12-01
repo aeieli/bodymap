@@ -3,18 +3,24 @@ export interface BloodPressure {
   diastolic: number;
 }
 
-/**
- * The first reading like 150/95, 150／95, 150-95 or "150 95" in what someone typed. The larger number is taken as the
- * top one; numbers outside what a cuff can show give null.
- */
+/** A pair a home cuff can show, top number first; anything else, including decimals, gives null. */
+export function readingOf(systolic: number, diastolic: number): BloodPressure | null {
+  const whole = Number.isInteger(systolic) && Number.isInteger(diastolic);
+  if (!whole || systolic <= diastolic || systolic < 60 || systolic > 300 || diastolic < 30 || diastolic > 200) return null;
+  return { systolic, diastolic };
+}
+
+// 150/95 anywhere in the text; 150 95 or 150-95 only as the whole text, since a dash or space also joins ranges and counts.
+const SLASHED = /(?<![\d.])(\d{2,3})\s*\/\s*(\d{2,3})(?![\d.%])/;
+const BARE = /^\s*(\d{2,3})\s*[-\s]\s*(\d{2,3})\s*$/;
+
+/** The first blood pressure in what someone typed. The larger number is taken as the top one. */
 export function parseBloodPressure(text: string): BloodPressure | null {
-  const match = /(?<!\d)(\d{2,3})\s*(?:[/／-]|\s)\s*(\d{2,3})(?!\d)/.exec(text);
+  const plain = text.normalize('NFKC');
+  const match = SLASHED.exec(plain) ?? BARE.exec(plain);
   if (!match) return null;
   const [a, b] = [Number(match[1]), Number(match[2])];
-  const systolic = Math.max(a, b);
-  const diastolic = Math.min(a, b);
-  if (systolic === diastolic || systolic < 60 || systolic > 300 || diastolic < 30 || diastolic > 200) return null;
-  return { systolic, diastolic };
+  return readingOf(Math.max(a, b), Math.min(a, b));
 }
 
 const SYSTOLIC_FLOORS = [120, 140, 160, 180] as const;

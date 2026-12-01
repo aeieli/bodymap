@@ -16,7 +16,6 @@ export const finder: Dict['finder'] = {
     viewerLabel: '3D body model. Tap to choose the spot that bothers you',
     browse: 'Pick another place',
     diseases: 'Conditions that may be linked',
-    nextPain: 'Next: how does it hurt?',
     starters: 'Or start from a common symptom',
   },
   pain: {
@@ -68,6 +67,8 @@ export const finder: Dict['finder'] = {
     next: 'Next',
     skip: { region: 'Not sure where, skip', pain: 'Not sure, skip', symptoms: 'None, show results' },
     otherPains: 'Other kinds of pain ({n})',
+    nextPain: 'Next: how does it hurt?',
+    allConditions: 'See all {n} possible conditions',
     seeResults: 'See results',
   },
 };

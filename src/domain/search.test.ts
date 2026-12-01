@@ -68,6 +68,7 @@ describe('English search', () => {
 
   it('finds what a question is about when the whole question matches nothing', () => {
     expect(searchTarget(english, 'what is colic')).toBe('/pain/colic/');
+    expect(searchTarget(english, 'what’s colic?')).toBe('/pain/colic/');
     expect(searchTarget(english, 'What does referred pain mean?')).toBe('/pain/referred-pain/');
     expect(search(english, 'what is the')).toEqual([]);
   });

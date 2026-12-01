@@ -17,7 +17,6 @@ export const finder = {
     viewerLabel: '三维人体模型，点一下选择不舒服的部位',
     browse: '换个部位',
     diseases: '可能有关的病',
-    nextPain: '下一步：怎么个痛法',
     starters: '也可以从常见症状开始',
   },
   pain: {
@@ -68,6 +67,9 @@ export const finder = {
     skip: { region: '说不清部位，跳过', pain: '说不清，跳过', symptoms: '没有，直接看结果' },
     /** The pain step's fold for kinds no condition at the chosen place has. */
     otherPains: '其他痛法（{n}）',
+    nextPain: '下一步：怎么个痛法',
+    /** The region panel shows a few conditions; this opens the full list. */
+    allConditions: '看全部 {n} 种可能的病',
     seeResults: '看结果',
   },
 };

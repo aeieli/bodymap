@@ -55,12 +55,12 @@ const bands = vital.bands.map((b) => ({
               <div class="check-fields">
                 <label>
                   <span>{p.check.top}</span>
-                  <input type="number" inputmode="numeric" min="40" max="300" placeholder="120" data-top />
+                  <input type="number" inputmode="numeric" min="60" max="300" placeholder="120" data-top />
                 </label>
                 <span class="slash" aria-hidden="true">/</span>
                 <label>
                   <span>{p.check.bottom}</span>
-                  <input type="number" inputmode="numeric" min="20" max="200" placeholder="80" data-bottom />
+                  <input type="number" inputmode="numeric" min="30" max="200" placeholder="80" data-bottom />
                 </label>
               </div>
               <p class="check-result" data-check-result aria-live="polite" hidden></p>
@@ -101,11 +101,11 @@ const bands = vital.bands.map((b) => ({
                 vital.devices.map((d) => (
                   <tr>
                     <th scope="row">{d.name}</th>
-                    <td>{d.feature}</td>
+                    <td data-label={p.feature}>{d.feature}</td>
                     <td>
                       <span class:list={['tag', { direct: d.measuresDirectly }]}>{d.measuresDirectly ? p.direct : p.hint}</span>
                     </td>
-                    <td class="notes">{d.notes}</td>
+                    <td class="notes" data-label={p.caution}>{d.notes}</td>
                   </tr>
                 ))
               }
@@ -157,7 +157,7 @@ const bands = vital.bands.map((b) => ({
   import { whenViewer } from '../../../client/viewer-ready';
   import type { RegionId } from '../../../domain/types';
   import { fill } from '../../../i18n/format';
-  import { gradeBloodPressure, parseBloodPressure } from '../../../lib/blood-pressure';
+  import { gradeBloodPressure, parseBloodPressure, readingOf } from '../../../lib/blood-pressure';
 
   const { bands, start } = JSON.parse(document.getElementById('vital-bands')!.textContent!) as {
     bands: { regions: RegionId[]; where: string }[];
@@ -205,9 +205,9 @@ const bands = vital.bands.map((b) => ({
     const bottom = check.querySelector<HTMLInputElement>('[data-bottom]')!;
     const result = check.querySelector<HTMLElement>('[data-check-result]')!;
     const update = () => {
-      const typed = top.value && bottom.value ? parseBloodPressure(`${top.value}/${bottom.value}`) : null;
       result.hidden = !top.value || !bottom.value;
-      if (!typed || Number(top.value) <= Number(bottom.value)) {
+      const typed = readingOf(Number(top.value), Number(bottom.value));
+      if (!typed) {
         result.textContent = text.invalid;
         return;
       }
@@ -610,6 +610,13 @@ const bands = vital.bands.map((b) => ({
     tbody th,
     tbody td {
       padding: 2px 0;
+    }
+    /* The column headings are gone, so each labelled cell names itself. */
+    tbody td[data-label]::before {
+      content: attr(data-label);
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
     }
     .layout {
       --viewer-height: 300px;

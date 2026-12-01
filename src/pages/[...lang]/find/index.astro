@@ -201,7 +201,8 @@ const posters = manifest?.body ?? null;
                 <ol data-rp-list></ol>
               </div>
               <div class="rp-actions">
-                <button type="button" class="primary" data-rp-next>{f.region.nextPain}</button>
+                <button type="button" class="primary" data-rp-next>{f.client.nextPain}</button>
+                <button type="button" class="secondary" data-show-results hidden></button>
               </div>
             </section>
           </div>
@@ -491,6 +492,10 @@ const posters = manifest?.body ?? null;
     border-radius: 8px;
     overflow: hidden;
     background: var(--wash);
+  }
+
+  .thumb img[hidden] {
+    display: none;
   }
 
   .thumb img {

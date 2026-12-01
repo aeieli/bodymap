@@ -12,6 +12,7 @@ import type { BodyViewer } from '../viewer/body-viewer';
 import { fill } from '../../i18n/format';
 import type { Dict } from '../../i18n/ui/types';
 import { href } from '../locale';
+import { parseBloodPressure } from '../../lib/blood-pressure';
 
 interface FinderData {
   diseases: FinderDisease[];
@@ -56,6 +57,9 @@ const name = (region: RegionId) => data.regions[region]?.name ?? region;
 // /find/?q= is the site search engines link to (the home page's SearchAction): a symptom opens here, anything else on
 // its own page, and a query that finds nothing opens step 1 with a note.
 const typed = new URLSearchParams(location.search).get('q')?.trim() || null;
+// A blood pressure reading in the query belongs on the blood pressure page, opened on its band.
+const reading = typed ? parseBloodPressure(typed) : null;
+if (reading) location.replace(href(`/vital/blood-pressure/?reading=${reading.systolic}/${reading.diastolic}`));
 const target = typed ? searchTarget(JSON.parse(document.getElementById('search-index')!.textContent!) as SearchEntry[], typed) : null;
 if (target && !target.startsWith(href('/find/'))) location.replace(target);
 const params = new URLSearchParams(target ? target.slice(target.indexOf('?') + 1) : typed ? '' : location.search);
@@ -152,6 +156,10 @@ function fillRegionPanel(region: RegionId) {
   $<HTMLElement>('[data-rp-name]').textContent = name(region);
   const found = rankDiseases(diseasesForSex(), { region, painTypes: [], symptoms: [] });
   $<HTMLElement>('[data-rp-count]').textContent = found.length ? fill(t.regionCount, { n: found.length }) : '';
+  const all = $<HTMLButtonElement>('[data-show-results]');
+  all.hidden = found.length <= REGION_DISEASES_SHOWN;
+  all.textContent = fill(t.allConditions, { n: found.length });
+  $<HTMLButtonElement>('[data-rp-next]').textContent = state.furthest === 'results' ? t.seeResults : t.nextPain;
   $<HTMLElement>('[data-rp-list]').replaceChildren(
     ...found.slice(0, REGION_DISEASES_SHOWN).map(({ disease }) => {
       const item = document.createElement('li');
@@ -217,6 +225,13 @@ function pickRegion(region: RegionId | null) {
   viewer.pulse(region);
 }
 
+// Moving a node drops its focus, so the cards move only when their order really changed.
+function reorder(parent: Element, nodes: readonly Element[]) {
+  const current = [...parent.children].filter((child) => nodes.includes(child));
+  if (current.every((child, i) => child === nodes[i])) return;
+  parent.append(...nodes);
+}
+
 // Kinds of pain the conditions at the chosen region have, most shared first; every kind before a region is picked.
 function offeredPains(region: RegionId | null): string[] {
   const order = Object.keys(data.painTypes);
@@ -234,7 +249,7 @@ function renderPain() {
   const offered = offeredPains(state.region);
   const rest = [...cards.keys()].filter((id) => !offered.includes(id));
   const grid = cards.values().next().value?.parentElement;
-  for (const id of [...offered, ...rest]) grid?.append(cards.get(id)!);
+  if (grid) reorder(grid, [...offered, ...rest].map((id) => cards.get(id)!));
   for (const [id, card] of cards) {
     card.setAttribute('aria-pressed', String(state.painTypes.includes(id)));
     card.hidden = !showAllPains && rest.includes(id) && !state.painTypes.includes(id);
@@ -251,7 +266,7 @@ function renderSymptoms() {
   const group = chips.values().next().value?.parentElement;
   const visible = new Set(showAllSymptoms ? order : order.slice(0, SYMPTOMS_SHOWN));
   for (const id of state.symptoms) visible.add(id);
-  for (const id of order) group?.append(chips.get(id)!);
+  if (group) reorder(group, order.map((id) => chips.get(id)!));
   for (const [id, chip] of chips) {
     chip.setAttribute('aria-pressed', String(state.symptoms.includes(id)));
     chip.dataset.hidden = String(!visible.has(id));
@@ -347,6 +362,7 @@ $<HTMLButtonElement>('[data-browse]').addEventListener('click', () => {
   $<HTMLElement>('[data-region].region-chip[aria-current="true"]', regionList)?.focus({ preventScroll: true });
 });
 $<HTMLButtonElement>('[data-rp-next]').addEventListener('click', () => dispatch({ type: 'next' }));
+$<HTMLButtonElement>('[data-show-results]').addEventListener('click', () => dispatch({ type: 'showResults' }));
 figure.addEventListener('bodyviewer:facing', (event) => turnList((event as CustomEvent<Facing>).detail));
 for (const card of $$<HTMLButtonElement>('[data-pain]')) card.addEventListener('click', () => dispatch({ type: 'togglePain', id: card.dataset.pain! }));
 for (const chip of $$<HTMLButtonElement>('[data-symptom]')) chip.addEventListener('click', () => dispatch({ type: 'toggleSymptom', id: chip.dataset.symptom! }));
@@ -369,7 +385,8 @@ more.addEventListener('click', () => {
 
 figure.addEventListener('bodyviewer:pick', (event) => {
   const region = (event as CustomEvent<RegionId | null>).detail;
-  if (region) pickRegion(region);
+  // Tapping the picked spot again takes the pick back, as a chip does.
+  if (region) pickRegion(region === state.region ? null : region);
   else {
     picked.textContent = t.pickMissing;
     picked.dataset.on = 'false';

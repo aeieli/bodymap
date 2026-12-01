@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '../i18n/content';
-import { gradeBloodPressure, parseBloodPressure } from './blood-pressure';
+import { gradeBloodPressure, parseBloodPressure, readingOf } from './blood-pressure';
 
 describe('parseBloodPressure', () => {
   it('reads a reading written the usual ways, inside a question too', () => {
@@ -15,12 +15,28 @@ describe('parseBloodPressure', () => {
     expect(parseBloodPressure('95/150')).toEqual({ systolic: 150, diastolic: 95 });
   });
 
+  it('reads full-width digits and slashes', () => {
+    expect(parseBloodPressure('１５０／９５')).toEqual({ systolic: 150, diastolic: 95 });
+  });
+
   it('rejects text that is not a blood pressure', () => {
+    expect(parseBloodPressure('180.50/80')).toBeNull();
+    expect(parseBloodPressure('oxygen saturation 95-99%')).toBeNull();
+    expect(parseBloodPressure('pain for 10 20 days')).toBeNull();
     expect(parseBloodPressure('colic')).toBeNull();
     expect(parseBloodPressure('38.5')).toBeNull();
     expect(parseBloodPressure('120/120')).toBeNull();
     expect(parseBloodPressure('900/95')).toBeNull();
     expect(parseBloodPressure('2024/11')).toBeNull();
+  });
+});
+
+describe('readingOf', () => {
+  it('keeps the two typed numbers as they are and refuses impossible pairs', () => {
+    expect(readingOf(150, 95)).toEqual({ systolic: 150, diastolic: 95 });
+    expect(readingOf(95, 150)).toBeNull();
+    expect(readingOf(55, 35)).toBeNull();
+    expect(readingOf(180.5, 80)).toBeNull();
   });
 });
 
