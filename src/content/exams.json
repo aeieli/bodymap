@@ -446,5 +446,33 @@
     "plain": "用超声看乳房里有没有肿块、积液或脓肿，没有辐射。",
     "invasive": false,
     "radiation": false
+  },
+  {
+    "id": "hepatitis-serology",
+    "name": "肝炎病毒标志物",
+    "plain": "抽血查甲肝、乙肝、丙肝、戊肝等病毒的抗原或抗体，判断是哪种肝炎、是新感染还是以前感染过。",
+    "invasive": false,
+    "radiation": false
+  },
+  {
+    "id": "scrotal-ultrasound",
+    "name": "阴囊超声",
+    "plain": "用超声看睾丸和阴囊，查血流有没有被阻断，有没有积液或肿块。",
+    "invasive": false,
+    "radiation": false
+  },
+  {
+    "id": "temporal-artery-ultrasound",
+    "name": "颞动脉超声",
+    "plain": "用超声看太阳穴处的动脉，动脉壁发炎时会增厚。",
+    "invasive": false,
+    "radiation": false
+  },
+  {
+    "id": "temporal-artery-biopsy",
+    "name": "颞动脉活检",
+    "plain": "局部麻醉后，从太阳穴处切下一小段动脉，在显微镜下看有没有发炎。",
+    "invasive": true,
+    "radiation": false
   }
 ]

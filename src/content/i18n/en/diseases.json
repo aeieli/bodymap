@@ -2136,5 +2136,457 @@
       "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/subarachnoid-hemorrhage",
       "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage"
     }
+  },
+  "gastroenteritis": {
+    "name": "Gastroenteritis (stomach bug)",
+    "symptomNotes": {
+      "diarrhea": "Runny or watery poo, which usually stops within 5 to 7 days",
+      "nausea-vomiting": "Vomiting usually stops within 1 or 2 days",
+      "periumbilical-pain": "Tummy pain",
+      "epigastric-pain": "Tummy pain",
+      "thirst": "Diarrhoea and vomiting can dehydrate you: thirst and peeing less"
+    },
+    "signs": [
+      "Usually caused by a stomach bug or by food that was not safe to eat",
+      "Food poisoning usually starts a few hours to a few days after the food, occasionally a few weeks later",
+      "Diarrhoea, feeling or being sick, and sometimes tummy pain, a high temperature and feeling generally unwell",
+      "Diarrhoea usually stops within 5 to 7 days and vomiting within 1 or 2 days",
+      "Drink plenty of fluids, in small sips if you feel sick; eat when you can and avoid fatty or spicy food at first",
+      "It spreads easily: wash your hands with soap and water often, and stay off work or school until you have had no diarrhoea or vomiting for 2 days"
+    ],
+    "redFlags": [
+      "Vomiting blood, or vomit that looks like coffee grounds",
+      "Green vomit",
+      "You may have swallowed something poisonous",
+      "A stiff neck and pain when looking at bright lights",
+      "A sudden, severe headache",
+      "A sudden, severe tummy ache",
+      "Blue, grey, pale or blotchy skin, lips or tongue",
+      "Severe difficulty breathing, or fast, shallow breathing",
+      "Confusion, or not responding as usual"
+    ],
+    "seeDoctorSoon": [
+      "You keep being sick and cannot keep fluids down",
+      "Bloody diarrhoea or bleeding from the bottom",
+      "Diarrhoea for more than 7 days, or vomiting for more than 2 days",
+      "Signs of dehydration that last after using oral rehydration sachets",
+      "A child under 5 with signs of dehydration, such as fewer wet nappies",
+      "A baby under 12 months who worries you, or a child who stops breast or bottle feeding while ill"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diarrhoea and vomiting",
+        "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
+      },
+      {
+        "title": "NHS: Food poisoning",
+        "url": "https://www.nhs.uk/conditions/food-poisoning/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Gastroenteritis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis",
+      "professional": null
+    }
+  },
+  "constipation": {
+    "name": "Constipation",
+    "symptomNotes": {
+      "constipation": "Fewer than 3 poos in a week; poo that is dry, hard or lumpy and needs straining",
+      "bloating": "Bloated tummy",
+      "lower-abdominal-pain": "Tummy ache",
+      "nausea-vomiting": "Feeling sick",
+      "confusion": "Older people or people with dementia may not say they are in pain; confusion or a change in behaviour may be the only sign"
+    },
+    "signs": [
+      "Fewer than 3 poos in the last week, or pooing less often than usual",
+      "Poo that is unusually large or small, and dry, hard or lumpy",
+      "Straining or pain when pooing, and feeling you have not fully emptied your bowels",
+      "Tummy ache, bloating and feeling sick",
+      "Common causes: too little fibre, too little to drink, sitting or lying down a lot, ignoring the urge to poo, changes to diet or routine, some medicines, stress, anxiety or depression",
+      "More common during and after pregnancy and over 65; rarely caused by a condition such as diverticular disease or bowel cancer",
+      "Long-term constipation can make poo build up in the back passage; a common sign is runny poo leaking around it"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Not getting better with treatment, or constipated regularly",
+      "Bloated regularly",
+      "Blood in your poo",
+      "Losing weight without trying",
+      "Constipated and tired all the time",
+      "A medicine you take is causing it, such as an opioid painkiller",
+      "A sudden change in your bowel habits",
+      "Tummy pain"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Constipation",
+        "url": "https://www.nhs.uk/conditions/constipation/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Constipation in Adults",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/constipation"
+    }
+  },
+  "diverticulitis": {
+    "name": "Diverticulitis",
+    "symptomNotes": {
+      "lower-abdominal-pain": "Usually in the lower left belly, severe and constant; a few people feel it on the right",
+      "fever": "A high temperature, or feeling hot and cold with shivering",
+      "gi-bleeding": "Bleeding from the bottom, or blood or mucus in your poo"
+    },
+    "signs": [
+      "Small pouches called diverticula form in the wall of the large intestine as many people age; most never cause symptoms",
+      "When they cause symptoms it is called diverticular disease: usually pain in the lower left belly that gets worse after eating and better after pooing or passing wind",
+      "When the pouches become inflamed or infected it is diverticulitis: the pain is more severe and constant, often with a high temperature",
+      "Constipation, diarrhoea, bloating, and blood or mucus in your poo",
+      "The symptoms can be similar to irritable bowel syndrome (IBS)",
+      "Rarely it leads to an abscess, a blocked bowel or a hole in the bowel"
+    ],
+    "redFlags": [
+      "Severe tummy pain with vomiting, a swollen tummy, or being unable to poo or pass wind",
+      "Heavy bleeding from the bottom",
+      "Confusion, pale or blotchy skin, a very high or low temperature, or fast breathing (possible sepsis)"
+    ],
+    "seeDoctorSoon": [
+      "Blood or mucus in your poo",
+      "Tummy pain that is getting worse or not going away",
+      "A high temperature, or feeling hot and cold with shivering",
+      "Repeated vomiting and you cannot keep fluids down",
+      "Diarrhoea for more than 7 days, or vomiting for more than 2 days"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diverticular disease and diverticulitis",
+        "url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Diverticulitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/diverticular-disease/colonic-diverticulitis"
+    }
+  },
+  "ruptured-spleen": {
+    "name": "Ruptured spleen",
+    "symptomNotes": {
+      "luq-pain": "Pain behind the left ribs that hurts more when pressed",
+      "shoulder-pain": "The pain can spread to the tip of the left shoulder or the left side of the chest, and gets worse when breathing in",
+      "dizziness": "Dizziness from internal bleeding and low blood pressure",
+      "palpitations": "A fast heartbeat",
+      "fainting": "Feeling faint",
+      "confusion": "Confusion, restlessness or anxiety",
+      "nausea-vomiting": "Feeling sick"
+    },
+    "signs": [
+      "The spleen sits in the upper left belly behind the left ribs; the commonest cause of rupture is an injury such as a car accident, a blow in sport, a punch or broken ribs",
+      "The spleen can rupture at the time of the injury or days or even weeks later",
+      "An enlarged spleen, for example from glandular fever (mononucleosis), malaria or lymphoma, ruptures more easily and occasionally ruptures without an injury",
+      "Pain behind the left ribs that is tender to touch; the pain can spread to the tip of the left shoulder or the left chest and gets worse when breathing in",
+      "Internal bleeding can cause dizziness, a fast heartbeat, pale skin, restlessness or confusion, nausea and blurred vision",
+      "Other injuries from the same accident, such as broken ribs, can make it hard to tell where the pain comes from",
+      "It can cause life-threatening internal bleeding and needs emergency care; some tears are treated without surgery or with a procedure to block the bleeding, and the spleen is removed when bleeding cannot be stopped"
+    ],
+    "redFlags": [
+      "Severe pain in the upper left belly or behind the left ribs after an injury to the tummy, even if the injury was days or weeks ago",
+      "Pain at the tip of the left shoulder or in the left chest with upper left belly pain or a recent tummy injury",
+      "Dizziness, a fast heartbeat, pale skin, feeling faint or confusion after a tummy injury",
+      "Sudden upper left belly pain in someone with an enlarged spleen, such as from glandular fever"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Spleen problems and spleen removal",
+        "url": "https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/"
+      },
+      {
+        "title": "Cleveland Clinic: Ruptured Spleen",
+        "url": "https://my.clevelandclinic.org/health/diseases/17953-ruptured-spleen"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Spleen Injury",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/abdominal-trauma/splenic-injury"
+    }
+  },
+  "functional-dyspepsia": {
+    "name": "Functional dyspepsia (indigestion)",
+    "symptomNotes": {
+      "epigastric-pain": "Pain, burning or discomfort in the upper belly, usually after eating or drinking",
+      "bloating": "Feeling full after a few bites, or uncomfortably full after a small meal; bloating and burping",
+      "nausea-vomiting": "Feeling sick",
+      "heartburn": "Heartburn can come with it, but heartburn and indigestion are two different problems"
+    },
+    "signs": [
+      "Pain, burning or discomfort in the upper belly; feeling full too soon or uncomfortably full after eating; bloating, feeling sick and burping",
+      "Symptoms usually come on after eating or drinking, and keep coming back",
+      "It is called functional when tests such as an endoscopy find no ulcer, inflammation or other cause; it is a problem with how the gut and brain work together",
+      "How it differs from gastritis and stomach ulcers: those show an inflamed stomach lining or an ulcer on endoscopy, often caused by H. pylori or by painkillers such as ibuprofen; in functional dyspepsia these tests find nothing",
+      "Things that can set off symptoms: coffee, alcohol, chocolate, fatty or spicy food, anxiety or depression, and painkillers such as ibuprofen or aspirin",
+      "Indigestion is more likely if you are overweight, smoke or are pregnant"
+    ],
+    "redFlags": [
+      "Pain in the chest, jaw, neck or arm",
+      "Shortness of breath",
+      "Vomiting blood",
+      "Black, tarry poo",
+      "Severe, constant tummy pain"
+    ],
+    "seeDoctorSoon": [
+      "Indigestion that keeps coming back, or severe pain",
+      "Difficulty swallowing, or pain when swallowing",
+      "Repeated vomiting",
+      "Losing weight without trying, or losing your appetite",
+      "Long-lasting bloating, or a swollen tummy",
+      "Yellow skin or whites of the eyes",
+      "Iron deficiency anaemia",
+      "A feeling of a lump in your tummy"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Indigestion",
+        "url": "https://www.nhs.uk/conditions/indigestion/"
+      },
+      {
+        "title": "NIDDK: Symptoms & Causes of Indigestion",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Indigestion",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/dyspepsia"
+    }
+  },
+  "acute-hepatitis": {
+    "name": "Acute viral hepatitis",
+    "symptomNotes": {
+      "jaundice": "Yellow skin and whites of the eyes",
+      "urine-change": "Dark brown pee",
+      "body-aches": "Aching muscles, like flu",
+      "ruq-pain": "Pain in the upper tummy",
+      "itching": "Itchy skin, sometimes with a raised rash (hives)",
+      "diarrhea": "Diarrhoea, or constipation"
+    },
+    "signs": [
+      "At first it can feel like flu: a high temperature, tiredness, headache and aching muscles",
+      "Feeling or being sick, pain in the upper tummy, diarrhoea or constipation",
+      "Yellow skin and whites of the eyes, dark pee, pale yellow or grey poo, and itchy skin",
+      "Many people, especially children, have mild symptoms or none",
+      "Hepatitis A spreads through poo: unclean water, food washed or grown in unclean water, food handled by someone with it, or close contact; it usually clears up on its own within 3 to 6 months",
+      "Hepatitis B spreads through blood and body fluids: sex without a condom, shared needles, unsterilised equipment for tattoos, piercings or medical treatment, and from mother to baby at birth; in adults a new infection usually clears within 1 to 3 months, and it is called chronic if it lasts more than 6 months",
+      "Do not drink alcohol while ill, and ask a pharmacist or doctor before taking painkillers"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Symptoms of hepatitis while pregnant",
+      "Symptoms of hepatitis when you are over 60",
+      "You already have a liver condition",
+      "You have recently been to a country where hepatitis A is common, or been in close contact with someone who has it",
+      "You may have been exposed to hepatitis B, for example through sex without a condom or shared needles"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hepatitis A",
+        "url": "https://www.nhs.uk/conditions/hepatitis-a/"
+      },
+      {
+        "title": "NHS: Hepatitis B",
+        "url": "https://www.nhs.uk/conditions/hepatitis-b/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis",
+      "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+    }
+  },
+  "inguinal-hernia": {
+    "name": "Inguinal hernia",
+    "symptomNotes": {
+      "groin-lump": "A bulge in the groin that gets bigger when you cough, sneeze or strain, and smaller when you lie down"
+    },
+    "signs": [
+      "Part of the bowel or other tissue from inside the tummy pushes through a weak spot in the groin",
+      "A bulge in the groin that gets bigger when you cough, sneeze or cry, and smaller or gone when you lie down",
+      "The skin over the bulge may look tight and stretched",
+      "A heavy, dragging feeling in the leg",
+      "Smaller hernias are more likely to hurt; pain in the hernia can mean it has become trapped and squeezed",
+      "A large hernia may look uncomfortable but may not hurt",
+      "The usual treatment is surgery to repair it; a hernia that causes no symptoms is sometimes watched first"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Pain in or around the hernia",
+      "A bloated tummy",
+      "Feeling or being sick",
+      "Vomiting blood, or vomit that looks like coffee grounds",
+      "Being unable to poo",
+      "A high temperature, or feeling hot and cold with shivering",
+      "Sudden confusion"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hernia",
+        "url": "https://www.nhs.uk/conditions/hernia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Inguinal Hernia",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/inguinal-hernia"
+    }
+  },
+  "testicular-torsion": {
+    "name": "Testicular torsion",
+    "symptomNotes": {
+      "testicle-pain": "Sudden, severe pain in one testicle",
+      "lower-abdominal-pain": "Tummy pain can come with it"
+    },
+    "signs": [
+      "The testicle twists, causing sudden, severe pain in one testicle",
+      "Feeling sick, being sick or tummy pain can come with it",
+      "Testicle pain that lasts more than an hour or does not ease with rest should be treated as possible torsion",
+      "Without quick treatment the testicle can be lost, so go to hospital as soon as possible"
+    ],
+    "redFlags": [
+      "Sudden, severe pain in a testicle",
+      "Testicle pain with feeling sick, being sick or tummy pain",
+      "Testicle pain that lasts more than an hour or continues when you rest"
+    ],
+    "seeDoctorSoon": [
+      "Aching or discomfort in a testicle that worries you",
+      "A swollen testicle, a lump, or a change in shape or feel",
+      "One testicle larger than the other"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Testicle pain",
+        "url": "https://www.nhs.uk/conditions/testicle-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Testicular Torsion",
+        "url": "https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion",
+      "professional": "https://www.msdmanuals.com/professional/genitourinary-disorders/penile-and-scrotal-disorders/testicular-torsion"
+    }
+  },
+  "cluster-headache": {
+    "name": "Cluster headache",
+    "symptomNotes": {
+      "headache": "Severe pain around one eye, lasting 15 minutes to 3 hours, several times a day",
+      "eye-pain": "Pain around one eye",
+      "red-eye": "A red eye on the side of the pain",
+      "eye-irritation": "A watering eye on the side of the pain",
+      "nasal-congestion": "A blocked or runny nose on the same side",
+      "sweating": "A sweaty face",
+      "nausea-vomiting": "Feeling sick"
+    },
+    "signs": [
+      "Severe sharp, burning or piercing pain on one side of the head, around the eye",
+      "Attacks start and stop quickly without warning and last about 15 minutes to 3 hours",
+      "The pain makes you restless, so you may want to walk around",
+      "On the same side as the pain: a red, watering eye, a drooping and swollen eyelid, a smaller pupil, a sweaty face, and a blocked or runny nose",
+      "Attacks can come several times a day for weeks or months, often at the same time of year or the same time of day; the gaps between these periods can last weeks to years, or there may be no gap",
+      "More common in men in their 30s and 40s and in people with a close relative who has them; smoking, alcohol, strong smells such as perfume, paint or petrol, and exercise can set off an attack",
+      "Paracetamol and ibuprofen do not help; attacks are treated with oxygen or a triptan injection or nasal spray"
+    ],
+    "redFlags": [
+      "A drooping eyelid on one side for the first time",
+      "The pupil of one eye smaller than the other for the first time"
+    ],
+    "seeDoctorSoon": [
+      "A severe headache with jaw pain when eating",
+      "A severe headache with blurred or double vision",
+      "A severe headache with a sore scalp",
+      "A severe headache with numbness or weakness in the arms or legs",
+      "Headaches that keep coming back and painkillers do not help",
+      "You have been diagnosed but the headaches are getting worse, lasting longer, or your usual treatment is not working"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cluster Headaches",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/cluster-headache"
+    }
+  },
+  "giant-cell-arteritis": {
+    "name": "Giant cell arteritis (temporal arteritis)",
+    "symptomNotes": {
+      "headache": "Frequent, severe headaches; the temples or scalp are tender to touch",
+      "face-pain": "Jaw pain when eating or talking",
+      "blurred-vision": "Double vision, or loss of sight in one or both eyes",
+      "body-aches": "Feeling generally unwell, like flu",
+      "stiffness": "Some people have pain and stiffness around the shoulders, neck and hips"
+    },
+    "signs": [
+      "Inflamed arteries, most often the arteries at the temples",
+      "Frequent, severe headaches",
+      "Pain or tenderness at the temples or on the scalp",
+      "Jaw pain when eating or talking",
+      "Double vision, or loss of sight in one or both eyes",
+      "Flu-like symptoms, tiredness, losing weight without trying, and low mood",
+      "Some people also have pain and stiffness around the shoulders, neck and hips (polymyalgia rheumatica)",
+      "Without quick treatment it can cause blindness or a stroke; because of the risk to sight, doctors often start steroids before the diagnosis is confirmed"
+    ],
+    "redFlags": [
+      "Sudden double vision, or loss of sight in one or both eyes"
+    ],
+    "seeDoctorSoon": [
+      "You think you might have temporal arteritis: a new headache with pain at the temples or scalp, or jaw pain when eating"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Temporal arteritis",
+        "url": "https://www.nhs.uk/conditions/giant-cell-arteritis/"
+      },
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Giant Cell Arteritis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/giant-cell-arteritis"
+    }
   }
 }

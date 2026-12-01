@@ -254,5 +254,21 @@
   "breast-ultrasound": {
     "name": "Breast ultrasound",
     "plain": "An ultrasound scan of the breast to look for a lump, fluid or an abscess. It uses no radiation."
+  },
+  "hepatitis-serology": {
+    "name": "Hepatitis virus blood tests",
+    "plain": "A blood test for antigens or antibodies of hepatitis A, B, C, E and other viruses, to tell which hepatitis it is and whether the infection is new or old."
+  },
+  "scrotal-ultrasound": {
+    "name": "Scrotal ultrasound",
+    "plain": "An ultrasound scan of the testicles and scrotum to check blood flow and look for fluid or lumps."
+  },
+  "temporal-artery-ultrasound": {
+    "name": "Temporal artery ultrasound",
+    "plain": "An ultrasound scan of the arteries at the temples; an inflamed artery wall looks thicker."
+  },
+  "temporal-artery-biopsy": {
+    "name": "Temporal artery biopsy",
+    "plain": "Under local anaesthetic, a small piece of the artery at the temple is removed and checked under a microscope for inflammation."
   }
 }

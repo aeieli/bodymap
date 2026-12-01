@@ -5884,5 +5884,1080 @@
       "regions：occiput、neck 依据“脖子痛或发僵”和头痛，NHS 没有写头痛的具体位置。",
       "icd11：8B01 蛛网膜下腔出血，请核对。"
     ]
+  },
+  {
+    "id": "gastroenteritis",
+    "name": "急性胃肠炎（吃坏肚子、肠胃病毒）",
+    "en": "Gastroenteritis (stomach bug)",
+    "chapter": "digestive",
+    "regions": [
+      "periumbilical",
+      "epigastrium",
+      "whole-body"
+    ],
+    "symptoms": [
+      {
+        "symptom": "diarrhea",
+        "note": "拉稀或水样便，一般 5 到 7 天内停"
+      },
+      {
+        "symptom": "nausea-vomiting",
+        "note": "呕吐一般 1 到 2 天内停"
+      },
+      {
+        "symptom": "periumbilical-pain",
+        "note": "肚子痛"
+      },
+      {
+        "symptom": "epigastric-pain",
+        "note": "肚子痛"
+      },
+      {
+        "symptom": "fever"
+      },
+      {
+        "symptom": "thirst",
+        "note": "上吐下泻容易脱水，口渴、尿少"
+      }
+    ],
+    "signs": [
+      "多由肠胃病毒感染或吃了不干净的食物引起",
+      "吃坏东西后，通常几小时到几天内发病，偶尔几周后才出现",
+      "拉肚子、恶心呕吐，可有肚子痛、发热和全身不舒服",
+      "拉肚子一般 5 到 7 天停，呕吐一般 1 到 2 天停",
+      "要多喝水，恶心时小口慢慢喝；可以吃东西时再吃，先避开油腻和辛辣",
+      "会传染：勤用肥皂洗手，症状完全停止 2 天后再上班上学"
+    ],
+    "pain": [],
+    "vitals": [
+      "body-temperature"
+    ],
+    "urgency": "routine",
+    "departments": [
+      "gastroenterology",
+      "general-practice"
+    ],
+    "exams": [
+      "physical-exam",
+      "stool-test",
+      "blood-routine"
+    ],
+    "redFlags": [
+      "呕血，或吐出像咖啡渣的东西",
+      "吐出绿色的东西",
+      "可能误吃了有毒的东西",
+      "脖子发硬，看亮光时眼睛痛",
+      "突然剧烈头痛",
+      "突然剧烈肚子痛",
+      "皮肤、嘴唇或舌头发青、发灰、苍白或发花",
+      "呼吸非常困难，或呼吸又快又浅",
+      "意识混乱，或反应和平时不一样"
+    ],
+    "seeDoctorSoon": [
+      "一直吐，喝水也留不住",
+      "大便带血，或肛门出血",
+      "拉肚子超过 7 天，或呕吐超过 2 天",
+      "喝了口服补液盐后仍有脱水表现",
+      "5 岁以下孩子有脱水表现，比如尿布湿得比平时少",
+      "1 岁以下婴儿生病让你担心，或孩子生病后不肯吃奶"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diarrhoea and vomiting",
+        "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
+      },
+      {
+        "title": "NHS: Food poisoning",
+        "url": "https://www.nhs.uk/conditions/food-poisoning/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：胃肠炎概述",
+        "url": "https://www.msdmanuals.cn/home/Digestive-Disorders/Gastroenteritis/Overview-of-Gastroenteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Digestive-Disorders/Gastroenteritis/Overview-of-Gastroenteritis",
+      "professional": null
+    },
+    "review": [
+      "NHS 没有单独的“胃肠炎”页面，用“腹泻和呕吐”页（页面称 stomach bug）和“食物中毒”页。病名“急性胃肠炎”是国内常用名，请确认括号里的俗称是否合适。",
+      "redFlags 来自两页相同的 Call 999 / A&E 框；seeDoctorSoon 来自 Call 111 框。两页都没有 See a GP 框。",
+      "pain 留空：食物中毒页只写 tummy pain，没有描述疼痛性质，也没写部位。按 gastritis 的先例不归类。疼痛程度、起病方式、持续时间因此没有地方填写；如医生认为应加痉挛痛（squeeze），需要一个写明绞痛或痉挛的来源。",
+      "regions periumbilical、epigastrium 是任务指定；来源只写“肚子痛”，没写具体位置，symptoms 里的肚脐周围痛和上腹痛是编辑归类。",
+      "urgency routine：NHS 以居家处理和药剂师为主，只有 111 和 999 两档。国内腹泻病人常去肠道门诊，现有科室 id 没有肠道门诊，用消化内科和全科。",
+      "exams：两页都没写检查。查体、大便常规、血常规按国内常规列出，请确认。",
+      "icd11 未填：不确定该用感染性胃肠炎的哪个编码。",
+      "signs“症状完全停止 2 天后再上班上学”依据 NHS“至少 2 天没有呕吐腹泻”。"
+    ]
+  },
+  {
+    "id": "constipation",
+    "name": "便秘",
+    "en": "Constipation",
+    "chapter": "digestive",
+    "regions": [
+      "llq",
+      "periumbilical"
+    ],
+    "symptoms": [
+      {
+        "symptom": "constipation",
+        "note": "一周拉不到 3 次，大便干硬或结块，要使劲"
+      },
+      {
+        "symptom": "bloating",
+        "note": "肚子胀"
+      },
+      {
+        "symptom": "lower-abdominal-pain",
+        "note": "肚子痛"
+      },
+      {
+        "symptom": "nausea-vomiting",
+        "note": "恶心"
+      },
+      {
+        "symptom": "confusion",
+        "note": "老人或有痴呆的人可能说不清，只表现为糊涂或行为改变"
+      }
+    ],
+    "signs": [
+      "过去一周大便少于 3 次，或比平时少",
+      "大便特别大或特别小，干、硬、成块",
+      "拉的时候要使劲或会痛，拉完总觉得没拉干净",
+      "可伴肚子痛、肚子胀、恶心",
+      "常见原因：蔬菜水果和粗粮吃得少、喝水少、久坐少动、有便意总憋着、饮食或作息改变、某些药物、压力大或焦虑抑郁",
+      "怀孕期间、产后和 65 岁以上更常见；少数由憩室病或肠癌等疾病引起",
+      "长期便秘可在直肠里积成硬块，常见表现是稀便从硬块旁边漏出来"
+    ],
+    "pain": [],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "gastroenterology",
+      "general-practice"
+    ],
+    "exams": [
+      "physical-exam",
+      "stool-test",
+      "colonoscopy"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "调整饮食和用药后仍不见好，或经常便秘",
+      "经常肚子胀",
+      "大便带血",
+      "没有刻意减肥，体重却在下降",
+      "便秘同时总觉得很累",
+      "吃的药引起便秘，比如阿片类止痛药",
+      "排便习惯突然改变",
+      "肚子痛"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Constipation",
+        "url": "https://www.nhs.uk/conditions/constipation/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：成人便秘",
+        "url": "https://www.msdmanuals.cn/home/Digestive-Disorders/Symptoms-of-Digestive-Disorders/Constipation-in-Adults"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Digestive-Disorders/Symptoms-of-Digestive-Disorders/Constipation-in-Adults",
+      "professional": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Symptoms-of-Gastrointestinal-Disorders/Constipation"
+    },
+    "review": [
+      "id 用 constipation，与症状 constipation 同名：两者在不同集合，页面分别是 /disease/constipation/ 和 /find/?s=constipation，schema 只查同一集合内的重复。",
+      "redFlags 留空：NHS 便秘页没有 999 或 111 框。肠梗阻表现（剧烈腹痛、呕吐、不排气不排便）在 NHS 憩室病页的 999 框里，医生如认为便秘也应列出，需要一个写明的来源。",
+      "seeDoctorSoon 来自 NHS Non-urgent: See a GP 列表，按 plantar-fasciitis 的先例放在 seeDoctorSoon。",
+      "pain 留空：NHS 只写肚子痛和排便时痛，没有描述疼痛性质。",
+      "exams：NHS 没写全科医生做什么检查。查体（含肛门指检）、大便潜血、有出血或消瘦时做肠镜，按国内常规列出，请确认。",
+      "regions llq、periumbilical 是任务指定，NHS 没写肚子痛的部位。",
+      "icd11 未填：ME05.0 是便秘症状，DD91.1 是功能性便秘；本条覆盖一般便秘，不确定用哪个。"
+    ]
+  },
+  {
+    "id": "diverticulitis",
+    "name": "憩室炎",
+    "en": "Diverticulitis",
+    "chapter": "digestive",
+    "regions": [
+      "llq"
+    ],
+    "symptoms": [
+      {
+        "symptom": "lower-abdominal-pain",
+        "note": "多在左下腹，持续剧痛；少数人在右下腹"
+      },
+      {
+        "symptom": "fever",
+        "note": "发热，或一阵冷一阵热、发抖"
+      },
+      {
+        "symptom": "constipation"
+      },
+      {
+        "symptom": "diarrhea"
+      },
+      {
+        "symptom": "bloating"
+      },
+      {
+        "symptom": "gi-bleeding",
+        "note": "肛门出血，或大便带血、黏液"
+      }
+    ],
+    "signs": [
+      "大肠壁上长出的小袋子叫憩室，很多人随年龄增长长出憩室，大多没有症状",
+      "憩室引起症状叫憩室病：多为左下腹痛，吃东西后加重，排便或放屁后减轻",
+      "憩室发炎或感染就是憩室炎：痛更重、一直不缓解，常伴发热",
+      "可有便秘、腹泻、肚子胀，大便带血或黏液",
+      "症状和肠易激综合征相似",
+      "少数会并发脓肿、肠梗阻或肠穿孔"
+    ],
+    "pain": [],
+    "vitals": [
+      "body-temperature"
+    ],
+    "urgency": "soon",
+    "departments": [
+      "gastroenterology",
+      "general-surgery",
+      "emergency"
+    ],
+    "exams": [
+      "blood-routine",
+      "abdominal-ct",
+      "stool-test",
+      "colonoscopy"
+    ],
+    "redFlags": [
+      "肚子剧痛，同时呕吐、肚子鼓胀，或排不出大便和屁",
+      "肛门大量出血",
+      "意识混乱、皮肤苍白或发花、体温很高或很低、呼吸急促（可能是败血症）"
+    ],
+    "seeDoctorSoon": [
+      "大便带血或黏液",
+      "肚子痛越来越重，或一直不好",
+      "发热，或一阵冷一阵热、发抖",
+      "反复呕吐，喝水也留不住",
+      "拉肚子超过 7 天，或呕吐超过 2 天"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diverticular disease and diverticulitis",
+        "url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：憩室炎",
+        "url": "https://www.msdmanuals.cn/home/Digestive-Disorders/Diverticular-Disease/Diverticulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Digestive-Disorders/Diverticular-Disease/Diverticulitis",
+      "professional": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Diverticular-Disease/Colonic-Diverticulitis"
+    },
+    "review": [
+      "redFlags 来自 NHS Call 999 / A&E 框；seeDoctorSoon 来自 Urgent: urgent GP / 111 框。",
+      "urgency soon：典型的憩室炎（持续腹痛加发热）落在 NHS urgent GP / 111 框里。departments 急诊放第三，国内急性腹痛发热多数人直接去急诊。",
+      "regions 只用 llq。NHS 写少数人痛在右侧；东亚人群右侧结肠憩室较多，右侧憩室炎容易和阑尾炎混淆。加 rlq 会让右下腹的症状排序和 rlq-pain 的页面文案（finder.test、seo.test 固定为只见于阑尾炎）改变，留给医生决定是否加 rlq 和右下腹痛",
+      "pain 留空：NHS 只写“剧烈、持续”，没有疼痛性质；也没有写压痛。程度、起病和持续时间因此无处填写。",
+      "exams 依据 NHS：抽血或留大便，CT 确诊并排除其他病，肠镜或乙状结肠镜看肠内。肠镜通常在急性炎症消退后做，这一点来源没写，请确认。",
+      "icd11 未填：不确定结肠憩室炎的编码。"
+    ]
+  },
+  {
+    "id": "ruptured-spleen",
+    "name": "脾破裂",
+    "en": "Ruptured spleen",
+    "chapter": "blood",
+    "regions": [
+      "luq",
+      "shoulder-l"
+    ],
+    "symptoms": [
+      {
+        "symptom": "luq-pain",
+        "note": "左边肋骨后面痛，一按更痛"
+      },
+      {
+        "symptom": "shoulder-pain",
+        "note": "痛可传到左肩尖或左胸，吸气时更重"
+      },
+      {
+        "symptom": "dizziness",
+        "note": "内出血、血压下降时头晕"
+      },
+      {
+        "symptom": "palpitations",
+        "note": "心跳快"
+      },
+      {
+        "symptom": "pale-skin"
+      },
+      {
+        "symptom": "fainting",
+        "note": "快要晕倒"
+      },
+      {
+        "symptom": "confusion",
+        "note": "意识混乱、烦躁不安"
+      },
+      {
+        "symptom": "blurred-vision"
+      },
+      {
+        "symptom": "nausea-vomiting",
+        "note": "恶心"
+      }
+    ],
+    "signs": [
+      "脾在左上腹、左边肋骨后面；最常见的原因是外伤，比如车祸、运动中被撞、挨打或肋骨骨折",
+      "脾可能受伤当时就破，也可能几天甚至几周后才破",
+      "脾肿大的人（如传染性单核细胞增多症、疟疾、淋巴瘤）脾更容易破，偶尔没有外伤也会破",
+      "左肋下痛，一按更痛；痛可以传到左肩尖或左胸，吸气时更重",
+      "内出血可引起头晕、心跳快、脸色苍白、烦躁或糊涂、恶心、看东西模糊",
+      "同一次外伤里断了的肋骨等其他伤，可能让人分不清痛从哪里来",
+      "会危及生命的内出血，需要立即急诊；有的能保守治疗或介入止血，出血止不住时要切除脾"
+    ],
+    "pain": [
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "luq"
+        },
+        "severity": {
+          "min": 4,
+          "max": 9
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours",
+          "days"
+        ]
+      },
+      {
+        "painType": "referred-pain",
+        "pattern": {
+          "kind": "referred",
+          "source": "luq",
+          "sourceMesh": "spleen",
+          "targets": [
+            "shoulder-l"
+          ],
+          "periodSec": 4
+        },
+        "severity": {
+          "min": 4,
+          "max": 9
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours",
+          "days"
+        ]
+      }
+    ],
+    "vitals": [
+      "heart-rate",
+      "blood-pressure"
+    ],
+    "urgency": "emergency",
+    "departments": [
+      "emergency",
+      "general-surgery"
+    ],
+    "exams": [
+      "abdominal-ultrasound",
+      "abdominal-ct",
+      "blood-routine"
+    ],
+    "redFlags": [
+      "肚子受伤后左上腹或左肋下剧痛，哪怕受伤已经是几天或几周前",
+      "左上腹痛或肚子受过伤，同时左肩尖或左胸痛",
+      "肚子受伤后头晕、心跳快、脸色苍白、快要晕倒或意识混乱",
+      "脾肿大的人（如传染性单核细胞增多症）突然左上腹痛"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Spleen problems and spleen removal",
+        "url": "https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/"
+      },
+      {
+        "title": "Cleveland Clinic: Ruptured Spleen",
+        "url": "https://my.clevelandclinic.org/health/diseases/17953-ruptured-spleen"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：脾损伤",
+        "url": "https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Abdominal-Injuries/Spleen-Injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Abdominal-Injuries/Spleen-Injury",
+      "professional": "https://www.msdmanuals.cn/professional/Injuries-Poisoning/Abdominal-Trauma/Splenic-Injury"
+    },
+    "review": [
+      "NHS 没有单独的 Ruptured spleen 页（/conditions/ruptured-spleen/ 返回 404），用“脾脏问题和脾切除”页。该页写“怀疑脾破裂或受损就直接去急诊”，没有分档框。",
+      "左肩尖痛（Kehr 征）NHS 页没有写，来自 Cleveland Clinic 页：血刺激左膈神经，痛可传到左肩或左胸，吸气时加重。Mayo Clinic 页返回 403 未用。Cleveland Clinic 不在首选来源名单里，请医生确认能否接受，或换成国内指南。",
+      "redFlags 第 1、2 条依据 Cleveland Clinic“左上腹剧痛或 Kehr 征，即使在受伤一段时间后，也立即去急诊”；第 3 条依据 NHS“头晕和心跳快是失血、血压下降的表现”和 Cleveland 列出的失血症状；第 4 条依据 Cleveland“单核细胞增多症等使脾肿大，可自发破裂”，把它写成急症信号是编辑判断，请确认。",
+      "pain：压痛依据 NHS“左肋下痛，按压时痛”；牵涉痛依据 Cleveland 的 Kehr 征，画为左上腹（sourceMesh spleen）传到左肩。程度、起病、持续时间为编者按常见病程估计：外伤当时突然出现，延迟破裂可在几天后才痛。",
+      "chapter 用 blood：默沙东把脾病放在血液病章，脾损伤放在外伤章，本站没有外伤章。",
+      "exams 依据 Cleveland：外伤时床旁超声（FAST）查腹腔出血，情况稳定时做 CT 分级；血常规按国内常规列出，来源没写。",
+      "vitals 列心率和血压：NHS 写心跳快、血压低是失血表现。",
+      "icd11 未填：不确定脾损伤的编码。"
+    ]
+  },
+  {
+    "id": "functional-dyspepsia",
+    "name": "功能性消化不良",
+    "en": "Functional dyspepsia (indigestion)",
+    "icd11": "DD90.3",
+    "chapter": "digestive",
+    "regions": [
+      "epigastrium",
+      "luq"
+    ],
+    "symptoms": [
+      {
+        "symptom": "epigastric-pain",
+        "note": "上腹痛、烧灼感或不舒服，多在吃喝之后"
+      },
+      {
+        "symptom": "bloating",
+        "note": "吃几口就饱，或吃得不多却撑得难受；胀气、打嗝"
+      },
+      {
+        "symptom": "nausea-vomiting",
+        "note": "恶心"
+      },
+      {
+        "symptom": "heartburn",
+        "note": "可同时有烧心，但烧心和消化不良是两回事"
+      }
+    ],
+    "signs": [
+      "上腹痛、烧灼感或不舒服；吃几口就饱，或饭后撑得难受；胀气、恶心、打嗝",
+      "症状多在吃东西或喝东西之后出现，反复发作",
+      "做了胃镜等检查，没找到溃疡、炎症或其他病变，才叫“功能性”消化不良；它是胃肠和大脑配合出了问题",
+      "和胃炎、消化性溃疡的区别：那两种病胃镜下能看到胃黏膜发炎或溃疡，常由幽门螺杆菌或布洛芬一类止痛药引起；功能性消化不良查不到这些病变",
+      "可能诱发症状的：咖啡、酒、巧克力、油腻或辛辣食物、焦虑抑郁、布洛芬或阿司匹林一类止痛药",
+      "超重、吸烟、怀孕时更容易消化不良"
+    ],
+    "pain": [
+      {
+        "painType": "burning-pain",
+        "pattern": {
+          "kind": "burn",
+          "region": "epigastrium",
+          "flicker": 0.5
+        },
+        "severity": {
+          "min": 2,
+          "max": 5
+        },
+        "onset": "gradual",
+        "duration": [
+          "hours",
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "gastroenterology"
+    ],
+    "exams": [
+      "h-pylori-breath-test",
+      "gastroscopy"
+    ],
+    "redFlags": [
+      "胸口、下巴、脖子或手臂痛",
+      "呼吸困难",
+      "呕血",
+      "大便黑得像柏油",
+      "持续剧烈的肚子痛"
+    ],
+    "seeDoctorSoon": [
+      "消化不良反复出现，或痛得厉害",
+      "吞咽困难或吞咽时痛",
+      "反复呕吐",
+      "没有刻意减肥，体重却在下降，或没有胃口",
+      "长时间肚子胀，或肚子鼓起来",
+      "皮肤或眼白发黄",
+      "缺铁性贫血",
+      "摸着肚子里像有肿块"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Indigestion",
+        "url": "https://www.nhs.uk/conditions/indigestion/"
+      },
+      {
+        "title": "NIDDK: Symptoms & Causes of Indigestion",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：消化不良",
+        "url": "https://www.msdmanuals.cn/home/Digestive-Disorders/Symptoms-of-Digestive-Disorders/Indigestion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Digestive-Disorders/Symptoms-of-Digestive-Disorders/Indigestion",
+      "professional": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Symptoms-of-Gastrointestinal-Disorders/Dyspepsia"
+    },
+    "review": [
+      "“功能性消化不良”的定义和症状来自 NIDDK：多数慢性消化不良是功能性消化不良，属于肠脑互动障碍，没有可查到的结构病变；与消化性溃疡、幽门螺杆菌等感染引起的消化不良相对。NHS 消化不良页没有提功能性消化不良。",
+      "与 gastritis、peptic-ulcer 的区别写在 signs 第 4 条：区别在于胃镜和幽门螺杆菌检查查不到病变。症状本身重叠很多，请医生确认措辞。",
+      "NHS 消化不良页写“肚子痛和背痛通常不是消化不良的症状”，与 NIDDK“上腹痛、烧灼或不适”不一致。按 NIDDK 和功能性消化不良的通行定义保留上腹痛，请确认。",
+      "redFlags 来自 NIDDK“立即就医”列表（胸、下巴、脖子或手臂痛，呼吸困难，呕血，柏油样黑便，持续剧烈腹痛）。NIDDK 写的是 see a doctor right away，没有写打急救电话；列为 redFlags 是编辑判断。",
+      "seeDoctorSoon 来自 NHS Non-urgent: See a GP 列表和 NIDDK 其余“立即就医”条目（吞咽痛、频繁呕吐、消瘦或没胃口、长期腹胀、黄疸）。NHS 页没有 999 或 111 框。",
+      "pain 烧灼痛依据 NIDDK“上腹烧灼感”；程度、起病、持续时间为编者按常见病程估计（饭后发作几小时，反复几周到几个月）。",
+      "regions luq 是任务指定，NIDDK 只写 upper abdomen。",
+      "exams：两个来源都没写检查。幽门螺杆菌检测和胃镜（排除溃疡等病变后才能诊断功能性消化不良）按国内常规列出，请确认。",
+      "中文名用“功能性消化不良”。NHS 的 Indigestion 页覆盖所有消化不良，范围更大；请医生确认中文名和来源范围是否匹配。"
+    ]
+  },
+  {
+    "id": "acute-hepatitis",
+    "name": "急性病毒性肝炎（甲肝、乙肝等）",
+    "en": "Acute viral hepatitis",
+    "chapter": "liver-gallbladder-pancreas",
+    "regions": [
+      "ruq",
+      "whole-body"
+    ],
+    "symptoms": [
+      {
+        "symptom": "jaundice",
+        "note": "皮肤和眼白发黄"
+      },
+      {
+        "symptom": "urine-change",
+        "note": "尿色变深，像浓茶"
+      },
+      {
+        "symptom": "fatigue"
+      },
+      {
+        "symptom": "fever"
+      },
+      {
+        "symptom": "body-aches",
+        "note": "像感冒一样肌肉酸痛"
+      },
+      {
+        "symptom": "nausea-vomiting"
+      },
+      {
+        "symptom": "ruq-pain",
+        "note": "上腹痛"
+      },
+      {
+        "symptom": "itching",
+        "note": "皮肤痒，有时起风团"
+      },
+      {
+        "symptom": "diarrhea",
+        "note": "可腹泻，也可便秘"
+      }
+    ],
+    "signs": [
+      "起初像感冒：发热、乏力、头痛、肌肉酸痛",
+      "恶心呕吐，上腹痛，腹泻或便秘",
+      "皮肤和眼白发黄，尿色变深，大便颜色变浅（浅黄或灰白），皮肤痒",
+      "不少人（尤其是孩子）症状很轻，或没有症状",
+      "甲肝经粪口传播：喝了不干净的水、吃了被污染的食物、与病人密切接触；一般 3 到 6 个月内自己好",
+      "乙肝经血液和体液传播：无保护的性行为、共用针头、消毒不严的纹身穿孔或医疗操作、母婴传播；成人急性乙肝多在 1 到 3 个月内好转，超过 6 个月没好就成了慢性乙肝",
+      "患病期间不要喝酒；用止痛药前先问医生或药师"
+    ],
+    "pain": [
+      {
+        "painType": "aching-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "whole-body",
+          "level": 0.4,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 2,
+          "max": 5
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks"
+        ]
+      }
+    ],
+    "vitals": [
+      "body-temperature"
+    ],
+    "urgency": "soon",
+    "departments": [
+      "gastroenterology",
+      "general-practice"
+    ],
+    "exams": [
+      "blood-biochemistry",
+      "hepatitis-serology",
+      "abdominal-ultrasound"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "怀孕时出现肝炎症状",
+      "60 岁以上出现肝炎症状",
+      "原本就有肝病",
+      "最近去过甲肝常见的地区，或接触过甲肝病人",
+      "可能接触过乙肝，比如无保护的性行为或共用针头"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hepatitis A",
+        "url": "https://www.nhs.uk/conditions/hepatitis-a/"
+      },
+      {
+        "title": "NHS: Hepatitis B",
+        "url": "https://www.nhs.uk/conditions/hepatitis-b/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：急性病毒性肝炎概述",
+        "url": "https://www.msdmanuals.cn/home/Liver-and-Gallbladder-Disorders/Hepatitis/Overview-of-Acute-Viral-Hepatitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Liver-and-Gallbladder-Disorders/Hepatitis/Overview-of-Acute-Viral-Hepatitis",
+      "professional": "https://www.msdmanuals.cn/professional/Hepatic-and-Biliary-Disorders/Hepatitis/Overview-of-Acute-Viral-Hepatitis"
+    },
+    "review": [
+      "本条合写急性甲肝和急性乙肝，依据 NHS 甲肝、乙肝两页。没有读 NHS Hepatitis 总页（本次抓取次数用完）。国内急性肝炎还有戊肝，来源没覆盖，请医生确认是否在病名和 signs 里提戊肝。",
+      "urgency soon：NHS 甲肝页只对孕妇、60 岁以上、有肝病的人写 urgent GP / 111，其余为 Non-urgent: See a GP；乙肝页只有 See a GP。选 soon 是因为出现黄疸时国内通常尽快抽血查肝功能和病毒标志物，这是编辑判断，请确认。",
+      "seeDoctorSoon 前三条来自甲肝页 urgent GP / 111 框，后两条来自甲肝页和乙肝页的 See a GP 条目。",
+      "redFlags 留空：两页都没有 999 框。急性肝衰竭表现（意识改变、出血、黄疸迅速加深）来源没写，医生如认为应列出，需要一个写明急诊的来源。",
+      "pain：肌肉酸痛依据甲肝页“头痛和肌肉酸痛”，画在全身。上腹痛两页都只写 pain in the upper tummy，没有性质，未归类。pain-types.json 压痛的举例里有“急性病毒性肝炎肝区压痛”，本条来源没写，未加。程度、起病、持续时间为编者按常见病程估计。",
+      "departments：国内急性病毒性肝炎多在感染科或肝病科就诊，现有科室 id 没有感染科，暂用消化内科和全科，请确认。",
+      "exams：NHS 两页都没写诊断检查（甲肝页只说会抽血查肝功能）。肝功能、肝炎病毒标志物、腹部超声按国内常规列出。hepatitis-serology 是新增检查。",
+      "icd11 未填：甲肝、乙肝编码不同，本条合写。"
+    ]
+  },
+  {
+    "id": "inguinal-hernia",
+    "name": "腹股沟疝（疝气）",
+    "en": "Inguinal hernia",
+    "icd11": "DD51",
+    "chapter": "digestive",
+    "regions": [
+      "groin"
+    ],
+    "symptoms": [
+      {
+        "symptom": "groin-lump",
+        "note": "大腿根鼓起一个包，咳嗽、打喷嚏或用力时变大，躺下变小"
+      }
+    ],
+    "signs": [
+      "肠子或腹腔里的组织从大腿根（腹股沟）的薄弱处鼓出来",
+      "大腿根有个鼓包，咳嗽、打喷嚏、哭的时候变大，躺下变小或消失",
+      "鼓包表面的皮肤可能绷得很紧",
+      "腿有沉重、往下坠的感觉",
+      "小的疝更容易痛；疝的地方痛，可能是被卡住、勒住了",
+      "大的疝看着吓人，但不一定痛",
+      "主要靠手术修补；没有症状时有时可以先观察"
+    ],
+    "pain": [],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "general-surgery"
+    ],
+    "exams": [
+      "physical-exam"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "疝的地方或周围痛",
+      "肚子胀",
+      "恶心或呕吐",
+      "呕血，或吐出像咖啡渣的东西",
+      "排不出大便",
+      "发热，或一阵冷一阵热、发抖",
+      "突然糊涂"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hernia",
+        "url": "https://www.nhs.uk/conditions/hernia/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：腹股沟疝",
+        "url": "https://www.msdmanuals.cn/home/Digestive-Disorders/Gastrointestinal-Emergencies/Inguinal-Hernia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Digestive-Disorders/Gastrointestinal-Emergencies/Inguinal-Hernia",
+      "professional": "https://www.msdmanuals.cn/professional/Gastrointestinal-Disorders/Acute-Abdomen-and-Surgical-Gastroenterology/Inguinal-Hernia"
+    },
+    "review": [
+      "来源是 NHS Hernia 总页的腹股沟疝部分。先抓的 NHS Inguinal hernia repair 页只讲手术，未引用。",
+      "seeDoctorSoon 来自 NHS Urgent: 111 框（有疝，同时痛、腹胀、恶心呕吐、呕血、便秘、发热、突然糊涂）。页面没有 999 框。国内把嵌顿疝或绞窄疝（鼓包变硬、推不回去、剧痛、呕吐）当急诊处理，NHS 这一页只放在 111。医生如认为应列为 redFlags 并改 urgency，需要一个写明急诊的来源。“呕血”放在 111 档是照 NHS 原样，请确认。",
+      "pain 留空：NHS 只写疝的地方痛和腿发沉下坠，没有描述疼痛性质。",
+      "exams：NHS 只写全科医生可能转诊做检查，没写是什么检查。腹股沟疝多数靠查体诊断，只列查体；如需超声，请医生补充。",
+      "sex 未设：女性也会得腹股沟疝。NHS 页没写哪些人更容易得。",
+      "icd11 DD51 为腹股沟疝。",
+      "groin-lump 是新增症状。"
+    ]
+  },
+  {
+    "id": "testicular-torsion",
+    "name": "睾丸扭转",
+    "en": "Testicular torsion",
+    "chapter": "kidney-urinary",
+    "sex": "male",
+    "regions": [
+      "groin",
+      "suprapubic"
+    ],
+    "symptoms": [
+      {
+        "symptom": "testicle-pain",
+        "note": "一侧睾丸突然剧痛"
+      },
+      {
+        "symptom": "lower-abdominal-pain",
+        "note": "可伴肚子痛"
+      },
+      {
+        "symptom": "nausea-vomiting"
+      }
+    ],
+    "signs": [
+      "睾丸发生扭转，表现为一侧睾丸突然剧痛",
+      "可同时恶心、呕吐或肚子痛",
+      "痛超过 1 小时、休息也不缓解，要按睾丸扭转处理",
+      "不及时治疗可能保不住这个睾丸，必须尽快到医院"
+    ],
+    "pain": [
+      {
+        "painType": "sharp-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "groin",
+          "level": 1,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 7,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "emergency",
+    "departments": [
+      "emergency",
+      "urology"
+    ],
+    "exams": [
+      "physical-exam",
+      "scrotal-ultrasound"
+    ],
+    "redFlags": [
+      "一侧睾丸突然剧痛",
+      "睾丸痛，同时恶心、呕吐或肚子痛",
+      "睾丸痛超过 1 小时，或休息时也痛"
+    ],
+    "seeDoctorSoon": [
+      "睾丸隐痛或不舒服，让你担心",
+      "睾丸肿、摸到肿块，或形状、手感变了",
+      "一边睾丸比另一边大"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Testicle pain",
+        "url": "https://www.nhs.uk/conditions/testicle-pain/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：睾丸扭转",
+        "url": "https://www.msdmanuals.cn/home/Men-s-Health-Issues/Penile-and-Testicular-Disorders/Testicular-Torsion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Men-s-Health-Issues/Penile-and-Testicular-Disorders/Testicular-Torsion",
+      "professional": "https://www.msdmanuals.cn/professional/Genitourinary-Disorders/Penile-and-Scrotal-Disorders/Testicular-Torsion"
+    },
+    "review": [
+      "NHS 没有单独的睾丸扭转页，来源是 NHS“睾丸痛”页。该页只写扭转会突然剧痛、不及时治疗可能失去睾丸、要尽快去医院；发病年龄、几小时内要手术、诊断和治疗都没写，signs 因此很短。请医生确认是否需要从国内指南补充“多见于青少年”“越早手术越可能保住睾丸”。",
+      "redFlags 来自 NHS Immediate action: go to A&E or call 999 框；seeDoctorSoon 来自 urgent GP / 111 框，这一框针对各种睾丸问题，不专指扭转。",
+      "pain 锐痛：NHS 写“突然、剧烈的睾丸痛”，没写性质。归为锐痛（剧烈、位置明确）是编辑分类，与 kidney-stone 的“归为绞痛是编辑分类”同类，请确认。模型没有阴囊区域，画在 groin。程度 7-10、突然起病依据 NHS“突然剧痛”；持续时间按“超过 1 小时要去急诊”估计为几分钟到几小时。",
+      "regions suprapubic 依据 NHS“同时肚子痛”；肚子痛的位置来源没写。",
+      "exams：阴囊超声按国内常规列出，来源没写。临床上高度怀疑扭转时不应为等检查耽误手术，请医生确认 exams 顺序和是否需要在 signs 写明。scrotal-ultrasound 是新增检查。",
+      "chapter 用 kidney-urinary：本站没有男性生殖章。",
+      "icd11 未填：不确定睾丸扭转的编码。",
+      "testicle-pain 是新增症状。"
+    ]
+  },
+  {
+    "id": "cluster-headache",
+    "name": "丛集性头痛",
+    "en": "Cluster headache",
+    "icd11": "8A81.0",
+    "chapter": "brain-nerves",
+    "regions": [
+      "eye",
+      "temple",
+      "forehead"
+    ],
+    "symptoms": [
+      {
+        "symptom": "headache",
+        "note": "一侧眼睛周围剧痛，每次 15 分钟到 3 小时，一天可发作几次"
+      },
+      {
+        "symptom": "eye-pain",
+        "note": "痛在一侧眼睛周围"
+      },
+      {
+        "symptom": "red-eye",
+        "note": "痛的那侧眼睛发红"
+      },
+      {
+        "symptom": "eye-irritation",
+        "note": "痛的那侧流眼泪"
+      },
+      {
+        "symptom": "nasal-congestion",
+        "note": "同侧鼻塞或流鼻涕"
+      },
+      {
+        "symptom": "sweating",
+        "note": "脸上出汗"
+      },
+      {
+        "symptom": "nausea-vomiting",
+        "note": "恶心"
+      }
+    ],
+    "signs": [
+      "头的一侧、眼睛周围剧痛，像刀割、火烧或钻透",
+      "说来就来、说停就停，没有预兆，每次约 15 分钟到 3 小时",
+      "痛得坐立不安，想来回走动",
+      "痛的同侧：眼睛发红流泪，眼皮下垂、发肿，瞳孔变小，脸上出汗，鼻塞或流鼻涕",
+      "一天可发作几次，连续几周到几个月；常在每年同一季节或每天固定时间发作；两段发作期之间可隔几周到几年，也可能不间断",
+      "多见于 30 到 40 多岁的男性，有家人得过的更常见；吸烟、喝酒、香水和油漆汽油等气味、运动可能诱发",
+      "对乙酰氨基酚、布洛芬这类止痛药没有用；发作时可吸氧或用曲普坦类药物的注射剂或鼻喷剂"
+    ],
+    "pain": [
+      {
+        "painType": "sharp-pain",
+        "pattern": {
+          "kind": "steady",
+          "region": "eye",
+          "level": 1,
+          "breatheSec": 6
+        },
+        "severity": {
+          "min": 8,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours",
+          "weeks",
+          "months"
+        ]
+      },
+      {
+        "painType": "burning-pain",
+        "pattern": {
+          "kind": "burn",
+          "region": "eye",
+          "flicker": 0.6
+        },
+        "severity": {
+          "min": 8,
+          "max": 10
+        },
+        "onset": "sudden",
+        "duration": [
+          "minutes",
+          "hours",
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "routine",
+    "departments": [
+      "neurology"
+    ],
+    "exams": [
+      "physical-exam",
+      "head-mri"
+    ],
+    "redFlags": [
+      "第一次出现一侧眼皮下垂",
+      "第一次出现一侧瞳孔比另一侧小"
+    ],
+    "seeDoctorSoon": [
+      "剧烈头痛，同时吃东西时下巴痛",
+      "剧烈头痛，同时看东西模糊或重影",
+      "剧烈头痛，同时头皮一碰就痛",
+      "剧烈头痛，同时手脚发麻或无力",
+      "头痛反复发作，普通止痛药没用",
+      "已经确诊，但发作越来越重、越来越长，或平时的治疗不管用了"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：丛集性头痛",
+        "url": "https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Headaches/Cluster-Headaches"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Headaches/Cluster-Headaches",
+      "professional": "https://www.msdmanuals.cn/professional/Neurologic-Disorders/Headache/Cluster-Headache"
+    },
+    "review": [
+      "redFlags 来自 NHS Call 999 / A&E 框：第一次出现一侧眼皮下垂或瞳孔变小，即使已经确诊丛集性头痛。",
+      "seeDoctorSoon 前四条来自 NHS urgent GP / 111 框（页面说这些可能是颞动脉炎），后两条来自 Non-urgent: See a GP 框。",
+      "pain：NHS 写“尖锐、烧灼或钻透样”的痛，归为锐痛和烧灼痛，都画在眼部。“钻透样”没有对应类型，未单列。程度 8-10 为编者估计（NHS 写痛到坐立不安）；起病突然依据“说来就来”；持续时间依据“每次 15 分钟到 3 小时，持续几周到几个月”。",
+      "eye-irritation 的症状名是“眼睛痒、干或流泪”，这里只取流泪。眼皮下垂没有合适的现有症状（facial-droop 是面瘫），只写在 signs。",
+      "exams：NHS 写没有专门检查，靠问诊；可能转诊做脑部扫描排除其他病。",
+      "icd11 8A81.0 为丛集性头痛。"
+    ]
+  },
+  {
+    "id": "giant-cell-arteritis",
+    "name": "巨细胞动脉炎（颞动脉炎）",
+    "en": "Giant cell arteritis (temporal arteritis)",
+    "chapter": "heart-vessels",
+    "regions": [
+      "temple",
+      "head",
+      "face-jaw",
+      "eye"
+    ],
+    "symptoms": [
+      {
+        "symptom": "headache",
+        "note": "经常剧烈头痛，太阳穴或头皮一碰就痛"
+      },
+      {
+        "symptom": "face-pain",
+        "note": "吃东西或说话时下巴痛"
+      },
+      {
+        "symptom": "blurred-vision",
+        "note": "重影，或一只眼、两只眼看不见"
+      },
+      {
+        "symptom": "fatigue"
+      },
+      {
+        "symptom": "weight-loss"
+      },
+      {
+        "symptom": "body-aches",
+        "note": "像感冒一样浑身不舒服"
+      },
+      {
+        "symptom": "stiffness",
+        "note": "部分人肩、脖子、髋部疼痛发僵"
+      }
+    ],
+    "signs": [
+      "动脉发炎，太阳穴的动脉最常受累",
+      "经常剧烈头痛",
+      "太阳穴或头皮痛，一碰就痛",
+      "吃东西或说话时下巴痛",
+      "看东西重影，或一只眼、两只眼看不见",
+      "像感冒一样不舒服、乏力、没减肥却变瘦、情绪低落",
+      "部分人同时有肩、脖子、髋部的疼痛和发僵（风湿性多肌痛）",
+      "不及时治疗可能失明或中风；因为怕失明，医生常在确诊前就开始用激素"
+    ],
+    "pain": [
+      {
+        "painType": "tenderness",
+        "pattern": {
+          "kind": "tender",
+          "region": "temple"
+        },
+        "severity": {
+          "min": 3,
+          "max": 7
+        },
+        "onset": "gradual",
+        "duration": [
+          "days",
+          "weeks",
+          "months"
+        ]
+      }
+    ],
+    "vitals": [],
+    "urgency": "soon",
+    "departments": [
+      "rheumatology",
+      "ophthalmology",
+      "neurology"
+    ],
+    "exams": [
+      "esr-crp",
+      "temporal-artery-ultrasound",
+      "temporal-artery-biopsy"
+    ],
+    "redFlags": [
+      "突然看东西重影，或一只眼、两只眼看不见"
+    ],
+    "seeDoctorSoon": [
+      "怀疑巨细胞动脉炎：新出现的头痛，同时太阳穴或头皮痛、吃东西时下巴痛"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Temporal arteritis",
+        "url": "https://www.nhs.uk/conditions/giant-cell-arteritis/"
+      },
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "默沙东诊疗手册大众版：巨细胞动脉炎",
+        "url": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Vasculitic-Disorders/Giant-Cell-Arteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Vasculitic-Disorders/Giant-Cell-Arteritis",
+      "professional": "https://www.msdmanuals.cn/professional/Musculoskeletal-and-Connective-Tissue-Disorders/Vasculitis/Giant-Cell-Arteritis"
+    },
+    "review": [
+      "urgency soon：NHS 颞动脉炎页只有一个 Urgent advice 框（怀疑颞动脉炎就紧急预约全科医生或找 111），没有 999 框；页面说有视力问题要当天看医院眼科。选 soon 对应当天或次日就诊。",
+      "redFlags“突然重影或看不见”依据 NHS“有视力问题要当天去医院眼科”和“不治疗会失明”。国内对应的是去急诊或眼科急诊，所以列为 redFlags，这是编辑判断，请确认。",
+      "seeDoctorSoon 来自 NHS Urgent advice 框；括号里的症状组合取自 NHS 丛集性头痛页 urgent GP / 111 框（剧烈头痛加吃东西时下巴痛、视物模糊或重影、头皮痛，页面说可能是颞动脉炎）。",
+      "regions 加了 eye：依据 NHS 写的重影和失明，是编辑归类，不是眼痛。",
+      "pain：太阳穴压痛依据 NHS“太阳穴或头皮痛、一碰就痛”。头痛和吃东西时下巴痛来源没写性质，未归类。程度、起病、持续时间为编者按常见病程估计。",
+      "NHS 页没写哪些人容易得。临床上几乎只见于 50 岁以上，女性多于男性，请医生确认是否从其他来源补进 signs。",
+      "departments：国内多在风湿免疫科诊治，视力受影响时看眼科。",
+      "exams 依据 NHS：抽血、太阳穴超声、局麻下取一小段颞动脉化验。NHS 没写抽血查什么；血沉和 C 反应蛋白按通行做法列出。esr-crp、temporal-artery-ultrasound、temporal-artery-biopsy 都是新增检查。",
+      "chapter 用 heart-vessels：这是血管炎。",
+      "icd11 未填：不确定巨细胞动脉炎的编码（可能是 4A44.2），请确认。"
+    ]
   }
 ]

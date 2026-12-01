@@ -794,5 +794,33 @@
       "pain when sitting on tailbone",
       "bottom of spine pain"
     ]
+  },
+  "luq-pain": {
+    "name": "Upper left belly pain",
+    "aliases": [
+      "pain under left ribs",
+      "left upper abdominal pain",
+      "spleen pain",
+      "stomach ache"
+    ]
+  },
+  "groin-lump": {
+    "name": "Lump in the groin",
+    "aliases": [
+      "groin bulge",
+      "groin swelling",
+      "hernia",
+      "bump in groin"
+    ]
+  },
+  "testicle-pain": {
+    "name": "Testicle pain",
+    "aliases": [
+      "testicular pain",
+      "sore balls",
+      "scrotum pain",
+      "pain in testicles"
+    ],
+    "msd": "https://www.msdmanuals.com/home/men-s-health-issues/men-s-health-symptoms/scrotal-pain"
   }
 }

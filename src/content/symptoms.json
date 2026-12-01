@@ -1247,5 +1247,51 @@
       "stabbing-pain",
       "tenderness"
     ]
+  },
+  {
+    "id": "luq-pain",
+    "name": "左上腹痛",
+    "aliases": [
+      "左肋下疼",
+      "左边肋骨下面疼",
+      "左上腹疼",
+      "脾区疼",
+      "肚子疼"
+    ],
+    "group": "pain",
+    "regions": [
+      "luq"
+    ]
+  },
+  {
+    "id": "groin-lump",
+    "name": "大腿根鼓包",
+    "aliases": [
+      "腹股沟鼓包",
+      "腹股沟肿块",
+      "大腿根有包",
+      "疝气",
+      "小肠气"
+    ],
+    "group": "digestion",
+    "regions": [
+      "groin"
+    ]
+  },
+  {
+    "id": "testicle-pain",
+    "name": "睾丸痛",
+    "aliases": [
+      "蛋疼",
+      "睾丸疼",
+      "阴囊疼",
+      "下面疼",
+      "蛋蛋疼"
+    ],
+    "group": "pain",
+    "regions": [
+      "groin"
+    ],
+    "msd": "https://www.msdmanuals.cn/home/Men-s-Health-Issues/Men-s-Health-Symptoms/Scrotal-Pain"
   }
 ]

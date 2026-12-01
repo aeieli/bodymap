@@ -4,7 +4,7 @@
 
 请审核医生逐条确认：每条打勾表示内容正确、适合给普通读者看；不正确的请在条目后写明改法。“需确认的说明”是编写时记录的存疑点，不在网站上显示；“立即就医信号”和“尽快就医”会原样显示在疾病页上。
 
-共 57 种疾病、72 个症状、64 项检查、26 种疼痛类型、10 项体征。
+共 67 种疾病、75 个症状、68 项检查、26 种疼痛类型、10 项体征。
 
 每种病的挂号科室、常做检查和紧急程度按国内门诊习惯填写，来源依据写在该病的“需确认的说明”里；没有写依据的，是编写时按常规做法填的，请重点核对。
 
@@ -292,6 +292,55 @@
 
 - NHS: Deep vein thrombosis (DVT): https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
 - 默沙东诊疗手册大众版：下肢深静脉血栓: https://www.msdmanuals.cn/home/Heart-and-Blood-Vessel-Disorders/Venous-Disorders/Deep-Vein-Thrombosis-DVT
+
+### 巨细胞动脉炎（颞动脉炎）（`giant-cell-arteritis`）
+
+**需确认的说明**
+
+- [ ] urgency soon：NHS 颞动脉炎页只有一个 Urgent advice 框（怀疑颞动脉炎就紧急预约全科医生或找 111），没有 999 框；页面说有视力问题要当天看医院眼科。选 soon 对应当天或次日就诊。
+- [ ] redFlags“突然重影或看不见”依据 NHS“有视力问题要当天去医院眼科”和“不治疗会失明”。国内对应的是去急诊或眼科急诊，所以列为 redFlags，这是编辑判断，请确认。
+- [ ] seeDoctorSoon 来自 NHS Urgent advice 框；括号里的症状组合取自 NHS 丛集性头痛页 urgent GP / 111 框（剧烈头痛加吃东西时下巴痛、视物模糊或重影、头皮痛，页面说可能是颞动脉炎）。
+- [ ] regions 加了 eye：依据 NHS 写的重影和失明，是编辑归类，不是眼痛。
+- [ ] pain：太阳穴压痛依据 NHS“太阳穴或头皮痛、一碰就痛”。头痛和吃东西时下巴痛来源没写性质，未归类。程度、起病、持续时间为编者按常见病程估计。
+- [ ] NHS 页没写哪些人容易得。临床上几乎只见于 50 岁以上，女性多于男性，请医生确认是否从其他来源补进 signs。
+- [ ] departments：国内多在风湿免疫科诊治，视力受影响时看眼科。
+- [ ] exams 依据 NHS：抽血、太阳穴超声、局麻下取一小段颞动脉化验。NHS 没写抽血查什么；血沉和 C 反应蛋白按通行做法列出。esr-crp、temporal-artery-ultrasound、temporal-artery-biopsy 都是新增检查。
+- [ ] chapter 用 heart-vessels：这是血管炎。
+- [ ] icd11 未填：不确定巨细胞动脉炎的编码（可能是 4A44.2），请确认。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 头痛：经常剧烈头痛，太阳穴或头皮一碰就痛
+- [ ] 脸痛：吃东西或说话时下巴痛
+- [ ] 看东西模糊：重影，或一只眼、两只眼看不见
+- [ ] 乏力
+- [ ] 没减肥却变瘦
+- [ ] 全身酸痛：像感冒一样浑身不舒服
+- [ ] 发僵、活动受限：部分人肩、脖子、髋部疼痛发僵
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 压痛：痛的程度 3–7 分；几天以上慢慢出现；1–3 天、一周以上、一个月以上反复
+
+**就诊**
+
+- [ ] 紧急程度：尽快（一两天内）
+- [ ] 挂号科室（按先后）：风湿免疫科、眼科、神经内科
+- [ ] 常做检查（常先做的在前）：血沉和 C 反应蛋白、颞动脉超声、颞动脉活检
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 突然看东西重影，或一只眼、两只眼看不见
+
+**尽快就医**
+
+- [ ] 怀疑巨细胞动脉炎：新出现的头痛，同时太阳穴或头皮痛、吃东西时下巴痛
+
+**来源**
+
+- NHS: Temporal arteritis: https://www.nhs.uk/conditions/giant-cell-arteritis/
+- NHS: Cluster headaches: https://www.nhs.uk/conditions/cluster-headaches/
+- 默沙东诊疗手册大众版：巨细胞动脉炎: https://www.msdmanuals.cn/home/Bone-Joint-and-Muscle-Disorders/Vasculitic-Disorders/Giant-Cell-Arteritis
 
 ## 2. 肺和气道
 
@@ -764,6 +813,245 @@
 - NHS: Irritable bowel syndrome (IBS) symptoms: https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/
 - 默沙东诊疗手册大众版：肠易激综合征: https://www.msdmanuals.cn/home/digestive-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs
 
+### 急性胃肠炎（吃坏肚子、肠胃病毒）（`gastroenteritis`）
+
+**需确认的说明**
+
+- [ ] NHS 没有单独的“胃肠炎”页面，用“腹泻和呕吐”页（页面称 stomach bug）和“食物中毒”页。病名“急性胃肠炎”是国内常用名，请确认括号里的俗称是否合适。
+- [ ] redFlags 来自两页相同的 Call 999 / A&E 框；seeDoctorSoon 来自 Call 111 框。两页都没有 See a GP 框。
+- [ ] pain 留空：食物中毒页只写 tummy pain，没有描述疼痛性质，也没写部位。按 gastritis 的先例不归类。疼痛程度、起病方式、持续时间因此没有地方填写；如医生认为应加痉挛痛（squeeze），需要一个写明绞痛或痉挛的来源。
+- [ ] regions periumbilical、epigastrium 是任务指定；来源只写“肚子痛”，没写具体位置，symptoms 里的肚脐周围痛和上腹痛是编辑归类。
+- [ ] urgency routine：NHS 以居家处理和药剂师为主，只有 111 和 999 两档。国内腹泻病人常去肠道门诊，现有科室 id 没有肠道门诊，用消化内科和全科。
+- [ ] exams：两页都没写检查。查体、大便常规、血常规按国内常规列出，请确认。
+- [ ] icd11 未填：不确定该用感染性胃肠炎的哪个编码。
+- [ ] signs“症状完全停止 2 天后再上班上学”依据 NHS“至少 2 天没有呕吐腹泻”。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 腹泻：拉稀或水样便，一般 5 到 7 天内停
+- [ ] 恶心呕吐：呕吐一般 1 到 2 天内停
+- [ ] 肚脐周围痛：肚子痛
+- [ ] 上腹痛（胃痛）：肚子痛
+- [ ] 发热
+- [ ] 口渴：上吐下泻容易脱水，口渴、尿少
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：消化内科、全科医学科
+- [ ] 常做检查（常先做的在前）：医生查体、大便常规和潜血、血常规
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 呕血，或吐出像咖啡渣的东西
+- [ ] 吐出绿色的东西
+- [ ] 可能误吃了有毒的东西
+- [ ] 脖子发硬，看亮光时眼睛痛
+- [ ] 突然剧烈头痛
+- [ ] 突然剧烈肚子痛
+- [ ] 皮肤、嘴唇或舌头发青、发灰、苍白或发花
+- [ ] 呼吸非常困难，或呼吸又快又浅
+- [ ] 意识混乱，或反应和平时不一样
+
+**尽快就医**
+
+- [ ] 一直吐，喝水也留不住
+- [ ] 大便带血，或肛门出血
+- [ ] 拉肚子超过 7 天，或呕吐超过 2 天
+- [ ] 喝了口服补液盐后仍有脱水表现
+- [ ] 5 岁以下孩子有脱水表现，比如尿布湿得比平时少
+- [ ] 1 岁以下婴儿生病让你担心，或孩子生病后不肯吃奶
+
+**来源**
+
+- NHS: Diarrhoea and vomiting: https://www.nhs.uk/conditions/diarrhoea-and-vomiting/
+- NHS: Food poisoning: https://www.nhs.uk/conditions/food-poisoning/
+- 默沙东诊疗手册大众版：胃肠炎概述: https://www.msdmanuals.cn/home/Digestive-Disorders/Gastroenteritis/Overview-of-Gastroenteritis
+
+### 便秘（`constipation`）
+
+**需确认的说明**
+
+- [ ] id 用 constipation，与症状 constipation 同名：两者在不同集合，页面分别是 /disease/constipation/ 和 /find/?s=constipation，schema 只查同一集合内的重复。
+- [ ] redFlags 留空：NHS 便秘页没有 999 或 111 框。肠梗阻表现（剧烈腹痛、呕吐、不排气不排便）在 NHS 憩室病页的 999 框里，医生如认为便秘也应列出，需要一个写明的来源。
+- [ ] seeDoctorSoon 来自 NHS Non-urgent: See a GP 列表，按 plantar-fasciitis 的先例放在 seeDoctorSoon。
+- [ ] pain 留空：NHS 只写肚子痛和排便时痛，没有描述疼痛性质。
+- [ ] exams：NHS 没写全科医生做什么检查。查体（含肛门指检）、大便潜血、有出血或消瘦时做肠镜，按国内常规列出，请确认。
+- [ ] regions llq、periumbilical 是任务指定，NHS 没写肚子痛的部位。
+- [ ] icd11 未填：ME05.0 是便秘症状，DD91.1 是功能性便秘；本条覆盖一般便秘，不确定用哪个。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 便秘：一周拉不到 3 次，大便干硬或结块，要使劲
+- [ ] 腹胀：肚子胀
+- [ ] 下腹痛：肚子痛
+- [ ] 恶心呕吐：恶心
+- [ ] 突然糊涂：老人或有痴呆的人可能说不清，只表现为糊涂或行为改变
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：消化内科、全科医学科
+- [ ] 常做检查（常先做的在前）：医生查体、大便常规和潜血、肠镜
+
+**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+
+**尽快就医**
+
+- [ ] 调整饮食和用药后仍不见好，或经常便秘
+- [ ] 经常肚子胀
+- [ ] 大便带血
+- [ ] 没有刻意减肥，体重却在下降
+- [ ] 便秘同时总觉得很累
+- [ ] 吃的药引起便秘，比如阿片类止痛药
+- [ ] 排便习惯突然改变
+- [ ] 肚子痛
+
+**来源**
+
+- NHS: Constipation: https://www.nhs.uk/conditions/constipation/
+- 默沙东诊疗手册大众版：成人便秘: https://www.msdmanuals.cn/home/Digestive-Disorders/Symptoms-of-Digestive-Disorders/Constipation-in-Adults
+
+### 憩室炎（`diverticulitis`）
+
+**需确认的说明**
+
+- [ ] redFlags 来自 NHS Call 999 / A&E 框；seeDoctorSoon 来自 Urgent: urgent GP / 111 框。
+- [ ] urgency soon：典型的憩室炎（持续腹痛加发热）落在 NHS urgent GP / 111 框里。departments 急诊放第三，国内急性腹痛发热多数人直接去急诊。
+- [ ] regions 只用 llq。NHS 写少数人痛在右侧；东亚人群右侧结肠憩室较多，右侧憩室炎容易和阑尾炎混淆。加 rlq 会让右下腹的症状排序和 rlq-pain 的页面文案（finder.test、seo.test 固定为只见于阑尾炎）改变，留给医生决定是否加 rlq 和右下腹痛
+- [ ] pain 留空：NHS 只写“剧烈、持续”，没有疼痛性质；也没有写压痛。程度、起病和持续时间因此无处填写。
+- [ ] exams 依据 NHS：抽血或留大便，CT 确诊并排除其他病，肠镜或乙状结肠镜看肠内。肠镜通常在急性炎症消退后做，这一点来源没写，请确认。
+- [ ] icd11 未填：不确定结肠憩室炎的编码。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 下腹痛：多在左下腹，持续剧痛；少数人在右下腹
+- [ ] 发热：发热，或一阵冷一阵热、发抖
+- [ ] 便秘
+- [ ] 腹泻
+- [ ] 腹胀
+- [ ] 呕血或黑便：肛门出血，或大便带血、黏液
+
+**就诊**
+
+- [ ] 紧急程度：尽快（一两天内）
+- [ ] 挂号科室（按先后）：消化内科、普外科、急诊科
+- [ ] 常做检查（常先做的在前）：血常规、腹部 CT、大便常规和潜血、肠镜
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 肚子剧痛，同时呕吐、肚子鼓胀，或排不出大便和屁
+- [ ] 肛门大量出血
+- [ ] 意识混乱、皮肤苍白或发花、体温很高或很低、呼吸急促（可能是败血症）
+
+**尽快就医**
+
+- [ ] 大便带血或黏液
+- [ ] 肚子痛越来越重，或一直不好
+- [ ] 发热，或一阵冷一阵热、发抖
+- [ ] 反复呕吐，喝水也留不住
+- [ ] 拉肚子超过 7 天，或呕吐超过 2 天
+
+**来源**
+
+- NHS: Diverticular disease and diverticulitis: https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/
+- 默沙东诊疗手册大众版：憩室炎: https://www.msdmanuals.cn/home/Digestive-Disorders/Diverticular-Disease/Diverticulitis
+
+### 功能性消化不良（`functional-dyspepsia`）
+
+**需确认的说明**
+
+- [ ] “功能性消化不良”的定义和症状来自 NIDDK：多数慢性消化不良是功能性消化不良，属于肠脑互动障碍，没有可查到的结构病变；与消化性溃疡、幽门螺杆菌等感染引起的消化不良相对。NHS 消化不良页没有提功能性消化不良。
+- [ ] 与 gastritis、peptic-ulcer 的区别写在 signs 第 4 条：区别在于胃镜和幽门螺杆菌检查查不到病变。症状本身重叠很多，请医生确认措辞。
+- [ ] NHS 消化不良页写“肚子痛和背痛通常不是消化不良的症状”，与 NIDDK“上腹痛、烧灼或不适”不一致。按 NIDDK 和功能性消化不良的通行定义保留上腹痛，请确认。
+- [ ] redFlags 来自 NIDDK“立即就医”列表（胸、下巴、脖子或手臂痛，呼吸困难，呕血，柏油样黑便，持续剧烈腹痛）。NIDDK 写的是 see a doctor right away，没有写打急救电话；列为 redFlags 是编辑判断。
+- [ ] seeDoctorSoon 来自 NHS Non-urgent: See a GP 列表和 NIDDK 其余“立即就医”条目（吞咽痛、频繁呕吐、消瘦或没胃口、长期腹胀、黄疸）。NHS 页没有 999 或 111 框。
+- [ ] pain 烧灼痛依据 NIDDK“上腹烧灼感”；程度、起病、持续时间为编者按常见病程估计（饭后发作几小时，反复几周到几个月）。
+- [ ] regions luq 是任务指定，NIDDK 只写 upper abdomen。
+- [ ] exams：两个来源都没写检查。幽门螺杆菌检测和胃镜（排除溃疡等病变后才能诊断功能性消化不良）按国内常规列出，请确认。
+- [ ] 中文名用“功能性消化不良”。NHS 的 Indigestion 页覆盖所有消化不良，范围更大；请医生确认中文名和来源范围是否匹配。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 上腹痛（胃痛）：上腹痛、烧灼感或不舒服，多在吃喝之后
+- [ ] 腹胀：吃几口就饱，或吃得不多却撑得难受；胀气、打嗝
+- [ ] 恶心呕吐：恶心
+- [ ] 烧心反酸：可同时有烧心，但烧心和消化不良是两回事
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 烧灼痛：痛的程度 2–5 分；几天以上慢慢出现；几个小时、一周以上、一个月以上反复
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：消化内科
+- [ ] 常做检查（常先做的在前）：幽门螺杆菌呼气试验、胃镜
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 胸口、下巴、脖子或手臂痛
+- [ ] 呼吸困难
+- [ ] 呕血
+- [ ] 大便黑得像柏油
+- [ ] 持续剧烈的肚子痛
+
+**尽快就医**
+
+- [ ] 消化不良反复出现，或痛得厉害
+- [ ] 吞咽困难或吞咽时痛
+- [ ] 反复呕吐
+- [ ] 没有刻意减肥，体重却在下降，或没有胃口
+- [ ] 长时间肚子胀，或肚子鼓起来
+- [ ] 皮肤或眼白发黄
+- [ ] 缺铁性贫血
+- [ ] 摸着肚子里像有肿块
+
+**来源**
+
+- NHS: Indigestion: https://www.nhs.uk/conditions/indigestion/
+- NIDDK: Symptoms & Causes of Indigestion: https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes
+- 默沙东诊疗手册大众版：消化不良: https://www.msdmanuals.cn/home/Digestive-Disorders/Symptoms-of-Digestive-Disorders/Indigestion
+
+### 腹股沟疝（疝气）（`inguinal-hernia`）
+
+**需确认的说明**
+
+- [ ] 来源是 NHS Hernia 总页的腹股沟疝部分。先抓的 NHS Inguinal hernia repair 页只讲手术，未引用。
+- [ ] seeDoctorSoon 来自 NHS Urgent: 111 框（有疝，同时痛、腹胀、恶心呕吐、呕血、便秘、发热、突然糊涂）。页面没有 999 框。国内把嵌顿疝或绞窄疝（鼓包变硬、推不回去、剧痛、呕吐）当急诊处理，NHS 这一页只放在 111。医生如认为应列为 redFlags 并改 urgency，需要一个写明急诊的来源。“呕血”放在 111 档是照 NHS 原样，请确认。
+- [ ] pain 留空：NHS 只写疝的地方痛和腿发沉下坠，没有描述疼痛性质。
+- [ ] exams：NHS 只写全科医生可能转诊做检查，没写是什么检查。腹股沟疝多数靠查体诊断，只列查体；如需超声，请医生补充。
+- [ ] sex 未设：女性也会得腹股沟疝。NHS 页没写哪些人更容易得。
+- [ ] icd11 DD51 为腹股沟疝。
+- [ ] groin-lump 是新增症状。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 大腿根鼓包：大腿根鼓起一个包，咳嗽、打喷嚏或用力时变大，躺下变小
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：普外科
+- [ ] 常做检查（常先做的在前）：医生查体
+
+**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+
+**尽快就医**
+
+- [ ] 疝的地方或周围痛
+- [ ] 肚子胀
+- [ ] 恶心或呕吐
+- [ ] 呕血，或吐出像咖啡渣的东西
+- [ ] 排不出大便
+- [ ] 发热，或一阵冷一阵热、发抖
+- [ ] 突然糊涂
+
+**来源**
+
+- NHS: Hernia: https://www.nhs.uk/conditions/hernia/
+- 默沙东诊疗手册大众版：腹股沟疝: https://www.msdmanuals.cn/home/Digestive-Disorders/Gastrointestinal-Emergencies/Inguinal-Hernia
+
 ## 4. 肝、胆和胰
 
 ### 胆囊结石与急性胆囊炎（`gallstones-cholecystitis`）
@@ -870,6 +1158,57 @@
 - NHS: Acute pancreatitis: https://www.nhs.uk/conditions/acute-pancreatitis/
 - 默沙东诊疗手册大众版：急性胰腺炎: https://www.msdmanuals.cn/home/Digestive-Disorders/Pancreatitis/Acute-Pancreatitis
 
+### 急性病毒性肝炎（甲肝、乙肝等）（`acute-hepatitis`）
+
+**需确认的说明**
+
+- [ ] 本条合写急性甲肝和急性乙肝，依据 NHS 甲肝、乙肝两页。没有读 NHS Hepatitis 总页（本次抓取次数用完）。国内急性肝炎还有戊肝，来源没覆盖，请医生确认是否在病名和 signs 里提戊肝。
+- [ ] urgency soon：NHS 甲肝页只对孕妇、60 岁以上、有肝病的人写 urgent GP / 111，其余为 Non-urgent: See a GP；乙肝页只有 See a GP。选 soon 是因为出现黄疸时国内通常尽快抽血查肝功能和病毒标志物，这是编辑判断，请确认。
+- [ ] seeDoctorSoon 前三条来自甲肝页 urgent GP / 111 框，后两条来自甲肝页和乙肝页的 See a GP 条目。
+- [ ] redFlags 留空：两页都没有 999 框。急性肝衰竭表现（意识改变、出血、黄疸迅速加深）来源没写，医生如认为应列出，需要一个写明急诊的来源。
+- [ ] pain：肌肉酸痛依据甲肝页“头痛和肌肉酸痛”，画在全身。上腹痛两页都只写 pain in the upper tummy，没有性质，未归类。pain-types.json 压痛的举例里有“急性病毒性肝炎肝区压痛”，本条来源没写，未加。程度、起病、持续时间为编者按常见病程估计。
+- [ ] departments：国内急性病毒性肝炎多在感染科或肝病科就诊，现有科室 id 没有感染科，暂用消化内科和全科，请确认。
+- [ ] exams：NHS 两页都没写诊断检查（甲肝页只说会抽血查肝功能）。肝功能、肝炎病毒标志物、腹部超声按国内常规列出。hepatitis-serology 是新增检查。
+- [ ] icd11 未填：甲肝、乙肝编码不同，本条合写。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 皮肤和眼白发黄：皮肤和眼白发黄
+- [ ] 尿液浑浊或带血：尿色变深，像浓茶
+- [ ] 乏力
+- [ ] 发热
+- [ ] 全身酸痛：像感冒一样肌肉酸痛
+- [ ] 恶心呕吐
+- [ ] 右上腹痛：上腹痛
+- [ ] 皮肤瘙痒：皮肤痒，有时起风团
+- [ ] 腹泻：可腹泻，也可便秘
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 酸痛：痛的程度 2–5 分；几天以上慢慢出现；1–3 天、一周以上
+
+**就诊**
+
+- [ ] 紧急程度：尽快（一两天内）
+- [ ] 挂号科室（按先后）：消化内科、全科医学科
+- [ ] 常做检查（常先做的在前）：血生化、肝炎病毒标志物、腹部超声
+
+**立即就医信号**：无。请确认此病确实没有需要列出的急症信号。
+
+**尽快就医**
+
+- [ ] 怀孕时出现肝炎症状
+- [ ] 60 岁以上出现肝炎症状
+- [ ] 原本就有肝病
+- [ ] 最近去过甲肝常见的地区，或接触过甲肝病人
+- [ ] 可能接触过乙肝，比如无保护的性行为或共用针头
+
+**来源**
+
+- NHS: Hepatitis A: https://www.nhs.uk/conditions/hepatitis-a/
+- NHS: Hepatitis B: https://www.nhs.uk/conditions/hepatitis-b/
+- 默沙东诊疗手册大众版：急性病毒性肝炎概述: https://www.msdmanuals.cn/home/Liver-and-Gallbladder-Disorders/Hepatitis/Overview-of-Acute-Viral-Hepatitis
+
 ## 5. 肾和尿路
 
 ### 肾结石（肾绞痛）（`kidney-stone`）
@@ -965,6 +1304,52 @@
 
 - NHS: Urinary tract infections (UTIs): https://www.nhs.uk/conditions/urinary-tract-infections-utis/
 - 默沙东诊疗手册大众版：膀胱感染: https://www.msdmanuals.cn/home/Infections/Urinary-Tract-Infections-UTIs/Bladder-Infection
+
+### 睾丸扭转（`testicular-torsion`）
+
+**需确认的说明**
+
+- [ ] NHS 没有单独的睾丸扭转页，来源是 NHS“睾丸痛”页。该页只写扭转会突然剧痛、不及时治疗可能失去睾丸、要尽快去医院；发病年龄、几小时内要手术、诊断和治疗都没写，signs 因此很短。请医生确认是否需要从国内指南补充“多见于青少年”“越早手术越可能保住睾丸”。
+- [ ] redFlags 来自 NHS Immediate action: go to A&E or call 999 框；seeDoctorSoon 来自 urgent GP / 111 框，这一框针对各种睾丸问题，不专指扭转。
+- [ ] pain 锐痛：NHS 写“突然、剧烈的睾丸痛”，没写性质。归为锐痛（剧烈、位置明确）是编辑分类，与 kidney-stone 的“归为绞痛是编辑分类”同类，请确认。模型没有阴囊区域，画在 groin。程度 7-10、突然起病依据 NHS“突然剧痛”；持续时间按“超过 1 小时要去急诊”估计为几分钟到几小时。
+- [ ] regions suprapubic 依据 NHS“同时肚子痛”；肚子痛的位置来源没写。
+- [ ] exams：阴囊超声按国内常规列出，来源没写。临床上高度怀疑扭转时不应为等检查耽误手术，请医生确认 exams 顺序和是否需要在 signs 写明。scrotal-ultrasound 是新增检查。
+- [ ] chapter 用 kidney-urinary：本站没有男性生殖章。
+- [ ] icd11 未填：不确定睾丸扭转的编码。
+- [ ] testicle-pain 是新增症状。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 睾丸痛：一侧睾丸突然剧痛
+- [ ] 下腹痛：可伴肚子痛
+- [ ] 恶心呕吐
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 锐痛：痛的程度 7–10 分；几秒到几分钟内到最痛；不到一小时、几个小时
+
+**就诊**
+
+- [ ] 紧急程度：立即（拨打 120 或去急诊）
+- [ ] 挂号科室（按先后）：急诊科、泌尿外科
+- [ ] 常做检查（常先做的在前）：医生查体、阴囊超声
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 一侧睾丸突然剧痛
+- [ ] 睾丸痛，同时恶心、呕吐或肚子痛
+- [ ] 睾丸痛超过 1 小时，或休息时也痛
+
+**尽快就医**
+
+- [ ] 睾丸隐痛或不舒服，让你担心
+- [ ] 睾丸肿、摸到肿块，或形状、手感变了
+- [ ] 一边睾丸比另一边大
+
+**来源**
+
+- NHS: Testicle pain: https://www.nhs.uk/conditions/testicle-pain/
+- 默沙东诊疗手册大众版：睾丸扭转: https://www.msdmanuals.cn/home/Men-s-Health-Issues/Penile-and-Testicular-Disorders/Testicular-Torsion
 
 ## 6. 骨、关节和肌肉
 
@@ -1970,6 +2355,57 @@
 
 - NHS: Subarachnoid haemorrhage: https://www.nhs.uk/conditions/subarachnoid-haemorrhage/
 
+### 丛集性头痛（`cluster-headache`）
+
+**需确认的说明**
+
+- [ ] redFlags 来自 NHS Call 999 / A&E 框：第一次出现一侧眼皮下垂或瞳孔变小，即使已经确诊丛集性头痛。
+- [ ] seeDoctorSoon 前四条来自 NHS urgent GP / 111 框（页面说这些可能是颞动脉炎），后两条来自 Non-urgent: See a GP 框。
+- [ ] pain：NHS 写“尖锐、烧灼或钻透样”的痛，归为锐痛和烧灼痛，都画在眼部。“钻透样”没有对应类型，未单列。程度 8-10 为编者估计（NHS 写痛到坐立不安）；起病突然依据“说来就来”；持续时间依据“每次 15 分钟到 3 小时，持续几周到几个月”。
+- [ ] eye-irritation 的症状名是“眼睛痒、干或流泪”，这里只取流泪。眼皮下垂没有合适的现有症状（facial-droop 是面瘫），只写在 signs。
+- [ ] exams：NHS 写没有专门检查，靠问诊；可能转诊做脑部扫描排除其他病。
+- [ ] icd11 8A81.0 为丛集性头痛。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 头痛：一侧眼睛周围剧痛，每次 15 分钟到 3 小时，一天可发作几次
+- [ ] 眼睛痛：痛在一侧眼睛周围
+- [ ] 眼睛红：痛的那侧眼睛发红
+- [ ] 眼睛痒、干或流泪：痛的那侧流眼泪
+- [ ] 鼻塞流涕：同侧鼻塞或流鼻涕
+- [ ] 出汗多：脸上出汗
+- [ ] 恶心呕吐：恶心
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 锐痛：痛的程度 8–10 分；几秒到几分钟内到最痛；不到一小时、几个小时、一周以上、一个月以上反复
+- [ ] 烧灼痛：痛的程度 8–10 分；几秒到几分钟内到最痛；不到一小时、几个小时、一周以上、一个月以上反复
+
+**就诊**
+
+- [ ] 紧急程度：普通门诊
+- [ ] 挂号科室（按先后）：神经内科
+- [ ] 常做检查（常先做的在前）：医生查体、头颅 MRI
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 第一次出现一侧眼皮下垂
+- [ ] 第一次出现一侧瞳孔比另一侧小
+
+**尽快就医**
+
+- [ ] 剧烈头痛，同时吃东西时下巴痛
+- [ ] 剧烈头痛，同时看东西模糊或重影
+- [ ] 剧烈头痛，同时头皮一碰就痛
+- [ ] 剧烈头痛，同时手脚发麻或无力
+- [ ] 头痛反复发作，普通止痛药没用
+- [ ] 已经确诊，但发作越来越重、越来越长，或平时的治疗不管用了
+
+**来源**
+
+- NHS: Cluster headaches: https://www.nhs.uk/conditions/cluster-headaches/
+- 默沙东诊疗手册大众版：丛集性头痛: https://www.msdmanuals.cn/home/Brain-Spinal-Cord-and-Nerve-Disorders/Headaches/Cluster-Headaches
+
 ## 8. 激素和代谢
 
 ### 2 型糖尿病（`type-2-diabetes`）
@@ -2092,6 +2528,55 @@
 
 - NHS: Iron deficiency anaemia: https://www.nhs.uk/conditions/iron-deficiency-anaemia/
 - 默沙东诊疗手册大众版：缺铁性贫血: https://www.msdmanuals.cn/home/Blood-Disorders/Anemia/Iron-Deficiency-Anemia
+
+### 脾破裂（`ruptured-spleen`）
+
+**需确认的说明**
+
+- [ ] NHS 没有单独的 Ruptured spleen 页（/conditions/ruptured-spleen/ 返回 404），用“脾脏问题和脾切除”页。该页写“怀疑脾破裂或受损就直接去急诊”，没有分档框。
+- [ ] 左肩尖痛（Kehr 征）NHS 页没有写，来自 Cleveland Clinic 页：血刺激左膈神经，痛可传到左肩或左胸，吸气时加重。Mayo Clinic 页返回 403 未用。Cleveland Clinic 不在首选来源名单里，请医生确认能否接受，或换成国内指南。
+- [ ] redFlags 第 1、2 条依据 Cleveland Clinic“左上腹剧痛或 Kehr 征，即使在受伤一段时间后，也立即去急诊”；第 3 条依据 NHS“头晕和心跳快是失血、血压下降的表现”和 Cleveland 列出的失血症状；第 4 条依据 Cleveland“单核细胞增多症等使脾肿大，可自发破裂”，把它写成急症信号是编辑判断，请确认。
+- [ ] pain：压痛依据 NHS“左肋下痛，按压时痛”；牵涉痛依据 Cleveland 的 Kehr 征，画为左上腹（sourceMesh spleen）传到左肩。程度、起病、持续时间为编者按常见病程估计：外伤当时突然出现，延迟破裂可在几天后才痛。
+- [ ] chapter 用 blood：默沙东把脾病放在血液病章，脾损伤放在外伤章，本站没有外伤章。
+- [ ] exams 依据 Cleveland：外伤时床旁超声（FAST）查腹腔出血，情况稳定时做 CT 分级；血常规按国内常规列出，来源没写。
+- [ ] vitals 列心率和血压：NHS 写心跳快、血压低是失血表现。
+- [ ] icd11 未填：不确定脾损伤的编码。
+
+**症状（会出现在症状查病的结果里）**
+
+- [ ] 左上腹痛：左边肋骨后面痛，一按更痛
+- [ ] 肩膀痛：痛可传到左肩尖或左胸，吸气时更重
+- [ ] 头晕：内出血、血压下降时头晕
+- [ ] 心慌：心跳快
+- [ ] 脸色苍白
+- [ ] 晕倒：快要晕倒
+- [ ] 突然糊涂：意识混乱、烦躁不安
+- [ ] 看东西模糊
+- [ ] 恶心呕吐：恶心
+
+**疼痛（程度按 0–10 分；怎么开始的；痛了多久）**
+
+- [ ] 压痛：痛的程度 4–9 分；几秒到几分钟内到最痛；不到一小时、几个小时、1–3 天
+- [ ] 牵涉痛：痛的程度 4–9 分；几秒到几分钟内到最痛；不到一小时、几个小时、1–3 天
+
+**就诊**
+
+- [ ] 紧急程度：立即（拨打 120 或去急诊）
+- [ ] 挂号科室（按先后）：急诊科、普外科
+- [ ] 常做检查（常先做的在前）：腹部超声、腹部 CT、血常规
+
+**立即就医信号（拨打 120 或去急诊）**
+
+- [ ] 肚子受伤后左上腹或左肋下剧痛，哪怕受伤已经是几天或几周前
+- [ ] 左上腹痛或肚子受过伤，同时左肩尖或左胸痛
+- [ ] 肚子受伤后头晕、心跳快、脸色苍白、快要晕倒或意识混乱
+- [ ] 脾肿大的人（如传染性单核细胞增多症）突然左上腹痛
+
+**来源**
+
+- NHS: Spleen problems and spleen removal: https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/
+- Cleveland Clinic: Ruptured Spleen: https://my.clevelandclinic.org/health/diseases/17953-ruptured-spleen
+- 默沙东诊疗手册大众版：脾损伤: https://www.msdmanuals.cn/home/Injuries-and-Poisoning/Abdominal-Injuries/Spleen-Injury
 
 ## 10. 耳鼻喉
 
@@ -2602,6 +3087,9 @@
 - [ ] 睡不好（睡眠）：别名 失眠、睡不着、夜里醒、夜里疼醒、半夜醒
 - [ ] 乳房痛（疼痛）：别名 乳房疼、乳房胀痛、乳腺痛、奶疼、乳房红肿
 - [ ] 尾巴骨痛（疼痛）：别名 尾骨痛、尾椎痛、坐着尾巴骨疼、屁股尖痛
+- [ ] 左上腹痛（疼痛）：别名 左肋下疼、左边肋骨下面疼、左上腹疼、脾区疼、肚子疼
+- [ ] 大腿根鼓包（消化）：别名 腹股沟鼓包、腹股沟肿块、大腿根有包、疝气、小肠气
+- [ ] 睾丸痛（疼痛）：别名 蛋疼、睾丸疼、阴囊疼、下面疼、蛋蛋疼
 
 ## 检查项目
 
@@ -2671,6 +3159,10 @@
 - [ ] 腰椎穿刺：侧躺弯腰，用细针从腰部两节脊椎之间进去，抽出少量包着脑和脊髓的液体（脑脊液）化验，看有没有出血或感染。（有创：是；有辐射：否）
 - [ ] 头颈部 CTA：静脉打入造影剂后做 CT，看脑和脖子里的血管有没有鼓包（动脉瘤）、变窄或长得不正常。（有创：否；有辐射：是）
 - [ ] 乳腺超声：用超声看乳房里有没有肿块、积液或脓肿，没有辐射。（有创：否；有辐射：否）
+- [ ] 肝炎病毒标志物：抽血查甲肝、乙肝、丙肝、戊肝等病毒的抗原或抗体，判断是哪种肝炎、是新感染还是以前感染过。（有创：否；有辐射：否）
+- [ ] 阴囊超声：用超声看睾丸和阴囊，查血流有没有被阻断，有没有积液或肿块。（有创：否；有辐射：否）
+- [ ] 颞动脉超声：用超声看太阳穴处的动脉，动脉壁发炎时会增厚。（有创：否；有辐射：否）
+- [ ] 颞动脉活检：局部麻醉后，从太阳穴处切下一小段动脉，在显微镜下看有没有发炎。（有创：是；有辐射：否）
 
 ## 疼痛类型
 
@@ -5129,6 +5621,375 @@ The English pages show the text below, written from the Chinese above and the En
 
 - NHS: Subarachnoid haemorrhage: https://www.nhs.uk/conditions/subarachnoid-haemorrhage/
 
+### Gastroenteritis (stomach bug) (`gastroenteritis`)
+
+**Symptom notes**
+
+- [ ] Diarrhea: Runny or watery poo, which usually stops within 5 to 7 days
+- [ ] Nausea and vomiting: Vomiting usually stops within 1 or 2 days
+- [ ] Pain around the belly button: Tummy pain
+- [ ] Stomach ache (upper abdominal pain): Tummy pain
+- [ ] Thirst: Diarrhoea and vomiting can dehydrate you: thirst and peeing less
+
+**Signs**
+
+- [ ] Usually caused by a stomach bug or by food that was not safe to eat
+- [ ] Food poisoning usually starts a few hours to a few days after the food, occasionally a few weeks later
+- [ ] Diarrhoea, feeling or being sick, and sometimes tummy pain, a high temperature and feeling generally unwell
+- [ ] Diarrhoea usually stops within 5 to 7 days and vomiting within 1 or 2 days
+- [ ] Drink plenty of fluids, in small sips if you feel sick; eat when you can and avoid fatty or spicy food at first
+- [ ] It spreads easily: wash your hands with soap and water often, and stay off work or school until you have had no diarrhoea or vomiting for 2 days
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Vomiting blood, or vomit that looks like coffee grounds
+- [ ] Green vomit
+- [ ] You may have swallowed something poisonous
+- [ ] A stiff neck and pain when looking at bright lights
+- [ ] A sudden, severe headache
+- [ ] A sudden, severe tummy ache
+- [ ] Blue, grey, pale or blotchy skin, lips or tongue
+- [ ] Severe difficulty breathing, or fast, shallow breathing
+- [ ] Confusion, or not responding as usual
+
+**See a doctor soon**
+
+- [ ] You keep being sick and cannot keep fluids down
+- [ ] Bloody diarrhoea or bleeding from the bottom
+- [ ] Diarrhoea for more than 7 days, or vomiting for more than 2 days
+- [ ] Signs of dehydration that last after using oral rehydration sachets
+- [ ] A child under 5 with signs of dehydration, such as fewer wet nappies
+- [ ] A baby under 12 months who worries you, or a child who stops breast or bottle feeding while ill
+
+**Sources**
+
+- NHS: Diarrhoea and vomiting: https://www.nhs.uk/conditions/diarrhoea-and-vomiting/
+- NHS: Food poisoning: https://www.nhs.uk/conditions/food-poisoning/
+- MSD Manual Consumer Version: Overview of Gastroenteritis: https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis
+
+### Constipation (`constipation`)
+
+**Symptom notes**
+
+- [ ] Constipation: Fewer than 3 poos in a week; poo that is dry, hard or lumpy and needs straining
+- [ ] Bloating: Bloated tummy
+- [ ] Lower abdominal pain: Tummy ache
+- [ ] Nausea and vomiting: Feeling sick
+- [ ] Sudden confusion: Older people or people with dementia may not say they are in pain; confusion or a change in behaviour may be the only sign
+
+**Signs**
+
+- [ ] Fewer than 3 poos in the last week, or pooing less often than usual
+- [ ] Poo that is unusually large or small, and dry, hard or lumpy
+- [ ] Straining or pain when pooing, and feeling you have not fully emptied your bowels
+- [ ] Tummy ache, bloating and feeling sick
+- [ ] Common causes: too little fibre, too little to drink, sitting or lying down a lot, ignoring the urge to poo, changes to diet or routine, some medicines, stress, anxiety or depression
+- [ ] More common during and after pregnancy and over 65; rarely caused by a condition such as diverticular disease or bowel cancer
+- [ ] Long-term constipation can make poo build up in the back passage; a common sign is runny poo leaking around it
+
+**See a doctor soon**
+
+- [ ] Not getting better with treatment, or constipated regularly
+- [ ] Bloated regularly
+- [ ] Blood in your poo
+- [ ] Losing weight without trying
+- [ ] Constipated and tired all the time
+- [ ] A medicine you take is causing it, such as an opioid painkiller
+- [ ] A sudden change in your bowel habits
+- [ ] Tummy pain
+
+**Sources**
+
+- NHS: Constipation: https://www.nhs.uk/conditions/constipation/
+- MSD Manual Consumer Version: Constipation in Adults: https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults
+
+### Diverticulitis (`diverticulitis`)
+
+**Symptom notes**
+
+- [ ] Lower abdominal pain: Usually in the lower left belly, severe and constant; a few people feel it on the right
+- [ ] Fever: A high temperature, or feeling hot and cold with shivering
+- [ ] Vomiting blood or black stools: Bleeding from the bottom, or blood or mucus in your poo
+
+**Signs**
+
+- [ ] Small pouches called diverticula form in the wall of the large intestine as many people age; most never cause symptoms
+- [ ] When they cause symptoms it is called diverticular disease: usually pain in the lower left belly that gets worse after eating and better after pooing or passing wind
+- [ ] When the pouches become inflamed or infected it is diverticulitis: the pain is more severe and constant, often with a high temperature
+- [ ] Constipation, diarrhoea, bloating, and blood or mucus in your poo
+- [ ] The symptoms can be similar to irritable bowel syndrome (IBS)
+- [ ] Rarely it leads to an abscess, a blocked bowel or a hole in the bowel
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Severe tummy pain with vomiting, a swollen tummy, or being unable to poo or pass wind
+- [ ] Heavy bleeding from the bottom
+- [ ] Confusion, pale or blotchy skin, a very high or low temperature, or fast breathing (possible sepsis)
+
+**See a doctor soon**
+
+- [ ] Blood or mucus in your poo
+- [ ] Tummy pain that is getting worse or not going away
+- [ ] A high temperature, or feeling hot and cold with shivering
+- [ ] Repeated vomiting and you cannot keep fluids down
+- [ ] Diarrhoea for more than 7 days, or vomiting for more than 2 days
+
+**Sources**
+
+- NHS: Diverticular disease and diverticulitis: https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/
+- MSD Manual Consumer Version: Diverticulitis: https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis
+
+### Ruptured spleen (`ruptured-spleen`)
+
+**Symptom notes**
+
+- [ ] Upper left belly pain: Pain behind the left ribs that hurts more when pressed
+- [ ] Shoulder pain: The pain can spread to the tip of the left shoulder or the left side of the chest, and gets worse when breathing in
+- [ ] Dizziness: Dizziness from internal bleeding and low blood pressure
+- [ ] Heart palpitations: A fast heartbeat
+- [ ] Fainting: Feeling faint
+- [ ] Sudden confusion: Confusion, restlessness or anxiety
+- [ ] Nausea and vomiting: Feeling sick
+
+**Signs**
+
+- [ ] The spleen sits in the upper left belly behind the left ribs; the commonest cause of rupture is an injury such as a car accident, a blow in sport, a punch or broken ribs
+- [ ] The spleen can rupture at the time of the injury or days or even weeks later
+- [ ] An enlarged spleen, for example from glandular fever (mononucleosis), malaria or lymphoma, ruptures more easily and occasionally ruptures without an injury
+- [ ] Pain behind the left ribs that is tender to touch; the pain can spread to the tip of the left shoulder or the left chest and gets worse when breathing in
+- [ ] Internal bleeding can cause dizziness, a fast heartbeat, pale skin, restlessness or confusion, nausea and blurred vision
+- [ ] Other injuries from the same accident, such as broken ribs, can make it hard to tell where the pain comes from
+- [ ] It can cause life-threatening internal bleeding and needs emergency care; some tears are treated without surgery or with a procedure to block the bleeding, and the spleen is removed when bleeding cannot be stopped
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Severe pain in the upper left belly or behind the left ribs after an injury to the tummy, even if the injury was days or weeks ago
+- [ ] Pain at the tip of the left shoulder or in the left chest with upper left belly pain or a recent tummy injury
+- [ ] Dizziness, a fast heartbeat, pale skin, feeling faint or confusion after a tummy injury
+- [ ] Sudden upper left belly pain in someone with an enlarged spleen, such as from glandular fever
+
+**Sources**
+
+- NHS: Spleen problems and spleen removal: https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/
+- Cleveland Clinic: Ruptured Spleen: https://my.clevelandclinic.org/health/diseases/17953-ruptured-spleen
+- MSD Manual Consumer Version: Spleen Injury: https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury
+
+### Functional dyspepsia (indigestion) (`functional-dyspepsia`)
+
+**Symptom notes**
+
+- [ ] Stomach ache (upper abdominal pain): Pain, burning or discomfort in the upper belly, usually after eating or drinking
+- [ ] Bloating: Feeling full after a few bites, or uncomfortably full after a small meal; bloating and burping
+- [ ] Nausea and vomiting: Feeling sick
+- [ ] Heartburn and acid reflux: Heartburn can come with it, but heartburn and indigestion are two different problems
+
+**Signs**
+
+- [ ] Pain, burning or discomfort in the upper belly; feeling full too soon or uncomfortably full after eating; bloating, feeling sick and burping
+- [ ] Symptoms usually come on after eating or drinking, and keep coming back
+- [ ] It is called functional when tests such as an endoscopy find no ulcer, inflammation or other cause; it is a problem with how the gut and brain work together
+- [ ] How it differs from gastritis and stomach ulcers: those show an inflamed stomach lining or an ulcer on endoscopy, often caused by H. pylori or by painkillers such as ibuprofen; in functional dyspepsia these tests find nothing
+- [ ] Things that can set off symptoms: coffee, alcohol, chocolate, fatty or spicy food, anxiety or depression, and painkillers such as ibuprofen or aspirin
+- [ ] Indigestion is more likely if you are overweight, smoke or are pregnant
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Pain in the chest, jaw, neck or arm
+- [ ] Shortness of breath
+- [ ] Vomiting blood
+- [ ] Black, tarry poo
+- [ ] Severe, constant tummy pain
+
+**See a doctor soon**
+
+- [ ] Indigestion that keeps coming back, or severe pain
+- [ ] Difficulty swallowing, or pain when swallowing
+- [ ] Repeated vomiting
+- [ ] Losing weight without trying, or losing your appetite
+- [ ] Long-lasting bloating, or a swollen tummy
+- [ ] Yellow skin or whites of the eyes
+- [ ] Iron deficiency anaemia
+- [ ] A feeling of a lump in your tummy
+
+**Sources**
+
+- NHS: Indigestion: https://www.nhs.uk/conditions/indigestion/
+- NIDDK: Symptoms & Causes of Indigestion: https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes
+- MSD Manual Consumer Version: Indigestion: https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion
+
+### Acute viral hepatitis (`acute-hepatitis`)
+
+**Symptom notes**
+
+- [ ] Yellow skin or eyes (jaundice): Yellow skin and whites of the eyes
+- [ ] Cloudy or bloody urine: Dark brown pee
+- [ ] Body aches: Aching muscles, like flu
+- [ ] Upper right abdominal pain: Pain in the upper tummy
+- [ ] Itchy skin: Itchy skin, sometimes with a raised rash (hives)
+- [ ] Diarrhea: Diarrhoea, or constipation
+
+**Signs**
+
+- [ ] At first it can feel like flu: a high temperature, tiredness, headache and aching muscles
+- [ ] Feeling or being sick, pain in the upper tummy, diarrhoea or constipation
+- [ ] Yellow skin and whites of the eyes, dark pee, pale yellow or grey poo, and itchy skin
+- [ ] Many people, especially children, have mild symptoms or none
+- [ ] Hepatitis A spreads through poo: unclean water, food washed or grown in unclean water, food handled by someone with it, or close contact; it usually clears up on its own within 3 to 6 months
+- [ ] Hepatitis B spreads through blood and body fluids: sex without a condom, shared needles, unsterilised equipment for tattoos, piercings or medical treatment, and from mother to baby at birth; in adults a new infection usually clears within 1 to 3 months, and it is called chronic if it lasts more than 6 months
+- [ ] Do not drink alcohol while ill, and ask a pharmacist or doctor before taking painkillers
+
+**See a doctor soon**
+
+- [ ] Symptoms of hepatitis while pregnant
+- [ ] Symptoms of hepatitis when you are over 60
+- [ ] You already have a liver condition
+- [ ] You have recently been to a country where hepatitis A is common, or been in close contact with someone who has it
+- [ ] You may have been exposed to hepatitis B, for example through sex without a condom or shared needles
+
+**Sources**
+
+- NHS: Hepatitis A: https://www.nhs.uk/conditions/hepatitis-a/
+- NHS: Hepatitis B: https://www.nhs.uk/conditions/hepatitis-b/
+- MSD Manual Consumer Version: Overview of Acute Viral Hepatitis: https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis
+
+### Inguinal hernia (`inguinal-hernia`)
+
+**Symptom notes**
+
+- [ ] Lump in the groin: A bulge in the groin that gets bigger when you cough, sneeze or strain, and smaller when you lie down
+
+**Signs**
+
+- [ ] Part of the bowel or other tissue from inside the tummy pushes through a weak spot in the groin
+- [ ] A bulge in the groin that gets bigger when you cough, sneeze or cry, and smaller or gone when you lie down
+- [ ] The skin over the bulge may look tight and stretched
+- [ ] A heavy, dragging feeling in the leg
+- [ ] Smaller hernias are more likely to hurt; pain in the hernia can mean it has become trapped and squeezed
+- [ ] A large hernia may look uncomfortable but may not hurt
+- [ ] The usual treatment is surgery to repair it; a hernia that causes no symptoms is sometimes watched first
+
+**See a doctor soon**
+
+- [ ] Pain in or around the hernia
+- [ ] A bloated tummy
+- [ ] Feeling or being sick
+- [ ] Vomiting blood, or vomit that looks like coffee grounds
+- [ ] Being unable to poo
+- [ ] A high temperature, or feeling hot and cold with shivering
+- [ ] Sudden confusion
+
+**Sources**
+
+- NHS: Hernia: https://www.nhs.uk/conditions/hernia/
+- MSD Manual Consumer Version: Inguinal Hernia: https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia
+
+### Testicular torsion (`testicular-torsion`)
+
+**Symptom notes**
+
+- [ ] Testicle pain: Sudden, severe pain in one testicle
+- [ ] Lower abdominal pain: Tummy pain can come with it
+
+**Signs**
+
+- [ ] The testicle twists, causing sudden, severe pain in one testicle
+- [ ] Feeling sick, being sick or tummy pain can come with it
+- [ ] Testicle pain that lasts more than an hour or does not ease with rest should be treated as possible torsion
+- [ ] Without quick treatment the testicle can be lost, so go to hospital as soon as possible
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Sudden, severe pain in a testicle
+- [ ] Testicle pain with feeling sick, being sick or tummy pain
+- [ ] Testicle pain that lasts more than an hour or continues when you rest
+
+**See a doctor soon**
+
+- [ ] Aching or discomfort in a testicle that worries you
+- [ ] A swollen testicle, a lump, or a change in shape or feel
+- [ ] One testicle larger than the other
+
+**Sources**
+
+- NHS: Testicle pain: https://www.nhs.uk/conditions/testicle-pain/
+- MSD Manual Consumer Version: Testicular Torsion: https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion
+
+### Cluster headache (`cluster-headache`)
+
+**Symptom notes**
+
+- [ ] Headache: Severe pain around one eye, lasting 15 minutes to 3 hours, several times a day
+- [ ] Eye pain: Pain around one eye
+- [ ] Red eye: A red eye on the side of the pain
+- [ ] Itchy, dry or watery eyes: A watering eye on the side of the pain
+- [ ] Blocked or runny nose: A blocked or runny nose on the same side
+- [ ] Excessive sweating: A sweaty face
+- [ ] Nausea and vomiting: Feeling sick
+
+**Signs**
+
+- [ ] Severe sharp, burning or piercing pain on one side of the head, around the eye
+- [ ] Attacks start and stop quickly without warning and last about 15 minutes to 3 hours
+- [ ] The pain makes you restless, so you may want to walk around
+- [ ] On the same side as the pain: a red, watering eye, a drooping and swollen eyelid, a smaller pupil, a sweaty face, and a blocked or runny nose
+- [ ] Attacks can come several times a day for weeks or months, often at the same time of year or the same time of day; the gaps between these periods can last weeks to years, or there may be no gap
+- [ ] More common in men in their 30s and 40s and in people with a close relative who has them; smoking, alcohol, strong smells such as perfume, paint or petrol, and exercise can set off an attack
+- [ ] Paracetamol and ibuprofen do not help; attacks are treated with oxygen or a triptan injection or nasal spray
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] A drooping eyelid on one side for the first time
+- [ ] The pupil of one eye smaller than the other for the first time
+
+**See a doctor soon**
+
+- [ ] A severe headache with jaw pain when eating
+- [ ] A severe headache with blurred or double vision
+- [ ] A severe headache with a sore scalp
+- [ ] A severe headache with numbness or weakness in the arms or legs
+- [ ] Headaches that keep coming back and painkillers do not help
+- [ ] You have been diagnosed but the headaches are getting worse, lasting longer, or your usual treatment is not working
+
+**Sources**
+
+- NHS: Cluster headaches: https://www.nhs.uk/conditions/cluster-headaches/
+- MSD Manual Consumer Version: Cluster Headaches: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches
+
+### Giant cell arteritis (temporal arteritis) (`giant-cell-arteritis`)
+
+**Symptom notes**
+
+- [ ] Headache: Frequent, severe headaches; the temples or scalp are tender to touch
+- [ ] Face pain: Jaw pain when eating or talking
+- [ ] Blurred vision: Double vision, or loss of sight in one or both eyes
+- [ ] Body aches: Feeling generally unwell, like flu
+- [ ] Stiffness and limited movement: Some people have pain and stiffness around the shoulders, neck and hips
+
+**Signs**
+
+- [ ] Inflamed arteries, most often the arteries at the temples
+- [ ] Frequent, severe headaches
+- [ ] Pain or tenderness at the temples or on the scalp
+- [ ] Jaw pain when eating or talking
+- [ ] Double vision, or loss of sight in one or both eyes
+- [ ] Flu-like symptoms, tiredness, losing weight without trying, and low mood
+- [ ] Some people also have pain and stiffness around the shoulders, neck and hips (polymyalgia rheumatica)
+- [ ] Without quick treatment it can cause blindness or a stroke; because of the risk to sight, doctors often start steroids before the diagnosis is confirmed
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Sudden double vision, or loss of sight in one or both eyes
+
+**See a doctor soon**
+
+- [ ] You think you might have temporal arteritis: a new headache with pain at the temples or scalp, or jaw pain when eating
+
+**Sources**
+
+- NHS: Temporal arteritis: https://www.nhs.uk/conditions/giant-cell-arteritis/
+- NHS: Cluster headaches: https://www.nhs.uk/conditions/cluster-headaches/
+- MSD Manual Consumer Version: Giant Cell Arteritis: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis
+
 ### Pain types
 
 #### Radiating pain (`radiating-pain`)
@@ -5646,6 +6507,9 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Poor sleep: also searched as insomnia, can't sleep, trouble falling asleep, waking up at night, pain wakes me up at night, waking in the middle of the night
 - [ ] Breast pain: also searched as sore breasts, tender breasts, breast tenderness, swollen breast, painful breast
 - [ ] Tailbone pain: also searched as coccyx pain, sore tailbone, pain when sitting on tailbone, bottom of spine pain
+- [ ] Upper left belly pain: also searched as pain under left ribs, left upper abdominal pain, spleen pain, stomach ache
+- [ ] Lump in the groin: also searched as groin bulge, groin swelling, hernia, bump in groin
+- [ ] Testicle pain: also searched as testicular pain, sore balls, scrotum pain, pain in testicles
 
 ### Medical tests
 
@@ -5713,3 +6577,7 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Lumbar puncture: You lie on your side and curl up. A thin needle goes in between two bones in the lower back to take a small amount of the fluid around the brain and spinal cord, which is tested for blood or infection.
 - [ ] CT angiogram of the head and neck: A CT scan after a dye is injected into a vein, to look at the blood vessels in the brain and neck for a bulge (aneurysm), narrowing or abnormal vessels.
 - [ ] Breast ultrasound: An ultrasound scan of the breast to look for a lump, fluid or an abscess. It uses no radiation.
+- [ ] Hepatitis virus blood tests: A blood test for antigens or antibodies of hepatitis A, B, C, E and other viruses, to tell which hepatitis it is and whether the infection is new or old.
+- [ ] Scrotal ultrasound: An ultrasound scan of the testicles and scrotum to check blood flow and look for fluid or lumps.
+- [ ] Temporal artery ultrasound: An ultrasound scan of the arteries at the temples; an inflamed artery wall looks thicker.
+- [ ] Temporal artery biopsy: Under local anaesthetic, a small piece of the artery at the temple is removed and checked under a microscope for inflammation.
