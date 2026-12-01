@@ -13,7 +13,7 @@ import SignList from '../../components/landing/SignList.astro';
 import Layout from '../../layouts/Layout.astro';
 import { finderHref } from '../../domain/finder';
 import { PICKABLE_REGIONS } from '../../domain/region-pick';
-import { loadContent } from '../../domain/schema';
+import { loadContent } from '../../i18n/content';
 import type { Disease, Symptom } from '../../domain/types';
 import { symptomLanding, symptomNote } from '../../lib/landing';
 import { shortName } from '../../lib/names';
@@ -22,7 +22,7 @@ import { symptomDescription, symptomHeading, symptomTitle } from '../../lib/seo'
 import { medicalSymptom } from '../../lib/structured-data';
 
 export function getStaticPaths() {
-  return loadContent().symptoms.map((symptom) => ({ params: { id: symptom.id }, props: { symptom } }));
+  return loadContent('zh').symptoms.map((symptom) => ({ params: { id: symptom.id }, props: { symptom } }));
 }
 
 interface Props {
@@ -30,7 +30,7 @@ interface Props {
 }
 
 const { symptom } = Astro.props;
-const content = loadContent();
+const content = loadContent('zh');
 const page = symptomLanding(symptom, content);
 const { diseases } = page;
 const total = content.diseases.length;

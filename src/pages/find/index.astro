@@ -6,13 +6,13 @@ import Layout from '../../layouts/Layout.astro';
 import { finderHref, symptomsAt, type FinderDisease } from '../../domain/finder';
 import { REGION_GROUPS, regionsForView } from '../../domain/finder-regions';
 import { REGIONS } from '../../domain/regions';
-import { loadContent } from '../../domain/schema';
+import { loadContent } from '../../i18n/content';
 import { forSex } from '../../domain/sex';
 import { loadClipManifest } from '../../lib/clips';
 import { shortName } from '../../lib/names';
 import { posterPoint } from '../../lib/poster';
 
-const { diseases, painTypes, symptoms, exams, index } = loadContent();
+const { diseases, painTypes, symptoms, exams, index } = loadContent('zh');
 const manifest = loadClipManifest();
 const pickable = painTypes.filter((p) => p.pickable !== undefined).sort((a, b) => a.pickable! - b.pickable!);
 const painById = new Map(painTypes.map((p) => [p.id, p]));

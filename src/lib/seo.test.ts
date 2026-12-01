@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '../domain/schema';
+import { loadContent } from '../i18n/content';
 import { DEPARTMENT_IDS } from '../domain/departments';
 import { departmentLanding, examLanding, symptomLanding } from './landing';
 import { clipDescription, departmentDescription, departmentTitle, examDescription, examTitle, symptomDescription, symptomTitle, DESCRIPTION_MAX, DESCRIPTION_MIN, diseaseDescription, diseaseTitle, painDescription, painTitle, TITLE_MAX, vitalDescription, vitalTitle } from './seo';
 
-const content = loadContent();
+const content = loadContent('zh');
 const { diseases, painTypes, symptoms, exams, vitals, index } = content;
 const symptomById = new Map(symptoms.map((s) => [s.id, s]));
 const painById = new Map(painTypes.map((p) => [p.id, p]));

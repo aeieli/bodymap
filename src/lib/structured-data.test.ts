@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod';
 import { DEPARTMENT_IDS } from '../domain/departments';
-import { loadContent } from '../domain/schema';
+import { loadContent } from '../i18n/content';
 import { departmentLanding, examLanding, symptomLanding } from './landing';
 import {
   breadcrumbList,
@@ -118,7 +118,7 @@ const Graph = z.strictObject({
   '@graph': z.array(z.union([WebPage, BreadcrumbList, Organization, WebSite])).min(1),
 });
 
-const content = loadContent();
+const content = loadContent('zh');
 const facts = (path: string): PageFacts => ({ path, title: '标题 · 身体信号图鉴', description: '描述', hasBreadcrumb: true, dateModified: '2026-12-01', review: null });
 const crumbs = (path: string) => breadcrumbList(path, [{ name: '上级', path: '/symptoms/' }, { name: '本页', path }]);
 

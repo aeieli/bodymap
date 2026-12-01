@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '../domain/schema';
+import { loadContent } from '../i18n/content';
 import { departmentLanding, departmentRole, examLanding, mergeSigns, symptomLanding, tally } from './landing';
 
-const content = loadContent();
+const content = loadContent('zh');
 const disease = (id: string) => content.diseases.find((d) => d.id === id)!;
 const symptom = (id: string) => content.symptoms.find((s) => s.id === id)!;
 const exam = (id: string) => content.exams.find((e) => e.id === id)!;

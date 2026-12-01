@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { CHAPTER_IDS } from './chapters';
 import { DEPARTMENT_IDS } from './departments';
-import { loadContent, parseContent } from './schema';
+import { parseContent } from './schema';
+import { loadContent } from '../i18n/content';
 
 const painType = {
   id: 'radiating-pain',
@@ -255,7 +256,7 @@ describe('parseContent', () => {
 });
 
 describe('loadContent', () => {
-  const content = loadContent();
+  const content = loadContent('zh');
 
   it('parses the shipped content with resolvable cross references', () => {
     expect(content.painTypes.length).toBeGreaterThan(0);

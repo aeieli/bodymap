@@ -8,7 +8,7 @@ import SiteFooter from '../components/site/SiteFooter.astro';
 import SiteHeader from '../components/site/SiteHeader.astro';
 import TabBar from '../components/site/TabBar.astro';
 import type { Section } from '../components/site/nav';
-import { loadContent } from '../domain/schema';
+import { loadContent } from '../i18n/content';
 import { buildSearchIndex } from '../domain/search';
 import { lastModified } from '../lib/lastmod';
 import { REVIEWS } from '../lib/reviews';
@@ -38,7 +38,7 @@ const page = webPage(
   schema,
 );
 const structured = graph([page, ...(crumbs ? [breadcrumbList(path, crumbs)] : []), ...jsonLd]);
-const content = loadContent();
+const content = loadContent('zh');
 const searchIndex = JSON.stringify(buildSearchIndex(content, content.index, (id) => ui('zh').terms.chapters[id as ChapterId]));
 ---
 

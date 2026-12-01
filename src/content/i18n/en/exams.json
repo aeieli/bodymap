@@ -1,0 +1,226 @@
+{
+  "physical-exam": {
+    "name": "Physical exam by a doctor",
+    "plain": "The doctor asks about your symptoms, then looks at, listens to, presses and moves the affected area. Many conditions can be judged this way, and you may not need any tests with equipment."
+  },
+  "blood-routine": {
+    "name": "Complete blood count (CBC)",
+    "plain": "A tube of blood is taken to count your red cells, white cells and platelets, to check for infection or anemia."
+  },
+  "blood-biochemistry": {
+    "name": "Blood chemistry panel",
+    "plain": "A tube of blood is taken to check liver function, kidney function, blood fats (lipids), electrolytes and other markers."
+  },
+  "blood-glucose": {
+    "name": "Blood sugar and HbA1c",
+    "plain": "Blood sugar is measured from a blood sample taken after fasting or after a sugary drink. HbA1c shows your average blood sugar over the last 2 to 3 months."
+  },
+  "uric-acid": {
+    "name": "Blood uric acid",
+    "plain": "A blood test for uric acid. Uric acid that stays high for a long time is the underlying condition for gout."
+  },
+  "iron-studies": {
+    "name": "Ferritin and serum iron",
+    "plain": "A blood test that shows whether your body has enough stored iron, to tell whether anemia is caused by iron deficiency."
+  },
+  "thyroid-function": {
+    "name": "Thyroid function tests",
+    "plain": "A blood test for thyroid hormones and thyroid-stimulating hormone (TSH), to see whether your thyroid is overactive or underactive."
+  },
+  "troponin": {
+    "name": "Troponin",
+    "plain": "A blood test for a protein that leaks into the blood when heart muscle is damaged. It is used to tell whether you are having a heart attack, and is often repeated a few hours later."
+  },
+  "d-dimer": {
+    "name": "D-dimer",
+    "plain": "A blood test that shows whether blood clots are forming and breaking down in your body. A normal result largely rules out a clot."
+  },
+  "amylase-lipase": {
+    "name": "Blood amylase and lipase",
+    "plain": "A blood test for digestive enzymes made by the pancreas. Levels rise sharply when the pancreas is inflamed."
+  },
+  "urine-routine": {
+    "name": "Urinalysis (urine test)",
+    "plain": "You give a small urine sample, which is checked for white blood cells, red blood cells, protein and sugar."
+  },
+  "urine-culture": {
+    "name": "Urine culture",
+    "plain": "Bacteria from your urine are grown in the lab to find out which type they are and which antibiotics work against them."
+  },
+  "stool-test": {
+    "name": "Stool test and fecal occult blood test",
+    "plain": "You give a small stool sample, which is checked for bleeding too small to see and for signs of infection."
+  },
+  "throat-swab": {
+    "name": "Throat swab",
+    "plain": "A swab is gently rubbed on the back of your throat to collect a sample, which is tested for strep bacteria, flu viruses and other germs."
+  },
+  "ecg": {
+    "name": "ECG (electrocardiogram)",
+    "plain": "Sticky electrodes are put on your chest, arms and legs, and the heart's electrical activity is recorded for a few minutes. It shows your heart rhythm and whether the heart muscle is short of blood."
+  },
+  "holter": {
+    "name": "Holter monitor (24-hour ECG)",
+    "plain": "You carry a small recorder for one to several days to catch heart rhythm problems that only happen now and then."
+  },
+  "exercise-ecg": {
+    "name": "Exercise stress test",
+    "plain": "You walk on a treadmill or pedal an exercise bike while the effort is slowly increased and an ECG is recorded, to see whether your heart muscle runs short of blood during exercise."
+  },
+  "echocardiography": {
+    "name": "Echocardiogram (heart ultrasound)",
+    "plain": "An ultrasound scan of the heart that shows its size, its valves and how strongly it pumps."
+  },
+  "coronary-cta": {
+    "name": "Coronary CT angiogram (CTA)",
+    "plain": "Contrast dye is injected into a vein and then a CT scan is done, to see whether the coronary arteries that supply the heart are narrowed."
+  },
+  "coronary-angiography": {
+    "name": "Coronary angiogram",
+    "plain": "A thin tube (catheter) is passed from an artery in your wrist or groin up to your heart. Contrast dye is injected and X-ray images are taken. If needed, a stent can be put in during the same procedure."
+  },
+  "office-bp": {
+    "name": "Blood pressure checks at the clinic and at home",
+    "plain": "Your blood pressure is measured several times over several days, at the clinic and at home, and the average is used to decide whether you have high blood pressure."
+  },
+  "ambulatory-bp": {
+    "name": "24-hour ambulatory blood pressure monitoring",
+    "plain": "You wear a cuff that inflates by itself for a whole day. It records your blood pressure during the day and at night."
+  },
+  "leg-vein-ultrasound": {
+    "name": "Leg vein ultrasound",
+    "plain": "An ultrasound scan that checks the deep veins in your legs for blood clots."
+  },
+  "aortic-cta": {
+    "name": "Aortic CT angiogram (CTA)",
+    "plain": "Contrast dye is injected into a vein and then a CT scan is done, to see whether the wall of the aorta has torn and how far the tear goes."
+  },
+  "chest-xray": {
+    "name": "Chest X-ray",
+    "plain": "A single X-ray picture of the chest, to look for inflammation or fluid in the lungs and to see whether the heart is enlarged."
+  },
+  "chest-ct": {
+    "name": "Chest CT scan",
+    "plain": "A CT scan images the chest in thin slices and shows more detail than a chest X-ray."
+  },
+  "spirometry": {
+    "name": "Lung function test (spirometry)",
+    "plain": "You blow hard into a machine that measures how much air you can breathe out and how fast. It is often done before and after you inhale a medicine that opens the airways."
+  },
+  "feno": {
+    "name": "FeNO test (exhaled nitric oxide)",
+    "plain": "You breathe out steadily into a machine, which measures how much allergic inflammation there is in your airways."
+  },
+  "gastroscopy": {
+    "name": "Gastroscopy (upper endoscopy)",
+    "plain": "A flexible tube with a camera is passed through your mouth to look directly at your esophagus, stomach and duodenum (the first part of the small intestine). A small piece of tissue can be taken for testing at the same time."
+  },
+  "colonoscopy": {
+    "name": "Colonoscopy",
+    "plain": "A flexible tube with a camera is passed in through the anus to look at the whole large bowel. Tissue samples can be taken, or polyps removed, at the same time."
+  },
+  "h-pylori-breath-test": {
+    "name": "H. pylori breath test",
+    "plain": "You drink or swallow a small dose of a test substance, wait a short while, then blow into a bag. The test shows whether H. pylori bacteria are in your stomach."
+  },
+  "ph-monitoring": {
+    "name": "24-hour esophageal pH monitoring",
+    "plain": "A thin tube is passed through your nose into your esophagus and left there for a day. It records how often and for how long stomach acid comes back up."
+  },
+  "abdominal-ultrasound": {
+    "name": "Abdominal ultrasound",
+    "plain": "An ultrasound scan of the liver, gallbladder, pancreas, spleen and other organs in the abdomen. It is the first choice for finding gallstones."
+  },
+  "abdominal-ct": {
+    "name": "Abdominal CT scan",
+    "plain": "A CT scan images the abdomen in thin slices, often with contrast dye injected into a vein (contrast-enhanced CT). It shows the appendix, pancreas and the tissue around them clearly."
+  },
+  "urinary-ultrasound": {
+    "name": "Kidney and bladder ultrasound",
+    "plain": "An ultrasound scan of the kidneys, ureters and bladder. It can find stones and a kidney swollen with trapped urine (hydronephrosis)."
+  },
+  "urinary-ct": {
+    "name": "Urinary tract CT without contrast",
+    "plain": "A CT scan done without contrast dye. It is the most accurate test for finding stones in the urinary tract."
+  },
+  "head-ct": {
+    "name": "Head CT scan",
+    "plain": "A CT scan of the head that takes only a few minutes and quickly shows whether there is bleeding in the brain."
+  },
+  "head-mri": {
+    "name": "Brain MRI",
+    "plain": "A scan that uses a magnetic field to make pictures of the brain. It shows an early stroke from a blocked artery (cerebral infarction) and pressure on nerves more clearly than CT. It uses no radiation, but it takes longer and is noisy."
+  },
+  "cervical-mri": {
+    "name": "Neck (cervical spine) MRI",
+    "plain": "A scan that uses a magnetic field to check whether the discs, spinal cord or nerve roots in your neck are being pressed on."
+  },
+  "lumbar-mri": {
+    "name": "Lower back (lumbar spine) MRI",
+    "plain": "A scan that uses a magnetic field to check whether a disc in your lower back is bulging out (herniated) and whether a nerve is being pressed on."
+  },
+  "spine-xray": {
+    "name": "Neck or lower back X-ray",
+    "plain": "An X-ray of the spine to look for bone spurs, narrowing of the spaces between the vertebrae, and whether the bones line up normally."
+  },
+  "joint-xray": {
+    "name": "Joint X-ray",
+    "plain": "An X-ray of the knee, shoulder, foot or another area, to look at the space inside the joint and changes in the bones."
+  },
+  "msk-ultrasound": {
+    "name": "Musculoskeletal ultrasound",
+    "plain": "An ultrasound scan of tendons, fascia (the tissue around muscles) and joint spaces, to look for thickening, fluid or crystals."
+  },
+  "joint-aspiration": {
+    "name": "Joint aspiration (draining joint fluid)",
+    "plain": "A needle is used to draw a small amount of fluid from a swollen, painful joint. The fluid is checked under a microscope for uric acid (urate) crystals or bacteria."
+  },
+  "emg": {
+    "name": "EMG and nerve conduction studies",
+    "plain": "Electrodes and fine needles measure how fast signals travel along your nerves and the electrical activity in your muscles. This shows where along its path a nerve is compressed or damaged."
+  },
+  "positional-test": {
+    "name": "Positional test (Dix-Hallpike test)",
+    "plain": "The doctor helps you lie back quickly with your head turned to one side, to see whether this brings on vertigo and a typical jerking movement of the eyes."
+  },
+  "thyroid-ultrasound": {
+    "name": "Thyroid ultrasound",
+    "plain": "An ultrasound scan of the thyroid that shows its size, its blood flow and any nodules (lumps)."
+  },
+  "thyroid-uptake": {
+    "name": "Radioactive iodine uptake test or thyroid scan",
+    "plain": "You swallow or are injected with a small amount of radioactive tracer, to see how much iodine your thyroid takes up and where in the gland it goes."
+  },
+  "sleep-study": {
+    "name": "Sleep study",
+    "plain": "You sleep for one night with sensors on your body that record your breathing, blood oxygen and sleep. The result shows how many times an hour your breathing stops."
+  },
+  "eye-pressure": {
+    "name": "Eye pressure test (tonometry)",
+    "plain": "A device measures the pressure inside your eye. The pressure rises sharply during a sudden (acute) glaucoma attack."
+  },
+  "slit-lamp": {
+    "name": "Slit-lamp exam",
+    "plain": "A narrow beam of light and a microscope are used to look at the front of the eye: the conjunctiva, the cornea, the fluid-filled space behind the cornea (anterior chamber) and the lens."
+  },
+  "gonioscopy": {
+    "name": "Gonioscopy",
+    "plain": "A special lens is placed lightly on the surface of your eye to see whether the channel that drains fluid out of the eye has closed."
+  },
+  "otoscopy": {
+    "name": "Ear exam (otoscopy)",
+    "plain": "A small scope with a light is used to look at the ear canal and eardrum. With a middle ear infection, the eardrum is red and bulges outward."
+  },
+  "nasal-endoscopy": {
+    "name": "Nasal endoscopy",
+    "plain": "A thin scope is passed into your nose to see whether the openings of the sinuses have pus in them or are blocked."
+  },
+  "sinus-ct": {
+    "name": "Sinus CT scan",
+    "plain": "A CT scan that shows whether the sinuses hold fluid or are blocked. It is mostly used when treatment has not worked for a long time or when surgery is planned."
+  },
+  "pelvic-ultrasound": {
+    "name": "Pelvic ultrasound",
+    "plain": "An ultrasound scan done through the abdomen or the vagina, to look at the uterus and ovaries for fibroids, cysts or endometriosis."
+  }
+}

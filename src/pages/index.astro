@@ -7,13 +7,13 @@ import Layout from '../layouts/Layout.astro';
 import { finderHref, rankDiseases } from '../domain/finder';
 import { PICKABLE_REGIONS } from '../domain/region-pick';
 import { forSex, type Sex } from '../domain/sex';
-import { loadContent } from '../domain/schema';
+import { loadContent } from '../i18n/content';
 import type { SymptomGroup } from '../domain/types';
 import { shortName, withoutAside } from '../lib/names';
 import { normalBand } from '../lib/severity';
 import { organization, webSite } from '../lib/structured-data';
 
-const content = loadContent();
+const content = loadContent('zh');
 const { diseases, painTypes, symptoms, vitals, index } = content;
 const byId = <T extends { id: string }>(list: readonly T[], id: string) => list.find((item) => item.id === id)!;
 const diseaseNames = (list: readonly { name: string }[], n: number) => list.slice(0, n).map((d) => shortName(d.name));

@@ -7,7 +7,7 @@ import SourcesLine from '../../components/SourcesLine.astro';
 import Layout from '../../layouts/Layout.astro';
 import { finderHref } from '../../domain/finder';
 import { patternRegions } from '../../domain/pattern-regions';
-import { loadContent } from '../../domain/schema';
+import { loadContent } from '../../i18n/content';
 import type { Disease } from '../../domain/types';
 import { aliasName, shortName } from '../../lib/names';
 import { diseaseDescription, diseaseTitle } from '../../lib/seo';
@@ -15,7 +15,7 @@ import { ogImage } from '../../lib/og';
 import { medicalCondition } from '../../lib/structured-data';
 
 export function getStaticPaths() {
-  return loadContent().diseases.map((disease) => ({ params: { id: disease.id }, props: { disease } }));
+  return loadContent('zh').diseases.map((disease) => ({ params: { id: disease.id }, props: { disease } }));
 }
 
 interface Props {
@@ -23,7 +23,7 @@ interface Props {
 }
 
 const { disease } = Astro.props;
-const { painTypes, symptoms, exams, vitals, diseases } = loadContent();
+const { painTypes, symptoms, exams, vitals, diseases } = loadContent('zh');
 const painById = new Map(painTypes.map((p) => [p.id, p]));
 const symptomById = new Map(symptoms.map((s) => [s.id, s]));
 const examById = new Map(exams.map((e) => [e.id, e]));

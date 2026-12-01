@@ -13,10 +13,10 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(today)) throw new Error(`--date must be YYYY-MM-
 // The content modules are TypeScript with extensionless imports, so they load through Vite rather than plain Node.
 const vite = await createServer({ root: ROOT, logLevel: 'error', server: { middlewareMode: true }, appType: 'custom' });
 try {
-  const { loadContent } = await vite.ssrLoadModule('/src/domain/schema.ts');
+  const { loadContent } = await vite.ssrLoadModule('/src/i18n/content.ts');
   const { sitePages } = await vite.ssrLoadModule('/src/lib/site-pages.ts');
   const { restamp, STAMPS } = await vite.ssrLoadModule('/src/lib/lastmod.ts');
-  const next = restamp(sitePages(loadContent()), STAMPS, today);
+  const next = restamp(sitePages(loadContent('zh')), STAMPS, today);
   const changed = Object.keys(next).filter((path) => STAMPS[path]?.sha !== next[path].sha);
   const removed = Object.keys(STAMPS).filter((path) => !(path in next));
   const sorted = Object.fromEntries(Object.keys(next).sort().map((path) => [path, next[path]]));

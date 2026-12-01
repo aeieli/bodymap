@@ -3,12 +3,12 @@ import { ui } from '../i18n/ui';
 import IndexGroup from '../components/landing/IndexGroup.astro';
 import IndexPage from '../components/landing/IndexPage.astro';
 import Layout from '../layouts/Layout.astro';
-import { loadContent } from '../domain/schema';
+import { loadContent } from '../i18n/content';
 import { SYMPTOM_GROUPS } from '../domain/types';
 import { byUrgency } from '../lib/landing';
 import { shortName } from '../lib/names';
 
-const { symptoms, index } = loadContent();
+const { symptoms, index } = loadContent('zh');
 const crumbs = [{ name: '症状', path: '/symptoms/' }];
 const groups = SYMPTOM_GROUPS.map((group) => ({
   group,

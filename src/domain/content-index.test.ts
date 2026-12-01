@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { DEPARTMENT_IDS } from './departments';
-import { loadContent } from './schema';
+import { loadContent } from '../i18n/content';
 import type { Disease } from './types';
 
-const content = loadContent();
+const content = loadContent('zh');
 const { index } = content;
 
 type Lookup = { name: string; map: ReadonlyMap<string, readonly Disease[]>; ids: readonly string[]; refs: (d: Disease) => readonly string[] };
@@ -15,7 +15,7 @@ const lookups: Lookup[] = [
   { name: 'pain type', map: index.byPainType, ids: content.painTypes.map((p) => p.id), refs: (d) => d.pain.map((p) => p.painType) },
 ];
 
-describe('loadContent().index', () => {
+describe('loadContent("zh").index', () => {
   it.each(lookups)('keys every registered $name id and nothing else', ({ map, ids }) => {
     expect([...map.keys()].sort()).toEqual([...ids].sort());
   });

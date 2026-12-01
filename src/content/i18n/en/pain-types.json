@@ -1,0 +1,850 @@
+{
+  "radiating-pain": {
+    "name": "Radiating pain",
+    "plain": {
+      "short": "Shoots down arm or leg",
+      "card": [
+        "Starts in one spot",
+        "then travels down"
+      ]
+    },
+    "definition": "Pain starts in one place and travels along the path of a nerve to somewhere farther away, as if running along a line. When a slipped (herniated) disc in the lower back presses on a nerve root, pain can run from the lower back and buttock down the back of the thigh and the calf, and even into the foot and toes. When a nerve root in the neck is pressed, pain can run from the neck and shoulder into the arm and hand.",
+    "mechanism": "When a nerve root in the spine is pressed by a bulging disc, or irritated by inflammatory substances around it, symptoms appear across the whole area that nerve supplies. That is why the pain can be far from the spot being pressed. Coughing, sneezing, sitting for a long time and bending forward often make it worse. Unlike referred pain, radiating pain also hurts at the place where it starts. A study of 169 people found that, for most of them, the pain did not strictly follow the textbook dermatome maps (maps of the skin area each nerve root supplies). Pain followed a dermatome most often when the S1 nerve root was involved.",
+    "examples": [
+      "Sciatica (a slipped disc in the lower back pressing on a nerve root)",
+      "Slipped disc in the neck (pain runs from the neck and shoulder into the arm)",
+      "Leg pain caused by a narrowed spinal canal (spinal stenosis)"
+    ],
+    "variants": [
+      "Nerve root pressed in the lower back (sciatica)",
+      "Nerve root pressed in the neck (neck and shoulder pain running into the arm)"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sciatica",
+        "url": "https://www.nhs.uk/conditions/sciatica/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Low Back Pain",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Lumbar Disc Herniation",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
+      },
+      {
+        "title": "MSD Manual Professional Version: Cervical Disc Herniation",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/cervical-disc-herniation"
+      },
+      {
+        "title": "Murphy DR et al. Pain patterns and descriptions in patients with radicular pain: Does the pain necessarily follow a specific dermatome? (2009)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2753622/"
+      },
+      {
+        "title": "Wikipedia: Referred pain",
+        "url": "https://en.wikipedia.org/wiki/Referred_pain"
+      }
+    ]
+  },
+  "referred-pain": {
+    "name": "Referred pain",
+    "plain": {
+      "short": "Hurts somewhere else",
+      "card": [
+        "The problem is inside",
+        "but it hurts elsewhere"
+      ]
+    },
+    "definition": "An internal organ has a problem, but the pain shows up on the surface of the body some distance away, and the area over the affected organ may hardly hurt. For example, when the heart is short of blood, the left shoulder, left arm or jaw can hurt.",
+    "mechanism": "The usual explanation is that sensory nerves from an internal organ and from certain areas of the body surface meet on the same nerve cells when they enter the spinal cord. The brain cannot tell where the signal comes from and often assigns it to the body surface. This is only one of several explanations, and the actual mechanism is not settled. The variants in the animation show common organs and where their pain is felt. Heart pain is felt in the left shoulder, the inner left arm and the jaw. Gallbladder and liver pain is felt in the right shoulder and right shoulder blade. Kidney and ureter pain (the ureters are the tubes from the kidneys to the bladder) is felt in the lower abdomen and groin. Early appendicitis hurts around the belly button. Pain from stomach or duodenal ulcers and from the pancreas can travel to the back.",
+    "examples": [
+      "Angina or heart attack (pain in the left shoulder, left arm or jaw)",
+      "Gallbladder disease (pain at the right shoulder blade)",
+      "Kidney or ureter stones (pain in the lower abdomen or groin)",
+      "Early appendicitis (pain around the belly button)"
+    ],
+    "variants": [
+      "Heart (angina, heart attack)",
+      "Gallbladder and liver (inflamed gallbladder, gallstones)",
+      "Kidneys and ureters (stones)",
+      "Appendix (early appendicitis)",
+      "Stomach and duodenum (ulcers)",
+      "Pancreas (pancreatitis)"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Referred pain",
+        "url": "https://en.wikipedia.org/wiki/Referred_pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Unstable Angina)",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      },
+      {
+        "title": "MSD Manual Professional Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ]
+  },
+  "spreading-pain": {
+    "name": "Spreading pain",
+    "plain": {
+      "short": "Spreads over a big area",
+      "card": [
+        "Starts at one point",
+        "then slowly spreads"
+      ]
+    },
+    "definition": "Pain spreads out from one place in all directions. The area grows, the edges blur, and you cannot say exactly which point hurts. For example, when the pulp inside a tooth is inflamed, people often cannot tell which tooth hurts, or even whether it is an upper or a lower tooth.",
+    "mechanism": "After a nerve has been strongly stimulated for a long time, the nerve cells in the spinal cord and brain that handle pain become easier to excite. Doctors call this central sensitization. The pain can then cover a wider area than the spot first affected. Spreading pain is different from radiating pain. Radiating pain travels far along one nerve, like a line. Spreading pain fans out from one place over the area around it.",
+    "examples": [
+      "Inflamed tooth pulp, or pulpitis (hard to tell which tooth hurts)",
+      "Pain that covers a larger and larger area after nerve damage"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Pulpitis",
+        "url": "https://www.msdmanuals.com/professional/dental-disorders/common-dental-disorders/pulpitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      }
+    ]
+  },
+  "tenderness": {
+    "name": "Tenderness",
+    "plain": {
+      "short": "Hurts when pressed",
+      "card": [
+        "Press on one spot",
+        "and it really hurts"
+      ]
+    },
+    "definition": "Pain that appears when a doctor presses on a spot with their hand. It is a sign found during an examination, and the tender spot is usually right over the organ that has the problem.",
+    "mechanism": "In tissue that is inflamed, swollen or injured, inflammatory substances make the pain nerve endings more sensitive, so they fire more easily. Pressing puts force on that tissue and brings out the pain. Because the tender spot is usually on the body surface over the affected organ, doctors use it to work out where the problem is. An example is tenderness at McBurney's point in the lower right abdomen in acute appendicitis.",
+    "examples": [
+      "Acute appendicitis (tender at McBurney's point in the lower right abdomen)",
+      "Acute viral hepatitis (tender over the liver)",
+      "Chest wall problems such as costochondritis (one spot on the chest wall hurts when pressed)",
+      "Kidney stones (tender at the side of the lower back)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Urinary Calculi",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+      }
+    ]
+  },
+  "rebound-tenderness": {
+    "name": "Rebound tenderness",
+    "plain": {
+      "short": "Hurts more on release",
+      "card": [
+        "Pressing hurts",
+        "letting go hurts more"
+      ]
+    },
+    "definition": "A doctor presses slowly into the abdomen and then lets go suddenly. If the moment of release hurts more than the pressing did, this is called rebound tenderness. Pain while pressing is called tenderness. The two are not the same thing.",
+    "mechanism": "The inner surface of the abdominal wall is lined by a thin layer called the peritoneum (the parietal peritoneum). When it is inflamed, it is very sensitive to stretching and movement. When the hand is released suddenly, the abdominal wall springs back and moves the inflamed lining with it, so the pain is worst at the moment of release. Rebound tenderness suggests the peritoneum is irritated and is common in conditions such as acute appendicitis. But having no rebound tenderness does not rule out appendicitis.",
+    "examples": [
+      "Acute appendicitis (at McBurney's point in the lower right abdomen)",
+      "Peritonitis (inflamed abdominal lining) from a hole in the stomach or bowel"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Blumberg's sign",
+        "url": "https://en.wikipedia.org/wiki/Blumberg%27s_sign"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+      }
+    ]
+  },
+  "percussion-tenderness": {
+    "name": "Percussion tenderness",
+    "plain": {
+      "short": "Hurts when tapped",
+      "card": [
+        "A gentle tap",
+        "hurts deep inside"
+      ]
+    },
+    "definition": "Pain deep inside that appears when a doctor lays one hand flat on an area and gently taps the back of that hand with the other fist. The place checked most often is on the back, between the lowest rib and the spine (the costovertebral angle). This is also called tenderness over the kidney area.",
+    "mechanism": "The kidney lies just under the costovertebral angle. When the kidney is inflamed, or swollen because the urinary tract is blocked, the force of the tap reaches the kidney and causes pain. Doctors usually press lightly with their fingers first, and switch to tapping only if pressing does not bring out pain. This sign is not only found in kidney disease. It can also appear with other problems, such as an inflamed appendix lying behind the start of the large intestine. So it can only be used as a clue.",
+    "examples": [
+      "Acute kidney infection (acute pyelonephritis)",
+      "Kidney or ureter stones"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Costovertebral angle tenderness",
+        "url": "https://en.wikipedia.org/wiki/Costovertebral_angle_tenderness"
+      },
+      {
+        "title": "Wikipedia: Costovertebral angle",
+        "url": "https://en.wikipedia.org/wiki/Costovertebral_angle"
+      },
+      {
+        "title": "MSD Manual Professional Version: Urinary Calculi",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+      }
+    ]
+  },
+  "colic": {
+    "name": "Colicky pain",
+    "plain": {
+      "short": "Comes in waves",
+      "card": [
+        "Wave after wave",
+        "tightens, then lets go"
+      ]
+    },
+    "definition": "Severe pain that comes in waves. Each wave builds from mild to a peak, then slowly fades, and after a short break it comes back. The classic example is renal colic, caused by a kidney stone stuck in the ureter (the tube from the kidney to the bladder).",
+    "mechanism": "When a stone is stuck in the ureter, urine cannot drain, so the ureter above it and the kidney are stretched. Pain from internal organs mainly responds to stretching and muscle contraction. The pain peaks each time the wall of the tube squeezes hard, and eases between squeezes. A blocked bowel is similar. The bowel above the blockage is stretched by food, fluid and gas, and the pain rises and falls in waves. In the end it may become constant.",
+    "examples": [
+      "Kidney stone pain from stones in the kidney or ureter (renal colic), running from the side of the lower back to the lower abdomen and groin",
+      "Blocked bowel, or bowel obstruction (belly pain that rises and falls, with bloating)",
+      "Gallstone attack (biliary colic)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Urinary Calculi",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+      },
+      {
+        "title": "NHS: Kidney stones, symptoms",
+        "url": "https://www.nhs.uk/conditions/kidney-stones/symptoms/"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Intestinal Obstruction",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/intestinal-obstruction"
+      }
+    ]
+  },
+  "distending-pain": {
+    "name": "Distending pain",
+    "plain": {
+      "short": "Bloated, swollen ache",
+      "card": [
+        "Full and bloated",
+        "like being stretched"
+      ]
+    },
+    "definition": "A heavy ache that pushes outward from inside, often with a feeling of fullness. It is hard to say which exact point hurts most.",
+    "mechanism": "A hollow organ such as the bowel fills with gas, fluid or food, or an organ such as the liver swells, and the organ is stretched. Pain from internal organs is very sensitive to stretching. The pain it sends is usually deep, vague and dull, and often comes with nausea.",
+    "examples": [
+      "Acute viral hepatitis (pain over the liver in the upper right abdomen; the liver may be enlarged)",
+      "Blocked bowel, or bowel obstruction (swollen belly with pain)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Intestinal Obstruction",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/intestinal-obstruction"
+      }
+    ]
+  },
+  "stabbing-pain": {
+    "name": "Stabbing pain",
+    "plain": {
+      "short": "Like a needle jab",
+      "card": [
+        "Sharp little jabs",
+        "again and again"
+      ]
+    },
+    "definition": "Pain like being jabbed with a needle. It covers a small area, comes and goes quickly, and can repeat jab after jab.",
+    "mechanism": "Sudden pain near the surface of the body is carried to the brain mainly by fast nerve fibers, so the spot is clear and the pain comes and goes quickly. When the pleura (the thin lining around the lungs) is inflamed, every breath in and every cough brings a sharp jab of pain. Sharp chest pain that lasts only a few seconds and comes and goes is rarely caused by a serious illness. But call emergency services or go to the emergency department if chest pain comes on suddenly and lasts more than 15 minutes, spreads to the arm or jaw, or comes with difficulty breathing.",
+    "examples": [
+      "Pleurisy (chest pain when breathing in or coughing)",
+      "Viral pleurisy",
+      "Shingles (prickling skin before the rash appears)"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pleurisy",
+        "url": "https://www.nhs.uk/conditions/pleurisy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Viral Pleuritis",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pleural-and-mediastinal-disorders/viral-pleuritis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shingles",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      }
+    ]
+  },
+  "burning-pain": {
+    "name": "Burning pain",
+    "plain": {
+      "short": "Feels like it's on fire",
+      "card": [
+        "Like being burned",
+        "hot and stinging"
+      ]
+    },
+    "definition": "A hot, stinging pain, like being burned, scalded or hurt by acid.",
+    "mechanism": "There are two common sources. One is the digestive tract. When stomach acid flows back up into the esophagus (food pipe), or when there is an ulcer in the stomach or duodenum, there is a burning pain in the upper abdomen or behind the breastbone. Eating or taking antacids often relieves it. The other is damage to a nerve itself. The damaged nerve sends abnormal pain signals on its own, so it burns even with nothing touching it, often with pins and needles.",
+    "examples": [
+      "Acid reflux, or GERD (heartburn rising from the upper abdomen toward the throat)",
+      "Stomach or duodenal ulcer, or peptic ulcer (burning pain in the upper abdomen)",
+      "Diabetic nerve damage (diabetic peripheral neuropathy)",
+      "Nerve pain after shingles (postherpetic neuralgia)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      },
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      }
+    ]
+  },
+  "dull-pain": {
+    "name": "Dull pain",
+    "plain": {
+      "short": "A heavy, dull ache",
+      "card": [
+        "Heavy and dull",
+        "hard to pin down"
+      ]
+    },
+    "definition": "Pain that is not sharp but heavy and dull. It covers a fairly large area, and you cannot say exactly which point hurts.",
+    "mechanism": "This kind of pain mostly comes from deep muscles, the lining of the bones or internal organs. It is carried mainly by slow, thin nerve fibers, so it builds slowly, lasts a long time and is hard to locate. Pain from internal organs often comes with nausea. It is sometimes felt deep in the lower back, where its exact location is hard to pin down.",
+    "examples": [
+      "Strained or overworked lower back muscles",
+      "Constant pain deep in the lower back from kidney stones or pancreatitis",
+      "Early appendicitis (vague pain around the belly button)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Low Back Pain",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+      }
+    ]
+  },
+  "sharp-pain": {
+    "name": "Sharp pain",
+    "plain": {
+      "short": "Like a knife cut",
+      "card": [
+        "Sharp and intense",
+        "you can point to it"
+      ]
+    },
+    "definition": "Pain that is sharp, intense and clearly bounded, also described as cutting, like a knife. People can usually point to where it hurts.",
+    "mechanism": "Skin, the lining of the bones and the lining of the inner abdominal wall (the peritoneum) have many pain nerve endings. Sudden, intense pain is carried to the brain mainly by fast nerve fibers, so its location is clear. Abdominal pain that starts suddenly and is severe from the start should raise the possibility of a hole (perforation) in the stomach or bowel. Stomach acid or bowel contents leak into the abdomen and directly irritate the peritoneum, and the pain quickly spreads across the whole abdomen. For severe abdominal pain, call emergency services or go to the emergency department.",
+    "examples": [
+      "Perforated stomach or duodenal ulcer (sudden severe pain in the upper abdomen that quickly spreads across the whole abdomen)",
+      "A cut to the skin",
+      "Collapsed lung, or pneumothorax (pain on one side of the chest, worse when breathing in)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ]
+  },
+  "tearing-pain": {
+    "name": "Tearing pain",
+    "plain": {
+      "short": "Like being torn open",
+      "card": [
+        "Sudden and ripping",
+        "extremely severe"
+      ]
+    },
+    "definition": "Sudden, severe pain that feels like something inside the body is being torn apart. It is usually in the front of the chest or in the back between the shoulder blades. The classic cause is aortic dissection, a tear in the wall of the body's main artery.",
+    "mechanism": "A tear opens in the inner lining of the aorta. Blood rushes into the layers of the artery wall and splits the wall apart along the length of the vessel. As the split extends, the pain often moves with it from where it started to other places. Aortic dissection is an emergency. If you have this kind of pain, call emergency services right away.",
+    "examples": [
+      "Aortic dissection (sudden severe pain in the front of the chest or between the shoulder blades, which can move as the tear extends)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Aortic Dissection",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      }
+    ]
+  },
+  "throbbing-pain": {
+    "name": "Throbbing pain",
+    "plain": {
+      "short": "Pounds like a pulse",
+      "card": [
+        "Thump, thump, thump",
+        "like a heartbeat"
+      ]
+    },
+    "definition": "Pain that comes in beats, also called pounding pain. Many people feel it beats along with their pulse. Migraine is the classic example.",
+    "mechanism": "The traditional explanation is that the beating feeling comes from blood vessels in the head pulsing with each heartbeat. During a migraine attack, the trigeminal nerve system is activated and releases substances that cause painful inflammation of the blood vessels inside the skull and of the meninges (the membranes around the brain). However, a small study found that the beats patients felt were slower than their actual heart rate and not in step with it. The rhythm may come from the brain itself, and the exact cause is still unknown.",
+    "examples": [
+      "Migraine (often in the forehead and temples, made worse by everyday activity)",
+      "Phantom limb pain (some people describe it as throbbing)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Migraine",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/migraine"
+      },
+      {
+        "title": "Mo J, Maizels M, Ding M, Ahn AH. Does throbbing pain have a brain signature? Pain (2013)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679361"
+      },
+      {
+        "title": "MSD Manual Professional Version: Pain Following Amputation",
+        "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/pain-following-amputation"
+      }
+    ]
+  },
+  "lancinating-pain": {
+    "name": "Lancinating pain",
+    "plain": {
+      "short": "Like an electric shock",
+      "card": [
+        "A sudden jolt",
+        "gone in a flash"
+      ]
+    },
+    "definition": "Severe pain that shoots through like an electric shock. It comes on suddenly and goes quickly. The classic example is trigeminal neuralgia. Chewing, brushing your teeth or smiling can set it off, and each attack lasts from a few seconds to 2 minutes.",
+    "mechanism": "After a nerve is pressed on or damaged, it becomes oversensitive. The number of ion channels on the nerve rises abnormally, so a slight stimulus can make it fire a burst of strong signals. A common cause of trigeminal neuralgia is a blood vessel inside the skull pressing on the root of the trigeminal nerve. One view is that long-term pressure damages the insulating layer around the nerve (the myelin sheath), but the exact mechanism is not clear.",
+    "examples": [
+      "Trigeminal neuralgia (face pain, most often around the upper jaw)",
+      "Other kinds of nerve pain (neuropathic pain)",
+      "Shooting pains in phantom limb pain"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Trigeminal Neuralgia",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/trigeminal-neuralgia"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      },
+      {
+        "title": "Wikipedia: Phantom pain",
+        "url": "https://en.wikipedia.org/wiki/Phantom_pain"
+      }
+    ]
+  },
+  "crushing-pain": {
+    "name": "Crushing pain",
+    "plain": {
+      "short": "Squeezing pressure",
+      "card": [
+        "A weight on the chest",
+        "tight, hard to breathe"
+      ]
+    },
+    "definition": "A heavy, tight pain in the chest, as if a heavy weight were pressing on it or a band were squeezing it. Some people would not call it pain at all and only feel pressure, tightness or heaviness.",
+    "mechanism": "When the coronary arteries that supply the heart become narrow, the blood and oxygen the heart needs for its work can exceed what the arteries can deliver. Heart muscle that is short of blood (ischemia) hurts in this way. Pain nerves from the heart overlap with nerves from the arm, jaw and other areas in the nerve ganglia beside the spinal cord, so the pain often spreads to the left shoulder, the inner arm, the jaw or the back. Stable angina is usually brought on by activity, lasts a few minutes and eases with rest. The pain of a heart attack is worse and lasts longer, and does not ease with rest or with nitroglycerin under the tongue. Call emergency services right away.",
+    "examples": [
+      "Stable angina (brought on by activity, lasts a few minutes, eases with rest)",
+      "Heart attack, or acute myocardial infarction (worse and longer, does not ease with rest)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Stable Angina",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Unstable Angina)",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      }
+    ]
+  },
+  "vague-pain": {
+    "name": "Vague pain",
+    "plain": {
+      "short": "Mild, low-level ache",
+      "card": [
+        "Faint and nagging",
+        "bearable, on and off"
+      ]
+    },
+    "definition": "A mild, bearable, faint pain. It can come and go, or be there for a long time.",
+    "mechanism": "This kind of pain mostly comes from internal organs or deep tissues and is carried to the brain by slow, thin nerve fibers. It feels slow, dull and steady, and its location is hard to pin down. Mild pain does not mean a mild illness. See a doctor promptly if a faint ache comes with fever, weight loss, pain that wakes you at night, vomiting blood or blood in your stool, or yellowing of the skin and the whites of the eyes.",
+    "examples": [
+      "Stomach or duodenal ulcer, or peptic ulcer (faint ache in the upper abdomen that may ease after eating or taking antacids)",
+      "Irritable bowel syndrome, or IBS (repeated belly pain, often with changes in bowel habits)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Chronic Abdominal Pain and Recurring Abdominal Pain",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/chronic-abdominal-pain-and-recurring-abdominal-pain"
+      }
+    ]
+  },
+  "aching-pain": {
+    "name": "Aching pain",
+    "plain": {
+      "short": "Sore and heavy",
+      "card": [
+        "Sore, heavy muscles",
+        "worse when you move"
+      ]
+    },
+    "definition": "A sore, heavy pain in the muscles. It gets more noticeable when you move, stretch or press on the muscle, and is milder when you keep still.",
+    "mechanism": "Unfamiliar or excessive exercise, especially movements where a muscle works while being lengthened, causes tiny injuries in the muscle. Inflammation follows and activates pain nerve endings. This soreness builds gradually over the first day after exercise, is worst 1 to 3 days after, and fades within about a week. It used to be blamed on a buildup of lactic acid, but that idea has been largely disproved. Infections such as flu can also cause aching muscles all over the body, most noticeable in the back and legs.",
+    "examples": [
+      "Sore muscles in the days after exercise, known as delayed onset muscle soreness (for example, the back of the thigh)",
+      "Aching muscles all over during flu"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Delayed onset muscle soreness",
+        "url": "https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Influenza (Flu)",
+        "url": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/influenza-flu"
+      }
+    ]
+  },
+  "migratory-shifting-pain": {
+    "name": "Migratory pain",
+    "plain": {
+      "short": "Moved to a new spot",
+      "card": [
+        "Started somewhere else",
+        "then moved and stayed"
+      ]
+    },
+    "definition": "Pain first appears in one place, then a few hours later moves to another place and stays there. Acute appendicitis is the classic example. Pain starts around the belly button or in the upper abdomen, then moves to the lower right abdomen.",
+    "mechanism": "When the appendix first becomes inflamed, it is blocked and stretched from inside. This kind of pain from an internal organ is hard to locate and is felt around the belly button. As the inflammation gets worse, it irritates the peritoneum, the lining of the inner abdominal wall, in the lower right abdomen. Pain from this lining is easy to locate and sharp, so the pain settles in the lower right abdomen and gets worse with coughing or moving. But more than half of people do not have this typical pattern, and the absence of this shift does not rule out appendicitis.",
+    "examples": [
+      "Acute appendicitis (moves from around the belly button or the upper abdomen to the lower right abdomen)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ]
+  },
+  "wandering-pain": {
+    "name": "Wandering pain",
+    "plain": {
+      "short": "Keeps moving around",
+      "card": [
+        "One spot gets better",
+        "then another hurts"
+      ]
+    },
+    "definition": "Pain moves between several joints or areas. As one place gets better, another starts to hurt, and there is no fixed location.",
+    "mechanism": "This is most common with inflammation or infection that affects the whole body through the immune system. Take rheumatic fever as an example. Two to three weeks after a strep throat infection, the immune system's response to the bacteria mistakenly attacks the lining of the person's own joints (the synovium). Inflammation appears in one joint after another. As it settles in one joint, it shows up in another. This is different from migratory pain, which moves only once and then stays put.",
+    "examples": [
+      "Rheumatic fever (large joints such as the ankles, knees, elbows and wrists hurt in turn)",
+      "Gonorrhea that has spread through the body (disseminated gonococcal infection)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Rheumatic Fever",
+        "url": "https://www.msdmanuals.com/professional/pediatrics/miscellaneous-bacterial-infections-in-infants-and-children/rheumatic-fever"
+      },
+      {
+        "title": "MSD Manual Professional Version: Pain in Multiple Joints",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/pain-in-and-around-joints/pain-in-multiple-joints"
+      }
+    ]
+  },
+  "traction-pain": {
+    "name": "Traction pain",
+    "plain": {
+      "short": "Hurts when stretched",
+      "card": [
+        "Pulled or stretched",
+        "and it starts to hurt"
+      ]
+    },
+    "definition": "Pain that appears or gets worse when a nerve or tissue is stretched or pulled.",
+    "mechanism": "A nerve root that is pressed on or irritated hurts when it is stretched. Doctors use stretching movements on purpose to bring this pain out. The person lies on their back and the doctor slowly lifts their straightened leg. If pain shoots down the back of the thigh to below the knee, it suggests a nerve root in the lower back is irritated. This is called the straight leg raise test. Straightening the knee while sitting can bring out similar pain.",
+    "examples": [
+      "Slipped disc in the lower back (back and leg pain gets worse when the straight leg is raised)",
+      "Slipped disc in the upper part of the lower back (pain in the front of the thigh during the femoral nerve stretch test)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Lumbar Disc Herniation",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
+      }
+    ]
+  },
+  "cramping-pain": {
+    "name": "Cramping pain",
+    "plain": {
+      "short": "Like a muscle cramp",
+      "card": [
+        "Clenches up hard",
+        "all of a sudden"
+      ]
+    },
+    "definition": "Severe pain caused by a muscle suddenly tightening on its own, commonly called a cramp. It does not last long, and the pain eases once the muscle relaxes.",
+    "mechanism": "Muscles such as the calf can tighten suddenly because of exercise, dehydration, or low levels of calcium, potassium or magnesium in the blood. This usually happens during or after exercise, or at night during sleep. Smooth muscle such as the womb (uterus) can also cramp. With period pain, prostaglandins made by the lining of the womb make it contract strongly and reduce its blood flow. This causes cramping pain in the lower abdomen that can spread to the lower back and thighs.",
+    "examples": [
+      "Calf cramps at night",
+      "Cramps during or after exercise",
+      "Ordinary period pain, or primary dysmenorrhea (cramping pain in the lower abdomen)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Muscle Cramps",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/symptoms-of-neurologic-disorders/muscle-cramps"
+      },
+      {
+        "title": "MSD Manual Professional Version: Dysmenorrhea",
+        "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea"
+      }
+    ]
+  },
+  "neuropathic-pain": {
+    "name": "Neuropathic pain",
+    "plain": {
+      "short": "Burning and tingling",
+      "card": [
+        "Burning, prickling",
+        "sometimes like a shock"
+      ]
+    },
+    "definition": "Pain caused by damage to or disease of the nerves themselves, also called nerve pain. It often comes with burning, electric shock-like or tingling feelings. The damage can be in the nerves that run through the body (peripheral nerves) or in the spinal cord and brain.",
+    "mechanism": "After a nerve is damaged, the number of ion channels on it rises abnormally, and the damaged nerve sends pain signals on its own. These ongoing abnormal signals make the pain pathways in the spinal cord and brain oversensitive, so things that normally do not hurt start to hurt, and the painful area can grow. The pain often continues after the original illness has healed.",
+    "examples": [
+      "Diabetic nerve damage, or diabetic peripheral neuropathy (burning feet)",
+      "Nerve pain after shingles (postherpetic neuralgia)",
+      "Central pain after a stroke",
+      "Phantom limb pain"
+    ],
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      }
+    ]
+  },
+  "allodynia": {
+    "name": "Allodynia",
+    "plain": {
+      "short": "Even a light touch hurts",
+      "card": [
+        "A light touch",
+        "is enough to hurt"
+      ]
+    },
+    "definition": "Something that would normally never hurt, such as a light touch, clothes rubbing on the skin, or something slightly warm or cool, now causes pain. It is also called touch-evoked pain.",
+    "mechanism": "Once the nervous system has become sensitized, the nerve cells in the spinal cord and brain that process sensation become overexcited, and signals that would not normally cause pain are treated as pain. What changes here is the kind of sensation, from feeling a touch to feeling pain. This differs from hyperalgesia, where something that already hurts hurts more.",
+    "examples": [
+      "Shingles (a light touch on the rash causes severe pain)",
+      "Migraine",
+      "Fibromyalgia",
+      "Complex regional pain syndrome"
+    ],
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "Wikipedia: Allodynia",
+        "url": "https://en.wikipedia.org/wiki/Allodynia"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shingles",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      }
+    ]
+  },
+  "hyperalgesia": {
+    "name": "Hyperalgesia",
+    "plain": {
+      "short": "Pain is turned up",
+      "card": [
+        "Used to hurt a little",
+        "now it hurts a lot"
+      ]
+    },
+    "definition": "Something that would normally hurt now causes more pain than usual. The kind of sensation is the same, just amplified.",
+    "mechanism": "After tissue is injured or inflamed, inflammatory substances such as prostaglandins lower the trigger threshold of pain nerve endings. Ongoing pain signals also amplify transmission in the spinal cord. When the injured area itself becomes more sensitive, this is called primary hyperalgesia. When uninjured tissue around it also becomes more sensitive, this is called secondary hyperalgesia. Long-term use of opioid painkillers can also cause hyperalgesia.",
+    "examples": [
+      "Skin after a burn or other injury",
+      "Inflamed tissue",
+      "Increased pain sensitivity after long-term opioid use (opioid-induced hyperalgesia)"
+    ],
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "Wikipedia: Hyperalgesia",
+        "url": "https://en.wikipedia.org/wiki/Hyperalgesia"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      }
+    ]
+  },
+  "phantom-limb-pain": {
+    "name": "Phantom limb pain",
+    "plain": {
+      "short": "Pain in a missing limb",
+      "card": [
+        "A removed arm or leg",
+        "still seems to hurt"
+      ]
+    },
+    "definition": "Pain felt after an amputation in the part of the limb that is no longer there. The pain is real. The word phantom refers only to where it is felt.",
+    "mechanism": "The exact mechanism is still unclear, and both the nerves in the body and the brain and spinal cord may play a part. The cut ends of nerves can grow small lumps of nerve tissue (neuromas) that send signals on their own. The area of the brain that used to handle the limb can be taken over by neighboring areas, and the more marked this reorganization is, the worse the pain tends to be. The pain often comes in bouts and is described as pricking, shooting, throbbing, burning or squeezing.",
+    "examples": [
+      "After a leg amputation, feeling pain in a foot that is no longer there",
+      "After an arm amputation, feeling that a hand that is no longer there is being squeezed"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Pain Following Amputation",
+        "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/pain-following-amputation"
+      },
+      {
+        "title": "Wikipedia: Phantom pain",
+        "url": "https://en.wikipedia.org/wiki/Phantom_pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      }
+    ]
+  }
+}

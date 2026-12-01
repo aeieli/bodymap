@@ -1,0 +1,925 @@
+{
+  "blood-pressure": {
+    "name": "Blood pressure",
+    "unit": "mmHg",
+    "standard": "Bands follow the office blood pressure grades in China's 2024 hypertension guideline (Guidelines for the Prevention and Treatment of Hypertension in China, 2024 revision). The low blood pressure band uses the cutoff the American Heart Association commonly uses. The hypertensive emergency band follows what the Chinese guideline and the American Heart Association both say.",
+    "bands": [
+      {
+        "label": "Low blood pressure",
+        "range": "Systolic < 90 or diastolic < 60",
+        "feelings": [
+          "Dizziness",
+          "Nausea",
+          "Feeling weak or tired",
+          "Fainting",
+          "Headache",
+          "Blurred vision",
+          "A racing or pounding heart (palpitations)",
+          "Aching neck or back",
+          "Confusion"
+        ]
+      },
+      {
+        "label": "Normal blood pressure",
+        "range": "Systolic < 120 and diastolic < 80",
+        "feelings": [
+          "Usually nothing you can feel"
+        ]
+      },
+      {
+        "label": "High-normal",
+        "range": "Systolic 120–139 and/or diastolic 80–89",
+        "feelings": [
+          "Usually nothing you can feel"
+        ]
+      },
+      {
+        "label": "Grade 1 high blood pressure (mild)",
+        "range": "Systolic 140–159 and/or diastolic 90–99",
+        "feelings": [
+          "Usually nothing you can feel",
+          "A few people get headaches, blurred vision or chest pain"
+        ]
+      },
+      {
+        "label": "Grade 2 high blood pressure (moderate)",
+        "range": "Systolic 160–179 and/or diastolic 100–109",
+        "feelings": [
+          "Usually nothing you can feel",
+          "A few people get headaches, blurred vision or chest pain"
+        ]
+      },
+      {
+        "label": "Grade 3 high blood pressure (severe)",
+        "range": "Systolic ≥ 180 and/or diastolic ≥ 110",
+        "feelings": [
+          "You may feel nothing",
+          "Headache",
+          "Tight chest",
+          "Nosebleed",
+          "Restlessness or agitation"
+        ]
+      },
+      {
+        "label": "Hypertensive emergency",
+        "range": "A sudden, marked rise in blood pressure (usually systolic > 180 and/or diastolic > 120) together with the symptoms below",
+        "feelings": [
+          "Headache",
+          "Chest pain",
+          "Back pain",
+          "Shortness of breath",
+          "Numbness or weakness",
+          "Changes in vision",
+          "Difficulty speaking",
+          "Nausea and vomiting",
+          "Confusion or seizures"
+        ]
+      }
+    ],
+    "notes": [
+      "How China's guideline diagnoses high blood pressure: without blood pressure medicine, office readings of 140/90 or higher on 3 different days; or an average home reading of 135/85 or higher over 5–7 days in a row; or a 24-hour ambulatory average of 130/80 or higher (daytime 135/85 or higher, nighttime 120/70 or higher). Any of the three methods can be the basis for a diagnosis.",
+      "When your systolic and diastolic readings fall in different grades, the higher grade counts.",
+      "People already diagnosed with high blood pressure who take blood pressure medicine still count as having high blood pressure, even when their readings are below the cutoffs above.",
+      "How to measure: sit quietly and rest for at least 5 minutes, then measure on the upper arm with the arm at heart level. Use an upper-arm electronic blood pressure monitor that has been validated for accuracy. The guideline does not recommend mercury monitors.",
+      "Take 2 readings 30–60 seconds apart and use the average. If the two differ by more than 10 mmHg, take a third and use the average of all 3. The first time, measure both arms. After that, measure the arm that gave the higher reading.",
+      "Use a large cuff if your upper arm is more than 32 cm around, and a small cuff if it is less than 24 cm.",
+      "Older people, people with diabetes and people who often feel dizzy when they stand up should also measure their blood pressure standing, 1 minute and 3 minutes after getting up.",
+      "Low blood pressure on standing (orthostatic hypotension): within 3 minutes of moving from lying or sitting to standing, systolic pressure falls by more than 20 mmHg or diastolic by more than 10 mmHg. After you stand up you feel dizzy, your vision goes dark or blurry, and it eases when you lie down.",
+      "If a reading is over 180/120, wait 1 minute and measure again. If it is still that high and you have chest pain, shortness of breath, back pain, numbness or weakness, changes in vision or difficulty speaking, call emergency services now. If you have none of these symptoms, see a doctor as soon as possible.",
+      "An occasional low reading with no symptoms is usually nothing to worry about. If you have symptoms such as dizziness or nausea, see a doctor and write down when the symptoms happen.",
+      "The American Heart Association (ACC/AHA) uses a different set of categories, with lower cutoffs than China's: normal < 120/80; elevated 120–129/< 80; stage 1 130–139 or 80–89; stage 2 ≥ 140 or ≥ 90. The bands on this page do not use these categories.",
+      "Treatment targets in China's guideline: for most patients, bring office blood pressure below 140/90, and further below 130/80 if they can tolerate it."
+    ],
+    "devices": [
+      {
+        "name": "Upper-arm electronic blood pressure monitor",
+        "feature": "Measures systolic pressure, diastolic pressure and pulse rate",
+        "notes": "China's guideline recommends an upper-arm electronic monitor validated for accuracy, for readings at the clinic and at home."
+      },
+      {
+        "name": "HUAWEI WATCH D2",
+        "feature": "An airbag built into the strap measures blood pressure at the wrist, either as a single reading or at set times over 24 hours",
+        "notes": "Registered in China as a Class II medical device (Guangdong registration 20242071034), for people aged 18 and over, measuring at rest. Hold the standard posture and stay still while it measures. A wrist circumference outside 13.0–21.0 cm may affect accuracy. People with an irregular heartbeat (arrhythmia), hardened arteries (arteriosclerosis), diabetes, kidney disease or similar conditions should ask a doctor before using it."
+      },
+      {
+        "name": "Samsung Galaxy Watch (Samsung Health Monitor blood pressure feature)",
+        "feature": "Measures blood pressure with the watch; readings depend on calibration with a cuff",
+        "notes": "Calibrate it with an upper-arm cuff when you first use it and every 28 days after that, by taking 3 cuff readings within 30 minutes and entering them in the app. Needs a phone running Android 12 or later. Samsung states it is not meant for diagnosing disease."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Hypertension notifications",
+        "notes": "Does not measure blood pressure. It uses data from the optical heart sensor to look for signs of long-term high blood pressure over 30-day periods, and sends a notification when it finds them. After a notification, it prompts you to log readings with a third-party cuff blood pressure monitor for 7 days and then talk to a doctor. Needs Series 9, Ultra 2 or a newer model (SE is not supported), and users who are 22 or older, not diagnosed with high blood pressure and not pregnant. Not everyone with high blood pressure will get a notification. The feature is not available in mainland China: Apple's feature availability page does not list mainland China, and the mainland China model comparison page does not include the feature (checked December 2026)."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Guidelines for the Prevention and Treatment of Hypertension in China (2024 Revision) (Chinese Journal of Hypertension 2024;32(7), slide version of the guideline)",
+        "url": "https://umed.oss-cn-hangzhou.aliyuncs.com/other/guideline_2024.pdf"
+      },
+      {
+        "title": "Xinhua: Guidelines for the Prevention and Treatment of Hypertension in China (2024 Revision) officially released",
+        "url": "https://www.news.cn/health/20240812/32ac2d4a596d4efa91f468040022103d/c.html"
+      },
+      {
+        "title": "American Heart Association: Understanding Blood Pressure Readings",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings"
+      },
+      {
+        "title": "American Heart Association: Low Blood Pressure - When Blood Pressure Is Too Low",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/low-blood-pressure-when-blood-pressure-is-too-low"
+      },
+      {
+        "title": "MSD Manual Professional Edition: Orthostatic Hypotension",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/orthostatic-hypotension"
+      },
+      {
+        "title": "MSD Manual Consumer Version: High Blood Pressure",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure"
+      },
+      {
+        "title": "NHS: High blood pressure (hypertension)",
+        "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
+      },
+      {
+        "title": "Apple Support: Hypertension notifications on Apple Watch",
+        "url": "https://support.apple.com/117296"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      },
+      {
+        "title": "Huawei: HUAWEI WATCH D2 wrist blood pressure monitor",
+        "url": "https://consumer.huawei.com/cn/wearables/watch-d2/"
+      },
+      {
+        "title": "Samsung US Support: Galaxy Watch blood pressure measurement",
+        "url": "https://www.samsung.com/us/support/answer/ANS10010530/"
+      }
+    ]
+  },
+  "heart-rate": {
+    "name": "Heart rate",
+    "unit": "bpm",
+    "standard": "Bands follow the adult resting heart rate range from MedlinePlus (US National Library of Medicine): 60–100 beats per minute, and 40–60 for well-trained athletes. The cutoffs for fast and slow match the American Heart Association's.",
+    "bands": [
+      {
+        "label": "Slow resting heart rate (non-athletes)",
+        "range": "Under 60 at rest",
+        "feelings": [
+          "Feeling weak or tired",
+          "Dizziness",
+          "Confusion",
+          "Fainting or nearly fainting",
+          "Shortness of breath",
+          "Getting tired easily during exercise",
+          "Chest pain"
+        ]
+      },
+      {
+        "label": "Well-trained athletes",
+        "range": "40–60 at rest",
+        "feelings": [
+          "Usually nothing you can feel"
+        ]
+      },
+      {
+        "label": "Normal resting heart rate (adults)",
+        "range": "60–100 at rest",
+        "feelings": [
+          "Usually nothing you can feel"
+        ]
+      },
+      {
+        "label": "Fast resting heart rate",
+        "range": "Over 100 at rest",
+        "feelings": [
+          "A very fast heartbeat, which may come in bursts",
+          "A fluttering or pounding feeling in the chest",
+          "A strong pulse you can notice in the neck",
+          "Feeling weak or tired",
+          "Chest discomfort",
+          "Difficulty breathing",
+          "Dizziness",
+          "Sweating",
+          "Fainting or nearly fainting",
+          "Nausea"
+        ]
+      }
+    ],
+    "notes": [
+      "Rest for at least 10 minutes before you check your resting heart rate.",
+      "Where to feel your pulse: on the palm side of the wrist, just below the base of the thumb, or in the soft hollow beside the Adam's apple. Press flat with your index and middle fingers and count for a full minute, or count for 30 seconds and multiply by 2.",
+      "Sit or lie down before you feel the pulse in your neck, and press on only one side at a time. Pressing both sides at once reduces blood flow to the head.",
+      "Your heart rate can drop below 60 while you sleep. Athletes and people who exercise regularly may also have a resting heart rate below 60.",
+      "See a doctor if your resting heart rate stays too fast or too slow, or your pulse is irregular.",
+      "If you have chest pain, chest tightness or pressure in your chest, do not wait for a watch alert. Call emergency services now."
+    ],
+    "devices": [
+      {
+        "name": "Feeling your pulse with your fingers",
+        "feature": "Count the pulse on the thumb side of the wrist or the side of the neck",
+        "notes": "Sit quietly for 10 minutes first, then count for a full minute, or count for 30 seconds and multiply by 2. When you use the neck, press on only one side at a time."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Heart Rate app and high and low heart rate notifications",
+        "notes": "You can set your own high and low heart rate thresholds, and the watch alerts you when your heart rate stays above or below them. Needs Series 1 or a newer model, and age 13 or older. You will not get these alerts while Low Power Mode is on. Apple Watch cannot detect a heart attack."
+      },
+      {
+        "name": "Fingertip pulse oximeter",
+        "feature": "Shows your pulse rate while it measures blood oxygen",
+        "notes": "The number it shows is the count of pulse beats."
+      }
+    ],
+    "sources": [
+      {
+        "title": "MedlinePlus: Pulse",
+        "url": "https://medlineplus.gov/ency/article/003399.htm"
+      },
+      {
+        "title": "American Heart Association: Tachycardia - Fast Heart Rate",
+        "url": "https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate"
+      },
+      {
+        "title": "American Heart Association: Bradycardia - Slow Heart Rate",
+        "url": "https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/bradycardia--slow-heart-rate"
+      },
+      {
+        "title": "Apple Support: Heart health notifications on your Apple Watch",
+        "url": "https://support.apple.com/en-us/120276"
+      },
+      {
+        "title": "MedlinePlus: Pulse Oximetry",
+        "url": "https://medlineplus.gov/lab-tests/pulse-oximetry/"
+      }
+    ]
+  },
+  "heart-rhythm": {
+    "name": "Heart rhythm (atrial fibrillation)",
+    "unit": "Rhythm result (sinus rhythm / AFib / inconclusive)",
+    "standard": "Bands use the result categories of the Apple Watch ECG app (sinus rhythm, atrial fibrillation) and the symptoms and emergency advice on the NHS atrial fibrillation page.",
+    "bands": [
+      {
+        "label": "Sinus rhythm (normal rhythm)",
+        "range": "Regular heartbeat, heart rate 50–100 bpm",
+        "feelings": [
+          "Usually nothing you can feel"
+        ]
+      },
+      {
+        "label": "Atrial fibrillation (AFib)",
+        "range": "Irregular heartbeat; the ECG app reports AFib",
+        "feelings": [
+          "Some people feel nothing at all",
+          "An irregular pulse",
+          "Sudden palpitations: a fast, fluttering or skipping heartbeat that lasts a few seconds to a few minutes",
+          "Heart rate over 100 bpm",
+          "Tiredness, finding exercise hard",
+          "Chest pain or tightness",
+          "Shortness of breath",
+          "Dizziness or feeling faint"
+        ]
+      },
+      {
+        "label": "AFib with emergency symptoms",
+        "range": "A fast or irregular heartbeat together with any of the symptoms below",
+        "feelings": [
+          "Chest pain",
+          "Shortness of breath",
+          "Sweating",
+          "Nausea or vomiting",
+          "Fainting or dizziness",
+          "Severe headache",
+          "Weakness or numbness on one side of the body",
+          "Blurred vision or loss of vision",
+          "Confusion or difficulty speaking"
+        ]
+      }
+    ],
+    "notes": [
+      "Atrial fibrillation is a heart rhythm problem that makes the heartbeat irregular. Some people have no symptoms and find out during a checkup or another test.",
+      "If your heartbeat is fast or irregular and you have any of the emergency symptoms above, call emergency services now. Do not drive yourself to the emergency department.",
+      "If you think you may have AFib, or your palpitations keep coming back or get worse, see a doctor soon.",
+      "AFib treatment often uses blood thinners (anticoagulants) to lower the risk of blood clots and stroke. Take them as your doctor tells you and do not change them yourself.",
+      "The Apple Watch ECG and AFib features cannot detect a heart attack, blood clots or a stroke."
+    ],
+    "devices": [
+      {
+        "name": "Apple Watch",
+        "feature": "ECG app (single-lead ECG)",
+        "notes": "Rest your arm on a table and touch the Digital Crown with a finger of your other hand while it records for 30 seconds. The result is sinus rhythm, AFib, low or high heart rate, or inconclusive; version 2 adds 'poor recording'. Version 2 checks for AFib at heart rates of 50–150 bpm. Needs Series 4 or later or any Ultra (SE is not supported), and age 22 or older. It cannot find a heart attack, blood clots, stroke, high blood pressure, heart failure or other heart rhythm problems. Available in mainland China, where Apple's Chinese page calls it 'mobile ECG AFib alert software'."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Irregular rhythm notifications",
+        "notes": "Uses the optical sensor to check your heart rhythm from time to time while you are still, and suggests possible AFib only after it has found an irregular rhythm several times. It does not monitor continuously, and people with AFib may not get an alert. Not for people under 22 or people already diagnosed with AFib. Available in mainland China."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "AFib History",
+        "notes": "For people aged 22 or older who have been diagnosed with AFib. Every Monday it shows the share of time in the past week that your heart rhythm showed signs of AFib; the lowest value it shows is '2% or less'. To get an estimate every week, wear the watch at least 12 hours a day, 5 days a week. It does not alert you while an AFib episode is happening. Available in mainland China."
+      }
+    ],
+    "sources": [
+      {
+        "title": "NHS: Atrial fibrillation",
+        "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
+      },
+      {
+        "title": "Apple Support: Take an ECG with the ECG app on Apple Watch",
+        "url": "https://support.apple.com/en-us/120278"
+      },
+      {
+        "title": "Apple Support: Heart health notifications on your Apple Watch",
+        "url": "https://support.apple.com/en-us/120276"
+      },
+      {
+        "title": "Apple Support: Track your AFib History with Apple Watch",
+        "url": "https://support.apple.com/en-us/108375"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      }
+    ]
+  },
+  "spo2": {
+    "name": "Blood oxygen (SpO2)",
+    "unit": "%",
+    "standard": "Bands follow the MedlinePlus pulse oximetry page (US National Library of Medicine): normal is 95%–100%, contact a doctor at 92% or lower, and get medical help right away at 88% or lower.",
+    "bands": [
+      {
+        "label": "Get medical help now",
+        "range": "≤ 88%",
+        "feelings": [
+          "Blue or purple lips, nails or face",
+          "Difficulty breathing or shortness of breath",
+          "Chest pain or tightness",
+          "Fast heartbeat"
+        ]
+      },
+      {
+        "label": "Low, contact a doctor",
+        "range": "89%–92%",
+        "feelings": [
+          "Blue or purple lips, nails or face",
+          "Difficulty breathing or shortness of breath",
+          "Chest pain or tightness",
+          "Fast heartbeat"
+        ]
+      },
+      {
+        "label": "Below the normal range",
+        "range": "93%–94%",
+        "feelings": []
+      },
+      {
+        "label": "Normal",
+        "range": "95%–100%",
+        "feelings": [
+          "Usually nothing you can feel"
+        ]
+      }
+    ],
+    "notes": [
+      "For people with a lung condition such as COPD or pneumonia, or who live at high altitude, a level slightly below 95% may be acceptable. Go by the target your doctor gives you.",
+      "An oximeter reading can be 2%–4% higher or lower than the true value. When an exact value is needed, the hospital takes blood from an artery for a blood gas test.",
+      "Dark nail polish, artificial nails, darker skin, poor circulation, cold skin and smoking can all affect the reading."
+    ],
+    "devices": [
+      {
+        "name": "Fingertip pulse oximeter",
+        "feature": "Measures blood oxygen and shows your pulse rate at the same time",
+        "notes": "Readings can be off by 2%–4%. Nail polish, artificial nails, darker skin, cold hands and poor circulation affect the result."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Blood Oxygen app",
+        "notes": "Needs Series 6 or later or any Ultra (SE is not supported), and age 18 or older. To measure, rest your wrist flat with the screen facing up and keep still for about 15 seconds. It also measures in the background while you are still. It may not get a reading when there is little blood flow in the skin (for example in cold weather), with some tattoos, when you move, or when your resting heart rate is over 150 bpm. Apple states it is for general wellness only, not for medical use or self-diagnosis. On watches bought in the US after January 18, 2024 whose part number ends in LW/A or LS/A, blood oxygen is calculated on the iPhone and shown only in the iPhone Health app. Available in mainland China."
+      }
+    ],
+    "sources": [
+      {
+        "title": "MedlinePlus: Pulse Oximetry",
+        "url": "https://medlineplus.gov/lab-tests/pulse-oximetry/"
+      },
+      {
+        "title": "Apple Support: How to use the Blood Oxygen app on Apple Watch",
+        "url": "https://support.apple.com/en-us/120358"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      }
+    ]
+  },
+  "body-temperature": {
+    "name": "Body temperature",
+    "unit": "°C",
+    "standard": "Bands follow the fever grades by mouth (oral) temperature in the Chinese medical textbook Diagnostics. The low body temperature band uses the NHS cutoff (body temperature below 35°C).",
+    "bands": [
+      {
+        "label": "Low body temperature (hypothermia)",
+        "range": "Body temperature < 35.0",
+        "feelings": [
+          "Shivering",
+          "Pale, cold, dry skin",
+          "Blue or gray lips or skin",
+          "Tiredness",
+          "In severe cases, slurred speech, slow breathing and confusion"
+        ]
+      },
+      {
+        "label": "Normal (oral)",
+        "range": "36.3–37.2",
+        "feelings": [
+          "Usually nothing you can feel"
+        ]
+      },
+      {
+        "label": "Low-grade fever",
+        "range": "Oral 37.3–38.0",
+        "feelings": [
+          "Feeling hot or cold",
+          "Shivering"
+        ]
+      },
+      {
+        "label": "Moderate fever",
+        "range": "Oral 38.1–39.0",
+        "feelings": [
+          "Your chest or back feels hotter than usual to touch",
+          "Feeling hot and cold, or shivering",
+          "Sweating",
+          "Hot, flushed skin"
+        ]
+      },
+      {
+        "label": "High fever",
+        "range": "Oral 39.1–41.0",
+        "feelings": [
+          "Your chest or back feels hotter than usual to touch",
+          "Feeling hot and cold, or shivering",
+          "Sweating",
+          "Hot, flushed skin"
+        ]
+      },
+      {
+        "label": "Very high fever (hyperpyrexia)",
+        "range": "Oral > 41.0",
+        "feelings": [
+          "Your chest or back feels hotter than usual to touch",
+          "Hot, flushed skin"
+        ]
+      }
+    ],
+    "notes": [
+      "Normal temperature depends on where you measure: in the mouth 36.3–37.2°C, in the rectum 36.5–37.7°C, under the arm 36–37°C. When you write down a temperature, note where you took it.",
+      "Body temperature is lowest between 2 and 6 a.m. and highest between 1 and 6 p.m., and the difference is usually no more than 1°C. It runs slightly higher after exercise or a meal, before a period and during pregnancy. Older people tend to run lower.",
+      "The NHS calls 38°C or higher a fever. You may still have a fever if the thermometer shows under 38°C but you feel hot, cold or shivery.",
+      "If a fever does not get better or gets worse after you treat it at home, see a doctor soon.",
+      "If you think someone has hypothermia, call emergency services or go to the emergency department now. Do not drive yourself."
+    ],
+    "devices": [
+      {
+        "name": "Thermometer",
+        "feature": "Measures temperature in the mouth, under the arm or in the rectum",
+        "notes": "Normal values differ by site, so read the result against the place you measured."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Wrist temperature",
+        "notes": "Measures wrist temperature while you sleep. It needs about 5 nights to set your personal baseline, and after that shows only changes from the baseline, not a temperature reading. It is not a thermometer, cannot take a reading whenever you want, and is not a medical device. Needs Series 8 or later, any Ultra or SE 3, and age 14 or older."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Vitals app",
+        "notes": "Brings together overnight heart rate, breathing rate, blood oxygen, wrist temperature and sleep duration. After you sleep with the watch for 7 days to set your typical range, it alerts you the next morning when several measures fall outside that range. Series 12 and Ultra 4 add daytime resting heart rate and HRV. Apple states it is not for medical use. Apple's feature availability page says the feature is available worldwide."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Diagnostics (ed. Zhan Huakui): Fever (Zhangyue e-book)",
+        "url": "https://s.zhangyue.com/read?bid=13013882&cid=36"
+      },
+      {
+        "title": "NHS: Hypothermia",
+        "url": "https://www.nhs.uk/conditions/hypothermia/"
+      },
+      {
+        "title": "NHS: High temperature (fever) in adults",
+        "url": "https://www.nhs.uk/symptoms/fever-in-adults/"
+      },
+      {
+        "title": "Apple Support: Track your nightly wrist temperature changes with Apple Watch",
+        "url": "https://support.apple.com/en-us/102674"
+      },
+      {
+        "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
+        "url": "https://support.apple.com/120142"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      }
+    ]
+  },
+  "blood-glucose": {
+    "name": "Blood sugar (blood glucose)",
+    "unit": "mmol/L",
+    "standard": "Bands follow the Chinese Medical Association's Guideline for the Prevention and Treatment of Diabetes in China (2024 edition): its glucose status categories (which use the WHO 1999 criteria), its diagnostic criteria for diabetes and its levels of low blood sugar. Values are for plasma glucose from a vein.",
+    "bands": [
+      {
+        "label": "Level 3 low blood sugar (severe)",
+        "range": "Not defined by a number: changes in consciousness or behavior, and the person needs someone else's help to treat it",
+        "feelings": [
+          "Changes in consciousness",
+          "Seizures",
+          "Coma"
+        ]
+      },
+      {
+        "label": "Level 2 low blood sugar",
+        "range": "< 3.0",
+        "feelings": [
+          "A pounding or racing heart (palpitations)",
+          "Sweating",
+          "Shaky hands",
+          "Dizziness",
+          "Changes in consciousness",
+          "Slower thinking and judgment"
+        ]
+      },
+      {
+        "label": "Level 1 low blood sugar (people with diabetes on glucose-lowering medicine)",
+        "range": "3.0 to under 3.9",
+        "feelings": [
+          "A pounding or racing heart (palpitations)",
+          "Anxiety",
+          "Sweating",
+          "Dizziness",
+          "Shaky hands",
+          "Hunger"
+        ]
+      },
+      {
+        "label": "Normal fasting blood sugar",
+        "range": "Fasting 3.9 to under 6.1, and under 7.8 two hours after a glucose drink",
+        "feelings": [
+          "Usually nothing you can feel"
+        ]
+      },
+      {
+        "label": "Impaired fasting glucose (prediabetes)",
+        "range": "Fasting 6.1 to under 7.0, and under 7.8 two hours after a glucose drink",
+        "feelings": []
+      },
+      {
+        "label": "Diabetes",
+        "range": "Fasting ≥ 7.0; or ≥ 11.1 two hours after a glucose drink; or a random reading ≥ 11.1 with typical symptoms",
+        "feelings": [
+          "Very thirsty, drinking a lot",
+          "Peeing a lot",
+          "Eating a lot",
+          "Losing weight for no clear reason",
+          "Blurred vision"
+        ]
+      },
+      {
+        "label": "High blood sugar crisis (diabetic ketoacidosis, hyperosmolar state)",
+        "range": "Markedly raised blood sugar (≥ 33.3 in the hyperosmolar state; in ketoacidosis, blood sugar is often ≥ 11.1 with raised ketones)",
+        "feelings": [
+          "Poor appetite",
+          "Nausea and vomiting",
+          "Belly pain",
+          "Headache",
+          "Restlessness or irritability",
+          "Drowsiness",
+          "Deep, heavy breathing, with breath that smells of rotten apples",
+          "In severe cases, peeing less, dry skin and reduced consciousness"
+        ]
+      }
+    ],
+    "notes": [
+      "For people with diabetes who take glucose-lowering medicine, blood sugar below 3.9 counts as low blood sugar. The lower it goes and the faster it falls, the stronger the symptoms.",
+      "In older people, low blood sugar often shows up as unusual speech or behavior, or other atypical symptoms.",
+      "A level of 7.8 to under 11.1 two hours after a glucose drink, with fasting blood sugar under 7.0, is called impaired glucose tolerance. It also counts as prediabetes.",
+      "An HbA1c (glycated hemoglobin) of 6.5% or higher can also be used to diagnose diabetes.",
+      "People without typical diabetes symptoms need a repeat test on another day to confirm. One result is not enough for a diagnosis.",
+      "A random blood sugar is one taken at any time of day, no matter when you last ate. It cannot be used to identify impaired fasting glucose or impaired glucose tolerance. Fasting means no food for at least 8 hours.",
+      "Stress such as an acute infection or an injury can raise blood sugar for a while. Retest after the stress has passed."
+    ],
+    "devices": [
+      {
+        "name": "Finger-prick blood glucose meter",
+        "feature": "Measures blood sugar in a drop of capillary blood, for checking it yourself",
+        "notes": "China's guideline advises everyone with diabetes to check their own blood sugar."
+      },
+      {
+        "name": "Continuous glucose monitor (CGM)",
+        "feature": "A sensor measures glucose in the fluid under the skin (interstitial fluid) continuously",
+        "notes": "Gives a fuller picture of how blood sugar changes, filling the gap left by HbA1c, which cannot show blood sugar swings."
+      },
+      {
+        "name": "Apple Watch and other smartwatches and smart rings",
+        "feature": "Cannot measure blood sugar",
+        "notes": "On February 21, 2024 the US FDA warned that it has not approved any watch or ring that claims to measure or estimate blood sugar without piercing the skin, and told people not to buy or use them. A watch that displays data from an approved device such as a CGM is a different matter."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chinese Diabetes Society, Chinese Medical Association: Guideline for the Prevention and Treatment of Diabetes in China (2024 Edition) (Chinese Journal of Diabetes Mellitus 2025;17(1):16-139)",
+        "url": "https://files.sciconf.cn/master/50/33230/202501/20250120111901_47273.pdf"
+      },
+      {
+        "title": "FDA: Do Not Use Smartwatches or Smart Rings to Measure Blood Glucose Levels (Safety Communication, 2024-02-21)",
+        "url": "https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication"
+      }
+    ]
+  },
+  "respiratory-rate": {
+    "name": "Breathing rate (respiratory rate)",
+    "unit": "breaths per minute",
+    "standard": "Bands follow the adult resting breathing rate from MedlinePlus (US National Library of Medicine): 12–20 breaths per minute.",
+    "bands": [
+      {
+        "label": "Breathing too slowly",
+        "range": "Under 12 at rest",
+        "feelings": [
+          "Dizziness",
+          "Extreme tiredness",
+          "Getting tired quickly when active",
+          "Shortness of breath",
+          "Weakness",
+          "Chest pain",
+          "Confusion"
+        ]
+      },
+      {
+        "label": "Normal",
+        "range": "12–20 at rest",
+        "feelings": [
+          "Usually nothing you can feel"
+        ]
+      },
+      {
+        "label": "Breathing too fast",
+        "range": "Over 20 at rest",
+        "feelings": [
+          "Fast, shallow breathing"
+        ]
+      },
+      {
+        "label": "Fast breathing with danger signs",
+        "range": "Fast breathing together with any of the following",
+        "feelings": [
+          "Blue or gray skin, nails, gums, lips or skin around the eyes",
+          "Chest pain",
+          "The chest pulls in with each breath",
+          "Fever",
+          "Breathing takes effort",
+          "You have never breathed this fast before",
+          "Symptoms getting worse"
+        ]
+      }
+    ],
+    "notes": [
+      "Fast, shallow breathing is common with asthma, pneumonia, COPD, heart failure, a blood clot in the lung (pulmonary embolism), and anxiety or panic. In diabetic ketoacidosis, breathing is fast and deep.",
+      "Slow breathing can be linked to opioid medicines, alcohol, an underactive thyroid (hypothyroidism), a head injury, or poisoning such as carbon monoxide poisoning. See a doctor to find the cause.",
+      "After a head injury, or if you have difficulty breathing or blue or gray skin or lips, call emergency services now.",
+      "Normal ranges from Cleveland Clinic: 12–20 breaths per minute for ages 18–50, and 13–20 for people over 50."
+    ],
+    "devices": [
+      {
+        "name": "Apple Watch",
+        "feature": "Breathing rate during sleep",
+        "notes": "Records your breathing rate while you sleep wearing the watch. You can see the range during sleep under Respiratory in the iPhone Health app. Apple states it is not for medical use."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Vitals app",
+        "notes": "Compares your overnight breathing rate, together with heart rate, blood oxygen, wrist temperature and other measures, against your typical range, and alerts you the next morning when several fall outside it. Apple states it is not for medical use."
+      }
+    ],
+    "sources": [
+      {
+        "title": "MedlinePlus: Rapid shallow breathing",
+        "url": "https://medlineplus.gov/ency/article/007198.htm"
+      },
+      {
+        "title": "Cleveland Clinic: Bradypnea",
+        "url": "https://my.clevelandclinic.org/health/symptoms/24832-bradypnea"
+      },
+      {
+        "title": "Apple Support: Track your sleep with Apple Watch",
+        "url": "https://support.apple.com/guide/watch/track-your-sleep-apd830528336/26/watchos/26"
+      },
+      {
+        "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
+        "url": "https://support.apple.com/120142"
+      }
+    ]
+  },
+  "hrv": {
+    "name": "Heart rate variability (HRV)",
+    "unit": "milliseconds (ms)",
+    "standard": "No cutoffs for the population: HRV differs from person to person and falls with age. Following Cleveland Clinic's explanation, compare it only with your own past values.",
+    "bands": [
+      {
+        "label": "Compare with your own baseline",
+        "range": "There is no single normal value; look at your own trend over time",
+        "feelings": [
+          "You cannot feel HRV itself"
+        ]
+      }
+    ],
+    "notes": [
+      "Heart rate variability is the small change in the time between one heartbeat and the next, usually a fraction of a second.",
+      "HRV falls as you get older. A value that is normal for one person may not be normal for another.",
+      "Too little or poor sleep, high stress, anxiety or depression, a high body mass index (BMI) and a high resting heart rate are all linked to lower HRV.",
+      "An ECG at a hospital measures it more accurately. Devices worn on the wrist are usually not sensitive enough, so their readings are mainly useful for watching trends.",
+      "For what a value or a change means, go by your doctor's reading of it."
+    ],
+    "devices": [
+      {
+        "name": "Apple Watch",
+        "feature": "HRV in the Vitals app",
+        "notes": "On Series 12 and Ultra 4, the Vitals app shows HRV both overnight and during the day and compares it with your typical range. Apple states it is not for medical use."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cleveland Clinic: Heart Rate Variability (HRV)",
+        "url": "https://my.clevelandclinic.org/health/symptoms/21773-heart-rate-variability-hrv"
+      },
+      {
+        "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
+        "url": "https://support.apple.com/120142"
+      }
+    ]
+  },
+  "sleep-breathing": {
+    "name": "Sleep apnea",
+    "unit": "AHI, events per hour (how many times per hour of sleep your breathing stops or becomes very shallow)",
+    "standard": "Bands follow the severity grades for obstructive sleep apnea by AHI in the MSD Manual Professional Version.",
+    "bands": [
+      {
+        "label": "Below the level for a diagnosis",
+        "range": "AHI < 5",
+        "feelings": [
+          "Usually nothing you can feel"
+        ]
+      },
+      {
+        "label": "Mild",
+        "range": "AHI 5 to under 15",
+        "feelings": [
+          "Snoring",
+          "Still feeling unrested after you wake up",
+          "Tired and sleepy during the day"
+        ]
+      },
+      {
+        "label": "Moderate",
+        "range": "AHI 15–30",
+        "feelings": [
+          "Loud snoring",
+          "Waking up choking or gasping, or a bed partner sees your breathing stop",
+          "Trouble staying asleep",
+          "Sleepy during the day, trouble concentrating",
+          "Sore throat, dry mouth or headache in the morning"
+        ]
+      },
+      {
+        "label": "Severe",
+        "range": "AHI > 30",
+        "feelings": [
+          "Loud snoring",
+          "Waking up choking or gasping, or a bed partner sees your breathing stop",
+          "Trouble staying asleep",
+          "Sleepy during the day, trouble concentrating",
+          "Sore throat, dry mouth or headache in the morning"
+        ]
+      }
+    ],
+    "notes": [
+      "For someone with symptoms, an AHI of 5 or more is enough for a diagnosis. For someone without symptoms, the AHI must be 15 or more.",
+      "Symptoms here means: waking up unrefreshed, daytime sleepiness or tiredness, falling asleep without meaning to, trouble staying asleep, waking up choking or gasping, or a bed partner noticing loud snoring or pauses in breathing.",
+      "A diagnosis needs a sleep study. An overnight study in hospital (polysomnography) is best. A portable home test is convenient and cheaper but cannot measure actual sleep, so if the result is negative and you still have symptoms, you need polysomnography."
+    ],
+    "devices": [
+      {
+        "name": "Overnight sleep study (polysomnography, PSG)",
+        "feature": "Monitoring overnight at a sleep center to confirm the diagnosis and grade how severe it is",
+        "notes": "The most complete test, but more involved and more expensive."
+      },
+      {
+        "name": "Home sleep apnea test",
+        "feature": "A portable device records heart rate, blood oxygen, breathing effort, body position and airflow through the nose",
+        "notes": "Convenient and low cost, but it cannot truly measure sleep. If you have symptoms and the result is negative, you need polysomnography as well."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Sleep apnea notifications",
+        "notes": "Uses the accelerometer to detect breathing disturbances during sleep and marks each night as 'elevated' or 'not elevated'. It analyzes the data every 30 days and suggests possible moderate to severe sleep apnea when elevated nights keep showing up. You need to sleep with the watch on for at least 10 nights in each 30 days. It does not calculate an AHI and cannot diagnose. Needs Series 9, Ultra 2 or a newer model, or SE 3; for people 18 or older who have not been diagnosed. Not getting a notification does not mean you do not have sleep apnea. Available in mainland China, where Apple's Chinese page calls it 'sleep apnea alerts'."
+      }
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Obstructive Sleep Apnea",
+        "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea"
+      },
+      {
+        "title": "Apple Support: Sleep apnoea notifications on Apple Watch",
+        "url": "https://support.apple.com/en-gb/120031"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      }
+    ]
+  },
+  "body-weight": {
+    "name": "Body weight and BMI",
+    "unit": "kg; BMI = weight (kg) ÷ height (m)²",
+    "standard": "Bands follow the BMI categories in China's national health standard WS/T 428-2013, Criteria of Weight for Adults.",
+    "bands": [
+      {
+        "label": "Underweight",
+        "range": "BMI < 18.5",
+        "feelings": []
+      },
+      {
+        "label": "Normal weight",
+        "range": "18.5 ≤ BMI < 24.0",
+        "feelings": [
+          "Usually nothing you can feel"
+        ]
+      },
+      {
+        "label": "Overweight",
+        "range": "24.0 ≤ BMI < 28.0",
+        "feelings": []
+      },
+      {
+        "label": "Obesity",
+        "range": "BMI ≥ 28.0",
+        "feelings": [
+          "Shortness of breath",
+          "Difficulty moving around",
+          "Feeling very tired",
+          "Joint and back pain",
+          "Snoring",
+          "Low mood"
+        ]
+      }
+    ],
+    "notes": [
+      "Waist size alone can identify central obesity (extra fat around the belly): a waist of 90 cm or more for men, or 85 cm or more for women. A waist of 85–90 cm for men or 80–85 cm for women is pre-central obesity.",
+      "Where to measure your waist: on the side of your body, on the line straight down from the middle of the armpit, find the point halfway between the bottom of your lowest rib and the top of your hip bone. Measure straight around your body at that height.",
+      "For people aged 80 and over, the suitable BMI range is 22.0–26.9 (WS/T 868-2025).",
+      "Children, teenagers and pregnant women have their own standards and should not use the adult BMI categories.",
+      "The UK NHS cutoffs for Chinese and other Asian people are: BMI 23–27.4 is overweight, and 27.5 or more is obese. The bands on this page use the Chinese standard."
+    ],
+    "devices": [
+      {
+        "name": "Scale",
+        "feature": "Measures body weight",
+        "notes": "Divide your weight by your height in meters squared to get your BMI."
+      },
+      {
+        "name": "Tape measure",
+        "feature": "Measures waist size",
+        "notes": "Measure straight around your waist at the position described above."
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Health Commission health standards site: standards on healthy weight management (including WS/T 428-2013 Criteria of Weight for Adults)",
+        "url": "https://wsbz.nhc.gov.cn/wsbzw/upload/news/0c786e8e45394fdb9e471f02bf48cbcc.pdf"
+      },
+      {
+        "title": "NHS: Obesity",
+        "url": "https://www.nhs.uk/conditions/obesity/"
+      }
+    ]
+  }
+}

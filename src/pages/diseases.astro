@@ -3,12 +3,12 @@ import { ui } from '../i18n/ui';
 import Layout from '../layouts/Layout.astro';
 import { CHAPTER_IDS } from '../domain/chapters';
 import { DEPARTMENT_IDS } from '../domain/departments';
-import { loadContent } from '../domain/schema';
+import { loadContent } from '../i18n/content';
 import { normalise } from '../domain/search';
 import { URGENCIES, type Disease } from '../domain/types';
 import { shortName } from '../lib/names';
 
-const { diseases, painTypes, vitals, index } = loadContent();
+const { diseases, painTypes, vitals, index } = loadContent('zh');
 
 interface Group {
   id: string;

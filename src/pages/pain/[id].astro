@@ -7,13 +7,13 @@ import SourcesLine from '../../components/SourcesLine.astro';
 import Layout from '../../layouts/Layout.astro';
 import { confusableWith, painGroupOf } from '../../domain/pain-groups';
 import { patternRegions } from '../../domain/pattern-regions';
-import { loadContent } from '../../domain/schema';
+import { loadContent } from '../../i18n/content';
 import type { PainType, Pattern } from '../../domain/types';
 import { shortName } from '../../lib/names';
 import { painDescription, painTitle } from '../../lib/seo';
 
 export function getStaticPaths() {
-  return loadContent().painTypes.map((painType) => ({ params: { id: painType.id }, props: { painType } }));
+  return loadContent('zh').painTypes.map((painType) => ({ params: { id: painType.id }, props: { painType } }));
 }
 
 interface Props {
@@ -21,7 +21,7 @@ interface Props {
 }
 
 const { painType } = Astro.props;
-const { painTypes, index } = loadContent();
+const { painTypes, index } = loadContent('zh');
 const byId = new Map(painTypes.map((p) => [p.id, p]));
 const group = painGroupOf(painType.id);
 const diseases = index.byPainType.get(painType.id) ?? [];

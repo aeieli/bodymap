@@ -4,11 +4,11 @@ import { describe, expect, it } from 'vitest';
 import { CARD_SIZE, clipPlan, STILL_SIZE } from '../../src/client/viewer/clip-plan';
 import { CLIP_BUDGET, clipManifestSchema } from '../../src/domain/clips';
 import { REGIONS } from '../../src/domain/regions';
-import { loadContent } from '../../src/domain/schema';
+import { loadContent } from '../../src/i18n/content';
 
 const PUBLIC = resolve(import.meta.dirname, '../../public');
 const manifest = clipManifestSchema.parse(JSON.parse(readFileSync(join(PUBLIC, 'clips/manifest.json'), 'utf8')));
-const { painTypes } = loadContent();
+const { painTypes } = loadContent('zh');
 const size = (url: string) => statSync(join(PUBLIC, url)).size;
 
 describe('public/clips/manifest.json', () => {

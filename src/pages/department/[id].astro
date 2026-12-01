@@ -11,7 +11,7 @@ import Panel from '../../components/landing/Panel.astro';
 import SignList from '../../components/landing/SignList.astro';
 import Layout from '../../layouts/Layout.astro';
 import { DEPARTMENT_IDS, type DepartmentId } from '../../domain/departments';
-import { loadContent } from '../../domain/schema';
+import { loadContent } from '../../i18n/content';
 import type { Disease } from '../../domain/types';
 import { departmentLanding, type DepartmentRole } from '../../lib/landing';
 import { shortName } from '../../lib/names';
@@ -23,7 +23,7 @@ export function getStaticPaths() {
 }
 
 const id = Astro.params.id as DepartmentId;
-const content = loadContent();
+const content = loadContent('zh');
 const page = departmentLanding(id, content);
 const diseases = page.diseases.map((x) => x.disease);
 const name = ui('zh').terms.departments[id];

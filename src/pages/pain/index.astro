@@ -3,9 +3,9 @@ import { ui } from '../../i18n/ui';
 import PainDemo from '../../components/PainDemo.astro';
 import Layout from '../../layouts/Layout.astro';
 import { PAIN_GROUPS } from '../../domain/pain-groups';
-import { loadContent } from '../../domain/schema';
+import { loadContent } from '../../i18n/content';
 
-const { painTypes, index } = loadContent();
+const { painTypes, index } = loadContent('zh');
 const byId = new Map(painTypes.map((p) => [p.id, p]));
 ---
 

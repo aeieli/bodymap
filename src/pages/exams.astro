@@ -2,9 +2,9 @@
 import IndexGroup from '../components/landing/IndexGroup.astro';
 import IndexPage from '../components/landing/IndexPage.astro';
 import Layout from '../layouts/Layout.astro';
-import { loadContent } from '../domain/schema';
+import { loadContent } from '../i18n/content';
 
-const { exams } = loadContent();
+const { exams } = loadContent('zh');
 const crumbs = [{ name: '检查', path: '/exams/' }];
 const entries = exams.map((e) => ({
   href: `/exam/${e.id}/`,

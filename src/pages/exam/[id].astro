@@ -9,7 +9,7 @@ import LandingShell from '../../components/landing/LandingShell.astro';
 import LinkList from '../../components/landing/LinkList.astro';
 import Panel from '../../components/landing/Panel.astro';
 import Layout from '../../layouts/Layout.astro';
-import { loadContent } from '../../domain/schema';
+import { loadContent } from '../../i18n/content';
 import type { Disease, Exam } from '../../domain/types';
 import { examLanding } from '../../lib/landing';
 import { shortName } from '../../lib/names';
@@ -17,7 +17,7 @@ import { examDescription, examHeading, examTitle } from '../../lib/seo';
 import { medicalTest } from '../../lib/structured-data';
 
 export function getStaticPaths() {
-  return loadContent().exams.map((exam) => ({ params: { id: exam.id }, props: { exam } }));
+  return loadContent('zh').exams.map((exam) => ({ params: { id: exam.id }, props: { exam } }));
 }
 
 interface Props {
@@ -25,7 +25,7 @@ interface Props {
 }
 
 const { exam } = Astro.props;
-const content = loadContent();
+const content = loadContent('zh');
 const page = examLanding(exam, content);
 const diseases = page.diseases.map((x) => x.disease);
 const total = content.diseases.length;

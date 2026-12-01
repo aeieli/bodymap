@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '../domain/schema';
+import { loadContent } from '../i18n/content';
 import { chineseDate, fingerprint, restamp, STAMPS } from './lastmod';
 import { sitePages } from './site-pages';
 
-const pages = sitePages(loadContent());
+const pages = sitePages(loadContent('zh'));
 
 describe('src/content/lastmod.json', () => {
   it('matches the current content; run npm run seo:lastmod after a content change', () => {

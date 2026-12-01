@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { rankDiseases } from './finder';
-import { loadContent } from './schema';
+import { loadContent } from '../i18n/content';
 import { forSex, parseSex, sexParam } from './sex';
 
-const { diseases } = loadContent();
+const { diseases } = loadContent('zh');
 
 describe('sex choice', () => {
   it('reads m and f from the URL and nothing else', () => {

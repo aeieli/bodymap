@@ -4,9 +4,9 @@
 // &regions=a,b&view=&zoom=&nerves=1 to try a framing before writing it into CLIP_SHOTS.
 import { CARD_SIZE, clipPlan, shotFor, STILL_SIZE } from '../../client/viewer/clip-plan';
 import { REGIONS } from '../../domain/regions';
-import { loadContent } from '../../domain/schema';
+import { loadContent } from '../../i18n/content';
 
-const { painTypes } = loadContent();
+const { painTypes } = loadContent('zh');
 const catalog = {
   card: CARD_SIZE,
   still: STILL_SIZE,

@@ -1,0 +1,778 @@
+{
+  "headache": {
+    "name": "Headache",
+    "aliases": [
+      "head hurts",
+      "head pain",
+      "migraine",
+      "pounding head",
+      "pressure in head",
+      "pain in temples"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/overview-of-headache"
+  },
+  "chest-pain": {
+    "name": "Chest pain",
+    "aliases": [
+      "chest hurts",
+      "pain in chest",
+      "heart pain",
+      "chest ache",
+      "pain in middle of chest",
+      "front of chest hurts"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/chest-pain"
+  },
+  "epigastric-pain": {
+    "name": "Stomach ache (upper abdominal pain)",
+    "aliases": [
+      "stomach pain",
+      "stomach hurts",
+      "tummy ache",
+      "pain in pit of stomach",
+      "pain below breastbone",
+      "upper stomach pain",
+      "belly ache"
+    ]
+  },
+  "ruq-pain": {
+    "name": "Upper right abdominal pain",
+    "aliases": [
+      "pain under right rib cage",
+      "pain under right ribs",
+      "upper right stomach pain",
+      "liver pain",
+      "right side pain under ribs",
+      "stomach ache"
+    ]
+  },
+  "periumbilical-pain": {
+    "name": "Pain around the belly button",
+    "aliases": [
+      "belly button pain",
+      "pain around navel",
+      "navel pain",
+      "middle stomach pain",
+      "tummy ache",
+      "stomach ache"
+    ]
+  },
+  "rlq-pain": {
+    "name": "Lower right abdominal pain",
+    "aliases": [
+      "lower right stomach pain",
+      "pain in lower right side",
+      "right lower tummy pain",
+      "appendix pain",
+      "stomach ache"
+    ]
+  },
+  "lower-abdominal-pain": {
+    "name": "Lower abdominal pain",
+    "aliases": [
+      "lower stomach pain",
+      "lower tummy ache",
+      "pain below belly button",
+      "pelvic pain",
+      "stomach ache"
+    ]
+  },
+  "flank-pain": {
+    "name": "Side pain (flank pain)",
+    "aliases": [
+      "kidney pain",
+      "pain in side of back",
+      "side hurts",
+      "pain between ribs and hip",
+      "groin pain",
+      "pain spreading to groin"
+    ]
+  },
+  "low-back-pain": {
+    "name": "Lower back pain",
+    "aliases": [
+      "back pain",
+      "lower back hurts",
+      "sore lower back",
+      "achy back",
+      "pulled my back",
+      "threw my back out"
+    ],
+    "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+  },
+  "upper-back-pain": {
+    "name": "Upper back pain",
+    "aliases": [
+      "back hurts",
+      "upper back ache",
+      "pain between shoulder blades",
+      "middle back pain"
+    ]
+  },
+  "neck-pain": {
+    "name": "Neck pain",
+    "aliases": [
+      "neck hurts",
+      "stiff neck",
+      "sore neck",
+      "pain in back of neck",
+      "crick in neck",
+      "slept wrong on neck"
+    ],
+    "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/neck-pain"
+  },
+  "shoulder-pain": {
+    "name": "Shoulder pain",
+    "aliases": [
+      "shoulder hurts",
+      "sore shoulder",
+      "frozen shoulder",
+      "pain around shoulder joint"
+    ]
+  },
+  "arm-hand-pain": {
+    "name": "Arm or hand pain",
+    "aliases": [
+      "arm hurts",
+      "elbow pain",
+      "wrist pain",
+      "hand pain",
+      "finger pain",
+      "left arm pain"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
+  },
+  "leg-pain": {
+    "name": "Leg pain",
+    "aliases": [
+      "leg hurts",
+      "back of thigh pain",
+      "calf pain",
+      "buttock pain",
+      "sciatica",
+      "pain down the leg"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
+  },
+  "joint-pain": {
+    "name": "Joint pain",
+    "aliases": [
+      "joints hurt",
+      "achy joints",
+      "knee pain",
+      "sore knees",
+      "big toe pain"
+    ],
+    "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/symptoms-of-musculoskeletal-disorders/joint-pain-single-joint"
+  },
+  "foot-pain": {
+    "name": "Foot pain",
+    "aliases": [
+      "foot hurts",
+      "heel pain",
+      "sole of foot pain",
+      "heel pain in the morning",
+      "foot pain on first steps out of bed"
+    ]
+  },
+  "face-pain": {
+    "name": "Face pain",
+    "aliases": [
+      "facial pain",
+      "face hurts",
+      "cheek pain",
+      "jaw pain",
+      "cheekbone pain"
+    ]
+  },
+  "skin-band-pain": {
+    "name": "Painful band of skin on one side",
+    "aliases": [
+      "skin tingling",
+      "burning skin",
+      "skin hurts to touch",
+      "shingles pain",
+      "painful strip of skin",
+      "pain wrapping around waist"
+    ]
+  },
+  "menstrual-pain": {
+    "name": "Period pain",
+    "aliases": [
+      "period cramps",
+      "menstrual cramps",
+      "painful periods",
+      "stomach ache during period",
+      "cramps on my period"
+    ],
+    "msd": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-vaginal-bleeding/menstrual-cramps"
+  },
+  "body-aches": {
+    "name": "Body aches",
+    "aliases": [
+      "aching all over",
+      "everything hurts",
+      "sore muscles",
+      "muscle aches",
+      "bones ache"
+    ]
+  },
+  "fever": {
+    "name": "Fever",
+    "aliases": [
+      "high temperature",
+      "running a temperature",
+      "low-grade fever",
+      "high fever",
+      "chills and shivering",
+      "feeling hot"
+    ],
+    "msd": "https://www.msdmanuals.com/home/infections/biology-of-infectious-disease/fever-in-adults"
+  },
+  "fatigue": {
+    "name": "Tiredness (fatigue)",
+    "aliases": [
+      "always tired",
+      "tired all the time",
+      "no energy",
+      "feeling weak all over",
+      "exhausted",
+      "worn out",
+      "get tired easily"
+    ]
+  },
+  "sweating": {
+    "name": "Excessive sweating",
+    "aliases": [
+      "sweating a lot",
+      "cold sweat",
+      "breaking out in a sweat",
+      "drenched in sweat",
+      "can't stand the heat",
+      "feeling too hot"
+    ]
+  },
+  "dizziness": {
+    "name": "Dizziness",
+    "aliases": [
+      "feeling dizzy",
+      "lightheaded",
+      "woozy",
+      "dizzy with blurred vision",
+      "head feels heavy and unsteady"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/dizziness-and-vertigo"
+  },
+  "vertigo": {
+    "name": "Room spinning (vertigo)",
+    "aliases": [
+      "vertigo",
+      "room is spinning",
+      "spinning sensation",
+      "dizzy when rolling over in bed",
+      "dizzy when lying down"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/dizziness-and-vertigo"
+  },
+  "fainting": {
+    "name": "Fainting",
+    "aliases": [
+      "fainted",
+      "passed out",
+      "blacked out",
+      "everything went black",
+      "collapsed",
+      "syncope"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/fainting"
+  },
+  "confusion": {
+    "name": "Sudden confusion",
+    "aliases": [
+      "confused",
+      "disoriented",
+      "talking nonsense",
+      "not recognizing people",
+      "can't be woken up"
+    ]
+  },
+  "weight-loss": {
+    "name": "Losing weight without trying",
+    "aliases": [
+      "unexplained weight loss",
+      "losing weight",
+      "weight dropping",
+      "getting thinner",
+      "lost weight without dieting"
+    ]
+  },
+  "thirst": {
+    "name": "Thirst",
+    "aliases": [
+      "always thirsty",
+      "dry mouth",
+      "drinking lots of water",
+      "excessive thirst",
+      "can't stop drinking water"
+    ]
+  },
+  "cough": {
+    "name": "Cough",
+    "aliases": [
+      "coughing up phlegm",
+      "dry cough",
+      "cough that won't go away",
+      "yellow phlegm",
+      "chesty cough"
+    ],
+    "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/cough-in-adults"
+  },
+  "shortness-of-breath": {
+    "name": "Shortness of breath",
+    "aliases": [
+      "can't breathe",
+      "breathless",
+      "hard to breathe",
+      "out of breath",
+      "can't catch my breath",
+      "can't get enough air"
+    ],
+    "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/shortness-of-breath"
+  },
+  "wheezing": {
+    "name": "Wheezing",
+    "aliases": [
+      "whistling when breathing",
+      "wheezy chest",
+      "noisy breathing",
+      "whistling sound in throat",
+      "wheeze"
+    ],
+    "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/wheezing"
+  },
+  "chest-tightness": {
+    "name": "Chest tightness",
+    "aliases": [
+      "tight chest",
+      "chest feels heavy",
+      "pressure on chest",
+      "chest feels blocked",
+      "heavy feeling in chest"
+    ]
+  },
+  "palpitations": {
+    "name": "Heart palpitations",
+    "aliases": [
+      "racing heart",
+      "heart pounding",
+      "fluttering in chest",
+      "irregular heartbeat",
+      "skipped heartbeats",
+      "heart beating fast"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/palpitations"
+  },
+  "nausea-vomiting": {
+    "name": "Nausea and vomiting",
+    "aliases": [
+      "feeling sick",
+      "throwing up",
+      "queasy",
+      "vomiting",
+      "dry heaving",
+      "retching"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/nausea-and-vomiting-in-adults"
+  },
+  "heartburn": {
+    "name": "Heartburn and acid reflux",
+    "aliases": [
+      "acid reflux",
+      "burning in chest",
+      "sour taste in mouth",
+      "acid coming up",
+      "bringing up sour liquid",
+      "indigestion"
+    ]
+  },
+  "bloating": {
+    "name": "Bloating",
+    "aliases": [
+      "bloated stomach",
+      "gas",
+      "indigestion",
+      "full after a few bites",
+      "feeling too full",
+      "burping"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion"
+  },
+  "appetite-loss": {
+    "name": "Loss of appetite",
+    "aliases": [
+      "not hungry",
+      "no appetite",
+      "poor appetite",
+      "can't eat",
+      "don't feel like eating"
+    ]
+  },
+  "diarrhea": {
+    "name": "Diarrhea",
+    "aliases": [
+      "loose stools",
+      "runny poop",
+      "watery stool",
+      "the runs",
+      "upset stomach"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/diarrhea-in-adults"
+  },
+  "constipation": {
+    "name": "Constipation",
+    "aliases": [
+      "can't poop",
+      "hard stools",
+      "straining to poop",
+      "difficulty passing stool",
+      "not pooping"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults"
+  },
+  "gi-bleeding": {
+    "name": "Vomiting blood or black stools",
+    "aliases": [
+      "throwing up blood",
+      "black poop",
+      "tarry stools",
+      "blood in stool",
+      "coffee ground vomit"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-bleeding/gastrointestinal-bleeding"
+  },
+  "difficulty-swallowing": {
+    "name": "Difficulty swallowing",
+    "aliases": [
+      "trouble swallowing",
+      "hard to swallow",
+      "food gets stuck",
+      "can't swallow",
+      "food stuck in throat"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/difficulty-swallowing"
+  },
+  "painful-urination": {
+    "name": "Painful urination",
+    "aliases": [
+      "it hurts to pee",
+      "burning when peeing",
+      "stinging pee",
+      "pain when urinating",
+      "urethra pain"
+    ]
+  },
+  "frequent-urination": {
+    "name": "Frequent urination",
+    "aliases": [
+      "peeing a lot",
+      "always need to pee",
+      "waking at night to pee",
+      "urgent need to pee",
+      "passing lots of urine"
+    ],
+    "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/symptoms-of-kidney-and-urinary-tract-disorders/excessive-or-frequent-urination"
+  },
+  "urine-change": {
+    "name": "Cloudy or bloody urine",
+    "aliases": [
+      "blood in urine",
+      "red urine",
+      "pink pee",
+      "cloudy pee",
+      "dark urine"
+    ],
+    "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/symptoms-of-kidney-and-urinary-tract-disorders/blood-in-urine"
+  },
+  "bladder-bowel-control": {
+    "name": "Can't hold or can't pass urine or stool",
+    "aliases": [
+      "wetting myself",
+      "can't hold my pee",
+      "can't pee",
+      "urinary incontinence",
+      "soiling myself",
+      "bowel incontinence",
+      "urine retention"
+    ],
+    "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/disorders-of-urination/urinary-incontinence-in-adults"
+  },
+  "blurred-vision": {
+    "name": "Blurred vision",
+    "aliases": [
+      "blurry vision",
+      "can't see clearly",
+      "sudden loss of vision",
+      "flashing lights in eyes",
+      "double vision",
+      "seeing double"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/vision-blurred"
+  },
+  "red-eye": {
+    "name": "Red eye",
+    "aliases": [
+      "red eyes",
+      "bloodshot eyes",
+      "pink eye",
+      "white of eye is red"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eye-redness"
+  },
+  "eye-pain": {
+    "name": "Eye pain",
+    "aliases": [
+      "eye hurts",
+      "sore eyes",
+      "pain around eye",
+      "eye socket pain",
+      "eyeball pain"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eye-pain"
+  },
+  "eye-irritation": {
+    "name": "Itchy, dry or watery eyes",
+    "aliases": [
+      "itchy eyes",
+      "dry eyes",
+      "watery eyes",
+      "gritty eyes",
+      "eye discharge",
+      "feels like sand in my eye"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eyes-watery"
+  },
+  "ear-pain": {
+    "name": "Earache",
+    "aliases": [
+      "ear pain",
+      "ear hurts",
+      "pain behind ear",
+      "ear discharge",
+      "pus from ear",
+      "fluid leaking from ear"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/earache"
+  },
+  "hearing-loss": {
+    "name": "Hearing loss or blocked ear",
+    "aliases": [
+      "hard of hearing",
+      "can't hear",
+      "muffled hearing",
+      "blocked ear",
+      "ear feels full",
+      "plugged ear"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/hearing-loss-and-deafness/hearing-loss"
+  },
+  "sore-throat": {
+    "name": "Sore throat",
+    "aliases": [
+      "throat hurts",
+      "throat pain",
+      "painful swallowing",
+      "scratchy throat",
+      "hoarse voice"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/sore-throat"
+  },
+  "nasal-congestion": {
+    "name": "Blocked or runny nose",
+    "aliases": [
+      "stuffy nose",
+      "runny nose",
+      "sneezing",
+      "yellow snot",
+      "can't breathe through nose",
+      "nasal congestion"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/nasal-congestion-and-discharge"
+  },
+  "smell-taste-loss": {
+    "name": "Loss of smell or taste",
+    "aliases": [
+      "can't smell",
+      "can't taste",
+      "lost sense of taste",
+      "lost sense of smell",
+      "food tastes bland"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/loss-of-smell"
+  },
+  "facial-droop": {
+    "name": "Face drooping on one side",
+    "aliases": [
+      "drooping mouth",
+      "crooked face",
+      "facial paralysis",
+      "face paralyzed on one side",
+      "can't close eye",
+      "drooling"
+    ]
+  },
+  "slurred-speech": {
+    "name": "Slurred speech",
+    "aliases": [
+      "can't speak clearly",
+      "trouble speaking",
+      "can't get words out",
+      "can't find words",
+      "tongue feels thick",
+      "mumbling"
+    ]
+  },
+  "neck-swelling": {
+    "name": "Neck swelling or lump",
+    "aliases": [
+      "lump in neck",
+      "swollen neck",
+      "swollen glands",
+      "swollen lymph nodes",
+      "goiter"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/neck-lump"
+  },
+  "rash-blisters": {
+    "name": "Rash and blisters",
+    "aliases": [
+      "skin rash",
+      "blisters",
+      "red rash",
+      "bumps on skin",
+      "red spots on skin"
+    ]
+  },
+  "itching": {
+    "name": "Itchy skin",
+    "aliases": [
+      "skin itching",
+      "itchy all over",
+      "itchy body",
+      "genital itching",
+      "itchy private parts"
+    ],
+    "msd": "https://www.msdmanuals.com/home/skin-disorders/itching-and-dermatitis/itching"
+  },
+  "jaundice": {
+    "name": "Yellow skin or eyes (jaundice)",
+    "aliases": [
+      "jaundice",
+      "yellow eyes",
+      "yellow skin",
+      "whites of eyes turning yellow",
+      "yellowish skin"
+    ],
+    "msd": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/manifestations-of-liver-disease/jaundice-in-adults"
+  },
+  "pale-skin": {
+    "name": "Pale skin",
+    "aliases": [
+      "looking pale",
+      "pale face",
+      "pale lips",
+      "no color in face",
+      "washed out"
+    ]
+  },
+  "leg-swelling": {
+    "name": "Swollen legs",
+    "aliases": [
+      "swollen ankles",
+      "swollen feet",
+      "swollen calf",
+      "puffy legs",
+      "one leg swollen",
+      "legs feel heavy and tight"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/swelling"
+  },
+  "joint-swelling": {
+    "name": "Red, swollen joints",
+    "aliases": [
+      "swollen joint",
+      "red hot joint",
+      "joint warm to touch",
+      "swollen knee",
+      "swollen toe"
+    ]
+  },
+  "stiffness": {
+    "name": "Stiffness and limited movement",
+    "aliases": [
+      "stiff joints",
+      "morning stiffness",
+      "can't lift my arm",
+      "can't turn my neck",
+      "stiff back",
+      "hard to move"
+    ]
+  },
+  "numbness": {
+    "name": "Numbness or tingling in hands or feet",
+    "aliases": [
+      "pins and needles",
+      "numb hands",
+      "numb feet",
+      "tingling",
+      "prickling feeling",
+      "no feeling in hand"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/numbness"
+  },
+  "weakness": {
+    "name": "Weak arms or legs",
+    "aliases": [
+      "no strength",
+      "weak grip",
+      "legs giving way",
+      "dropping things",
+      "can't hold things",
+      "weakness on one side of body"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/weakness"
+  },
+  "snoring": {
+    "name": "Snoring and pauses in breathing during sleep",
+    "aliases": [
+      "loud snoring",
+      "snore",
+      "waking up gasping",
+      "waking up choking",
+      "stop breathing while asleep"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/snoring"
+  },
+  "daytime-sleepiness": {
+    "name": "Daytime sleepiness",
+    "aliases": [
+      "always sleepy",
+      "sleepy during the day",
+      "dozing off",
+      "can't stay awake",
+      "can't wake up"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+  },
+  "poor-sleep": {
+    "name": "Poor sleep",
+    "aliases": [
+      "insomnia",
+      "can't sleep",
+      "trouble falling asleep",
+      "waking up at night",
+      "pain wakes me up at night",
+      "waking in the middle of the night"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+  }
+}

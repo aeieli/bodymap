@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '../domain/schema';
+import { loadContent } from '../i18n/content';
 import { STAMPS } from './lastmod';
 import { sitemapIndex, urlset } from './sitemap';
 import { SITEMAP_SECTIONS, sitePages } from './site-pages';
 
-const pages = sitePages(loadContent());
+const pages = sitePages(loadContent('zh'));
 const locs = (xml: string) => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]!);
 
 describe('sitemaps', () => {

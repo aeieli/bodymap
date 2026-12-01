@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '../domain/schema';
+import { loadContent } from '../i18n/content';
 import { aliasName, shortName, withoutAside } from './names';
 import { normalBand } from './severity';
 import { publishers } from './sources';
@@ -20,7 +20,7 @@ describe('names', () => {
 
 describe('normalBand', () => {
   it('picks the adult resting heart rate, not the athlete band listed first', () => {
-    const heartRate = loadContent().vitals.find((v) => v.id === 'heart-rate')!;
+    const heartRate = loadContent('zh').vitals.find((v) => v.id === 'heart-rate')!;
     expect(normalBand(heartRate.bands)?.range).toBe('静息 60–100');
   });
 });

@@ -2,11 +2,11 @@
 import Crumbs from '../components/Crumbs.astro';
 import Layout from '../layouts/Layout.astro';
 import { DEPARTMENT_IDS } from '../domain/departments';
-import { loadContent } from '../domain/schema';
+import { loadContent } from '../i18n/content';
 import { REVIEWS } from '../lib/reviews';
 import { CONTACT_EMAIL } from '../lib/structured-data';
 
-const { diseases, symptoms, exams, painTypes, vitals } = loadContent();
+const { diseases, symptoms, exams, painTypes, vitals } = loadContent('zh');
 const crumbs = [{ name: '关于本站', path: '/about/' }];
 const reviewed = REVIEWS.size;
 ---

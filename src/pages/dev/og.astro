@@ -5,7 +5,7 @@ import { ui } from '../../i18n/ui';
 import { clipPlan } from '../../client/viewer/clip-plan';
 import { patternRegions } from '../../domain/pattern-regions';
 import { REGIONS } from '../../domain/regions';
-import { loadContent } from '../../domain/schema';
+import { loadContent } from '../../i18n/content';
 import type { Pattern, RegionId } from '../../domain/types';
 import { symptomLanding } from '../../lib/landing';
 import { shortName } from '../../lib/names';
@@ -22,7 +22,7 @@ interface Card {
   t: number;
 }
 
-const content = loadContent();
+const content = loadContent('zh');
 const symptomById = new Map(content.symptoms.map((s) => [s.id, s]));
 const join = (list: readonly string[], n: number) => list.slice(0, n).join('、') + (list.length > n ? '等' : '');
 const cards: Record<string, Card> = {

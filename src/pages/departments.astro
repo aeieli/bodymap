@@ -4,11 +4,11 @@ import IndexGroup from '../components/landing/IndexGroup.astro';
 import IndexPage from '../components/landing/IndexPage.astro';
 import Layout from '../layouts/Layout.astro';
 import { DEPARTMENT_IDS } from '../domain/departments';
-import { loadContent } from '../domain/schema';
+import { loadContent } from '../i18n/content';
 import { byUrgency } from '../lib/landing';
 import { shortName } from '../lib/names';
 
-const { index } = loadContent();
+const { index } = loadContent('zh');
 const crumbs = [{ name: '挂号科室', path: '/departments/' }];
 const entries = DEPARTMENT_IDS.map((id) => {
   const diseases = byUrgency(index.byDepartment.get(id) ?? []);

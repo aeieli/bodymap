@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { finderHref, parseFinderQuery, rankDiseases, symptomsAt, type FinderDisease } from './finder';
-import { loadContent } from './schema';
+import { loadContent } from '../i18n/content';
 import { forSex } from './sex';
 
 const disease = (id: string, name: string, urgency: FinderDisease['urgency'], regions: FinderDisease['regions'], pain: string[], symptoms: string[]): FinderDisease => ({
@@ -49,7 +49,7 @@ describe('rankDiseases', () => {
   });
 
   it('finds appendicitis first for right-lower-belly pain that moved there and hurts more on release', () => {
-    const { diseases } = loadContent();
+    const { diseases } = loadContent('zh');
     const [first] = rankDiseases(diseases, { region: 'rlq', painTypes: ['migratory-shifting-pain', 'rebound-tenderness'], symptoms: [] });
     expect(first?.disease.id).toBe('appendicitis');
   });
@@ -73,7 +73,7 @@ describe('finder URL', () => {
 });
 
 describe('symptomsAt', () => {
-  const { symptoms, diseases } = loadContent();
+  const { symptoms, diseases } = loadContent('zh');
 
   it('offers the symptoms that name the region first, then those its diseases share', () => {
     const offered = symptomsAt('rlq', symptoms, diseases, 8);

@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { CONFUSABLE_SETS, confusableWith, PAIN_GROUPS } from './pain-groups';
-import { loadContent } from './schema';
+import { loadContent } from '../i18n/content';
 
-const { painTypes } = loadContent();
+const { painTypes } = loadContent('zh');
 const ids = new Set(painTypes.map((p) => p.id));
 
 describe('pain dictionary groups', () => {

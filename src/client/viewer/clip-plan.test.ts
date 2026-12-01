@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { REGIONS } from '../../domain/regions';
-import { loadContent } from '../../domain/schema';
+import { loadContent } from '../../i18n/content';
 import type { HotSpot, Pattern, PatternKind } from '../../domain/types';
 import { CLIP_FPS, CLIP_SHOTS, clipFrame, clipPlan, drawnSpots, frameSec, loopPeriodSec, MIN_CLIP_SEC } from './clip-plan';
 
-const { painTypes } = loadContent();
+const { painTypes } = loadContent('zh');
 const VISIBLE = 1 / 255;
 
 const total = (spots: readonly HotSpot[]) => spots.reduce((sum, spot) => sum + spot.intensity, 0);

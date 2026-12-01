@@ -1,11 +1,11 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '../../src/domain/schema';
+import { loadContent } from '../../src/i18n/content';
 import { OG_BUDGET } from '../../src/lib/og';
 
 const PUBLIC = join(import.meta.dirname, '../../public');
-const content = loadContent();
+const content = loadContent('zh');
 
 /** Width and height of a lossy WebP, from its VP8 frame header. */
 function webpSize(file: string): [number, number] {

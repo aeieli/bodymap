@@ -1,0 +1,1785 @@
+{
+  "hypertension": {
+    "name": "High blood pressure (hypertension)",
+    "symptomNotes": {
+      "headache": "A few people get headaches; most feel nothing at all, and only a blood pressure check shows it",
+      "blurred-vision": "A few people have blurred vision"
+    },
+    "signs": [
+      "Most people feel nothing at all; only a blood pressure check will show it",
+      "A few people get headaches or blurred vision, and occasionally chest pain",
+      "Your blood pressure counts as high if a health worker at a clinic, hospital or pharmacy measures 140/90 mmHg or higher, or if you measure 135/85 or higher at home",
+      "If you are over 40 and have not had your blood pressure checked for more than 5 years, get it checked"
+    ],
+    "redFlags": [
+      "Blood pressure above 180/120 mmHg together with chest pain, shortness of breath or back pain",
+      "Blood pressure above 180/120 together with numbness or weakness in the hands or feet, a sudden change in your vision, or difficulty speaking",
+      "Blood pressure above 180/120 together with an unusually severe headache, nausea and vomiting, restlessness, confusion or seizures"
+    ],
+    "seeDoctorSoon": [
+      "Blood pressure above 180/120 but you feel fine: rest for at least 1 minute and measure again; if it is still that high, contact your doctor as soon as you can to adjust your medicine",
+      "Frequent headaches or blurred vision",
+      "Chest pain that comes and goes"
+    ],
+    "sources": [
+      {
+        "title": "NHS: High blood pressure (hypertension)",
+        "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: High Blood Pressure",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure"
+      },
+      {
+        "title": "American Heart Association: Hypertensive crisis, when you should call 911 for high blood pressure",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/hypertensive-crisis-when-you-should-call-911-for-high-blood-pressure"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/hypertension/hypertension"
+    }
+  },
+  "angina": {
+    "name": "Angina from coronary heart disease",
+    "symptomNotes": {
+      "chest-pain": "Tightness or a squeezing feeling in the chest, or a dull ache; usually brought on by activity, strong emotion or cold, and stops after a few minutes of rest",
+      "shoulder-pain": "The pain can spread to the shoulder",
+      "arm-hand-pain": "The pain can spread to the arm, usually the left",
+      "face-pain": "The jaw or neck may also hurt"
+    },
+    "signs": [
+      "Sudden tightness in the chest, a squeezing or pressing feeling, or a dull ache",
+      "The pain may also be felt in the neck, jaw, shoulder or arm",
+      "Usually brought on by exercise, stress, strong emotion or cold, though sometimes there is no clear trigger",
+      "An attack usually lasts less than 10 minutes and stops after a few minutes of rest or after using your angina medicine (nitroglycerin)",
+      "During an attack you may feel sick, short of breath, dizzy or sweaty"
+    ],
+    "redFlags": [
+      "You have been diagnosed with angina and the chest pain does not stop after rest or medicine (do not drive yourself to the hospital)",
+      "Using nitroglycerin: the first dose does not work, you take a second dose 5 minutes later, and you still have symptoms 5 minutes after the second dose",
+      "Sudden chest pain or discomfort that does not go away and feels like squeezing, pressure, burning or indigestion",
+      "Chest pain that spreads to your left or right arm, neck, jaw, shoulder, upper belly or back",
+      "Chest pain with sweating, nausea, lightheadedness or shortness of breath"
+    ],
+    "seeDoctorSoon": [
+      "You think you might have angina",
+      "Chest pain or other angina symptoms that come and go",
+      "You have been diagnosed with angina, but attacks are worse, more frequent or longer than before, or come on while you are resting"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Angina",
+        "url": "https://www.nhs.uk/conditions/angina/"
+      },
+      {
+        "title": "NHS: Angina treatment",
+        "url": "https://www.nhs.uk/conditions/angina/treatment/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Angina in Coronary Artery Disease",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/stable-angina"
+    }
+  },
+  "myocardial-infarction": {
+    "name": "Heart attack (acute myocardial infarction)",
+    "symptomNotes": {
+      "chest-pain": "Feels like a heavy weight pressing on the center of the chest; worse and longer-lasting than angina, and not relieved by rest or nitroglycerin",
+      "arm-hand-pain": "Usually spreads to the left arm, sometimes the right",
+      "face-pain": "Can spread to the neck and jaw",
+      "upper-back-pain": "Can spread to the back",
+      "heartburn": "Some people feel it as indigestion, with burning or fullness in the chest"
+    },
+    "signs": [
+      "A feeling in the center of the chest as if something heavy is pressing on it or squeezing it",
+      "The pain can spread to the arms (usually the left, sometimes the right), neck, jaw or back; sometimes only these places hurt and the chest does not",
+      "Worse and longer-lasting than angina, and not relieved by rest or nitroglycerin",
+      "Often comes with shortness of breath, sweating, nausea and vomiting; some people feel it as indigestion, with burning or fullness in the chest",
+      "About a third of people have no chest pain; older people may mainly feel short of breath, and women often have less typical symptoms"
+    ],
+    "redFlags": [
+      "Chest pain that feels tight or squeezing (call emergency services right away; do not drive yourself to the hospital)",
+      "Chest pain that spreads to the arms, neck or jaw",
+      "Severe difficulty breathing: gasping, choking, or unable to speak",
+      "Lips or skin that are pale, blue or gray",
+      "The person collapses, cannot be woken, or is not responding normally; if they are not breathing normally, start CPR right away"
+    ],
+    "seeDoctorSoon": [
+      "Suddenly more breathless than usual",
+      "Chest pain with nausea or vomiting",
+      "Chest pain with a heartbeat that feels very fast, very slow, skipping or fluttering"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Heart attack symptoms",
+        "url": "https://www.nhs.uk/conditions/heart-attack/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Myocardial Infarction; Unstable Angina)",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/acute-myocardial-infarction-mi"
+    }
+  },
+  "atrial-fibrillation": {
+    "name": "Atrial fibrillation (AFib)",
+    "symptomNotes": {
+      "palpitations": "An irregular heartbeat, often more than 100 beats per minute",
+      "dizziness": "Dizziness, or feeling faint",
+      "chest-tightness": "Some people have chest pain or chest tightness"
+    },
+    "signs": [
+      "An irregular heartbeat; your pulse feels uneven when you check it",
+      "Palpitations: your heart pounds, races, flutters or skips beats, for a few seconds to a few minutes",
+      "Your heart rate can be more than 100 beats per minute",
+      "Tiredness, difficulty exercising, shortness of breath, dizziness or feeling faint",
+      "Some people have chest pain or chest tightness; others notice nothing at all"
+    ],
+    "redFlags": [
+      "A fast or irregular heartbeat with chest pain, shortness of breath, sweating, nausea or vomiting",
+      "A fast or irregular heartbeat with fainting, dizziness or a fall",
+      "A fast or irregular heartbeat with a severe headache, weakness or numbness on one side of the face or body, blurred vision or loss of sight, confusion, or difficulty speaking (possible stroke)"
+    ],
+    "seeDoctorSoon": [
+      "You think you might have atrial fibrillation",
+      "Palpitations that keep coming back or get worse",
+      "You have been diagnosed with atrial fibrillation but your symptoms have not improved with treatment"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Atrial fibrillation",
+        "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Atrial Fibrillation",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-fibrillation"
+    }
+  },
+  "aortic-dissection": {
+    "name": "Aortic dissection",
+    "symptomNotes": {
+      "chest-pain": "Sudden, severe tearing pain, usually behind the breastbone",
+      "upper-back-pain": "Severe pain between the shoulder blades",
+      "low-back-pain": "The pain moves toward the belly and lower back as the tear spreads"
+    },
+    "signs": [
+      "Sudden severe pain, often described as tearing or ripping",
+      "The pain is usually behind the breastbone, and can also be in the back between the shoulder blades",
+      "The pain moves as the tear spreads and can reach the neck, arms, belly or lower back",
+      "You may faint, feel dizzy or short of breath, or have stroke-like symptoms; a doctor may find that the blood pressure differs between your left and right arms",
+      "More common in people with high blood pressure (over two thirds of patients have it), people aged 40 to 70, men, and people with connective tissue disorders such as Marfan syndrome"
+    ],
+    "redFlags": [
+      "Sudden severe tearing or knife-like pain in the chest or back",
+      "Chest or back pain with fainting, shortness of breath, or stroke-like symptoms, such as sudden weakness or being unable to move an arm or leg"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "MSD Manual Consumer Version: Aortic Dissection",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+      },
+      {
+        "title": "MedlinePlus: Aortic dissection",
+        "url": "https://medlineplus.gov/ency/article/000181.htm"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+    }
+  },
+  "deep-vein-thrombosis": {
+    "name": "Blood clot in the leg (deep vein thrombosis)",
+    "symptomNotes": {
+      "leg-pain": "Throbbing pain in one leg, usually the calf",
+      "leg-swelling": "Swelling in the same leg; the skin over the painful area turns red or darker"
+    },
+    "signs": [
+      "Throbbing pain in one leg (rarely both), usually in the calf or thigh",
+      "Swelling in the same leg",
+      "The skin around the painful area turns red, bluish or darker (harder to see on dark skin), and the veins swell",
+      "More likely if you: are over 60, are overweight, smoke, are in hospital or recently had a hospital stay or surgery, have been in bed for more than 3 days, travel by plane, train or car for more than 4 hours, are pregnant or gave birth in the last 6 weeks, or take birth control pills or hormone replacement therapy that contain estrogen"
+    ],
+    "redFlags": [
+      "Shortness of breath or chest pain along with leg pain and swelling: the clot may have reached your lungs (pulmonary embolism), which can be life-threatening"
+    ],
+    "seeDoctorSoon": [
+      "You think you might have a blood clot in your leg"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Deep vein thrombosis (DVT)",
+        "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Deep Vein Thrombosis in the Legs",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt"
+    }
+  },
+  "common-cold": {
+    "name": "Common cold (upper respiratory tract infection)",
+    "symptomNotes": {
+      "sore-throat": "Sore throat, and your voice may go hoarse",
+      "fever": "You may have a fever",
+      "smell-taste-loss": "You may lose your sense of taste or smell"
+    },
+    "signs": [
+      "Blocked or runny nose, sneezing, sore throat, hoarse voice, cough",
+      "Symptoms come on gradually over two or three days and mainly affect the nose and throat",
+      "You may have a fever, aching muscles, loss of taste or smell, and a feeling of pressure in your ears and face",
+      "Usually gets better in 1 to 2 weeks; flu comes on quickly (within hours) and makes you feel too unwell to carry on as normal"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "A fever that lasts more than 3 days",
+      "Symptoms get worse, or have not improved after 10 days",
+      "A very high temperature, or feeling hot and cold with shivering",
+      "Shortness of breath or chest pain",
+      "A cough that lasts more than 3 weeks",
+      "You have diabetes, a long-term heart, lung or kidney condition, or a weakened immune system (for example, during chemotherapy)"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Common cold",
+        "url": "https://www.nhs.uk/conditions/common-cold/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Common Cold (Upper Respiratory Infection)",
+        "url": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/respiratory-viruses/common-cold"
+    }
+  },
+  "pneumonia": {
+    "name": "Pneumonia",
+    "symptomNotes": {
+      "cough": "Often brings up yellow or green phlegm",
+      "wheezing": "Your breathing may sound wheezy",
+      "chest-pain": "Chest pain when you breathe in or cough",
+      "confusion": "Older people often become suddenly confused"
+    },
+    "signs": [
+      "A cough, often bringing up yellow or green phlegm",
+      "Fever and shortness of breath; your breathing may sound wheezy",
+      "Chest pain that comes and goes, or comes on when you breathe in or cough",
+      "Aching all over, extreme tiredness, loss of appetite",
+      "Older people often become suddenly confused; babies may make grunting noises, or the only signs may be faster breathing or suddenly refusing to feed"
+    ],
+    "redFlags": [
+      "Severe difficulty breathing: choking, gasping, or unable to speak",
+      "Skin, lips or tongue that are pale, blue or blotchy",
+      "Coughing up blood",
+      "Sudden confusion, such as not knowing where you are",
+      "A baby who cannot be woken or is floppy"
+    ],
+    "seeDoctorSoon": [
+      "Coughing up yellow or green phlegm",
+      "Chest pain that comes and goes, or comes on when you breathe or cough",
+      "Feeling short of breath",
+      "No improvement after 2 to 3 days of taking antibiotics at home"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pneumonia",
+        "url": "https://www.nhs.uk/conditions/pneumonia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Pneumonia",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pneumonia/overview-of-pneumonia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pneumonia/overview-of-pneumonia",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/overview-of-pneumonia"
+    }
+  },
+  "asthma": {
+    "name": "Asthma",
+    "symptomNotes": {
+      "wheezing": "Comes and goes, and may be worse at night and early in the morning"
+    },
+    "signs": [
+      "Wheezing (a whistling sound when you breathe), coughing, shortness of breath, a tight chest",
+      "Symptoms come and go and may be worse at night and early in the morning",
+      "Triggers: exercise, heavy air pollution, cold air, and allergens such as pollen, dust, mold and animals; infections and smoke can also set it off",
+      "Usually starts in childhood, but can begin at any age"
+    ],
+    "redFlags": [
+      "During an asthma attack, you feel worse at any point",
+      "No improvement after using your reliever inhaler the maximum number of times for an attack (blue reliever inhaler: 1 puff every 30 to 60 seconds, up to 10 puffs; or follow the asthma action plan your doctor gave you)",
+      "You are having an asthma attack and do not have your inhaler with you"
+    ],
+    "seeDoctorSoon": [
+      "After an asthma attack, see a doctor within 2 days, even if you feel better",
+      "You have asthma symptoms, or treatment is not working and you need your inhaler more and more often",
+      "Symptoms affect your daily activities or wake you up at night"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Asthma",
+        "url": "https://www.nhs.uk/conditions/asthma/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Asthma",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma"
+    }
+  },
+  "copd": {
+    "name": "Chronic obstructive pulmonary disease (COPD)",
+    "symptomNotes": {
+      "shortness-of-breath": "Short of breath during or after activity, slowly getting worse over the years",
+      "cough": "A cough with phlegm that will not go away"
+    },
+    "signs": [
+      "Short of breath during or after activity, such as walking uphill; things that used to be easy now leave you breathless",
+      "A cough with phlegm that will not go away, and repeated chest infections",
+      "Symptoms come on slowly and get worse over many years",
+      "Most common in people who smoke or used to smoke, and in people who have breathed in dust, fumes or chemicals at work for many years",
+      "Chest infections, breathing in smoke, strong smells such as cleaning products or perfume, very cold or hot weather, or windy weather can make it suddenly worse"
+    ],
+    "redFlags": [
+      "Severe difficulty breathing: gasping, choking, or unable to speak",
+      "Lips or skin that are very pale, blue or gray",
+      "Sudden confusion, such as not knowing where you are"
+    ],
+    "seeDoctorSoon": [
+      "More breathless than usual",
+      "Coughing up blood",
+      "A cough that lasts 3 weeks or more, or repeated chest infections"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Chronic obstructive pulmonary disease (COPD)",
+        "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Chronic Obstructive Pulmonary Disease",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd"
+    }
+  },
+  "gastritis": {
+    "name": "Gastritis",
+    "symptomNotes": {
+      "epigastric-pain": "Pain or discomfort in the upper belly",
+      "bloating": "Feeling bloated and full, often with indigestion"
+    },
+    "signs": [
+      "Pain or discomfort in the upper belly, often with indigestion",
+      "Bloating, a feeling of fullness, and a poorer appetite",
+      "Nausea, and sometimes vomiting",
+      "Many people have no symptoms at all",
+      "Common causes: infection with H. pylori bacteria, often taking painkillers such as ibuprofen or aspirin, and drinking too much alcohol"
+    ],
+    "redFlags": [
+      "Vomiting bright red blood, or vomit that looks like coffee grounds",
+      "Black, sticky, very foul-smelling stools",
+      "Sudden severe pain in the belly or chest"
+    ],
+    "seeDoctorSoon": [
+      "Loss of appetite, or feeling full after eating very little",
+      "Losing weight without trying",
+      "A lump you can feel in your belly",
+      "Pain when swallowing, or difficulty swallowing",
+      "Vomiting again and again"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Gastritis",
+        "url": "https://www.nhs.uk/conditions/gastritis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gastritis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/gastritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/gastritis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/overview-of-gastritis"
+    }
+  },
+  "peptic-ulcer": {
+    "name": "Peptic ulcer (stomach or duodenal ulcer)",
+    "symptomNotes": {
+      "epigastric-pain": "A burning, dull or gnawing pain; with a duodenal ulcer it often hurts on an empty stomach and eases after eating or taking an antacid",
+      "poor-sleep": "The pain can wake you at night",
+      "gi-bleeding": "Vomiting blood or passing black stools needs medical help right away"
+    },
+    "signs": [
+      "Pain in the upper belly just below the breastbone; it can be burning, dull or gnawing, and sometimes feels like hunger",
+      "A duodenal ulcer often starts to hurt around 10 in the morning and can wake you at night; milk, food or antacids ease it, but the pain comes back two or three hours later",
+      "There may also be indigestion, heartburn, bloating, nausea or vomiting",
+      "Common causes: infection with H. pylori bacteria and often taking painkillers such as ibuprofen; smoking and older age also raise the risk"
+    ],
+    "redFlags": [
+      "Vomiting bright red blood, or vomit that looks like coffee grounds",
+      "Blood in your stools, or black, sticky, very foul-smelling stools",
+      "Severe belly pain",
+      "Your belly is very painful to touch",
+      "Chest pain that starts suddenly"
+    ],
+    "seeDoctorSoon": [
+      "Belly pain that keeps getting worse or does not go away",
+      "Loss of appetite, or feeling full after eating very little",
+      "Losing weight without trying",
+      "A lump you can feel in your belly",
+      "Pain when swallowing, or difficulty swallowing",
+      "Vomiting again and again",
+      "Feeling tired all the time"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Stomach ulcer",
+        "url": "https://www.nhs.uk/conditions/stomach-ulcer/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+    }
+  },
+  "appendicitis": {
+    "name": "Acute appendicitis",
+    "symptomNotes": {
+      "periumbilical-pain": "The pain often starts around the belly button",
+      "rlq-pain": "After a few hours it moves to the lower right belly and gets worse; it hurts more when pressure there is released",
+      "diarrhea": "You may also have diarrhea",
+      "constipation": "You may also be constipated",
+      "confusion": "Older people may suddenly become confused"
+    },
+    "signs": [
+      "The pain usually starts around the belly button, then after a few hours moves to the lower right side of the belly and gets worse",
+      "Walking, coughing or pressing on the lower right belly makes it hurt more; pulling your knees up to your chest eases it a little",
+      "When a doctor presses on the lower right belly and then lets go, the pain suddenly gets much worse (rebound tenderness)",
+      "Nausea, vomiting, loss of appetite, fever, and possibly constipation or diarrhea",
+      "In pregnant women, children and older people, the pain may be milder, come on more slowly or be in an unusual place; older people may suddenly become confused"
+    ],
+    "redFlags": [
+      "Severe belly pain, including pain that eases for a while and then spreads across the whole belly and hurts with any movement (the appendix may have burst)",
+      "Confusion, or skin that is blotchy or paler than usual (possible sepsis)",
+      "Difficulty breathing"
+    ],
+    "seeDoctorSoon": [
+      "Belly pain that slowly gets worse or does not go away",
+      "Belly pain that moves to the lower right side"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+    }
+  },
+  "gallstones-cholecystitis": {
+    "name": "Gallstones and acute cholecystitis",
+    "symptomNotes": {
+      "ruq-pain": "Severe pain under the ribs on the right, lasting from half an hour to several hours, worse when you breathe in deeply",
+      "epigastric-pain": "Can also be in the middle of the upper belly",
+      "shoulder-pain": "The pain spreads toward the right shoulder",
+      "fever": "An inflamed gallbladder (cholecystitis) often causes a fever",
+      "jaundice": "Sometimes the skin and the whites of the eyes turn yellow"
+    },
+    "signs": [
+      "Gallstone attack: severe, constant pain in the middle of the upper belly or under the ribs on the right, lasting more than half an hour and up to several hours, often with nausea and vomiting",
+      "Acute cholecystitis (an inflamed gallbladder): sudden sharp pain in the upper right belly that spreads toward the right shoulder and does not ease within a few hours",
+      "The pain is worse when you breathe in deeply, and the upper right belly is very painful to touch",
+      "Cholecystitis often comes with fever, sweating and loss of appetite, and sometimes yellowing of the skin and the whites of the eyes"
+    ],
+    "redFlags": [
+      "Sudden severe belly pain",
+      "Belly pain that spreads to your back, with vomiting",
+      "A very high temperature, or feeling hot and cold with shivering",
+      "Yellowing of the skin or the whites of the eyes"
+    ],
+    "seeDoctorSoon": [
+      "Belly pain that lasts more than 30 minutes"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Gallstones",
+        "url": "https://www.nhs.uk/conditions/gallstones/"
+      },
+      {
+        "title": "NHS: Acute cholecystitis",
+        "url": "https://www.nhs.uk/conditions/acute-cholecystitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gallstones and Acute Cholecystitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones",
+      "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/cholelithiasis"
+    }
+  },
+  "acute-pancreatitis": {
+    "name": "Acute pancreatitis",
+    "symptomNotes": {
+      "epigastric-pain": "Sudden, severe, knife-like pain that does not ease; leaning forward or hugging your knees makes it better",
+      "flank-pain": "The pain can spread to both sides of the body",
+      "upper-back-pain": "The pain can spread to the back"
+    },
+    "signs": [
+      "Sudden severe belly pain, like being cut with a knife, that does not ease; it can be in the middle of the upper belly, on one side, or across the whole belly",
+      "The pain can spread to both sides of the body and to the back",
+      "Eating, moving or lying flat makes it worse; leaning forward or hugging your knees eases it",
+      "Fever, nausea, vomiting",
+      "The most common causes are gallstones and heavy drinking"
+    ],
+    "redFlags": [
+      "Sudden severe belly pain that spreads to your back",
+      "Sudden severe belly pain with bloating that does not go away or keeps coming back",
+      "Sudden severe belly pain with a very fast heartbeat or difficulty breathing",
+      "Sudden severe belly pain with bluish, bruise-like skin around the belly button, on the sides of the body, or on the upper outer thighs"
+    ],
+    "seeDoctorSoon": [
+      "Sudden severe belly pain that does not go away or keeps coming back",
+      "Sudden severe belly pain with a fever, or feeling hot and cold with shivering"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Acute pancreatitis",
+        "url": "https://www.nhs.uk/conditions/acute-pancreatitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Pancreatitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/pancreatitis/acute-pancreatitis"
+    }
+  },
+  "gerd": {
+    "name": "Gastroesophageal reflux disease (heartburn, acid reflux)",
+    "symptomNotes": {
+      "heartburn": "Burning behind the breastbone and a sour taste in the mouth; worse after eating, lying down or bending over",
+      "cough": "A cough that keeps coming back",
+      "sore-throat": "A hoarse voice",
+      "bloating": "Burping and bloating"
+    },
+    "signs": [
+      "A burning feeling in the middle of the chest, behind the breastbone (heartburn)",
+      "A sour taste in the mouth, caused by stomach acid coming back up",
+      "Often worse after eating, lying down and bending over",
+      "You may also have a cough or hiccups that keep coming back, a hoarse voice, bad breath, bloating or nausea",
+      "Coffee, tomatoes, alcohol, chocolate, fatty or spicy food, as well as being overweight, smoking, pregnancy, stress and some medicines can trigger it or make it worse"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Symptoms keep getting worse",
+      "Food feels stuck in your throat when you swallow",
+      "Vomiting often",
+      "Losing weight for no known reason"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Heartburn and acid reflux",
+        "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gastroesophageal Reflux Disease (GERD)",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd"
+    }
+  },
+  "ibs": {
+    "name": "Irritable bowel syndrome",
+    "symptomNotes": {
+      "lower-abdominal-pain": "Usually in the lower belly; worse after eating and better after a bowel movement"
+    },
+    "signs": [
+      "Belly pain or cramps, usually in the lower belly, worse after eating and better after a bowel movement",
+      "Bloating: your belly feels swollen and uncomfortably full",
+      "Diarrhea (watery stools and needing to go suddenly) or constipation (straining, and feeling you have not fully emptied your bowels); symptoms come and go",
+      "There may also be a lot of gas, mucus in the stool, tiredness, nausea or back pain",
+      "Alcohol, caffeine, spicy or fatty food, stress and anxiety can trigger a flare-up"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Noticeable weight loss with no known cause",
+      "Bleeding from your bottom, or bloody diarrhea",
+      "A hard lump or swelling in your belly",
+      "Shortness of breath, a pounding heartbeat, and skin that is paler than usual"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Irritable bowel syndrome (IBS) symptoms",
+        "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Irritable Bowel Syndrome",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs"
+    }
+  },
+  "kidney-stone": {
+    "name": "Kidney stones (renal colic)",
+    "symptomNotes": {
+      "flank-pain": "Waves of severe pain in the side or lower back on one side, which can spread down to the groin",
+      "frequent-urination": "Needing to pee often",
+      "urine-change": "Cloudy, dark or bloody urine"
+    },
+    "signs": [
+      "The pain usually starts in the side of the belly or the lower back on one side, between the ribs and the hip",
+      "The pain can spread down to the inner groin, and to the area around the testicles or the opening of the vagina",
+      "The pain comes in waves and can be extremely severe at its worst",
+      "Needing to pee often; cloudy, dark or bloody urine",
+      "Nausea, vomiting"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Extremely bad pain",
+      "A fever, or feeling hot and cold with shivering"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Kidney stones",
+        "url": "https://www.nhs.uk/conditions/kidney-stones/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Quick Facts: Stones in the Urinary Tract (Kidney Stones)",
+        "url": "https://www.msdmanuals.com/home/quick-facts-kidney-and-urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract-kidney-stones"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Kidney Stones (Renal Colic)",
+        "url": "https://www.msdmanuals.com/home/urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract",
+      "professional": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+    }
+  },
+  "uti": {
+    "name": "Urinary tract infection (cystitis, pyelonephritis)",
+    "symptomNotes": {
+      "painful-urination": "Pain or burning when you pee",
+      "frequent-urination": "Needing to pee often and urgently, and getting up at night to pee more than usual",
+      "lower-abdominal-pain": "Pain in the lower belly",
+      "flank-pain": "Pain in your side below the ribs, with a fever, may mean a kidney infection",
+      "confusion": "Older or frail people may become confused or agitated"
+    },
+    "signs": [
+      "Pain or a burning feeling when you pee",
+      "Needing to pee often and urgently, and getting up at night to pee more than usual",
+      "Cloudy or bloody urine, pain in the lower belly, feeling tired or weak",
+      "Pain in your back or side below the ribs, with a fever, chills or shivering, may mean the infection has reached a kidney",
+      "Older or frail people may become confused or agitated, or leak urine more than before; children may have a fever, be irritable, eat and drink less, wet the bed or vomit"
+    ],
+    "redFlags": [
+      "You or your child are confused, very drowsy or have difficulty speaking"
+    ],
+    "seeDoctorSoon": [
+      "Blood in your urine, or pain in your back or side",
+      "Symptoms get worse quickly, have not improved after 48 hours, or keep coming back",
+      "A very high or very low temperature, or shivering",
+      "UTI symptoms in someone who is 65 or older, 15 or younger, male, pregnant, has diabetes, has a urinary catheter, or has a weakened immune system"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Urinary tract infections (UTIs)",
+        "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bladder Infection",
+        "url": "https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/bladder-infection"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/overview-of-urinary-tract-infections-utis",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/urinary-tract-infections/introduction-to-urinary-tract-infections"
+    }
+  },
+  "lumbar-disc-herniation": {
+    "name": "Slipped disc in the lower back (sciatica)",
+    "symptomNotes": {
+      "leg-pain": "Sharp or burning pain in the buttock and down the back of one leg, often reaching the foot",
+      "numbness": "Numbness or pins and needles in the leg or foot",
+      "weakness": "Weakness in the leg",
+      "bladder-bowel-control": "Losing control of your bladder or bowels, or being unable to empty them, is an emergency"
+    },
+    "signs": [
+      "The pain is usually in the buttock and down the back of one leg, often reaching the foot and toes",
+      "The pain running down the back of the leg is often sharp or burning",
+      "The leg or foot may feel numb, tingle like pins and needles, or feel weak",
+      "Moving, sneezing or coughing may make it hurt more",
+      "Often comes with lower back pain; usually caused by a disc in the lower spine bulging out and pressing on or rubbing the sciatic nerve"
+    ],
+    "redFlags": [
+      "Sciatica in both legs",
+      "Weakness or numbness in both legs that is severe or getting worse, or loss of feeling in one or both legs",
+      "Numbness around your genitals or around your anus",
+      "Difficulty peeing, being unable to pee, or being unable to control your bladder, when this is not normal for you",
+      "Not being able to feel when you need to poop, or being unable to control your bowels, when this is not normal for you",
+      "Back pain after a serious accident, such as a car crash"
+    ],
+    "seeDoctorSoon": [
+      "No improvement after a few weeks of looking after it at home, or it is getting worse, or it is affecting your daily activities",
+      "Back pain with a high fever, or feeling hot and cold with shivering",
+      "Back pain with weight loss for no known reason, or a lump on your back",
+      "Back pain that is worse at night"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sciatica",
+        "url": "https://www.nhs.uk/conditions/sciatica/"
+      },
+      {
+        "title": "NHS: Slipped disc",
+        "url": "https://www.nhs.uk/conditions/slipped-disc/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Herniated Disc in the Lower Back (Sciatica)",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
+    }
+  },
+  "cervical-spondylosis": {
+    "name": "Cervical spondylosis",
+    "symptomNotes": {
+      "neck-pain": "Neck and shoulder pain or stiffness that comes and goes",
+      "headache": "Headaches that often start at the back of the neck",
+      "arm-hand-pain": "Pain in one arm",
+      "numbness": "Pins and needles in one arm; if this happens, see a doctor soon",
+      "upper-back-pain": "Pain between the shoulder blades"
+    },
+    "signs": [
+      "Neck and shoulder pain or stiffness that comes and goes",
+      "Headaches that often start at the back of the neck",
+      "It is the normal wear and tear of the neck spine that comes with age, most common after 40, and many people have no symptoms at all",
+      "Some people get pins and needles in one arm or pain between the shoulder blades; if this happens, see a doctor soon"
+    ],
+    "redFlags": [
+      "New difficulty walking",
+      "Losing control of your bladder or bowels",
+      "Hands that suddenly become clumsy, such as being unable to do up buttons",
+      "Signs of a stroke: one side of the face drooping, being unable to lift both arms and keep them up, or slurred or unclear speech"
+    ],
+    "seeDoctorSoon": [
+      "Sudden severe neck pain, or pain that is getting worse quickly",
+      "Arms or legs that feel heavy or weak",
+      "Neck or arm pain together with pins and needles in one arm",
+      "Pain between the shoulder blades",
+      "Neck pain or stiffness that has not improved after a few weeks, or gets worse when you move"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cervical spondylosis",
+        "url": "https://www.nhs.uk/conditions/cervical-spondylosis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cervical Spondylosis",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/cervical-spondylosis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/cervical-spondylosis",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/cervical-spondylosis-and-spondylotic-cervical-myelopathy"
+    }
+  },
+  "frozen-shoulder": {
+    "name": "Frozen shoulder (adhesive capsulitis)",
+    "symptomNotes": {
+      "shoulder-pain": "May be worse at night",
+      "stiffness": "The shoulder is stiff and hard to lift",
+      "poor-sleep": "Shoulder pain disturbs your sleep"
+    },
+    "signs": [
+      "Shoulder pain that may be worse at night and disturb your sleep",
+      "A stiff shoulder that is hard to move",
+      "Often there is no clear cause; it is more likely after a shoulder injury or surgery that stopped you moving your arm normally, and in people with diabetes",
+      "It can take months to years to get better, but the pain and stiffness usually go away in the end"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Shoulder pain and stiffness that do not go away",
+      "Pain that makes it hard to move your arm and shoulder"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Frozen shoulder",
+        "url": "https://www.nhs.uk/conditions/frozen-shoulder/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "knee-osteoarthritis": {
+    "name": "Knee osteoarthritis",
+    "symptomNotes": {
+      "joint-pain": "Knee pain, noticeable when walking and going up or down stairs and slopes",
+      "stiffness": "Stiff after a period of rest; morning stiffness lasts no more than 30 minutes",
+      "joint-swelling": "The knee may swell"
+    },
+    "signs": [
+      "Knee pain, stiffness and difficulty moving; it hurts most when walking, especially up or down slopes and stairs",
+      "The joint is tender to touch and may swell, and you may hear or feel grating when it moves; sometimes the knee suddenly gives way",
+      "Pain and stiffness after a period of not moving; in the morning there is no stiffness or it lasts no more than 30 minutes, and morning stiffness that lasts longer may point to rheumatoid arthritis",
+      "Symptoms can come and go, depending on how active you are and even on the weather",
+      "More common with age; women, people with obesity, people who have injured the joint, and people with a family history of it are at higher risk"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Osteoarthritis symptoms that do not go away",
+      "Sudden severe pain in one joint, with swelling around it, a change in skin color and difficulty moving it, or joint pain with a fever or feeling hot and cold with shivering: this may be a joint infection (septic arthritis), so see a doctor as soon as possible"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "title": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Osteoarthritis of the Knee",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa"
+    }
+  },
+  "gout": {
+    "name": "Gout",
+    "symptomNotes": {
+      "joint-pain": "Sudden severe joint pain, often starting at night",
+      "foot-pain": "Most often at the base of the big toe",
+      "joint-swelling": "The joint is red, swollen and hot, and very painful to touch"
+    },
+    "signs": [
+      "Sudden severe joint pain, most often at the base of the big toe, but it can also be in the foot, ankle, knee, hand, wrist or elbow",
+      "Often starts at night, and the pain keeps getting worse",
+      "The joint is red, swollen and hot, and hurts more when you move it or something touches it",
+      "Without treatment, an attack usually lasts 1 to 2 weeks",
+      "An illness with a fever, drinking too much alcohol, overeating, dehydration, a joint injury and some medicines can trigger an attack"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "You have gout symptoms for the first time",
+      "Joint pain and swelling that are getting worse, together with a high fever or feeling hot and cold with shivering, or nausea and being unable to eat: this may be an infection inside the joint",
+      "A temperature above 38.3°C, chills, or serious symptoms such as weakness, vomiting, a rash or shortness of breath"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gout",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/crystal-induced-arthritides/gout"
+    }
+  },
+  "plantar-fasciitis": {
+    "name": "Plantar fasciitis",
+    "symptomNotes": {
+      "foot-pain": "Pain in the heel and arch, worst when you first get out of bed in the morning or start walking after rest"
+    },
+    "signs": [
+      "Pain on the bottom of the foot, around the heel and arch",
+      "Pain is worst when you start walking after waking up or resting, and eases as you move about",
+      "Pain gets worse after standing, walking or running for a long time, and when the sole of the foot is stretched",
+      "More likely if you are 40 to 60, are overweight, have just started exercising on hard surfaces, or wear shoes with poor cushioning or support"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "No better after 2 weeks of treating it yourself",
+      "Tingling or loss of feeling in the foot",
+      "Foot pain when you have diabetes"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Plantar fasciitis",
+        "url": "https://www.nhs.uk/conditions/plantar-fasciitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Plantar Fasciitis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/plantar-fasciitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/plantar-fasciitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/plantar-fasciitis"
+    }
+  },
+  "tennis-elbow": {
+    "name": "Tennis elbow (lateral epicondylitis)",
+    "symptomNotes": {
+      "arm-hand-pain": "Pain on the outside of the elbow, worse when lifting, gripping or twisting the wrist",
+      "poor-sleep": "Severe cases can disturb sleep"
+    },
+    "signs": [
+      "Pain on the outside of the elbow; the forearm may hurt too",
+      "Mild cases cause discomfort only when you use the arm; severe cases cause constant pain that disturbs sleep",
+      "Pain is worse when lifting, bending the arm, gripping, or turning the wrist",
+      "The elbow hurts to touch, or is slightly swollen",
+      "Usually caused by repeatedly gripping and twisting the wrist and forearm, as in typing, using a mouse, sewing, using a screwdriver, playing tennis or playing an instrument"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "The elbow still hurts after at least 2 weeks of rest and self-care"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tennis elbow",
+        "url": "https://www.nhs.uk/conditions/tennis-elbow/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Tennis Elbow (Lateral Epicondylitis)",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/lateral-epicondylitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/lateral-epicondylitis",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/lateral-epicondylitis"
+    }
+  },
+  "low-back-strain": {
+    "name": "Low back strain and non-specific low back pain",
+    "symptomNotes": {
+      "low-back-pain": "Mostly in the lower back; usually gets better within a few weeks"
+    },
+    "signs": [
+      "Back pain is very common, especially in the lower back",
+      "One common cause is an injury such as a pulled muscle",
+      "It usually gets better within a few weeks, but sometimes lasts longer or keeps coming back"
+    ],
+    "redFlags": [
+      "Back pain with pain, tingling, weakness or numbness in both legs",
+      "No feeling around the genitals or anus",
+      "Changes in peeing or bowel habits, such as difficulty peeing, or wetting or soiling yourself",
+      "Changed feeling in the penis or vagina during sex, or suddenly being unable to get an erection or reach orgasm",
+      "Back pain together with chest pain",
+      "Back pain that starts after a serious accident, such as a car crash"
+    ],
+    "seeDoctorSoon": [
+      "Back pain with a fever, feeling hot and shivery, or feeling generally unwell",
+      "Back pain that is sudden and severe, or gets worse quickly",
+      "Unexplained weight loss, a lump on your back, or a change in the shape of your back",
+      "Pain that does not ease with rest or is worse at night; pain that is worse when you sneeze, cough or have a bowel movement",
+      "No better after a few weeks of home care, or the pain is in the upper back between the shoulders rather than the lower back"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Low Back Strain and Non-specific Low Back Pain",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/overview-of-neck-and-back-pain"
+    }
+  },
+  "costochondritis": {
+    "name": "Costochondritis",
+    "symptomNotes": {
+      "chest-pain": "Sharp pain at the front or side of the chest; pressing beside the breastbone or on the ribs hurts, and it is worse with deep breaths and upper-body movement"
+    },
+    "signs": [
+      "Sharp pain at the front or side of the chest",
+      "Worse when you move your upper body, lie down or breathe deeply",
+      "Pressing on the middle of the chest or on the ribs hurts",
+      "Can last from a few weeks to a few months"
+    ],
+    "redFlags": [
+      "Chest pain that starts suddenly or spreads to the arm, neck or jaw, or a tight feeling in the chest: this could be a heart attack",
+      "Chest pain with difficulty breathing, a very fast heartbeat or coughing up blood: this could be a blood clot in the lung (pulmonary embolism)",
+      "Sudden severe pain in the chest or back that feels like something tearing inside, with shortness of breath or difficulty walking, seeing or speaking: this could be a tear in the body's main artery (aortic dissection)"
+    ],
+    "seeDoctorSoon": [
+      "Even if you think it is costochondritis, see a doctor soon so that more serious causes of chest pain can be ruled out first"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Costochondritis",
+        "url": "https://www.nhs.uk/conditions/costochondritis/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "migraine": {
+    "name": "Migraine",
+    "symptomNotes": {
+      "headache": "Often a throbbing pain on one side of the head that gets worse when you move, lasting 4 hours to 3 days; light and sound are hard to bear",
+      "blurred-vision": "An attack may start with a warning sign (aura): zigzag lines or flashing lights",
+      "numbness": "The aura can also be numbness or pins and needles"
+    },
+    "signs": [
+      "A throbbing headache, which may be severe, often on one side of the head and worse when you move",
+      "An attack usually lasts 4 hours to 3 days",
+      "Feeling or being sick, and being very sensitive to light and sound",
+      "Some people get warning signs (an aura) before an attack: zigzag lines or flashing lights, numbness or pins and needles, dizziness, or difficulty speaking; the aura usually lasts no more than 1 hour"
+    ],
+    "redFlags": [
+      "A sudden, extremely severe headache",
+      "Difficulty speaking, or problems with memory",
+      "Loss of sight, blurred vision or double vision",
+      "Drowsiness or confusion",
+      "A seizure (fit)",
+      "A high fever with signs of meningitis, such as a stiff neck or a rash that does not fade when you press a glass against it",
+      "Weakness or inability to move one arm or leg, or one side of the face",
+      "A recent head injury"
+    ],
+    "seeDoctorSoon": [
+      "An attack lasts more than 72 hours",
+      "The aura lasts more than 1 hour",
+      "Migraine during pregnancy or soon after giving birth",
+      "Attacks are severe, getting worse, lasting longer than usual, or happening more than once a week"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Migraine",
+        "url": "https://www.nhs.uk/conditions/migraine/"
+      },
+      {
+        "title": "NHS: Meningitis",
+        "url": "https://www.nhs.uk/conditions/meningitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Migraine",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/migraines"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/migraines",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/migraine"
+    }
+  },
+  "tension-headache": {
+    "name": "Tension-type headache",
+    "symptomNotes": {
+      "headache": "Pain on both sides of the head, like a tight band around it; worse when the scalp is touched",
+      "neck-pain": "The neck may hurt too",
+      "face-pain": "The face may hurt too"
+    },
+    "signs": [
+      "Pain on both sides of the head, in the face or in the neck",
+      "Feels like pressure on the head, or a tight band squeezing it",
+      "The painful area may be tender, and touching the scalp makes it worse",
+      "Each episode lasts at least 30 minutes and can go on for several days",
+      "Often linked to stress, poor sleep and caffeine; taking painkillers too often or for too long can also cause headaches"
+    ],
+    "redFlags": [
+      "A headache after a head injury",
+      "A sudden, extremely severe headache",
+      "Sudden difficulty speaking or problems with memory",
+      "Loss of sight",
+      "Drowsiness or confusion",
+      "A high fever with signs of meningitis, such as a stiff neck or a rash that does not fade when you press a glass against it",
+      "A headache with a red white of the eye"
+    ],
+    "seeDoctorSoon": [
+      "A severe headache with jaw pain when eating, blurred or double vision, a tender scalp, or numbness or weakness in the arms or legs",
+      "Headaches several times a week, or severe headaches, that painkillers and relaxing do not help",
+      "Throbbing pain on one side of the head or in the forehead, or headaches with nausea, vomiting, or sensitivity to light and sound: this may be migraine or another type of headache"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tension headaches",
+        "url": "https://www.nhs.uk/conditions/tension-headaches/"
+      },
+      {
+        "title": "NHS: Meningitis",
+        "url": "https://www.nhs.uk/conditions/meningitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Tension-Type Headaches",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/tension-type-headache"
+    }
+  },
+  "stroke": {
+    "name": "Stroke",
+    "symptomNotes": {
+      "facial-droop": "One side of the face droops; the person may not be able to smile",
+      "weakness": "Weakness in one arm or one side of the body; the person cannot lift both arms at the same time",
+      "numbness": "Numbness on one side of the body",
+      "slurred-speech": "Slurred speech, or trouble finding words",
+      "blurred-vision": "Blurred vision or loss of sight in one or both eyes",
+      "dizziness": "Dizziness or falling",
+      "headache": "A severe headache"
+    },
+    "signs": [
+      "Face: one side of the face has drooped, and the person may not be able to smile",
+      "Arms: the person cannot lift both arms all the way and keep them there",
+      "Speech: slurred speech, or speech that sounds garbled",
+      "Other signs: weakness or numbness on one side of the body, blurred vision or loss of sight in one or both eyes, trouble finding words",
+      "Other signs: confusion, memory loss, dizziness or falling, a severe headache, feeling or being sick"
+    ],
+    "redFlags": [
+      "One side of the face droops and the person cannot smile",
+      "The person cannot lift both arms and keep them there",
+      "Slurred or garbled speech",
+      "Stroke signs at any time in the past 24 hours: call emergency services even if they have gone"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Stroke symptoms",
+        "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Stroke",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke"
+    }
+  },
+  "trigeminal-neuralgia": {
+    "name": "Trigeminal neuralgia",
+    "symptomNotes": {
+      "face-pain": "Sudden, severe pain like an electric shock in the lower half of one side of the face, lasting a few seconds to 2 minutes; washing your face, eating, brushing your teeth or a breeze can set it off"
+    },
+    "signs": [
+      "Usually on one side of the face only, often the lower half: sudden sharp, shooting pain in the jaw, teeth or gums, or pain like an electric shock",
+      "Each attack lasts a few seconds to about 2 minutes, starting and stopping suddenly",
+      "Often set off by lightly touching the face, such as when washing, eating or brushing your teeth; a slight breeze or air from an air conditioner can also set it off, and sometimes there is no trigger",
+      "More common in women than in men; it usually starts between the ages of 50 and 60 and is rare in adults under 40"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "See a doctor if your face hurts often or all the time; ordinary painkillers may not work, and it is best to see a dentist first to rule out a tooth problem"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Trigeminal neuralgia",
+        "url": "https://www.nhs.uk/conditions/trigeminal-neuralgia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Trigeminal Neuralgia",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/trigeminal-neuralgia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/trigeminal-neuralgia",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/trigeminal-neuralgia"
+    }
+  },
+  "herpes-zoster": {
+    "name": "Shingles (herpes zoster)",
+    "symptomNotes": {
+      "skin-band-pain": "2 to 3 days before the rash, a patch of skin on one side of the body starts to tingle, hurt or itch",
+      "rash-blisters": "Then red patches and blisters appear on the same patch of skin, on one side only"
+    },
+    "signs": [
+      "The first sign is a patch of skin that tingles, hurts or itches, sometimes with a headache or feeling generally unwell; this can start 2 to 3 days before the rash",
+      "Then red patches and blisters appear on the same area of skin",
+      "The rash is on one side of the body only, most often on the chest and tummy, but it can also appear on the face, around the eyes or on the genitals; a rash on both the left and right sides of the body is usually not shingles",
+      "A few people have the pain without a rash"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "See a doctor soon if you think you have shingles; antiviral medicine works best when started within 3 days of the rash appearing, and may not work after 3 days",
+      "The rash is on your eye or nose, or your vision changes",
+      "You are pregnant; you are breastfeeding and the rash is on your breast; your immune system is severely weakened, for example by chemotherapy; or you are 17 or under"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Shingles",
+        "url": "https://www.nhs.uk/conditions/shingles/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shingles",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/herpes-zoster"
+    }
+  },
+  "postherpetic-neuralgia": {
+    "name": "Nerve pain after shingles (postherpetic neuralgia)",
+    "symptomNotes": {
+      "skin-band-pain": "Aching, burning or sharp pain where the rash was; even a light touch hurts",
+      "itching": "The skin may also itch, or feel numb"
+    },
+    "signs": [
+      "The pain is where the shingles rash was; it often starts while the rash is there or soon after it heals, and in a few people weeks or months later",
+      "Aching, burning or sharp pain, which may be constant or come and go",
+      "The skin is very sensitive to pain: a light touch, pressure, or heat and cold can hurt; it may also itch, or feel numb",
+      "It usually gets better slowly, over anything from a few months to more than a year",
+      "More likely if the shingles was severe or the rash covered a large area, and in older people and people with diabetes or a weakened immune system"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "After shingles, the area where the rash was keeps hurting and does not get better"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Post-herpetic neuralgia",
+        "url": "https://www.nhs.uk/conditions/post-herpetic-neuralgia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Postherpetic Neuralgia",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/postherpetic-neuralgia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/postherpetic-neuralgia",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/herpes-zoster"
+    }
+  },
+  "carpal-tunnel-syndrome": {
+    "name": "Carpal tunnel syndrome",
+    "symptomNotes": {
+      "numbness": "Numbness or tingling in the thumb, index finger and middle finger, worse at night and eased by shaking the hand",
+      "arm-hand-pain": "Aching in the fingers, hand or arm",
+      "weakness": "A weak thumb and difficulty gripping",
+      "poor-sleep": "Woken at night by numbness"
+    },
+    "signs": [
+      "Numbness, tingling or pins and needles, mainly in the thumb, index finger, middle finger and the thumb-side half of the ring finger; the fingers, hand or arm may also ache",
+      "Worse at night: you may wake up with burning pain and numbness, and shaking the hand brings the feeling back",
+      "A weak thumb and difficulty gripping; over time, the muscles at the base of the thumb can weaken and waste away",
+      "More likely if you are overweight or pregnant, your work or hobbies involve repeatedly bending the wrist or gripping hard (such as using vibrating tools), you have arthritis or diabetes, a parent, brother or sister has it, or you have injured your wrist"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Symptoms are getting worse or do not go away, or treating it at home has not helped"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Carpal tunnel syndrome",
+        "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Carpal Tunnel Syndrome",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/carpal-tunnel-syndrome"
+    }
+  },
+  "bppv": {
+    "name": "Positional vertigo (BPPV, benign paroxysmal positional vertigo)",
+    "symptomNotes": {
+      "vertigo": "Sudden spinning when you roll over, turn your head, bend down or look up, lasting a few seconds to a few minutes each time"
+    },
+    "signs": [
+      "A sudden feeling that you or everything around you is spinning; in bad cases you cannot stand steadily",
+      "Brought on by a change in head position, such as turning your head on the pillow when you wake up, rolling over in bed, bending down, or tilting your head back to reach something high up",
+      "Each episode lasts only a few seconds to a few minutes",
+      "May come with nausea or vomiting; it does not cause hearing loss or ringing in the ears",
+      "It is usually not dangerous in itself, but you can fall during an attack, and an attack while driving is dangerous"
+    ],
+    "redFlags": [
+      "Vertigo with double vision or loss of sight",
+      "Vertigo with hearing loss",
+      "Vertigo with difficulty speaking",
+      "Vertigo with weakness, numbness or tingling in the arms or legs",
+      "The person cannot be woken up"
+    ],
+    "seeDoctorSoon": [
+      "Vertigo with a severe headache",
+      "Vertigo with vomiting, or feeling very sick",
+      "Vertigo with a very high temperature, or feeling hot and shivery"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Vertigo",
+        "url": "https://www.nhs.uk/conditions/vertigo/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Benign Paroxysmal Positional Vertigo",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo"
+    }
+  },
+  "bells-palsy": {
+    "name": "Bell's palsy (facial neuritis)",
+    "symptomNotes": {
+      "facial-droop": "One side of the face becomes weak or unable to move within a few days; the eye is hard to close",
+      "ear-pain": "Pain behind the ear often comes a few hours to a day or two before the face weakens",
+      "eye-irritation": "A dry or watery eye",
+      "smell-taste-loss": "Loss of taste"
+    },
+    "signs": [
+      "One side of the face becomes weak or completely unable to move, usually over a few days",
+      "The eyelid or the corner of the mouth droops, and the eye on that side is hard to close",
+      "Drooling, a dry mouth, loss of taste, and a dry or watery eye",
+      "Pain behind the ear often comes first, a few hours to a day or two before the face weakens",
+      "Most people get better within 6 months; some take longer"
+    ],
+    "redFlags": [
+      "One side of the face drooping, being unable to lift both arms and keep them there, or slurred speech: these may be signs of a stroke"
+    ],
+    "seeDoctorSoon": [
+      "See a doctor soon if your face weakens like this; treatment works better if it starts within 72 hours",
+      "See a doctor again if your symptoms are no better after 3 weeks"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Bell's palsy",
+        "url": "https://www.nhs.uk/conditions/bells-palsy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bell Palsy",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy"
+    }
+  },
+  "type-2-diabetes": {
+    "name": "Type 2 diabetes",
+    "symptomNotes": {
+      "frequent-urination": "Peeing more than usual",
+      "itching": "Itching around the genitals, or thrush (yeast infections) that keeps coming back"
+    },
+    "signs": [
+      "Feeling tired all the time, peeing more than usual, and always feeling thirsty",
+      "Losing weight without trying",
+      "Blurred vision, cuts and wounds that heal slowly, itching around the penis or vagina, or thrush that keeps coming back",
+      "Not everyone has symptoms, and they can come on slowly; a blood sugar test is needed to find it",
+      "Higher risk: people of Chinese, South Asian or African descent over 25, white people over 40, people whose parent, brother or sister has type 2 diabetes, people who are overweight and inactive, and people with high blood pressure"
+    ],
+    "redFlags": [
+      "Thirst and peeing a lot, together with confusion, drowsiness or being impossible to wake (possibly hyperosmolar hyperglycemic state, which is more common in type 2 diabetes)",
+      "Thirst and peeing a lot, together with tummy pain, nausea or vomiting, breathing that is deeper and faster than usual, or breath that smells fruity or like nail polish remover (possibly diabetic ketoacidosis)",
+      "If you use insulin: a blood ketone level above 3 mmol/L, or urine ketones of 2+ or more"
+    ],
+    "seeDoctorSoon": [
+      "You think you or your child may have type 2 diabetes, or you are in a high-risk group",
+      "If you use insulin: your blood sugar is high and does not come down after taking insulin; your blood ketones are 0.6 to 1.5 mmol/L and you feel unwell; or your blood ketones are 1.6 to 3 mmol/L, even if you feel well"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Type 2 diabetes symptoms",
+        "url": "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/"
+      },
+      {
+        "title": "NHS: Diabetic ketoacidosis",
+        "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Complications of Diabetes",
+        "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/acute-complications-of-diabetes-mellitus"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Type 2 Diabetes",
+        "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus",
+      "professional": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/type-2-diabetes-mellitus"
+    }
+  },
+  "hyperthyroidism": {
+    "name": "Overactive thyroid (hyperthyroidism)",
+    "symptomNotes": {
+      "palpitations": "A fast or irregular heartbeat, often with shaky hands",
+      "sweating": "Feeling too hot and sweating a lot",
+      "weight-loss": "Losing weight while eating more",
+      "fatigue": "Always tired, with weak muscles",
+      "poor-sleep": "Nervous, irritable and sleeping badly",
+      "neck-swelling": "Swelling at the front of the neck",
+      "eye-irritation": "Red, dry eyes, or bulging eyes"
+    },
+    "signs": [
+      "Palpitations, a fast or irregular heartbeat, and shaky hands",
+      "Feeling too hot, sweating a lot, and warm skin",
+      "Eating more but losing weight; older people often only lose weight, feel weak, talk less and seem low in energy",
+      "Feeling nervous, irritable and restless, sleeping badly and having mood swings, yet always feeling tired with weak muscles",
+      "Swelling at the front of the neck (goiter); red or dry eyes, problems with vision, or bulging eyes"
+    ],
+    "redFlags": [
+      "Fever, extreme weakness and restlessness, with a very fast pulse or an irregular heartbeat (possibly a thyroid storm)",
+      "A person with an overactive thyroid becomes confused, has a change in mental state, or falls into a coma"
+    ],
+    "seeDoctorSoon": [
+      "You have any of the overactive thyroid symptoms or signs above (it can help to write your symptoms down to show the doctor)"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Overactive thyroid (hyperthyroidism) symptoms",
+        "url": "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Hyperthyroidism",
+        "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism",
+      "professional": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hyperthyroidism"
+    }
+  },
+  "iron-deficiency-anaemia": {
+    "name": "Iron deficiency anemia",
+    "symptomNotes": {},
+    "signs": [
+      "Tiredness, lack of energy, shortness of breath and palpitations",
+      "Pale skin and headaches",
+      "Less common: ringing in the ears, changes in taste, itchy skin, a sore tongue, hair loss, difficulty swallowing, sores at the corners of the mouth, spoon-shaped nails, and craving ice, paper or other things that are not food",
+      "Common causes: heavy periods, pregnancy, and bleeding in the stomach or gut (which can be caused by painkillers such as ibuprofen or aspirin, stomach ulcers, inflammation of the bowel or food pipe, piles, or tumors of the stomach or gut)"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "You think you may have iron deficiency anemia"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Iron deficiency anaemia",
+        "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Iron Deficiency Anemia",
+        "url": "https://www.msdmanuals.com/home/blood-disorders/anemia/iron-deficiency-anemia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/blood-disorders/anemia/iron-deficiency-anemia",
+      "professional": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia"
+    }
+  },
+  "acute-otitis-media": {
+    "name": "Middle ear infection (acute otitis media)",
+    "symptomNotes": {
+      "ear-pain": "Pain and a blocked feeling inside the ear, possibly with fluid coming out; babies and toddlers rub or pull at their ears",
+      "hearing-loss": "Difficulty hearing"
+    },
+    "signs": [
+      "Pain inside the ear, with a feeling of pressure or blockage in the ear",
+      "Fever and difficulty hearing",
+      "Fluid coming out of the ear",
+      "Babies and young children may rub or pull at their ear, not react to some sounds, be irritable, refuse to feed, or keep losing their balance when walking",
+      "Often comes with a cold, and is most common in children"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Feeling generally unwell",
+      "A very high temperature, or feeling hot and shivery",
+      "Swelling around the ear",
+      "Fluid coming out of the ear",
+      "Changes in hearing, or new hearing loss",
+      "Nausea, vomiting or dizziness, or a very sore throat",
+      "A child under 1 with pain in both ears",
+      "You have diabetes, a heart, lung, kidney or nervous system condition, or a weakened immune system"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Ear infections",
+        "url": "https://www.nhs.uk/conditions/ear-infections/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Earache",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/earache"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Otitis Media",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/middle-ear-and-tympanic-membrane-disorders/otitis-media-acute"
+    }
+  },
+  "tonsillitis": {
+    "name": "Acute tonsillitis",
+    "symptomNotes": {
+      "sore-throat": "Red, swollen tonsils, possibly with spots of pus or white patches",
+      "neck-swelling": "Swollen, painful glands in the neck"
+    },
+    "signs": [
+      "A sore throat and difficulty swallowing",
+      "Red, swollen tonsils, possibly with spots of pus or white patches",
+      "Fever, headache, cough, earache, feeling or being sick, and tiredness",
+      "Swollen, painful glands in the neck, and bad breath",
+      "Usually gets better in 3 to 4 days, but can take longer"
+    ],
+    "redFlags": [
+      "A very sore throat that is getting worse quickly",
+      "Swelling inside the mouth and throat",
+      "Difficulty speaking, being unable to open your mouth, or being unable to swallow",
+      "Difficulty breathing"
+    ],
+    "seeDoctorSoon": [
+      "Spots of pus on the tonsils",
+      "A throat so sore that it is hard to eat or drink"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tonsillitis",
+        "url": "https://www.nhs.uk/conditions/tonsillitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Tonsillitis",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/tonsillopharyngitis"
+    }
+  },
+  "sinusitis": {
+    "name": "Sinusitis",
+    "symptomNotes": {
+      "face-pain": "Pain in the cheeks, around the eyes or in the forehead that hurts to press; worse when lying down or leaning forward",
+      "nasal-congestion": "Yellow or green mucus",
+      "hearing-loss": "A feeling of fullness in the ears"
+    },
+    "signs": [
+      "Pain and swelling in the cheeks, around the eyes or in the forehead, which hurt to press",
+      "A blocked or runny nose with yellow or green mucus, and a reduced sense of smell",
+      "May come with fever, headache, toothache, bad breath, cough, or a feeling of fullness in the ears",
+      "The headache and face pain may get worse when you lie down or lean forward",
+      "It usually clears up on its own within 4 weeks"
+    ],
+    "redFlags": [
+      "Marked redness and swelling around the eyes, or changes in vision",
+      "A severe headache with confusion"
+    ],
+    "seeDoctorSoon": [
+      "Feeling very unwell",
+      "Painkillers do not help, or symptoms are getting worse",
+      "A weakened immune system, for example during chemotherapy"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sinusitis (sinus infection)",
+        "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Sinusitis",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/sinusitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/sinusitis",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/nose-and-paranasal-sinus-disorders/sinusitis"
+    }
+  },
+  "acute-angle-closure-glaucoma": {
+    "name": "Acute angle-closure glaucoma",
+    "symptomNotes": {
+      "eye-pain": "Sudden severe eye pain; the area around the eye hurts to press",
+      "blurred-vision": "Rainbow-colored rings around lights; vision can drop suddenly"
+    },
+    "signs": [
+      "Sudden severe eye pain and a red eye; the area around the eye hurts to press",
+      "Blurred vision and rainbow-colored rings around bright lights; vision can drop suddenly",
+      "Headache, nausea and vomiting",
+      "Without prompt treatment, an acute attack can cause complete loss of sight within 2 to 3 hours",
+      "Chronic glaucoma usually causes no symptoms and is mostly found during a routine eye test"
+    ],
+    "redFlags": [
+      "Sudden eye pain, a red eye, blurred vision, rainbow rings around lights, headache, or nausea and vomiting; do not drive yourself to the hospital"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Glaucoma",
+        "url": "https://www.nhs.uk/conditions/glaucoma/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Glaucoma",
+        "url": "https://www.msdmanuals.com/home/eye-disorders/glaucoma/glaucoma"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/eye-disorders/glaucoma/glaucoma",
+      "professional": "https://www.msdmanuals.com/professional/eye-disorders/glaucoma/angle-closure-glaucoma"
+    }
+  },
+  "conjunctivitis": {
+    "name": "Pink eye (conjunctivitis)",
+    "symptomNotes": {
+      "eye-irritation": "Itchy, watery eyes that feel gritty, with discharge sticking to the eyelashes"
+    },
+    "signs": [
+      "Red eyes that burn or feel gritty",
+      "Pus-like discharge that sticks to the eyelashes, with itchy, watery eyes",
+      "Usually affects both eyes",
+      "Eye pain is not a usual sign of conjunctivitis; pain may mean a more serious eye problem"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Eye pain",
+      "Sensitivity to light",
+      "Changes in vision, such as seeing wavy lines or flashing lights",
+      "Very red eyes (one or both)",
+      "A baby less than 30 days old has a red eye with sticky discharge"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Conjunctivitis",
+        "url": "https://www.nhs.uk/conditions/conjunctivitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Conjunctivitis (Pink Eye)",
+        "url": "https://www.msdmanuals.com/home/eye-disorders/conjunctival-and-scleral-disorders/infectious-conjunctivitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/eye-disorders/conjunctival-and-scleral-disorders/infectious-conjunctivitis",
+      "professional": "https://www.msdmanuals.com/professional/eye-disorders/conjunctival-and-scleral-disorders/overview-of-conjunctivitis"
+    }
+  },
+  "dysmenorrhea": {
+    "name": "Period pain (dysmenorrhea)",
+    "symptomNotes": {
+      "menstrual-pain": "Cramping pain in the lower tummy that comes in waves around your period; it can be sharp or dull and usually lasts no more than 3 days",
+      "low-back-pain": "Can spread to the lower back and thighs"
+    },
+    "signs": [
+      "Tummy pain when your period starts or is about to start",
+      "Cramping pain in the lower tummy that comes in waves and can spread to the lower back and thighs",
+      "It can be a sharp pain or a dull ache",
+      "Usually lasts no more than 3 days, and may get in the way of daily activities",
+      "Endometriosis, adenomyosis, fibroids, pelvic inflammatory disease and an IUD (coil), especially in the first 3 to 6 months after it is fitted, can also cause period pain"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Pelvic pain or period pain that is very bad or worse than usual, and painkillers do not help",
+      "Periods become more painful, heavier or irregular",
+      "Bleeding between periods",
+      "A swollen tummy, loss of appetite, or unexplained weight loss",
+      "Pain during sex, when peeing or when having a bowel movement"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Period pain",
+        "url": "https://www.nhs.uk/conditions/period-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Period Pain",
+        "url": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-uterine-bleeding/menstrual-cramps"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-uterine-bleeding/menstrual-cramps",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea"
+    }
+  },
+  "obstructive-sleep-apnoea": {
+    "name": "Obstructive sleep apnea",
+    "symptomNotes": {
+      "snoring": "Very loud snoring; breathing stops and starts during sleep, with gasping or waking up choking",
+      "poor-sleep": "Waking often at night, usually without knowing it",
+      "headache": "A headache on waking in the morning"
+    },
+    "signs": [
+      "Breathing stops and starts during sleep, with gasping, snorting or waking up choking",
+      "Very loud snoring and waking often at night",
+      "Feeling very sleepy during the day, trouble concentrating, mood swings, and a headache on waking in the morning",
+      "People often do not know they woke many times in the night; it is usually noticed by someone who lives with them",
+      "More common in people who are overweight, have a thick neck, are older, have a family history of it, drink alcohol, smoke, have large tonsils or adenoids, or sleep on their back"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Your breathing stops and starts during sleep, or you make gasping or choking noises (it helps to bring someone who has seen you sleep to the appointment)",
+      "You always feel very sleepy during the day"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sleep apnoea",
+        "url": "https://www.nhs.uk/conditions/sleep-apnoea/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Sleep Apnea",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea-osa"
+    }
+  }
+}
