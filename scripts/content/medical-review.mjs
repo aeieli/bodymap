@@ -78,7 +78,66 @@ function examLine(exam) {
   return `${exam.name}：${exam.plain}（有创：${yesNo(exam.invasive)}；有辐射：${yesNo(exam.radiation)}）`;
 }
 
-export function renderMedicalReview({ painTypes, symptoms, exams, diseases, vitals }) {
+// The English overlay as the English pages show it. Each item is the English for the Chinese item in the same place
+// above; a reviewer checks that it says the same thing and reads naturally.
+const EN_URGENCY = { emergency: 'now (call emergency services or go to the emergency department)', soon: 'soon (within a day or two)', routine: 'routine appointment' };
+
+function englishSection({ painTypes, symptoms, exams, diseases, vitals }, en) {
+  const lines = [
+    '## English text (awaiting clinician review)',
+    '',
+    'The English pages show the text below, written from the Chinese above and the English sources each record lists. No clinician has reviewed it yet. Check each item against the Chinese item in the same place and against the sources; write corrections after the item. Translator notes on uncertain terms are in `docs/i18n.md`.',
+    '',
+  ];
+  const symptomName = new Map(symptoms.map((s) => [s.id, en.symptoms[s.id].name]));
+  for (const disease of diseases) {
+    const o = en.diseases[disease.id];
+    lines.push(
+      `### ${o.name} (\`${disease.id}\`)`,
+      '',
+      ...block('Symptom notes', checklist(disease.symptoms.filter((s) => s.note).map((s) => `${symptomName.get(s.symptom)}: ${o.symptomNotes[s.symptom]}`))),
+      ...block('Signs', checklist(o.signs)),
+      ...block(`Get help ${EN_URGENCY.emergency}`, checklist(o.redFlags)),
+      ...block('See a doctor soon', checklist(o.seeDoctorSoon)),
+      ...block('Sources', sourceLines(o.sources)),
+    );
+  }
+  lines.push('### Pain types', '');
+  for (const painType of painTypes) {
+    const o = en['pain-types'][painType.id];
+    lines.push(
+      `#### ${o.name} (\`${painType.id}\`)`,
+      '',
+      ...checklist([
+        `Everyday words: ${o.plain.short}; card: ${o.plain.card.join(' / ')}`,
+        `Definition: ${o.definition}`,
+        `Mechanism: ${o.mechanism}`,
+        `Examples: ${o.examples.join('; ')}`,
+        ...(o.variants ? [`Variants: ${o.variants.join('; ')}`] : []),
+      ]),
+      '',
+    );
+  }
+  lines.push('### Body readings', '');
+  for (const vital of vitals) {
+    const o = en.vitals[vital.id];
+    lines.push(
+      `#### ${o.name} (\`${vital.id}\`)`,
+      '',
+      `Unit: ${o.unit}. Standard: ${o.standard}`,
+      '',
+      ...block('Bands', checklist(o.bands.map((b) => `${b.label}: ${b.range}. Feels like: ${b.feelings.join(', ') || 'nothing'}`))),
+      ...block('Notes', checklist(o.notes)),
+      ...block('Devices', checklist(o.devices.map((d) => `${d.name}: ${d.feature}. ${d.notes}`))),
+    );
+  }
+  lines.push('### Symptoms', '', ...checklist(symptoms.map((s) => `${en.symptoms[s.id].name}: also searched as ${en.symptoms[s.id].aliases.join(', ')}`)), '');
+  lines.push('### Medical tests', '', ...checklist(exams.map((e) => `${en.exams[e.id].name}: ${en.exams[e.id].plain}`)), '');
+  return lines;
+}
+
+export function renderMedicalReview(content, en) {
+  const { painTypes, symptoms, exams, diseases, vitals } = content;
   const symptomZh = new Map(symptoms.map((s) => [s.id, s.name]));
   const examZh = new Map(exams.map((e) => [e.id, e.name]));
   const lines = [
@@ -105,6 +164,7 @@ export function renderMedicalReview({ painTypes, symptoms, exams, diseases, vita
   for (const painType of painTypes) lines.push(...painTypeSection(painType));
   lines.push('## 体征', '');
   for (const vital of vitals) lines.push(...vitalSection(vital));
+  lines.push(...englishSection(content, en));
   return `${lines.join('\n').trimEnd()}\n`;
 }
 
@@ -119,7 +179,13 @@ export function readContent() {
   };
 }
 
+/** The English overlay files, by collection. */
+export function readEnglish() {
+  const read = (name) => JSON.parse(readFileSync(`${root}src/content/i18n/en/${name}.json`, 'utf8'));
+  return { diseases: read('diseases'), symptoms: read('symptoms'), 'pain-types': read('pain-types'), vitals: read('vitals'), exams: read('exams') };
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  writeFileSync(OUTPUT, renderMedicalReview(readContent()));
+  writeFileSync(OUTPUT, renderMedicalReview(readContent(), readEnglish()));
   console.log(`wrote ${OUTPUT}`);
 }

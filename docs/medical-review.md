@@ -2780,3 +2780,2009 @@
 
 - 国家卫生健康委卫生标准网：健康体重管理相关标准（含 WS/T 428—2013《成人体重判定》）: https://wsbz.nhc.gov.cn/wsbzw/upload/news/0c786e8e45394fdb9e471f02bf48cbcc.pdf
 - NHS: Obesity: https://www.nhs.uk/conditions/obesity/
+
+## English text (awaiting clinician review)
+
+The English pages show the text below, written from the Chinese above and the English sources each record lists. No clinician has reviewed it yet. Check each item against the Chinese item in the same place and against the sources; write corrections after the item. Translator notes on uncertain terms are in `docs/i18n.md`.
+
+### High blood pressure (hypertension) (`hypertension`)
+
+**Symptom notes**
+
+- [ ] Headache: A few people get headaches; most feel nothing at all, and only a blood pressure check shows it
+- [ ] Blurred vision: A few people have blurred vision
+
+**Signs**
+
+- [ ] Most people feel nothing at all; only a blood pressure check will show it
+- [ ] A few people get headaches or blurred vision, and occasionally chest pain
+- [ ] Your blood pressure counts as high if a health worker at a clinic, hospital or pharmacy measures 140/90 mmHg or higher, or if you measure 135/85 or higher at home
+- [ ] If you are over 40 and have not had your blood pressure checked for more than 5 years, get it checked
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Blood pressure above 180/120 mmHg together with chest pain, shortness of breath or back pain
+- [ ] Blood pressure above 180/120 together with numbness or weakness in the hands or feet, a sudden change in your vision, or difficulty speaking
+- [ ] Blood pressure above 180/120 together with an unusually severe headache, nausea and vomiting, restlessness, confusion or seizures
+
+**See a doctor soon**
+
+- [ ] Blood pressure above 180/120 but you feel fine: rest for at least 1 minute and measure again; if it is still that high, contact your doctor as soon as you can to adjust your medicine
+- [ ] Frequent headaches or blurred vision
+- [ ] Chest pain that comes and goes
+
+**Sources**
+
+- NHS: High blood pressure (hypertension): https://www.nhs.uk/conditions/high-blood-pressure/
+- MSD Manual Consumer Version: High Blood Pressure: https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure
+- American Heart Association: Hypertensive crisis, when you should call 911 for high blood pressure: https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/hypertensive-crisis-when-you-should-call-911-for-high-blood-pressure
+
+### Angina from coronary heart disease (`angina`)
+
+**Symptom notes**
+
+- [ ] Chest pain: Tightness or a squeezing feeling in the chest, or a dull ache; usually brought on by activity, strong emotion or cold, and stops after a few minutes of rest
+- [ ] Shoulder pain: The pain can spread to the shoulder
+- [ ] Arm or hand pain: The pain can spread to the arm, usually the left
+- [ ] Face pain: The jaw or neck may also hurt
+
+**Signs**
+
+- [ ] Sudden tightness in the chest, a squeezing or pressing feeling, or a dull ache
+- [ ] The pain may also be felt in the neck, jaw, shoulder or arm
+- [ ] Usually brought on by exercise, stress, strong emotion or cold, though sometimes there is no clear trigger
+- [ ] An attack usually lasts less than 10 minutes and stops after a few minutes of rest or after using your angina medicine (nitroglycerin)
+- [ ] During an attack you may feel sick, short of breath, dizzy or sweaty
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] You have been diagnosed with angina and the chest pain does not stop after rest or medicine (do not drive yourself to the hospital)
+- [ ] Using nitroglycerin: the first dose does not work, you take a second dose 5 minutes later, and you still have symptoms 5 minutes after the second dose
+- [ ] Sudden chest pain or discomfort that does not go away and feels like squeezing, pressure, burning or indigestion
+- [ ] Chest pain that spreads to your left or right arm, neck, jaw, shoulder, upper belly or back
+- [ ] Chest pain with sweating, nausea, lightheadedness or shortness of breath
+
+**See a doctor soon**
+
+- [ ] You think you might have angina
+- [ ] Chest pain or other angina symptoms that come and go
+- [ ] You have been diagnosed with angina, but attacks are worse, more frequent or longer than before, or come on while you are resting
+
+**Sources**
+
+- NHS: Angina: https://www.nhs.uk/conditions/angina/
+- NHS: Angina treatment: https://www.nhs.uk/conditions/angina/treatment/
+- MSD Manual Consumer Version: Angina in Coronary Artery Disease: https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina
+
+### Heart attack (acute myocardial infarction) (`myocardial-infarction`)
+
+**Symptom notes**
+
+- [ ] Chest pain: Feels like a heavy weight pressing on the center of the chest; worse and longer-lasting than angina, and not relieved by rest or nitroglycerin
+- [ ] Arm or hand pain: Usually spreads to the left arm, sometimes the right
+- [ ] Face pain: Can spread to the neck and jaw
+- [ ] Upper back pain: Can spread to the back
+- [ ] Heartburn and acid reflux: Some people feel it as indigestion, with burning or fullness in the chest
+
+**Signs**
+
+- [ ] A feeling in the center of the chest as if something heavy is pressing on it or squeezing it
+- [ ] The pain can spread to the arms (usually the left, sometimes the right), neck, jaw or back; sometimes only these places hurt and the chest does not
+- [ ] Worse and longer-lasting than angina, and not relieved by rest or nitroglycerin
+- [ ] Often comes with shortness of breath, sweating, nausea and vomiting; some people feel it as indigestion, with burning or fullness in the chest
+- [ ] About a third of people have no chest pain; older people may mainly feel short of breath, and women often have less typical symptoms
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Chest pain that feels tight or squeezing (call emergency services right away; do not drive yourself to the hospital)
+- [ ] Chest pain that spreads to the arms, neck or jaw
+- [ ] Severe difficulty breathing: gasping, choking, or unable to speak
+- [ ] Lips or skin that are pale, blue or gray
+- [ ] The person collapses, cannot be woken, or is not responding normally; if they are not breathing normally, start CPR right away
+
+**See a doctor soon**
+
+- [ ] Suddenly more breathless than usual
+- [ ] Chest pain with nausea or vomiting
+- [ ] Chest pain with a heartbeat that feels very fast, very slow, skipping or fluttering
+
+**Sources**
+
+- NHS: Heart attack symptoms: https://www.nhs.uk/conditions/heart-attack/symptoms/
+- MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Myocardial Infarction; Unstable Angina): https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction
+
+### Atrial fibrillation (AFib) (`atrial-fibrillation`)
+
+**Symptom notes**
+
+- [ ] Heart palpitations: An irregular heartbeat, often more than 100 beats per minute
+- [ ] Dizziness: Dizziness, or feeling faint
+- [ ] Chest tightness: Some people have chest pain or chest tightness
+
+**Signs**
+
+- [ ] An irregular heartbeat; your pulse feels uneven when you check it
+- [ ] Palpitations: your heart pounds, races, flutters or skips beats, for a few seconds to a few minutes
+- [ ] Your heart rate can be more than 100 beats per minute
+- [ ] Tiredness, difficulty exercising, shortness of breath, dizziness or feeling faint
+- [ ] Some people have chest pain or chest tightness; others notice nothing at all
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] A fast or irregular heartbeat with chest pain, shortness of breath, sweating, nausea or vomiting
+- [ ] A fast or irregular heartbeat with fainting, dizziness or a fall
+- [ ] A fast or irregular heartbeat with a severe headache, weakness or numbness on one side of the face or body, blurred vision or loss of sight, confusion, or difficulty speaking (possible stroke)
+
+**See a doctor soon**
+
+- [ ] You think you might have atrial fibrillation
+- [ ] Palpitations that keep coming back or get worse
+- [ ] You have been diagnosed with atrial fibrillation but your symptoms have not improved with treatment
+
+**Sources**
+
+- NHS: Atrial fibrillation: https://www.nhs.uk/conditions/atrial-fibrillation/
+- MSD Manual Consumer Version: Atrial Fibrillation: https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter
+
+### Aortic dissection (`aortic-dissection`)
+
+**Symptom notes**
+
+- [ ] Chest pain: Sudden, severe tearing pain, usually behind the breastbone
+- [ ] Upper back pain: Severe pain between the shoulder blades
+- [ ] Lower back pain: The pain moves toward the belly and lower back as the tear spreads
+
+**Signs**
+
+- [ ] Sudden severe pain, often described as tearing or ripping
+- [ ] The pain is usually behind the breastbone, and can also be in the back between the shoulder blades
+- [ ] The pain moves as the tear spreads and can reach the neck, arms, belly or lower back
+- [ ] You may faint, feel dizzy or short of breath, or have stroke-like symptoms; a doctor may find that the blood pressure differs between your left and right arms
+- [ ] More common in people with high blood pressure (over two thirds of patients have it), people aged 40 to 70, men, and people with connective tissue disorders such as Marfan syndrome
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Sudden severe tearing or knife-like pain in the chest or back
+- [ ] Chest or back pain with fainting, shortness of breath, or stroke-like symptoms, such as sudden weakness or being unable to move an arm or leg
+
+**Sources**
+
+- MSD Manual Consumer Version: Aortic Dissection: https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection
+- MedlinePlus: Aortic dissection: https://medlineplus.gov/ency/article/000181.htm
+
+### Blood clot in the leg (deep vein thrombosis) (`deep-vein-thrombosis`)
+
+**Symptom notes**
+
+- [ ] Leg pain: Throbbing pain in one leg, usually the calf
+- [ ] Swollen legs: Swelling in the same leg; the skin over the painful area turns red or darker
+
+**Signs**
+
+- [ ] Throbbing pain in one leg (rarely both), usually in the calf or thigh
+- [ ] Swelling in the same leg
+- [ ] The skin around the painful area turns red, bluish or darker (harder to see on dark skin), and the veins swell
+- [ ] More likely if you: are over 60, are overweight, smoke, are in hospital or recently had a hospital stay or surgery, have been in bed for more than 3 days, travel by plane, train or car for more than 4 hours, are pregnant or gave birth in the last 6 weeks, or take birth control pills or hormone replacement therapy that contain estrogen
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Shortness of breath or chest pain along with leg pain and swelling: the clot may have reached your lungs (pulmonary embolism), which can be life-threatening
+
+**See a doctor soon**
+
+- [ ] You think you might have a blood clot in your leg
+
+**Sources**
+
+- NHS: Deep vein thrombosis (DVT): https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
+- MSD Manual Consumer Version: Deep Vein Thrombosis in the Legs: https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt
+
+### Common cold (upper respiratory tract infection) (`common-cold`)
+
+**Symptom notes**
+
+- [ ] Sore throat: Sore throat, and your voice may go hoarse
+- [ ] Fever: You may have a fever
+- [ ] Loss of smell or taste: You may lose your sense of taste or smell
+
+**Signs**
+
+- [ ] Blocked or runny nose, sneezing, sore throat, hoarse voice, cough
+- [ ] Symptoms come on gradually over two or three days and mainly affect the nose and throat
+- [ ] You may have a fever, aching muscles, loss of taste or smell, and a feeling of pressure in your ears and face
+- [ ] Usually gets better in 1 to 2 weeks; flu comes on quickly (within hours) and makes you feel too unwell to carry on as normal
+
+**See a doctor soon**
+
+- [ ] A fever that lasts more than 3 days
+- [ ] Symptoms get worse, or have not improved after 10 days
+- [ ] A very high temperature, or feeling hot and cold with shivering
+- [ ] Shortness of breath or chest pain
+- [ ] A cough that lasts more than 3 weeks
+- [ ] You have diabetes, a long-term heart, lung or kidney condition, or a weakened immune system (for example, during chemotherapy)
+
+**Sources**
+
+- NHS: Common cold: https://www.nhs.uk/conditions/common-cold/
+- MSD Manual Consumer Version: Common Cold (Upper Respiratory Infection): https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold
+
+### Pneumonia (`pneumonia`)
+
+**Symptom notes**
+
+- [ ] Cough: Often brings up yellow or green phlegm
+- [ ] Wheezing: Your breathing may sound wheezy
+- [ ] Chest pain: Chest pain when you breathe in or cough
+- [ ] Sudden confusion: Older people often become suddenly confused
+
+**Signs**
+
+- [ ] A cough, often bringing up yellow or green phlegm
+- [ ] Fever and shortness of breath; your breathing may sound wheezy
+- [ ] Chest pain that comes and goes, or comes on when you breathe in or cough
+- [ ] Aching all over, extreme tiredness, loss of appetite
+- [ ] Older people often become suddenly confused; babies may make grunting noises, or the only signs may be faster breathing or suddenly refusing to feed
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Severe difficulty breathing: choking, gasping, or unable to speak
+- [ ] Skin, lips or tongue that are pale, blue or blotchy
+- [ ] Coughing up blood
+- [ ] Sudden confusion, such as not knowing where you are
+- [ ] A baby who cannot be woken or is floppy
+
+**See a doctor soon**
+
+- [ ] Coughing up yellow or green phlegm
+- [ ] Chest pain that comes and goes, or comes on when you breathe or cough
+- [ ] Feeling short of breath
+- [ ] No improvement after 2 to 3 days of taking antibiotics at home
+
+**Sources**
+
+- NHS: Pneumonia: https://www.nhs.uk/conditions/pneumonia/
+- MSD Manual Consumer Version: Overview of Pneumonia: https://www.msdmanuals.com/home/lung-and-airway-disorders/pneumonia/overview-of-pneumonia
+
+### Asthma (`asthma`)
+
+**Symptom notes**
+
+- [ ] Wheezing: Comes and goes, and may be worse at night and early in the morning
+
+**Signs**
+
+- [ ] Wheezing (a whistling sound when you breathe), coughing, shortness of breath, a tight chest
+- [ ] Symptoms come and go and may be worse at night and early in the morning
+- [ ] Triggers: exercise, heavy air pollution, cold air, and allergens such as pollen, dust, mold and animals; infections and smoke can also set it off
+- [ ] Usually starts in childhood, but can begin at any age
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] During an asthma attack, you feel worse at any point
+- [ ] No improvement after using your reliever inhaler the maximum number of times for an attack (blue reliever inhaler: 1 puff every 30 to 60 seconds, up to 10 puffs; or follow the asthma action plan your doctor gave you)
+- [ ] You are having an asthma attack and do not have your inhaler with you
+
+**See a doctor soon**
+
+- [ ] After an asthma attack, see a doctor within 2 days, even if you feel better
+- [ ] You have asthma symptoms, or treatment is not working and you need your inhaler more and more often
+- [ ] Symptoms affect your daily activities or wake you up at night
+
+**Sources**
+
+- NHS: Asthma: https://www.nhs.uk/conditions/asthma/
+- MSD Manual Consumer Version: Asthma: https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma
+
+### Chronic obstructive pulmonary disease (COPD) (`copd`)
+
+**Symptom notes**
+
+- [ ] Shortness of breath: Short of breath during or after activity, slowly getting worse over the years
+- [ ] Cough: A cough with phlegm that will not go away
+
+**Signs**
+
+- [ ] Short of breath during or after activity, such as walking uphill; things that used to be easy now leave you breathless
+- [ ] A cough with phlegm that will not go away, and repeated chest infections
+- [ ] Symptoms come on slowly and get worse over many years
+- [ ] Most common in people who smoke or used to smoke, and in people who have breathed in dust, fumes or chemicals at work for many years
+- [ ] Chest infections, breathing in smoke, strong smells such as cleaning products or perfume, very cold or hot weather, or windy weather can make it suddenly worse
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Severe difficulty breathing: gasping, choking, or unable to speak
+- [ ] Lips or skin that are very pale, blue or gray
+- [ ] Sudden confusion, such as not knowing where you are
+
+**See a doctor soon**
+
+- [ ] More breathless than usual
+- [ ] Coughing up blood
+- [ ] A cough that lasts 3 weeks or more, or repeated chest infections
+
+**Sources**
+
+- NHS: Chronic obstructive pulmonary disease (COPD): https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/
+- MSD Manual Consumer Version: Chronic Obstructive Pulmonary Disease: https://www.msdmanuals.com/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd
+
+### Gastritis (`gastritis`)
+
+**Symptom notes**
+
+- [ ] Stomach ache (upper abdominal pain): Pain or discomfort in the upper belly
+- [ ] Bloating: Feeling bloated and full, often with indigestion
+
+**Signs**
+
+- [ ] Pain or discomfort in the upper belly, often with indigestion
+- [ ] Bloating, a feeling of fullness, and a poorer appetite
+- [ ] Nausea, and sometimes vomiting
+- [ ] Many people have no symptoms at all
+- [ ] Common causes: infection with H. pylori bacteria, often taking painkillers such as ibuprofen or aspirin, and drinking too much alcohol
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Vomiting bright red blood, or vomit that looks like coffee grounds
+- [ ] Black, sticky, very foul-smelling stools
+- [ ] Sudden severe pain in the belly or chest
+
+**See a doctor soon**
+
+- [ ] Loss of appetite, or feeling full after eating very little
+- [ ] Losing weight without trying
+- [ ] A lump you can feel in your belly
+- [ ] Pain when swallowing, or difficulty swallowing
+- [ ] Vomiting again and again
+
+**Sources**
+
+- NHS: Gastritis: https://www.nhs.uk/conditions/gastritis/
+- MSD Manual Consumer Version: Gastritis: https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/gastritis
+
+### Peptic ulcer (stomach or duodenal ulcer) (`peptic-ulcer`)
+
+**Symptom notes**
+
+- [ ] Stomach ache (upper abdominal pain): A burning, dull or gnawing pain; with a duodenal ulcer it often hurts on an empty stomach and eases after eating or taking an antacid
+- [ ] Poor sleep: The pain can wake you at night
+- [ ] Vomiting blood or black stools: Vomiting blood or passing black stools needs medical help right away
+
+**Signs**
+
+- [ ] Pain in the upper belly just below the breastbone; it can be burning, dull or gnawing, and sometimes feels like hunger
+- [ ] A duodenal ulcer often starts to hurt around 10 in the morning and can wake you at night; milk, food or antacids ease it, but the pain comes back two or three hours later
+- [ ] There may also be indigestion, heartburn, bloating, nausea or vomiting
+- [ ] Common causes: infection with H. pylori bacteria and often taking painkillers such as ibuprofen; smoking and older age also raise the risk
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Vomiting bright red blood, or vomit that looks like coffee grounds
+- [ ] Blood in your stools, or black, sticky, very foul-smelling stools
+- [ ] Severe belly pain
+- [ ] Your belly is very painful to touch
+- [ ] Chest pain that starts suddenly
+
+**See a doctor soon**
+
+- [ ] Belly pain that keeps getting worse or does not go away
+- [ ] Loss of appetite, or feeling full after eating very little
+- [ ] Losing weight without trying
+- [ ] A lump you can feel in your belly
+- [ ] Pain when swallowing, or difficulty swallowing
+- [ ] Vomiting again and again
+- [ ] Feeling tired all the time
+
+**Sources**
+
+- NHS: Stomach ulcer: https://www.nhs.uk/conditions/stomach-ulcer/
+- MSD Manual Consumer Version: Peptic Ulcer Disease: https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease
+
+### Acute appendicitis (`appendicitis`)
+
+**Symptom notes**
+
+- [ ] Pain around the belly button: The pain often starts around the belly button
+- [ ] Lower right abdominal pain: After a few hours it moves to the lower right belly and gets worse; it hurts more when pressure there is released
+- [ ] Diarrhea: You may also have diarrhea
+- [ ] Constipation: You may also be constipated
+- [ ] Sudden confusion: Older people may suddenly become confused
+
+**Signs**
+
+- [ ] The pain usually starts around the belly button, then after a few hours moves to the lower right side of the belly and gets worse
+- [ ] Walking, coughing or pressing on the lower right belly makes it hurt more; pulling your knees up to your chest eases it a little
+- [ ] When a doctor presses on the lower right belly and then lets go, the pain suddenly gets much worse (rebound tenderness)
+- [ ] Nausea, vomiting, loss of appetite, fever, and possibly constipation or diarrhea
+- [ ] In pregnant women, children and older people, the pain may be milder, come on more slowly or be in an unusual place; older people may suddenly become confused
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Severe belly pain, including pain that eases for a while and then spreads across the whole belly and hurts with any movement (the appendix may have burst)
+- [ ] Confusion, or skin that is blotchy or paler than usual (possible sepsis)
+- [ ] Difficulty breathing
+
+**See a doctor soon**
+
+- [ ] Belly pain that slowly gets worse or does not go away
+- [ ] Belly pain that moves to the lower right side
+
+**Sources**
+
+- NHS: Appendicitis: https://www.nhs.uk/conditions/appendicitis/
+- MSD Manual Consumer Version: Appendicitis: https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis
+
+### Gallstones and acute cholecystitis (`gallstones-cholecystitis`)
+
+**Symptom notes**
+
+- [ ] Upper right abdominal pain: Severe pain under the ribs on the right, lasting from half an hour to several hours, worse when you breathe in deeply
+- [ ] Stomach ache (upper abdominal pain): Can also be in the middle of the upper belly
+- [ ] Shoulder pain: The pain spreads toward the right shoulder
+- [ ] Fever: An inflamed gallbladder (cholecystitis) often causes a fever
+- [ ] Yellow skin or eyes (jaundice): Sometimes the skin and the whites of the eyes turn yellow
+
+**Signs**
+
+- [ ] Gallstone attack: severe, constant pain in the middle of the upper belly or under the ribs on the right, lasting more than half an hour and up to several hours, often with nausea and vomiting
+- [ ] Acute cholecystitis (an inflamed gallbladder): sudden sharp pain in the upper right belly that spreads toward the right shoulder and does not ease within a few hours
+- [ ] The pain is worse when you breathe in deeply, and the upper right belly is very painful to touch
+- [ ] Cholecystitis often comes with fever, sweating and loss of appetite, and sometimes yellowing of the skin and the whites of the eyes
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Sudden severe belly pain
+- [ ] Belly pain that spreads to your back, with vomiting
+- [ ] A very high temperature, or feeling hot and cold with shivering
+- [ ] Yellowing of the skin or the whites of the eyes
+
+**See a doctor soon**
+
+- [ ] Belly pain that lasts more than 30 minutes
+
+**Sources**
+
+- NHS: Gallstones: https://www.nhs.uk/conditions/gallstones/
+- NHS: Acute cholecystitis: https://www.nhs.uk/conditions/acute-cholecystitis/
+- MSD Manual Consumer Version: Gallstones and Acute Cholecystitis: https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones
+
+### Acute pancreatitis (`acute-pancreatitis`)
+
+**Symptom notes**
+
+- [ ] Stomach ache (upper abdominal pain): Sudden, severe, knife-like pain that does not ease; leaning forward or hugging your knees makes it better
+- [ ] Side pain (flank pain): The pain can spread to both sides of the body
+- [ ] Upper back pain: The pain can spread to the back
+
+**Signs**
+
+- [ ] Sudden severe belly pain, like being cut with a knife, that does not ease; it can be in the middle of the upper belly, on one side, or across the whole belly
+- [ ] The pain can spread to both sides of the body and to the back
+- [ ] Eating, moving or lying flat makes it worse; leaning forward or hugging your knees eases it
+- [ ] Fever, nausea, vomiting
+- [ ] The most common causes are gallstones and heavy drinking
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Sudden severe belly pain that spreads to your back
+- [ ] Sudden severe belly pain with bloating that does not go away or keeps coming back
+- [ ] Sudden severe belly pain with a very fast heartbeat or difficulty breathing
+- [ ] Sudden severe belly pain with bluish, bruise-like skin around the belly button, on the sides of the body, or on the upper outer thighs
+
+**See a doctor soon**
+
+- [ ] Sudden severe belly pain that does not go away or keeps coming back
+- [ ] Sudden severe belly pain with a fever, or feeling hot and cold with shivering
+
+**Sources**
+
+- NHS: Acute pancreatitis: https://www.nhs.uk/conditions/acute-pancreatitis/
+- MSD Manual Consumer Version: Acute Pancreatitis: https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis
+
+### Gastroesophageal reflux disease (heartburn, acid reflux) (`gerd`)
+
+**Symptom notes**
+
+- [ ] Heartburn and acid reflux: Burning behind the breastbone and a sour taste in the mouth; worse after eating, lying down or bending over
+- [ ] Cough: A cough that keeps coming back
+- [ ] Sore throat: A hoarse voice
+- [ ] Bloating: Burping and bloating
+
+**Signs**
+
+- [ ] A burning feeling in the middle of the chest, behind the breastbone (heartburn)
+- [ ] A sour taste in the mouth, caused by stomach acid coming back up
+- [ ] Often worse after eating, lying down and bending over
+- [ ] You may also have a cough or hiccups that keep coming back, a hoarse voice, bad breath, bloating or nausea
+- [ ] Coffee, tomatoes, alcohol, chocolate, fatty or spicy food, as well as being overweight, smoking, pregnancy, stress and some medicines can trigger it or make it worse
+
+**See a doctor soon**
+
+- [ ] Symptoms keep getting worse
+- [ ] Food feels stuck in your throat when you swallow
+- [ ] Vomiting often
+- [ ] Losing weight for no known reason
+
+**Sources**
+
+- NHS: Heartburn and acid reflux: https://www.nhs.uk/conditions/heartburn-and-acid-reflux/
+- MSD Manual Consumer Version: Gastroesophageal Reflux Disease (GERD): https://www.msdmanuals.com/home/digestive-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd
+
+### Irritable bowel syndrome (`ibs`)
+
+**Symptom notes**
+
+- [ ] Lower abdominal pain: Usually in the lower belly; worse after eating and better after a bowel movement
+
+**Signs**
+
+- [ ] Belly pain or cramps, usually in the lower belly, worse after eating and better after a bowel movement
+- [ ] Bloating: your belly feels swollen and uncomfortably full
+- [ ] Diarrhea (watery stools and needing to go suddenly) or constipation (straining, and feeling you have not fully emptied your bowels); symptoms come and go
+- [ ] There may also be a lot of gas, mucus in the stool, tiredness, nausea or back pain
+- [ ] Alcohol, caffeine, spicy or fatty food, stress and anxiety can trigger a flare-up
+
+**See a doctor soon**
+
+- [ ] Noticeable weight loss with no known cause
+- [ ] Bleeding from your bottom, or bloody diarrhea
+- [ ] A hard lump or swelling in your belly
+- [ ] Shortness of breath, a pounding heartbeat, and skin that is paler than usual
+
+**Sources**
+
+- NHS: Irritable bowel syndrome (IBS) symptoms: https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/
+- MSD Manual Consumer Version: Irritable Bowel Syndrome: https://www.msdmanuals.com/home/digestive-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs
+
+### Kidney stones (renal colic) (`kidney-stone`)
+
+**Symptom notes**
+
+- [ ] Side pain (flank pain): Waves of severe pain in the side or lower back on one side, which can spread down to the groin
+- [ ] Frequent urination: Needing to pee often
+- [ ] Cloudy or bloody urine: Cloudy, dark or bloody urine
+
+**Signs**
+
+- [ ] The pain usually starts in the side of the belly or the lower back on one side, between the ribs and the hip
+- [ ] The pain can spread down to the inner groin, and to the area around the testicles or the opening of the vagina
+- [ ] The pain comes in waves and can be extremely severe at its worst
+- [ ] Needing to pee often; cloudy, dark or bloody urine
+- [ ] Nausea, vomiting
+
+**See a doctor soon**
+
+- [ ] Extremely bad pain
+- [ ] A fever, or feeling hot and cold with shivering
+
+**Sources**
+
+- NHS: Kidney stones: https://www.nhs.uk/conditions/kidney-stones/
+- MSD Manual Consumer Version: Quick Facts: Stones in the Urinary Tract (Kidney Stones): https://www.msdmanuals.com/home/quick-facts-kidney-and-urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract-kidney-stones
+- MSD Manual Consumer Version: Kidney Stones (Renal Colic): https://www.msdmanuals.com/home/urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract
+
+### Urinary tract infection (cystitis, pyelonephritis) (`uti`)
+
+**Symptom notes**
+
+- [ ] Painful urination: Pain or burning when you pee
+- [ ] Frequent urination: Needing to pee often and urgently, and getting up at night to pee more than usual
+- [ ] Lower abdominal pain: Pain in the lower belly
+- [ ] Side pain (flank pain): Pain in your side below the ribs, with a fever, may mean a kidney infection
+- [ ] Sudden confusion: Older or frail people may become confused or agitated
+
+**Signs**
+
+- [ ] Pain or a burning feeling when you pee
+- [ ] Needing to pee often and urgently, and getting up at night to pee more than usual
+- [ ] Cloudy or bloody urine, pain in the lower belly, feeling tired or weak
+- [ ] Pain in your back or side below the ribs, with a fever, chills or shivering, may mean the infection has reached a kidney
+- [ ] Older or frail people may become confused or agitated, or leak urine more than before; children may have a fever, be irritable, eat and drink less, wet the bed or vomit
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] You or your child are confused, very drowsy or have difficulty speaking
+
+**See a doctor soon**
+
+- [ ] Blood in your urine, or pain in your back or side
+- [ ] Symptoms get worse quickly, have not improved after 48 hours, or keep coming back
+- [ ] A very high or very low temperature, or shivering
+- [ ] UTI symptoms in someone who is 65 or older, 15 or younger, male, pregnant, has diabetes, has a urinary catheter, or has a weakened immune system
+
+**Sources**
+
+- NHS: Urinary tract infections (UTIs): https://www.nhs.uk/conditions/urinary-tract-infections-utis/
+- MSD Manual Consumer Version: Bladder Infection: https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/bladder-infection
+
+### Slipped disc in the lower back (sciatica) (`lumbar-disc-herniation`)
+
+**Symptom notes**
+
+- [ ] Leg pain: Sharp or burning pain in the buttock and down the back of one leg, often reaching the foot
+- [ ] Numbness or tingling in hands or feet: Numbness or pins and needles in the leg or foot
+- [ ] Weak arms or legs: Weakness in the leg
+- [ ] Can't hold or can't pass urine or stool: Losing control of your bladder or bowels, or being unable to empty them, is an emergency
+
+**Signs**
+
+- [ ] The pain is usually in the buttock and down the back of one leg, often reaching the foot and toes
+- [ ] The pain running down the back of the leg is often sharp or burning
+- [ ] The leg or foot may feel numb, tingle like pins and needles, or feel weak
+- [ ] Moving, sneezing or coughing may make it hurt more
+- [ ] Often comes with lower back pain; usually caused by a disc in the lower spine bulging out and pressing on or rubbing the sciatic nerve
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Sciatica in both legs
+- [ ] Weakness or numbness in both legs that is severe or getting worse, or loss of feeling in one or both legs
+- [ ] Numbness around your genitals or around your anus
+- [ ] Difficulty peeing, being unable to pee, or being unable to control your bladder, when this is not normal for you
+- [ ] Not being able to feel when you need to poop, or being unable to control your bowels, when this is not normal for you
+- [ ] Back pain after a serious accident, such as a car crash
+
+**See a doctor soon**
+
+- [ ] No improvement after a few weeks of looking after it at home, or it is getting worse, or it is affecting your daily activities
+- [ ] Back pain with a high fever, or feeling hot and cold with shivering
+- [ ] Back pain with weight loss for no known reason, or a lump on your back
+- [ ] Back pain that is worse at night
+
+**Sources**
+
+- NHS: Sciatica: https://www.nhs.uk/conditions/sciatica/
+- NHS: Slipped disc: https://www.nhs.uk/conditions/slipped-disc/
+- MSD Manual Consumer Version: Herniated Disc in the Lower Back (Sciatica): https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc
+
+### Cervical spondylosis (`cervical-spondylosis`)
+
+**Symptom notes**
+
+- [ ] Neck pain: Neck and shoulder pain or stiffness that comes and goes
+- [ ] Headache: Headaches that often start at the back of the neck
+- [ ] Arm or hand pain: Pain in one arm
+- [ ] Numbness or tingling in hands or feet: Pins and needles in one arm; if this happens, see a doctor soon
+- [ ] Upper back pain: Pain between the shoulder blades
+
+**Signs**
+
+- [ ] Neck and shoulder pain or stiffness that comes and goes
+- [ ] Headaches that often start at the back of the neck
+- [ ] It is the normal wear and tear of the neck spine that comes with age, most common after 40, and many people have no symptoms at all
+- [ ] Some people get pins and needles in one arm or pain between the shoulder blades; if this happens, see a doctor soon
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] New difficulty walking
+- [ ] Losing control of your bladder or bowels
+- [ ] Hands that suddenly become clumsy, such as being unable to do up buttons
+- [ ] Signs of a stroke: one side of the face drooping, being unable to lift both arms and keep them up, or slurred or unclear speech
+
+**See a doctor soon**
+
+- [ ] Sudden severe neck pain, or pain that is getting worse quickly
+- [ ] Arms or legs that feel heavy or weak
+- [ ] Neck or arm pain together with pins and needles in one arm
+- [ ] Pain between the shoulder blades
+- [ ] Neck pain or stiffness that has not improved after a few weeks, or gets worse when you move
+
+**Sources**
+
+- NHS: Cervical spondylosis: https://www.nhs.uk/conditions/cervical-spondylosis/
+- MSD Manual Consumer Version: Cervical Spondylosis: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/cervical-spondylosis
+
+### Frozen shoulder (adhesive capsulitis) (`frozen-shoulder`)
+
+**Symptom notes**
+
+- [ ] Shoulder pain: May be worse at night
+- [ ] Stiffness and limited movement: The shoulder is stiff and hard to lift
+- [ ] Poor sleep: Shoulder pain disturbs your sleep
+
+**Signs**
+
+- [ ] Shoulder pain that may be worse at night and disturb your sleep
+- [ ] A stiff shoulder that is hard to move
+- [ ] Often there is no clear cause; it is more likely after a shoulder injury or surgery that stopped you moving your arm normally, and in people with diabetes
+- [ ] It can take months to years to get better, but the pain and stiffness usually go away in the end
+
+**See a doctor soon**
+
+- [ ] Shoulder pain and stiffness that do not go away
+- [ ] Pain that makes it hard to move your arm and shoulder
+
+**Sources**
+
+- NHS: Frozen shoulder: https://www.nhs.uk/conditions/frozen-shoulder/
+
+### Knee osteoarthritis (`knee-osteoarthritis`)
+
+**Symptom notes**
+
+- [ ] Joint pain: Knee pain, noticeable when walking and going up or down stairs and slopes
+- [ ] Stiffness and limited movement: Stiff after a period of rest; morning stiffness lasts no more than 30 minutes
+- [ ] Red, swollen joints: The knee may swell
+
+**Signs**
+
+- [ ] Knee pain, stiffness and difficulty moving; it hurts most when walking, especially up or down slopes and stairs
+- [ ] The joint is tender to touch and may swell, and you may hear or feel grating when it moves; sometimes the knee suddenly gives way
+- [ ] Pain and stiffness after a period of not moving; in the morning there is no stiffness or it lasts no more than 30 minutes, and morning stiffness that lasts longer may point to rheumatoid arthritis
+- [ ] Symptoms can come and go, depending on how active you are and even on the weather
+- [ ] More common with age; women, people with obesity, people who have injured the joint, and people with a family history of it are at higher risk
+
+**See a doctor soon**
+
+- [ ] Osteoarthritis symptoms that do not go away
+- [ ] Sudden severe pain in one joint, with swelling around it, a change in skin color and difficulty moving it, or joint pain with a fever or feeling hot and cold with shivering: this may be a joint infection (septic arthritis), so see a doctor as soon as possible
+
+**Sources**
+
+- NHS: Osteoarthritis: https://www.nhs.uk/conditions/osteoarthritis/
+- NHS: Osteoarthritis symptoms: https://www.nhs.uk/conditions/osteoarthritis/symptoms/
+- NHS: Septic arthritis: https://www.nhs.uk/conditions/septic-arthritis/
+- MSD Manual Consumer Version: Osteoarthritis of the Knee: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa
+
+### Gout (`gout`)
+
+**Symptom notes**
+
+- [ ] Joint pain: Sudden severe joint pain, often starting at night
+- [ ] Foot pain: Most often at the base of the big toe
+- [ ] Red, swollen joints: The joint is red, swollen and hot, and very painful to touch
+
+**Signs**
+
+- [ ] Sudden severe joint pain, most often at the base of the big toe, but it can also be in the foot, ankle, knee, hand, wrist or elbow
+- [ ] Often starts at night, and the pain keeps getting worse
+- [ ] The joint is red, swollen and hot, and hurts more when you move it or something touches it
+- [ ] Without treatment, an attack usually lasts 1 to 2 weeks
+- [ ] An illness with a fever, drinking too much alcohol, overeating, dehydration, a joint injury and some medicines can trigger an attack
+
+**See a doctor soon**
+
+- [ ] You have gout symptoms for the first time
+- [ ] Joint pain and swelling that are getting worse, together with a high fever or feeling hot and cold with shivering, or nausea and being unable to eat: this may be an infection inside the joint
+- [ ] A temperature above 38.3°C, chills, or serious symptoms such as weakness, vomiting, a rash or shortness of breath
+
+**Sources**
+
+- NHS: Gout: https://www.nhs.uk/conditions/gout/
+- MSD Manual Consumer Version: Gout: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout
+
+### Plantar fasciitis (`plantar-fasciitis`)
+
+**Symptom notes**
+
+- [ ] Foot pain: Pain in the heel and arch, worst when you first get out of bed in the morning or start walking after rest
+
+**Signs**
+
+- [ ] Pain on the bottom of the foot, around the heel and arch
+- [ ] Pain is worst when you start walking after waking up or resting, and eases as you move about
+- [ ] Pain gets worse after standing, walking or running for a long time, and when the sole of the foot is stretched
+- [ ] More likely if you are 40 to 60, are overweight, have just started exercising on hard surfaces, or wear shoes with poor cushioning or support
+
+**See a doctor soon**
+
+- [ ] No better after 2 weeks of treating it yourself
+- [ ] Tingling or loss of feeling in the foot
+- [ ] Foot pain when you have diabetes
+
+**Sources**
+
+- NHS: Plantar fasciitis: https://www.nhs.uk/conditions/plantar-fasciitis/
+- MSD Manual Consumer Version: Plantar Fasciitis: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/plantar-fasciitis
+
+### Tennis elbow (lateral epicondylitis) (`tennis-elbow`)
+
+**Symptom notes**
+
+- [ ] Arm or hand pain: Pain on the outside of the elbow, worse when lifting, gripping or twisting the wrist
+- [ ] Poor sleep: Severe cases can disturb sleep
+
+**Signs**
+
+- [ ] Pain on the outside of the elbow; the forearm may hurt too
+- [ ] Mild cases cause discomfort only when you use the arm; severe cases cause constant pain that disturbs sleep
+- [ ] Pain is worse when lifting, bending the arm, gripping, or turning the wrist
+- [ ] The elbow hurts to touch, or is slightly swollen
+- [ ] Usually caused by repeatedly gripping and twisting the wrist and forearm, as in typing, using a mouse, sewing, using a screwdriver, playing tennis or playing an instrument
+
+**See a doctor soon**
+
+- [ ] The elbow still hurts after at least 2 weeks of rest and self-care
+
+**Sources**
+
+- NHS: Tennis elbow: https://www.nhs.uk/conditions/tennis-elbow/
+- MSD Manual Consumer Version: Tennis Elbow (Lateral Epicondylitis): https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/lateral-epicondylitis
+
+### Low back strain and non-specific low back pain (`low-back-strain`)
+
+**Symptom notes**
+
+- [ ] Lower back pain: Mostly in the lower back; usually gets better within a few weeks
+
+**Signs**
+
+- [ ] Back pain is very common, especially in the lower back
+- [ ] One common cause is an injury such as a pulled muscle
+- [ ] It usually gets better within a few weeks, but sometimes lasts longer or keeps coming back
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Back pain with pain, tingling, weakness or numbness in both legs
+- [ ] No feeling around the genitals or anus
+- [ ] Changes in peeing or bowel habits, such as difficulty peeing, or wetting or soiling yourself
+- [ ] Changed feeling in the penis or vagina during sex, or suddenly being unable to get an erection or reach orgasm
+- [ ] Back pain together with chest pain
+- [ ] Back pain that starts after a serious accident, such as a car crash
+
+**See a doctor soon**
+
+- [ ] Back pain with a fever, feeling hot and shivery, or feeling generally unwell
+- [ ] Back pain that is sudden and severe, or gets worse quickly
+- [ ] Unexplained weight loss, a lump on your back, or a change in the shape of your back
+- [ ] Pain that does not ease with rest or is worse at night; pain that is worse when you sneeze, cough or have a bowel movement
+- [ ] No better after a few weeks of home care, or the pain is in the upper back between the shoulders rather than the lower back
+
+**Sources**
+
+- NHS: Back pain: https://www.nhs.uk/conditions/back-pain/
+- MSD Manual Consumer Version: Low Back Strain and Non-specific Low Back Pain: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain
+
+### Costochondritis (`costochondritis`)
+
+**Symptom notes**
+
+- [ ] Chest pain: Sharp pain at the front or side of the chest; pressing beside the breastbone or on the ribs hurts, and it is worse with deep breaths and upper-body movement
+
+**Signs**
+
+- [ ] Sharp pain at the front or side of the chest
+- [ ] Worse when you move your upper body, lie down or breathe deeply
+- [ ] Pressing on the middle of the chest or on the ribs hurts
+- [ ] Can last from a few weeks to a few months
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Chest pain that starts suddenly or spreads to the arm, neck or jaw, or a tight feeling in the chest: this could be a heart attack
+- [ ] Chest pain with difficulty breathing, a very fast heartbeat or coughing up blood: this could be a blood clot in the lung (pulmonary embolism)
+- [ ] Sudden severe pain in the chest or back that feels like something tearing inside, with shortness of breath or difficulty walking, seeing or speaking: this could be a tear in the body's main artery (aortic dissection)
+
+**See a doctor soon**
+
+- [ ] Even if you think it is costochondritis, see a doctor soon so that more serious causes of chest pain can be ruled out first
+
+**Sources**
+
+- NHS: Costochondritis: https://www.nhs.uk/conditions/costochondritis/
+
+### Migraine (`migraine`)
+
+**Symptom notes**
+
+- [ ] Headache: Often a throbbing pain on one side of the head that gets worse when you move, lasting 4 hours to 3 days; light and sound are hard to bear
+- [ ] Blurred vision: An attack may start with a warning sign (aura): zigzag lines or flashing lights
+- [ ] Numbness or tingling in hands or feet: The aura can also be numbness or pins and needles
+
+**Signs**
+
+- [ ] A throbbing headache, which may be severe, often on one side of the head and worse when you move
+- [ ] An attack usually lasts 4 hours to 3 days
+- [ ] Feeling or being sick, and being very sensitive to light and sound
+- [ ] Some people get warning signs (an aura) before an attack: zigzag lines or flashing lights, numbness or pins and needles, dizziness, or difficulty speaking; the aura usually lasts no more than 1 hour
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] A sudden, extremely severe headache
+- [ ] Difficulty speaking, or problems with memory
+- [ ] Loss of sight, blurred vision or double vision
+- [ ] Drowsiness or confusion
+- [ ] A seizure (fit)
+- [ ] A high fever with signs of meningitis, such as a stiff neck or a rash that does not fade when you press a glass against it
+- [ ] Weakness or inability to move one arm or leg, or one side of the face
+- [ ] A recent head injury
+
+**See a doctor soon**
+
+- [ ] An attack lasts more than 72 hours
+- [ ] The aura lasts more than 1 hour
+- [ ] Migraine during pregnancy or soon after giving birth
+- [ ] Attacks are severe, getting worse, lasting longer than usual, or happening more than once a week
+
+**Sources**
+
+- NHS: Migraine: https://www.nhs.uk/conditions/migraine/
+- NHS: Meningitis: https://www.nhs.uk/conditions/meningitis/
+- MSD Manual Consumer Version: Migraine: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/migraines
+
+### Tension-type headache (`tension-headache`)
+
+**Symptom notes**
+
+- [ ] Headache: Pain on both sides of the head, like a tight band around it; worse when the scalp is touched
+- [ ] Neck pain: The neck may hurt too
+- [ ] Face pain: The face may hurt too
+
+**Signs**
+
+- [ ] Pain on both sides of the head, in the face or in the neck
+- [ ] Feels like pressure on the head, or a tight band squeezing it
+- [ ] The painful area may be tender, and touching the scalp makes it worse
+- [ ] Each episode lasts at least 30 minutes and can go on for several days
+- [ ] Often linked to stress, poor sleep and caffeine; taking painkillers too often or for too long can also cause headaches
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] A headache after a head injury
+- [ ] A sudden, extremely severe headache
+- [ ] Sudden difficulty speaking or problems with memory
+- [ ] Loss of sight
+- [ ] Drowsiness or confusion
+- [ ] A high fever with signs of meningitis, such as a stiff neck or a rash that does not fade when you press a glass against it
+- [ ] A headache with a red white of the eye
+
+**See a doctor soon**
+
+- [ ] A severe headache with jaw pain when eating, blurred or double vision, a tender scalp, or numbness or weakness in the arms or legs
+- [ ] Headaches several times a week, or severe headaches, that painkillers and relaxing do not help
+- [ ] Throbbing pain on one side of the head or in the forehead, or headaches with nausea, vomiting, or sensitivity to light and sound: this may be migraine or another type of headache
+
+**Sources**
+
+- NHS: Tension headaches: https://www.nhs.uk/conditions/tension-headaches/
+- NHS: Meningitis: https://www.nhs.uk/conditions/meningitis/
+- MSD Manual Consumer Version: Tension-Type Headaches: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches
+
+### Stroke (`stroke`)
+
+**Symptom notes**
+
+- [ ] Face drooping on one side: One side of the face droops; the person may not be able to smile
+- [ ] Weak arms or legs: Weakness in one arm or one side of the body; the person cannot lift both arms at the same time
+- [ ] Numbness or tingling in hands or feet: Numbness on one side of the body
+- [ ] Slurred speech: Slurred speech, or trouble finding words
+- [ ] Blurred vision: Blurred vision or loss of sight in one or both eyes
+- [ ] Dizziness: Dizziness or falling
+- [ ] Headache: A severe headache
+
+**Signs**
+
+- [ ] Face: one side of the face has drooped, and the person may not be able to smile
+- [ ] Arms: the person cannot lift both arms all the way and keep them there
+- [ ] Speech: slurred speech, or speech that sounds garbled
+- [ ] Other signs: weakness or numbness on one side of the body, blurred vision or loss of sight in one or both eyes, trouble finding words
+- [ ] Other signs: confusion, memory loss, dizziness or falling, a severe headache, feeling or being sick
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] One side of the face droops and the person cannot smile
+- [ ] The person cannot lift both arms and keep them there
+- [ ] Slurred or garbled speech
+- [ ] Stroke signs at any time in the past 24 hours: call emergency services even if they have gone
+
+**Sources**
+
+- NHS: Stroke symptoms: https://www.nhs.uk/conditions/stroke/symptoms/
+- MSD Manual Consumer Version: Stroke: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke
+
+### Trigeminal neuralgia (`trigeminal-neuralgia`)
+
+**Symptom notes**
+
+- [ ] Face pain: Sudden, severe pain like an electric shock in the lower half of one side of the face, lasting a few seconds to 2 minutes; washing your face, eating, brushing your teeth or a breeze can set it off
+
+**Signs**
+
+- [ ] Usually on one side of the face only, often the lower half: sudden sharp, shooting pain in the jaw, teeth or gums, or pain like an electric shock
+- [ ] Each attack lasts a few seconds to about 2 minutes, starting and stopping suddenly
+- [ ] Often set off by lightly touching the face, such as when washing, eating or brushing your teeth; a slight breeze or air from an air conditioner can also set it off, and sometimes there is no trigger
+- [ ] More common in women than in men; it usually starts between the ages of 50 and 60 and is rare in adults under 40
+
+**See a doctor soon**
+
+- [ ] See a doctor if your face hurts often or all the time; ordinary painkillers may not work, and it is best to see a dentist first to rule out a tooth problem
+
+**Sources**
+
+- NHS: Trigeminal neuralgia: https://www.nhs.uk/conditions/trigeminal-neuralgia/
+- MSD Manual Consumer Version: Trigeminal Neuralgia: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/trigeminal-neuralgia
+
+### Shingles (herpes zoster) (`herpes-zoster`)
+
+**Symptom notes**
+
+- [ ] Painful band of skin on one side: 2 to 3 days before the rash, a patch of skin on one side of the body starts to tingle, hurt or itch
+- [ ] Rash and blisters: Then red patches and blisters appear on the same patch of skin, on one side only
+
+**Signs**
+
+- [ ] The first sign is a patch of skin that tingles, hurts or itches, sometimes with a headache or feeling generally unwell; this can start 2 to 3 days before the rash
+- [ ] Then red patches and blisters appear on the same area of skin
+- [ ] The rash is on one side of the body only, most often on the chest and tummy, but it can also appear on the face, around the eyes or on the genitals; a rash on both the left and right sides of the body is usually not shingles
+- [ ] A few people have the pain without a rash
+
+**See a doctor soon**
+
+- [ ] See a doctor soon if you think you have shingles; antiviral medicine works best when started within 3 days of the rash appearing, and may not work after 3 days
+- [ ] The rash is on your eye or nose, or your vision changes
+- [ ] You are pregnant; you are breastfeeding and the rash is on your breast; your immune system is severely weakened, for example by chemotherapy; or you are 17 or under
+
+**Sources**
+
+- NHS: Shingles: https://www.nhs.uk/conditions/shingles/
+- MSD Manual Consumer Version: Shingles: https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles
+
+### Nerve pain after shingles (postherpetic neuralgia) (`postherpetic-neuralgia`)
+
+**Symptom notes**
+
+- [ ] Painful band of skin on one side: Aching, burning or sharp pain where the rash was; even a light touch hurts
+- [ ] Itchy skin: The skin may also itch, or feel numb
+
+**Signs**
+
+- [ ] The pain is where the shingles rash was; it often starts while the rash is there or soon after it heals, and in a few people weeks or months later
+- [ ] Aching, burning or sharp pain, which may be constant or come and go
+- [ ] The skin is very sensitive to pain: a light touch, pressure, or heat and cold can hurt; it may also itch, or feel numb
+- [ ] It usually gets better slowly, over anything from a few months to more than a year
+- [ ] More likely if the shingles was severe or the rash covered a large area, and in older people and people with diabetes or a weakened immune system
+
+**See a doctor soon**
+
+- [ ] After shingles, the area where the rash was keeps hurting and does not get better
+
+**Sources**
+
+- NHS: Post-herpetic neuralgia: https://www.nhs.uk/conditions/post-herpetic-neuralgia/
+- MSD Manual Consumer Version: Postherpetic Neuralgia: https://www.msdmanuals.com/home/infections/herpesvirus-infections/postherpetic-neuralgia
+
+### Carpal tunnel syndrome (`carpal-tunnel-syndrome`)
+
+**Symptom notes**
+
+- [ ] Numbness or tingling in hands or feet: Numbness or tingling in the thumb, index finger and middle finger, worse at night and eased by shaking the hand
+- [ ] Arm or hand pain: Aching in the fingers, hand or arm
+- [ ] Weak arms or legs: A weak thumb and difficulty gripping
+- [ ] Poor sleep: Woken at night by numbness
+
+**Signs**
+
+- [ ] Numbness, tingling or pins and needles, mainly in the thumb, index finger, middle finger and the thumb-side half of the ring finger; the fingers, hand or arm may also ache
+- [ ] Worse at night: you may wake up with burning pain and numbness, and shaking the hand brings the feeling back
+- [ ] A weak thumb and difficulty gripping; over time, the muscles at the base of the thumb can weaken and waste away
+- [ ] More likely if you are overweight or pregnant, your work or hobbies involve repeatedly bending the wrist or gripping hard (such as using vibrating tools), you have arthritis or diabetes, a parent, brother or sister has it, or you have injured your wrist
+
+**See a doctor soon**
+
+- [ ] Symptoms are getting worse or do not go away, or treating it at home has not helped
+
+**Sources**
+
+- NHS: Carpal tunnel syndrome: https://www.nhs.uk/conditions/carpal-tunnel-syndrome/
+- MSD Manual Consumer Version: Carpal Tunnel Syndrome: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome
+
+### Positional vertigo (BPPV, benign paroxysmal positional vertigo) (`bppv`)
+
+**Symptom notes**
+
+- [ ] Room spinning (vertigo): Sudden spinning when you roll over, turn your head, bend down or look up, lasting a few seconds to a few minutes each time
+
+**Signs**
+
+- [ ] A sudden feeling that you or everything around you is spinning; in bad cases you cannot stand steadily
+- [ ] Brought on by a change in head position, such as turning your head on the pillow when you wake up, rolling over in bed, bending down, or tilting your head back to reach something high up
+- [ ] Each episode lasts only a few seconds to a few minutes
+- [ ] May come with nausea or vomiting; it does not cause hearing loss or ringing in the ears
+- [ ] It is usually not dangerous in itself, but you can fall during an attack, and an attack while driving is dangerous
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Vertigo with double vision or loss of sight
+- [ ] Vertigo with hearing loss
+- [ ] Vertigo with difficulty speaking
+- [ ] Vertigo with weakness, numbness or tingling in the arms or legs
+- [ ] The person cannot be woken up
+
+**See a doctor soon**
+
+- [ ] Vertigo with a severe headache
+- [ ] Vertigo with vomiting, or feeling very sick
+- [ ] Vertigo with a very high temperature, or feeling hot and shivery
+
+**Sources**
+
+- NHS: Vertigo: https://www.nhs.uk/conditions/vertigo/
+- MSD Manual Consumer Version: Benign Paroxysmal Positional Vertigo: https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo
+
+### Bell's palsy (facial neuritis) (`bells-palsy`)
+
+**Symptom notes**
+
+- [ ] Face drooping on one side: One side of the face becomes weak or unable to move within a few days; the eye is hard to close
+- [ ] Earache: Pain behind the ear often comes a few hours to a day or two before the face weakens
+- [ ] Itchy, dry or watery eyes: A dry or watery eye
+- [ ] Loss of smell or taste: Loss of taste
+
+**Signs**
+
+- [ ] One side of the face becomes weak or completely unable to move, usually over a few days
+- [ ] The eyelid or the corner of the mouth droops, and the eye on that side is hard to close
+- [ ] Drooling, a dry mouth, loss of taste, and a dry or watery eye
+- [ ] Pain behind the ear often comes first, a few hours to a day or two before the face weakens
+- [ ] Most people get better within 6 months; some take longer
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] One side of the face drooping, being unable to lift both arms and keep them there, or slurred speech: these may be signs of a stroke
+
+**See a doctor soon**
+
+- [ ] See a doctor soon if your face weakens like this; treatment works better if it starts within 72 hours
+- [ ] See a doctor again if your symptoms are no better after 3 weeks
+
+**Sources**
+
+- NHS: Bell's palsy: https://www.nhs.uk/conditions/bells-palsy/
+- MSD Manual Consumer Version: Bell Palsy: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy
+
+### Type 2 diabetes (`type-2-diabetes`)
+
+**Symptom notes**
+
+- [ ] Frequent urination: Peeing more than usual
+- [ ] Itchy skin: Itching around the genitals, or thrush (yeast infections) that keeps coming back
+
+**Signs**
+
+- [ ] Feeling tired all the time, peeing more than usual, and always feeling thirsty
+- [ ] Losing weight without trying
+- [ ] Blurred vision, cuts and wounds that heal slowly, itching around the penis or vagina, or thrush that keeps coming back
+- [ ] Not everyone has symptoms, and they can come on slowly; a blood sugar test is needed to find it
+- [ ] Higher risk: people of Chinese, South Asian or African descent over 25, white people over 40, people whose parent, brother or sister has type 2 diabetes, people who are overweight and inactive, and people with high blood pressure
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Thirst and peeing a lot, together with confusion, drowsiness or being impossible to wake (possibly hyperosmolar hyperglycemic state, which is more common in type 2 diabetes)
+- [ ] Thirst and peeing a lot, together with tummy pain, nausea or vomiting, breathing that is deeper and faster than usual, or breath that smells fruity or like nail polish remover (possibly diabetic ketoacidosis)
+- [ ] If you use insulin: a blood ketone level above 3 mmol/L, or urine ketones of 2+ or more
+
+**See a doctor soon**
+
+- [ ] You think you or your child may have type 2 diabetes, or you are in a high-risk group
+- [ ] If you use insulin: your blood sugar is high and does not come down after taking insulin; your blood ketones are 0.6 to 1.5 mmol/L and you feel unwell; or your blood ketones are 1.6 to 3 mmol/L, even if you feel well
+
+**Sources**
+
+- NHS: Type 2 diabetes symptoms: https://www.nhs.uk/conditions/type-2-diabetes/symptoms/
+- NHS: Diabetic ketoacidosis: https://www.nhs.uk/conditions/diabetic-ketoacidosis/
+- MSD Manual Consumer Version: Acute Complications of Diabetes: https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/acute-complications-of-diabetes-mellitus
+- MSD Manual Consumer Version: Type 2 Diabetes: https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus
+
+### Overactive thyroid (hyperthyroidism) (`hyperthyroidism`)
+
+**Symptom notes**
+
+- [ ] Heart palpitations: A fast or irregular heartbeat, often with shaky hands
+- [ ] Excessive sweating: Feeling too hot and sweating a lot
+- [ ] Losing weight without trying: Losing weight while eating more
+- [ ] Tiredness (fatigue): Always tired, with weak muscles
+- [ ] Poor sleep: Nervous, irritable and sleeping badly
+- [ ] Neck swelling or lump: Swelling at the front of the neck
+- [ ] Itchy, dry or watery eyes: Red, dry eyes, or bulging eyes
+
+**Signs**
+
+- [ ] Palpitations, a fast or irregular heartbeat, and shaky hands
+- [ ] Feeling too hot, sweating a lot, and warm skin
+- [ ] Eating more but losing weight; older people often only lose weight, feel weak, talk less and seem low in energy
+- [ ] Feeling nervous, irritable and restless, sleeping badly and having mood swings, yet always feeling tired with weak muscles
+- [ ] Swelling at the front of the neck (goiter); red or dry eyes, problems with vision, or bulging eyes
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Fever, extreme weakness and restlessness, with a very fast pulse or an irregular heartbeat (possibly a thyroid storm)
+- [ ] A person with an overactive thyroid becomes confused, has a change in mental state, or falls into a coma
+
+**See a doctor soon**
+
+- [ ] You have any of the overactive thyroid symptoms or signs above (it can help to write your symptoms down to show the doctor)
+
+**Sources**
+
+- NHS: Overactive thyroid (hyperthyroidism) symptoms: https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/symptoms/
+- MSD Manual Consumer Version: Hyperthyroidism: https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism
+
+### Iron deficiency anemia (`iron-deficiency-anaemia`)
+
+**Signs**
+
+- [ ] Tiredness, lack of energy, shortness of breath and palpitations
+- [ ] Pale skin and headaches
+- [ ] Less common: ringing in the ears, changes in taste, itchy skin, a sore tongue, hair loss, difficulty swallowing, sores at the corners of the mouth, spoon-shaped nails, and craving ice, paper or other things that are not food
+- [ ] Common causes: heavy periods, pregnancy, and bleeding in the stomach or gut (which can be caused by painkillers such as ibuprofen or aspirin, stomach ulcers, inflammation of the bowel or food pipe, piles, or tumors of the stomach or gut)
+
+**See a doctor soon**
+
+- [ ] You think you may have iron deficiency anemia
+
+**Sources**
+
+- NHS: Iron deficiency anaemia: https://www.nhs.uk/conditions/iron-deficiency-anaemia/
+- MSD Manual Consumer Version: Iron Deficiency Anemia: https://www.msdmanuals.com/home/blood-disorders/anemia/iron-deficiency-anemia
+
+### Middle ear infection (acute otitis media) (`acute-otitis-media`)
+
+**Symptom notes**
+
+- [ ] Earache: Pain and a blocked feeling inside the ear, possibly with fluid coming out; babies and toddlers rub or pull at their ears
+- [ ] Hearing loss or blocked ear: Difficulty hearing
+
+**Signs**
+
+- [ ] Pain inside the ear, with a feeling of pressure or blockage in the ear
+- [ ] Fever and difficulty hearing
+- [ ] Fluid coming out of the ear
+- [ ] Babies and young children may rub or pull at their ear, not react to some sounds, be irritable, refuse to feed, or keep losing their balance when walking
+- [ ] Often comes with a cold, and is most common in children
+
+**See a doctor soon**
+
+- [ ] Feeling generally unwell
+- [ ] A very high temperature, or feeling hot and shivery
+- [ ] Swelling around the ear
+- [ ] Fluid coming out of the ear
+- [ ] Changes in hearing, or new hearing loss
+- [ ] Nausea, vomiting or dizziness, or a very sore throat
+- [ ] A child under 1 with pain in both ears
+- [ ] You have diabetes, a heart, lung, kidney or nervous system condition, or a weakened immune system
+
+**Sources**
+
+- NHS: Ear infections: https://www.nhs.uk/conditions/ear-infections/
+- MSD Manual Consumer Version: Earache: https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/earache
+- MSD Manual Consumer Version: Acute Otitis Media: https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute
+
+### Acute tonsillitis (`tonsillitis`)
+
+**Symptom notes**
+
+- [ ] Sore throat: Red, swollen tonsils, possibly with spots of pus or white patches
+- [ ] Neck swelling or lump: Swollen, painful glands in the neck
+
+**Signs**
+
+- [ ] A sore throat and difficulty swallowing
+- [ ] Red, swollen tonsils, possibly with spots of pus or white patches
+- [ ] Fever, headache, cough, earache, feeling or being sick, and tiredness
+- [ ] Swollen, painful glands in the neck, and bad breath
+- [ ] Usually gets better in 3 to 4 days, but can take longer
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] A very sore throat that is getting worse quickly
+- [ ] Swelling inside the mouth and throat
+- [ ] Difficulty speaking, being unable to open your mouth, or being unable to swallow
+- [ ] Difficulty breathing
+
+**See a doctor soon**
+
+- [ ] Spots of pus on the tonsils
+- [ ] A throat so sore that it is hard to eat or drink
+
+**Sources**
+
+- NHS: Tonsillitis: https://www.nhs.uk/conditions/tonsillitis/
+- MSD Manual Consumer Version: Acute Tonsillitis: https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection
+
+### Sinusitis (`sinusitis`)
+
+**Symptom notes**
+
+- [ ] Face pain: Pain in the cheeks, around the eyes or in the forehead that hurts to press; worse when lying down or leaning forward
+- [ ] Blocked or runny nose: Yellow or green mucus
+- [ ] Hearing loss or blocked ear: A feeling of fullness in the ears
+
+**Signs**
+
+- [ ] Pain and swelling in the cheeks, around the eyes or in the forehead, which hurt to press
+- [ ] A blocked or runny nose with yellow or green mucus, and a reduced sense of smell
+- [ ] May come with fever, headache, toothache, bad breath, cough, or a feeling of fullness in the ears
+- [ ] The headache and face pain may get worse when you lie down or lean forward
+- [ ] It usually clears up on its own within 4 weeks
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Marked redness and swelling around the eyes, or changes in vision
+- [ ] A severe headache with confusion
+
+**See a doctor soon**
+
+- [ ] Feeling very unwell
+- [ ] Painkillers do not help, or symptoms are getting worse
+- [ ] A weakened immune system, for example during chemotherapy
+
+**Sources**
+
+- NHS: Sinusitis (sinus infection): https://www.nhs.uk/conditions/sinusitis-sinus-infection/
+- MSD Manual Consumer Version: Sinusitis: https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/sinusitis
+
+### Acute angle-closure glaucoma (`acute-angle-closure-glaucoma`)
+
+**Symptom notes**
+
+- [ ] Eye pain: Sudden severe eye pain; the area around the eye hurts to press
+- [ ] Blurred vision: Rainbow-colored rings around lights; vision can drop suddenly
+
+**Signs**
+
+- [ ] Sudden severe eye pain and a red eye; the area around the eye hurts to press
+- [ ] Blurred vision and rainbow-colored rings around bright lights; vision can drop suddenly
+- [ ] Headache, nausea and vomiting
+- [ ] Without prompt treatment, an acute attack can cause complete loss of sight within 2 to 3 hours
+- [ ] Chronic glaucoma usually causes no symptoms and is mostly found during a routine eye test
+
+**Get help now (call emergency services or go to the emergency department)**
+
+- [ ] Sudden eye pain, a red eye, blurred vision, rainbow rings around lights, headache, or nausea and vomiting; do not drive yourself to the hospital
+
+**Sources**
+
+- NHS: Glaucoma: https://www.nhs.uk/conditions/glaucoma/
+- MSD Manual Consumer Version: Glaucoma: https://www.msdmanuals.com/home/eye-disorders/glaucoma/glaucoma
+
+### Pink eye (conjunctivitis) (`conjunctivitis`)
+
+**Symptom notes**
+
+- [ ] Itchy, dry or watery eyes: Itchy, watery eyes that feel gritty, with discharge sticking to the eyelashes
+
+**Signs**
+
+- [ ] Red eyes that burn or feel gritty
+- [ ] Pus-like discharge that sticks to the eyelashes, with itchy, watery eyes
+- [ ] Usually affects both eyes
+- [ ] Eye pain is not a usual sign of conjunctivitis; pain may mean a more serious eye problem
+
+**See a doctor soon**
+
+- [ ] Eye pain
+- [ ] Sensitivity to light
+- [ ] Changes in vision, such as seeing wavy lines or flashing lights
+- [ ] Very red eyes (one or both)
+- [ ] A baby less than 30 days old has a red eye with sticky discharge
+
+**Sources**
+
+- NHS: Conjunctivitis: https://www.nhs.uk/conditions/conjunctivitis/
+- MSD Manual Consumer Version: Conjunctivitis (Pink Eye): https://www.msdmanuals.com/home/eye-disorders/conjunctival-and-scleral-disorders/infectious-conjunctivitis
+
+### Period pain (dysmenorrhea) (`dysmenorrhea`)
+
+**Symptom notes**
+
+- [ ] Period pain: Cramping pain in the lower tummy that comes in waves around your period; it can be sharp or dull and usually lasts no more than 3 days
+- [ ] Lower back pain: Can spread to the lower back and thighs
+
+**Signs**
+
+- [ ] Tummy pain when your period starts or is about to start
+- [ ] Cramping pain in the lower tummy that comes in waves and can spread to the lower back and thighs
+- [ ] It can be a sharp pain or a dull ache
+- [ ] Usually lasts no more than 3 days, and may get in the way of daily activities
+- [ ] Endometriosis, adenomyosis, fibroids, pelvic inflammatory disease and an IUD (coil), especially in the first 3 to 6 months after it is fitted, can also cause period pain
+
+**See a doctor soon**
+
+- [ ] Pelvic pain or period pain that is very bad or worse than usual, and painkillers do not help
+- [ ] Periods become more painful, heavier or irregular
+- [ ] Bleeding between periods
+- [ ] A swollen tummy, loss of appetite, or unexplained weight loss
+- [ ] Pain during sex, when peeing or when having a bowel movement
+
+**Sources**
+
+- NHS: Period pain: https://www.nhs.uk/conditions/period-pain/
+- MSD Manual Consumer Version: Period Pain: https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-uterine-bleeding/menstrual-cramps
+
+### Obstructive sleep apnea (`obstructive-sleep-apnoea`)
+
+**Symptom notes**
+
+- [ ] Snoring and pauses in breathing during sleep: Very loud snoring; breathing stops and starts during sleep, with gasping or waking up choking
+- [ ] Poor sleep: Waking often at night, usually without knowing it
+- [ ] Headache: A headache on waking in the morning
+
+**Signs**
+
+- [ ] Breathing stops and starts during sleep, with gasping, snorting or waking up choking
+- [ ] Very loud snoring and waking often at night
+- [ ] Feeling very sleepy during the day, trouble concentrating, mood swings, and a headache on waking in the morning
+- [ ] People often do not know they woke many times in the night; it is usually noticed by someone who lives with them
+- [ ] More common in people who are overweight, have a thick neck, are older, have a family history of it, drink alcohol, smoke, have large tonsils or adenoids, or sleep on their back
+
+**See a doctor soon**
+
+- [ ] Your breathing stops and starts during sleep, or you make gasping or choking noises (it helps to bring someone who has seen you sleep to the appointment)
+- [ ] You always feel very sleepy during the day
+
+**Sources**
+
+- NHS: Sleep apnoea: https://www.nhs.uk/conditions/sleep-apnoea/
+- MSD Manual Consumer Version: Sleep Apnea: https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea
+
+### Pain types
+
+#### Radiating pain (`radiating-pain`)
+
+- [ ] Everyday words: Shoots down arm or leg; card: Starts in one spot / then travels down
+- [ ] Definition: Pain starts in one place and travels along the path of a nerve to somewhere farther away, as if running along a line. When a slipped (herniated) disc in the lower back presses on a nerve root, pain can run from the lower back and buttock down the back of the thigh and the calf, and even into the foot and toes. When a nerve root in the neck is pressed, pain can run from the neck and shoulder into the arm and hand.
+- [ ] Mechanism: When a nerve root in the spine is pressed by a bulging disc, or irritated by inflammatory substances around it, symptoms appear across the whole area that nerve supplies. That is why the pain can be far from the spot being pressed. Coughing, sneezing, sitting for a long time and bending forward often make it worse. Unlike referred pain, radiating pain also hurts at the place where it starts. A study of 169 people found that, for most of them, the pain did not strictly follow the textbook dermatome maps (maps of the skin area each nerve root supplies). Pain followed a dermatome most often when the S1 nerve root was involved.
+- [ ] Examples: Sciatica (a slipped disc in the lower back pressing on a nerve root); Slipped disc in the neck (pain runs from the neck and shoulder into the arm); Leg pain caused by a narrowed spinal canal (spinal stenosis)
+- [ ] Variants: Nerve root pressed in the lower back (sciatica); Nerve root pressed in the neck (neck and shoulder pain running into the arm)
+
+#### Referred pain (`referred-pain`)
+
+- [ ] Everyday words: Hurts somewhere else; card: The problem is inside / but it hurts elsewhere
+- [ ] Definition: An internal organ has a problem, but the pain shows up on the surface of the body some distance away, and the area over the affected organ may hardly hurt. For example, when the heart is short of blood, the left shoulder, left arm or jaw can hurt.
+- [ ] Mechanism: The usual explanation is that sensory nerves from an internal organ and from certain areas of the body surface meet on the same nerve cells when they enter the spinal cord. The brain cannot tell where the signal comes from and often assigns it to the body surface. This is only one of several explanations, and the actual mechanism is not settled. The variants in the animation show common organs and where their pain is felt. Heart pain is felt in the left shoulder, the inner left arm and the jaw. Gallbladder and liver pain is felt in the right shoulder and right shoulder blade. Kidney and ureter pain (the ureters are the tubes from the kidneys to the bladder) is felt in the lower abdomen and groin. Early appendicitis hurts around the belly button. Pain from stomach or duodenal ulcers and from the pancreas can travel to the back.
+- [ ] Examples: Angina or heart attack (pain in the left shoulder, left arm or jaw); Gallbladder disease (pain at the right shoulder blade); Kidney or ureter stones (pain in the lower abdomen or groin); Early appendicitis (pain around the belly button)
+- [ ] Variants: Heart (angina, heart attack); Gallbladder and liver (inflamed gallbladder, gallstones); Kidneys and ureters (stones); Appendix (early appendicitis); Stomach and duodenum (ulcers); Pancreas (pancreatitis)
+
+#### Spreading pain (`spreading-pain`)
+
+- [ ] Everyday words: Spreads over a big area; card: Starts at one point / then slowly spreads
+- [ ] Definition: Pain spreads out from one place in all directions. The area grows, the edges blur, and you cannot say exactly which point hurts. For example, when the pulp inside a tooth is inflamed, people often cannot tell which tooth hurts, or even whether it is an upper or a lower tooth.
+- [ ] Mechanism: After a nerve has been strongly stimulated for a long time, the nerve cells in the spinal cord and brain that handle pain become easier to excite. Doctors call this central sensitization. The pain can then cover a wider area than the spot first affected. Spreading pain is different from radiating pain. Radiating pain travels far along one nerve, like a line. Spreading pain fans out from one place over the area around it.
+- [ ] Examples: Inflamed tooth pulp, or pulpitis (hard to tell which tooth hurts); Pain that covers a larger and larger area after nerve damage
+
+#### Tenderness (`tenderness`)
+
+- [ ] Everyday words: Hurts when pressed; card: Press on one spot / and it really hurts
+- [ ] Definition: Pain that appears when a doctor presses on a spot with their hand. It is a sign found during an examination, and the tender spot is usually right over the organ that has the problem.
+- [ ] Mechanism: In tissue that is inflamed, swollen or injured, inflammatory substances make the pain nerve endings more sensitive, so they fire more easily. Pressing puts force on that tissue and brings out the pain. Because the tender spot is usually on the body surface over the affected organ, doctors use it to work out where the problem is. An example is tenderness at McBurney's point in the lower right abdomen in acute appendicitis.
+- [ ] Examples: Acute appendicitis (tender at McBurney's point in the lower right abdomen); Acute viral hepatitis (tender over the liver); Chest wall problems such as costochondritis (one spot on the chest wall hurts when pressed); Kidney stones (tender at the side of the lower back)
+
+#### Rebound tenderness (`rebound-tenderness`)
+
+- [ ] Everyday words: Hurts more on release; card: Pressing hurts / letting go hurts more
+- [ ] Definition: A doctor presses slowly into the abdomen and then lets go suddenly. If the moment of release hurts more than the pressing did, this is called rebound tenderness. Pain while pressing is called tenderness. The two are not the same thing.
+- [ ] Mechanism: The inner surface of the abdominal wall is lined by a thin layer called the peritoneum (the parietal peritoneum). When it is inflamed, it is very sensitive to stretching and movement. When the hand is released suddenly, the abdominal wall springs back and moves the inflamed lining with it, so the pain is worst at the moment of release. Rebound tenderness suggests the peritoneum is irritated and is common in conditions such as acute appendicitis. But having no rebound tenderness does not rule out appendicitis.
+- [ ] Examples: Acute appendicitis (at McBurney's point in the lower right abdomen); Peritonitis (inflamed abdominal lining) from a hole in the stomach or bowel
+
+#### Percussion tenderness (`percussion-tenderness`)
+
+- [ ] Everyday words: Hurts when tapped; card: A gentle tap / hurts deep inside
+- [ ] Definition: Pain deep inside that appears when a doctor lays one hand flat on an area and gently taps the back of that hand with the other fist. The place checked most often is on the back, between the lowest rib and the spine (the costovertebral angle). This is also called tenderness over the kidney area.
+- [ ] Mechanism: The kidney lies just under the costovertebral angle. When the kidney is inflamed, or swollen because the urinary tract is blocked, the force of the tap reaches the kidney and causes pain. Doctors usually press lightly with their fingers first, and switch to tapping only if pressing does not bring out pain. This sign is not only found in kidney disease. It can also appear with other problems, such as an inflamed appendix lying behind the start of the large intestine. So it can only be used as a clue.
+- [ ] Examples: Acute kidney infection (acute pyelonephritis); Kidney or ureter stones
+
+#### Colicky pain (`colic`)
+
+- [ ] Everyday words: Comes in waves; card: Wave after wave / tightens, then lets go
+- [ ] Definition: Severe pain that comes in waves. Each wave builds from mild to a peak, then slowly fades, and after a short break it comes back. The classic example is renal colic, caused by a kidney stone stuck in the ureter (the tube from the kidney to the bladder).
+- [ ] Mechanism: When a stone is stuck in the ureter, urine cannot drain, so the ureter above it and the kidney are stretched. Pain from internal organs mainly responds to stretching and muscle contraction. The pain peaks each time the wall of the tube squeezes hard, and eases between squeezes. A blocked bowel is similar. The bowel above the blockage is stretched by food, fluid and gas, and the pain rises and falls in waves. In the end it may become constant.
+- [ ] Examples: Kidney stone pain from stones in the kidney or ureter (renal colic), running from the side of the lower back to the lower abdomen and groin; Blocked bowel, or bowel obstruction (belly pain that rises and falls, with bloating); Gallstone attack (biliary colic)
+
+#### Distending pain (`distending-pain`)
+
+- [ ] Everyday words: Bloated, swollen ache; card: Full and bloated / like being stretched
+- [ ] Definition: A heavy ache that pushes outward from inside, often with a feeling of fullness. It is hard to say which exact point hurts most.
+- [ ] Mechanism: A hollow organ such as the bowel fills with gas, fluid or food, or an organ such as the liver swells, and the organ is stretched. Pain from internal organs is very sensitive to stretching. The pain it sends is usually deep, vague and dull, and often comes with nausea.
+- [ ] Examples: Acute viral hepatitis (pain over the liver in the upper right abdomen; the liver may be enlarged); Blocked bowel, or bowel obstruction (swollen belly with pain)
+
+#### Stabbing pain (`stabbing-pain`)
+
+- [ ] Everyday words: Like a needle jab; card: Sharp little jabs / again and again
+- [ ] Definition: Pain like being jabbed with a needle. It covers a small area, comes and goes quickly, and can repeat jab after jab.
+- [ ] Mechanism: Sudden pain near the surface of the body is carried to the brain mainly by fast nerve fibers, so the spot is clear and the pain comes and goes quickly. When the pleura (the thin lining around the lungs) is inflamed, every breath in and every cough brings a sharp jab of pain. Sharp chest pain that lasts only a few seconds and comes and goes is rarely caused by a serious illness. But call emergency services or go to the emergency department if chest pain comes on suddenly and lasts more than 15 minutes, spreads to the arm or jaw, or comes with difficulty breathing.
+- [ ] Examples: Pleurisy (chest pain when breathing in or coughing); Viral pleurisy; Shingles (prickling skin before the rash appears)
+
+#### Burning pain (`burning-pain`)
+
+- [ ] Everyday words: Feels like it's on fire; card: Like being burned / hot and stinging
+- [ ] Definition: A hot, stinging pain, like being burned, scalded or hurt by acid.
+- [ ] Mechanism: There are two common sources. One is the digestive tract. When stomach acid flows back up into the esophagus (food pipe), or when there is an ulcer in the stomach or duodenum, there is a burning pain in the upper abdomen or behind the breastbone. Eating or taking antacids often relieves it. The other is damage to a nerve itself. The damaged nerve sends abnormal pain signals on its own, so it burns even with nothing touching it, often with pins and needles.
+- [ ] Examples: Acid reflux, or GERD (heartburn rising from the upper abdomen toward the throat); Stomach or duodenal ulcer, or peptic ulcer (burning pain in the upper abdomen); Diabetic nerve damage (diabetic peripheral neuropathy); Nerve pain after shingles (postherpetic neuralgia)
+
+#### Dull pain (`dull-pain`)
+
+- [ ] Everyday words: A heavy, dull ache; card: Heavy and dull / hard to pin down
+- [ ] Definition: Pain that is not sharp but heavy and dull. It covers a fairly large area, and you cannot say exactly which point hurts.
+- [ ] Mechanism: This kind of pain mostly comes from deep muscles, the lining of the bones or internal organs. It is carried mainly by slow, thin nerve fibers, so it builds slowly, lasts a long time and is hard to locate. Pain from internal organs often comes with nausea. It is sometimes felt deep in the lower back, where its exact location is hard to pin down.
+- [ ] Examples: Strained or overworked lower back muscles; Constant pain deep in the lower back from kidney stones or pancreatitis; Early appendicitis (vague pain around the belly button)
+
+#### Sharp pain (`sharp-pain`)
+
+- [ ] Everyday words: Like a knife cut; card: Sharp and intense / you can point to it
+- [ ] Definition: Pain that is sharp, intense and clearly bounded, also described as cutting, like a knife. People can usually point to where it hurts.
+- [ ] Mechanism: Skin, the lining of the bones and the lining of the inner abdominal wall (the peritoneum) have many pain nerve endings. Sudden, intense pain is carried to the brain mainly by fast nerve fibers, so its location is clear. Abdominal pain that starts suddenly and is severe from the start should raise the possibility of a hole (perforation) in the stomach or bowel. Stomach acid or bowel contents leak into the abdomen and directly irritate the peritoneum, and the pain quickly spreads across the whole abdomen. For severe abdominal pain, call emergency services or go to the emergency department.
+- [ ] Examples: Perforated stomach or duodenal ulcer (sudden severe pain in the upper abdomen that quickly spreads across the whole abdomen); A cut to the skin; Collapsed lung, or pneumothorax (pain on one side of the chest, worse when breathing in)
+
+#### Tearing pain (`tearing-pain`)
+
+- [ ] Everyday words: Like being torn open; card: Sudden and ripping / extremely severe
+- [ ] Definition: Sudden, severe pain that feels like something inside the body is being torn apart. It is usually in the front of the chest or in the back between the shoulder blades. The classic cause is aortic dissection, a tear in the wall of the body's main artery.
+- [ ] Mechanism: A tear opens in the inner lining of the aorta. Blood rushes into the layers of the artery wall and splits the wall apart along the length of the vessel. As the split extends, the pain often moves with it from where it started to other places. Aortic dissection is an emergency. If you have this kind of pain, call emergency services right away.
+- [ ] Examples: Aortic dissection (sudden severe pain in the front of the chest or between the shoulder blades, which can move as the tear extends)
+
+#### Throbbing pain (`throbbing-pain`)
+
+- [ ] Everyday words: Pounds like a pulse; card: Thump, thump, thump / like a heartbeat
+- [ ] Definition: Pain that comes in beats, also called pounding pain. Many people feel it beats along with their pulse. Migraine is the classic example.
+- [ ] Mechanism: The traditional explanation is that the beating feeling comes from blood vessels in the head pulsing with each heartbeat. During a migraine attack, the trigeminal nerve system is activated and releases substances that cause painful inflammation of the blood vessels inside the skull and of the meninges (the membranes around the brain). However, a small study found that the beats patients felt were slower than their actual heart rate and not in step with it. The rhythm may come from the brain itself, and the exact cause is still unknown.
+- [ ] Examples: Migraine (often in the forehead and temples, made worse by everyday activity); Phantom limb pain (some people describe it as throbbing)
+
+#### Lancinating pain (`lancinating-pain`)
+
+- [ ] Everyday words: Like an electric shock; card: A sudden jolt / gone in a flash
+- [ ] Definition: Severe pain that shoots through like an electric shock. It comes on suddenly and goes quickly. The classic example is trigeminal neuralgia. Chewing, brushing your teeth or smiling can set it off, and each attack lasts from a few seconds to 2 minutes.
+- [ ] Mechanism: After a nerve is pressed on or damaged, it becomes oversensitive. The number of ion channels on the nerve rises abnormally, so a slight stimulus can make it fire a burst of strong signals. A common cause of trigeminal neuralgia is a blood vessel inside the skull pressing on the root of the trigeminal nerve. One view is that long-term pressure damages the insulating layer around the nerve (the myelin sheath), but the exact mechanism is not clear.
+- [ ] Examples: Trigeminal neuralgia (face pain, most often around the upper jaw); Other kinds of nerve pain (neuropathic pain); Shooting pains in phantom limb pain
+
+#### Crushing pain (`crushing-pain`)
+
+- [ ] Everyday words: Squeezing pressure; card: A weight on the chest / tight, hard to breathe
+- [ ] Definition: A heavy, tight pain in the chest, as if a heavy weight were pressing on it or a band were squeezing it. Some people would not call it pain at all and only feel pressure, tightness or heaviness.
+- [ ] Mechanism: When the coronary arteries that supply the heart become narrow, the blood and oxygen the heart needs for its work can exceed what the arteries can deliver. Heart muscle that is short of blood (ischemia) hurts in this way. Pain nerves from the heart overlap with nerves from the arm, jaw and other areas in the nerve ganglia beside the spinal cord, so the pain often spreads to the left shoulder, the inner arm, the jaw or the back. Stable angina is usually brought on by activity, lasts a few minutes and eases with rest. The pain of a heart attack is worse and lasts longer, and does not ease with rest or with nitroglycerin under the tongue. Call emergency services right away.
+- [ ] Examples: Stable angina (brought on by activity, lasts a few minutes, eases with rest); Heart attack, or acute myocardial infarction (worse and longer, does not ease with rest)
+
+#### Vague pain (`vague-pain`)
+
+- [ ] Everyday words: Mild, low-level ache; card: Faint and nagging / bearable, on and off
+- [ ] Definition: A mild, bearable, faint pain. It can come and go, or be there for a long time.
+- [ ] Mechanism: This kind of pain mostly comes from internal organs or deep tissues and is carried to the brain by slow, thin nerve fibers. It feels slow, dull and steady, and its location is hard to pin down. Mild pain does not mean a mild illness. See a doctor promptly if a faint ache comes with fever, weight loss, pain that wakes you at night, vomiting blood or blood in your stool, or yellowing of the skin and the whites of the eyes.
+- [ ] Examples: Stomach or duodenal ulcer, or peptic ulcer (faint ache in the upper abdomen that may ease after eating or taking antacids); Irritable bowel syndrome, or IBS (repeated belly pain, often with changes in bowel habits)
+
+#### Aching pain (`aching-pain`)
+
+- [ ] Everyday words: Sore and heavy; card: Sore, heavy muscles / worse when you move
+- [ ] Definition: A sore, heavy pain in the muscles. It gets more noticeable when you move, stretch or press on the muscle, and is milder when you keep still.
+- [ ] Mechanism: Unfamiliar or excessive exercise, especially movements where a muscle works while being lengthened, causes tiny injuries in the muscle. Inflammation follows and activates pain nerve endings. This soreness builds gradually over the first day after exercise, is worst 1 to 3 days after, and fades within about a week. It used to be blamed on a buildup of lactic acid, but that idea has been largely disproved. Infections such as flu can also cause aching muscles all over the body, most noticeable in the back and legs.
+- [ ] Examples: Sore muscles in the days after exercise, known as delayed onset muscle soreness (for example, the back of the thigh); Aching muscles all over during flu
+
+#### Migratory pain (`migratory-shifting-pain`)
+
+- [ ] Everyday words: Moved to a new spot; card: Started somewhere else / then moved and stayed
+- [ ] Definition: Pain first appears in one place, then a few hours later moves to another place and stays there. Acute appendicitis is the classic example. Pain starts around the belly button or in the upper abdomen, then moves to the lower right abdomen.
+- [ ] Mechanism: When the appendix first becomes inflamed, it is blocked and stretched from inside. This kind of pain from an internal organ is hard to locate and is felt around the belly button. As the inflammation gets worse, it irritates the peritoneum, the lining of the inner abdominal wall, in the lower right abdomen. Pain from this lining is easy to locate and sharp, so the pain settles in the lower right abdomen and gets worse with coughing or moving. But more than half of people do not have this typical pattern, and the absence of this shift does not rule out appendicitis.
+- [ ] Examples: Acute appendicitis (moves from around the belly button or the upper abdomen to the lower right abdomen)
+
+#### Wandering pain (`wandering-pain`)
+
+- [ ] Everyday words: Keeps moving around; card: One spot gets better / then another hurts
+- [ ] Definition: Pain moves between several joints or areas. As one place gets better, another starts to hurt, and there is no fixed location.
+- [ ] Mechanism: This is most common with inflammation or infection that affects the whole body through the immune system. Take rheumatic fever as an example. Two to three weeks after a strep throat infection, the immune system's response to the bacteria mistakenly attacks the lining of the person's own joints (the synovium). Inflammation appears in one joint after another. As it settles in one joint, it shows up in another. This is different from migratory pain, which moves only once and then stays put.
+- [ ] Examples: Rheumatic fever (large joints such as the ankles, knees, elbows and wrists hurt in turn); Gonorrhea that has spread through the body (disseminated gonococcal infection)
+
+#### Traction pain (`traction-pain`)
+
+- [ ] Everyday words: Hurts when stretched; card: Pulled or stretched / and it starts to hurt
+- [ ] Definition: Pain that appears or gets worse when a nerve or tissue is stretched or pulled.
+- [ ] Mechanism: A nerve root that is pressed on or irritated hurts when it is stretched. Doctors use stretching movements on purpose to bring this pain out. The person lies on their back and the doctor slowly lifts their straightened leg. If pain shoots down the back of the thigh to below the knee, it suggests a nerve root in the lower back is irritated. This is called the straight leg raise test. Straightening the knee while sitting can bring out similar pain.
+- [ ] Examples: Slipped disc in the lower back (back and leg pain gets worse when the straight leg is raised); Slipped disc in the upper part of the lower back (pain in the front of the thigh during the femoral nerve stretch test)
+
+#### Cramping pain (`cramping-pain`)
+
+- [ ] Everyday words: Like a muscle cramp; card: Clenches up hard / all of a sudden
+- [ ] Definition: Severe pain caused by a muscle suddenly tightening on its own, commonly called a cramp. It does not last long, and the pain eases once the muscle relaxes.
+- [ ] Mechanism: Muscles such as the calf can tighten suddenly because of exercise, dehydration, or low levels of calcium, potassium or magnesium in the blood. This usually happens during or after exercise, or at night during sleep. Smooth muscle such as the womb (uterus) can also cramp. With period pain, prostaglandins made by the lining of the womb make it contract strongly and reduce its blood flow. This causes cramping pain in the lower abdomen that can spread to the lower back and thighs.
+- [ ] Examples: Calf cramps at night; Cramps during or after exercise; Ordinary period pain, or primary dysmenorrhea (cramping pain in the lower abdomen)
+
+#### Neuropathic pain (`neuropathic-pain`)
+
+- [ ] Everyday words: Burning and tingling; card: Burning, prickling / sometimes like a shock
+- [ ] Definition: Pain caused by damage to or disease of the nerves themselves, also called nerve pain. It often comes with burning, electric shock-like or tingling feelings. The damage can be in the nerves that run through the body (peripheral nerves) or in the spinal cord and brain.
+- [ ] Mechanism: After a nerve is damaged, the number of ion channels on it rises abnormally, and the damaged nerve sends pain signals on its own. These ongoing abnormal signals make the pain pathways in the spinal cord and brain oversensitive, so things that normally do not hurt start to hurt, and the painful area can grow. The pain often continues after the original illness has healed.
+- [ ] Examples: Diabetic nerve damage, or diabetic peripheral neuropathy (burning feet); Nerve pain after shingles (postherpetic neuralgia); Central pain after a stroke; Phantom limb pain
+
+#### Allodynia (`allodynia`)
+
+- [ ] Everyday words: Even a light touch hurts; card: A light touch / is enough to hurt
+- [ ] Definition: Something that would normally never hurt, such as a light touch, clothes rubbing on the skin, or something slightly warm or cool, now causes pain. It is also called touch-evoked pain.
+- [ ] Mechanism: Once the nervous system has become sensitized, the nerve cells in the spinal cord and brain that process sensation become overexcited, and signals that would not normally cause pain are treated as pain. What changes here is the kind of sensation, from feeling a touch to feeling pain. This differs from hyperalgesia, where something that already hurts hurts more.
+- [ ] Examples: Shingles (a light touch on the rash causes severe pain); Migraine; Fibromyalgia; Complex regional pain syndrome
+
+#### Hyperalgesia (`hyperalgesia`)
+
+- [ ] Everyday words: Pain is turned up; card: Used to hurt a little / now it hurts a lot
+- [ ] Definition: Something that would normally hurt now causes more pain than usual. The kind of sensation is the same, just amplified.
+- [ ] Mechanism: After tissue is injured or inflamed, inflammatory substances such as prostaglandins lower the trigger threshold of pain nerve endings. Ongoing pain signals also amplify transmission in the spinal cord. When the injured area itself becomes more sensitive, this is called primary hyperalgesia. When uninjured tissue around it also becomes more sensitive, this is called secondary hyperalgesia. Long-term use of opioid painkillers can also cause hyperalgesia.
+- [ ] Examples: Skin after a burn or other injury; Inflamed tissue; Increased pain sensitivity after long-term opioid use (opioid-induced hyperalgesia)
+
+#### Phantom limb pain (`phantom-limb-pain`)
+
+- [ ] Everyday words: Pain in a missing limb; card: A removed arm or leg / still seems to hurt
+- [ ] Definition: Pain felt after an amputation in the part of the limb that is no longer there. The pain is real. The word phantom refers only to where it is felt.
+- [ ] Mechanism: The exact mechanism is still unclear, and both the nerves in the body and the brain and spinal cord may play a part. The cut ends of nerves can grow small lumps of nerve tissue (neuromas) that send signals on their own. The area of the brain that used to handle the limb can be taken over by neighboring areas, and the more marked this reorganization is, the worse the pain tends to be. The pain often comes in bouts and is described as pricking, shooting, throbbing, burning or squeezing.
+- [ ] Examples: After a leg amputation, feeling pain in a foot that is no longer there; After an arm amputation, feeling that a hand that is no longer there is being squeezed
+
+### Body readings
+
+#### Blood pressure (`blood-pressure`)
+
+Unit: mmHg. Standard: Bands follow the office blood pressure grades in China's 2024 hypertension guideline (Guidelines for the Prevention and Treatment of Hypertension in China, 2024 revision). The low blood pressure band uses the cutoff the American Heart Association commonly uses. The hypertensive emergency band follows what the Chinese guideline and the American Heart Association both say.
+
+**Bands**
+
+- [ ] Low blood pressure: Systolic < 90 or diastolic < 60. Feels like: Dizziness, Nausea, Feeling weak or tired, Fainting, Headache, Blurred vision, A racing or pounding heart (palpitations), Aching neck or back, Confusion
+- [ ] Normal blood pressure: Systolic < 120 and diastolic < 80. Feels like: Usually nothing you can feel
+- [ ] High-normal: Systolic 120–139 and/or diastolic 80–89. Feels like: Usually nothing you can feel
+- [ ] Grade 1 high blood pressure (mild): Systolic 140–159 and/or diastolic 90–99. Feels like: Usually nothing you can feel, A few people get headaches, blurred vision or chest pain
+- [ ] Grade 2 high blood pressure (moderate): Systolic 160–179 and/or diastolic 100–109. Feels like: Usually nothing you can feel, A few people get headaches, blurred vision or chest pain
+- [ ] Grade 3 high blood pressure (severe): Systolic ≥ 180 and/or diastolic ≥ 110. Feels like: You may feel nothing, Headache, Tight chest, Nosebleed, Restlessness or agitation
+- [ ] Hypertensive emergency: A sudden, marked rise in blood pressure (usually systolic > 180 and/or diastolic > 120) together with the symptoms below. Feels like: Headache, Chest pain, Back pain, Shortness of breath, Numbness or weakness, Changes in vision, Difficulty speaking, Nausea and vomiting, Confusion or seizures
+
+**Notes**
+
+- [ ] How China's guideline diagnoses high blood pressure: without blood pressure medicine, office readings of 140/90 or higher on 3 different days; or an average home reading of 135/85 or higher over 5–7 days in a row; or a 24-hour ambulatory average of 130/80 or higher (daytime 135/85 or higher, nighttime 120/70 or higher). Any of the three methods can be the basis for a diagnosis.
+- [ ] When your systolic and diastolic readings fall in different grades, the higher grade counts.
+- [ ] People already diagnosed with high blood pressure who take blood pressure medicine still count as having high blood pressure, even when their readings are below the cutoffs above.
+- [ ] How to measure: sit quietly and rest for at least 5 minutes, then measure on the upper arm with the arm at heart level. Use an upper-arm electronic blood pressure monitor that has been validated for accuracy. The guideline does not recommend mercury monitors.
+- [ ] Take 2 readings 30–60 seconds apart and use the average. If the two differ by more than 10 mmHg, take a third and use the average of all 3. The first time, measure both arms. After that, measure the arm that gave the higher reading.
+- [ ] Use a large cuff if your upper arm is more than 32 cm around, and a small cuff if it is less than 24 cm.
+- [ ] Older people, people with diabetes and people who often feel dizzy when they stand up should also measure their blood pressure standing, 1 minute and 3 minutes after getting up.
+- [ ] Low blood pressure on standing (orthostatic hypotension): within 3 minutes of moving from lying or sitting to standing, systolic pressure falls by more than 20 mmHg or diastolic by more than 10 mmHg. After you stand up you feel dizzy, your vision goes dark or blurry, and it eases when you lie down.
+- [ ] If a reading is over 180/120, wait 1 minute and measure again. If it is still that high and you have chest pain, shortness of breath, back pain, numbness or weakness, changes in vision or difficulty speaking, call emergency services now. If you have none of these symptoms, see a doctor as soon as possible.
+- [ ] An occasional low reading with no symptoms is usually nothing to worry about. If you have symptoms such as dizziness or nausea, see a doctor and write down when the symptoms happen.
+- [ ] The American Heart Association (ACC/AHA) uses a different set of categories, with lower cutoffs than China's: normal < 120/80; elevated 120–129/< 80; stage 1 130–139 or 80–89; stage 2 ≥ 140 or ≥ 90. The bands on this page do not use these categories.
+- [ ] Treatment targets in China's guideline: for most patients, bring office blood pressure below 140/90, and further below 130/80 if they can tolerate it.
+
+**Devices**
+
+- [ ] Upper-arm electronic blood pressure monitor: Measures systolic pressure, diastolic pressure and pulse rate. China's guideline recommends an upper-arm electronic monitor validated for accuracy, for readings at the clinic and at home.
+- [ ] HUAWEI WATCH D2: An airbag built into the strap measures blood pressure at the wrist, either as a single reading or at set times over 24 hours. Registered in China as a Class II medical device (Guangdong registration 20242071034), for people aged 18 and over, measuring at rest. Hold the standard posture and stay still while it measures. A wrist circumference outside 13.0–21.0 cm may affect accuracy. People with an irregular heartbeat (arrhythmia), hardened arteries (arteriosclerosis), diabetes, kidney disease or similar conditions should ask a doctor before using it.
+- [ ] Samsung Galaxy Watch (Samsung Health Monitor blood pressure feature): Measures blood pressure with the watch; readings depend on calibration with a cuff. Calibrate it with an upper-arm cuff when you first use it and every 28 days after that, by taking 3 cuff readings within 30 minutes and entering them in the app. Needs a phone running Android 12 or later. Samsung states it is not meant for diagnosing disease.
+- [ ] Apple Watch: Hypertension notifications. Does not measure blood pressure. It uses data from the optical heart sensor to look for signs of long-term high blood pressure over 30-day periods, and sends a notification when it finds them. After a notification, it prompts you to log readings with a third-party cuff blood pressure monitor for 7 days and then talk to a doctor. Needs Series 9, Ultra 2 or a newer model (SE is not supported), and users who are 22 or older, not diagnosed with high blood pressure and not pregnant. Not everyone with high blood pressure will get a notification. The feature is not available in mainland China: Apple's feature availability page does not list mainland China, and the mainland China model comparison page does not include the feature (checked December 2026).
+
+#### Heart rate (`heart-rate`)
+
+Unit: bpm. Standard: Bands follow the adult resting heart rate range from MedlinePlus (US National Library of Medicine): 60–100 beats per minute, and 40–60 for well-trained athletes. The cutoffs for fast and slow match the American Heart Association's.
+
+**Bands**
+
+- [ ] Slow resting heart rate (non-athletes): Under 60 at rest. Feels like: Feeling weak or tired, Dizziness, Confusion, Fainting or nearly fainting, Shortness of breath, Getting tired easily during exercise, Chest pain
+- [ ] Well-trained athletes: 40–60 at rest. Feels like: Usually nothing you can feel
+- [ ] Normal resting heart rate (adults): 60–100 at rest. Feels like: Usually nothing you can feel
+- [ ] Fast resting heart rate: Over 100 at rest. Feels like: A very fast heartbeat, which may come in bursts, A fluttering or pounding feeling in the chest, A strong pulse you can notice in the neck, Feeling weak or tired, Chest discomfort, Difficulty breathing, Dizziness, Sweating, Fainting or nearly fainting, Nausea
+
+**Notes**
+
+- [ ] Rest for at least 10 minutes before you check your resting heart rate.
+- [ ] Where to feel your pulse: on the palm side of the wrist, just below the base of the thumb, or in the soft hollow beside the Adam's apple. Press flat with your index and middle fingers and count for a full minute, or count for 30 seconds and multiply by 2.
+- [ ] Sit or lie down before you feel the pulse in your neck, and press on only one side at a time. Pressing both sides at once reduces blood flow to the head.
+- [ ] Your heart rate can drop below 60 while you sleep. Athletes and people who exercise regularly may also have a resting heart rate below 60.
+- [ ] See a doctor if your resting heart rate stays too fast or too slow, or your pulse is irregular.
+- [ ] If you have chest pain, chest tightness or pressure in your chest, do not wait for a watch alert. Call emergency services now.
+
+**Devices**
+
+- [ ] Feeling your pulse with your fingers: Count the pulse on the thumb side of the wrist or the side of the neck. Sit quietly for 10 minutes first, then count for a full minute, or count for 30 seconds and multiply by 2. When you use the neck, press on only one side at a time.
+- [ ] Apple Watch: Heart Rate app and high and low heart rate notifications. You can set your own high and low heart rate thresholds, and the watch alerts you when your heart rate stays above or below them. Needs Series 1 or a newer model, and age 13 or older. You will not get these alerts while Low Power Mode is on. Apple Watch cannot detect a heart attack.
+- [ ] Fingertip pulse oximeter: Shows your pulse rate while it measures blood oxygen. The number it shows is the count of pulse beats.
+
+#### Heart rhythm (atrial fibrillation) (`heart-rhythm`)
+
+Unit: Rhythm result (sinus rhythm / AFib / inconclusive). Standard: Bands use the result categories of the Apple Watch ECG app (sinus rhythm, atrial fibrillation) and the symptoms and emergency advice on the NHS atrial fibrillation page.
+
+**Bands**
+
+- [ ] Sinus rhythm (normal rhythm): Regular heartbeat, heart rate 50–100 bpm. Feels like: Usually nothing you can feel
+- [ ] Atrial fibrillation (AFib): Irregular heartbeat; the ECG app reports AFib. Feels like: Some people feel nothing at all, An irregular pulse, Sudden palpitations: a fast, fluttering or skipping heartbeat that lasts a few seconds to a few minutes, Heart rate over 100 bpm, Tiredness, finding exercise hard, Chest pain or tightness, Shortness of breath, Dizziness or feeling faint
+- [ ] AFib with emergency symptoms: A fast or irregular heartbeat together with any of the symptoms below. Feels like: Chest pain, Shortness of breath, Sweating, Nausea or vomiting, Fainting or dizziness, Severe headache, Weakness or numbness on one side of the body, Blurred vision or loss of vision, Confusion or difficulty speaking
+
+**Notes**
+
+- [ ] Atrial fibrillation is a heart rhythm problem that makes the heartbeat irregular. Some people have no symptoms and find out during a checkup or another test.
+- [ ] If your heartbeat is fast or irregular and you have any of the emergency symptoms above, call emergency services now. Do not drive yourself to the emergency department.
+- [ ] If you think you may have AFib, or your palpitations keep coming back or get worse, see a doctor soon.
+- [ ] AFib treatment often uses blood thinners (anticoagulants) to lower the risk of blood clots and stroke. Take them as your doctor tells you and do not change them yourself.
+- [ ] The Apple Watch ECG and AFib features cannot detect a heart attack, blood clots or a stroke.
+
+**Devices**
+
+- [ ] Apple Watch: ECG app (single-lead ECG). Rest your arm on a table and touch the Digital Crown with a finger of your other hand while it records for 30 seconds. The result is sinus rhythm, AFib, low or high heart rate, or inconclusive; version 2 adds 'poor recording'. Version 2 checks for AFib at heart rates of 50–150 bpm. Needs Series 4 or later or any Ultra (SE is not supported), and age 22 or older. It cannot find a heart attack, blood clots, stroke, high blood pressure, heart failure or other heart rhythm problems. Available in mainland China, where Apple's Chinese page calls it 'mobile ECG AFib alert software'.
+- [ ] Apple Watch: Irregular rhythm notifications. Uses the optical sensor to check your heart rhythm from time to time while you are still, and suggests possible AFib only after it has found an irregular rhythm several times. It does not monitor continuously, and people with AFib may not get an alert. Not for people under 22 or people already diagnosed with AFib. Available in mainland China.
+- [ ] Apple Watch: AFib History. For people aged 22 or older who have been diagnosed with AFib. Every Monday it shows the share of time in the past week that your heart rhythm showed signs of AFib; the lowest value it shows is '2% or less'. To get an estimate every week, wear the watch at least 12 hours a day, 5 days a week. It does not alert you while an AFib episode is happening. Available in mainland China.
+
+#### Blood oxygen (SpO2) (`spo2`)
+
+Unit: %. Standard: Bands follow the MedlinePlus pulse oximetry page (US National Library of Medicine): normal is 95%–100%, contact a doctor at 92% or lower, and get medical help right away at 88% or lower.
+
+**Bands**
+
+- [ ] Get medical help now: ≤ 88%. Feels like: Blue or purple lips, nails or face, Difficulty breathing or shortness of breath, Chest pain or tightness, Fast heartbeat
+- [ ] Low, contact a doctor: 89%–92%. Feels like: Blue or purple lips, nails or face, Difficulty breathing or shortness of breath, Chest pain or tightness, Fast heartbeat
+- [ ] Below the normal range: 93%–94%. Feels like: nothing
+- [ ] Normal: 95%–100%. Feels like: Usually nothing you can feel
+
+**Notes**
+
+- [ ] For people with a lung condition such as COPD or pneumonia, or who live at high altitude, a level slightly below 95% may be acceptable. Go by the target your doctor gives you.
+- [ ] An oximeter reading can be 2%–4% higher or lower than the true value. When an exact value is needed, the hospital takes blood from an artery for a blood gas test.
+- [ ] Dark nail polish, artificial nails, darker skin, poor circulation, cold skin and smoking can all affect the reading.
+
+**Devices**
+
+- [ ] Fingertip pulse oximeter: Measures blood oxygen and shows your pulse rate at the same time. Readings can be off by 2%–4%. Nail polish, artificial nails, darker skin, cold hands and poor circulation affect the result.
+- [ ] Apple Watch: Blood Oxygen app. Needs Series 6 or later or any Ultra (SE is not supported), and age 18 or older. To measure, rest your wrist flat with the screen facing up and keep still for about 15 seconds. It also measures in the background while you are still. It may not get a reading when there is little blood flow in the skin (for example in cold weather), with some tattoos, when you move, or when your resting heart rate is over 150 bpm. Apple states it is for general wellness only, not for medical use or self-diagnosis. On watches bought in the US after January 18, 2024 whose part number ends in LW/A or LS/A, blood oxygen is calculated on the iPhone and shown only in the iPhone Health app. Available in mainland China.
+
+#### Body temperature (`body-temperature`)
+
+Unit: °C. Standard: Bands follow the fever grades by mouth (oral) temperature in the Chinese medical textbook Diagnostics. The low body temperature band uses the NHS cutoff (body temperature below 35°C).
+
+**Bands**
+
+- [ ] Low body temperature (hypothermia): Body temperature < 35.0. Feels like: Shivering, Pale, cold, dry skin, Blue or gray lips or skin, Tiredness, In severe cases, slurred speech, slow breathing and confusion
+- [ ] Normal (oral): 36.3–37.2. Feels like: Usually nothing you can feel
+- [ ] Low-grade fever: Oral 37.3–38.0. Feels like: Feeling hot or cold, Shivering
+- [ ] Moderate fever: Oral 38.1–39.0. Feels like: Your chest or back feels hotter than usual to touch, Feeling hot and cold, or shivering, Sweating, Hot, flushed skin
+- [ ] High fever: Oral 39.1–41.0. Feels like: Your chest or back feels hotter than usual to touch, Feeling hot and cold, or shivering, Sweating, Hot, flushed skin
+- [ ] Very high fever (hyperpyrexia): Oral > 41.0. Feels like: Your chest or back feels hotter than usual to touch, Hot, flushed skin
+
+**Notes**
+
+- [ ] Normal temperature depends on where you measure: in the mouth 36.3–37.2°C, in the rectum 36.5–37.7°C, under the arm 36–37°C. When you write down a temperature, note where you took it.
+- [ ] Body temperature is lowest between 2 and 6 a.m. and highest between 1 and 6 p.m., and the difference is usually no more than 1°C. It runs slightly higher after exercise or a meal, before a period and during pregnancy. Older people tend to run lower.
+- [ ] The NHS calls 38°C or higher a fever. You may still have a fever if the thermometer shows under 38°C but you feel hot, cold or shivery.
+- [ ] If a fever does not get better or gets worse after you treat it at home, see a doctor soon.
+- [ ] If you think someone has hypothermia, call emergency services or go to the emergency department now. Do not drive yourself.
+
+**Devices**
+
+- [ ] Thermometer: Measures temperature in the mouth, under the arm or in the rectum. Normal values differ by site, so read the result against the place you measured.
+- [ ] Apple Watch: Wrist temperature. Measures wrist temperature while you sleep. It needs about 5 nights to set your personal baseline, and after that shows only changes from the baseline, not a temperature reading. It is not a thermometer, cannot take a reading whenever you want, and is not a medical device. Needs Series 8 or later, any Ultra or SE 3, and age 14 or older.
+- [ ] Apple Watch: Vitals app. Brings together overnight heart rate, breathing rate, blood oxygen, wrist temperature and sleep duration. After you sleep with the watch for 7 days to set your typical range, it alerts you the next morning when several measures fall outside that range. Series 12 and Ultra 4 add daytime resting heart rate and HRV. Apple states it is not for medical use. Apple's feature availability page says the feature is available worldwide.
+
+#### Blood sugar (blood glucose) (`blood-glucose`)
+
+Unit: mmol/L. Standard: Bands follow the Chinese Medical Association's Guideline for the Prevention and Treatment of Diabetes in China (2024 edition): its glucose status categories (which use the WHO 1999 criteria), its diagnostic criteria for diabetes and its levels of low blood sugar. Values are for plasma glucose from a vein.
+
+**Bands**
+
+- [ ] Level 3 low blood sugar (severe): Not defined by a number: changes in consciousness or behavior, and the person needs someone else's help to treat it. Feels like: Changes in consciousness, Seizures, Coma
+- [ ] Level 2 low blood sugar: < 3.0. Feels like: A pounding or racing heart (palpitations), Sweating, Shaky hands, Dizziness, Changes in consciousness, Slower thinking and judgment
+- [ ] Level 1 low blood sugar (people with diabetes on glucose-lowering medicine): 3.0 to under 3.9. Feels like: A pounding or racing heart (palpitations), Anxiety, Sweating, Dizziness, Shaky hands, Hunger
+- [ ] Normal fasting blood sugar: Fasting 3.9 to under 6.1, and under 7.8 two hours after a glucose drink. Feels like: Usually nothing you can feel
+- [ ] Impaired fasting glucose (prediabetes): Fasting 6.1 to under 7.0, and under 7.8 two hours after a glucose drink. Feels like: nothing
+- [ ] Diabetes: Fasting ≥ 7.0; or ≥ 11.1 two hours after a glucose drink; or a random reading ≥ 11.1 with typical symptoms. Feels like: Very thirsty, drinking a lot, Peeing a lot, Eating a lot, Losing weight for no clear reason, Blurred vision
+- [ ] High blood sugar crisis (diabetic ketoacidosis, hyperosmolar state): Markedly raised blood sugar (≥ 33.3 in the hyperosmolar state; in ketoacidosis, blood sugar is often ≥ 11.1 with raised ketones). Feels like: Poor appetite, Nausea and vomiting, Belly pain, Headache, Restlessness or irritability, Drowsiness, Deep, heavy breathing, with breath that smells of rotten apples, In severe cases, peeing less, dry skin and reduced consciousness
+
+**Notes**
+
+- [ ] For people with diabetes who take glucose-lowering medicine, blood sugar below 3.9 counts as low blood sugar. The lower it goes and the faster it falls, the stronger the symptoms.
+- [ ] In older people, low blood sugar often shows up as unusual speech or behavior, or other atypical symptoms.
+- [ ] A level of 7.8 to under 11.1 two hours after a glucose drink, with fasting blood sugar under 7.0, is called impaired glucose tolerance. It also counts as prediabetes.
+- [ ] An HbA1c (glycated hemoglobin) of 6.5% or higher can also be used to diagnose diabetes.
+- [ ] People without typical diabetes symptoms need a repeat test on another day to confirm. One result is not enough for a diagnosis.
+- [ ] A random blood sugar is one taken at any time of day, no matter when you last ate. It cannot be used to identify impaired fasting glucose or impaired glucose tolerance. Fasting means no food for at least 8 hours.
+- [ ] Stress such as an acute infection or an injury can raise blood sugar for a while. Retest after the stress has passed.
+
+**Devices**
+
+- [ ] Finger-prick blood glucose meter: Measures blood sugar in a drop of capillary blood, for checking it yourself. China's guideline advises everyone with diabetes to check their own blood sugar.
+- [ ] Continuous glucose monitor (CGM): A sensor measures glucose in the fluid under the skin (interstitial fluid) continuously. Gives a fuller picture of how blood sugar changes, filling the gap left by HbA1c, which cannot show blood sugar swings.
+- [ ] Apple Watch and other smartwatches and smart rings: Cannot measure blood sugar. On February 21, 2024 the US FDA warned that it has not approved any watch or ring that claims to measure or estimate blood sugar without piercing the skin, and told people not to buy or use them. A watch that displays data from an approved device such as a CGM is a different matter.
+
+#### Breathing rate (respiratory rate) (`respiratory-rate`)
+
+Unit: breaths per minute. Standard: Bands follow the adult resting breathing rate from MedlinePlus (US National Library of Medicine): 12–20 breaths per minute.
+
+**Bands**
+
+- [ ] Breathing too slowly: Under 12 at rest. Feels like: Dizziness, Extreme tiredness, Getting tired quickly when active, Shortness of breath, Weakness, Chest pain, Confusion
+- [ ] Normal: 12–20 at rest. Feels like: Usually nothing you can feel
+- [ ] Breathing too fast: Over 20 at rest. Feels like: Fast, shallow breathing
+- [ ] Fast breathing with danger signs: Fast breathing together with any of the following. Feels like: Blue or gray skin, nails, gums, lips or skin around the eyes, Chest pain, The chest pulls in with each breath, Fever, Breathing takes effort, You have never breathed this fast before, Symptoms getting worse
+
+**Notes**
+
+- [ ] Fast, shallow breathing is common with asthma, pneumonia, COPD, heart failure, a blood clot in the lung (pulmonary embolism), and anxiety or panic. In diabetic ketoacidosis, breathing is fast and deep.
+- [ ] Slow breathing can be linked to opioid medicines, alcohol, an underactive thyroid (hypothyroidism), a head injury, or poisoning such as carbon monoxide poisoning. See a doctor to find the cause.
+- [ ] After a head injury, or if you have difficulty breathing or blue or gray skin or lips, call emergency services now.
+- [ ] Normal ranges from Cleveland Clinic: 12–20 breaths per minute for ages 18–50, and 13–20 for people over 50.
+
+**Devices**
+
+- [ ] Apple Watch: Breathing rate during sleep. Records your breathing rate while you sleep wearing the watch. You can see the range during sleep under Respiratory in the iPhone Health app. Apple states it is not for medical use.
+- [ ] Apple Watch: Vitals app. Compares your overnight breathing rate, together with heart rate, blood oxygen, wrist temperature and other measures, against your typical range, and alerts you the next morning when several fall outside it. Apple states it is not for medical use.
+
+#### Heart rate variability (HRV) (`hrv`)
+
+Unit: milliseconds (ms). Standard: No cutoffs for the population: HRV differs from person to person and falls with age. Following Cleveland Clinic's explanation, compare it only with your own past values.
+
+**Bands**
+
+- [ ] Compare with your own baseline: There is no single normal value; look at your own trend over time. Feels like: You cannot feel HRV itself
+
+**Notes**
+
+- [ ] Heart rate variability is the small change in the time between one heartbeat and the next, usually a fraction of a second.
+- [ ] HRV falls as you get older. A value that is normal for one person may not be normal for another.
+- [ ] Too little or poor sleep, high stress, anxiety or depression, a high body mass index (BMI) and a high resting heart rate are all linked to lower HRV.
+- [ ] An ECG at a hospital measures it more accurately. Devices worn on the wrist are usually not sensitive enough, so their readings are mainly useful for watching trends.
+- [ ] For what a value or a change means, go by your doctor's reading of it.
+
+**Devices**
+
+- [ ] Apple Watch: HRV in the Vitals app. On Series 12 and Ultra 4, the Vitals app shows HRV both overnight and during the day and compares it with your typical range. Apple states it is not for medical use.
+
+#### Sleep apnea (`sleep-breathing`)
+
+Unit: AHI, events per hour (how many times per hour of sleep your breathing stops or becomes very shallow). Standard: Bands follow the severity grades for obstructive sleep apnea by AHI in the MSD Manual Professional Version.
+
+**Bands**
+
+- [ ] Below the level for a diagnosis: AHI < 5. Feels like: Usually nothing you can feel
+- [ ] Mild: AHI 5 to under 15. Feels like: Snoring, Still feeling unrested after you wake up, Tired and sleepy during the day
+- [ ] Moderate: AHI 15–30. Feels like: Loud snoring, Waking up choking or gasping, or a bed partner sees your breathing stop, Trouble staying asleep, Sleepy during the day, trouble concentrating, Sore throat, dry mouth or headache in the morning
+- [ ] Severe: AHI > 30. Feels like: Loud snoring, Waking up choking or gasping, or a bed partner sees your breathing stop, Trouble staying asleep, Sleepy during the day, trouble concentrating, Sore throat, dry mouth or headache in the morning
+
+**Notes**
+
+- [ ] For someone with symptoms, an AHI of 5 or more is enough for a diagnosis. For someone without symptoms, the AHI must be 15 or more.
+- [ ] Symptoms here means: waking up unrefreshed, daytime sleepiness or tiredness, falling asleep without meaning to, trouble staying asleep, waking up choking or gasping, or a bed partner noticing loud snoring or pauses in breathing.
+- [ ] A diagnosis needs a sleep study. An overnight study in hospital (polysomnography) is best. A portable home test is convenient and cheaper but cannot measure actual sleep, so if the result is negative and you still have symptoms, you need polysomnography.
+
+**Devices**
+
+- [ ] Overnight sleep study (polysomnography, PSG): Monitoring overnight at a sleep center to confirm the diagnosis and grade how severe it is. The most complete test, but more involved and more expensive.
+- [ ] Home sleep apnea test: A portable device records heart rate, blood oxygen, breathing effort, body position and airflow through the nose. Convenient and low cost, but it cannot truly measure sleep. If you have symptoms and the result is negative, you need polysomnography as well.
+- [ ] Apple Watch: Sleep apnea notifications. Uses the accelerometer to detect breathing disturbances during sleep and marks each night as 'elevated' or 'not elevated'. It analyzes the data every 30 days and suggests possible moderate to severe sleep apnea when elevated nights keep showing up. You need to sleep with the watch on for at least 10 nights in each 30 days. It does not calculate an AHI and cannot diagnose. Needs Series 9, Ultra 2 or a newer model, or SE 3; for people 18 or older who have not been diagnosed. Not getting a notification does not mean you do not have sleep apnea. Available in mainland China, where Apple's Chinese page calls it 'sleep apnea alerts'.
+
+#### Body weight and BMI (`body-weight`)
+
+Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI categories in China's national health standard WS/T 428-2013, Criteria of Weight for Adults.
+
+**Bands**
+
+- [ ] Underweight: BMI < 18.5. Feels like: nothing
+- [ ] Normal weight: 18.5 ≤ BMI < 24.0. Feels like: Usually nothing you can feel
+- [ ] Overweight: 24.0 ≤ BMI < 28.0. Feels like: nothing
+- [ ] Obesity: BMI ≥ 28.0. Feels like: Shortness of breath, Difficulty moving around, Feeling very tired, Joint and back pain, Snoring, Low mood
+
+**Notes**
+
+- [ ] Waist size alone can identify central obesity (extra fat around the belly): a waist of 90 cm or more for men, or 85 cm or more for women. A waist of 85–90 cm for men or 80–85 cm for women is pre-central obesity.
+- [ ] Where to measure your waist: on the side of your body, on the line straight down from the middle of the armpit, find the point halfway between the bottom of your lowest rib and the top of your hip bone. Measure straight around your body at that height.
+- [ ] For people aged 80 and over, the suitable BMI range is 22.0–26.9 (WS/T 868-2025).
+- [ ] Children, teenagers and pregnant women have their own standards and should not use the adult BMI categories.
+- [ ] The UK NHS cutoffs for Chinese and other Asian people are: BMI 23–27.4 is overweight, and 27.5 or more is obese. The bands on this page use the Chinese standard.
+
+**Devices**
+
+- [ ] Scale: Measures body weight. Divide your weight by your height in meters squared to get your BMI.
+- [ ] Tape measure: Measures waist size. Measure straight around your waist at the position described above.
+
+### Symptoms
+
+- [ ] Headache: also searched as head hurts, head pain, migraine, pounding head, pressure in head, pain in temples
+- [ ] Chest pain: also searched as chest hurts, pain in chest, heart pain, chest ache, pain in middle of chest, front of chest hurts
+- [ ] Stomach ache (upper abdominal pain): also searched as stomach pain, stomach hurts, tummy ache, pain in pit of stomach, pain below breastbone, upper stomach pain, belly ache
+- [ ] Upper right abdominal pain: also searched as pain under right rib cage, pain under right ribs, upper right stomach pain, liver pain, right side pain under ribs, stomach ache
+- [ ] Pain around the belly button: also searched as belly button pain, pain around navel, navel pain, middle stomach pain, tummy ache, stomach ache
+- [ ] Lower right abdominal pain: also searched as lower right stomach pain, pain in lower right side, right lower tummy pain, appendix pain, stomach ache
+- [ ] Lower abdominal pain: also searched as lower stomach pain, lower tummy ache, pain below belly button, pelvic pain, stomach ache
+- [ ] Side pain (flank pain): also searched as kidney pain, pain in side of back, side hurts, pain between ribs and hip, groin pain, pain spreading to groin
+- [ ] Lower back pain: also searched as back pain, lower back hurts, sore lower back, achy back, pulled my back, threw my back out
+- [ ] Upper back pain: also searched as back hurts, upper back ache, pain between shoulder blades, middle back pain
+- [ ] Neck pain: also searched as neck hurts, stiff neck, sore neck, pain in back of neck, crick in neck, slept wrong on neck
+- [ ] Shoulder pain: also searched as shoulder hurts, sore shoulder, frozen shoulder, pain around shoulder joint
+- [ ] Arm or hand pain: also searched as arm hurts, elbow pain, wrist pain, hand pain, finger pain, left arm pain
+- [ ] Leg pain: also searched as leg hurts, back of thigh pain, calf pain, buttock pain, sciatica, pain down the leg
+- [ ] Joint pain: also searched as joints hurt, achy joints, knee pain, sore knees, big toe pain
+- [ ] Foot pain: also searched as foot hurts, heel pain, sole of foot pain, heel pain in the morning, foot pain on first steps out of bed
+- [ ] Face pain: also searched as facial pain, face hurts, cheek pain, jaw pain, cheekbone pain
+- [ ] Painful band of skin on one side: also searched as skin tingling, burning skin, skin hurts to touch, shingles pain, painful strip of skin, pain wrapping around waist
+- [ ] Period pain: also searched as period cramps, menstrual cramps, painful periods, stomach ache during period, cramps on my period
+- [ ] Body aches: also searched as aching all over, everything hurts, sore muscles, muscle aches, bones ache
+- [ ] Fever: also searched as high temperature, running a temperature, low-grade fever, high fever, chills and shivering, feeling hot
+- [ ] Tiredness (fatigue): also searched as always tired, tired all the time, no energy, feeling weak all over, exhausted, worn out, get tired easily
+- [ ] Excessive sweating: also searched as sweating a lot, cold sweat, breaking out in a sweat, drenched in sweat, can't stand the heat, feeling too hot
+- [ ] Dizziness: also searched as feeling dizzy, lightheaded, woozy, dizzy with blurred vision, head feels heavy and unsteady
+- [ ] Room spinning (vertigo): also searched as vertigo, room is spinning, spinning sensation, dizzy when rolling over in bed, dizzy when lying down
+- [ ] Fainting: also searched as fainted, passed out, blacked out, everything went black, collapsed, syncope
+- [ ] Sudden confusion: also searched as confused, disoriented, talking nonsense, not recognizing people, can't be woken up
+- [ ] Losing weight without trying: also searched as unexplained weight loss, losing weight, weight dropping, getting thinner, lost weight without dieting
+- [ ] Thirst: also searched as always thirsty, dry mouth, drinking lots of water, excessive thirst, can't stop drinking water
+- [ ] Cough: also searched as coughing up phlegm, dry cough, cough that won't go away, yellow phlegm, chesty cough
+- [ ] Shortness of breath: also searched as can't breathe, breathless, hard to breathe, out of breath, can't catch my breath, can't get enough air
+- [ ] Wheezing: also searched as whistling when breathing, wheezy chest, noisy breathing, whistling sound in throat, wheeze
+- [ ] Chest tightness: also searched as tight chest, chest feels heavy, pressure on chest, chest feels blocked, heavy feeling in chest
+- [ ] Heart palpitations: also searched as racing heart, heart pounding, fluttering in chest, irregular heartbeat, skipped heartbeats, heart beating fast
+- [ ] Nausea and vomiting: also searched as feeling sick, throwing up, queasy, vomiting, dry heaving, retching
+- [ ] Heartburn and acid reflux: also searched as acid reflux, burning in chest, sour taste in mouth, acid coming up, bringing up sour liquid, indigestion
+- [ ] Bloating: also searched as bloated stomach, gas, indigestion, full after a few bites, feeling too full, burping
+- [ ] Loss of appetite: also searched as not hungry, no appetite, poor appetite, can't eat, don't feel like eating
+- [ ] Diarrhea: also searched as loose stools, runny poop, watery stool, the runs, upset stomach
+- [ ] Constipation: also searched as can't poop, hard stools, straining to poop, difficulty passing stool, not pooping
+- [ ] Vomiting blood or black stools: also searched as throwing up blood, black poop, tarry stools, blood in stool, coffee ground vomit
+- [ ] Difficulty swallowing: also searched as trouble swallowing, hard to swallow, food gets stuck, can't swallow, food stuck in throat
+- [ ] Painful urination: also searched as it hurts to pee, burning when peeing, stinging pee, pain when urinating, urethra pain
+- [ ] Frequent urination: also searched as peeing a lot, always need to pee, waking at night to pee, urgent need to pee, passing lots of urine
+- [ ] Cloudy or bloody urine: also searched as blood in urine, red urine, pink pee, cloudy pee, dark urine
+- [ ] Can't hold or can't pass urine or stool: also searched as wetting myself, can't hold my pee, can't pee, urinary incontinence, soiling myself, bowel incontinence, urine retention
+- [ ] Blurred vision: also searched as blurry vision, can't see clearly, sudden loss of vision, flashing lights in eyes, double vision, seeing double
+- [ ] Red eye: also searched as red eyes, bloodshot eyes, pink eye, white of eye is red
+- [ ] Eye pain: also searched as eye hurts, sore eyes, pain around eye, eye socket pain, eyeball pain
+- [ ] Itchy, dry or watery eyes: also searched as itchy eyes, dry eyes, watery eyes, gritty eyes, eye discharge, feels like sand in my eye
+- [ ] Earache: also searched as ear pain, ear hurts, pain behind ear, ear discharge, pus from ear, fluid leaking from ear
+- [ ] Hearing loss or blocked ear: also searched as hard of hearing, can't hear, muffled hearing, blocked ear, ear feels full, plugged ear
+- [ ] Sore throat: also searched as throat hurts, throat pain, painful swallowing, scratchy throat, hoarse voice
+- [ ] Blocked or runny nose: also searched as stuffy nose, runny nose, sneezing, yellow snot, can't breathe through nose, nasal congestion
+- [ ] Loss of smell or taste: also searched as can't smell, can't taste, lost sense of taste, lost sense of smell, food tastes bland
+- [ ] Face drooping on one side: also searched as drooping mouth, crooked face, facial paralysis, face paralyzed on one side, can't close eye, drooling
+- [ ] Slurred speech: also searched as can't speak clearly, trouble speaking, can't get words out, can't find words, tongue feels thick, mumbling
+- [ ] Neck swelling or lump: also searched as lump in neck, swollen neck, swollen glands, swollen lymph nodes, goiter
+- [ ] Rash and blisters: also searched as skin rash, blisters, red rash, bumps on skin, red spots on skin
+- [ ] Itchy skin: also searched as skin itching, itchy all over, itchy body, genital itching, itchy private parts
+- [ ] Yellow skin or eyes (jaundice): also searched as jaundice, yellow eyes, yellow skin, whites of eyes turning yellow, yellowish skin
+- [ ] Pale skin: also searched as looking pale, pale face, pale lips, no color in face, washed out
+- [ ] Swollen legs: also searched as swollen ankles, swollen feet, swollen calf, puffy legs, one leg swollen, legs feel heavy and tight
+- [ ] Red, swollen joints: also searched as swollen joint, red hot joint, joint warm to touch, swollen knee, swollen toe
+- [ ] Stiffness and limited movement: also searched as stiff joints, morning stiffness, can't lift my arm, can't turn my neck, stiff back, hard to move
+- [ ] Numbness or tingling in hands or feet: also searched as pins and needles, numb hands, numb feet, tingling, prickling feeling, no feeling in hand
+- [ ] Weak arms or legs: also searched as no strength, weak grip, legs giving way, dropping things, can't hold things, weakness on one side of body
+- [ ] Snoring and pauses in breathing during sleep: also searched as loud snoring, snore, waking up gasping, waking up choking, stop breathing while asleep
+- [ ] Daytime sleepiness: also searched as always sleepy, sleepy during the day, dozing off, can't stay awake, can't wake up
+- [ ] Poor sleep: also searched as insomnia, can't sleep, trouble falling asleep, waking up at night, pain wakes me up at night, waking in the middle of the night
+
+### Medical tests
+
+- [ ] Physical exam by a doctor: The doctor asks about your symptoms, then looks at, listens to, presses and moves the affected area. Many conditions can be judged this way, and you may not need any tests with equipment.
+- [ ] Complete blood count (CBC): A tube of blood is taken to count your red cells, white cells and platelets, to check for infection or anemia.
+- [ ] Blood chemistry panel: A tube of blood is taken to check liver function, kidney function, blood fats (lipids), electrolytes and other markers.
+- [ ] Blood sugar and HbA1c: Blood sugar is measured from a blood sample taken after fasting or after a sugary drink. HbA1c shows your average blood sugar over the last 2 to 3 months.
+- [ ] Blood uric acid: A blood test for uric acid. Uric acid that stays high for a long time is the underlying condition for gout.
+- [ ] Ferritin and serum iron: A blood test that shows whether your body has enough stored iron, to tell whether anemia is caused by iron deficiency.
+- [ ] Thyroid function tests: A blood test for thyroid hormones and thyroid-stimulating hormone (TSH), to see whether your thyroid is overactive or underactive.
+- [ ] Troponin: A blood test for a protein that leaks into the blood when heart muscle is damaged. It is used to tell whether you are having a heart attack, and is often repeated a few hours later.
+- [ ] D-dimer: A blood test that shows whether blood clots are forming and breaking down in your body. A normal result largely rules out a clot.
+- [ ] Blood amylase and lipase: A blood test for digestive enzymes made by the pancreas. Levels rise sharply when the pancreas is inflamed.
+- [ ] Urinalysis (urine test): You give a small urine sample, which is checked for white blood cells, red blood cells, protein and sugar.
+- [ ] Urine culture: Bacteria from your urine are grown in the lab to find out which type they are and which antibiotics work against them.
+- [ ] Stool test and fecal occult blood test: You give a small stool sample, which is checked for bleeding too small to see and for signs of infection.
+- [ ] Throat swab: A swab is gently rubbed on the back of your throat to collect a sample, which is tested for strep bacteria, flu viruses and other germs.
+- [ ] ECG (electrocardiogram): Sticky electrodes are put on your chest, arms and legs, and the heart's electrical activity is recorded for a few minutes. It shows your heart rhythm and whether the heart muscle is short of blood.
+- [ ] Holter monitor (24-hour ECG): You carry a small recorder for one to several days to catch heart rhythm problems that only happen now and then.
+- [ ] Exercise stress test: You walk on a treadmill or pedal an exercise bike while the effort is slowly increased and an ECG is recorded, to see whether your heart muscle runs short of blood during exercise.
+- [ ] Echocardiogram (heart ultrasound): An ultrasound scan of the heart that shows its size, its valves and how strongly it pumps.
+- [ ] Coronary CT angiogram (CTA): Contrast dye is injected into a vein and then a CT scan is done, to see whether the coronary arteries that supply the heart are narrowed.
+- [ ] Coronary angiogram: A thin tube (catheter) is passed from an artery in your wrist or groin up to your heart. Contrast dye is injected and X-ray images are taken. If needed, a stent can be put in during the same procedure.
+- [ ] Blood pressure checks at the clinic and at home: Your blood pressure is measured several times over several days, at the clinic and at home, and the average is used to decide whether you have high blood pressure.
+- [ ] 24-hour ambulatory blood pressure monitoring: You wear a cuff that inflates by itself for a whole day. It records your blood pressure during the day and at night.
+- [ ] Leg vein ultrasound: An ultrasound scan that checks the deep veins in your legs for blood clots.
+- [ ] Aortic CT angiogram (CTA): Contrast dye is injected into a vein and then a CT scan is done, to see whether the wall of the aorta has torn and how far the tear goes.
+- [ ] Chest X-ray: A single X-ray picture of the chest, to look for inflammation or fluid in the lungs and to see whether the heart is enlarged.
+- [ ] Chest CT scan: A CT scan images the chest in thin slices and shows more detail than a chest X-ray.
+- [ ] Lung function test (spirometry): You blow hard into a machine that measures how much air you can breathe out and how fast. It is often done before and after you inhale a medicine that opens the airways.
+- [ ] FeNO test (exhaled nitric oxide): You breathe out steadily into a machine, which measures how much allergic inflammation there is in your airways.
+- [ ] Gastroscopy (upper endoscopy): A flexible tube with a camera is passed through your mouth to look directly at your esophagus, stomach and duodenum (the first part of the small intestine). A small piece of tissue can be taken for testing at the same time.
+- [ ] Colonoscopy: A flexible tube with a camera is passed in through the anus to look at the whole large bowel. Tissue samples can be taken, or polyps removed, at the same time.
+- [ ] H. pylori breath test: You drink or swallow a small dose of a test substance, wait a short while, then blow into a bag. The test shows whether H. pylori bacteria are in your stomach.
+- [ ] 24-hour esophageal pH monitoring: A thin tube is passed through your nose into your esophagus and left there for a day. It records how often and for how long stomach acid comes back up.
+- [ ] Abdominal ultrasound: An ultrasound scan of the liver, gallbladder, pancreas, spleen and other organs in the abdomen. It is the first choice for finding gallstones.
+- [ ] Abdominal CT scan: A CT scan images the abdomen in thin slices, often with contrast dye injected into a vein (contrast-enhanced CT). It shows the appendix, pancreas and the tissue around them clearly.
+- [ ] Kidney and bladder ultrasound: An ultrasound scan of the kidneys, ureters and bladder. It can find stones and a kidney swollen with trapped urine (hydronephrosis).
+- [ ] Urinary tract CT without contrast: A CT scan done without contrast dye. It is the most accurate test for finding stones in the urinary tract.
+- [ ] Head CT scan: A CT scan of the head that takes only a few minutes and quickly shows whether there is bleeding in the brain.
+- [ ] Brain MRI: A scan that uses a magnetic field to make pictures of the brain. It shows an early stroke from a blocked artery (cerebral infarction) and pressure on nerves more clearly than CT. It uses no radiation, but it takes longer and is noisy.
+- [ ] Neck (cervical spine) MRI: A scan that uses a magnetic field to check whether the discs, spinal cord or nerve roots in your neck are being pressed on.
+- [ ] Lower back (lumbar spine) MRI: A scan that uses a magnetic field to check whether a disc in your lower back is bulging out (herniated) and whether a nerve is being pressed on.
+- [ ] Neck or lower back X-ray: An X-ray of the spine to look for bone spurs, narrowing of the spaces between the vertebrae, and whether the bones line up normally.
+- [ ] Joint X-ray: An X-ray of the knee, shoulder, foot or another area, to look at the space inside the joint and changes in the bones.
+- [ ] Musculoskeletal ultrasound: An ultrasound scan of tendons, fascia (the tissue around muscles) and joint spaces, to look for thickening, fluid or crystals.
+- [ ] Joint aspiration (draining joint fluid): A needle is used to draw a small amount of fluid from a swollen, painful joint. The fluid is checked under a microscope for uric acid (urate) crystals or bacteria.
+- [ ] EMG and nerve conduction studies: Electrodes and fine needles measure how fast signals travel along your nerves and the electrical activity in your muscles. This shows where along its path a nerve is compressed or damaged.
+- [ ] Positional test (Dix-Hallpike test): The doctor helps you lie back quickly with your head turned to one side, to see whether this brings on vertigo and a typical jerking movement of the eyes.
+- [ ] Thyroid ultrasound: An ultrasound scan of the thyroid that shows its size, its blood flow and any nodules (lumps).
+- [ ] Radioactive iodine uptake test or thyroid scan: You swallow or are injected with a small amount of radioactive tracer, to see how much iodine your thyroid takes up and where in the gland it goes.
+- [ ] Sleep study: You sleep for one night with sensors on your body that record your breathing, blood oxygen and sleep. The result shows how many times an hour your breathing stops.
+- [ ] Eye pressure test (tonometry): A device measures the pressure inside your eye. The pressure rises sharply during a sudden (acute) glaucoma attack.
+- [ ] Slit-lamp exam: A narrow beam of light and a microscope are used to look at the front of the eye: the conjunctiva, the cornea, the fluid-filled space behind the cornea (anterior chamber) and the lens.
+- [ ] Gonioscopy: A special lens is placed lightly on the surface of your eye to see whether the channel that drains fluid out of the eye has closed.
+- [ ] Ear exam (otoscopy): A small scope with a light is used to look at the ear canal and eardrum. With a middle ear infection, the eardrum is red and bulges outward.
+- [ ] Nasal endoscopy: A thin scope is passed into your nose to see whether the openings of the sinuses have pus in them or are blocked.
+- [ ] Sinus CT scan: A CT scan that shows whether the sinuses hold fluid or are blocked. It is mostly used when treatment has not worked for a long time or when surgery is planned.
+- [ ] Pelvic ultrasound: An ultrasound scan done through the abdomen or the vagina, to look at the uterus and ovaries for fibroids, cysts or endometriosis.

@@ -1,6 +1,16 @@
 # Search engines
 
-This page lists what the site does for Baidu, Google, Bing, Sogou, and 360, and what the site owner must do after the first deploy. Baidu comes first because most readers search in Chinese on Baidu.
+This page lists what the site does for Baidu, Google, Bing, Sogou, and 360, and what the site owner must do after the first deploy.
+
+## Languages
+
+English is the default language and lives at the root (`/`, `/disease/gerd/`). Simplified Chinese lives under `/zh/` (`/zh/`, `/zh/disease/gerd/`). The language registry in `src/i18n/locales.ts` lists both and reserves `fr`, `es`, `de`, `ja` and `ko`; `docs/i18n.md` explains how a language is added.
+
+- Every page sets `<html lang>` (`en` or `zh-CN`), a canonical URL in its own language, and `<link rel="alternate" hreflang>` to every language version plus `x-default`, which points to English. Each version names the others, so the links are symmetric. `og:locale` and `og:locale:alternate` follow the same languages.
+- Nothing redirects by browser language. A reader whose stored choice or browser language differs from the page's language sees a bar at the top, written in their language, that links to the same page in that language. Following the link or closing the bar stores the choice in `localStorage` (`safafish_lang`), the same key and behavior as safafish.com. Search engine crawlers get the page as built.
+- The header has a language menu that links to the same page in each language.
+- Baidu serves Chinese readers, so the Baidu push sends only `/zh/` URLs. Google, Bing, Sogou and 360 get the sitemap index, which lists both languages.
+- Share images are rendered once, with Chinese text, and both languages use them for now. Rendering them per language is part of Stage 9.
 
 ## What is in place
 
@@ -23,7 +33,7 @@ The symptom, department, and exam pages are built from the disease records. `src
 
 ### Titles and descriptions
 
-`src/lib/seo.ts` builds every title and description from the content. A title is at most 30 characters before the ` · 身体信号图鉴` suffix, because Baidu cuts longer titles. A description is 70 to 120 characters. `src/lib/seo.test.ts` checks the lengths and that no two pages share a title or a description.
+`src/i18n/seo/<language>.ts` builds every title and description from the content, in that language. The limits are per language in `src/i18n/locales.ts`. A Chinese title is at most 30 characters before the ` · 身体信号图鉴` suffix, because Baidu cuts longer titles, and a Chinese description is 70 to 120 characters. An English title is at most 60 characters before ` · BodyMap`, and an English description is 110 to 160 characters. `src/lib/seo.test.ts` checks the lengths in every language and that no two pages of one language share a title or a description.
 
 ### Structured data
 
@@ -47,7 +57,7 @@ Departments map to schema.org `MedicalSpecialty` values in `SPECIALTY`. 疼痛�
 
 ### Sitemaps, robots, and dates
 
-`/sitemap.xml` is an index of seven sitemaps, one per page type: `sitemap-pages.xml`, `sitemap-diseases.xml`, `sitemap-symptoms.xml`, `sitemap-departments.xml`, `sitemap-exams.xml`, `sitemap-pain.xml`, and `sitemap-vitals.xml`. They list 242 URLs, each once and with a trailing slash. `/dev/` pages and the 404 page are not listed. `public/robots.txt` disallows `/dev/` and names the sitemap index.
+`/sitemap.xml` is an index of one sitemap per language and page type: `sitemap-en-pages.xml`, `sitemap-en-diseases.xml` and so on, then `sitemap-zh-pages.xml` and the other Chinese ones. Page types are pages, diseases, symptoms, departments, exams, pain, and vitals. They list 484 URLs (242 per language), each once and with a trailing slash, and each `<url>` carries `xhtml:link` alternates for every language version and `x-default`. `/dev/` pages and the 404 page are not listed. `public/robots.txt` disallows `/dev/` and names the sitemap index.
 
 A `<lastmod>` changes only when the content a page shows changes. `src/content/lastmod.json` stores, per content page, a fingerprint of that content and the date it last changed. A rebuild or a layout change moves no date. Directory pages and the home page have no `<lastmod>`.
 
@@ -91,13 +101,16 @@ WeChat ignores `og:image` for links pasted into a chat. It uses the image in som
 
 `npm run check:pages` reads every page in `dist/` and fails on:
 
-- a title over 30 characters, or a description outside 70 to 120 characters
-- two pages with the same title or the same description
+- a title or description outside its language's limits (Chinese: title 30, description 70 to 120; English: title 60, description 110 to 160)
+- two pages of one language with the same title or the same description
+- an `<html lang>` that is not the page's language
+- hreflang links that are not exactly every language version plus `x-default`, one that points to a page that was not built, or a version that does not link back
+- a link from one language's page to another language's page, except the language menu (links with `hreflang`)
 - a missing canonical link, or one that is not the page's own URL
 - missing JSON-LD, JSON-LD that does not parse, a page node whose `url` is not the canonical URL, a page without a `BreadcrumbList`, or a home page without `WebSite` and `Organization`
 - zero or several `h1` elements, or headings that skip a level
 - a public page missing from the sitemaps, a `/dev/` page in them, or a URL listed twice
-- a public page that no other public page links to, or one more than three clicks from the home page
+- a public page that no other public page of its language links to, or one more than three clicks from its language's home page
 - an internal link to a page or file that was not built
 - an image without an `alt` attribute
 - a share image that was not built, or a missing share tag
@@ -155,13 +168,13 @@ Platform addresses:
 
 ## How to submit the sitemaps
 
-On each platform, find the sitemap page and submit `https://bodymap.safafish.com/sitemap.xml`. Google, Bing, Sogou, and 360 read the index and the seven sitemaps it lists. Baidu's sitemap tool is not open to every new site. If it is not offered, use the API push below.
+On each platform, find the sitemap page and submit `https://bodymap.safafish.com/sitemap.xml`. Google, Bing, Sogou, and 360 read the index and the sitemaps it lists. Baidu's sitemap tool is not open to every new site. If it is not offered, use the API push below.
 
 ## How to push URLs to Baidu
 
 Baidu's 普通收录 API takes up to 2000 URLs a request. The daily quota differs per site, often 10 a day for a new site, and the 资源提交 page shows it. Baidu counts resubmitted links against the quota and can lower it for sites that resubmit.
 
-`scripts/seo/baidu-push.mjs` reads the built sitemaps, skips URLs it has already sent unless their content changed since, and sends one request a second. It stops on `over quota`, a bad token, or an unverified site, and retries only a server error, twice. The token is read from a file or an environment variable and is never printed or written down. Sent URLs go to `.seo/baidu-sent.tsv`, which git ignores. Keep that file between runs.
+`scripts/seo/baidu-push.mjs` reads the built sitemaps, keeps only the Chinese `/zh/` URLs, skips URLs it has already sent unless their content changed since, and sends one request a second. It stops on `over quota`, a bad token, or an unverified site, and retries only a server error, twice. The token is read from a file or an environment variable and is never printed or written down. Sent URLs go to `.seo/baidu-sent.tsv`, which git ignores. Keep that file between runs.
 
 1. In 搜索资源平台, open 普通收录 and copy the token from the API example.
 2. Save the token in a file outside the repository, for example `~/.config/bodymap/baidu-token`.
