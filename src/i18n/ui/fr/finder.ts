@@ -40,7 +40,7 @@ export const finder: Dict['finder'] = {
   results: {
     heading: 'Ce qui pourrait expliquer vos symptômes',
     order: 'Les causes les plus proches de vos choix s’affichent d’abord. Ces résultats ne sont pas un diagnostic.',
-    alarm: 'Si la douleur est forte ou ne passe pas, si vous avez des sueurs froides, perdez connaissance ou avez du mal à respirer, arrêtez la recherche et allez aux urgences ou appelez les secours.',
+    alarm: 'Si vous avez une douleur intense ou qui ne s’atténue pas, ou si vous avez des sueurs froides, perdez connaissance ou avez du mal à respirer, arrêtez la recherche et allez aux urgences ou appelez les secours.',
     restartRegion: 'Repartir du corps',
     departments: 'Service',
     exams: 'Examens habituels',

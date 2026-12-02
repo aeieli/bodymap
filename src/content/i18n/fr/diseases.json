@@ -14,7 +14,7 @@
     "redFlags": [
       "Pression artérielle supérieure à 180/120 mmHg accompagnée de douleurs thoraciques, d’essoufflement ou de maux de dos",
       "Tension artérielle supérieure à 180/120 accompagnée d’un engourdissement ou d’une faiblesse des mains ou des pieds, d’un changement soudain de la vision ou de difficultés à parler",
-      "Tension artérielle supérieure à 180/120 accompagnée d’un mal de tête inhabituellement intense, de nausées et de vomissements, d’agitation, de confusion ou de convulsions"
+      "Tension artérielle supérieure à 180/120 accompagnée d’un mal de tête inhabituellement intense, de nausées et de vomissements, d’agitation, de confusion ou de crises épileptiques, avec ou sans convulsions"
     ],
     "seeDoctorSoon": [
       "Tension artérielle supérieure à 180/120 mais vous vous sentez bien : reposez-vous au moins 1 minute et reprenez la mesure ; si elle est toujours aussi élevée, contactez votre médecin dès que possible pour adapter votre traitement",
@@ -97,7 +97,7 @@
       "arm-hand-pain": "Se propage généralement au bras gauche, parfois au bras droit",
       "face-pain": "Peut se propager au cou et à la mâchoire",
       "upper-back-pain": "Peut se propager au dos",
-      "heartburn": "Certaines personnes la ressentent comme une indigestion, avec une brûlure ou une sensation de poids dans la poitrine"
+      "heartburn": "Certaines personnes ont l’impression d’avoir une indigestion, avec une brûlure ou une sensation de trop-plein dans la poitrine"
     },
     "signs": [
       "Une sensation au centre de la poitrine comme si quelque chose de lourd appuyait dessus ou la serrait",
@@ -212,7 +212,7 @@
   "deep-vein-thrombosis": {
     "name": "Caillot de sang dans une jambe (phlébite profonde)",
     "symptomNotes": {
-      "leg-pain": "Douleur lancinante dans une jambe, généralement le mollet",
+      "leg-pain": "Douleur qui bat dans une seule jambe, le plus souvent au mollet",
       "leg-swelling": "Gonflement dans la même jambe ; la peau sur la zone douloureuse devient rouge ou plus foncée",
       "red-swollen-skin": "La peau sur la zone douloureuse est rouge ou plus foncée et chaude, et la même jambe enfle"
     },
@@ -298,12 +298,12 @@
     "redFlags": [
       "Grande difficulté à respirer : la personne s’étouffe, halète ou n’arrive pas à parler",
       "Peau, lèvres ou langue pâles, bleues ou marbrées",
-      "Cracher du sang",
+      "Cracher du sang en toussant",
       "Confusion soudaine, par exemple vous ne savez plus où vous êtes",
       "Un bébé qu’on n’arrive pas à réveiller ou dont le corps est tout mou"
     ],
     "seeDoctorSoon": [
-      "Cracher des mucosités jaunes ou vertes",
+      "Ramener des glaires jaunes ou vertes en toussant",
       "Douleur thoracique qui va et vient, ou qui apparaît lorsque vous respirez ou toussez",
       "Se sentir essoufflé",
       "Aucune amélioration après 2 à 3 jours de prise d’antibiotiques à domicile"
@@ -379,8 +379,8 @@
     ],
     "seeDoctorSoon": [
       "Plus essoufflé que d’habitude",
-      "Cracher du sang",
-      "Une toux qui dure 3 semaines ou plus, ou des infections pulmonaires répétées"
+      "Cracher du sang en toussant",
+      "Une toux qui dure au moins 3 semaines, ou des infections répétées des bronches ou des poumons"
     ],
     "sources": [
       {
@@ -584,7 +584,7 @@
       "Douleur abdominale soudaine et intense accompagnée d’un rythme cardiaque très rapide ou de difficultés respiratoires",
       "Douleur soudaine et intense au ventre avec une peau bleutée, comme un bleu, autour du nombril, sur les flancs ou en haut et sur l’extérieur des cuisses",
       "Douleurs abdominales soudaines et sévères qui ne disparaissent pas ou reviennent sans cesse",
-      "Douleurs abdominales soudaines et intenses accompagnées de fièvre, ou sensation de chaud et de froid avec des frissons"
+      "Douleur soudaine et intense au ventre, accompagnée soit de fièvre, soit d’une sensation de chaud et de froid avec des frissons"
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -774,7 +774,7 @@
       "leg-pain": "Douleur aiguë ou brûlante dans la fesse et à l’arrière d’une jambe, atteignant souvent le pied",
       "numbness": "Engourdissement ou fourmillements dans la jambe ou le pied",
       "weakness": "Faiblesse dans la jambe",
-      "bladder-bowel-control": "Ne plus contrôler vos urines ou vos selles, ou ne plus arriver à uriner ou à aller à la selle, est une urgence"
+      "bladder-bowel-control": "Perdre le contrôle de sa vessie ou de ses selles, ou ne plus parvenir à vider sa vessie ou ses intestins, est une urgence"
     },
     "signs": [
       "La douleur se situe en général dans la fesse et descend à l’arrière d’une jambe, souvent jusqu’au pied et aux orteils",
@@ -863,7 +863,7 @@
     "name": "Épaule gelée (capsulite rétractile)",
     "symptomNotes": {
       "shoulder-pain": "Peut être pire la nuit",
-      "stiffness": "L’épaule est raide et le bras est difficile à lever",
+      "stiffness": "L’épaule est raide et vous avez du mal à la soulever",
       "poor-sleep": "Les douleurs à l’épaule perturbent votre sommeil"
     },
     "signs": [
@@ -1010,7 +1010,7 @@
   "tennis-elbow": {
     "name": "Coude du tennisman (épicondylite latérale)",
     "symptomNotes": {
-      "arm-hand-pain": "Douleur à l’extérieur du coude, pire en soulevant, en saisissant ou en tournant le poignet",
+      "arm-hand-pain": "Douleur sur le côté extérieur du coude, plus forte quand vous soulevez ou serrez un objet, ou quand vous tournez le poignet",
       "poor-sleep": "Dans les cas graves, la douleur peut perturber le sommeil"
     },
     "signs": [
@@ -1092,7 +1092,7 @@
     ],
     "redFlags": [
       "Douleur thoracique qui apparaît soudainement ou s’étend au bras, au cou ou à la mâchoire, ou sensation d’oppression dans la poitrine : il peut s’agir d’une crise cardiaque.",
-      "Douleur thoracique avec difficulté à respirer, rythme cardiaque très rapide ou crachats de sang : il peut s’agir d’un caillot de sang dans le poumon (embolie pulmonaire)",
+      "Douleur thoracique avec difficulté à respirer, rythme cardiaque très rapide ou du sang que vous crachez en toussant : il peut s’agir d’un caillot de sang dans le poumon (embolie pulmonaire)",
       "Douleur soudaine et intense dans la poitrine ou le dos, comme si quelque chose se déchirait à l’intérieur, avec un essoufflement ou une difficulté à marcher, à voir ou à parler : il peut s’agir d’une déchirure de la principale artère du corps (dissection aortique)"
     ],
     "seeDoctorSoon": [
@@ -1128,7 +1128,7 @@
       "Difficulté à parler ou problèmes de mémoire",
       "Perte de la vue, vision floue ou vision double",
       "Somnolence ou confusion",
-      "Une crise de convulsions",
+      "Une crise épileptique, avec ou sans convulsions",
       "Une forte fièvre avec des signes de méningite, comme une raideur de la nuque ou des taches sur la peau qui ne s’effacent pas quand on appuie un verre dessus",
       "Faiblesse ou incapacité à bouger un bras ou une jambe, ou un côté du visage",
       "Un récent traumatisme crânien"
@@ -1222,7 +1222,7 @@
       "numbness": "Engourdissement d’un côté du corps",
       "slurred-speech": "Troubles d’élocution ou difficulté à trouver les mots",
       "blurred-vision": "Vision floue ou perte de la vue d’un ou des deux yeux",
-      "dizziness": "Vertiges ou chutes",
+      "dizziness": "Étourdissements, vertiges ou chutes",
       "headache": "Un violent mal de tête",
       "vertigo": "Impression soudaine que tout tourne, perte d’équilibre ou chute",
       "difficulty-swallowing": "Avaler peut devenir difficile, et les aliments ou les boissons peuvent passer de travers (fausse route)"
@@ -1479,8 +1479,8 @@
       "Risque plus élevé : personnes d’origine chinoise, sud-asiatique ou africaine de plus de 25 ans, personnes blanches de plus de 40 ans, personnes dont un parent, un frère ou une sœur souffre de diabète de type 2, personnes en surpoids et inactives et personnes souffrant d’hypertension artérielle."
     ],
     "redFlags": [
-      "Grande soif et urines abondantes, avec une confusion, une somnolence, ou une personne impossible à réveiller (peut-être un état hyperosmolaire hyperglycémique, plus fréquent dans le diabète de type 2)",
-      "Grande soif et urines abondantes, avec un mal de ventre, des nausées ou des vomissements, une respiration plus profonde et plus rapide que d’habitude, ou une haleine qui sent le fruit ou le dissolvant pour vernis à ongles (peut-être une acidocétose diabétique)",
+      "Vous avez soif et urinez beaucoup, et vous présentez aussi de la confusion ou de la somnolence, ou il est impossible de vous réveiller (peut-être un état hyperosmolaire hyperglycémique, plus fréquent dans le diabète de type 2)",
+      "Vous avez soif et urinez beaucoup, avec un mal de ventre, des nausées ou des vomissements, une respiration plus profonde et plus rapide que d’habitude, ou une haleine qui sent le fruit ou le dissolvant pour vernis à ongles (peut-être une acidocétose diabétique)",
       "Si vous utilisez de l’insuline : un taux de cétones dans le sang supérieur à 3 mmol/L ou des cétones urinaires de 2+ ou plus"
     ],
     "seeDoctorSoon": [
@@ -1972,7 +1972,7 @@
     ],
     "seeDoctorSoon": [
       "Première douleur thoracique : faites d’abord écarter par un médecin un problème cardiaque ou pulmonaire",
-      "Une plaque de boutons ou de cloques du côté douloureux : il peut s’agir d’un zona, et plus vite un médecin l’examine, mieux c’est"
+      "Une éruption cutanée ou des cloques sur une zone du côté douloureux : il peut s’agir d’un zona, et plus vite un médecin l’examine, mieux c’est"
     ],
     "sources": [
       {
@@ -2003,7 +2003,7 @@
       "Cela s’améliore généralement en 7 à 10 jours"
     ],
     "redFlags": [
-      "De la fièvre, ou aussi un mal de gorge, une difficulté à avaler ou une salivation qui coule plus que d’habitude",
+      "De la fièvre, un mal de gorge, des difficultés à avaler ou plus de salive que d’habitude qui s’écoule de la bouche",
       "Difficulté à respirer"
     ],
     "seeDoctorSoon": [
@@ -2061,7 +2061,7 @@
       "shortness-of-breath": "Difficulté soudaine à respirer",
       "chest-pain": "Pire quand vous inspirez",
       "upper-back-pain": "Douleur dans le haut du dos",
-      "cough": "Cracher du sang",
+      "cough": "Cracher du sang en toussant",
       "palpitations": "Un rythme cardiaque très rapide",
       "leg-swelling": "Douleur et gonflement d’une jambe (généralement le mollet), avec peau rouge, bleue ou plus foncée : signes d’un caillot sanguin dans la jambe"
     },
@@ -2077,7 +2077,7 @@
       "Quelqu’un s’est évanoui"
     ],
     "seeDoctorSoon": [
-      "Cracher du sang"
+      "Cracher du sang en toussant"
     ],
     "sources": [
       {
@@ -2127,7 +2127,7 @@
   "breast-pain": {
     "name": "Douleur au sein (mastodynie)",
     "symptomNotes": {
-      "breast-pain": "Douleur lourde, sourde ou diffuse dans un sein ou les deux, qui s’étend parfois jusqu’à l’aisselle"
+      "breast-pain": "Une sensation de lourdeur, une douleur sourde ou un endolorissement dans un sein ou les deux, parfois jusque dans l’aisselle"
     },
     "signs": [
       "La douleur mammaire liée aux règles commence jusqu’à 2 semaines avant les règles, augmente, puis disparaît à la fin des règles ; elle touche souvent les deux seins et peut s’étendre jusqu’à l’aisselle",
@@ -2312,7 +2312,7 @@
     "redFlags": [
       "Douleur intense au ventre avec vomissements, ventre gonflé ou impossibilité d’aller à la selle ou d’évacuer des gaz",
       "Saignement abondant par l’anus",
-      "Confusion, peau pâle ou marbrée, température très élevée ou très basse, ou respiration rapide (signe possible de sepsis, une réaction grave à une infection)"
+      "Confusion, peau pâle ou marbrée, température très élevée ou température basse, ou respiration rapide (signe possible de sepsis, une réaction grave à une infection)"
     ],
     "seeDoctorSoon": [
       "Sang ou glaires dans les selles",
@@ -2357,9 +2357,9 @@
       "Une rupture de la rate peut provoquer une hémorragie interne qui met la vie en danger et nécessite des soins d’urgence. Certaines déchirures se traitent sans opération ou par une intervention pour bloquer le saignement. Si on ne peut pas arrêter le saignement, on retire la rate"
     ],
     "redFlags": [
-      "Douleur intense en haut à gauche du ventre ou derrière les côtes à gauche après un coup au ventre, même si ce coup remonte à des jours ou des semaines",
-      "Douleur à la pointe de l’épaule gauche ou dans le côté gauche de la poitrine, avec une douleur en haut à gauche du ventre ou un coup récent au ventre",
-      "Étourdissements, cœur rapide, peau pâle, impression d’être sur le point de s’évanouir ou confusion après un coup au ventre",
+      "Douleur intense en haut à gauche du ventre ou derrière les côtes à gauche après un traumatisme au ventre, même s’il remonte à plusieurs jours ou semaines",
+      "Douleur à la pointe de l’épaule gauche ou dans le côté gauche de la poitrine, avec une douleur en haut à gauche du ventre ou un traumatisme récent au ventre",
+      "Étourdissements, cœur rapide, peau pâle, impression d’être sur le point de s’évanouir ou confusion après un traumatisme au ventre",
       "Douleur soudaine en haut à gauche du ventre chez une personne dont la rate est augmentée de volume, par exemple à cause d’une mononucléose"
     ],
     "seeDoctorSoon": [],
@@ -2413,7 +2413,7 @@
       "Ballonnements persistants ou ventre gonflé",
       "Peau ou blanc des yeux jaunes",
       "Anémie ferriprive",
-      "Une sensation de boule dans le ventre"
+      "L’impression d’avoir une grosseur dans le ventre"
     ],
     "sources": [
       {
@@ -2484,7 +2484,7 @@
     "name": "Hernie inguinale",
     "symptomNotes": {
       "groin-lump": "Une grosseur à l’aine qui grossit quand vous toussez, éternuez ou forcez, et qui diminue quand vous vous allongez",
-      "groin-pain": "Douleur ou sensation de lourdeur et de tiraillement au niveau de la grosseur, pire quand vous forcez",
+      "groin-pain": "Douleur ou sensation de lourdeur et de tiraillement au niveau de la grosseur dans l’aine, pire quand vous forcez",
       "testicle-pain": "Quand la hernie descend dans le scrotum, la région des testicules peut faire mal ou paraître lourde"
     },
     "signs": [

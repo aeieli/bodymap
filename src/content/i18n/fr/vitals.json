@@ -8,7 +8,7 @@
         "label": "Tension basse (hypotension)",
         "range": "Systolique < 90 ou diastolique < 60",
         "feelings": [
-          "Vertiges",
+          "Étourdissements ou vertiges",
           "Nausée",
           "Se sentir faible ou fatigué",
           "Évanouissement",
@@ -72,7 +72,7 @@
           "Troubles de la vue",
           "Difficulté à parler",
           "Nausées et vomissements",
-          "Confusion ou convulsions"
+          "Confusion ou crises épileptiques, avec ou sans convulsions"
         ]
       }
     ],
@@ -169,11 +169,11 @@
     "standard": "Les plages suivent la fréquence cardiaque normale au repos chez l’adulte selon MedlinePlus (US National Library of Medicine) : 60 à 100 battements par minute, et 40 à 60 chez les sportifs très entraînés. Les seuils de fréquence trop rapide ou trop lente sont ceux de l’American Heart Association.",
     "bands": [
       {
-        "label": "Fréquence cardiaque lente au repos (non-sportifs)",
+        "label": "Fréquence cardiaque lente au repos (hors athlètes)",
         "range": "Moins de 60 au repos",
         "feelings": [
           "Se sentir faible ou fatigué",
-          "Vertiges",
+          "Étourdissements ou vertiges",
           "Confusion",
           "Évanouissement ou impression d’être sur le point de s’évanouir",
           "Essoufflement",
@@ -205,7 +205,7 @@
           "Se sentir faible ou fatigué",
           "Gêne dans la poitrine",
           "Difficulté à respirer",
-          "Vertiges",
+          "Étourdissements ou vertiges",
           "Transpiration",
           "Évanouissement ou impression d’être sur le point de s’évanouir",
           "Nausée"
@@ -548,7 +548,7 @@
         "range": "Pas de seuil chiffré. L’état de conscience ou le comportement change et la personne a besoin d’aide pour traiter l’hypoglycémie.",
         "feelings": [
           "Troubles de la conscience",
-          "Convulsions",
+          "Crises épileptiques, avec ou sans convulsions",
           "Coma"
         ]
       },
@@ -559,7 +559,7 @@
           "Un cœur qui cogne ou s’emballe (palpitations)",
           "Transpiration",
           "Mains tremblantes",
-          "Vertiges",
+          "Étourdissements ou vertiges",
           "Troubles de la conscience",
           "Réflexion et jugement ralentis"
         ]
@@ -571,7 +571,7 @@
           "Un cœur qui cogne ou s’emballe (palpitations)",
           "Anxiété",
           "Transpiration",
-          "Vertiges",
+          "Étourdissements ou vertiges",
           "Mains tremblantes",
           "Faim"
         ]
@@ -660,7 +660,7 @@
         "label": "Respiration trop lente",
         "range": "Moins de 12 au repos",
         "feelings": [
-          "Vertiges",
+          "Étourdissements ou vertiges",
           "Fatigue extrême",
           "Fatigue rapide à l’effort",
           "Essoufflement",

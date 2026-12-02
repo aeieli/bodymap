@@ -30,7 +30,7 @@ export const landing: Dict['landing'] = {
     answerOne: (symptom, items) => `Sur ce site, le symptôme « ${shortName(symptom)} » est surtout associé à cette maladie : ${names(items)}.`,
     answerMany: (symptom, shown, total) =>
       `Les causes possibles du symptôme « ${shortName(symptom)} » comprennent ${list([...shown.map(shortName), ...(total > shown.length ? [`${conditions(total - shown.length)} de plus`] : [])])}.`,
-    answerUrgent: (items) => ` Parmi ces causes, celles qui peuvent nécessiter des soins immédiats sont les suivantes : ${names(items)}.`,
+    answerUrgent: (items) => ` Parmi ces causes, les suivantes peuvent nécessiter des soins d’urgence sans attendre : ${names(items)}.`,
     viewer: (symptom, where) => `Corps en 3D : où peut se manifester le symptôme « ${shortName(symptom)} » ? ${where}`,
     where: 'Où sur le corps ?',
     diseasesTitle: 'Causes possibles',
@@ -53,7 +53,7 @@ export const landing: Dict['landing'] = {
     nearbyTitle: 'Symptômes souvent associés',
     nearbyIntro: (symptom) => `En plus du symptôme « ${shortName(symptom)} », ces maladies provoquent souvent les signes suivants, du plus fréquent au moins fréquent.`,
     emergencyTitle: 'Quand aller aux urgences sans attendre ?',
-    emergencyEmpty: () => emergencyEmpty,
+    emergencyEmpty: () => 'Pour ces maladies, le site ne liste aucun signe qui impose d’appeler les secours immédiatement. Si votre état s’aggrave soudainement et fortement, ou si vous sentez que quelque chose ne va pas, vous pouvez aller directement aux urgences.',
     departmentsTitle: 'Quel service consulter ?',
     departmentsMany: 'Les services qui prennent en charge le plus de ces maladies apparaissent d’abord',
     departmentsOne: (items) => `Ordre habituel pour cette maladie : ${names(items)}`,
