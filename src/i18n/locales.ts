@@ -70,7 +70,7 @@ const BASE_LOCALES: Readonly<Record<Locale, Omit<LocaleInfo, keyof LocalePresent
   },
   fr: {
     code: 'fr',
-    enabled: false,
+    enabled: true,
     tag: 'fr',
     ogLocale: 'fr_FR',
     native: 'Français',

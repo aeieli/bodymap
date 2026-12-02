@@ -1,0 +1,850 @@
+{
+  "radiating-pain": {
+    "name": "Douleur irradiée",
+    "plain": {
+      "short": "Descend dans un membre",
+      "card": [
+        "Part d’un point",
+        "puis descend"
+      ]
+    },
+    "definition": "La douleur part d’un endroit et suit le trajet d’un nerf, comme le long d’une ligne. Quand une hernie discale comprime une racine nerveuse dans le bas du dos, la douleur peut partir du bas du dos et de la fesse, descendre à l’arrière de la cuisse et dans le mollet, et atteindre le pied et les orteils. Si une racine nerveuse est comprimée dans le cou, la douleur peut partir du cou et de l’épaule et descendre jusqu’au bras et à la main.",
+    "mechanism": "Lorsqu’une racine nerveuse de la colonne vertébrale est pressée par un disque bombé ou irritée par des substances inflammatoires qui l’entourent, des symptômes apparaissent dans toute la zone desservie par le nerf. C’est pourquoi la douleur peut être éloignée de l’endroit où l’on appuie. Tousser, éternuer, rester assis longtemps et se pencher en avant aggravent souvent la situation. Contrairement à la douleur projetée, la douleur irradiée fait également mal à l’endroit où elle commence. Une étude portant sur 169 personnes a révélé que, pour la plupart d’entre elles, la douleur ne suivait pas strictement les cartes dermatomiques des manuels (cartes de la zone cutanée fournie par chaque racine nerveuse). La douleur faisait suite à un dermatome le plus souvent lorsque la racine nerveuse S1 était atteinte.",
+    "examples": [
+      "Sciatique (une hernie discale dans le bas du dos appuyant sur une racine nerveuse)",
+      "Hernie discale dans le cou (la douleur s’étend du cou et de l’épaule jusqu’au bras)",
+      "Douleur à la jambe causée par un canal rachidien rétréci (sténose vertébrale)"
+    ],
+    "variants": [
+      "Racine nerveuse pressée dans le bas du dos (sciatique)",
+      "Racine nerveuse enfoncée dans le cou (douleur au cou et à l’épaule s’étendant jusqu’au bras)"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sciatica",
+        "url": "https://www.nhs.uk/conditions/sciatica/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Low Back Pain",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Lumbar Disc Herniation",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
+      },
+      {
+        "title": "MSD Manual Professional Version: Cervical Disc Herniation",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/cervical-disc-herniation"
+      },
+      {
+        "title": "Murphy DR et al. Pain patterns and descriptions in patients with radicular pain: Does the pain necessarily follow a specific dermatome? (2009)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2753622/"
+      },
+      {
+        "title": "Wikipedia: Referred pain",
+        "url": "https://en.wikipedia.org/wiki/Referred_pain"
+      }
+    ]
+  },
+  "referred-pain": {
+    "name": "Douleur projetée",
+    "plain": {
+      "short": "Ça fait mal ailleurs",
+      "card": [
+        "Le problème est interne",
+        "la douleur est ailleurs"
+      ]
+    },
+    "definition": "Le problème vient d’un organe interne, mais la douleur est ressentie ailleurs, à la surface du corps. La zone située juste au-dessus de l’organe peut faire à peine mal. Par exemple, quand le cœur manque de sang, la douleur peut se faire sentir à l’épaule gauche, dans le bras gauche ou à la mâchoire.",
+    "mechanism": "L’explication habituelle est que les nerfs sensoriels d’un organe interne et de certaines zones de la surface du corps se rencontrent sur les mêmes cellules nerveuses lorsqu’ils pénètrent dans la moelle épinière. Le cerveau ne peut pas dire d’où vient le signal et l’attribue souvent à la surface du corps. Ce n’est qu’une explication parmi plusieurs, et le mécanisme réel n’est pas encore élucidé. Les variantes de l’animation montrent des organes communs et où leur douleur est ressentie. Des douleurs cardiaques sont ressenties au niveau de l’épaule gauche, de l’intérieur du bras gauche et de la mâchoire. Des douleurs à la vésicule biliaire et au foie sont ressenties au niveau de l’épaule droite et de l’omoplate droite. Des douleurs aux reins et aux uretères (les uretères sont les tubes reliant les reins à la vessie) sont ressenties dans le bas de l’abdomen et dans l’aine. L’appendicite précoce fait mal autour du nombril. La douleur causée par les ulcères gastriques ou duodénaux et par le pancréas peut se propager vers le dos.",
+    "examples": [
+      "Angine ou crise cardiaque (douleur à l’épaule gauche, au bras gauche ou à la mâchoire)",
+      "Maladie de la vésicule biliaire (douleur à l’omoplate droite)",
+      "Calculs rénaux ou uretères (douleur dans le bas de l’abdomen ou à l’aine)",
+      "Appendicite précoce (douleur autour du nombril)"
+    ],
+    "variants": [
+      "Coeur (angine de poitrine, crise cardiaque)",
+      "Vésicule biliaire et foie (vésicule biliaire enflammée, calculs biliaires)",
+      "Reins et uretères (calculs)",
+      "Annexe (appendicite précoce)",
+      "Estomac et duodénum (ulcères)",
+      "Pancréas (pancréatite)"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Referred pain",
+        "url": "https://en.wikipedia.org/wiki/Referred_pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Unstable Angina)",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      },
+      {
+        "title": "MSD Manual Professional Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ]
+  },
+  "spreading-pain": {
+    "name": "Douleur qui s’étend",
+    "plain": {
+      "short": "S’étale sur une large zone",
+      "card": [
+        "Part d’un point",
+        "puis s’étend lentement"
+      ]
+    },
+    "definition": "La douleur part d’un point et s’étend dans toutes les directions. La zone douloureuse s’agrandit, ses limites deviennent floues et on ne sait plus exactement où ça fait mal. Par exemple, si le tissu à l’intérieur d’une dent (la pulpe) est enflammé, on a souvent du mal à dire de quelle dent il s’agit, voire si c’est une dent du haut ou du bas.",
+    "mechanism": "Après qu’un nerf a été fortement stimulé pendant une longue période, les cellules nerveuses de la moelle épinière et du cerveau qui gèrent la douleur deviennent plus faciles à exciter. Les médecins appellent cela une sensibilisation centrale. La douleur peut alors couvrir une zone plus large que la zone initialement touchée. La douleur qui se propage est différente de la douleur qui irradie. La douleur irradiée se propage loin le long d’un nerf, comme une ligne. La douleur se propage d’un endroit à l’autre.",
+    "examples": [
+      "Pulpe dentaire enflammée ou pulpite (difficile de dire quelle dent fait mal)",
+      "Douleur qui couvre une zone de plus en plus grande après une lésion nerveuse"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Pulpitis",
+        "url": "https://www.msdmanuals.com/professional/dental-disorders/common-dental-disorders/pulpitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      }
+    ]
+  },
+  "tenderness": {
+    "name": "Douleur à la pression",
+    "plain": {
+      "short": "Fait mal quand on appuie",
+      "card": [
+        "On appuie à un endroit",
+        "et ça fait vraiment mal"
+      ]
+    },
+    "definition": "La douleur apparaît quand le médecin appuie avec la main à un endroit précis. C’est un signe qu’il relève pendant l’examen. La zone sensible se situe généralement juste au-dessus de l’organe en cause.",
+    "mechanism": "Dans les tissus enflammés, enflés ou blessés, les substances inflammatoires rendent les terminaisons nerveuses douloureuses plus sensibles, de sorte qu’elles se déclenchent plus facilement. La pression exerce une force sur ce tissu et fait ressortir la douleur. Étant donné que le point sensible se trouve généralement à la surface du corps, au-dessus de l’organe affecté, les médecins l’utilisent pour déterminer où se situe le problème. Un exemple est la sensibilité au point de McBurney dans le bas de l’abdomen droit en cas d’appendicite aiguë.",
+    "examples": [
+      "Appendicite aiguë (tendre à la pointe de McBurney dans le bas de l’abdomen droit)",
+      "Hépatite virale aiguë (tendre au niveau du foie)",
+      "Problèmes de paroi thoracique tels que costochondrite (un endroit sur la paroi thoracique fait mal lorsqu’on appuie dessus)",
+      "Calculs rénaux (tendres sur le côté du bas du dos)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Urinary Calculi",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+      }
+    ]
+  },
+  "rebound-tenderness": {
+    "name": "Douleur au relâchement",
+    "plain": {
+      "short": "Fait plus mal au lâcher",
+      "card": [
+        "Appuyer fait mal",
+        "relâcher fait plus mal"
+      ]
+    },
+    "definition": "Le médecin appuie doucement et progressivement sur le ventre, puis relâche brusquement. Si la douleur est plus forte au moment du relâchement que pendant la pression, c’est une douleur au relâchement. Si c’est le fait d’appuyer qui déclenche la douleur, on parle de douleur à la pression. Ce sont 2 signes différents.",
+    "mechanism": "La surface interne de la paroi abdominale est tapissée d’une fine couche appelée péritoine (péritoine pariétal). Lorsqu’elle est enflammée, elle est très sensible aux étirements et aux mouvements. Lorsque la main est relâchée soudainement, la paroi abdominale rebondit et déplace avec elle la muqueuse enflammée, de sorte que la douleur est pire au moment de la libération. La douleur au relâchement suggère que le péritoine est irrité et est courante dans des conditions telles que l’appendicite aiguë. Mais l’absence de rebond n’exclut pas l’appendicite.",
+    "examples": [
+      "Appendicite aiguë (au point de McBurney dans le bas de l’abdomen droit)",
+      "Péritonite (inflammation de la muqueuse abdominale) due à un trou dans l’estomac ou l’intestin"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Blumberg's sign",
+        "url": "https://en.wikipedia.org/wiki/Blumberg%27s_sign"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+      }
+    ]
+  },
+  "percussion-tenderness": {
+    "name": "Douleur à la percussion",
+    "plain": {
+      "short": "Fait mal quand on tapote",
+      "card": [
+        "On tapote doucement",
+        "et ça fait mal en dedans"
+      ]
+    },
+    "definition": "Le médecin pose une main à plat sur une zone et tapote doucement le dos de cette main avec l’autre poing. On ressent alors une douleur profonde. Le plus souvent, le médecin fait ce geste dans le dos, entre la dernière côte et la colonne vertébrale (angle costo-vertébral). On parle aussi de douleur à la percussion dans la région du rein.",
+    "mechanism": "Le rein se situe juste sous l’angle costo-vertébral. Lorsque le rein est enflammé ou enflé parce que les voies urinaires sont bloquées, la force du robinet atteint le rein et provoque une douleur. Les médecins exercent généralement d’abord une légère pression avec leurs doigts et ne se mettent à tapoter que si la pression ne provoque pas de douleur. Ce signe ne se retrouve pas uniquement dans les maladies rénales. Cela peut également apparaître avec d’autres problèmes, comme une appendice enflammée située derrière le début du gros intestin. Cela ne peut donc être utilisé que comme indice.",
+    "examples": [
+      "Infection rénale aiguë (pyélonéphrite aiguë)",
+      "Calculs rénaux ou uretères"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Costovertebral angle tenderness",
+        "url": "https://en.wikipedia.org/wiki/Costovertebral_angle_tenderness"
+      },
+      {
+        "title": "Wikipedia: Costovertebral angle",
+        "url": "https://en.wikipedia.org/wiki/Costovertebral_angle"
+      },
+      {
+        "title": "MSD Manual Professional Version: Urinary Calculi",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+      }
+    ]
+  },
+  "colic": {
+    "name": "Douleur de type colique",
+    "plain": {
+      "short": "Arrive par vagues",
+      "card": [
+        "Par vagues successives",
+        "ça serre, puis ça passe"
+      ]
+    },
+    "definition": "La douleur est intense et revient par vagues. Elle commence doucement, atteint un pic, puis diminue lentement. Après une courte pause, elle revient. L’exemple classique est la colique néphrétique, quand un calcul rénal se coince dans le tube qui relie le rein à la vessie (uretère).",
+    "mechanism": "Lorsqu’un calcul est coincé dans l’uretère, l’urine ne peut pas s’écouler, donc l’uretère situé au-dessus et le rein sont étirés. La douleur des organes internes répond principalement aux étirements et à la contraction musculaire. La douleur culmine chaque fois que la paroi du tube serre fort et diminue entre les pressions. Un intestin bloqué est similaire. L’intestin au-dessus du blocage est étiré par la nourriture, les liquides et les gaz, et la douleur monte et descend par vagues. En fin de compte, cela peut devenir constant.",
+    "examples": [
+      "Douleurs liées aux calculs rénaux causées par des calculs dans les reins ou l’uretère (colique néphrétique), allant du côté du bas du dos jusqu’au bas de l’abdomen et à l’aine",
+      "Intestin bloqué ou occlusion intestinale (douleur au ventre qui monte et descend, avec ballonnements)",
+      "Crise de calculs biliaires (colique biliaire)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Urinary Calculi",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+      },
+      {
+        "title": "NHS: Kidney stones, symptoms",
+        "url": "https://www.nhs.uk/conditions/kidney-stones/symptoms/"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Intestinal Obstruction",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/intestinal-obstruction"
+      }
+    ]
+  },
+  "distending-pain": {
+    "name": "Douleur de distension",
+    "plain": {
+      "short": "Ça gonfle et ça tire",
+      "card": [
+        "Sensation de gonflement",
+        "comme si ça s’étirait"
+      ]
+    },
+    "definition": "C’est une douleur pesante, comme si quelque chose poussait de l’intérieur, souvent avec une sensation de gonflement. On a du mal à situer le point le plus douloureux.",
+    "mechanism": "Un organe creux tel que l’intestin se remplit de gaz, de liquide ou de nourriture, ou un organe tel que le foie gonfle et l’organe est étiré. La douleur des organes internes est très sensible aux étirements. La douleur qu’elle provoque est généralement profonde, vague et sourde, et s’accompagne souvent de nausées.",
+    "examples": [
+      "Hépatite virale aiguë (douleur au niveau du foie dans la partie supérieure droite de l’abdomen ; le foie peut être hypertrophié)",
+      "Intestin bloqué ou occlusion intestinale (ventre gonflé avec douleur)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Intestinal Obstruction",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/intestinal-obstruction"
+      }
+    ]
+  },
+  "stabbing-pain": {
+    "name": "Douleur en coups d’aiguille",
+    "plain": {
+      "short": "Comme des piqûres",
+      "card": [
+        "Des piqûres vives",
+        "à répétition"
+      ]
+    },
+    "definition": "La douleur ressemble à une piqûre d’aiguille. Elle touche une petite zone, va et vient rapidement et peut se répéter par petites piqûres successives.",
+    "mechanism": "Une douleur soudaine près de la surface du corps est transmise au cerveau principalement par des fibres nerveuses rapides, de sorte que l’endroit est clair et la douleur va et vient rapidement. Lorsque la plèvre (la fine paroi entourant les poumons) est enflammée, chaque inspiration et chaque toux provoquent une vive douleur. Une douleur thoracique aiguë qui ne dure que quelques secondes et qui va et vient est rarement causée par une maladie grave. Mais appelez les services d’urgence ou rendez-vous aux urgences si une douleur thoracique apparaît soudainement et dure plus de 15 minutes, se propage au bras ou à la mâchoire, ou s’accompagne de difficultés respiratoires.",
+    "examples": [
+      "Pleurésie (douleur thoracique lors de l’inspiration ou de la toux)",
+      "Pleurésie virale",
+      "Zona (picotement de la peau avant l’apparition de l’éruption cutanée)"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pleurisy",
+        "url": "https://www.nhs.uk/conditions/pleurisy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Viral Pleuritis",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pleural-and-mediastinal-disorders/viral-pleuritis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shingles",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      }
+    ]
+  },
+  "burning-pain": {
+    "name": "Douleur brûlante",
+    "plain": {
+      "short": "Comme une brûlure",
+      "card": [
+        "Comme si ça brûlait",
+        "ça chauffe et ça pique"
+      ]
+    },
+    "definition": "Ça chauffe et ça pique, comme après une brûlure, un ébouillantage ou un contact avec un acide.",
+    "mechanism": "Il existe deux sources communes. L’un est le tube digestif. Lorsque l’acide gastrique remonte dans l’œsophage (tuyau alimentaire) ou lorsqu’il y a un ulcère dans l’estomac ou le duodénum, ​​une douleur brûlante apparaît dans la partie supérieure de l’abdomen ou derrière le sternum. Manger ou prendre des antiacides le soulage souvent. L’autre est une lésion d’un nerf lui-même. Le nerf endommagé envoie lui-même des signaux de douleur anormaux, de sorte qu’il brûle même sans que rien ne le touche, souvent avec des fourmillements et des aiguilles.",
+    "examples": [
+      "Reflux acide, ou RGO (brûlures d’estomac s’élevant du haut de l’abdomen vers la gorge)",
+      "Ulcère de l’estomac ou duodénal, ou ulcère gastroduodénal (douleur brûlante dans la partie supérieure de l’abdomen)",
+      "Lésions nerveuses diabétiques (neuropathie périphérique diabétique)",
+      "Douleur nerveuse après un zona (névralgie postherpétique)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      },
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      }
+    ]
+  },
+  "dull-pain": {
+    "name": "Douleur sourde",
+    "plain": {
+      "short": "Mal diffus et pesant",
+      "card": [
+        "Sensation de lourdeur",
+        "difficile à situer"
+      ]
+    },
+    "definition": "C’est une douleur pesante qui n’a rien de vif. Elle s’étend sur une zone assez large et on a du mal à dire exactement où ça fait mal.",
+    "mechanism": "Ce type de douleur provient principalement des muscles profonds, de la muqueuse des os ou des organes internes. Il est transporté principalement par des fibres nerveuses lentes et fines. Il se développe donc lentement, dure longtemps et est difficile à localiser. La douleur provenant des organes internes s’accompagne souvent de nausées. Elle est parfois ressentie profondément dans le bas du dos, où sa localisation exacte est difficile à cerner.",
+    "examples": [
+      "Muscles du bas du dos tendus ou surmenés",
+      "Douleur constante profonde dans le bas du dos due à des calculs rénaux ou à une pancréatite",
+      "Appendicite précoce (vague douleur autour du nombril)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Low Back Pain",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+      }
+    ]
+  },
+  "sharp-pain": {
+    "name": "Douleur vive",
+    "plain": {
+      "short": "Comme un coup de couteau",
+      "card": [
+        "Un mal vif et intense",
+        "facile à situer"
+      ]
+    },
+    "definition": "C’est une douleur vive, intense et bien délimitée, qui peut rappeler une coupure au couteau. En général, on peut montrer exactement où ça fait mal.",
+    "mechanism": "La peau, la muqueuse des os et la muqueuse de la paroi abdominale interne (le péritoine) comportent de nombreuses terminaisons nerveuses douloureuses. Une douleur soudaine et intense est transmise au cerveau principalement par les fibres nerveuses rapides, son emplacement est donc clair. Une douleur abdominale qui apparaît soudainement et qui est intense dès le début devrait augmenter la possibilité d’un trou (perforation) dans l’estomac ou l’intestin. L’acide gastrique ou le contenu de l’intestin s’infiltrent dans l’abdomen et irritent directement le péritoine, et la douleur se propage rapidement dans tout l’abdomen. En cas de douleurs abdominales sévères, appelez les services d’urgence ou rendez-vous aux urgences.",
+    "examples": [
+      "Estomac perforé ou ulcère duodénal (douleur soudaine et intense dans la partie supérieure de l’abdomen qui se propage rapidement à tout l’abdomen)",
+      "Une coupure à la peau",
+      "Poumon effondré ou pneumothorax (douleur d’un côté de la poitrine, pire lors de l’inspiration)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ]
+  },
+  "tearing-pain": {
+    "name": "Douleur déchirante",
+    "plain": {
+      "short": "Comme si ça se déchirait",
+      "card": [
+        "Ça déchire d’un coup",
+        "avec une force extrême"
+      ]
+    },
+    "definition": "Une douleur soudaine et très forte donne l’impression que quelque chose se déchire à l’intérieur du corps. On la ressent généralement devant, dans la poitrine, ou derrière, entre les omoplates. Une cause classique est la dissection aortique, une déchirure de la paroi de la principale artère du corps.",
+    "mechanism": "Une déchirure s’ouvre dans la paroi interne de l’aorte. Le sang se précipite dans les couches de la paroi artérielle et divise la paroi le long du vaisseau. À mesure que la scission s’étend, la douleur se déplace souvent avec elle de son point de départ vers d’autres endroits. La dissection aortique est une urgence. Si vous ressentez ce genre de douleur, appelez immédiatement les secours.",
+    "examples": [
+      "Dissection aortique (douleur soudaine et intense à l’avant de la poitrine ou entre les omoplates, qui peut bouger à mesure que la déchirure s’étend)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Aortic Dissection",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      }
+    ]
+  },
+  "throbbing-pain": {
+    "name": "Douleur pulsatile",
+    "plain": {
+      "short": "Ça bat comme le pouls",
+      "card": [
+        "Ça tape à répétition",
+        "comme un cœur qui bat"
+      ]
+    },
+    "definition": "La douleur bat ou cogne par à-coups. Beaucoup de personnes ont l’impression qu’elle bat au rythme de leur pouls. La migraine en est l’exemple classique.",
+    "mechanism": "L’explication traditionnelle est que la sensation de battement provient des vaisseaux sanguins de la tête qui palpitent à chaque battement de cœur. Lors d’une crise de migraine, le système nerveux trijumeau est activé et libère des substances qui provoquent une inflammation douloureuse des vaisseaux sanguins à l’intérieur du crâne et des méninges (les membranes autour du cerveau). Cependant, une petite étude a révélé que les battements ressentis par les patients étaient plus lents que leur fréquence cardiaque réelle et ne correspondaient pas à celle-ci. Le rythme peut provenir du cerveau lui-même et la cause exacte est encore inconnue.",
+    "examples": [
+      "Migraine (souvent au niveau du front et des tempes, aggravée par les activités quotidiennes)",
+      "Douleur du membre fantôme (certaines personnes la décrivent comme pulsatile)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Migraine",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/migraine"
+      },
+      {
+        "title": "Mo J, Maizels M, Ding M, Ahn AH. Does throbbing pain have a brain signature? Pain (2013)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679361"
+      },
+      {
+        "title": "MSD Manual Professional Version: Pain Following Amputation",
+        "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/pain-following-amputation"
+      }
+    ]
+  },
+  "lancinating-pain": {
+    "name": "Douleur fulgurante",
+    "plain": {
+      "short": "Comme un choc électrique",
+      "card": [
+        "Une décharge soudaine",
+        "qui passe en un éclair"
+      ]
+    },
+    "definition": "C’est une douleur intense, comme une décharge électrique. Elle arrive d’un coup et passe vite. Le cas typique est la névralgie du trijumeau. Mâcher, se brosser les dents ou sourire peuvent déclencher une crise qui dure de quelques secondes à 2 minutes.",
+    "mechanism": "Lorsqu’un nerf est comprimé ou endommagé, il devient hypersensible. Le nombre de canaux ioniques sur le nerf augmente anormalement, donc un léger stimulus peut lui faire émettre une rafale de signaux forts. Une cause fréquente de névralgie du trijumeau est la présence d’un vaisseau sanguin à l’intérieur du crâne qui appuie sur la racine du nerf trijumeau. Certains pensent qu’une pression à long terme endommage la couche isolante autour du nerf (la gaine de myéline), mais le mécanisme exact n’est pas clair.",
+    "examples": [
+      "Névralgie du trijumeau (douleur au visage, le plus souvent autour de la mâchoire supérieure)",
+      "Autres types de douleurs nerveuses (douleur neuropathique)",
+      "Douleurs fulgurantes dans les douleurs du membre fantôme"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Trigeminal Neuralgia",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/trigeminal-neuralgia"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      },
+      {
+        "title": "Wikipedia: Phantom pain",
+        "url": "https://en.wikipedia.org/wiki/Phantom_pain"
+      }
+    ]
+  },
+  "crushing-pain": {
+    "name": "Douleur oppressante",
+    "plain": {
+      "short": "Comme un fort serrement",
+      "card": [
+        "Un poids sur la poitrine",
+        "ça serre, souffle court"
+      ]
+    },
+    "definition": "On ressent une lourdeur et un serrement à la poitrine, comme si un poids appuyait dessus ou qu’une sangle la comprimait. Certaines personnes ressentent seulement une pression, un serrement ou une lourdeur et n’y voient pas une douleur.",
+    "mechanism": "Lorsque les artères coronaires qui irriguent le cœur deviennent étroites, le sang et l’oxygène dont le cœur a besoin pour son fonctionnement peuvent dépasser ce que les artères peuvent fournir. Le muscle cardiaque qui manque de sang (ischémie) est ainsi blessé. Les nerfs douloureux du cœur se chevauchent avec les nerfs du bras, de la mâchoire et d’autres zones des ganglions nerveux situés à côté de la moelle épinière, de sorte que la douleur se propage souvent à l’épaule gauche, à l’intérieur du bras, à la mâchoire ou au dos. L’angine stable est généralement provoquée par l’activité, dure quelques minutes et s’atténue avec le repos. La douleur d’une crise cardiaque est pire et dure plus longtemps, et ne s’atténue pas avec le repos ou avec de la nitroglycérine sous la langue. Appelez immédiatement les services d’urgence.",
+    "examples": [
+      "Angine stable (provoquée par l’activité, dure quelques minutes, s’atténue avec le repos)",
+      "Crise cardiaque ou infarctus aigu du myocarde (pire et plus long, ne s’atténue pas avec le repos)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Stable Angina",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Unstable Angina)",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      }
+    ]
+  },
+  "vague-pain": {
+    "name": "Douleur diffuse",
+    "plain": {
+      "short": "Un mal léger qui persiste",
+      "card": [
+        "Discret mais persistant",
+        "supportable, par moments"
+      ]
+    },
+    "definition": "La douleur est légère, discrète et supportable. Elle peut aller et venir ou durer longtemps.",
+    "mechanism": "Ce type de douleur provient principalement des organes internes ou des tissus profonds et est transporté jusqu’au cerveau par des fibres nerveuses lentes et fines. Il semble lent, ennuyeux et régulier, et son emplacement est difficile à cerner. Une légère douleur ne signifie pas une maladie bénigne. Consultez rapidement un médecin si une légère douleur s’accompagne de fièvre, d’une perte de poids, d’une douleur qui vous réveille la nuit, de vomissements de sang ou de sang dans vos selles ou d’un jaunissement de la peau et du blanc des yeux.",
+    "examples": [
+      "Ulcère de l’estomac ou duodénal, ou ulcère gastroduodénal (faible douleur dans le haut de l’abdomen qui peut s’atténuer après avoir mangé ou pris des antiacides)",
+      "Syndrome du côlon irritable, ou SCI (douleurs abdominales répétées, souvent accompagnées de modifications des habitudes intestinales)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Chronic Abdominal Pain and Recurring Abdominal Pain",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/chronic-abdominal-pain-and-recurring-abdominal-pain"
+      }
+    ]
+  },
+  "aching-pain": {
+    "name": "Douleur de courbature",
+    "plain": {
+      "short": "Lourd et endolori",
+      "card": [
+        "Muscles lourds et raides",
+        "pire quand on bouge"
+      ]
+    },
+    "definition": "Les muscles sont douloureux et lourds. La douleur se fait davantage sentir quand on bouge, qu’on étire le muscle ou qu’on appuie dessus. Elle est plus légère au repos.",
+    "mechanism": "Un exercice inconnu ou excessif, en particulier les mouvements où un muscle travaille tout en étant allongé, provoque de légères blessures au niveau du muscle. L’inflammation suit et active les terminaisons nerveuses douloureuses. Cette douleur s’accumule progressivement au cours du premier jour après l’exercice, s’aggrave 1 à 3 jours après et disparaît en une semaine environ. On l’attribuait autrefois à une accumulation d’acide lactique, mais cette idée a été largement réfutée. Les infections telles que la grippe peuvent également provoquer des douleurs musculaires sur tout le corps, plus visibles dans le dos et les jambes.",
+    "examples": [
+      "Douleurs musculaires dans les jours qui suivent l’exercice, appelées douleurs musculaires à apparition tardive (par exemple, à l’arrière de la cuisse)",
+      "Des douleurs musculaires partout pendant la grippe"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Delayed onset muscle soreness",
+        "url": "https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Influenza (Flu)",
+        "url": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/influenza-flu"
+      }
+    ]
+  },
+  "migratory-shifting-pain": {
+    "name": "Douleur migratrice",
+    "plain": {
+      "short": "A changé d’endroit",
+      "card": [
+        "A commencé ailleurs",
+        "puis s’est fixée ici"
+      ]
+    },
+    "definition": "La douleur apparaît à un endroit. Quelques heures plus tard, elle se déplace et se fixe ailleurs. L’appendicite aiguë en est l’exemple classique : la douleur commence autour du nombril ou en haut du ventre, puis descend en bas à droite.",
+    "mechanism": "Lorsque l’appendice devient enflammé pour la première fois, il est bloqué et étiré de l’intérieur. Ce type de douleur provenant d’un organe interne est difficile à localiser et se ressent autour du nombril. À mesure que l’inflammation s’aggrave, elle irrite le péritoine, la muqueuse de la paroi abdominale interne, dans la partie inférieure droite de l’abdomen. La douleur provenant de cette muqueuse est facile à localiser et aiguë, de sorte qu’elle s’installe dans le bas de l’abdomen droit et s’aggrave en toussant ou en bougeant. Mais plus de la moitié des personnes ne présentent pas ce schéma typique, et l’absence de ce changement n’exclut pas la possibilité d’une appendicite.",
+    "examples": [
+      "Appendicite aiguë (se déplace du nombril ou du haut de l’abdomen vers le bas de l’abdomen droit)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ]
+  },
+  "wandering-pain": {
+    "name": "Douleur errante",
+    "plain": {
+      "short": "Change sans cesse de zone",
+      "card": [
+        "Ça va mieux ici",
+        "puis ça fait mal là-bas"
+      ]
+    },
+    "definition": "La douleur se déplace entre plusieurs articulations ou zones. À mesure qu’un endroit s’améliore, un autre commence à faire mal, et il n’y a pas d’emplacement fixe.",
+    "mechanism": "Ceci est plus fréquent en cas d’inflammation ou d’infection qui affecte tout le corps par l’intermédiaire du système immunitaire. Prenons l’exemple du rhumatisme articulaire aigu. Deux à trois semaines après une angine streptococcique, la réponse du système immunitaire à la bactérie attaque par erreur la muqueuse des articulations de la personne (la synoviale). L’inflammation apparaît dans une articulation après l’autre. Lorsqu’il s’installe dans une articulation, il apparaît dans une autre. Ceci est différent de la douleur migratoire, qui ne bouge qu’une seule fois puis reste immobile.",
+    "examples": [
+      "Fièvre rhumatismale (les grosses articulations comme les chevilles, les genoux, les coudes et les poignets font mal à leur tour)",
+      "Gonorrhée qui s’est propagée dans tout le corps (infection gonococcique disséminée)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Rheumatic Fever",
+        "url": "https://www.msdmanuals.com/professional/pediatrics/miscellaneous-bacterial-infections-in-infants-and-children/rheumatic-fever"
+      },
+      {
+        "title": "MSD Manual Professional Version: Pain in Multiple Joints",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/pain-in-and-around-joints/pain-in-multiple-joints"
+      }
+    ]
+  },
+  "traction-pain": {
+    "name": "Douleur à l’étirement",
+    "plain": {
+      "short": "Ça fait mal si on étire",
+      "card": [
+        "On tire ou on étire",
+        "et ça se met à faire mal"
+      ]
+    },
+    "definition": "Douleur qui apparaît ou s'aggrave lorsqu'un nerf ou un tissu est étiré ou tiré.",
+    "mechanism": "Une racine nerveuse pressée ou irritée fait mal lorsqu’elle est étirée. Les médecins utilisent volontairement des mouvements d’étirement pour faire ressortir cette douleur. La personne est allongée sur le dos et le médecin lève lentement sa jambe tendue. Si la douleur descend de l’arrière de la cuisse jusqu’au-dessous du genou, cela suggère qu’une racine nerveuse dans le bas du dos est irritée. C’est ce qu’on appelle le test de levée de la jambe droite. Redresser le genou en position assise peut provoquer une douleur similaire.",
+    "examples": [
+      "Hernie discale dans le bas du dos (les douleurs au dos et aux jambes s’aggravent lorsque la jambe droite est levée)",
+      "Hernie discale dans la partie supérieure du bas du dos (douleur à l’avant de la cuisse lors du test d’étirement du nerf fémoral)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Lumbar Disc Herniation",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
+      }
+    ]
+  },
+  "cramping-pain": {
+    "name": "Douleur de type crampe",
+    "plain": {
+      "short": "Comme une crampe",
+      "card": [
+        "Ça se contracte fort",
+        "d’un seul coup"
+      ]
+    },
+    "definition": "Un muscle se contracte brusquement tout seul, ce qui provoque une douleur intense qu’on appelle une crampe. Elle dure peu de temps et s’atténue quand le muscle se relâche.",
+    "mechanism": "Les muscles tels que le mollet peuvent se contracter soudainement en raison de l’exercice, de la déshydratation ou de faibles niveaux de calcium, de potassium ou de magnésium dans le sang. Cela se produit généralement pendant ou après l’exercice, ou la nuit pendant le sommeil. Les muscles lisses tels que l’utérus (utérus) peuvent également avoir des crampes. En cas de douleurs menstruelles, les prostaglandines produites par la muqueuse utérine la font se contracter fortement et réduisent son flux sanguin. Cela provoque des crampes dans le bas de l’abdomen qui peuvent se propager au bas du dos et aux cuisses.",
+    "examples": [
+      "Crampes aux mollets la nuit",
+      "Crampes pendant ou après l’exercice",
+      "Douleurs menstruelles ordinaires ou dysménorrhée primaire (crampes dans le bas de l’abdomen)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Muscle Cramps",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/symptoms-of-neurologic-disorders/muscle-cramps"
+      },
+      {
+        "title": "MSD Manual Professional Version: Dysmenorrhea",
+        "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea"
+      }
+    ]
+  },
+  "neuropathic-pain": {
+    "name": "Douleur neuropathique",
+    "plain": {
+      "short": "Brûle et picote",
+      "card": [
+        "Ça brûle et ça picote",
+        "parfois une décharge"
+      ]
+    },
+    "definition": "Une lésion ou une maladie des nerfs eux-mêmes provoque cette douleur, aussi appelée douleur nerveuse. Elle se manifeste souvent par des brûlures, des décharges électriques ou des fourmillements. L’atteinte peut se situer dans les nerfs qui parcourent le corps (nerfs périphériques), ou dans la moelle épinière et le cerveau.",
+    "mechanism": "Une fois qu’un nerf est endommagé, le nombre de canaux ioniques augmente anormalement et le nerf endommagé envoie lui-même des signaux de douleur. Ces signaux anormaux continus rendent les voies de la douleur dans la moelle épinière et le cerveau hypersensibles, de sorte que des choses qui ne font normalement pas mal commencent à faire mal et la zone douloureuse peut s’étendre. La douleur persiste souvent après la guérison de la maladie initiale.",
+    "examples": [
+      "Lésions nerveuses diabétiques ou neuropathie périphérique diabétique (pieds brûlants)",
+      "Douleur nerveuse après un zona (névralgie postherpétique)",
+      "Douleur centrale après un accident vasculaire cérébral",
+      "Douleur du membre fantôme"
+    ],
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      }
+    ]
+  },
+  "allodynia": {
+    "name": "Allodynie",
+    "plain": {
+      "short": "Un effleurement fait mal",
+      "card": [
+        "Un simple effleurement",
+        "et ça fait mal"
+      ]
+    },
+    "definition": "Un geste ou une sensation qui ne fait normalement pas mal devient douloureux. C’est le cas, par exemple, d’un effleurement, du frottement d’un vêtement sur la peau ou d’un objet un peu chaud ou frais. On parle aussi de douleur déclenchée par le toucher.",
+    "mechanism": "Une fois que le système nerveux est sensibilisé, les cellules nerveuses de la moelle épinière et du cerveau qui traitent les sensations deviennent surexcitées et les signaux qui ne provoqueraient normalement pas de douleur sont traités comme de la douleur. Ce qui change ici, c’est le type de sensation, de la sensation d’un contact à la sensation de douleur. Cela diffère de l’hyperalgésie, où quelque chose qui fait déjà mal fait encore plus mal.",
+    "examples": [
+      "Zona (un léger contact sur l’éruption cutanée provoque une douleur intense)",
+      "Migraine",
+      "Fibromyalgie",
+      "Syndrome douloureux régional complexe"
+    ],
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "Wikipedia: Allodynia",
+        "url": "https://en.wikipedia.org/wiki/Allodynia"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shingles",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      }
+    ]
+  },
+  "hyperalgesia": {
+    "name": "Hyperalgésie",
+    "plain": {
+      "short": "La douleur est amplifiée",
+      "card": [
+        "Ça faisait un peu mal",
+        "maintenant, très mal"
+      ]
+    },
+    "definition": "Quelque chose qui fait normalement mal fait encore plus mal que d’habitude. La sensation reste du même type, mais elle est amplifiée.",
+    "mechanism": "Une fois que les tissus sont blessés ou enflammés, des substances inflammatoires telles que les prostaglandines abaissent le seuil de déclenchement des terminaisons nerveuses douloureuses. Les signaux de douleur continus amplifient également la transmission dans la moelle épinière. Lorsque la zone lésée elle-même devient plus sensible, on parle d’hyperalgésie primaire. Lorsque les tissus non lésés qui l’entourent deviennent également plus sensibles, on parle d’hyperalgésie secondaire. L’utilisation à long terme d’analgésiques opioïdes peut également provoquer une hyperalgésie.",
+    "examples": [
+      "Peau après une brûlure ou une autre blessure",
+      "Tissu enflammé",
+      "Sensibilité accrue à la douleur après une utilisation à long terme d’opioïdes (hyperalgésie induite par les opioïdes)"
+    ],
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "Wikipedia: Hyperalgesia",
+        "url": "https://en.wikipedia.org/wiki/Hyperalgesia"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      }
+    ]
+  },
+  "phantom-limb-pain": {
+    "name": "Douleur du membre fantôme",
+    "plain": {
+      "short": "Mal à un membre absent",
+      "card": [
+        "Le membre n’est plus là",
+        "mais fait toujours mal"
+      ]
+    },
+    "definition": "Après une amputation, on peut ressentir une douleur dans la partie du membre qui n’est plus là. La douleur est réelle. Le mot « fantôme » désigne seulement l’endroit où on la ressent.",
+    "mechanism": "Le mécanisme exact n’est pas encore clair et les nerfs du corps ainsi que le cerveau et la moelle épinière pourraient jouer un rôle. Les extrémités coupées des nerfs peuvent développer de petits morceaux de tissu nerveux (névromes) qui envoient eux-mêmes des signaux. La zone du cerveau qui manipulait le membre peut être envahie par des zones voisines, et plus cette réorganisation est marquée, plus la douleur a tendance à être intense. La douleur survient souvent par accès et est décrite comme une piqûre, une lancinante, une lancinante, une brûlure ou une compression.",
+    "examples": [
+      "Après une amputation d’une jambe, ressentir une douleur dans un pied qui n’est plus là",
+      "Après une amputation d’un bras, sensation qu’on serre une main qui n’est plus là"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Pain Following Amputation",
+        "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/pain-following-amputation"
+      },
+      {
+        "title": "Wikipedia: Phantom pain",
+        "url": "https://en.wikipedia.org/wiki/Phantom_pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      }
+    ]
+  }
+}

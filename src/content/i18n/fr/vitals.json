@@ -1,0 +1,925 @@
+{
+  "blood-pressure": {
+    "name": "Tension artérielle",
+    "unit": "mmHg",
+    "standard": "Les plages de tension mesurée au cabinet suivent les grades des recommandations chinoises de 2024 pour la prévention et le traitement de l’hypertension (révision de 2024). Pour la tension basse, on reprend le seuil courant de l’American Heart Association. Pour l’urgence hypertensive, les recommandations chinoises et celles de l’American Heart Association concordent.",
+    "bands": [
+      {
+        "label": "Tension basse (hypotension)",
+        "range": "Systolique < 90 ou diastolique < 60",
+        "feelings": [
+          "Vertiges",
+          "Nausée",
+          "Se sentir faible ou fatigué",
+          "Évanouissement",
+          "Maux de tête",
+          "Vision floue",
+          "Un cœur qui s’emballe ou bat la chamade (palpitations)",
+          "Douleur au cou ou au dos",
+          "Confusion"
+        ]
+      },
+      {
+        "label": "Tension normale",
+        "range": "Systolique < 120 et diastolique < 80",
+        "feelings": [
+          "Habituellement, rien que tu puisses ressentir"
+        ]
+      },
+      {
+        "label": "Tension normale haute",
+        "range": "Systolique 120-139 et/ou diastolique 80-89",
+        "feelings": [
+          "Habituellement, rien que tu puisses ressentir"
+        ]
+      },
+      {
+        "label": "Hypertension artérielle de grade 1 (légère)",
+        "range": "Systolique 140-159 et/ou diastolique 90-99",
+        "feelings": [
+          "Habituellement, rien que tu puisses ressentir",
+          "Quelques personnes ont des maux de tête, une vision floue ou des douleurs thoraciques"
+        ]
+      },
+      {
+        "label": "Hypertension artérielle de grade 2 (modérée)",
+        "range": "Systolique 160-179 et/ou diastolique 100-109",
+        "feelings": [
+          "Habituellement, rien que tu puisses ressentir",
+          "Quelques personnes ont des maux de tête, une vision floue ou des douleurs thoraciques"
+        ]
+      },
+      {
+        "label": "Hypertension artérielle de grade 3 (sévère)",
+        "range": "Systolique ≥ 180 et/ou diastolique ≥ 110",
+        "feelings": [
+          "Tu ne ressentiras peut-être rien",
+          "Maux de tête",
+          "Poitrine serrée",
+          "Saignement de nez",
+          "Agitation ou agitation"
+        ]
+      },
+      {
+        "label": "Urgence hypertensive",
+        "range": "Une augmentation soudaine et marquée de la pression artérielle (généralement systolique > 180 et/ou diastolique > 120) accompagnée des symptômes ci-dessous.",
+        "feelings": [
+          "Maux de tête",
+          "Douleur thoracique",
+          "Mal de dos",
+          "Essoufflement",
+          "Engourdissement ou faiblesse",
+          "Changements de vision",
+          "Difficulté à parler",
+          "Nausées et vomissements",
+          "Confusion ou convulsions"
+        ]
+      }
+    ],
+    "notes": [
+      "Selon les recommandations chinoises, chez une personne qui ne prend pas de médicament contre l’hypertension, on peut poser le diagnostic dans 3 cas. Au cabinet, la tension est de 140/90 ou plus sur 3 jours différents. À domicile, la moyenne est de 135/85 ou plus sur 5 à 7 jours de suite. Avec un appareil ambulatoire, la moyenne sur 24 heures est de 130/80 ou plus (135/85 ou plus le jour, 120/70 ou plus la nuit). Chacune de ces 3 méthodes peut servir à poser le diagnostic.",
+      "Lorsque vos mesures systoliques et diastoliques se situent dans des grades différents, le grade le plus élevé compte.",
+      "Les personnes ayant déjà reçu un diagnostic d’hypertension artérielle et qui prennent des médicaments contre l’hypertension sont toujours considérées comme souffrant d’hypertension artérielle, même lorsque leurs résultats sont inférieurs aux seuils ci-dessus.",
+      "Asseyez-vous au calme et reposez-vous au moins 5 minutes. Mesurez la tension en plaçant le brassard sur le haut du bras, à la hauteur du cœur. Utilisez un tensiomètre électronique au bras dont la précision a été validée. Les recommandations chinoises déconseillent les tensiomètres à mercure.",
+      "Prenez 2 mesures à 30 à 60 secondes d’intervalle et faites la moyenne. Si elles diffèrent de plus de 10 mmHg, prenez une 3e mesure et faites la moyenne des 3. La première fois, mesurez aux 2 bras. Ensuite, choisissez celui qui a donné la valeur la plus élevée.",
+      "Utilisez un grand brassard si le haut de votre bras mesure plus de 32 cm et un petit brassard s’il mesure moins de 24 cm.",
+      "Les personnes âgées, les personnes diabétiques et les personnes qui ont souvent des vertiges lorsqu’elles se lèvent doivent également mesurer leur tension artérielle debout, 1 minute et 3 minutes après s’être levées.",
+      "Faible tension artérielle en position debout (hypotension orthostatique) : dans les 3 minutes suivant le passage de la position couchée ou assise à la position debout, la pression systolique chute de plus de 20 mmHg ou diastolique de plus de 10 mmHg. Une fois que vous vous levez, vous vous sentez étourdi, votre vision devient sombre ou floue et elle s’améliore lorsque vous vous allongez.",
+      "Si la tension dépasse 180/120, attendez 1 minute et mesurez-la de nouveau. Si elle reste aussi élevée et que vous avez mal à la poitrine ou au dos, que vous êtes essoufflé, que vous ressentez un engourdissement ou une faiblesse, que votre vue change ou que vous avez du mal à parler, appelez les secours immédiatement. Si vous n’avez aucun de ces symptômes, consultez un médecin dès que possible.",
+      "Une mesure basse de temps en temps, sans symptôme, est rarement préoccupante. Si vous avez des étourdissements ou des nausées, par exemple, consultez un médecin et notez quand les symptômes apparaissent.",
+      "L’American Heart Association (ACC/AHA) utilise d’autres catégories, avec des seuils plus bas qu’en Chine. Tension normale : < 120/80. Tension élevée : 120–129/< 80. Stade 1 : 130–139 ou 80–89. Stade 2 : ≥ 140 ou ≥ 90. Les plages de cette page suivent les catégories chinoises.",
+      "Objectifs de traitement dans les directives chinoises : pour la plupart des patients, ramener la tension artérielle en cabinet en dessous de 140/90, et encore en dessous de 130/80 s’ils peuvent la tolérer."
+    ],
+    "devices": [
+      {
+        "name": "Tensiomètre électronique au bras",
+        "feature": "Mesure la pression systolique, la pression diastolique et la fréquence du pouls",
+        "notes": "Les directives chinoises recommandent un moniteur électronique pour le haut du bras dont la précision a été validée, pour les mesures en clinique et à domicile."
+      },
+      {
+        "name": "HUAWEI WATCH D2",
+        "feature": "Un petit coussin gonflable dans le bracelet mesure la tension au poignet, soit 1 fois, soit à des heures programmées sur 24 heures.",
+        "notes": "Enregistré en Chine en tant que dispositif médical de classe II (enregistrement Guangdong 20242071034), destiné aux personnes âgées de 18 ans et plus, mesurant au repos. Maintenez la posture standard et restez immobile pendant la mesure. Une circonférence du poignet située en dehors de 13,0 à 21,0 cm peut affecter la précision. Les personnes souffrant d’un rythme cardiaque irrégulier (arythmie), d’artères durcies (artériosclérose), de diabète, d’une maladie rénale ou de conditions similaires doivent consulter un médecin avant de l’utiliser."
+      },
+      {
+        "name": "Samsung Galaxy Watch (fonctionnalité de tension artérielle Samsung Health Monitor)",
+        "feature": "La montre mesure la tension. Les résultats dépendent de son étalonnage avec un brassard.",
+        "notes": "Calibrez-le avec un brassard lors de votre première utilisation et tous les 28 jours par la suite, en prenant 3 mesures du brassard dans les 30 minutes et en les saisissant dans l’application. Nécessite un téléphone fonctionnant sous Android 12 ou version ultérieure. Samsung déclare qu’il n’est pas destiné à diagnostiquer des maladies."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Notifications d’hypertension",
+        "notes": "Ne mesure pas la tension artérielle. Il utilise les données du capteur cardiaque optique pour rechercher des signes d’hypertension artérielle à long terme sur des périodes de 30 jours et envoie une notification lorsqu’il les détecte. Après une notification, il vous invite à enregistrer les mesures avec un tensiomètre à brassard tiers pendant 7 jours, puis à en parler à un médecin. Nécessite la série 9, Ultra 2 ou un modèle plus récent (SE n’est pas pris en charge) et les utilisateurs de 22 ans ou plus, sans diagnostic d’hypertension artérielle et non enceintes. Toutes les personnes souffrant d’hypertension artérielle ne recevront pas de notification. La fonctionnalité n’est pas disponible en Chine continentale : la page de disponibilité des fonctionnalités d’Apple ne répertorie pas la Chine continentale et la page de comparaison des modèles de Chine continentale n’inclut pas la fonctionnalité (vérifiée en décembre 2026)."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Guidelines for the Prevention and Treatment of Hypertension in China (2024 Revision) (Chinese Journal of Hypertension 2024;32(7), slide version of the guideline)",
+        "url": "https://umed.oss-cn-hangzhou.aliyuncs.com/other/guideline_2024.pdf"
+      },
+      {
+        "title": "Xinhua: Guidelines for the Prevention and Treatment of Hypertension in China (2024 Revision) officially released",
+        "url": "https://www.news.cn/health/20240812/32ac2d4a596d4efa91f468040022103d/c.html"
+      },
+      {
+        "title": "American Heart Association: Understanding Blood Pressure Readings",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings"
+      },
+      {
+        "title": "American Heart Association: Low Blood Pressure - When Blood Pressure Is Too Low",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/low-blood-pressure-when-blood-pressure-is-too-low"
+      },
+      {
+        "title": "MSD Manual Professional Edition: Orthostatic Hypotension",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/orthostatic-hypotension"
+      },
+      {
+        "title": "MSD Manual Consumer Version: High Blood Pressure",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure"
+      },
+      {
+        "title": "NHS: High blood pressure (hypertension)",
+        "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
+      },
+      {
+        "title": "Apple Support: Hypertension notifications on Apple Watch",
+        "url": "https://support.apple.com/117296"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      },
+      {
+        "title": "Huawei: HUAWEI WATCH D2 wrist blood pressure monitor",
+        "url": "https://consumer.huawei.com/cn/wearables/watch-d2/"
+      },
+      {
+        "title": "Samsung US Support: Galaxy Watch blood pressure measurement",
+        "url": "https://www.samsung.com/us/support/answer/ANS10010530/"
+      }
+    ]
+  },
+  "heart-rate": {
+    "name": "Fréquence cardiaque (pouls)",
+    "unit": "bpm",
+    "standard": "Les plages suivent la plage de fréquence cardiaque au repos pour adultes de MedlinePlus (US National Library of Medicine) : 60 à 100 battements par minute et 40 à 60 pour les athlètes bien entraînés. Les seuils de rapidité et de lenteur correspondent à ceux de l’American Heart Association.",
+    "bands": [
+      {
+        "label": "Fréquence cardiaque au repos lente (non-athlètes)",
+        "range": "Moins de 60 au repos",
+        "feelings": [
+          "Se sentir faible ou fatigué",
+          "Vertiges",
+          "Confusion",
+          "S’évanouir ou presque s’évanouir",
+          "Essoufflement",
+          "Se fatiguer facilement pendant l’exercice",
+          "Douleur thoracique"
+        ]
+      },
+      {
+        "label": "Des athlètes bien entraînés",
+        "range": "40 à 60 au repos",
+        "feelings": [
+          "Habituellement, rien que tu puisses ressentir"
+        ]
+      },
+      {
+        "label": "Fréquence cardiaque normale au repos (adultes)",
+        "range": "60 à 100 au repos",
+        "feelings": [
+          "Habituellement, rien que tu puisses ressentir"
+        ]
+      },
+      {
+        "label": "Fréquence cardiaque au repos rapide",
+        "range": "Plus de 100 au repos",
+        "feelings": [
+          "Un rythme cardiaque très rapide, qui peut survenir par rafales",
+          "Une sensation de battement ou de martèlement dans la poitrine",
+          "Un pouls fort que vous pouvez remarquer dans le cou",
+          "Se sentir faible ou fatigué",
+          "Inconfort thoracique",
+          "Difficulté à respirer",
+          "Vertiges",
+          "Transpiration",
+          "S’évanouir ou presque s’évanouir",
+          "Nausée"
+        ]
+      }
+    ],
+    "notes": [
+      "Reposez-vous pendant au moins 10 minutes avant de vérifier votre fréquence cardiaque au repos.",
+      "Où prendre votre pouls : du côté de la paume du poignet, juste en dessous de la base du pouce, ou dans le creux doux à côté de la pomme d’Adam. Appuyez à plat avec votre index et votre majeur et comptez pendant 1 minute entière, ou comptez pendant 30 secondes et multipliez par 2.",
+      "Asseyez-vous ou allongez-vous avant de sentir le pouls dans votre cou et appuyez sur un seul côté à la fois. Appuyer simultanément sur les deux côtés réduit le flux sanguin vers la tête.",
+      "Votre fréquence cardiaque peut descendre en dessous de 60 pendant que vous dormez. Les athlètes et les personnes qui font régulièrement de l’exercice peuvent également avoir une fréquence cardiaque au repos inférieure à 60.",
+      "Consultez un médecin si votre fréquence cardiaque au repos reste trop rapide ou trop lente, ou si votre pouls est irrégulier.",
+      "Si vous ressentez des douleurs thoraciques, une oppression thoracique ou une pression dans la poitrine, n’attendez pas l’alerte de la montre. Appelez les services d’urgence maintenant."
+    ],
+    "devices": [
+      {
+        "name": "Sentir votre pouls avec vos doigts",
+        "feature": "Comptez le pouls du côté du pouce du poignet ou du côté du cou",
+        "notes": "Asseyez-vous d’abord tranquillement pendant 10 minutes, puis comptez pendant une minute complète, ou comptez pendant 30 secondes et multipliez par 2. Lorsque vous utilisez le cou, appuyez sur un seul côté à la fois."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "App Fréquence cardiaque et notifications de fréquence cardiaque élevée ou faible",
+        "notes": "Vous pouvez définir vos propres seuils de fréquence cardiaque haut et bas, et la montre vous avertit lorsque votre fréquence cardiaque reste au-dessus ou en dessous de ceux-ci. Nécessite la série 1 ou un modèle plus récent et 13 ans ou plus. Vous ne recevrez pas ces alertes lorsque le mode Économie d’énergie est activé. Apple Watch ne peut pas détecter une crise cardiaque."
+      },
+      {
+        "name": "Oxymètre de pouls au doigt",
+        "feature": "Affiche votre pouls pendant qu’il mesure l’oxygène dans le sang",
+        "notes": "Le nombre qu’il affiche est le nombre de battements de pouls."
+      }
+    ],
+    "sources": [
+      {
+        "title": "MedlinePlus: Pulse",
+        "url": "https://medlineplus.gov/ency/article/003399.htm"
+      },
+      {
+        "title": "American Heart Association: Tachycardia - Fast Heart Rate",
+        "url": "https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate"
+      },
+      {
+        "title": "American Heart Association: Bradycardia - Slow Heart Rate",
+        "url": "https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/bradycardia--slow-heart-rate"
+      },
+      {
+        "title": "Notifications de santé cardiovasculaire sur votre Apple Watch",
+        "url": "https://support.apple.com/fr-fr/120276"
+      },
+      {
+        "title": "MedlinePlus: Pulse Oximetry",
+        "url": "https://medlineplus.gov/lab-tests/pulse-oximetry/"
+      }
+    ]
+  },
+  "heart-rhythm": {
+    "name": "Rythme cardiaque (fibrillation auriculaire)",
+    "unit": "Résultat (rythme sinusal / FA / non concluant)",
+    "standard": "Les plages reprennent les résultats donnés par l’app ECG de l’Apple Watch (rythme sinusal, fibrillation auriculaire), ainsi que les symptômes et les conseils d’urgence de la fiche du NHS sur la fibrillation auriculaire.",
+    "bands": [
+      {
+        "label": "Rythme sinusal (rythme normal)",
+        "range": "Battement de coeur régulier, fréquence cardiaque de 50 à 100 bpm",
+        "feelings": [
+          "Habituellement, rien que tu puisses ressentir"
+        ]
+      },
+      {
+        "label": "Fibrillation auriculaire (FA)",
+        "range": "Le cœur bat de façon irrégulière. L’app ECG signale une FA.",
+        "feelings": [
+          "Certaines personnes ne ressentent rien du tout",
+          "Un pouls irrégulier",
+          "Palpitations soudaines : battements de cœur rapides, flottants ou saccadés qui durent de quelques secondes à quelques minutes.",
+          "Fréquence cardiaque supérieure à 100 bpm",
+          "Fatigue, avoir du mal à faire de l’exercice",
+          "Douleur ou oppression thoracique",
+          "Essoufflement",
+          "Étourdissements ou sensation de faiblesse"
+        ]
+      },
+      {
+        "label": "Fibrillation auriculaire avec signes d’urgence",
+        "range": "Un rythme cardiaque rapide ou irrégulier accompagné de l’un des symptômes ci-dessous",
+        "feelings": [
+          "Douleur thoracique",
+          "Essoufflement",
+          "Transpiration",
+          "Nausées ou vomissements",
+          "Évanouissement ou étourdissements",
+          "Fort mal de tête",
+          "Faiblesse ou engourdissement d’un côté du corps",
+          "Vision floue ou perte de vision",
+          "Confusion ou difficulté à parler"
+        ]
+      }
+    ],
+    "notes": [
+      "La fibrillation auriculaire est un problème de rythme cardiaque qui rend le rythme cardiaque irrégulier. Certaines personnes ne présentent aucun symptôme et le découvrent lors d’un examen ou d’un autre test.",
+      "Si votre rythme cardiaque est rapide ou irrégulier et que vous présentez l’un des symptômes d’urgence ci-dessus, appelez les services d’urgence dès maintenant. Ne vous rendez pas aux urgences en voiture.",
+      "Si vous pensez souffrir de fibrillation auriculaire ou si vos palpitations reviennent ou s’aggravent, consultez rapidement un médecin.",
+      "Le traitement de la fibrillation auriculaire utilise souvent des médicaments qui freinent la coagulation (anticoagulants) pour réduire le risque de caillots sanguins et d’accident vasculaire cérébral. Prenez-les comme votre médecin vous l’a indiqué et ne les changez pas vous-même.",
+      "Les fonctionnalités Apple Watch ECG et FA ne peuvent pas détecter une crise cardiaque, des caillots sanguins ou un accident vasculaire cérébral."
+    ],
+    "devices": [
+      {
+        "name": "Apple Watch",
+        "feature": "App ECG (ECG à 1 dérivation)",
+        "notes": "Posez votre bras sur une table et touchez la Digital Crown avec un doigt de votre autre main pendant qu’elle enregistre pendant 30 secondes. Le résultat est un rythme sinusal, une fibrillation auriculaire, une fréquence cardiaque faible ou élevée, ou non concluant ; la version 2 ajoute un « mauvais enregistrement ». La version 2 vérifie la fibrillation auriculaire à des fréquences cardiaques comprises entre 50 et 150 bpm. Nécessite la série 4 ou ultérieure ou tout Ultra (SE n’est pas pris en charge) et 22 ans ou plus. Il ne permet pas de détecter une crise cardiaque, des caillots sanguins, un accident vasculaire cérébral, une hypertension artérielle, une insuffisance cardiaque ou d’autres problèmes de rythme cardiaque. Disponible en Chine continentale, où la page chinoise d’Apple l’appelle « logiciel mobile d’alerte ECG FA »."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Notifications d’arythmie",
+        "notes": "Utilise le capteur optique pour vérifier votre rythme cardiaque de temps en temps quand vous ne bougez pas et suggère une éventuelle fibrillation auriculaire seulement après avoir détecté plusieurs fois un rythme irrégulier. Il ne surveille pas en permanence et les personnes atteintes de fibrillation auriculaire peuvent ne pas recevoir d’alerte. Pas pour les personnes de moins de 22 ans ou les personnes déjà diagnostiquées avec une fibrillation auriculaire. Disponible en Chine continentale."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Historique de FA",
+        "notes": "Pour les personnes âgées de 22 ans ou plus ayant reçu un diagnostic de fibrillation auriculaire. Chaque lundi, il indique la période de temps au cours de la semaine écoulée pendant laquelle votre rythme cardiaque a montré des signes de fibrillation auriculaire ; la valeur la plus basse affichée est « 2 % ou moins ». Pour obtenir une estimation chaque semaine, portez la montre au moins 12 heures par jour, 5 jours par semaine. Il ne vous alerte pas lorsqu’un épisode de fibrillation auriculaire se produit. Disponible en Chine continentale."
+      }
+    ],
+    "sources": [
+      {
+        "title": "NHS: Atrial fibrillation",
+        "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
+      },
+      {
+        "title": "Enregistrement d’un ECG à l’aide de l’app ECG sur l’Apple Watch",
+        "url": "https://support.apple.com/fr-fr/120278"
+      },
+      {
+        "title": "Notifications de santé cardiovasculaire sur votre Apple Watch",
+        "url": "https://support.apple.com/fr-fr/120276"
+      },
+      {
+        "title": "Suivre votre historique de FA avec l’Apple Watch",
+        "url": "https://support.apple.com/fr-fr/108375"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      }
+    ]
+  },
+  "spo2": {
+    "name": "Oxygène dans le sang (SpO2)",
+    "unit": "%",
+    "standard": "Les plages suivent la page d’oxymétrie de pouls MedlinePlus (US National Library of Medicine) : la normale est de 95 % à 100 %, contactez un médecin à 92 % ou moins et obtenez immédiatement une aide médicale à 88 % ou moins.",
+    "bands": [
+      {
+        "label": "Obtenez de l’aide médicale maintenant",
+        "range": "≤ 88%",
+        "feelings": [
+          "Lèvres, ongles ou visage bleus ou violets",
+          "Difficulté à respirer ou essoufflement",
+          "Douleur ou oppression thoracique",
+          "Battement de coeur rapide"
+        ]
+      },
+      {
+        "label": "Faible, contactez un médecin",
+        "range": "89 % à 92 %",
+        "feelings": [
+          "Lèvres, ongles ou visage bleus ou violets",
+          "Difficulté à respirer ou essoufflement",
+          "Douleur ou oppression thoracique",
+          "Battement de coeur rapide"
+        ]
+      },
+      {
+        "label": "En dessous de la plage normale",
+        "range": "93 % à 94 %",
+        "feelings": []
+      },
+      {
+        "label": "Normale",
+        "range": "95 % à 100 %",
+        "feelings": [
+          "Habituellement, rien que tu puisses ressentir"
+        ]
+      }
+    ],
+    "notes": [
+      "Pour les personnes souffrant d’une maladie pulmonaire telle qu’une BPCO ou une pneumonie, ou qui vivent à haute altitude, un niveau légèrement inférieur à 95 % peut être acceptable. Suivez la cible que votre médecin vous a indiquée.",
+      "La mesure d’un oxymètre peut être de 2 à 4 % supérieure ou inférieure à la valeur réelle. Lorsqu’une valeur exacte est nécessaire, l’hôpital prélève du sang dans une artère pour effectuer une analyse des gaz du sang.",
+      "Le vernis à ongles foncé, les ongles artificiels, la peau plus foncée, une mauvaise circulation, la peau froide et le tabagisme peuvent tous affecter la mesure."
+    ],
+    "devices": [
+      {
+        "name": "Oxymètre de pouls au doigt",
+        "feature": "Mesure l’oxygène dans le sang et affiche votre pouls en même temps",
+        "notes": "Les lectures peuvent être erronées de 2 à 4 %. Le vernis à ongles, les ongles artificiels, la peau plus foncée, les mains froides et une mauvaise circulation affectent le résultat."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "App Oxygène sanguin",
+        "notes": "Nécessite la série 6 ou ultérieure ou tout Ultra (SE n’est pas pris en charge) et 18 ans ou plus. Pour mesurer, posez votre poignet à plat avec l’écran vers le haut et restez immobile pendant environ 15 secondes. Il mesure également en arrière-plan pendant que vous êtes immobile. Il se peut qu’il n’obtienne pas de lecture s’il y a peu de flux sanguin dans la peau (par exemple par temps froid), en cas de tatouages, lorsque vous bougez ou lorsque votre fréquence cardiaque au repos dépasse 150 bpm. Apple déclare qu’il est uniquement destiné au bien-être général, et non à un usage médical ou à l’autodiagnostic. Sur les montres achetées aux États-Unis après le 18 janvier 2024 et dont la référence se termine par LW/A ou LS/A, l’oxygène dans le sang est calculé sur l’iPhone et affiché uniquement dans l’app Santé de l’iPhone. Disponible en Chine continentale."
+      }
+    ],
+    "sources": [
+      {
+        "title": "MedlinePlus: Pulse Oximetry",
+        "url": "https://medlineplus.gov/lab-tests/pulse-oximetry/"
+      },
+      {
+        "title": "Apple Support: How to use the Blood Oxygen app on Apple Watch",
+        "url": "https://support.apple.com/en-us/120358"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      }
+    ]
+  },
+  "body-temperature": {
+    "name": "Température du corps",
+    "unit": "°C",
+    "standard": "Les plages suivent les degrés de fièvre en fonction de la température buccale (orale) dans le manuel médical chinois Diagnostics. La plage de température corporelle basse utilise le seuil du NHS (température corporelle inférieure à 35 °C).",
+    "bands": [
+      {
+        "label": "Température corporelle basse (hypothermie)",
+        "range": "Température corporelle < 35,0",
+        "feelings": [
+          "Frissons",
+          "Peau pâle, froide et sèche",
+          "Lèvres ou peau bleues ou grises",
+          "Fatigue",
+          "Dans les cas graves, troubles d’élocution, respiration lente et confusion"
+        ]
+      },
+      {
+        "label": "Normal (dans la bouche)",
+        "range": "36,3-37,2",
+        "feelings": [
+          "Habituellement, rien que tu puisses ressentir"
+        ]
+      },
+      {
+        "label": "Fièvre légère",
+        "range": "Mesure buccale : 37,3–38,0",
+        "feelings": [
+          "Avoir chaud ou froid",
+          "Frissons"
+        ]
+      },
+      {
+        "label": "Fièvre modérée",
+        "range": "Mesure buccale : 38,1 à 39,0",
+        "feelings": [
+          "Votre poitrine ou votre dos sont plus chauds que d’habitude au toucher",
+          "Sensation de chaud et de froid, ou frissons",
+          "Transpiration",
+          "Peau chaude et rouge"
+        ]
+      },
+      {
+        "label": "Forte fièvre",
+        "range": "Mesure buccale : 39,1 à 41,0",
+        "feelings": [
+          "Votre poitrine ou votre dos sont plus chauds que d’habitude au toucher",
+          "Sensation de chaud et de froid, ou frissons",
+          "Transpiration",
+          "Peau chaude et rouge"
+        ]
+      },
+      {
+        "label": "Fièvre très élevée (hyperpyrexie)",
+        "range": "Mesure buccale : > 41,0",
+        "feelings": [
+          "Votre poitrine ou votre dos sont plus chauds que d’habitude au toucher",
+          "Peau chaude et rouge"
+        ]
+      }
+    ],
+    "notes": [
+      "La température normale dépend de l’endroit où vous mesurez : dans la bouche 36,3-37,2°C, dans le rectum 36,5-37,7°C, sous le bras 36-37°C. Lorsque vous notez une température, notez où vous l’avez prise.",
+      "La température est au plus bas entre 2 h et 6 h du matin et au plus haut entre 1 h et 6 h de l’après-midi. L’écart ne dépasse généralement pas 1 °C. Elle est un peu plus élevée après un effort ou un repas, avant les règles et pendant la grossesse. Elle tend à être plus basse chez les personnes âgées.",
+      "Le NHS qualifie de fièvre une température de 38°C ou plus. Il se peut que vous ayez encore de la fièvre si le thermomètre indique une température inférieure à 38 °C mais que vous ayez chaud, froid ou des frissons.",
+      "Si la fièvre ne s’améliore pas ou s’aggrave après l’avoir traitée à la maison, consultez rapidement un médecin.",
+      "Si vous pensez qu’une personne souffre d’hypothermie, appelez les services d’urgence ou rendez-vous aux urgences maintenant. Ne conduisez pas vous-même."
+    ],
+    "devices": [
+      {
+        "name": "Thermomètre",
+        "feature": "Mesure la température dans la bouche, sous le bras ou dans le rectum",
+        "notes": "Les valeurs normales diffèrent selon le site, alors lisez le résultat par rapport à l’endroit que vous avez mesuré."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Température au poignet",
+        "notes": "Mesure la température du poignet pendant que vous dormez. Il faut environ 5 nuits pour définir votre référence personnelle, puis afficher uniquement les changements par rapport à la référence, pas une mesure de température. Ce n’est pas un thermomètre, vous ne pouvez pas prendre une mesure quand vous le souhaitez et ce n’est pas un dispositif médical. Nécessite la série 8 ou ultérieure, tout Ultra ou SE 3 et 14 ans ou plus."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "App Signes vitaux",
+        "notes": "Rassemble la fréquence cardiaque pendant la nuit, la fréquence respiratoire, l’oxygène dans le sang, la température du poignet et la durée du sommeil. Après avoir dormi avec la montre pendant 7 jours pour définir votre plage habituelle, elle vous avertit le lendemain matin lorsque plusieurs mesures se situent en dehors de cette plage. Les séries 12 et Ultra 4 ajoutent la fréquence cardiaque au repos et le VFC pendant la journée. Apple déclare que ce n’est pas destiné à un usage médical. La page de disponibilité des fonctionnalités d’Apple indique que la fonctionnalité est disponible dans le monde entier."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Diagnostics (ed. Zhan Huakui): Fever (Zhangyue e-book)",
+        "url": "https://s.zhangyue.com/read?bid=13013882&cid=36"
+      },
+      {
+        "title": "NHS: Hypothermia",
+        "url": "https://www.nhs.uk/conditions/hypothermia/"
+      },
+      {
+        "title": "NHS: High temperature (fever) in adults",
+        "url": "https://www.nhs.uk/symptoms/fever-in-adults/"
+      },
+      {
+        "title": "Suivi des variations de température au poignet pendant la nuit avec l’Apple Watch",
+        "url": "https://support.apple.com/fr-fr/102674"
+      },
+      {
+        "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
+        "url": "https://support.apple.com/120142"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      }
+    ]
+  },
+  "blood-glucose": {
+    "name": "Taux de sucre dans le sang (glycémie)",
+    "unit": "mmol/L",
+    "standard": "Les plages suivent les recommandations de l’Association médicale chinoise pour la prévention et le traitement du diabète en Chine (édition 2024). Elles reprennent les catégories de glycémie, fondées sur les critères de l’OMS de 1999, les critères de diagnostic du diabète et les niveaux d’hypoglycémie. Les valeurs correspondent au taux de glucose dans le plasma d’un prélèvement veineux.",
+    "bands": [
+      {
+        "label": "Hypoglycémie de niveau 3 (sévère)",
+        "range": "Pas de seuil chiffré. L’état de conscience ou le comportement change et la personne a besoin d’aide pour traiter l’hypoglycémie.",
+        "feelings": [
+          "Changements de conscience",
+          "Saisies",
+          "Coma"
+        ]
+      },
+      {
+        "label": "Hypoglycémie de niveau 2",
+        "range": "< 3,0",
+        "feelings": [
+          "Un cœur battant ou qui s’emballe (palpitations)",
+          "Transpiration",
+          "Mains tremblantes",
+          "Vertiges",
+          "Changements de conscience",
+          "Pensée et jugement plus lents"
+        ]
+      },
+      {
+        "label": "Hypoglycémie de niveau 1 (personnes diabétiques prenant des médicaments hypoglycémiants)",
+        "range": "3,0 à moins de 3,9",
+        "feelings": [
+          "Un cœur battant ou qui s’emballe (palpitations)",
+          "Anxiété",
+          "Transpiration",
+          "Vertiges",
+          "Mains tremblantes",
+          "La faim"
+        ]
+      },
+      {
+        "label": "Glycémie normale à jeun",
+        "range": "À jeun, de 3,9 à moins de 6,1, et moins de 7,8 à 2 heures après une boisson au glucose",
+        "feelings": [
+          "Habituellement, rien que tu puisses ressentir"
+        ]
+      },
+      {
+        "label": "Glycémie à jeun altérée (prédiabète)",
+        "range": "À jeun, de 6,1 à moins de 7,0, et moins de 7,8 à 2 heures après une boisson au glucose",
+        "feelings": []
+      },
+      {
+        "label": "Diabète",
+        "range": "À jeun ≥ 7,0, ou ≥ 11,1 à 2 heures après une boisson au glucose, ou ≥ 11,1 à n’importe quel moment avec des symptômes typiques.",
+        "feelings": [
+          "Très soif, je bois beaucoup",
+          "Faire pipi beaucoup",
+          "Manger beaucoup",
+          "Perdre du poids sans raison claire",
+          "Vision floue"
+        ]
+      },
+      {
+        "label": "Crise d’hyperglycémie (acidocétose diabétique, état hyperosmolaire)",
+        "range": "Glycémie nettement élevée (≥ 33,3 dans l’état hyperosmolaire ; dans l’acidocétose, la glycémie est souvent ≥ 11,1 avec une augmentation des corps cétoniques)",
+        "feelings": [
+          "Manque d’appétit",
+          "Nausées et vomissements",
+          "Douleur au ventre",
+          "Maux de tête",
+          "Agitation ou irritabilité",
+          "Somnolence",
+          "Respiration profonde et lourde, avec une haleine qui sent les pommes pourries",
+          "Dans les cas graves, uriner moins, peau sèche et perte de conscience"
+        ]
+      }
+    ],
+    "notes": [
+      "Pour les personnes diabétiques qui prennent des médicaments hypoglycémiants, une glycémie inférieure à 3,9 est considérée comme une hypoglycémie. Plus il descend et plus il diminue rapidement, plus les symptômes sont forts.",
+      "Chez les personnes âgées, l’hypoglycémie se manifeste souvent par un discours ou un comportement inhabituel, ou par d’autres symptômes atypiques.",
+      "Un niveau compris entre 7,8 et moins de 11,1 2 heures après une boisson au glucose, avec une glycémie à jeun inférieure à 7,0, est appelé intolérance au glucose. Cela compte également comme prédiabète.",
+      "Une HbA1c (hémoglobine glyquée) de 6,5 % ou plus peut également être utilisée pour diagnostiquer le diabète.",
+      "Les personnes ne présentant pas de symptômes typiques du diabète doivent subir un nouveau test un autre jour pour confirmer. Un seul résultat ne suffit pas pour poser un diagnostic.",
+      "Une glycémie aléatoire est une mesure prise à tout moment de la journée, quelle que soit l’heure à laquelle vous avez mangé pour la dernière fois. Il ne peut pas être utilisé pour identifier une altération de la glycémie à jeun ou une altération de la tolérance au glucose. Le jeûne signifie ne pas manger pendant au moins 8 heures.",
+      "Le stress tel qu’une infection aiguë ou une blessure peut augmenter la glycémie pendant un certain temps. Réessayez une fois le stress passé."
+    ],
+    "devices": [
+      {
+        "name": "Lecteur de glycémie par piqûre au doigt",
+        "feature": "Mesure la glycémie dans une goutte de sang capillaire, pour la vérifier soi-même",
+        "notes": "Les directives chinoises conseillent à toute personne diabétique de vérifier sa propre glycémie."
+      },
+      {
+        "name": "Moniteur de glycémie en continu (CGM)",
+        "feature": "Un capteur mesure en continu le glucose présent dans le liquide sous la peau (liquide interstitiel)",
+        "notes": "Donne une image plus complète de la façon dont la glycémie évolue, comblant le vide laissé par l’HbA1c, qui ne peut pas montrer les fluctuations de la glycémie."
+      },
+      {
+        "name": "Apple Watch et autres montres intelligentes et bagues intelligentes",
+        "feature": "Impossible de mesurer la glycémie",
+        "notes": "Le 21 février 2024, la FDA américaine a averti qu’elle n’avait approuvé aucune montre ou bague prétendant mesurer ou estimer la glycémie sans percer la peau, et a demandé aux gens de ne pas les acheter ou les utiliser. Une montre qui affiche les données d’un appareil approuvé tel qu’un CGM est une autre affaire."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chinese Diabetes Society, Chinese Medical Association: Guideline for the Prevention and Treatment of Diabetes in China (2024 Edition) (Chinese Journal of Diabetes Mellitus 2025;17(1):16-139)",
+        "url": "https://files.sciconf.cn/master/50/33230/202501/20250120111901_47273.pdf"
+      },
+      {
+        "title": "FDA: Do Not Use Smartwatches or Smart Rings to Measure Blood Glucose Levels (Safety Communication, 2024-02-21)",
+        "url": "https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication"
+      }
+    ]
+  },
+  "respiratory-rate": {
+    "name": "Rythme respiratoire (fréquence respiratoire)",
+    "unit": "respirations par minute",
+    "standard": "Les plages suivent le rythme respiratoire au repos des adultes de MedlinePlus (US National Library of Medicine) : 12 à 20 respirations par minute.",
+    "bands": [
+      {
+        "label": "Respirer trop lentement",
+        "range": "Moins de 12 au repos",
+        "feelings": [
+          "Vertiges",
+          "Fatigue extrême",
+          "Se fatiguer rapidement lorsqu’on est actif",
+          "Essoufflement",
+          "Faiblesse",
+          "Douleur thoracique",
+          "Confusion"
+        ]
+      },
+      {
+        "label": "Normale",
+        "range": "12 à 20 au repos",
+        "feelings": [
+          "Habituellement, rien que tu puisses ressentir"
+        ]
+      },
+      {
+        "label": "Respirer trop vite",
+        "range": "Plus de 20 au repos",
+        "feelings": [
+          "Respiration rapide et superficielle"
+        ]
+      },
+      {
+        "label": "Respiration rapide avec signes de danger",
+        "range": "Respiration rapide accompagnée de l’un des éléments suivants",
+        "feelings": [
+          "Peau, ongles, gencives, lèvres ou peau autour des yeux bleus ou gris",
+          "Douleur thoracique",
+          "La poitrine se contracte à chaque respiration",
+          "Fièvre",
+          "Respirer demande des efforts",
+          "Tu n’as jamais respiré aussi vite auparavant",
+          "Les symptômes s’aggravent"
+        ]
+      }
+    ],
+    "notes": [
+      "Une respiration rapide et superficielle est courante en cas d’asthme, de pneumonie, de BPCO, d’insuffisance cardiaque, de caillot de sang dans les poumons (embolie pulmonaire) et d’anxiété ou de panique. Dans l’acidocétose diabétique, la respiration est rapide et profonde.",
+      "Une respiration lente peut être liée aux médicaments opioïdes, à l’alcool, à une thyroïde sous-active (hypothyroïdie), à un traumatisme crânien ou à un empoisonnement tel qu’un empoisonnement au monoxyde de carbone. Consultez un médecin pour en trouver la cause.",
+      "Après un traumatisme crânien, ou si vous avez des difficultés à respirer ou si vous avez la peau ou les lèvres bleues ou grises, appelez les services d’urgence dès maintenant.",
+      "Plages normales de la Cleveland Clinic : 12 à 20 respirations par minute pour les 18 à 50 ans et 13 à 20 pour les personnes de plus de 50 ans."
+    ],
+    "devices": [
+      {
+        "name": "Apple Watch",
+        "feature": "Fréquence respiratoire pendant le sommeil",
+        "notes": "Enregistre votre fréquence respiratoire pendant que vous dormez en portant la montre. Vous pouvez voir la plage pendant le sommeil sous Respiratoire dans l’application iPhone Health. Apple déclare que ce n’est pas destiné à un usage médical."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "App Signes vitaux",
+        "notes": "Compare votre fréquence respiratoire nocturne, ainsi que votre fréquence cardiaque, l’oxygène dans le sang, la température du poignet et d’autres mesures, à votre plage habituelle, et vous avertit le lendemain matin lorsque plusieurs d’entre elles tombent en dehors de cette plage. Apple déclare que ce n’est pas destiné à un usage médical."
+      }
+    ],
+    "sources": [
+      {
+        "title": "MedlinePlus: Rapid shallow breathing",
+        "url": "https://medlineplus.gov/ency/article/007198.htm"
+      },
+      {
+        "title": "Cleveland Clinic: Bradypnea",
+        "url": "https://my.clevelandclinic.org/health/symptoms/24832-bradypnea"
+      },
+      {
+        "title": "Apple Support: Track your sleep with Apple Watch",
+        "url": "https://support.apple.com/guide/watch/track-your-sleep-apd830528336/26/watchos/26"
+      },
+      {
+        "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
+        "url": "https://support.apple.com/120142"
+      }
+    ]
+  },
+  "hrv": {
+    "name": "Variabilité de la fréquence cardiaque (VFC)",
+    "unit": "millisecondes (ms)",
+    "standard": "Pas de seuil pour la population : le VFC diffère d’une personne à l’autre et diminue avec l’âge. En suivant l’explication de la Cleveland Clinic, comparez-la uniquement avec vos propres valeurs passées.",
+    "bands": [
+      {
+        "label": "Comparez avec votre propre référence",
+        "range": "Il n’existe pas de valeur normale unique ; regardez votre propre tendance au fil du temps",
+        "feelings": [
+          "Vous ne pouvez pas ressentir le VFC lui-même"
+        ]
+      }
+    ],
+    "notes": [
+      "La variabilité de la fréquence cardiaque est le petit changement dans le temps entre un battement cardiaque et le suivant, généralement une fraction de seconde.",
+      "La VFC diminue avec l’âge. Une valeur normale pour une personne peut ne pas l’être pour une autre.",
+      "Un sommeil insuffisant ou médiocre, un stress élevé, de l’anxiété ou de la dépression, un indice de masse corporelle (IMC) élevé et une fréquence cardiaque au repos élevée sont tous liés à une VFC plus faible.",
+      "Un ECG dans un hôpital le mesure avec plus de précision. Les appareils portés au poignet ne sont généralement pas assez sensibles, leurs lectures sont donc principalement utiles pour observer les tendances.",
+      "Pour comprendre une mesure ou un changement, demandez à votre médecin de l’interpréter."
+    ],
+    "devices": [
+      {
+        "name": "Apple Watch",
+        "feature": "VFC dans l’app Signes vitaux",
+        "notes": "Sur les séries 12 et Ultra 4, l’application Vitals affiche le VFC pendant la nuit et pendant la journée et le compare à votre plage typique. Apple déclare que ce n’est pas destiné à un usage médical."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cleveland Clinic: Heart Rate Variability (HRV)",
+        "url": "https://my.clevelandclinic.org/health/symptoms/21773-heart-rate-variability-hrv"
+      },
+      {
+        "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
+        "url": "https://support.apple.com/120142"
+      }
+    ]
+  },
+  "sleep-breathing": {
+    "name": "Apnée du sommeil",
+    "unit": "IAH, événements par heure (nombre d’arrêts ou de baisses importantes de la respiration par heure de sommeil)",
+    "standard": "Les plages suivent les degrés de gravité de l’apnée obstructive du sommeil par IAH dans la version professionnelle du manuel MSD.",
+    "bands": [
+      {
+        "label": "Sous le seuil de diagnostic",
+        "range": "IAH < 5",
+        "feelings": [
+          "Habituellement, rien que tu puisses ressentir"
+        ]
+      },
+      {
+        "label": "Apnée légère",
+        "range": "IAH de 5 à moins de 15",
+        "feelings": [
+          "Ronflement",
+          "Vous vous sentez toujours agité après votre réveil",
+          "Fatigué et somnolent pendant la journée"
+        ]
+      },
+      {
+        "label": "Apnée modérée",
+        "range": "IAH 15-30",
+        "feelings": [
+          "Ronflement bruyant",
+          "Se réveiller en s’étouffant ou en haletant, ou un partenaire de lit voit votre respiration s’arrêter",
+          "Difficulté à rester endormi",
+          "Somnolence pendant la journée, difficulté à se concentrer",
+          "Maux de gorge, bouche sèche ou maux de tête le matin"
+        ]
+      },
+      {
+        "label": "Apnée sévère",
+        "range": "IAH > 30",
+        "feelings": [
+          "Ronflement bruyant",
+          "Se réveiller en s’étouffant ou en haletant, ou un partenaire de lit voit votre respiration s’arrêter",
+          "Difficulté à rester endormi",
+          "Somnolence pendant la journée, difficulté à se concentrer",
+          "Maux de gorge, bouche sèche ou maux de tête le matin"
+        ]
+      }
+    ],
+    "notes": [
+      "Pour une personne présentant des symptômes, un IAH de 5 ou plus suffit pour un diagnostic. Pour une personne sans symptômes, l’IAH doit être de 15 ou plus.",
+      "Les symptômes comptent ici si vous vous réveillez sans vous sentir reposé, si vous êtes somnolent ou fatigué le jour, si vous vous endormez sans le vouloir, si vous avez du mal à rester endormi ou si vous vous réveillez en étouffant ou à bout de souffle. Ils comptent aussi si la personne qui dort avec vous remarque des ronflements forts ou des pauses respiratoires.",
+      "Un diagnostic nécessite une étude du sommeil. Une étude d’une nuit à l’hôpital (polysomnographie) est préférable. Un test portable à domicile est pratique et moins cher, mais ne peut pas mesurer le sommeil réel, donc si le résultat est négatif et que vous présentez toujours des symptômes, vous avez besoin d’une polysomnographie."
+    ],
+    "devices": [
+      {
+        "name": "Enregistrement du sommeil (polysomnographie, PSG)",
+        "feature": "Surveillance pendant la nuit dans un centre du sommeil pour confirmer le diagnostic et évaluer sa gravité",
+        "notes": "Le test le plus complet, mais plus complexe et plus coûteux."
+      },
+      {
+        "name": "Test d’apnée du sommeil à domicile",
+        "feature": "Un appareil portable enregistre la fréquence cardiaque, l’oxygène dans le sang, l’effort respiratoire, la position du corps et le flux d’air par le nez.",
+        "notes": "Pratique et peu coûteux, mais il ne peut pas réellement mesurer le sommeil. Si vous présentez des symptômes et que le résultat est négatif, vous avez également besoin d’une polysomnographie."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Notifications d’apnée du sommeil",
+        "notes": "Utilise l’accéléromètre pour détecter les troubles respiratoires pendant le sommeil et marque chaque nuit comme « élevée » ou « non élevée ». Il analyse les données tous les 30 jours et suggère une possible apnée du sommeil modérée à sévère lorsque des nuits élevées continuent d’apparaître. Vous devez dormir avec la montre allumée pendant au moins 10 nuits tous les 30 jours. Il ne calcule pas d’IAH et ne peut pas diagnostiquer. Nécessite la série 9, Ultra 2 ou un modèle plus récent, ou SE 3 ; pour les personnes de 18 ans ou plus qui n’ont pas reçu de diagnostic. Ne pas recevoir de notification ne signifie pas que vous ne souffrez pas d’apnée du sommeil. Disponible en Chine continentale, où la page chinoise d’Apple l’appelle « alertes d’apnée du sommeil »."
+      }
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Obstructive Sleep Apnea",
+        "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea"
+      },
+      {
+        "title": "Apple Support: Sleep apnoea notifications on Apple Watch",
+        "url": "https://support.apple.com/en-gb/120031"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      }
+    ]
+  },
+  "body-weight": {
+    "name": "Poids et indice de masse corporelle (IMC)",
+    "unit": "kg ; IMC = poids (kg) ÷ taille (m)²",
+    "standard": "Les plages suivent les catégories d’IMC de la norme nationale de santé chinoise WS/T 428-2013, Critères de poids pour les adultes.",
+    "bands": [
+      {
+        "label": "Insuffisance pondérale",
+        "range": "IMC < 18,5",
+        "feelings": []
+      },
+      {
+        "label": "Poids normal",
+        "range": "18,5 ≤ IMC < 24,0",
+        "feelings": [
+          "Habituellement, rien que tu puisses ressentir"
+        ]
+      },
+      {
+        "label": "Surpoids",
+        "range": "24,0 ≤ IMC < 28,0",
+        "feelings": []
+      },
+      {
+        "label": "Obésité",
+        "range": "IMC ≥ 28,0",
+        "feelings": [
+          "Essoufflement",
+          "Difficulté à se déplacer",
+          "Se sentir très fatigué",
+          "Douleurs articulaires et dorsales",
+          "Ronflement",
+          "Mauvaise humeur"
+        ]
+      }
+    ],
+    "notes": [
+      "Le tour de taille suffit à repérer un excès de graisse autour du ventre (obésité abdominale), à partir de 90 cm chez les hommes et de 85 cm chez les femmes. Un tour de taille de 85 à 90 cm chez les hommes ou de 80 à 85 cm chez les femmes correspond à la catégorie qui précède l’obésité abdominale.",
+      "Où mesurer votre tour de taille : sur le côté de votre corps, sur la ligne descendant directement du milieu de l’aisselle, trouvez le point à mi-chemin entre le bas de votre côte la plus basse et le haut de votre os de la hanche. Mesurez directement autour de votre corps à cette hauteur.",
+      "Pour les personnes âgées de 80 ans et plus, la plage d’IMC appropriée est comprise entre 22,0 et 26,9 (WS/T 868-2025).",
+      "Les enfants, les adolescents et les femmes enceintes ont leurs propres normes et ne doivent pas utiliser les catégories d’IMC pour adultes.",
+      "Les seuils du NHS britannique pour les Chinois et les autres Asiatiques sont les suivants : un IMC de 23 à 27,4 correspond à un surpoids et un IMC de 27,5 ou plus correspond à l’obésité. Les groupes sur cette page utilisent le standard chinois."
+    ],
+    "devices": [
+      {
+        "name": "Pèse-personne",
+        "feature": "Mesure le poids corporel",
+        "notes": "Divisez votre poids par votre taille en mètres carrés pour obtenir votre IMC."
+      },
+      {
+        "name": "Ruban à mesurer",
+        "feature": "Mesure le tour de taille",
+        "notes": "Mesurez directement autour de votre taille à la position décrite ci-dessus."
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Health Commission health standards site: standards on healthy weight management (including WS/T 428-2013 Criteria of Weight for Adults)",
+        "url": "https://wsbz.nhc.gov.cn/wsbzw/upload/news/0c786e8e45394fdb9e471f02bf48cbcc.pdf"
+      },
+      {
+        "title": "NHS: Obesity",
+        "url": "https://www.nhs.uk/conditions/obesity/"
+      }
+    ]
+  }
+}
