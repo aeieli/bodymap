@@ -546,7 +546,7 @@
       ]
     },
     "definition": "胸に重いものがのしかかったり、帯でぎゅっと締め付けられたりするような重苦しい痛みです。痛みというより圧迫感・締め付け感・重だるさとして感じる人もいます。",
-    "mechanism": "心臓に血液を送る冠動脈が狭くなると、心臓の働きに必要な血液や酸素が十分に届かなくなります。血流が不足した心筋（虚血）はこのような痛みを起こします。心臓の痛み神経は脊髄の脇の神経節で腕やあごなどの神経と重なるため、左肩・腕の内側・あご・背中へ広がることがよくあります。安定狭心症では労作時に起きて数分続き、休むと治まります。心筋梗塞では痛みがより強く長く続き、安静にしてもニトログリセリンを舌下に含んでも治まりません。すぐに119番（救急車）に連絡してください。",
+    "mechanism": "心臓に血液を送る冠動脈が狭くなると、心臓の働きに必要な血液や酸素が十分に届かなくなります。血流が不足した心筋（虚血）はこのような痛みを起こします。心臓の痛み神経は脊髄の脇の神経節で腕やあごなどの神経と重なるため、左肩・腕の内側・あご・背中へ広がることがよくあります。安定狭心症では労作時に起きて数分続き、休むと治まります。突然の強い胸痛、安静にしても治まらない胸痛、胸の中央の圧迫感が2〜3分続く場合は、薬の効き目を待たず今すぐ119番。薬で痛みが軽くなっても、心筋梗塞を除外することはできません。",
     "examples": [
       "安定狭心症（動いたときに起き、数分続いて休むと治まる）",
       "心筋梗塞（より強く長く続き、休んでも治まらない）"
@@ -563,6 +563,10 @@
       {
         "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Unstable Angina)",
         "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      },
+      {
+        "title": "不安定狭心症（国立循環器病研究センター）",
+        "url": "https://www.ncvc.go.jp/coronary2/disease/unstable_angina/index.html"
       }
     ]
   },
@@ -576,7 +580,7 @@
       ]
     },
     "definition": "我慢できる程度の軽くぼんやりした痛みです。出たり引いたりすることもあれば、長く続くこともあります。",
-    "mechanism": "多くは内臓や深い組織から起こり、伝達の遅い細い神経線維で脳に運ばれます。じわっと鈍く続いて場所が特定しにくいのが特徴です。痛みが軽いからといって軽い病気とは限りません。発熱、体重減少、夜間に目が覚める痛み、吐血や血便、皮膚や白目が黄色くなる症状（黄疸）を伴う場合は早めに受診してください。",
+    "mechanism": "多くは内臓や深い組織から起こり、伝達の遅い細い神経線維で脳に運ばれます。じわっと鈍く続いて場所が特定しにくいのが特徴です。痛みが軽いからといって軽い病気とは限りません。発熱、体重減少、夜間に目が覚める痛み、皮膚や白目が黄色くなる症状（黄疸）を伴う場合は早めに受診してください。 血を吐いた、真っ黒な便が出た、便に血が混じった場合は今すぐ119番。",
     "examples": [
       "胃潰瘍・十二指腸潰瘍（お腹の上のほうのシクシクした痛みで、食事や制酸薬で和らぐことがある）",
       "過敏性腸症候群（繰り返す腹痛に、下痢や便秘など便通の変化を伴うことが多い）"
@@ -593,6 +597,10 @@
       {
         "title": "MSD Manual Consumer Version: Chronic Abdominal Pain and Recurring Abdominal Pain",
         "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/chronic-abdominal-pain-and-recurring-abdominal-pain"
+      },
+      {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
       }
     ]
   },

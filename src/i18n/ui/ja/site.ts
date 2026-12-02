@@ -17,7 +17,7 @@ export const site: Dict['site'] = {
     kinds: { symptom: '症状', disease: '病気', pain: '痛み辞典' },
     empty: '「{text}」は見つかりませんでした。どのあたりに症状がありますか？「右下腹部の痛み」のように部位を添えて検索するか、人体図でその部位を選んでください。',
     unavailable: '検索を一時的に利用できません。もう一度お試しください。',
-    bloodPressure: '血圧 {reading} · 診察室の区分：{band}',
+    bloodPressure: '血圧 {reading} · 診察室血圧（高血圧の区分）：{band}。低血圧の危険度は判定できません。普段より著しく低く、意識がおかしい、失神した場合は119番。',
   },
   links: {
     symptoms: 'よくある症状',
