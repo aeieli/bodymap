@@ -12,10 +12,10 @@ export const vital: Dict['vital'] = {
   measuresDirectly: (devices) => `Lo mide: ${devices}`,
   hintOnly: (devices) => `Solo orienta: ${devices}`,
   index: {
-    title: 'Mediciones de salud: presión arterial, pulso y SpO2',
+    title: 'Mediciones de salud: tensión arterial, pulso y SpO₂',
     description:
-      'Consulte los valores normales de presión arterial, pulso, oxígeno, temperatura y azúcar en sangre, cómo se sienten los cambios y cómo medirlos.',
-    lede: '¿Se nota cuando sube la presión arterial? ¿Puede detectarlo un reloj?',
+      'Consulte los valores normales de tensión arterial, pulso, oxígeno, temperatura y azúcar en sangre, cómo se sienten los cambios y cómo medirlos.',
+    lede: '¿Se nota cuando sube la tensión arterial? ¿Puede detectarlo un reloj?',
     bandCount: (count) => `${count} rangos`,
     bandTitle: (label, range) => `${label}: ${range}`,
     bandHidden: (label, severity) => `${label} (${lower(severity)})`,
@@ -37,11 +37,11 @@ export const vital: Dict['vital'] = {
     feltIn: (where) => `Dónde se siente: ${where}`,
     nothingFelt: 'En este rango normalmente no se nota nada',
     check: {
-      heading: 'Revise su lectura',
+      heading: 'Compare su lectura con los rangos de tensión en consulta',
       top: 'Número de arriba (presión sistólica)',
       bottom: 'Número de abajo (presión diastólica)',
-      result: '{reading} corresponde a {band}',
-      split: 'Los números caen en rangos distintos. Cuente el rango más alto.',
+      result: '{reading} en la clasificación de tensión en consulta: {band}',
+      split: 'Las dos cifras caen en categorías distintas. Se aplica la más alta.',
       invalid: 'Use números enteros. El de arriba debe estar entre 60 y 300 y ser mayor que el de abajo, que debe estar entre 30 y 200.',
     },
   },

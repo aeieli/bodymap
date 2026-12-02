@@ -8,7 +8,7 @@ export const about: Dict['about'] = {
     'Conozca quién hace BodyMap, qué fuentes médicas usa Safafish, cómo se preparan y revisan las páginas y cómo avisarnos si encuentra un error.',
   heading: 'Sobre BodyMap',
   intro:
-    'BodyMap muestra el dolor y otras molestias en un cuerpo en 3D. Puede conocer las causas comunes, a qué especialidad acudir, qué pruebas suelen pedir y cuándo buscar atención urgente. Es información de salud y no sustituye el diagnóstico de un médico.',
+    'BodyMap muestra el dolor y otras molestias en un cuerpo en 3D. Puede conocer las causas comunes, a quién consultar en el centro de salud, qué pruebas suelen pedir y cuándo buscar atención urgente. Es información de salud y no sustituye el diagnóstico de un médico.',
   who: {
     heading: 'Quién lo hace',
     before: 'BodyMap es un proyecto de ',
@@ -20,14 +20,14 @@ export const about: Dict['about'] = {
     sources: {
       lead: 'Partimos de las fuentes. ',
       before:
-        'Las fichas de afecciones, tipos de dolor y mediciones se basan en fuentes médicas publicadas. Usamos sobre todo las páginas de salud del Servicio Nacional de Salud (NHS) del Reino Unido y el Manual MSD para el público general, en inglés, y también fuentes como la Asociación Estadounidense del Corazón y MedlinePlus. Cada ficha cita sus referencias al final. Puede consultar ',
+        'Para la orientación en España consultamos a los servicios públicos de salud, al Ministerio de Sanidad y a las sociedades médicas españolas. Para la información clínica general también usamos fuentes como el Manual MSD, MedlinePlus y el NHS. Cada ficha cita sus referencias. Puede consultar ',
       link: 'la lista completa de fuentes',
       after: ' en una sola página.',
     },
     steps: [
       {
         lead: 'Escribimos con nuestras propias palabras. ',
-        text: 'Reescribimos el texto de las fuentes con palabras cotidianas y sólo después añadimos términos médicos como detalle adicional. Un programa compara el texto en chino, frase por frase, con las fuentes en chino que cita. Si una frase coincide en 16 caracteres seguidos o más, la detectamos y la reescribimos.',
+        text: 'Usamos palabras cotidianas y explicamos los términos médicos que puede ver en consulta, en un prospecto o en un informe.',
       },
       care.copy.organization,
       {
@@ -54,14 +54,14 @@ export const about: Dict['about'] = {
     items: [
       'Este sitio le ayuda a entender problemas de salud comunes. Evite usarlo para diagnosticarse. Para un diagnóstico, consulte a un médico.',
       'El mismo síntoma puede tener muchas causas. Este sitio solo cubre algunas de las más comunes. Otras causas también son posibles.',
-      'Si tiene señales de alarma o cree que es grave, llame a emergencias o vaya de inmediato al servicio de urgencias más cercano. Busque ayuda antes de consultar en internet.',
-      'Siga las indicaciones de su médico sobre medicamentos, pruebas y tratamiento. Las mediciones de tensiómetros, oxímetros y relojes en casa solo sirven de orientación.',
+      'Si tiene señales de alarma o cree que es grave, llame al 112 o vaya de inmediato al servicio de urgencias más cercano. Busque ayuda antes de consultar en internet.',
+      'Siga las indicaciones de su médico sobre medicamentos, pruebas y tratamiento. Las mediciones de tensiómetros, pulsioxímetros y relojes en casa solo sirven de orientación.',
     ],
   },
   contact: {
     heading: 'Contacto',
     before: 'Si encuentra un error o algo cuesta entenderse, escriba a ',
-    after: ' e incluya la dirección de la página y lo que notó. Si se siente mal, acuda a un hospital. Las consultas de salud personal requieren atención médica.',
+    after: ' e incluya la dirección de la página y lo que notó. Si necesita una consulta, contacte con su centro de salud. Si es una emergencia, llame al 112.',
   },
   model: {
     before: 'El cuerpo 3D de estas páginas está adaptado de los modelos de anatomía abierta Z-Anatomy y BodyParts3D. Consulte las licencias y los créditos en ',

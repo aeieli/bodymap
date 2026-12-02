@@ -14,12 +14,12 @@ export const site: Dict['site'] = {
   search: {
     label: 'Buscar síntomas o afecciones',
     placeholder: 'Buscar síntomas',
-    menuPlaceholder: 'Escriba un síntoma, por ejemplo, dolor de panza abajo a la derecha',
+    menuPlaceholder: 'Escriba un síntoma, por ejemplo, dolor de tripa abajo a la derecha',
     results: 'Resultados de la búsqueda',
     kinds: { symptom: 'Síntoma', disease: 'Afección', pain: 'Diccionario del dolor' },
     empty: 'No encontramos resultados para «{text}». Pruebe otras palabras o toque la zona del cuerpo.',
     unavailable: 'La búsqueda no está disponible en este momento. Vuelva a intentarlo.',
-    bloodPressure: 'Presión arterial {reading} · {band}',
+    bloodPressure: 'Tensión arterial {reading} · {band}',
   },
   links: {
     symptoms: 'Síntomas comunes',

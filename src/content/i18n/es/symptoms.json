@@ -2,6 +2,8 @@
   "headache": {
     "name": "Dolor de cabeza",
     "aliases": [
+      "dolor de cabeza que no se va",
+      "me va a estallar la cabeza",
       "me duele la cabeza",
       "dolor de cabeza fuerte",
       "cefalea",
@@ -12,6 +14,9 @@
   "chest-pain": {
     "name": "Dolor de pecho",
     "aliases": [
+      "pinchazo en el pecho",
+      "opresión en el pecho",
+      "presión en el pecho",
       "me duele el pecho",
       "dolor en el pecho",
       "punzada en el pecho",
@@ -22,19 +27,24 @@
   "epigastric-pain": {
     "name": "Dolor en la boca del estómago (dolor en la parte alta del abdomen)",
     "aliases": [
+      "ardor de estómago",
+      "acidez",
+      "dolor en la boca del estómago después de comer",
       "me duele la boca del estómago",
       "dolor de estómago",
-      "dolor de panza arriba",
+      "dolor de tripa arriba",
       "dolor de barriga arriba",
-      "dolor debajo del esternón"
+      "dolor debajo del esternón",
+      "dolor de panza arriba"
     ]
   },
   "ruq-pain": {
     "name": "Dolor en la parte alta derecha del abdomen",
     "aliases": [
       "dolor debajo de las costillas del lado derecho",
-      "dolor de panza arriba a la derecha",
-      "me duele el lado derecho de la barriga"
+      "dolor de tripa arriba a la derecha",
+      "me duele el lado derecho de la barriga",
+      "dolor de panza arriba a la derecha"
     ]
   },
   "periumbilical-pain": {
@@ -42,20 +52,25 @@
     "aliases": [
       "me duele el ombligo",
       "dolor de barriga cerca del ombligo",
+      "dolor de tripa en medio",
       "dolor de panza en medio"
     ]
   },
   "rlq-pain": {
     "name": "Dolor en la parte baja derecha del abdomen",
     "aliases": [
-      "dolor de panza abajo a la derecha",
+      "dolor en la tripa abajo a la derecha",
+      "dolor en el lado derecho de la tripa",
+      "¿es apendicitis?",
+      "dolor de tripa abajo a la derecha",
       "dolor en el vientre del lado derecho",
-      "dolor en la barriga abajo a la derecha"
+      "dolor en la barriga abajo a la derecha",
+      "dolor de panza abajo a la derecha"
     ],
     "safety": {
       "redFlags": [
-        "Puede que esté embarazada (aunque no se haya hecho una prueba o no esté segura) y tenga dolor en la parte baja de un lado del vientre, especialmente con sangrado vaginal, mareos o desmayos: acuda ya a urgencias. Puede ser un embarazo que crece fuera del útero (embarazo ectópico)",
-        "Dolor repentino e intenso en la parte baja de un lado del abdomen con vómitos: puede ser un ovario torcido (torsión ovárica), lo que también es una emergencia. Acuda ahora al servicio de urgencias."
+        "Si puede estar embarazada y le duele un lado de la parte baja del abdomen, vaya a urgencias de inmediato, especialmente si hay sangrado vaginal, mareo o desmayo. Puede ser un embarazo ectópico, incluso si aún no se ha hecho una prueba. Si hay desmayo, dolor muy intenso o no puede trasladarse con seguridad, llame al 112.",
+        "Dolor repentino e intenso en un lado de la parte baja del abdomen, sobre todo con náuseas o vómitos. Puede ser una torsión ovárica. Vaya a urgencias de inmediato. Llame al 112 si no puede trasladarse con seguridad."
       ],
       "sources": [
         {
@@ -68,10 +83,7 @@
         }
       ],
       "review": [
-        "2026-12 安全修订：本站没有宫外孕和卵巢扭转这两种病，下腹痛的症状页只从已收录的肠道和泌尿病汇总急诊信号，漏掉了这两种急症，所以写在症状上。",
-        "第 1 条：NHS 异位妊娠页写一侧下腹痛、阴道出血、肩尖痛等，可能怀孕时联系全科医生或 111（即使验孕不是阳性）；突然剧痛伴头晕、晕倒、脸色苍白可能是输卵管破裂，打 999。healthdirect 写肚子痛又可能怀孕时去急诊。本站统一写“马上去急诊”，比 NHS 的 111 更急，是编辑判断，请医生确认。",
-        "第 2 条：healthdirect 卵巢扭转页写卵巢扭转是急症，突然剧烈下腹或盆腔痛、尤其伴恶心呕吐时打 000 或直接去急诊。",
-        "加在左下腹痛、右下腹痛、下腹痛和经期腹痛四个症状上：宫外孕的出血和痛容易被当成来月经。"
+        "Revisar las indicaciones de urgencias por un posible embarazo ectópico o torsión ovárica, causas que aún no tienen ficha propia."
       ]
     }
   },
@@ -80,13 +92,14 @@
     "aliases": [
       "dolor de vientre bajo",
       "dolor en el bajo vientre",
-      "dolor de panza abajo",
-      "dolor de barriga abajo"
+      "dolor de tripa abajo",
+      "dolor de barriga abajo",
+      "dolor de panza abajo"
     ],
     "safety": {
       "redFlags": [
-        "Puede que esté embarazada (aunque no se haya hecho una prueba o no esté segura) y tenga dolor en la parte baja de un lado del vientre, especialmente con sangrado vaginal, mareos o desmayos: acuda ya a urgencias. Puede ser un embarazo que crece fuera del útero (embarazo ectópico)",
-        "Dolor repentino e intenso en la parte baja de un lado del abdomen con vómitos: puede ser un ovario torcido (torsión ovárica), lo que también es una emergencia. Acuda ahora al servicio de urgencias."
+        "Si puede estar embarazada y le duele un lado de la parte baja del abdomen, vaya a urgencias de inmediato, especialmente si hay sangrado vaginal, mareo o desmayo. Puede ser un embarazo ectópico, incluso si aún no se ha hecho una prueba. Si hay desmayo, dolor muy intenso o no puede trasladarse con seguridad, llame al 112.",
+        "Dolor repentino e intenso en un lado de la parte baja del abdomen, sobre todo con náuseas o vómitos. Puede ser una torsión ovárica. Vaya a urgencias de inmediato. Llame al 112 si no puede trasladarse con seguridad."
       ],
       "sources": [
         {
@@ -99,16 +112,15 @@
         }
       ],
       "review": [
-        "2026-12 安全修订：本站没有宫外孕和卵巢扭转这两种病，下腹痛的症状页只从已收录的肠道和泌尿病汇总急诊信号，漏掉了这两种急症，所以写在症状上。",
-        "第 1 条：NHS 异位妊娠页写一侧下腹痛、阴道出血、肩尖痛等，可能怀孕时联系全科医生或 111（即使验孕不是阳性）；突然剧痛伴头晕、晕倒、脸色苍白可能是输卵管破裂，打 999。healthdirect 写肚子痛又可能怀孕时去急诊。本站统一写“马上去急诊”，比 NHS 的 111 更急，是编辑判断，请医生确认。",
-        "第 2 条：healthdirect 卵巢扭转页写卵巢扭转是急症，突然剧烈下腹或盆腔痛、尤其伴恶心呕吐时打 000 或直接去急诊。",
-        "加在左下腹痛、右下腹痛、下腹痛和经期腹痛四个症状上：宫外孕的出血和痛容易被当成来月经。"
+        "Revisar las indicaciones de urgencias por un posible embarazo ectópico o torsión ovárica, causas que aún no tienen ficha propia."
       ]
     }
   },
   "flank-pain": {
     "name": "Dolor en el costado",
     "aliases": [
+      "dolor de riñones",
+      "me duelen los riñones",
       "me duele el costado",
       "dolor al lado de la cintura",
       "dolor en la zona del riñón",
@@ -118,6 +130,12 @@
   "low-back-pain": {
     "name": "Dolor en la espalda baja",
     "aliases": [
+      "dolor de riñones",
+      "me duelen los riñones",
+      "lumbago",
+      "lumbalgia",
+      "ciática",
+      "me he quedado enganchado",
       "me duele la espalda baja",
       "dolor lumbar",
       "dolor de lumbago",
@@ -128,6 +146,8 @@
   "upper-back-pain": {
     "name": "Dolor en la parte alta de la espalda",
     "aliases": [
+      "dolor entre las paletillas",
+      "dolor de espalda alta",
       "dolor entre los omóplatos",
       "dolor entre las paletas",
       "me duele la espalda arriba",
@@ -163,6 +183,8 @@
   "leg-pain": {
     "name": "Dolor de pierna",
     "aliases": [
+      "dolor en el gemelo",
+      "dolor de piernas",
       "me duele la pierna",
       "dolor en la pantorrilla",
       "dolor en el muslo"
@@ -172,6 +194,10 @@
   "joint-pain": {
     "name": "Dolor de articulaciones",
     "aliases": [
+      "dolor de huesos",
+      "reúma",
+      "reuma",
+      "artrosis",
       "me duelen las articulaciones",
       "dolor articular",
       "dolor de coyunturas"
@@ -189,6 +215,8 @@
   "face-pain": {
     "name": "Dolor en la cara",
     "aliases": [
+      "dolor de muelas",
+      "dolor de mandíbula",
       "me duele la cara",
       "dolor facial",
       "dolor en la mejilla",
@@ -215,8 +243,8 @@
     "msd": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-vaginal-bleeding/menstrual-cramps",
     "safety": {
       "redFlags": [
-        "Puede que esté embarazada (aunque no se haya hecho una prueba o no esté segura) y tenga dolor en la parte baja de un lado del vientre, especialmente con sangrado vaginal, mareos o desmayos: acuda ya a urgencias. Puede ser un embarazo que crece fuera del útero (embarazo ectópico)",
-        "Dolor repentino e intenso en la parte baja de un lado del abdomen con vómitos: puede ser un ovario torcido (torsión ovárica), lo que también es una emergencia. Acuda ahora al servicio de urgencias."
+        "Si puede estar embarazada y le duele un lado de la parte baja del abdomen, vaya a urgencias de inmediato, especialmente si hay sangrado vaginal, mareo o desmayo. Puede ser un embarazo ectópico, incluso si aún no se ha hecho una prueba. Si hay desmayo, dolor muy intenso o no puede trasladarse con seguridad, llame al 112.",
+        "Dolor repentino e intenso en un lado de la parte baja del abdomen, sobre todo con náuseas o vómitos. Puede ser una torsión ovárica. Vaya a urgencias de inmediato. Llame al 112 si no puede trasladarse con seguridad."
       ],
       "sources": [
         {
@@ -229,10 +257,7 @@
         }
       ],
       "review": [
-        "2026-12 安全修订：本站没有宫外孕和卵巢扭转这两种病，下腹痛的症状页只从已收录的肠道和泌尿病汇总急诊信号，漏掉了这两种急症，所以写在症状上。",
-        "第 1 条：NHS 异位妊娠页写一侧下腹痛、阴道出血、肩尖痛等，可能怀孕时联系全科医生或 111（即使验孕不是阳性）；突然剧痛伴头晕、晕倒、脸色苍白可能是输卵管破裂，打 999。healthdirect 写肚子痛又可能怀孕时去急诊。本站统一写“马上去急诊”，比 NHS 的 111 更急，是编辑判断，请医生确认。",
-        "第 2 条：healthdirect 卵巢扭转页写卵巢扭转是急症，突然剧烈下腹或盆腔痛、尤其伴恶心呕吐时打 000 或直接去急诊。",
-        "加在左下腹痛、右下腹痛、下腹痛和经期腹痛四个症状上：宫外孕的出血和痛容易被当成来月经。"
+        "Revisar las indicaciones de urgencias por un posible embarazo ectópico o torsión ovárica, causas que aún no tienen ficha propia."
       ]
     }
   },
@@ -248,6 +273,10 @@
   "fever": {
     "name": "Fiebre",
     "aliases": [
+      "febrícula",
+      "tengo décimas",
+      "tengo unas décimas",
+      "fiebre que no baja",
       "tengo fiebre",
       "temperatura alta",
       "calentura",
@@ -258,6 +287,9 @@
   "fatigue": {
     "name": "Cansancio (fatiga)",
     "aliases": [
+      "estoy agotado",
+      "sin fuerzas",
+      "cansancio que no se va",
       "me siento sin energía",
       "cansancio extremo",
       "fatiga",
@@ -276,6 +308,8 @@
   "dizziness": {
     "name": "Mareo",
     "aliases": [
+      "me da vueltas la cabeza",
+      "flojera",
       "me mareo",
       "me siento mareado",
       "aturdimiento",
@@ -306,6 +340,8 @@
   "confusion": {
     "name": "Confusión repentina",
     "aliases": [
+      "está desorientado",
+      "dice cosas sin sentido",
       "desorientación repentina",
       "confusión de repente",
       "no sabe dónde está"
@@ -331,6 +367,8 @@
   "cough": {
     "name": "Tos",
     "aliases": [
+      "tos con flemas",
+      "tos que no se quita",
       "tengo tos",
       "tos seca",
       "tos con flema",
@@ -341,6 +379,8 @@
   "shortness-of-breath": {
     "name": "Falta de aire",
     "aliases": [
+      "me ahogo",
+      "sensación de ahogo",
       "me falta el aire",
       "no puedo respirar bien",
       "me cuesta respirar",
@@ -372,6 +412,9 @@
   "palpitations": {
     "name": "Palpitaciones",
     "aliases": [
+      "taquicardia",
+      "el corazón me va a mil",
+      "arritmia",
       "siento que el corazón se me acelera",
       "corazón acelerado",
       "latidos fuertes",
@@ -382,6 +425,9 @@
   "nausea-vomiting": {
     "name": "Náuseas y vómitos",
     "aliases": [
+      "tengo ganas de devolver",
+      "estómago revuelto",
+      "mareo con vómitos",
       "ganas de vomitar",
       "tengo náuseas",
       "estoy vomitando",
@@ -403,11 +449,14 @@
   "bloating": {
     "name": "Hinchazón abdominal",
     "aliases": [
-      "panza hinchada",
+      "tripa hinchada",
+      "hinchazón de tripa",
+      "estoy hinchado",
       "barriga hinchada",
       "vientre inflamado",
       "distensión abdominal",
-      "gases"
+      "gases",
+      "panza hinchada"
     ],
     "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion"
   },
@@ -507,6 +556,7 @@
   "blurred-vision": {
     "name": "Visión borrosa",
     "aliases": [
+      "veo nublado",
       "veo borroso",
       "vista nublada",
       "no veo bien",
@@ -684,20 +734,28 @@
   "stiffness": {
     "name": "Rigidez y dificultad para moverse",
     "aliases": [
+      "me levanto agarrotado",
+      "anquilosado",
+      "rigidez por la mañana",
       "me cuesta moverme",
       "articulaciones rígidas",
-      "me levanto entumido",
-      "rigidez al despertar"
+      "me levanto entumecido",
+      "rigidez al despertar",
+      "me levanto entumido"
     ]
   },
   "numbness": {
     "name": "Entumecimiento u hormigueo en manos o pies",
     "aliases": [
+      "hormigueo en las manos",
+      "tengo la mano dormida",
+      "acorchamiento",
       "se me duermen las manos",
       "se me duermen los pies",
       "hormigueo en dedos",
-      "manos entumidas",
-      "adormecimiento"
+      "manos entumecidas",
+      "adormecimiento",
+      "manos entumidas"
     ],
     "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/numbness"
   },
@@ -733,6 +791,9 @@
   "poor-sleep": {
     "name": "Dormir mal",
     "aliases": [
+      "no pego ojo",
+      "insomnio",
+      "me despierto cansado",
       "duermo mal",
       "me despierto mucho de noche",
       "sueño poco reparador",
@@ -765,8 +826,9 @@
     "name": "Dolor en la parte alta izquierda del abdomen",
     "aliases": [
       "dolor debajo de las costillas izquierdas",
-      "dolor de panza arriba a la izquierda",
-      "dolor arriba del vientre del lado izquierdo"
+      "dolor de tripa arriba a la izquierda",
+      "dolor arriba del vientre del lado izquierdo",
+      "dolor de panza arriba a la izquierda"
     ]
   },
   "groin-lump": {
@@ -814,14 +876,15 @@
   "llq-pain": {
     "name": "Dolor en la parte baja izquierda del abdomen",
     "aliases": [
-      "dolor de panza abajo a la izquierda",
+      "dolor de tripa abajo a la izquierda",
       "dolor en el bajo vientre del lado izquierdo",
-      "dolor de barriga abajo a la izquierda"
+      "dolor de barriga abajo a la izquierda",
+      "dolor de panza abajo a la izquierda"
     ],
     "safety": {
       "redFlags": [
-        "Puede que esté embarazada (aunque no se haya hecho una prueba o no esté segura) y tenga dolor en la parte baja de un lado del vientre, especialmente con sangrado vaginal, mareos o desmayos: acuda ya a urgencias. Puede ser un embarazo que crece fuera del útero (embarazo ectópico)",
-        "Dolor repentino e intenso en la parte baja de un lado del abdomen con vómitos: puede ser un ovario torcido (torsión ovárica), lo que también es una emergencia. Acuda ahora al servicio de urgencias."
+        "Si puede estar embarazada y le duele un lado de la parte baja del abdomen, vaya a urgencias de inmediato, especialmente si hay sangrado vaginal, mareo o desmayo. Puede ser un embarazo ectópico, incluso si aún no se ha hecho una prueba. Si hay desmayo, dolor muy intenso o no puede trasladarse con seguridad, llame al 112.",
+        "Dolor repentino e intenso en un lado de la parte baja del abdomen, sobre todo con náuseas o vómitos. Puede ser una torsión ovárica. Vaya a urgencias de inmediato. Llame al 112 si no puede trasladarse con seguridad."
       ],
       "sources": [
         {
@@ -834,10 +897,7 @@
         }
       ],
       "review": [
-        "2026-12 安全修订：本站没有宫外孕和卵巢扭转这两种病，下腹痛的症状页只从已收录的肠道和泌尿病汇总急诊信号，漏掉了这两种急症，所以写在症状上。",
-        "第 1 条：NHS 异位妊娠页写一侧下腹痛、阴道出血、肩尖痛等，可能怀孕时联系全科医生或 111（即使验孕不是阳性）；突然剧痛伴头晕、晕倒、脸色苍白可能是输卵管破裂，打 999。healthdirect 写肚子痛又可能怀孕时去急诊。本站统一写“马上去急诊”，比 NHS 的 111 更急，是编辑判断，请医生确认。",
-        "第 2 条：healthdirect 卵巢扭转页写卵巢扭转是急症，突然剧烈下腹或盆腔痛、尤其伴恶心呕吐时打 000 或直接去急诊。",
-        "加在左下腹痛、右下腹痛、下腹痛和经期腹痛四个症状上：宫外孕的出血和痛容易被当成来月经。"
+        "Revisar las indicaciones de urgencias por un posible embarazo ectópico o torsión ovárica, causas que aún no tienen ficha propia."
       ]
     }
   },

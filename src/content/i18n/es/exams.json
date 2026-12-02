@@ -4,7 +4,7 @@
     "plain": "El médico le pregunta acerca de sus síntomas, luego observa, escucha, presiona y mueve la zona afectada. Muchas condiciones se pueden juzgar de esta manera y es posible que no necesite ninguna prueba con el equipo."
   },
   "blood-routine": {
-    "name": "Hemograma completo (biometría hemática)",
+    "name": "Hemograma completo",
     "plain": "Se extrae un tubo de sangre para contar los glóbulos rojos, los glóbulos blancos y las plaquetas y detectar infección o anemia."
   },
   "blood-biochemistry": {
@@ -12,8 +12,8 @@
     "plain": "Se extrae un tubo de sangre para comprobar la función hepática, la función renal, las grasas (lípidos) en la sangre, los electrolitos y otros marcadores."
   },
   "blood-glucose": {
-    "name": "Azúcar en sangre y HbA1c",
-    "plain": "El azúcar en sangre se mide a partir de una muestra de sangre extraída después de un ayuno o después de una bebida azucarada. HbA1c muestra el nivel promedio de azúcar en sangre durante los últimos 2 a 3 meses."
+    "name": "Glucosa en sangre y hemoglobina glucosilada (HbA1c)",
+    "plain": "La glucosa se mide en una muestra de sangre en ayunas o después de una bebida con glucosa. En España se expresa en mg/dL. La HbA1c refleja el nivel medio de glucosa de los últimos 2 a 3 meses."
   },
   "uric-acid": {
     "name": "Ácido úrico en sangre",
@@ -80,15 +80,15 @@
     "plain": "Se pasa un tubo delgado (catéter) desde una arteria en la muñeca o la ingle hasta el corazón. Se inyecta un medio de contraste y se toman imágenes de rayos X. Si es necesario, se puede colocar un stent durante el mismo procedimiento."
   },
   "office-bp": {
-    "name": "Medición de la presión arterial en consulta y en casa",
-    "plain": "Su presión arterial se mide varias veces durante varios días, en la clínica y en casa, y se utiliza el promedio para decidir si tiene presión arterial alta."
+    "name": "Medición de la tensión arterial en consulta y en casa",
+    "plain": "El equipo sanitario repite la medición de la tensión en consulta y puede confirmarla con un promedio de varias tomas en casa o con un monitor ambulatorio."
   },
   "ambulatory-bp": {
-    "name": "Monitoreo ambulatorio de presión arterial de 24 horas",
-    "plain": "Usted lleva un brazalete que se infla solo durante todo un día. Registra su presión arterial durante el día y la noche."
+    "name": "Monitorización de la tensión arterial 24 horas (MAPA)",
+    "plain": "Llevará un manguito que se infla solo a intervalos durante todo un día para registrar la tensión arterial de día y de noche."
   },
   "leg-vein-ultrasound": {
-    "name": "Ultrasonido de las venas de la pierna",
+    "name": "Ecografía de las venas de la pierna",
     "plain": "Una ecografía que examina las venas profundas de las piernas en busca de coágulos de sangre."
   },
   "aortic-cta": {
@@ -128,7 +128,7 @@
     "plain": "Se pasa un tubo delgado a través de la nariz hasta el esófago y se deja allí durante un día. Registra con qué frecuencia y durante cuánto tiempo vuelve a subir el ácido del estómago."
   },
   "abdominal-ultrasound": {
-    "name": "Ultrasonido abdominal",
+    "name": "Ecografía abdominal",
     "plain": "Una ecografía del hígado, la vesícula biliar, el páncreas, el bazo y otros órganos del abdomen. Es la primera opción para encontrar cálculos biliares."
   },
   "abdominal-ct": {
@@ -184,7 +184,7 @@
     "plain": "El médico le ayuda a recostarse rápidamente con la cabeza girada hacia un lado, para comprobar si esto le produce vértigo y los típicos movimientos bruscos de los ojos."
   },
   "thyroid-ultrasound": {
-    "name": "Ultrasonido de tiroides",
+    "name": "Ecografía de tiroides",
     "plain": "Una ecografía de la tiroides que muestra su tamaño, su flujo sanguíneo y cualquier nódulo (bulto)."
   },
   "thyroid-uptake": {
@@ -193,7 +193,7 @@
   },
   "sleep-study": {
     "name": "Estudio del sueño",
-    "plain": "Usted duerme una noche con sensores en su cuerpo que registran su respiración, oxígeno en sangre y sueño. El resultado muestra cuántas veces por hora se detiene la respiración."
+    "plain": "Durante el sueño, unos sensores registran la respiración y el oxígeno en sangre. La polisomnografía mide también la actividad cerebral. Con la poligrafía respiratoria o la polisomnografía se calcula cuántas veces por hora se detiene o disminuye la respiración."
   },
   "eye-pressure": {
     "name": "Prueba de presión ocular (tonometría)",
@@ -220,7 +220,7 @@
     "plain": "Una tomografía computarizada que muestra si los senos nasales retienen líquido o están bloqueados. Se utiliza principalmente cuando el tratamiento no ha funcionado durante mucho tiempo o cuando se planea una cirugía."
   },
   "pelvic-ultrasound": {
-    "name": "Ultrasonido pélvico",
+    "name": "Ecografía pélvica",
     "plain": "Una ecografía realizada a través del abdomen o la vagina, para observar el útero y los ovarios en busca de fibromas, quistes o endometriosis."
   },
   "esr-crp": {
@@ -252,7 +252,7 @@
     "plain": "Una tomografía computarizada después de inyectar un tinte en una vena, para observar los vasos sanguíneos del cerebro y el cuello en busca de un bulto (aneurisma), un estrechamiento o vasos anormales."
   },
   "breast-ultrasound": {
-    "name": "Ultrasonido mamario",
+    "name": "Ecografía mamaria",
     "plain": "Una ecografía de la mama para buscar un bulto, líquido o un absceso. No utiliza radiación."
   },
   "hepatitis-serology": {
@@ -260,7 +260,7 @@
     "plain": "Un análisis de sangre para detectar antígenos o anticuerpos de la hepatitis A, B, C, E y otros virus, para saber qué hepatitis es y si la infección es nueva o antigua."
   },
   "scrotal-ultrasound": {
-    "name": "Ultrasonido escrotal",
+    "name": "Ecografía escrotal",
     "plain": "Una ecografía de los testículos y el escroto para comprobar el flujo sanguíneo y buscar líquido o bultos."
   },
   "temporal-artery-ultrasound": {

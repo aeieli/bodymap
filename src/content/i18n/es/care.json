@@ -7,8 +7,21 @@
       "label": "Médico de familia",
       "department": "general-practice"
     },
+    "primary-care": {
+      "label": "Médico de familia o pediatra",
+      "department": "general-practice"
+    },
+    "maternity-care": {
+      "label": "Médico de familia o matrona",
+      "department": "general-practice"
+    },
     "pharmacist": {
-      "label": "Farmacéutico"
+      "label": "Farmacia o médico de familia",
+      "department": "general-practice"
+    },
+    "pharmacist-or-paediatrician": {
+      "label": "Farmacia o centro de salud",
+      "department": "general-practice"
     },
     "ambulance": {
       "label": "Emergencias",
@@ -18,50 +31,52 @@
   },
   "departmentLabels": {
     "emergency": "Urgencias",
-    "fever-clinic": "Consulta para pacientes con fiebre",
-    "general-practice": "Medicina general",
+    "fever-clinic": "Consulta específica para la fiebre",
+    "general-practice": "Medicina de Familia",
     "cardiology": "Cardiología",
     "respiratory": "Neumología",
-    "gastroenterology": "Gastroenterología",
+    "gastroenterology": "Aparato Digestivo",
     "neurology": "Neurología",
     "endocrinology": "Endocrinología",
-    "nephrology": "Nefrología (riñones)",
-    "hematology": "Hematología (sangre)",
+    "nephrology": "Nefrología",
+    "hematology": "Hematología",
     "rheumatology": "Reumatología",
-    "general-surgery": "Cirugía general",
-    "hepatobiliary-surgery": "Cirugía de hígado y vesícula biliar",
-    "vascular-surgery": "Cirugía vascular",
+    "general-surgery": "Cirugía General",
+    "hepatobiliary-surgery": "Cirugía hepatobiliar (Cirugía General)",
+    "vascular-surgery": "Cirugía Vascular",
     "urology": "Urología",
-    "orthopedics": "Traumatología y ortopedia",
-    "spine-surgery": "Cirugía de columna",
-    "pain-management": "Clínica del dolor",
+    "orthopedics": "Traumatología",
+    "spine-surgery": "Cirugía de columna (Traumatología o Neurocirugía)",
+    "pain-management": "Unidad del Dolor",
     "rehabilitation": "Rehabilitación",
-    "dermatology": "Dermatología (piel)",
+    "dermatology": "Dermatología",
     "gynecology": "Ginecología",
-    "ophthalmology": "Oftalmología (ojos)",
-    "ent": "Otorrinolaringología (oído, nariz y garganta)"
+    "ophthalmology": "Oftalmología",
+    "ent": "Otorrinolaringología"
   },
-  "unavailableDepartments": [],
+  "unavailableDepartments": [
+    "fever-clinic"
+  ],
   "labels": {
-    "start": "A quién acudir primero",
-    "specialties": "Especialidades implicadas",
-    "referral": "Con derivación",
+    "start": "Primer contacto",
+    "specialties": "Especialidades",
+    "referral": "Derivación",
     "direct": "Acceso directo",
-    "unavailable": "Este servicio no existe en el país"
+    "unavailable": "Su centro de salud atiende la fiebre en España"
   },
   "copy": {
-    "footer": "Información de salud, sin fines de diagnóstico. Si nota señales de alarma, llame de inmediato a emergencias ({emergencyNumber} en España, 911 en México y gran parte de América Latina).",
-    "urgentAction": "Vaya a urgencias de inmediato o llame a emergencias ({emergencyNumber} en España, 911 en México y gran parte de América Latina).",
-    "directoryIntro": "La lista refleja cómo se organizan las consultas externas en los hospitales de China continental. Varias especialidades pueden atender el mismo problema. Cada ficha indica si es la primera opción o una alternativa.",
+    "footer": "Información de salud. Si hay una emergencia, llame al {emergencyNumber}.",
+    "urgentAction": "Llame al {emergencyNumber} o vaya de inmediato a urgencias hospitalarias si puede hacerlo con seguridad.",
+    "directoryIntro": "En el Sistema Nacional de Salud, pida cita en su centro de salud. Su médico de familia o pediatra le derivará a un especialista si lo necesita. Puede acudir a urgencias hospitalarias directamente.",
     "organization": {
-      "lead": "Seguimos la organización de los hospitales de China continental. ",
-      "text": "Las especialidades siguen la organización de las consultas externas de los hospitales de China continental y aparecen en el orden en que se suele acudir a ellas. Las pruebas también aparecen en el orden habitual. Cada ficha indica si puede hacer falta atención urgente de inmediato, una consulta en 1 o 2 días o una cita de rutina."
+      "lead": "Así se accede a la atención sanitaria en España. ",
+      "text": "Para una consulta, acuda a su centro de salud. Allí le atenderá su médico de familia o, si se trata de un niño, su pediatra. En algunos centros también hay matronas y fisioterapeutas. Si necesita un especialista, el equipo de atención primaria le derivará. Para un problema que no puede esperar, pida atención ese mismo día. Fuera de horario, consulte el punto de atención continuada o las urgencias de atención primaria de su zona (PAC, SUAP o CUAP). Las urgencias hospitalarias atienden las 24 horas. En una emergencia, llame al 112. En Andalucía, Aragón, Illes Balears, Cantabria, Cataluña, Galicia, Murcia, La Rioja, Ceuta y Melilla también se publica el 061 para urgencias sanitarias. Para orientación, en Cataluña puede llamar al 061 Salut Respon, en Andalucía a Salud Responde (955 545 060) y en la Comunidad de Madrid al 900 102 112. El 024 es la línea nacional de atención a la conducta suicida. Si hay riesgo inmediato, llame al 112. En la farmacia pueden orientarle sobre medicamentos sin receta para molestias leves."
     },
-    "routeHelp": "Las fichas de las enfermedades explican cuándo consultar, a quién acudir primero y qué especialistas pueden intervenir."
+    "routeHelp": "Pida cita en su centro de salud. Su médico de familia le derivará si necesita atención especializada."
   },
   "urgency": {
-    "emergency": "Puede requerir atención urgente inmediata",
-    "soon": "Consulte pronto a un médico",
-    "routine": "Pida una cita de rutina"
+    "emergency": "Necesita atención inmediata",
+    "soon": "Pida atención hoy",
+    "routine": "Pida cita en su centro de salud"
   }
 }

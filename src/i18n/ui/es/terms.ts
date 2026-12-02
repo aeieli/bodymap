@@ -117,7 +117,7 @@ export const terms: Dict['terms'] = {
   urgency: care.urgency,
   urgencyGroup: {
     emergency: 'Puede requerir atención urgente inmediata',
-    soon: 'Consulte a un médico en 1 o 2 días',
+    soon: 'Pida atención hoy en su centro de salud',
     routine: 'Citas de rutina y atención a largo plazo',
   },
   painLevel: {
