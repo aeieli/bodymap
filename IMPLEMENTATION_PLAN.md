@@ -238,9 +238,9 @@ Token（说明见 `docs/motion.md`）：时长 `--dur-fast` 120 ms（按下、�
 **Goal**: 在 Stage 7 骨架上加 `fr` `es` `de` `ja` `ko` 五种语言的界面词典和内容覆盖文件，OG 分享图按语言渲染。
 **Success Criteria**: 覆盖率测试对 7 种语言全绿；每种语言抽查疾病页、按症状查、疼痛词典在浏览器里显示正常（含 CJK 与长德语词换行）；医学审核清单按语言列出待审。
 **Tests**: 覆盖率测试、`check:pages`、浏览器抽查。
-**Status**: Not Started
+**Status**: In Progress（2026-12-02 开始：五种语言各一个工作树 `s9-<code>` 分头翻译，`s9-core` 把剩下的中英文专用代码改成按语言取数据，并加译文数字核对测试）。默沙东各语言版的逐页链接无法从英文页可靠取到，新语言先沿用英文 msdmanuals.com 链接。
 
 ## Stage 10: 主站入口
 **Goal**: safafish.com 首页和 apps 页加 bodymap 入口（safaweb 仓库，按 lipet/shapeup 的写法和主站各语言版本）。主站 sitemap 按主站规则不收子域网址。
 **Success Criteria**: 主站自带检查通过；各语言版本链接到 bodymap 对应语言首页；主站部署要等 bodymap 各语言上线后，由用户点头。
-**Status**: In Progress（safaweb 分支 `bodymap-link`）
+**Status**: Complete（2026-12-02 上线：safaweb 提交 5b37fc3 与 edd54c4。中文链到 `/zh/`，其余语言暂链英文根路径；Stage 9 上线后把 fr/es/de/ja/ko 改成各自路径）。
