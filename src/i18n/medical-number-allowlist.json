@@ -1,4 +1,9 @@
 {
+  "es": {
+    "asthma": {
+      "diseases.redFlags[1]": "UK inhaler dosing replaced by the reader's own action plan; colours and doses differ by product and country."
+    }
+  },
   "de": {
     "blood-pressure": {
       "vitals.standard": "The guideline's year is named once instead of twice; no value changed."

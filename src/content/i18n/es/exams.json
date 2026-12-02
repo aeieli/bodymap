@@ -41,7 +41,7 @@
   },
   "urine-routine": {
     "name": "Análisis de orina",
-    "plain": "Se le da una pequeña muestra de orina, que se analiza en busca de glóbulos blancos, glóbulos rojos, proteínas y azúcar."
+    "plain": "Usted entrega una pequeña muestra de orina que se analiza en busca de glóbulos blancos, glóbulos rojos, proteínas y azúcar."
   },
   "urine-culture": {
     "name": "Cultivo de orina",
@@ -49,7 +49,7 @@
   },
   "stool-test": {
     "name": "Análisis de heces y sangre oculta en heces",
-    "plain": "Se le da una pequeña muestra de heces, que se analiza para detectar sangrado demasiado pequeño como para verlo y signos de infección."
+    "plain": "Usted entrega una pequeña muestra de heces que se analiza en busca de pequeñas cantidades de sangre que no se ven a simple vista y de signos de infección."
   },
   "throat-swab": {
     "name": "Muestra de garganta con hisopo (exudado faríngeo)",
@@ -137,7 +137,7 @@
   },
   "urinary-ultrasound": {
     "name": "Ecografía de riñón y vejiga",
-    "plain": "Una ecografía de los riñones, los uréteres y la vejiga. Puede encontrar cálculos y un riñón inflamado con orina atrapada (hidronefrosis)."
+    "plain": "Una ecografía de los riñones, los uréteres y la vejiga. Puede detectar cálculos y un riñón dilatado por la acumulación de orina (hidronefrosis)."
   },
   "urinary-ct": {
     "name": "TC de vías urinarias sin contraste",
@@ -149,7 +149,7 @@
   },
   "head-mri": {
     "name": "Resonancia magnética cerebral",
-    "plain": "Una exploración que utiliza un campo magnético para crear imágenes del cerebro. Muestra un derrame cerebral temprano debido a una arteria bloqueada (infarto cerebral) y presión sobre los nervios con mayor claridad que la TC. No utiliza radiación, pero tarda más y es ruidoso."
+    "plain": "Una prueba que utiliza un campo magnético para obtener imágenes del cerebro. Muestra con mayor claridad que la TC un ictus reciente por obstrucción de una arteria (infarto cerebral) y la compresión de nervios. No usa radiación, pero tarda más y hace ruido."
   },
   "cervical-mri": {
     "name": "Resonancia magnética del cuello (columna cervical)",
@@ -209,7 +209,7 @@
   },
   "otoscopy": {
     "name": "Examen de oído (otoscopia)",
-    "plain": "Se utiliza un pequeño telescopio con una luz para observar el canal auditivo y el tímpano. Con una infección del oído medio, el tímpano está enrojecido y sobresale hacia afuera."
+    "plain": "Se usa un otoscopio, un pequeño instrumento con luz, para examinar el conducto auditivo y el tímpano. Si hay una infección del oído medio, el tímpano se enrojece y se abomba hacia fuera."
   },
   "nasal-endoscopy": {
     "name": "Endoscopia nasal",
@@ -229,7 +229,7 @@
   },
   "hla-b27": {
     "name": "Prueba del gen HLA-B27",
-    "plain": "Un análisis de sangre para detectar un gen relacionado con la espondilitis anquilosante. La mayoría de las personas con esta afección la padecen, pero tenerla no significa que usted la tenga y no tenerla no la descarta por completo."
+    "plain": "Un análisis de sangre para detectar un gen relacionado con la espondilitis anquilosante. La mayoría de las personas con esta enfermedad tienen el gen. Tenerlo no significa que usted tenga la enfermedad, y su ausencia no la descarta por completo."
   },
   "sacroiliac-mri": {
     "name": "Resonancia magnética de las articulaciones sacroilíacas",

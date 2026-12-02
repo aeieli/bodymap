@@ -8,7 +8,7 @@
         "y baja por la extremidad"
       ]
     },
-    "definition": "El dolor comienza en un lugar y viaja a lo largo del camino de un nervio hasta algún lugar más lejano, como si siguiera una línea. Cuando un disco deslizado (hernia) en la parte baja de la espalda presiona una raíz nerviosa, el dolor puede extenderse desde la parte baja de la espalda y las nalgas hasta la parte posterior del muslo y la pantorrilla, e incluso hasta el pie y los dedos de los pies. Cuando se presiona una raíz nerviosa en el cuello, el dolor puede extenderse desde el cuello y el hombro hasta el brazo y la mano.",
+    "definition": "El dolor comienza en un lugar y viaja a lo largo del camino de un nervio hasta algún lugar más lejano, como si siguiera una línea. Cuando un disco deslizado (hernia) en la parte baja de la espalda presiona una raíz nerviosa, el dolor puede extenderse desde la parte baja de la espalda y una nalga por la parte posterior del muslo y la pantorrilla del mismo lado, e incluso hasta el pie y los dedos de los pies. Cuando se presiona una raíz nerviosa en el cuello, el dolor puede extenderse desde el cuello y el hombro hasta el brazo y la mano.",
     "mechanism": "Cuando una raíz nerviosa en la columna es presionada por un disco abultado o irritada por sustancias inflamatorias a su alrededor, aparecen síntomas en toda el área que inerva el nervio. Por eso el dolor puede estar lejos del lugar que se presiona. Toser, estornudar, estar sentado durante mucho tiempo e inclinarse hacia adelante a menudo empeoran la situación. A diferencia del dolor referido, el dolor irradiado también duele en el lugar donde comienza. Un estudio de 169 personas encontró que, para la mayoría de ellas, el dolor no seguía estrictamente los mapas de dermatomas de los libros de texto (mapas del área de la piel que inerva cada raíz nerviosa). El dolor siguió a un dermatoma con mayor frecuencia cuando estaba involucrada la raíz nerviosa S1.",
     "examples": [
       "Ciática (un disco deslizado en la parte baja de la espalda que presiona una raíz nerviosa)",
@@ -136,8 +136,8 @@
     "definition": "Dolor que aparece cuando un médico presiona un lugar con la mano. Es un signo que se encuentra durante un examen y el punto sensible suele estar justo encima del órgano que tiene el problema.",
     "mechanism": "En el tejido inflamado, hinchado o lesionado, las sustancias inflamatorias hacen que las terminaciones nerviosas del dolor sean más sensibles, por lo que se disparan más fácilmente. Presionar ejerce fuerza sobre ese tejido y resalta el dolor. Debido a que el punto sensible suele estar en la superficie del cuerpo sobre el órgano afectado, los médicos lo utilizan para determinar dónde está el problema. Un ejemplo es la sensibilidad en el punto de McBurney en la parte inferior derecha del abdomen en la apendicitis aguda.",
     "examples": [
-      "Apendicitis aguda (dolor doloroso en el punto de McBurney en la parte inferior derecha del abdomen)",
-      "Hepatitis viral aguda (dolor doloroso en el hígado)",
+      "Apendicitis aguda (duele al presionar el punto de McBurney en la parte inferior derecha del abdomen)",
+      "Hepatitis viral aguda (duele al presionar sobre la zona del hígado)",
       "Problemas de la pared torácica como costocondritis (un punto en la pared torácica duele cuando se presiona)",
       "Cálculos renales (dolor en el costado de la espalda baja)"
     ],
@@ -303,11 +303,11 @@
       ]
     },
     "definition": "Dolor como si le pincharan con una aguja. Cubre un área pequeña, aparece y desaparece rápidamente y puede repetir un golpe tras otro.",
-    "mechanism": "El dolor repentino cerca de la superficie del cuerpo es transportado al cerebro principalmente por fibras nerviosas rápidas, por lo que la mancha es clara y el dolor aparece y desaparece rápidamente. Cuando la pleura (el fino revestimiento que rodea los pulmones) está inflamada, cada inhalación y cada tos provoca una punzada aguda de dolor. El dolor agudo en el pecho que dura sólo unos segundos y que aparece y desaparece rara vez es causado por una enfermedad grave. Pero llame a los servicios de emergencia o vaya al departamento de emergencias si el dolor en el pecho aparece repentinamente y dura más de 15 minutos, se extiende al brazo o la mandíbula o aparece con dificultad para respirar.",
+    "mechanism": "El dolor repentino cerca de la superficie del cuerpo es transportado al cerebro principalmente por fibras nerviosas rápidas, por lo que es fácil localizar el punto donde duele y el dolor aparece y desaparece rápidamente. Cuando la pleura (el fino revestimiento que rodea los pulmones) está inflamada, cada inhalación y cada tos provoca una punzada aguda de dolor. El dolor agudo en el pecho que dura sólo unos segundos y que aparece y desaparece rara vez es causado por una enfermedad grave. Pero llame a los servicios de emergencia o vaya al departamento de emergencias si se cumple cualquiera de estas condiciones: el dolor en el pecho aparece de golpe y dura más de 15 minutos, se extiende al brazo o a la mandíbula, o va acompañado de dificultad para respirar.",
     "examples": [
       "Pleuresía (dolor en el pecho al respirar o toser)",
       "pleuresía viral",
-      "Herpes zóster (picazón en la piel antes de que aparezca la erupción)"
+      "Herpes zóster (sensación de pinchazos en la piel antes de que aparezca la erupción)"
     ],
     "sources": [
       {
@@ -341,7 +341,7 @@
         "arde y escuece"
       ]
     },
-    "definition": "Un dolor caliente y punzante, como si le quemaran, escaldaran o lastimaran con ácido.",
+    "definition": "Dolor con sensación de calor y escozor, como el de una quemadura por fuego, líquido caliente o ácido.",
     "mechanism": "Hay 2 causas frecuentes. Una está en el aparato digestivo. Si el ácido del estómago vuelve al esófago (el tubo que lleva la comida al estómago), o si hay una úlcera en el estómago o en el duodeno, puede notar ardor en la parte alta del abdomen o detrás del esternón. Comer o tomar antiácidos suele aliviarlo. La otra causa es una lesión en el propio nervio, que envía señales de dolor por su cuenta. Así, puede notar ardor y a menudo hormigueo aunque nada lo toque.",
     "examples": [
       "Reflujo ácido o ERGE (ardor de estómago que sube desde la parte superior del abdomen hacia la garganta)",
@@ -409,9 +409,9 @@
       ]
     },
     "definition": "Dolor agudo, intenso y claramente delimitado, también descrito como cortante, como un cuchillo. Por lo general, las personas pueden señalar dónde les duele.",
-    "mechanism": "La piel, el revestimiento de los huesos y el revestimiento de la pared abdominal interna (el peritoneo) tienen muchas terminaciones nerviosas dolorosas. El dolor repentino e intenso llega al cerebro principalmente a través de fibras nerviosas rápidas, por lo que su ubicación es clara. El dolor abdominal que comienza repentinamente y es intenso desde el principio debería aumentar la posibilidad de que haya un agujero (perforación) en el estómago o el intestino. El ácido del estómago o el contenido intestinal se filtran hacia el abdomen e irritan directamente el peritoneo, y el dolor se extiende rápidamente por todo el abdomen. Para dolor abdominal intenso, llame a los servicios de emergencia o vaya al departamento de emergencias.",
+    "mechanism": "La piel, el revestimiento de los huesos y el revestimiento de la pared abdominal interna (el peritoneo) tienen muchas terminaciones nerviosas dolorosas. El dolor repentino e intenso llega al cerebro principalmente a través de fibras nerviosas rápidas, por lo que su ubicación es clara. El dolor abdominal que comienza repentinamente y es intenso desde el principio hace pensar en la posibilidad de un agujero (perforación) en el estómago o el intestino. El ácido del estómago o el contenido intestinal se filtran hacia el abdomen e irritan directamente el peritoneo, y el dolor se extiende rápidamente por todo el abdomen. Para dolor abdominal intenso, llame a los servicios de emergencia o vaya al departamento de emergencias.",
     "examples": [
-      "Perforación de estómago o úlcera duodenal (dolor intenso y repentino en la parte superior del abdomen que se extiende rápidamente por todo el abdomen)",
+      "Úlcera perforada del estómago o del duodeno (dolor intenso y repentino en la parte superior del abdomen que se extiende rápidamente por todo el abdomen)",
       "Un corte en la piel",
       "Colapso pulmonar o neumotórax (dolor en un lado del pecho, peor al inhalar)"
     ],
@@ -505,7 +505,7 @@
     "definition": "Dolor intenso que se dispara como una descarga eléctrica. Aparece de repente y desaparece rápidamente. El ejemplo clásico es la neuralgia del trigémino. Masticar, cepillarse los dientes o sonreír pueden desencadenarlo y cada ataque dura desde unos segundos hasta 2 minutos.",
     "mechanism": "Después de que un nervio es presionado o dañado, se vuelve hipersensible. El número de canales iónicos en el nervio aumenta de manera anormal, por lo que un ligero estímulo puede hacer que emita una ráfaga de señales fuertes. Una causa común de neuralgia del trigémino es un vaso sanguíneo dentro del cráneo que presiona la raíz del nervio trigémino. Una opinión es que la presión prolongada daña la capa aislante que rodea el nervio (la vaina de mielina), pero el mecanismo exacto no está claro.",
     "examples": [
-      "Neuralgia del trigémino (dolor facial, con mayor frecuencia alrededor de la mandíbula superior)",
+      "Neuralgia del trigémino (dolor facial, con mayor frecuencia alrededor de la maxilar superior)",
       "Otros tipos de dolor nervioso (dolor neuropático)",
       "Dolores punzantes en el dolor del miembro fantasma."
     ],
@@ -537,7 +537,7 @@
         "aprieta, falta el aire"
       ]
     },
-    "definition": "Un dolor intenso y opresivo en el pecho, como si un peso pesado lo presionara o una banda lo apretujara. Algunas personas no lo llamarían dolor en absoluto y sólo sienten presión, opresión o pesadez.",
+    "definition": "Dolor con sensación de pesadez y opresión en el pecho, como si un peso lo aplastara o una banda lo apretara. Algunas personas solo sienten presión, opresión o pesadez y no lo describen como dolor.",
     "mechanism": "Cuando las arterias coronarias que irrigan el corazón se estrechan, la sangre y el oxígeno que el corazón necesita para su funcionamiento pueden exceder lo que las arterias pueden suministrar. El músculo cardíaco al que le falta sangre (isquemia) duele de esta manera. Los nervios del dolor del corazón se superponen con los nervios del brazo, la mandíbula y otras áreas de los ganglios nerviosos junto a la médula espinal, por lo que el dolor a menudo se extiende al hombro izquierdo, la parte interna del brazo, la mandíbula o la espalda. La angina estable suele aparecer con la actividad, dura unos minutos y mejora con el reposo. El dolor de un infarto es peor y dura más, y no desaparece con el reposo ni con nitroglicerina debajo de la lengua. Llame a los servicios de emergencia de inmediato.",
     "examples": [
       "Angina estable (provocada por la actividad, dura unos minutos, mejora con el reposo)",
@@ -591,9 +591,9 @@
   "aching-pain": {
     "name": "Dolor con pesadez",
     "plain": {
-      "short": "Dolor con fatiga muscular",
+      "short": "Dolor y pesadez muscular",
       "card": [
-        "Músculos adoloridos",
+        "Dolor y pesadez",
         "empeora al moverse"
       ]
     },
@@ -732,7 +732,7 @@
     "examples": [
       "Daño al nervio diabético o neuropatía periférica diabética (pies ardientes)",
       "Dolor nervioso después del herpes zóster (neuralgia posherpética)",
-      "Dolor central después de un derrame cerebral.",
+      "Dolor central después de un accidente cerebrovascular.",
       "Dolor del miembro fantasma"
     ],
     "sources": [
