@@ -42,7 +42,7 @@ export const finder: Dict['finder'] = {
     heading: 'Das könnte mit Ihren Beschwerden zusammenhängen',
     order: 'Nach Übereinstimmung mit Ihrer Auswahl sortiert. Das Ergebnis ersetzt keine Diagnose',
     alarm:
-      'Wenn die Schmerzen stark sind oder nicht nachlassen, wenn Ihnen kalter Schweiß ausbricht, Sie ohnmächtig werden oder schwer Luft bekommen, gehen Sie sofort in die Notaufnahme oder rufen Sie 112 an.',
+      'Wenn die Schmerzen stark sind oder nicht nachlassen, Ihnen kalter Schweiß ausbricht, Sie ohnmächtig werden oder schwer Luft bekommen, gehen Sie sofort in die Notaufnahme oder rufen Sie 112 an. Lesen Sie hier nicht erst weiter.',
     restartRegion: 'Wieder mit einer Körperstelle beginnen',
     departments: 'Fachabteilung',
     exams: 'Übliche Untersuchungen',

@@ -35,9 +35,9 @@ function diseaseTitle(disease: Disease, symptoms: ReadonlyMap<string, Symptom>):
   const name = disease.id === 'copd' ? 'COPD' : disease.id === 'gerd' ? 'Refluxkrankheit' : diseaseName(disease);
   const sign = nameOf(symptoms.get(disease.symptoms[0]!.symptom)!);
   return title(
-    `${name}: Symptome, Diagnose und wann zum Arzt?`,
-    `${name}: Symptome und wann zum Arzt?`,
-    `${name}: Symptome und Diagnose`,
+    `${name}: Symptome, Fachrichtung und Untersuchungen`,
+    `${name}: Fachrichtung und Untersuchungen`,
+    `${name}: Symptome und Untersuchungen`,
     ...(!name.toLowerCase().includes(sign.toLowerCase()) ? [`${name}: ${sign}`] : []),
     `${name}: Symptome`,
     name,
@@ -151,7 +151,7 @@ function symptomHeading(symptom: Symptom): string {
 
 function symptomTitle(symptom: Symptom): string {
   const name = symptomName(symptom);
-  return title(`${name}: Ursachen, wann zum Arzt?`, symptomHeading(symptom), `${name}: Ursachen`, name);
+  return title(`${name}: Ursachen und wann Hilfe nötig ist`, symptomHeading(symptom), `${name}: Ursachen`, name);
 }
 
 const SYMPTOM_DESCRIPTIONS: Partial<Record<string, string>> = {

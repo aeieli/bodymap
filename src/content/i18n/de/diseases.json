@@ -53,7 +53,7 @@
       "Der Schmerz kann auch im Hals, Kiefer, in der Schulter oder im Arm zu spüren sein.",
       "Typische Auslöser sind Bewegung, Stress, starke Gefühle oder Kälte. Manchmal ist kein Auslöser erkennbar.",
       "Ein Anfall dauert meist weniger als 10 Minuten. Er hört nach ein paar Minuten Ruhe oder nach Anwendung des Angina-Medikaments (Nitroglycerin) auf.",
-      "Bei einem Anfall können Übelkeit, Atemnot, Schwindel und Schwitzen auftreten."
+      "Bei einem Anfall können Übelkeit, Atemnot, Schwindel oder Schwitzen auftreten."
     ],
     "redFlags": [
       "Bei Ihnen ist eine Angina pectoris bekannt und die Brustschmerzen hören trotz Ruhe oder Medikament nicht auf. Fahren Sie nicht selbst ins Krankenhaus.",
@@ -107,7 +107,7 @@
       "Etwa 1 von 3 Betroffenen hat keine Brustschmerzen. Bei älteren Menschen steht oft Atemnot im Vordergrund. Frauen haben häufig weniger typische Beschwerden."
     ],
     "redFlags": [
-      "Brustschmerzen mit Engegefühl oder starkem Druck. Rufen Sie sofort 112 an und fahren Sie nicht selbst ins Krankenhaus.",
+      "Brustschmerzen, die sich wie Enge oder ein Zusammenschnüren anfühlen. Rufen Sie sofort 112 an und fahren Sie nicht selbst ins Krankenhaus.",
       "Brustschmerzen, die in die Arme, den Hals oder den Kiefer ausstrahlen",
       "Schwere Atemnot, etwa wenn die Person nach Luft ringt, zu ersticken droht oder nicht sprechen kann",
       "Blasse, blaue oder graue Lippen oder Haut",
@@ -140,14 +140,14 @@
     "name": "Vorhofflimmern",
     "symptomNotes": {
       "palpitations": "Ein unregelmäßiger Herzschlag, oft mehr als 100 Schläge pro Minute",
-      "dizziness": "Schwindel oder Ohnmacht",
+      "dizziness": "Schwindel oder das Gefühl, gleich ohnmächtig zu werden",
       "chest-tightness": "Manche haben Brustschmerzen oder ein Engegefühl im Brustkorb."
     },
     "signs": [
       "Der Herzschlag ist unregelmäßig. Das fällt auf, wenn Sie Ihren Puls tasten.",
       "Ihr Herz klopft, rast, flattert oder stolpert. Das dauert ein paar Sekunden bis ein paar Minuten.",
       "Das Herz kann mehr als 100-mal pro Minute schlagen.",
-      "Müdigkeit, weniger Belastbarkeit, Atemnot, Schwindel oder Ohnmacht",
+      "Müdigkeit, weniger Belastbarkeit, Atemnot, Schwindel oder das Gefühl, gleich ohnmächtig zu werden",
       "Manche haben Brustschmerzen oder ein Engegefühl im Brustkorb. Andere merken gar nichts."
     ],
     "redFlags": [
@@ -213,14 +213,14 @@
     "name": "Blutgerinnsel im Bein (tiefe Venenthrombose)",
     "symptomNotes": {
       "leg-pain": "Pochende Schmerzen in einem Bein, meist in der Wade",
-      "leg-swelling": "Das betroffene Bein schwillt an und die Haut über der schmerzenden Stelle wird rot oder dunkler.",
+      "leg-swelling": "Das betroffene Bein schwillt an. Die Haut über der schmerzenden Stelle kann rot oder dunkler werden.",
       "red-swollen-skin": "Die Haut über der schmerzenden Stelle ist rot oder dunkler und warm. Dasselbe Bein schwillt an."
     },
     "signs": [
       "Pochende Schmerzen in einem Bein, selten in beiden, meist in der Wade oder im Oberschenkel",
       "Schwellung im selben Bein",
       "Die Haut an der schmerzenden Stelle wird rot, bläulich oder dunkler. Auf dunkler Haut fällt das weniger auf. Die Venen schwellen an.",
-      "Das Risiko ist erhöht, wenn Sie über 60 sind, Übergewicht haben, rauchen, im Krankenhaus sind oder vor Kurzem im Krankenhaus waren oder operiert wurden. Es steigt auch bei mehr als 3 Tagen Bettruhe, Reisen von mehr als 4 Stunden im Flugzeug, Zug oder Auto, in der Schwangerschaft oder bis 6 Wochen nach einer Geburt sowie bei östrogenhaltiger Pille oder Hormonersatztherapie."
+      "Das Risiko steigt mit jedem dieser Faktoren: Alter über 60, Übergewicht, Rauchen, ein aktueller oder kürzlicher Krankenhausaufenthalt, eine kürzliche Operation, mehr als 3 Tage Bettruhe, Reisen von mehr als 4 Stunden im Flugzeug, Zug oder Auto, Schwangerschaft, eine Geburt in den letzten 6 Wochen oder die Einnahme einer östrogenhaltigen Antibabypille oder Hormonersatztherapie."
     ],
     "redFlags": [
       "Atemnot oder Brustschmerzen zusammen mit Schmerzen und Schwellung im Bein. Das Gerinnsel kann in die Lunge gelangt sein (Lungenembolie). Das kann lebensbedrohlich sein."
@@ -336,7 +336,7 @@
     ],
     "redFlags": [
       "Ihre Beschwerden verschlimmern sich zu irgendeinem Zeitpunkt während eines Asthmaanfalls",
-      "Ihr Notfallspray bringt auch nach der höchstens vorgesehenen Zahl an Sprühstößen keine Besserung (beim blauen Notfallspray 1 Sprühstoß alle 30 bis 60 Sekunden, höchstens 10 Sprühstöße, oder halten Sie sich an Ihren ärztlichen Asthma-Notfallplan)",
+      "Ihr Bedarfsinhalator hilft beim Anfall nicht, obwohl Sie ihn nach ärztlicher Anweisung oder nach Ihrem persönlichen Asthma-Notfallplan angewendet haben. Wird der Anfall schlimmer, wählen Sie sofort den Notruf. Warten Sie dabei nicht, bis die Höchstzahl der Sprühstöße erreicht ist.",
       "Sie haben einen Asthmaanfall und Ihr Inhalator ist nicht griffbereit"
     ],
     "seeDoctorSoon": [
@@ -370,7 +370,7 @@
       "Anhaltender Husten mit Auswurf und wiederkehrende Infektionen der Atemwege",
       "Die Beschwerden beginnen langsam und nehmen über viele Jahre zu.",
       "Am häufigsten betroffen sind Menschen, die rauchen oder früher geraucht haben, und Menschen, die bei der Arbeit jahrelang Staub, Dämpfe oder Chemikalien eingeatmet haben.",
-      "Atemwegsinfekte, das Einatmen von Rauch, starke Gerüche wie Reinigungsmittel oder Parfüm sowie starke Kälte, Hitze oder Wind können die Beschwerden plötzlich verschlimmern."
+      "Atemwegsinfekte, das Einatmen von Rauch, starke Gerüche (etwa von Reinigungsmitteln oder Parfüm), starke Kälte, starke Hitze oder Wind können die Beschwerden plötzlich verschlimmern."
     ],
     "redFlags": [
       "Schwere Atemnot, etwa wenn die Person nach Luft ringt, zu ersticken droht oder nicht sprechen kann",
@@ -574,7 +574,7 @@
     "signs": [
       "Plötzliche starke Bauchschmerzen wie ein Messerschnitt, die nicht nachlassen. Sie können in der Oberbauchmitte, auf einer Seite oder im ganzen Bauch sitzen.",
       "Der Schmerz kann zu beiden Seiten des Körpers und in den Rücken ziehen.",
-      "Essen, Bewegung und flaches Liegen verstärken den Schmerz. Beim Vorbeugen oder mit angezogenen Knien lässt er nach.",
+      "Beim Essen, bei Bewegung oder beim flachen Liegen wird der Schmerz stärker. Beim Vorbeugen oder mit angezogenen Knien lässt er nach.",
       "Fieber, Übelkeit, Erbrechen",
       "Die häufigsten Ursachen sind Gallensteine und hoher Alkoholkonsum."
     ],
@@ -788,7 +788,7 @@
       "Starke oder zunehmende Schwäche oder Taubheit in beiden Beinen oder Gefühlsverlust in einem oder beiden Beinen",
       "Taubheit im Genitalbereich oder rund um den After",
       "Neue Schwierigkeiten beim Wasserlassen, kein Wasserlassen möglich oder ungewollter Urinverlust",
-      "Sie spüren neu nicht mehr, wann Sie Stuhlgang haben, oder können den Stuhl nicht mehr halten",
+      "Sie spüren nicht mehr, dass Sie Stuhlgang haben müssen, oder können den Stuhl nicht mehr halten. Beide Fälle sind Warnzeichen, wenn die jeweilige Veränderung neu für Sie ist.",
       "Rückenschmerzen nach einem schweren Unfall, etwa einem Autounfall"
     ],
     "seeDoctorSoon": [
@@ -944,7 +944,7 @@
     "signs": [
       "Plötzliche starke Gelenkschmerzen, meist am Grundgelenk des großen Zehs. Auch Fuß, Knöchel, Knie, Hand, Handgelenk oder Ellenbogen können betroffen sein.",
       "Ein Anfall beginnt oft nachts und der Schmerz nimmt zu.",
-      "Das Gelenk ist rot, geschwollen und heiß. Bewegung und Berührung verstärken den Schmerz.",
+      "Das Gelenk ist rot, geschwollen und heiß. Der Schmerz wird stärker, wenn Sie das Gelenk bewegen oder etwas das Gelenk berührt.",
       "Ohne Behandlung dauert ein Anfall in der Regel 1 bis 2 Wochen",
       "Eine fiebrige Erkrankung, zu viel Alkohol oder Essen, Flüssigkeitsmangel, eine Gelenkverletzung und manche Medikamente können einen Anfall auslösen."
     ],
@@ -983,7 +983,7 @@
     "signs": [
       "Schmerzen an der Fußsohle, um die Ferse oder am Fußgewölbe",
       "Die ersten Schritte nach dem Aufstehen oder einer Ruhepause sind am schlimmsten. Bei weiterer Bewegung lassen die Schmerzen nach.",
-      "Langes Stehen, Gehen und Laufen sowie Dehnen der Fußsohle verstärken die Schmerzen.",
+      "Die Schmerzen werden stärker, wenn Sie lange stehen, gehen oder laufen. Auch beim Dehnen der Fußsohle nehmen sie zu.",
       "Häufiger im Alter von 40 bis 60 Jahren, bei Übergewicht, nach Beginn von Training auf hartem Untergrund oder bei Schuhen, die schlecht dämpfen oder stützen"
     ],
     "redFlags": [],
@@ -1016,7 +1016,7 @@
     "signs": [
       "Schmerzen außen am Ellenbogen, manchmal auch im Unterarm",
       "Leichte Beschwerden merken Sie nur bei Belastung des Arms. Starke Schmerzen können dauerhaft sein und den Schlaf stören.",
-      "Heben, Beugen des Arms, Zugreifen und Drehen des Handgelenks verstärken den Schmerz.",
+      "Die Schmerzen werden stärker, wenn Sie etwas heben, den Arm beugen, zugreifen oder das Handgelenk drehen.",
       "Der Ellenbogen schmerzt bei Berührung oder ist leicht geschwollen.",
       "Meist entsteht der Schmerz durch wiederholtes Greifen und Drehen von Handgelenk und Unterarm, etwa beim Tippen, bei der Arbeit mit einer Maus, beim Nähen und Schrauben, beim Tennis oder beim Spielen eines Instruments."
     ],
@@ -1189,7 +1189,7 @@
     "seeDoctorSoon": [
       "Starke Kopfschmerzen mit Kieferschmerzen beim Essen, verschwommenem Sehen, Doppelbildern oder druckempfindlicher Kopfhaut",
       "Mehrmals pro Woche Kopfschmerzen oder starke Kopfschmerzen, gegen die Schmerzmittel und Entspannung nicht helfen",
-      "Pochende Schmerzen auf einer Kopfseite oder an der Stirn oder Kopfschmerzen mit Übelkeit, Erbrechen, Licht- und Geräuschempfindlichkeit. Dahinter kann Migräne oder eine andere Art von Kopfschmerz stecken."
+      "Pochende Schmerzen auf einer Kopfseite oder an der Stirn oder Kopfschmerzen mit Übelkeit, Erbrechen oder Empfindlichkeit gegenüber Licht und Geräuschen. Dahinter kann Migräne oder eine andere Art von Kopfschmerz stecken."
     ],
     "sources": [
       {
@@ -1630,7 +1630,7 @@
     "signs": [
       "Halsschmerzen und Schwierigkeiten beim Schlucken",
       "Rote, geschwollene Mandeln, manchmal mit Eiterpunkten oder weißen Belägen",
-      "Fieber, Kopfschmerzen, Husten, Ohrenschmerzen, Übelkeit und Müdigkeit",
+      "Fieber, Kopfschmerzen, Husten, Ohrenschmerzen, Übelkeit oder Erbrechen und Müdigkeit",
       "Geschwollene, schmerzhafte Lymphknoten am Hals und Mundgeruch",
       "Meist wird es nach 3 bis 4 Tagen besser, manchmal dauert es länger."
     ],
@@ -1662,7 +1662,7 @@
   "sinusitis": {
     "name": "Nasennebenhöhlenentzündung (Sinusitis)",
     "symptomNotes": {
-      "face-pain": "Schmerzen an Wangen, Augen oder Stirn. Druck auf die Stelle, Hinlegen und Vorbeugen verstärken sie.",
+      "face-pain": "Schmerzen an den Wangen, um die Augen oder an der Stirn. Druck auf die Stelle tut weh. Beim Hinlegen oder Vorbeugen werden die Schmerzen stärker.",
       "nasal-congestion": "Gelber oder grüner Schleim",
       "hearing-loss": "Druckgefühl in den Ohren"
     },
@@ -1924,7 +1924,7 @@
     },
     "signs": [
       "Osteoporose macht die Knochen brüchig. Schon ein kleiner Sturz oder eine leichte Verletzung kann einen Bruch verursachen. Oft fällt die Osteoporose dadurch zum ersten Mal auf.",
-      "Kleine Wirbelbrüche können Rückenschmerzen verursachen. Der Rücken kann sich krümmen und Sie können kleiner werden.",
+      "Kleine Wirbelbrüche können Rückenschmerzen verursachen. Der Rücken kann sich runden oder nach vorne krümmen. Sie können auch kleiner werden.",
       "Viele Menschen mit Osteoporose haben keine Symptome",
       "Häufiger bei älteren Menschen, Frauen nach den Wechseljahren, Osteoporose bei den Eltern, langfristiger Einnahme von Kortisontabletten, Rauchen, hohem Alkoholkonsum, Untergewicht oder einem Mangel an Kalzium oder Vitamin D"
     ],
@@ -2030,7 +2030,7 @@
   "coccydynia": {
     "name": "Steißbeinschmerzen (Kokzygodynie)",
     "symptomNotes": {
-      "tailbone-pain": "Schmerzen und Druckempfindlichkeit am unteren Ende der Wirbelsäule, direkt über dem Gesäß. Sitzen, Hinsetzen, Aufstehen, Vorbeugen und Stuhlgang verstärken sie."
+      "tailbone-pain": "Schmerzen und Druckempfindlichkeit am unteren Ende der Wirbelsäule, direkt über dem Gesäß. Beim Sitzen, Hinsetzen, Aufstehen, Vorbeugen oder beim Stuhlgang werden die Schmerzen stärker."
     },
     "signs": [
       "Der Schmerz ist meist dumpf und anhaltend und wird gelegentlich stark.",
@@ -2063,7 +2063,7 @@
       "upper-back-pain": "Schmerzen im oberen Rücken",
       "cough": "Blut abhusten",
       "palpitations": "Ein sehr schneller Herzschlag",
-      "leg-swelling": "Schmerzen und Schwellung in einem Bein, meist in der Wade. Rote, blaue oder dunklere Haut kann zusammen damit auf ein Gerinnsel im Bein hinweisen."
+      "leg-swelling": "Schmerzen und Schwellung in einem Bein, meist in der Wade, können auf ein Blutgerinnsel im Bein hinweisen. Die Haut kann dabei rot, blau oder dunkler sein."
     },
     "signs": [
       "Meist löst sich ein Blutgerinnsel aus einer tiefen Beinvene und verstopft ein Blutgefäß in der Lunge.",
@@ -2262,7 +2262,7 @@
       "Der Stuhl ist ungewöhnlich groß oder klein und trocken, hart oder klumpig.",
       "Starkes Pressen oder Schmerzen beim Stuhlgang und das Gefühl, dass sich der Darm nicht vollständig entleert hat",
       "Bauchschmerzen, Blähungen und Übelkeit",
-      "Häufige Ursachen sind zu wenig Ballaststoffe oder Flüssigkeit, viel Sitzen oder Liegen, das Unterdrücken von Stuhldrang, eine veränderte Ernährung oder Tagesroutine, manche Medikamente, Stress, Angst und Depressionen.",
+      "Häufige Ursachen sind zu wenig Ballaststoffe oder Flüssigkeit, viel Sitzen oder Liegen, das Unterdrücken von Stuhldrang, eine veränderte Ernährung oder Tagesroutine, manche Medikamente, Stress, Angst oder Depressionen.",
       "Verstopfung ist während und nach der Schwangerschaft und bei Menschen über 65 häufiger. Selten steckt eine Erkrankung wie Divertikelkrankheit oder Darmkrebs dahinter.",
       "Bei länger bestehender Verstopfung kann sich Stuhl im Enddarm ansammeln. Häufig tritt dann flüssiger Stuhl aus, der an der Ansammlung vorbeiläuft."
     ],
@@ -2446,7 +2446,7 @@
     },
     "signs": [
       "Zu Beginn kann es sich wie eine Grippe anfühlen, mit hohem Fieber, Müdigkeit, Kopf- und Muskelschmerzen.",
-      "Übelkeit, Schmerzen im Oberbauch, Durchfall oder Verstopfung",
+      "Übelkeit oder Erbrechen, Schmerzen im Oberbauch, Durchfall oder Verstopfung",
       "Gelbe Haut und gelbes Augenweiß, dunkler Urin, hellgelber oder grauer Stuhl und juckende Haut",
       "Viele Menschen, vor allem Kinder, haben leichte Symptome oder keine",
       "Hepatitis A wird über Stuhl übertragen, etwa durch verunreinigtes Wasser, damit gewaschene oder angebaute Lebensmittel, Lebensmittel, die eine infizierte Person angefasst hat, oder engen Kontakt. Sie heilt meist innerhalb von 3 bis 6 Monaten von selbst ab.",
@@ -2769,10 +2769,10 @@
   "achilles-tendinopathy": {
     "name": "Achillessehnenbeschwerden (Achillessehnentendinopathie)",
     "symptomNotes": {
-      "foot-pain": "Schmerzen an der Ferse, am schlimmsten bei den ersten Schritten aus dem Bett oder nach dem Sitzen",
+      "foot-pain": "Schmerzen hinten an der Ferse, am schlimmsten bei den ersten Schritten nach dem Aufstehen aus dem Bett oder nach dem Sitzen",
       "stiffness": "Die Sehne ist morgens oder nach der Ruhe steif",
       "leg-pain": "Der Schmerz kann bis in den Knöchel und die Wade reichen",
-      "heel-pain": "Schmerzen an der Ferse, am schlimmsten bei den ersten Schritten aus dem Bett oder nach dem Sitzen"
+      "heel-pain": "Schmerzen hinten an der Ferse, am schlimmsten bei den ersten Schritten nach dem Aufstehen aus dem Bett oder nach dem Sitzen"
     },
     "signs": [
       "Schmerzen in der dicken Sehne hinten am Sprunggelenk (Achillessehne), meist 2 bis 6 cm über der Ferse oder dort, wo die Sehne am Fersenbein ansetzt",

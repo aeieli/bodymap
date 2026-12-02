@@ -62,7 +62,7 @@
       },
       {
         "label": "Hypertensiver Notfall",
-        "range": "Ein plötzlicher, ausgeprägter Blutdruckanstieg (normalerweise systolisch > 180 und/oder diastolisch > 120) zusammen mit den folgenden Symptomen",
+        "range": "Ein plötzlicher, ausgeprägter Blutdruckanstieg (normalerweise systolisch > 180 und/oder diastolisch > 120) zusammen mit mindestens einem der folgenden Symptome",
         "feelings": [
           "Kopfschmerzen",
           "Brustschmerzen",
@@ -81,11 +81,11 @@
       "Wenn der obere (systolische) und der untere (diastolische) Wert unterschiedlichen Graden entsprechen, zählt der höhere Grad.",
       "Wer bereits eine Bluthochdruckdiagnose hat und Medikamente dagegen nimmt, hat weiterhin Bluthochdruck, auch wenn die Werte unter den genannten Grenzen liegen.",
       "Setzen Sie sich vor dem Messen mindestens 5 Minuten ruhig hin. Messen Sie am Oberarm und halten Sie den Arm auf Herzhöhe. Verwenden Sie ein elektronisches Oberarmgerät mit geprüfter Messgenauigkeit. Die Leitlinie empfiehlt keine Geräte mit Quecksilber.",
-      "Messen Sie 2-mal im Abstand von 30–60 Sekunden und bilde den Durchschnitt. Weichen die Werte um mehr als 10 mmHg voneinander ab, messen Sie ein drittes Mal und bilde den Durchschnitt aller 3 Werte. Messen Sie beim ersten Mal an beiden Armen. Messen Sie danach an dem Arm, an dem der höhere Wert gemessen wurde.",
-      "Hat Ihr Oberarm einen Umfang von mehr als 32 cm, verwenden Sie eine große Manschette. Bei weniger als 24 cm Verwenden Sie eine kleine Manschette.",
+      "Messen Sie 2-mal im Abstand von 30–60 Sekunden und bilden Sie den Durchschnitt. Weichen die Werte um mehr als 10 mmHg voneinander ab, messen Sie ein drittes Mal und bilden Sie den Durchschnitt aller 3 Werte. Messen Sie beim ersten Mal an beiden Armen. Messen Sie danach an dem Arm, an dem der höhere Wert gemessen wurde.",
+      "Hat Ihr Oberarm einen Umfang von mehr als 32 cm, verwenden Sie eine große Manschette. Bei weniger als 24 cm verwenden Sie eine kleine Manschette.",
       "Ältere Menschen, Menschen mit Diabetes und Menschen, denen beim Aufstehen oft schwindlig wird, sollten den Blutdruck auch im Stehen messen, und zwar 1 Minute und 3 Minuten nach dem Aufstehen.",
       "Niedriger Blutdruck beim Aufstehen (orthostatische Hypotonie): Innerhalb von 3 Minuten nach dem Aufstehen aus dem Liegen oder Sitzen sinkt der obere Wert um mehr als 20 mmHg oder der untere um mehr als 10 mmHg. Ihnen wird schwindlig, Sie sehen schwarz oder verschwommen. Im Liegen lassen die Beschwerden nach.",
-      "Wenn ein Wert über 180/120 liegt, warten Sie 1 Minute und messen Sie erneut. Ist er weiterhin so hoch und haben Sie Brustschmerzen, Atemnot, Rückenschmerzen, Taubheit oder Schwäche, Sehstörungen oder Schwierigkeiten beim Sprechen, rufen Sie sofort 112 an. Wenn Sie keines dieser Symptome haben, lassen Sie den Blutdruck so schnell wie möglich ärztlich abklären.",
+      "Wenn ein Wert über 180/120 liegt, warten Sie 1 Minute und messen Sie erneut. Ist er weiterhin so hoch und tritt mindestens eines der folgenden Symptome auf, rufen Sie sofort 112 an: Brustschmerzen, Atemnot, Rückenschmerzen, Taubheit, Schwäche, Sehstörungen oder Schwierigkeiten beim Sprechen. Wenn Sie keines dieser Symptome haben, lassen Sie den Blutdruck so schnell wie möglich ärztlich abklären.",
       "Ein gelegentlich niedriger Wert ohne Beschwerden ist meist kein Grund zur Sorge. Wenn Sie Beschwerden wie Schwindel oder Übelkeit haben, lassen Sie sie ärztlich abklären und schreiben Sie auf, wann sie auftreten.",
       "Die American Heart Association (ACC/AHA) verwendet andere Kategorien mit niedrigeren Grenzwerten als die chinesische Leitlinie: normal < 120/80, erhöht 120–129/< 80, Stufe 1 bei 130–139 oder 80–89, Stufe 2 bei ≥ 140 oder ≥ 90. Auf dieser Seite gelten die chinesischen Wertebereiche.",
       "Laut chinesischer Leitlinie liegt das Behandlungsziel bei den meisten Betroffenen bei einem Praxiswert unter 140/90. Wenn sie es vertragen, soll er weiter auf unter 130/80 gesenkt werden."
