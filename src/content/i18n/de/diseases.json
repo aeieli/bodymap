@@ -8,31 +8,31 @@
     "signs": [
       "Die meisten spüren gar nichts. Nur eine Blutdruckmessung zeigt, ob der Blutdruck erhöht ist.",
       "Manche haben Kopfschmerzen oder sehen verschwommen. Gelegentlich treten Brustschmerzen auf.",
-      "Ihr Blutdruck gilt als erhöht, wenn medizinisches Personal in einer Praxis, einem Krankenhaus oder einer Apotheke 140/90 mmHg oder mehr misst oder wenn Sie zu Hause 135/85 oder mehr messen.",
-      "Wenn Sie über 40 sind und Ihr Blutdruck seit mehr als 5 Jahren nicht gemessen wurde, lassen Sie ihn überprüfen."
+      "In der Praxis liegt die Grenze für Bluthochdruck bei 140 mmHg systolisch oder 90 mmHg diastolisch. Zu Hause gilt ein Durchschnitt von mindestens 135 mmHg systolisch oder 85 mmHg diastolisch. Ein einzelner Wert reicht für die Diagnose in der Regel nicht aus. Auch Apotheken bieten Blutdruckmessungen an.",
+      "Der Gesundheits-Check-up der gesetzlichen Krankenkassen umfasst eine Blutdruckmessung. Zwischen 18 und 34 Jahren können Sie ihn einmal nutzen, ab 35 alle 3 Jahre."
     ],
     "redFlags": [
-      "Blutdruck über 180/120 mmHg zusammen mit Brustschmerzen, Atemnot oder Rückenschmerzen",
-      "Blutdruck über 180/120 zusammen mit Taubheit oder Schwäche in Händen oder Füßen, einer plötzlichen Sehstörung oder Schwierigkeiten beim Sprechen",
-      "Blutdruck über 180/120 zusammen mit ungewöhnlich starken Kopfschmerzen, Übelkeit und Erbrechen, Unruhe, Verwirrtheit oder Krampfanfällen"
+      "Plötzlich stark gestiegener Blutdruck zusammen mit Brustschmerzen, Atemnot oder Rückenschmerzen",
+      "Plötzlich stark gestiegener Blutdruck zusammen mit Taubheit oder Schwäche in Händen oder Füßen, einer plötzlichen Sehstörung oder Schwierigkeiten beim Sprechen",
+      "Plötzlich stark gestiegener Blutdruck zusammen mit ungewöhnlich starken Kopfschmerzen, Übelkeit und Erbrechen, Unruhe, Verwirrtheit oder Krampfanfällen"
     ],
     "seeDoctorSoon": [
-      "Ihr Blutdruck liegt über 180/120 und Sie fühlen sich gut. Ruhen Sie sich mindestens 1 Minute aus und messen Sie erneut. Ist der Wert immer noch so hoch, lassen Sie Ihre Medikamente so schnell wie möglich in Ihrer Arztpraxis anpassen.",
+      "Liegt der obere Wert über 180 mmHg oder der untere über 110 mmHg und haben Sie keine akuten Beschwerden, messen Sie nach etwa 30 Minuten Ruhe erneut. Bleibt der Wert so hoch, wenden Sie sich noch heute an Ihre Hausarztpraxis oder außerhalb der Sprechzeiten an 116117. Ändern Sie Ihre Medikamente nur nach ärztlicher Anweisung. Bei Notfallzeichen sofort 112 wählen.",
       "Häufige Kopfschmerzen oder verschwommenes Sehen",
       "Brustschmerzen, die kommen und gehen"
     ],
     "sources": [
       {
-        "title": "NHS: High blood pressure (hypertension)",
-        "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
+        "title": "Bluthochdruck: Ursachen und Behandlung",
+        "url": "https://gesund.bund.de/bluthochdruck"
       },
       {
-        "title": "MSD Manual Consumer Version: High Blood Pressure",
-        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure"
+        "title": "Nationale VersorgungsLeitlinie Hypertonie – Langfassung, Version 1.0",
+        "url": "https://www.leitlinien.de/themen/hypertonie/langfassung/hypertonie-vers1-0.pdf"
       },
       {
-        "title": "American Heart Association: Hypertensive crisis, when you should call 911 for high blood pressure",
-        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/hypertensive-crisis-when-you-should-call-911-for-high-blood-pressure"
+        "title": "Gesundheits-Check-up für Erwachsene",
+        "url": "https://gesund.bund.de/gesundheits-check-up-fuer-erwachsene"
       }
     ],
     "msd": {
@@ -42,9 +42,18 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "cardiology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "cardiology",
+          "access": "referral"
+        },
+        {
+          "department": "nephrology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "office-bp",
@@ -66,12 +75,12 @@
       "Plötzliche Enge im Brustkorb, ein Gefühl wie Zusammenschnüren oder Druck oder ein dumpfer Schmerz",
       "Der Schmerz kann auch im Hals, Kiefer, in der Schulter oder im Arm zu spüren sein.",
       "Typische Auslöser sind Bewegung, Stress, starke Gefühle oder Kälte. Manchmal ist kein Auslöser erkennbar.",
-      "Ein Anfall dauert meist weniger als 10 Minuten. Er hört nach ein paar Minuten Ruhe oder nach Anwendung des Angina-Medikaments (Nitroglycerin) auf.",
+      "Bei stabiler Angina pectoris lassen die Beschwerden meist nach wenigen Minuten Ruhe oder nach Anwendung des verordneten Nitromittels (Glyceroltrinitrat, etwa als Nitro-Spray) nach.",
       "Bei einem Anfall können Übelkeit, Atemnot, Schwindel oder Schwitzen auftreten."
     ],
     "redFlags": [
-      "Bei Ihnen ist eine Angina pectoris bekannt und die Brustschmerzen hören trotz Ruhe oder Medikament nicht auf. Fahren Sie nicht selbst ins Krankenhaus.",
-      "Die erste Dosis Nitroglycerin wirkt nicht. Sie nehmen 5 Minuten später eine zweite Dosis und haben 5 Minuten danach immer noch Beschwerden.",
+      "Bei Ihnen ist eine Angina pectoris bekannt und die Brustbeschwerden halten trotz Ruhe an. Rufen Sie sofort 112 an und fahren Sie nicht selbst. Nehmen Sie Ihr verordnetes Notfallmedikament nach Ihrem ärztlichen Plan, während Sie auf Hilfe warten.",
+      "Die Beschwerden halten trotz Ihres verordneten Notfallmedikaments an, etwa nach dem Nitro-Spray. Rufen Sie sofort 112 an.",
       "Plötzliche, anhaltende Schmerzen oder Beschwerden im Brustkorb, die sich wie ein Zusammenschnüren, Druck, Brennen oder Verdauungsbeschwerden anfühlen",
       "Brustschmerzen, die in den linken oder rechten Arm, den Hals, den Kiefer, die Schulter, den Oberbauch oder den Rücken ausstrahlen",
       "Brustschmerzen mit Schwitzen, Übelkeit, Benommenheit oder Atemnot",
@@ -83,12 +92,12 @@
     ],
     "sources": [
       {
-        "title": "NHS: Angina",
-        "url": "https://www.nhs.uk/conditions/angina/"
+        "title": "Angina Pectoris: Verlauf und Behandlung",
+        "url": "https://gesund.bund.de/angina-pectoris"
       },
       {
-        "title": "NHS: Angina treatment",
-        "url": "https://www.nhs.uk/conditions/angina/treatment/"
+        "title": "NHS: Angina",
+        "url": "https://www.nhs.uk/conditions/angina/"
       },
       {
         "title": "MSD Manual Consumer Version: Angina in Coronary Artery Disease",
@@ -97,6 +106,10 @@
       {
         "title": "American Heart Association: Angina (chest pain)",
         "url": "https://www.heart.org/en/health-topics/heart-attack/angina-chest-pain"
+      },
+      {
+        "title": "Verhalten im Notfall bei KHK – Was Sie oder Ihre Angehörigen im Notfall tun können",
+        "url": "https://www.leitlinien.de/themen/khk/patientenblaetter/koronare-herzkrankheit-notfall"
       }
     ],
     "msd": {
@@ -105,10 +118,16 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Noch heute ärztlich abklären",
       "first": {
-        "department": "cardiology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "cardiology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "ecg",
@@ -121,7 +140,7 @@
   "myocardial-infarction": {
     "name": "Herzinfarkt (akuter Myokardinfarkt)",
     "symptomNotes": {
-      "chest-pain": "Es fühlt sich an, als drücke ein schweres Gewicht auf die Brustmitte. Der Schmerz ist stärker als bei Angina pectoris und hält länger an. Ruhe und Nitroglycerin lindern ihn nicht.",
+      "chest-pain": "Es fühlt sich an, als drücke ein schweres Gewicht auf die Brustmitte. Der Schmerz kann trotz Ruhe oder Nitro-Spray anhalten. Rufen Sie bei Verdacht sofort 112 an.",
       "arm-hand-pain": "Der Schmerz zieht meist in den linken Arm, manchmal in den rechten.",
       "face-pain": "Der Schmerz kann in Hals und Kiefer ausstrahlen.",
       "upper-back-pain": "Der Schmerz kann in den Rücken ausstrahlen.",
@@ -130,7 +149,7 @@
     "signs": [
       "Es fühlt sich an, als würde etwas Schweres auf die Brustmitte drücken oder sie zusammenschnüren.",
       "Der Schmerz kann in die Arme (meist links, manchmal rechts), in Hals, Kiefer oder Rücken ausstrahlen. Manchmal schmerzen nur diese Stellen und die Brust bleibt schmerzfrei.",
-      "Die Schmerzen sind stärker als bei Angina pectoris und halten länger an. Ruhe und Nitroglycerin lindern sie nicht.",
+      "Die Schmerzen sind oft stärker als bei Angina pectoris und halten länger an. Sie können trotz Ruhe oder verordnetem Nitro-Spray anhalten. Rufen Sie bei Verdacht sofort 112 an.",
       "Oft kommen Atemnot, Schwitzen, Übelkeit und Erbrechen dazu. Bei manchen fühlt es sich wie Verdauungsbeschwerden an, mit Brennen oder Völlegefühl im Brustkorb.",
       "Etwa 1 von 3 Betroffenen hat keine Brustschmerzen. Bei älteren Menschen steht oft Atemnot im Vordergrund. Frauen haben häufig weniger typische Beschwerden."
     ],
@@ -147,6 +166,10 @@
     "seeDoctorSoon": [],
     "sources": [
       {
+        "title": "Herzinfarkt: Ursachen, Behandlung, Rehabilitation",
+        "url": "https://gesund.bund.de/herzinfarkt"
+      },
+      {
         "title": "NHS: Heart attack symptoms",
         "url": "https://www.nhs.uk/conditions/heart-attack/symptoms/"
       },
@@ -157,6 +180,10 @@
       {
         "title": "American Heart Association: Warning signs of a heart attack",
         "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
+      },
+      {
+        "title": "Verhalten im Notfall bei KHK – Was Sie oder Ihre Angehörigen im Notfall tun können",
+        "url": "https://www.leitlinien.de/themen/khk/patientenblaetter/koronare-herzkrankheit-notfall"
       }
     ],
     "msd": {
@@ -165,8 +192,9 @@
     },
     "careRoute": {
       "urgency": "emergency",
+      "timeframe": "Sofort 112 anrufen",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
@@ -194,7 +222,8 @@
       "Ihr Herz klopft, rast, flattert oder stolpert. Das dauert ein paar Sekunden bis ein paar Minuten.",
       "Das Herz kann mehr als 100-mal pro Minute schlagen.",
       "Müdigkeit, weniger Belastbarkeit, Atemnot, Schwindel oder das Gefühl, gleich ohnmächtig zu werden",
-      "Manche haben Brustschmerzen oder ein Engegefühl im Brustkorb. Andere merken gar nichts."
+      "Manche haben Brustschmerzen oder ein Engegefühl im Brustkorb. Andere merken gar nichts.",
+      "Eine Meldung von der Smartwatch ist ein Hinweis. Für die Diagnose muss eine Ärztin oder ein Arzt ein EKG beurteilen."
     ],
     "redFlags": [
       "Schneller oder unregelmäßiger Herzschlag zusammen mit Brustschmerzen, Atemnot, Schwitzen, Übelkeit oder Erbrechen",
@@ -208,12 +237,20 @@
     ],
     "sources": [
       {
+        "title": "Vorhofflimmern: Ursachen und Behandlung",
+        "url": "https://gesund.bund.de/vorhofflimmern"
+      },
+      {
         "title": "NHS: Atrial fibrillation",
         "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
       },
       {
         "title": "MSD Manual Consumer Version: Atrial Fibrillation",
         "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter"
+      },
+      {
+        "title": "S3-Leitlinie Vorhofflimmern",
+        "url": "https://register.awmf.org/assets/guidelines/019-014l_S3_Vorhofflimmern_2025-07.pdf"
       }
     ],
     "msd": {
@@ -222,10 +259,16 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Noch heute ärztlich abklären",
       "first": {
-        "department": "cardiology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "cardiology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "ecg",
@@ -246,14 +289,19 @@
       "Der Schmerz sitzt meist hinter dem Brustbein. Er kann auch zwischen den Schulterblättern zu spüren sein.",
       "Wenn sich der Riss ausdehnt, wandert der Schmerz mit und kann in den Hals, in die Arme, den Bauch oder den unteren Rücken ziehen.",
       "Ohnmacht, Schwindel, Atemnot oder Beschwerden wie bei einem Schlaganfall sind möglich. Ärztlich kann auffallen, dass der Blutdruck rechts und links verschieden ist.",
-      "Häufiger bei Menschen mit Bluthochdruck (mehr als 2 von 3 Betroffenen haben ihn), Menschen von 40 bis 70 Jahren, Männern und Menschen mit Bindegewebserkrankungen wie dem Marfan-Syndrom."
+      "Häufiger bei Menschen mit Bluthochdruck (mehr als 2 von 3 Betroffenen haben ihn), Menschen von 40 bis 70 Jahren, Männern und Menschen mit Bindegewebserkrankungen wie dem Marfan-Syndrom.",
+      "Im Krankenhaus entscheidet das Team je nach Lage des Risses, ob Herzchirurgie oder Gefäßchirurgie übernehmen."
     ],
     "redFlags": [
-      "Plötzliche starke, reißende oder messerstichartige Schmerzen im Brustkorb oder Rücken",
+      "Plötzliche starke, reißende oder messerstichartige Schmerzen im Brustkorb oder Rücken. Rufen Sie sofort 112 an und fahren Sie nicht selbst.",
       "Brust- oder Rückenschmerzen zusammen mit Ohnmacht, Atemnot oder Anzeichen wie bei einem Schlaganfall, etwa plötzlicher Schwäche oder einem Arm oder Bein, das sich nicht mehr bewegen lässt"
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Aortendissektion: Ursachen und Therapie",
+        "url": "https://gesund.bund.de/aortendissektion"
+      },
       {
         "title": "MSD Manual Consumer Version: Aortic Dissection",
         "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
@@ -269,8 +317,9 @@
     },
     "careRoute": {
       "urgency": "emergency",
+      "timeframe": "Sofort 112 anrufen",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
@@ -295,17 +344,22 @@
     },
     "signs": [
       "Pochende Schmerzen in einem Bein, selten in beiden, meist in der Wade oder im Oberschenkel",
-      "Schwellung im selben Bein",
+      "Dasselbe Bein schwillt an.",
       "Die Haut an der schmerzenden Stelle wird rot, bläulich oder dunkler. Auf dunkler Haut fällt das weniger auf. Die Venen schwellen an.",
-      "Das Risiko steigt mit jedem dieser Faktoren: Alter über 60, Übergewicht, Rauchen, ein aktueller oder kürzlicher Krankenhausaufenthalt, eine kürzliche Operation, mehr als 3 Tage Bettruhe, Reisen von mehr als 4 Stunden im Flugzeug, Zug oder Auto, Schwangerschaft, eine Geburt in den letzten 6 Wochen oder die Einnahme einer östrogenhaltigen Antibabypille oder Hormonersatztherapie."
+      "Das Risiko steigt mit jedem dieser Faktoren: Alter über 60, Übergewicht, Rauchen, ein aktueller oder kürzlicher Krankenhausaufenthalt, eine kürzliche Operation, mehr als 3 Tage Bettruhe, Reisen von mehr als 4 Stunden im Flugzeug, Zug oder Auto, Schwangerschaft, eine Geburt in den letzten 6 Wochen oder die Einnahme einer östrogenhaltigen Antibabypille oder Hormonersatztherapie.",
+      "Für die Ultraschalluntersuchung vermittelt die Hausarztpraxis bei Bedarf noch am selben Tag eine Gefäßpraxis (Angiologie oder Phlebologie)."
     ],
     "redFlags": [
       "Atemnot oder Brustschmerzen zusammen mit Schmerzen und Schwellung im Bein. Das Gerinnsel kann in die Lunge gelangt sein (Lungenembolie). Das kann lebensbedrohlich sein."
     ],
     "seeDoctorSoon": [
-      "Sie vermuten ein Blutgerinnsel im Bein."
+      "Bei Verdacht auf eine Thrombose im Bein wenden Sie sich noch heute an Ihre Hausarztpraxis. Außerhalb der Sprechzeiten hilft 116117 bei der Suche nach einer Anlaufstelle. Bei Brustschmerzen oder Atemnot sofort 112."
     ],
     "sources": [
+      {
+        "title": "Tiefe Venenthrombose (TVT): Ursachen und Behandlung",
+        "url": "https://gesund.bund.de/tiefe-venenthrombose-tvt"
+      },
       {
         "title": "NHS: Deep vein thrombosis (DVT)",
         "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
@@ -321,8 +375,9 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Noch heute ärztlich abklären",
       "first": {
-        "department": "vascular-surgery"
+        "service": "family-doctor"
       },
       "specialties": []
     },
@@ -339,21 +394,27 @@
       "smell-taste-loss": "Geruchs- oder Geschmackssinn können ausfallen."
     },
     "signs": [
-      "Verstopfte oder laufende Nase, Niesen, Halsschmerzen, Heiserkeit und Husten",
+      "Typisch sind verstopfte oder laufende Nase, Niesen, Halsschmerzen, Heiserkeit und Husten.",
       "Die Beschwerden entwickeln sich über 2 bis 3 Tage und betreffen vor allem Nase und Hals.",
       "Auch Fieber, Muskelschmerzen, der Verlust von Geschmack oder Geruch und Druck in den Ohren oder im Gesicht sind möglich.",
       "Meist geht es Ihnen nach 1 bis 2 Wochen besser. Eine Grippe beginnt rasch, innerhalb von Stunden, und macht so krank, dass Sie Ihren Alltag nicht wie gewohnt bewältigen."
     ],
-    "redFlags": [],
+    "redFlags": [
+      "Plötzliche oder starke Atemnot, starke oder anhaltende Brustschmerzen. Rufen Sie sofort 112 an."
+    ],
     "seeDoctorSoon": [
       "Fieber, das länger als 3 Tage anhält",
       "Die Beschwerden verschlimmern sich oder sind nach 10 Tagen noch nicht besser.",
-      "Sehr hohes Fieber oder abwechselnd Hitze und Frieren mit Zittern",
+      "Fieber über 39 °C oder abwechselnd Hitze und Frieren mit Zittern. Wenn das außerhalb der Sprechzeiten nicht warten kann, wählen Sie 116117.",
       "Atemnot oder Brustschmerzen",
       "Ein Husten, der länger als 3 Wochen dauert",
       "Sie haben Diabetes, eine chronische Herz-, Lungen- oder Nierenerkrankung oder ein geschwächtes Immunsystem, etwa während einer Chemotherapie."
     ],
     "sources": [
+      {
+        "title": "Erkältung: Symptome und Behandlung",
+        "url": "https://gesund.bund.de/erkaeltung"
+      },
       {
         "title": "NHS: Common cold",
         "url": "https://www.nhs.uk/conditions/common-cold/"
@@ -361,6 +422,10 @@
       {
         "title": "MSD Manual Consumer Version: Common Cold (Upper Respiratory Infection)",
         "url": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold"
+      },
+      {
+        "title": "Der ärztliche Bereitschaftsdienst",
+        "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"
       }
     ],
     "msd": {
@@ -370,18 +435,9 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "general-practice"
+        "service": "family-doctor"
       },
-      "specialties": [
-        {
-          "department": "respiratory",
-          "access": "direct"
-        },
-        {
-          "department": "fever-clinic",
-          "access": "direct"
-        }
-      ]
+      "specialties": []
     },
     "exams": [
       "physical-exam"
@@ -407,15 +463,20 @@
       "Blasse, blaue oder fleckige Haut, Lippen oder Zunge",
       "Blut abhusten",
       "Plötzliche Verwirrtheit, etwa wenn Sie nicht wissen, wo Sie sind",
-      "Ein Baby lässt sich nicht wecken oder ist ganz schlaff"
+      "Ein Baby lässt sich nicht wecken oder ist ganz schlaff",
+      "Akute Atemnot oder plötzliche Verwirrtheit. Holen Sie sofort Notfallhilfe."
     ],
     "seeDoctorSoon": [
       "Husten mit gelbem oder grünem Auswurf",
       "Brustschmerzen, die kommen und gehen oder beim Atmen oder Husten auftreten",
-      "Atemnot",
-      "Keine Besserung, nachdem Sie zu Hause 2 bis 3 Tage lang Antibiotika genommen haben"
+      "Wenn Sie bei Belastung schneller außer Atem kommen als sonst, wenden Sie sich noch heute an Ihre Hausarztpraxis.",
+      "Unter dem Antibiotikum bessern sich die Beschwerden nicht wie erwartet. Melden Sie sich zeitnah in der behandelnden Praxis und halten Sie sich an den vereinbarten Kontrolltermin."
     ],
     "sources": [
+      {
+        "title": "Lungenentzündung (Pneumonie)",
+        "url": "https://gesund.bund.de/lungenentzuendung"
+      },
       {
         "title": "NHS: Pneumonia",
         "url": "https://www.nhs.uk/conditions/pneumonia/"
@@ -431,13 +492,14 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Heute oder morgen ärztlich abklären",
       "first": {
-        "department": "respiratory"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "fever-clinic",
-          "access": "direct"
+          "department": "respiratory",
+          "access": "referral"
         }
       ]
     },
@@ -457,19 +519,24 @@
       "Pfeifen beim Atmen, Husten, Atemnot und Engegefühl im Brustkorb",
       "Die Beschwerden kommen und gehen. Nachts und früh am Morgen können sie stärker sein.",
       "Auslöser sind Bewegung, starke Luftverschmutzung, kalte Luft und Allergene wie Pollen, Staub, Schimmel und Tiere. Auch Infekte und Rauch können Beschwerden auslösen.",
-      "Asthma beginnt meist in der Kindheit, kann aber in jedem Alter auftreten."
+      "Asthma beginnt meist in der Kindheit, kann aber in jedem Alter auftreten.",
+      "Fragen Sie in Ihrer Hausarztpraxis nach einem strukturierten Behandlungsprogramm (DMP)."
     ],
     "redFlags": [
       "Ihre Beschwerden verschlimmern sich zu irgendeinem Zeitpunkt während eines Asthmaanfalls",
-      "Ihr Bedarfsinhalator hilft beim Anfall nicht, obwohl Sie ihn nach ärztlicher Anweisung oder nach Ihrem persönlichen Asthma-Notfallplan angewendet haben. Wird der Anfall schlimmer, wählen Sie sofort den Notruf. Warten Sie dabei nicht, bis die Höchstzahl der Sprühstöße erreicht ist.",
+      "Ihr Bedarfsspray hilft beim Anfall nicht, obwohl Sie es nach Ihrem persönlichen Asthma-Aktionsplan oder Ihrer ärztlichen Anweisung angewendet haben. Rufen Sie sofort 112 an.",
       "Sie haben einen Asthmaanfall und Ihr Inhalator ist nicht griffbereit"
     ],
     "seeDoctorSoon": [
-      "Lassen Sie sich innerhalb von 2 Tagen nach einem Asthmaanfall ärztlich untersuchen, auch wenn Sie sich besser fühlen.",
+      "Melden Sie sich nach einem Asthmaanfall heute oder morgen bei Ihrer Hausarztpraxis, auch wenn es Ihnen wieder besser geht.",
       "Sie haben Asthmabeschwerden oder die Behandlung hilft nicht und Sie brauchen den Inhalator immer öfter.",
       "Die Beschwerden schränken Sie im Alltag ein oder wecken Sie nachts."
     ],
     "sources": [
+      {
+        "title": "Asthma: Symptome, Verlauf und Behandlung",
+        "url": "https://gesund.bund.de/asthma"
+      },
       {
         "title": "NHS: Asthma",
         "url": "https://www.nhs.uk/conditions/asthma/"
@@ -477,6 +544,10 @@
       {
         "title": "MSD Manual Consumer Version: Asthma",
         "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma"
+      },
+      {
+        "title": "Asthma – Wenn Atmen schwerfällt",
+        "url": "https://www.leitlinien.de/themen/asthma/patientenblaetter/asthma-wenn-atmen-schwerfaellt"
       }
     ],
     "msd": {
@@ -486,9 +557,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "respiratory"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "respiratory",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "spirometry",
@@ -506,7 +582,8 @@
       "Anhaltender Husten mit Auswurf und wiederkehrende Infektionen der Atemwege",
       "Die Beschwerden beginnen langsam und nehmen über viele Jahre zu.",
       "Am häufigsten betroffen sind Menschen, die rauchen oder früher geraucht haben, und Menschen, die bei der Arbeit jahrelang Staub, Dämpfe oder Chemikalien eingeatmet haben.",
-      "Atemwegsinfekte, das Einatmen von Rauch, starke Gerüche (etwa von Reinigungsmitteln oder Parfüm), starke Kälte, starke Hitze oder Wind können die Beschwerden plötzlich verschlimmern."
+      "Atemwegsinfekte, das Einatmen von Rauch, starke Gerüche (etwa von Reinigungsmitteln oder Parfüm), starke Kälte, starke Hitze oder Wind können die Beschwerden plötzlich verschlimmern.",
+      "Fragen Sie in Ihrer Hausarztpraxis nach einem strukturierten Behandlungsprogramm (DMP)."
     ],
     "redFlags": [
       "Schwere Atemnot, etwa wenn die Person nach Luft ringt, zu ersticken droht oder nicht sprechen kann",
@@ -519,6 +596,10 @@
       "Husten seit 3 Wochen oder länger oder wiederkehrende Infekte der Atemwege"
     ],
     "sources": [
+      {
+        "title": "COPD: Symptome, Ursachen, Behandlung",
+        "url": "https://gesund.bund.de/chronisch-obstruktive-lungenerkrankung-copd"
+      },
       {
         "title": "NHS: Chronic obstructive pulmonary disease (COPD)",
         "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/"
@@ -535,9 +616,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "respiratory"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "respiratory",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "spirometry",
@@ -556,7 +642,7 @@
       "Blähungen, Völlegefühl und weniger Appetit",
       "Übelkeit und manchmal Erbrechen",
       "Viele Menschen haben überhaupt keine Symptome",
-      "Häufige Ursachen sind eine Infektion mit H. pylori, die häufige Einnahme von Schmerzmitteln wie Ibuprofen oder Aspirin sowie zu viel Alkohol."
+      "Häufige Ursachen sind eine Infektion mit H. pylori, die häufige Einnahme von Schmerzmitteln wie Ibuprofen oder Acetylsalicylsäure (ASS, z. B. Aspirin) sowie zu viel Alkohol."
     ],
     "redFlags": [
       "Hellrotes Blut erbrechen oder Erbrochenes, das wie Kaffeesatz aussieht",
@@ -571,6 +657,10 @@
       "Immer wieder Erbrechen"
     ],
     "sources": [
+      {
+        "title": "Magenschleimhautentzündung (Gastritis)",
+        "url": "https://gesund.bund.de/gastritis"
+      },
       {
         "title": "NHS: Gastritis",
         "url": "https://www.nhs.uk/conditions/gastritis/"
@@ -587,9 +677,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "h-pylori-breath-test",
@@ -627,6 +722,10 @@
     ],
     "sources": [
       {
+        "title": "Magengeschwür (Magenulkus): Behandlung",
+        "url": "https://gesund.bund.de/magengeschwuer"
+      },
+      {
         "title": "NHS: Stomach ulcer",
         "url": "https://www.nhs.uk/conditions/stomach-ulcer/"
       },
@@ -642,9 +741,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "gastroscopy",
@@ -668,7 +772,7 @@
       "Bei Schwangeren, Kindern und älteren Menschen können die Schmerzen leichter sein, langsamer beginnen oder an einer anderen Stelle sitzen. Ältere Menschen können plötzlich verwirrt sein."
     ],
     "redFlags": [
-      "Starke Bauchschmerzen, auch wenn sie kurz nachlassen und sich dann über den ganzen Bauch ausbreiten und bei jeder Bewegung wehtun (der Wurmfortsatz kann geplatzt sein)",
+      "Starke Bauchschmerzen, auch wenn sie kurz nachlassen und sich dann über den ganzen Bauch ausbreiten und bei jeder Bewegung wehtun (der Wurmfortsatz kann geplatzt sein). Gehen Sie damit sofort in die Notaufnahme. Bei sehr starken Schmerzen, Kreislaufproblemen oder wenn Sie nicht sicher dorthin kommen, rufen Sie 112 an.",
       "Verwirrtheit oder fleckige oder blassere Haut als sonst (mögliche Blutvergiftung, Sepsis)",
       "Atembeschwerden",
       "Bauchschmerzen, die langsam stärker werden oder nicht weggehen",
@@ -676,6 +780,10 @@
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Blinddarmentzündung: Symptome und Therapie",
+        "url": "https://gesund.bund.de/blinddarmentzuendung"
+      },
       {
         "title": "NHS: Appendicitis",
         "url": "https://www.nhs.uk/conditions/appendicitis/"
@@ -691,6 +799,7 @@
     },
     "careRoute": {
       "urgency": "emergency",
+      "timeframe": "Sofort in die Notaufnahme",
       "first": {
         "department": "emergency"
       },
@@ -711,28 +820,33 @@
   "gallstones-cholecystitis": {
     "name": "Gallensteine und akute Gallenblasenentzündung",
     "symptomNotes": {
-      "ruq-pain": "Starke Schmerzen rechts unter den Rippen, die 30 Minuten bis mehrere Stunden dauern und beim tiefen Einatmen stärker werden",
+      "ruq-pain": "Starke Schmerzen rechts unter den Rippen, die länger anhalten und beim tiefen Einatmen stärker werden können",
       "epigastric-pain": "Auch Schmerzen in der Mitte des Oberbauchs sind möglich.",
       "shoulder-pain": "Der Schmerz zieht in die rechte Schulter.",
       "fever": "Eine entzündete Gallenblase (Cholezystitis) verursacht oft Fieber",
       "jaundice": "Manchmal werden die Haut und das Weiß der Augen gelb"
     },
     "signs": [
-      "Bei einer Gallenkolik treten starke, anhaltende Schmerzen in der Mitte des Oberbauchs oder rechts unter den Rippen auf. Sie dauern länger als 30 Minuten bis mehrere Stunden. Oft kommen Übelkeit und Erbrechen dazu.",
+      "Bei einer Gallenkolik treten starke Schmerzen in der Mitte des Oberbauchs oder rechts unter den Rippen auf. Sie können in Wellen kommen und mehrere Stunden anhalten. Oft kommen Übelkeit und Erbrechen dazu.",
       "Eine akute Gallenblasenentzündung (Cholezystitis) verursacht plötzlich starke, scharfe Schmerzen im rechten Oberbauch. Sie können in die rechte Schulter ziehen und lassen nach mehreren Stunden nicht nach.",
       "Beim tiefen Einatmen wird der Schmerz stärker. Die Berührung des rechten Oberbauchs ist sehr schmerzhaft.",
-      "Fieber, Schwitzen und Appetitlosigkeit sind bei einer Gallenblasenentzündung häufig. Manchmal werden Haut und Augenweiß gelb."
+      "Fieber, Schwitzen und Appetitlosigkeit sind bei einer Gallenblasenentzündung häufig. Manchmal werden Haut und Augenweiß gelb.",
+      "Bekannte Gallensteine ohne Beschwerden können Sie bei einem regulären Termin in der Hausarztpraxis besprechen. Eine mögliche akute Gallenblasenentzündung muss sofort abgeklärt werden."
     ],
     "redFlags": [
-      "Plötzliche starke Bauchschmerzen",
+      "Plötzliche starke Bauchschmerzen. Gehen Sie damit sofort in die Notaufnahme. Bei sehr starken Schmerzen, Kreislaufproblemen oder wenn Sie nicht sicher dorthin kommen, rufen Sie 112 an.",
       "Bauchschmerzen, die in den Rücken ausstrahlen, zusammen mit Erbrechen",
       "Sehr hohes Fieber oder abwechselnd Hitze und Frieren mit Zittern",
       "Gelbfärbung der Haut oder des Weißen in den Augen"
     ],
     "seeDoctorSoon": [
-      "Bauchschmerzen, die länger als 30 Minuten anhalten"
+      "Lassen Sie anhaltende oder wiederkehrende Bauchschmerzen zeitnah abklären. Bei plötzlich starken Schmerzen, Fieber oder gelber Haut gehen Sie sofort in die Notaufnahme."
     ],
     "sources": [
+      {
+        "title": "Gallensteine: Ursachen und Behandlung",
+        "url": "https://gesund.bund.de/gallensteine"
+      },
       {
         "title": "NHS: Gallstones",
         "url": "https://www.nhs.uk/conditions/gallstones/"
@@ -752,16 +866,13 @@
     },
     "careRoute": {
       "urgency": "emergency",
+      "timeframe": "Sofort in die Notaufnahme",
       "first": {
         "department": "emergency"
       },
       "specialties": [
         {
-          "department": "hepatobiliary-surgery",
-          "access": "direct"
-        },
-        {
-          "department": "gastroenterology",
+          "department": "general-surgery",
           "access": "direct"
         }
       ]
@@ -789,7 +900,7 @@
       "Die häufigsten Ursachen sind Gallensteine und hoher Alkoholkonsum."
     ],
     "redFlags": [
-      "Plötzliche starke Bauchschmerzen, die in den Rücken ausstrahlen",
+      "Plötzliche starke Bauchschmerzen, die in den Rücken ausstrahlen. Gehen Sie damit sofort in die Notaufnahme. Bei sehr starken Schmerzen, Kreislaufproblemen oder wenn Sie nicht sicher dorthin kommen, rufen Sie 112 an.",
       "Plötzliche starke Bauchschmerzen mit einem Blähbauch, der nicht weggeht oder immer wiederkommt",
       "Plötzliche starke Bauchschmerzen mit sehr schnellem Herzschlag oder Atembeschwerden",
       "Plötzliche starke Bauchschmerzen mit bläulichen Flecken wie bei einem Bluterguss um den Bauchnabel, an den Körperseiten oder oben außen an den Oberschenkeln",
@@ -798,6 +909,10 @@
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Entzündung der Bauchspeicheldrüse",
+        "url": "https://gesund.bund.de/entzuendung-der-bauchspeicheldruese"
+      },
       {
         "title": "NHS: Acute pancreatitis",
         "url": "https://www.nhs.uk/conditions/acute-pancreatitis/"
@@ -817,16 +932,13 @@
     },
     "careRoute": {
       "urgency": "emergency",
+      "timeframe": "Sofort in die Notaufnahme",
       "first": {
         "department": "emergency"
       },
       "specialties": [
         {
           "department": "gastroenterology",
-          "access": "direct"
-        },
-        {
-          "department": "hepatobiliary-surgery",
           "access": "direct"
         }
       ]
@@ -865,6 +977,10 @@
     ],
     "sources": [
       {
+        "title": "Sodbrennen, Refluxkrankheit: Symptome und Behandlung",
+        "url": "https://gesund.bund.de/sodbrennen-refluxkrankheit"
+      },
+      {
         "title": "NHS: Heartburn and acid reflux",
         "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
       },
@@ -880,9 +996,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "gastroscopy",
@@ -912,6 +1033,10 @@
     ],
     "sources": [
       {
+        "title": "Reizdarmsyndrom: Symptome und Behandlung",
+        "url": "https://gesund.bund.de/reizdarmsyndrom"
+      },
+      {
         "title": "NHS: Irritable bowel syndrome (IBS) symptoms",
         "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/"
       },
@@ -927,9 +1052,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -961,8 +1091,14 @@
       "Extrem starke Schmerzen",
       "Fieber oder abwechselnd Hitze und Frieren mit Zittern. Wenn der Urinabfluss aus der Niere blockiert ist und eine Infektion hinzukommt, ist sofortige Behandlung nötig."
     ],
-    "seeDoctorSoon": [],
+    "seeDoctorSoon": [
+      "Bei leichteren Beschwerden wenden Sie sich noch heute an die Hausarzt- oder Urologiepraxis. Außerhalb der Sprechzeiten hilft 116117. Bei sehr starken Schmerzen oder Fieber gehen Sie sofort in die Notaufnahme. Wenn Sie nicht sicher dorthin kommen, rufen Sie 112 an."
+    ],
     "sources": [
+      {
+        "title": "Nierensteine und Harnleitersteine",
+        "url": "https://gesund.bund.de/nierensteine"
+      },
       {
         "title": "NHS: Kidney stones",
         "url": "https://www.nhs.uk/conditions/kidney-stones/"
@@ -986,17 +1122,18 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Noch heute ärztlich abklären",
       "first": {
-        "department": "urology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "emergency",
+          "department": "urology",
           "access": "direct"
         },
         {
           "department": "nephrology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1023,15 +1160,20 @@
       "Ältere oder gebrechliche Menschen können verwirrt oder unruhig werden oder öfter ungewollt Urin verlieren. Kinder können Fieber haben, gereizt sein, weniger essen und trinken, ins Bett machen oder erbrechen."
     ],
     "redFlags": [
-      "Sie sind verwirrt, sehr schläfrig oder haben Schwierigkeiten beim Sprechen, oder Ihr Kind zeigt eines dieser Anzeichen"
+      "Sie sind verwirrt, sehr schläfrig oder haben Schwierigkeiten beim Sprechen, oder Ihr Kind zeigt eines dieser Anzeichen",
+      "Hohes Fieber zusammen mit Schmerzen seitlich am Rücken oder Schüttelfrost. Gehen Sie sofort in die Notaufnahme."
     ],
     "seeDoctorSoon": [
       "Blut im Urin oder Schmerzen im Rücken oder an der Seite",
-      "Die Beschwerden werden rasch stärker, sind nach 48 Stunden noch nicht besser oder kehren immer wieder zurück.",
+      "Die Beschwerden werden rasch stärker, bessern sich nicht oder kehren immer wieder zurück.",
       "Sehr hohe oder sehr niedrige Körpertemperatur oder Zittern",
-      "Anzeichen eines Harnwegsinfekts bei Personen ab 65 Jahren, bis einschließlich 15 Jahren, bei männlichen Personen, Schwangeren oder Menschen mit Diabetes, Harnkatheter oder geschwächtem Immunsystem"
+      "Lassen Sie Beschwerden beim Wasserlassen zeitnah ärztlich abklären. Das ist besonders wichtig bei Kindern, in der Schwangerschaft, bei Männern, älteren oder gebrechlichen Menschen sowie bei Diabetes, einem Harnkatheter oder geschwächter Abwehr. Bei hohem Fieber mit Flankenschmerzen oder Schüttelfrost sofort in die Notaufnahme."
     ],
     "sources": [
+      {
+        "title": "Blasenentzündung (Zystitis): Behandlung",
+        "url": "https://gesund.bund.de/blasenentzuendung-harnwegsinfektion"
+      },
       {
         "title": "NHS: Urinary tract infections (UTIs)",
         "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
@@ -1047,13 +1189,14 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Heute oder morgen ärztlich abklären",
       "first": {
-        "department": "urology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "nephrology",
-          "access": "direct"
+          "department": "urology",
+          "access": "referral"
         }
       ]
     },
@@ -1076,7 +1219,9 @@
       "Der Schmerz entlang der Beinrückseite ist oft scharf oder brennend.",
       "Das Bein oder der Fuß kann sich taub oder schwach anfühlen oder kribbeln.",
       "Bewegung, Niesen oder Husten können den Schmerz verstärken.",
-      "Oft schmerzt auch der untere Rücken. Die Ursache ist meist eine Bandscheibe im unteren Rücken, die sich vorwölbt und auf den Ischiasnerv drückt oder ihn reizt."
+      "Oft schmerzt auch der untere Rücken. Die Ursache ist meist eine Bandscheibe im unteren Rücken, die sich vorwölbt und auf den Ischiasnerv drückt oder ihn reizt.",
+      "Die Hausarztpraxis oder die Orthopädie kann bei Bedarf Physiotherapie verordnen. Ob eine Behandlung in einem Wirbelsäulenzentrum oder in der Neurochirurgie nötig ist, entscheidet die behandelnde Praxis.",
+      "Bei länger anhaltenden Schmerzen kann die behandelnde Praxis an eine Schmerzpraxis überweisen oder eine medizinische Reha anstoßen."
     ],
     "redFlags": [
       "Ischiasschmerzen in beiden Beinen",
@@ -1094,6 +1239,10 @@
     ],
     "sources": [
       {
+        "title": "Bandscheibenvorfall: Ursachen, Behandlung",
+        "url": "https://gesund.bund.de/bandscheibenvorfall"
+      },
+      {
         "title": "NHS: Sciatica",
         "url": "https://www.nhs.uk/conditions/sciatica/"
       },
@@ -1104,6 +1253,10 @@
       {
         "title": "MSD Manual Consumer Version: Herniated Disc in the Lower Back (Sciatica)",
         "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc"
+      },
+      {
+        "title": "Physiotherapie",
+        "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/physiotherapie-und-co/physiotherapie"
       }
     ],
     "msd": {
@@ -1113,15 +1266,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "spine-surgery",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -1162,6 +1311,10 @@
     ],
     "sources": [
       {
+        "title": "Nackenschmerzen: Ursachen und Behandlung",
+        "url": "https://gesund.bund.de/nackenschmerzen"
+      },
+      {
         "title": "NHS: Cervical spondylosis",
         "url": "https://www.nhs.uk/conditions/cervical-spondylosis/"
       },
@@ -1177,15 +1330,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "spine-surgery",
-          "access": "direct"
-        },
-        {
-          "department": "rehabilitation",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -1216,6 +1365,10 @@
     ],
     "sources": [
       {
+        "title": "Schultersteife: Ursachen, Verlauf, Behandlung",
+        "url": "https://gesund.bund.de/schultersteife"
+      },
+      {
         "title": "NHS: Frozen shoulder",
         "url": "https://www.nhs.uk/conditions/frozen-shoulder/"
       }
@@ -1227,15 +1380,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -1269,6 +1418,10 @@
     ],
     "sources": [
       {
+        "title": "Kniearthrose (Gonarthrose): Behandlung",
+        "url": "https://gesund.bund.de/kniearthrose-gonarthrose"
+      },
+      {
         "title": "NHS: Osteoarthritis",
         "url": "https://www.nhs.uk/conditions/osteoarthritis/"
       },
@@ -1292,15 +1445,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rheumatology",
-          "access": "direct"
-        },
-        {
-          "department": "rehabilitation",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -1328,12 +1477,16 @@
     ],
     "redFlags": [
       "Zunehmende Gelenkschmerzen und Schwellung zusammen mit hohem Fieber oder abwechselnd Hitze und Frieren mit Zittern oder mit Übelkeit, sodass Sie nichts essen können. Dahinter kann eine Gelenkinfektion stecken.",
-      "Temperatur über 38,3 °C, Schüttelfrost oder schwere Beschwerden wie Schwäche, Erbrechen, Hautausschlag oder Atemnot"
+      "Fieber, Schüttelfrost oder schwere Beschwerden wie starke Schwäche, Erbrechen, Hautausschlag oder Atemnot"
     ],
     "seeDoctorSoon": [
       "Sie haben zum ersten Mal Beschwerden wie bei Gicht."
     ],
     "sources": [
+      {
+        "title": "Gicht: Ursachen, Verlauf, Behandlung",
+        "url": "https://gesund.bund.de/gicht"
+      },
       {
         "title": "NHS: Gout",
         "url": "https://www.nhs.uk/conditions/gout/"
@@ -1353,13 +1506,14 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Heute oder morgen ärztlich abklären",
       "first": {
-        "department": "rheumatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "endocrinology",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         }
       ]
     },
@@ -1390,6 +1544,10 @@
     ],
     "sources": [
       {
+        "title": "Schmerzen unter dem Fuß (Plantarfasziitis)",
+        "url": "https://www.gesundheitsinformation.de/schmerzen-unter-dem-fuss-plantarfasziitis.html"
+      },
+      {
         "title": "NHS: Plantar fasciitis",
         "url": "https://www.nhs.uk/conditions/plantar-fasciitis/"
       },
@@ -1405,11 +1563,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -1438,6 +1596,10 @@
     ],
     "sources": [
       {
+        "title": "Tennisarm: Ursachen, Verlauf, Behandlung",
+        "url": "https://gesund.bund.de/tennisarm"
+      },
+      {
         "title": "NHS: Tennis elbow",
         "url": "https://www.nhs.uk/conditions/tennis-elbow/"
       },
@@ -1453,15 +1615,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -1478,7 +1636,8 @@
     "signs": [
       "Rückenschmerzen sind sehr häufig, besonders im unteren Rückenbereich.",
       "Eine häufige Ursache ist eine Verletzung wie eine Muskelzerrung.",
-      "Meist lassen die Beschwerden nach wenigen Wochen nach. Manchmal halten sie länger an oder kommen wieder."
+      "Meist lassen die Beschwerden nach wenigen Wochen nach. Manchmal halten sie länger an oder kommen wieder.",
+      "Bei länger anhaltenden Schmerzen kann die behandelnde Praxis an eine Schmerzpraxis überweisen oder eine medizinische Reha anstoßen."
     ],
     "redFlags": [
       "Rückenschmerzen mit Schmerzen, Kribbeln, Schwäche oder Taubheit in beiden Beinen",
@@ -1497,6 +1656,10 @@
     ],
     "sources": [
       {
+        "title": "Rückenschmerzen: Ursachen, Verlauf und Rehabilitation",
+        "url": "https://gesund.bund.de/ruecken-und-kreuzschmerzen"
+      },
+      {
         "title": "NHS: Back pain",
         "url": "https://www.nhs.uk/conditions/back-pain/"
       },
@@ -1512,15 +1675,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -1560,17 +1719,14 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Noch heute ärztlich abklären",
       "first": {
-        "department": "general-practice"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "cardiology",
-          "access": "direct"
-        },
-        {
           "department": "orthopedics",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1612,6 +1768,10 @@
     ],
     "sources": [
       {
+        "title": "Migräne: Symptome, Ursachen und Verlauf",
+        "url": "https://gesund.bund.de/migraene"
+      },
+      {
         "title": "NHS: Migraine",
         "url": "https://www.nhs.uk/conditions/migraine/"
       },
@@ -1635,9 +1795,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -1675,6 +1840,10 @@
     ],
     "sources": [
       {
+        "title": "Spannungskopfschmerzen: Ursachen, Therapie",
+        "url": "https://gesund.bund.de/spannungskopfschmerzen"
+      },
+      {
         "title": "NHS: Tension headaches",
         "url": "https://www.nhs.uk/conditions/tension-headaches/"
       },
@@ -1698,9 +1867,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam"
@@ -1727,14 +1901,18 @@
       "Auch Verwirrtheit, Gedächtnisverlust, Schwindel oder Stürze, starke Kopfschmerzen, Übelkeit oder Erbrechen sind möglich."
     ],
     "redFlags": [
-      "Eine Gesichtshälfte hängt herab und die Person kann nicht lächeln",
+      "Eine Gesichtshälfte hängt herab und die Person kann nicht lächeln. Rufen Sie sofort 112 an und fahren Sie nicht selbst.",
       "Die Person kann nicht beide Arme heben und oben halten",
       "Verwaschene oder unverständliche Sprache",
-      "Anzeichen eines Schlaganfalls irgendwann in den letzten 24 Stunden. Rufen Sie auch dann sofort 112 an, wenn die Anzeichen schon wieder weg sind.",
+      "Rufen Sie auch dann sofort 112 an, wenn die Schlaganfallzeichen schon wieder verschwunden sind.",
       "Plötzlicher Verlust des Gleichgewichts oder Schwierigkeiten, sicher zu stehen oder zu gehen"
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Schlaganfall: Symptome und Behandlung",
+        "url": "https://gesund.bund.de/schlaganfall"
+      },
       {
         "title": "NHS: Stroke symptoms",
         "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
@@ -1754,8 +1932,9 @@
     },
     "careRoute": {
       "urgency": "emergency",
+      "timeframe": "Sofort 112 anrufen",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
@@ -1784,9 +1963,13 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Lassen Sie häufige oder anhaltende Gesichtsschmerzen ärztlich abklären. Übliche Schmerzmittel helfen womöglich nicht. Gehen Sie am besten zuerst in eine Zahnarztpraxis, um ein Zahnproblem auszuschließen."
+      "Lassen Sie häufige oder anhaltende Gesichtsschmerzen in Ihrer Hausarztpraxis abklären. Übliche Schmerzmittel helfen oft nicht. Wenn die Beschwerden von den Zähnen ausgehen könnten, ist auch eine Untersuchung in der Zahnarztpraxis sinnvoll."
     ],
     "sources": [
+      {
+        "title": "Trigeminusneuralgie: Ursachen und Therapie",
+        "url": "https://gesund.bund.de/trigeminusneuralgie"
+      },
       {
         "title": "NHS: Trigeminal neuralgia",
         "url": "https://www.nhs.uk/conditions/trigeminal-neuralgia/"
@@ -1803,12 +1986,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "neurology",
+          "access": "referral"
+        },
+        {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1827,15 +2014,21 @@
       "Zuerst kribbelt, schmerzt oder juckt eine Hautstelle. Manchmal kommen Kopfschmerzen oder allgemeines Krankheitsgefühl dazu. Das kann 2 bis 3 Tage vor dem Ausschlag beginnen.",
       "An derselben Hautstelle entstehen dann rote Flecken und Bläschen.",
       "Der Ausschlag betrifft nur eine Körperseite, meist an Brustkorb oder Bauch. Er kann aber auch im Gesicht, um die Augen oder im Genitalbereich auftreten. Ein Ausschlag auf beiden Körperseiten ist meist keine Gürtelrose.",
-      "Ein paar Leute haben die Schmerzen ohne Hautausschlag"
+      "Ein paar Leute haben die Schmerzen ohne Hautausschlag",
+      "Für alle Menschen ab 60 Jahren empfiehlt die STIKO die Impfung gegen Gürtelrose. Bei erhöhtem Risiko durch eine Immunschwäche oder eine schwere chronische Erkrankung empfiehlt sie die Impfung schon ab 18 Jahren. Die zwei Dosen werden im Abstand von 2 bis 6 Monaten gegeben. Für diese Gruppen übernimmt die gesetzliche Krankenkasse die Kosten.",
+      "Bei anhaltenden Nervenschmerzen kann die Hausarztpraxis an eine Schmerzpraxis überweisen."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Lassen Sie den Verdacht auf Gürtelrose zeitnah ärztlich abklären. Medikamente gegen das Virus wirken am besten in den ersten 3 Tagen nach Beginn des Ausschlags. Nach 3 Tagen wirken sie womöglich nicht mehr.",
-      "Ausschlag am Auge oder an der Nase oder eine Sehstörung",
+      "Wenden Sie sich bei Verdacht auf Gürtelrose heute oder morgen an die Hausarzt- oder Hautarztpraxis. Die Behandlung gegen das Virus sollte möglichst innerhalb von 72 Stunden nach Beginn des Ausschlags starten.",
+      "Bei Ausschlag am Auge oder an der Nase oder bei Sehstörungen lassen Sie sich noch heute augenärztlich untersuchen.",
       "Sie sind schwanger, Sie stillen und haben Ausschlag an der Brust, Ihre Abwehr ist stark geschwächt (etwa durch Chemotherapie) oder Sie sind 17 Jahre alt oder jünger."
     ],
     "sources": [
+      {
+        "title": "Gürtelrose (Herpes zoster): Symptome, Behandlung und Impfung",
+        "url": "https://gesund.bund.de/guertelrose"
+      },
       {
         "title": "NHS: Shingles",
         "url": "https://www.nhs.uk/conditions/shingles/"
@@ -1843,6 +2036,10 @@
       {
         "title": "MSD Manual Consumer Version: Shingles",
         "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      },
+      {
+        "title": "Schutzimpfungs-Richtlinie",
+        "url": "https://www.g-ba.de/richtlinien/60/"
       }
     ],
     "msd": {
@@ -1851,12 +2048,13 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Heute oder morgen ärztlich abklären",
       "first": {
-        "department": "dermatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "pain-management",
+          "department": "dermatology",
           "access": "direct"
         }
       ]
@@ -1876,7 +2074,8 @@
       "Der Schmerz kann wund, brennend oder scharf sein. Er kann dauerhaft sein oder kommen und gehen.",
       "Die Haut ist sehr schmerzempfindlich. Leichte Berührung, Druck, Wärme oder Kälte können wehtun. Sie kann auch jucken oder sich taub anfühlen.",
       "Meist wird es langsam besser. Das kann einige Monate bis über 1 Jahr dauern.",
-      "Häufiger nach schwerer Gürtelrose oder großflächigem Ausschlag sowie bei älteren Menschen und Menschen mit Diabetes oder geschwächtem Immunsystem"
+      "Häufiger nach schwerer Gürtelrose oder großflächigem Ausschlag sowie bei älteren Menschen und Menschen mit Diabetes oder geschwächtem Immunsystem",
+      "Die Impfung gegen Gürtelrose senkt auch das Risiko für anhaltende Nervenschmerzen. In der Hausarztpraxis erfahren Sie, ob die Impfung für Sie empfohlen wird."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -1884,12 +2083,20 @@
     ],
     "sources": [
       {
+        "title": "Anhaltende Schmerzen nach einer Gürtelrose (Post-Zoster-Neuralgie)",
+        "url": "https://www.gesundheitsinformation.de/anhaltende-schmerzen-nach-einer-guertelrose-post-zoster-neuralgie.html"
+      },
+      {
         "title": "NHS: Post-herpetic neuralgia",
         "url": "https://www.nhs.uk/conditions/post-herpetic-neuralgia/"
       },
       {
         "title": "MSD Manual Consumer Version: Postherpetic Neuralgia",
         "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/postherpetic-neuralgia"
+      },
+      {
+        "title": "Schutzimpfungs-Richtlinie",
+        "url": "https://www.g-ba.de/richtlinien/60/"
       }
     ],
     "msd": {
@@ -1899,12 +2106,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "pain-management"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "dermatology",
-          "access": "direct"
+          "department": "neurology",
+          "access": "referral"
+        },
+        {
+          "department": "pain-management",
+          "access": "referral"
         }
       ]
     },
@@ -1932,6 +2143,10 @@
     ],
     "sources": [
       {
+        "title": "Karpaltunnelsyndrom: Ursachen und Therapie",
+        "url": "https://gesund.bund.de/karpaltunnelsyndrom"
+      },
+      {
         "title": "NHS: Carpal tunnel syndrome",
         "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/"
       },
@@ -1947,12 +2162,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "neurology",
-          "access": "direct"
+          "access": "referral"
+        },
+        {
+          "department": "orthopedics",
+          "access": "referral"
         }
       ]
     },
@@ -1988,6 +2207,10 @@
     ],
     "sources": [
       {
+        "title": "Gutartiger Lagerungsschwindel: Ursachen, Behandlung",
+        "url": "https://gesund.bund.de/gutartiger-lagerungsschwindel"
+      },
+      {
         "title": "NHS: Vertigo",
         "url": "https://www.nhs.uk/conditions/vertigo/"
       },
@@ -2003,11 +2226,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ent"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "neurology",
+          "department": "ent",
           "access": "direct"
         }
       ]
@@ -2032,13 +2255,17 @@
       "Bei den meisten bessert es sich innerhalb von 6 Monaten. Bei manchen dauert es länger."
     ],
     "redFlags": [
-      "Eine Gesichtshälfte hängt herab, beide Arme lassen sich nicht gleichzeitig heben und oben halten oder die Sprache ist verwaschen. Das können Anzeichen eines Schlaganfalls sein."
+      "Plötzlich herabhängende Gesichtshälfte mit Schwäche in einem Arm oder Bein oder mit verwaschener Sprache. Das können Schlaganfallzeichen sein. Rufen Sie sofort 112 an."
     ],
     "seeDoctorSoon": [
-      "Lassen Sie die Schwäche im Gesicht zeitnah ärztlich abklären. Die Behandlung wirkt besser, wenn sie innerhalb von 72 Stunden beginnt.",
+      "Lassen Sie eine neu aufgetretene Gesichtsschwäche noch heute in der Hausarztpraxis oder in der Notaufnahme abklären. Die Behandlung wirkt besser, wenn sie innerhalb von 72 Stunden beginnt. Bei weiteren Schlaganfallzeichen wie Arm- oder Beinschwäche oder Sprachstörungen sofort 112 wählen.",
       "Lassen Sie sich erneut ärztlich untersuchen, wenn die Beschwerden nach 3 Wochen nicht besser sind."
     ],
     "sources": [
+      {
+        "title": "Fazialisparese (Gesichtslähmung): Therapie",
+        "url": "https://gesund.bund.de/gesichtslaehmung-fazialisparese"
+      },
       {
         "title": "NHS: Bell's palsy",
         "url": "https://www.nhs.uk/conditions/bells-palsy/"
@@ -2054,13 +2281,18 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Noch heute ärztlich abklären",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "neurology",
+          "access": "referral"
+        },
+        {
           "department": "ent",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2080,16 +2312,18 @@
       "Ungewollter Gewichtsverlust",
       "Verschwommenes Sehen, Schnitte oder Wunden, die langsam heilen, Juckreiz an Penis oder Scheide oder wiederkehrende Pilzinfektionen (Soor)",
       "Manche haben keine Beschwerden. Bei anderen entwickeln sie sich langsam. Für die Diagnose braucht es einen Blutzuckertest.",
-      "Ein höheres Risiko haben Menschen chinesischer, südasiatischer oder afrikanischer Herkunft über 25, weiße Menschen über 40, Menschen mit Typ-2-Diabetes bei Eltern oder Geschwistern, Menschen mit Übergewicht und wenig Bewegung sowie Menschen mit Bluthochdruck."
+      "Das Risiko steigt unter anderem mit Übergewicht, Bewegungsmangel, Rauchen, ballaststoffarmer Ernährung, bestimmten Medikamenten und Typ-2-Diabetes in der Familie.",
+      "Fragen Sie in Ihrer Hausarztpraxis nach einem strukturierten Behandlungsprogramm (DMP).",
+      "Beim Gesundheits-Check-up der gesetzlichen Krankenkassen wird der Nüchternblutzucker ab 35 Jahren alle 3 Jahre geprüft. Zwischen 18 und 34 Jahren gibt es den Check-up einmal, mit Bluttest bei erhöhtem Risiko."
     ],
     "redFlags": [
       "Durst und viel Urin zusammen mit Verwirrtheit, Schläfrigkeit oder wenn die Person sich nicht wecken lässt. Dahinter kann eine schwere Entgleisung des Blutzuckers (hyperosmolarer hyperglykämischer Zustand) stecken, die bei Typ-2-Diabetes häufiger vorkommt.",
       "Durst und viel Urin zusammen mit Bauchschmerzen, Übelkeit oder Erbrechen, tieferer und schnellerer Atmung als sonst oder einem Atem, der fruchtig oder nach Nagellackentferner riecht. Dahinter kann eine diabetische Ketoazidose stecken.",
-      "Wenn Sie Insulin verwenden: Ketone im Blut über 3 mmol/L oder Ketone im Urin bei 2+ oder höher"
+      "Im Blut sind mehr als 3 mmol/l Ketone (Beta-Hydroxybutyrat) nachweisbar oder der Urintest zeigt deutlich erhöhte Ketone. Holen Sie sofort Notfallhilfe."
     ],
     "seeDoctorSoon": [
       "Sie vermuten Typ-2-Diabetes bei sich oder Ihrem Kind oder haben ein hohes Risiko dafür.",
-      "Wenn Sie Insulin verwenden: Ihr Blutzucker ist hoch und sinkt nach der Insulingabe nicht. Oder Ihre Ketone im Blut liegen bei 0,6 bis 1,5 mmol/L und Ihnen geht es schlecht. Oder sie liegen bei 1,6 bis 3 mmol/L, auch wenn Sie sich gut fühlen."
+      "Wenn Sie Insulin verwenden und Ihr Blutzucker trotz Insulin hoch bleibt oder der Ketontest auffällig ist, folgen Sie Ihrem ärztlichen Notfallplan und holen Sie umgehend ärztlichen Rat. Bei Notfallzeichen sofort 112 wählen."
     ],
     "sources": [
       {
@@ -2107,6 +2341,14 @@
       {
         "title": "MSD Manual Consumer Version: Type 2 Diabetes",
         "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus"
+      },
+      {
+        "title": "Definition, Klassifikation, Diagnostik und Differenzialdiagnostik des Diabetes mellitus: Update 2025",
+        "url": "https://www.uniklinik-ulm.de/fileadmin/default/09_Sonstige/Klinische-Chemie/Bilder/DM/DuS_2025_S0_Praxisempfehlungen_Schwarz_Definition.pdf"
+      },
+      {
+        "title": "Gesundheits-Check-up für Erwachsene",
+        "url": "https://gesund.bund.de/gesundheits-check-up-fuer-erwachsene"
       }
     ],
     "msd": {
@@ -2116,9 +2358,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "endocrinology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "endocrinology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "blood-glucose"
@@ -2140,7 +2387,8 @@
       "Ihnen ist schnell zu heiß, Sie schwitzen viel und Ihre Haut ist warm.",
       "Sie essen mehr und nehmen trotzdem ab. Bei älteren Menschen fällt oft nur auf, dass sie abnehmen, schwach wirken, weniger sprechen und wenig Energie haben.",
       "Nervosität, Reizbarkeit und Unruhe, schlechter Schlaf und Stimmungsschwankungen. Trotzdem sind Sie müde und Ihre Muskeln fühlen sich schwach an.",
-      "Schwellung vorne am Hals (Kropf). Die Augen können rot oder trocken sein oder hervortreten. Auch Sehstörungen sind möglich."
+      "Schwellung vorne am Hals (Kropf). Die Augen können rot oder trocken sein oder hervortreten. Auch Sehstörungen sind möglich.",
+      "Wenn eine Schilddrüsenszintigraphie nötig ist, stellt die behandelnde Praxis eine Überweisung zur Nuklearmedizin aus."
     ],
     "redFlags": [
       "Fieber, extreme Schwäche und Unruhe zusammen mit sehr schnellem Puls oder unregelmäßigem Herzschlag (möglicherweise eine thyreotoxische Krise)",
@@ -2150,6 +2398,10 @@
       "Sie haben eines der oben genannten Anzeichen einer Schilddrüsenüberfunktion. Es kann helfen, Ihre Beschwerden für den Arzttermin aufzuschreiben."
     ],
     "sources": [
+      {
+        "title": "Schilddrüsenüberfunktion (Hyperthyreose)",
+        "url": "https://gesund.bund.de/schilddruesenueberfunktion"
+      },
       {
         "title": "NHS: Overactive thyroid (hyperthyroidism) symptoms",
         "url": "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/symptoms/"
@@ -2166,9 +2418,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "endocrinology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "endocrinology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "thyroid-function",
@@ -2183,13 +2440,17 @@
       "Müdigkeit, Energiemangel, Kurzatmigkeit und Herzklopfen",
       "Blasse Haut und Kopfschmerzen",
       "Weniger häufig: Klingeln in den Ohren, Veränderungen im Geschmack, juckende Haut, eine schmerzende Zunge, Haarausfall, Schluckbeschwerden, Wunden an den Mundwinkeln, löffelförmige Nägel und Verlangen nach Eis, Papier oder anderen Dingen, die keine Nahrung sind",
-      "Häufige Ursachen sind starke Regelblutungen, Schwangerschaft und Blutungen im Magen oder Darm. Solche Blutungen können durch Schmerzmittel wie Ibuprofen oder Aspirin, Magengeschwüre, Entzündungen im Darm oder in der Speiseröhre, Hämorrhoiden oder Tumore im Magen oder Darm entstehen."
+      "Häufige Ursachen sind starke Regelblutungen, Schwangerschaft und Blutungen im Magen oder Darm. Solche Blutungen können durch Schmerzmittel wie Ibuprofen oder Acetylsalicylsäure (ASS, z. B. Aspirin), Magengeschwüre, Entzündungen im Darm oder in der Speiseröhre, Hämorrhoiden oder Tumore im Magen oder Darm entstehen."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Sie vermuten eine Blutarmut durch Eisenmangel."
     ],
     "sources": [
+      {
+        "title": "Eisenmangel und Eisenmangel-Anämie",
+        "url": "https://www.gesundheitsinformation.de/eisenmangel-und-eisenmangel-anaemie.html"
+      },
       {
         "title": "NHS: Iron deficiency anaemia",
         "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
@@ -2206,12 +2467,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "hematology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "gastroenterology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2245,9 +2506,14 @@
       "Das Gehör hat sich verändert oder ein Hörverlust ist neu aufgetreten.",
       "Übelkeit, Erbrechen oder Schwindel oder sehr starke Halsschmerzen",
       "Ein Kind unter 1 Jahr hat Schmerzen in beiden Ohren.",
-      "Sie haben Diabetes, eine Erkrankung des Herzens, der Lunge, der Nieren oder des Nervensystems oder ein geschwächtes Immunsystem."
+      "Sie haben Diabetes, eine Erkrankung des Herzens, der Lunge, der Nieren oder des Nervensystems oder ein geschwächtes Immunsystem.",
+      "Bei Ohrenschmerzen bei Kindern ist die Kinder- und Jugendarztpraxis eine erste Anlaufstelle."
     ],
     "sources": [
+      {
+        "title": "Mittelohrentzündung: Symptome, Ursachen und Vorbeugung",
+        "url": "https://gesund.bund.de/akute-mittelohrentzuendung"
+      },
       {
         "title": "NHS: Ear infections",
         "url": "https://www.nhs.uk/conditions/ear-infections/"
@@ -2267,10 +2533,16 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Heute oder morgen ärztlich abklären",
       "first": {
-        "department": "ent"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "ent",
+          "access": "direct"
+        }
+      ]
     },
     "exams": [
       "otoscopy"
@@ -2301,6 +2573,10 @@
     ],
     "sources": [
       {
+        "title": "Mandelentzündung: Symptome und Behandlung",
+        "url": "https://gesund.bund.de/mandelentzuendung"
+      },
+      {
         "title": "NHS: Tonsillitis",
         "url": "https://www.nhs.uk/conditions/tonsillitis/"
       },
@@ -2316,15 +2592,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ent"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-practice",
-          "access": "direct"
-        },
-        {
-          "department": "fever-clinic",
+          "department": "ent",
           "access": "direct"
         }
       ]
@@ -2359,6 +2631,10 @@
     ],
     "sources": [
       {
+        "title": "Nasennebenhöhlenentzündung: Symptome, Diagnose und Behandlung",
+        "url": "https://gesund.bund.de/nasennebenhoehlenentzuendung"
+      },
+      {
         "title": "NHS: Sinusitis (sinus infection)",
         "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/"
       },
@@ -2374,9 +2650,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ent"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "ent",
+          "access": "direct"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -2394,14 +2675,18 @@
       "Plötzliche starke Augenschmerzen und ein rotes Auge. Die Gegend um das Auge tut bei Druck weh.",
       "Verschwommenes Sehen und bunte Ringe um helle Lichtquellen. Das Sehvermögen kann plötzlich nachlassen.",
       "Kopfschmerzen, Übelkeit und Erbrechen",
-      "Ohne sofortige Behandlung kann ein akuter Anfall innerhalb von 2 bis 3 Stunden zum vollständigen Sehverlust führen.",
+      "Ohne sofortige Behandlung kann ein akuter Anfall innerhalb weniger Stunden das Sehvermögen dauerhaft schädigen.",
       "Ein chronisches Glaukom macht meist keine Beschwerden und fällt häufig bei einer regulären Augenuntersuchung auf."
     ],
     "redFlags": [
-      "Plötzliche Augenschmerzen, ein rotes Auge, verschwommenes Sehen, bunte Ringe um Lichtquellen, Kopfschmerzen oder Übelkeit und Erbrechen. Fahren Sie nicht selbst ins Krankenhaus."
+      "Plötzliche Augenschmerzen, ein rotes Auge, verschwommenes Sehen, bunte Ringe um Lichtquellen, Kopfschmerzen oder Übelkeit und Erbrechen. Fahren Sie nicht selbst ins Krankenhaus. Gehen Sie sofort in eine Augenklinik oder in eine Notaufnahme mit Augenheilkunde. Ist eine sichere Fahrt dorthin nicht möglich, rufen Sie 112 an. Wenn Sie sofort in einer Augenarztpraxis untersucht werden können, ist das ebenfalls eine Anlaufstelle."
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Glaukom: Ursachen, Verlauf, Behandlung",
+        "url": "https://gesund.bund.de/glaukom"
+      },
       {
         "title": "NHS: Glaucoma",
         "url": "https://www.nhs.uk/conditions/glaucoma/"
@@ -2417,8 +2702,9 @@
     },
     "careRoute": {
       "urgency": "emergency",
+      "timeframe": "Sofort in die Augenklinik",
       "first": {
-        "department": "emergency"
+        "service": "eye-emergency"
       },
       "specialties": [
         {
@@ -2450,9 +2736,14 @@
       "Lichtempfindlichkeit",
       "Sehstörungen, etwa wellige Linien oder Lichtblitze",
       "Ein oder beide Augen sind stark gerötet.",
-      "Ein Baby unter 30 Tagen hat ein rotes Auge mit klebrigem Ausfluss"
+      "Ein Baby unter 30 Tagen hat ein rotes Auge mit klebrigem Ausfluss",
+      "Bei Augenschmerzen, starker Lichtempfindlichkeit oder schlechterem Sehen lassen Sie sich noch heute in einer Augenarztpraxis untersuchen."
     ],
     "sources": [
+      {
+        "title": "Bindehautentzündung: Ursachen, Behandlung",
+        "url": "https://gesund.bund.de/bindehautentzuendung"
+      },
       {
         "title": "NHS: Conjunctivitis",
         "url": "https://www.nhs.uk/conditions/conjunctivitis/"
@@ -2469,9 +2760,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ophthalmology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "ophthalmology",
+          "access": "direct"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -2501,6 +2797,10 @@
     ],
     "sources": [
       {
+        "title": "Regelschmerzen: Symptome und Behandlung",
+        "url": "https://gesund.bund.de/regelschmerzen"
+      },
+      {
         "title": "NHS: Period pain",
         "url": "https://www.nhs.uk/conditions/period-pain/"
       },
@@ -2515,6 +2815,7 @@
     },
     "careRoute": {
       "urgency": "routine",
+      "timeframe": "Termin in der Frauenarztpraxis vereinbaren",
       "first": {
         "department": "gynecology"
       },
@@ -2537,7 +2838,8 @@
       "Sehr lautes Schnarchen und häufiges Aufwachen in der Nacht",
       "Starke Schläfrigkeit am Tag, Konzentrationsprobleme, Stimmungsschwankungen und morgendliche Kopfschmerzen",
       "Viele merken nicht, dass sie nachts oft wach werden. Meist fällt es jemandem auf, der mit ihnen zusammenlebt.",
-      "Häufiger bei Übergewicht, großem Halsumfang, höherem Alter, Betroffenen in der Familie, Alkoholkonsum, Rauchen, großen Gaumen- oder Rachenmandeln oder beim Schlafen auf dem Rücken"
+      "Häufiger bei Übergewicht, großem Halsumfang, höherem Alter, Betroffenen in der Familie, Alkoholkonsum, Rauchen, großen Gaumen- oder Rachenmandeln oder beim Schlafen auf dem Rücken",
+      "Bei Verdacht folgen auf das Arztgespräch und die Untersuchung meist Messungen mit einem tragbaren Gerät zu Hause (Polygraphie). Bleibt danach offen, ob eine Behandlung nötig ist, folgt eine Untersuchung im Schlaflabor (Polysomnographie). Die Hausarztpraxis kann dafür an eine Lungenfachpraxis, HNO-Praxis oder schlafmedizinische Praxis überweisen."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -2546,12 +2848,20 @@
     ],
     "sources": [
       {
+        "title": "Obstruktive Schlafapnoe (OSA): Ursachen, Symptome und Behandlung",
+        "url": "https://gesund.bund.de/obstruktive-schlafapnoe-osa"
+      },
+      {
         "title": "NHS: Sleep apnoea",
         "url": "https://www.nhs.uk/conditions/sleep-apnoea/"
       },
       {
         "title": "MSD Manual Consumer Version: Sleep Apnea",
         "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea"
+      },
+      {
+        "title": "Richtlinie Methoden vertragsärztliche Versorgung",
+        "url": "https://www.g-ba.de/richtlinien/7/"
       }
     ],
     "msd": {
@@ -2561,12 +2871,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "respiratory"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "ent",
-          "access": "direct"
+          "department": "respiratory",
+          "access": "referral"
         }
       ]
     },
@@ -2583,7 +2893,8 @@
     "signs": [
       "Rückenschmerzen sind sehr häufig. Eine häufige Ursache ist eine Verletzung wie eine Muskelzerrung.",
       "Es kann zu Steifheit, Muskelkrämpfen oder Schwellungen im Rücken kommen",
-      "Oft bleibt die Ursache unklar. Meist bessert es sich innerhalb weniger Wochen von selbst, kann aber länger dauern oder immer wiederkommen."
+      "Oft bleibt die Ursache unklar. Meist bessert es sich innerhalb weniger Wochen von selbst, kann aber länger dauern oder immer wiederkommen.",
+      "Bei länger anhaltenden Schmerzen kann die behandelnde Praxis an eine Schmerzpraxis überweisen oder eine medizinische Reha anstoßen."
     ],
     "redFlags": [
       "Rückenschmerzen mit Schmerzen, Kribbeln, Schwäche oder Taubheit in beiden Beinen",
@@ -2603,6 +2914,10 @@
     ],
     "sources": [
       {
+        "title": "Rückenschmerzen: Ursachen, Verlauf und Rehabilitation",
+        "url": "https://gesund.bund.de/ruecken-und-kreuzschmerzen"
+      },
+      {
         "title": "NHS: Back pain",
         "url": "https://www.nhs.uk/conditions/back-pain/"
       }
@@ -2614,15 +2929,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -2678,12 +2989,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "rheumatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "orthopedics",
           "access": "direct"
+        },
+        {
+          "department": "rheumatology",
+          "access": "referral"
         }
       ]
     },
@@ -2705,7 +3020,8 @@
       "Osteoporose macht die Knochen brüchig. Schon ein kleiner Sturz oder eine leichte Verletzung kann einen Bruch verursachen. Oft fällt die Osteoporose dadurch zum ersten Mal auf.",
       "Kleine Wirbelbrüche können Rückenschmerzen verursachen. Der Rücken kann sich runden oder nach vorne krümmen. Sie können auch kleiner werden.",
       "Viele Menschen mit Osteoporose haben keine Symptome",
-      "Häufiger bei älteren Menschen, Frauen nach den Wechseljahren, Osteoporose bei den Eltern, langfristiger Einnahme von Kortisontabletten, Rauchen, hohem Alkoholkonsum, Untergewicht oder einem Mangel an Kalzium oder Vitamin D"
+      "Häufiger bei älteren Menschen, Frauen nach den Wechseljahren, Osteoporose bei den Eltern, langfristiger Einnahme von Kortisontabletten, Rauchen, hohem Alkoholkonsum, Untergewicht oder einem Mangel an Kalzium oder Vitamin D",
+      "Die Orthopädie oder Hausarztpraxis veranlasst bei Bedarf eine Röntgenaufnahme oder ein MRT. Für die weitere Behandlung der Osteoporose kann sie an eine Praxis mit Schwerpunkt Knochenerkrankungen überweisen."
     ],
     "redFlags": [
       "Starke Schmerzen nach einem Sturz oder einer Verletzung",
@@ -2717,6 +3033,10 @@
       "Ihre Wirbelsäule hat sich gekrümmt, Ihre Haltung ist gebeugter oder Sie sind kleiner geworden."
     ],
     "sources": [
+      {
+        "title": "Wirbelbruch: Ursachen und Behandlung",
+        "url": "https://gesund.bund.de/wirbelbruch"
+      },
       {
         "title": "NHS: Osteoporosis",
         "url": "https://www.nhs.uk/conditions/osteoporosis/"
@@ -2732,17 +3052,14 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Innerhalb weniger Tage ärztlich abklären",
       "first": {
         "department": "orthopedics"
       },
       "specialties": [
         {
-          "department": "spine-surgery",
-          "access": "direct"
-        },
-        {
           "department": "endocrinology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2789,13 +3106,14 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Noch heute ärztlich abklären",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "neurology",
+          "access": "referral"
         }
       ]
     },
@@ -2829,6 +3147,10 @@
     ],
     "sources": [
       {
+        "title": "Nackenschmerzen: Ursachen und Behandlung",
+        "url": "https://gesund.bund.de/nackenschmerzen"
+      },
+      {
         "title": "NHS: Neck pain",
         "url": "https://www.nhs.uk/conditions/neck-pain/"
       },
@@ -2844,15 +3166,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -2891,15 +3209,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "pain-management",
-          "access": "direct"
-        },
-        {
-          "department": "rehabilitation",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -2924,7 +3238,7 @@
       "Wird die Lungenembolie früh erkannt und behandelt, erholen sich die meisten vollständig. Die Behandlung mit Gerinnungshemmern dauert mindestens 3 Monate."
     ],
     "redFlags": [
-      "Plötzliche Atembeschwerden",
+      "Plötzliche Atembeschwerden. Rufen Sie sofort 112 an und fahren Sie nicht selbst.",
       "Schmerzen im Brustkorb oder oberen Rücken",
       "Sehr schneller Herzschlag",
       "Die Person ist ohnmächtig geworden"
@@ -2933,6 +3247,10 @@
       "Blut abhusten"
     ],
     "sources": [
+      {
+        "title": "Lungenembolie: Ursachen und Behandlung",
+        "url": "https://gesund.bund.de/lungenembolie"
+      },
       {
         "title": "NHS: Pulmonary embolism",
         "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
@@ -2944,8 +3262,9 @@
     },
     "careRoute": {
       "urgency": "emergency",
+      "timeframe": "Sofort 112 anrufen",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
@@ -2975,17 +3294,22 @@
       "Es betrifft normalerweise eine Brust, und die Symptome treten oft schnell auf",
       "Rötung kann auf schwarzer oder brauner Haut schwerer zu sehen sein",
       "Aus der Brustwarze kann weiße oder blutige Flüssigkeit austreten.",
-      "Rauchen, eine verletzte Brustwarze (etwa durch ein Piercing oder Ekzem), Brustimplantate, eine geschwächte Abwehr etwa bei Diabetes und das Rasieren oder Zupfen von Haaren um die Brustwarze erhöhen das Risiko."
+      "Rauchen, eine verletzte Brustwarze (etwa durch ein Piercing oder Ekzem), Brustimplantate, eine geschwächte Abwehr etwa bei Diabetes und das Rasieren oder Zupfen von Haaren um die Brustwarze erhöhen das Risiko.",
+      "Wenn sich eine Eiteransammlung (Abszess) bildet, kann die Frauenarztpraxis Sie zur weiteren Behandlung an eine Klinik überweisen."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Starkes Krankheitsgefühl",
       "Symptome verschlimmern sich schnell",
-      "Nach 12 bis 24 Stunden Behandlung zu Hause zeigt sich noch keine Besserung.",
-      "Keine Besserung 48 Stunden nach Beginn der Antibiotika",
+      "Die Beschwerden bessern sich bei der Selbsthilfe nicht oder nehmen zu. Bei Fieber mit sich ausbreitender Rötung noch heute in die Frauenarztpraxis.",
+      "Unter dem Antibiotikum bessern sich die Beschwerden nicht wie erwartet. Melden Sie sich noch heute in der behandelnden Praxis und halten Sie sich an den vereinbarten Kontrolltermin.",
       "Sie haben eine Brustdrüsenentzündung und stillen nicht."
     ],
     "sources": [
+      {
+        "title": "Milchstau und Mastitis – Wenn sich die Brust beim Stillen entzündet",
+        "url": "https://www.bundesaerztekammer.de/fileadmin/user_upload/_old-files/downloads/pdf-Ordner/Patienteninformationen/milchstau-mastitis.pdf"
+      },
       {
         "title": "NHS: Mastitis",
         "url": "https://www.nhs.uk/conditions/mastitis/"
@@ -2997,8 +3321,9 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Heute oder morgen ärztlich abklären",
       "first": {
-        "department": "general-surgery"
+        "department": "gynecology"
       },
       "specialties": []
     },
@@ -3038,8 +3363,9 @@
     },
     "careRoute": {
       "urgency": "routine",
+      "timeframe": "Termin in der Frauenarztpraxis vereinbaren",
       "first": {
-        "department": "general-surgery"
+        "department": "gynecology"
       },
       "specialties": []
     },
@@ -3065,10 +3391,11 @@
       "Häufigste Ursache ist eine geplatzte Aussackung eines Blutgefäßes im Gehirn (Aneurysma). Auch eine schwere Kopfverletzung oder eine Fehlbildung der Hirngefäße kommt infrage. Aneurysmen in der Familie erhöhen das Risiko.",
       "Es kann jederzeit passieren, aber häufiger beim Husten, Pressen beim Stuhlgang, schweren Heben oder Sex.",
       "Auch Lichtempfindlichkeit, ein Krampfanfall oder unkontrolliertes Zittern sind möglich.",
-      "Die Genesung kann Monate oder Jahre dauern, und einige Menschen haben dauerhafte körperliche oder geistige Probleme."
+      "Die Genesung kann Monate oder Jahre dauern, und einige Menschen haben dauerhafte körperliche oder geistige Probleme.",
+      "Im Krankenhaus übernehmen meist Neurologie oder Neurochirurgie die weitere Abklärung und Behandlung."
     ],
     "redFlags": [
-      "Plötzliche, extrem starke Kopfschmerzen, die nicht weggehen",
+      "Plötzliche, extrem starke Kopfschmerzen, die nicht weggehen. Rufen Sie sofort 112 an und fahren Sie nicht selbst.",
       "Eine Gesichtshälfte ist schwach oder hängt herab oder die Person kann nicht lächeln",
       "Schwäche oder Taubheit in einem Arm oder einer Körperhälfte oder beide Arme lassen sich nicht gleichzeitig heben und oben halten",
       "Schwierigkeiten beim Sprechen, Verwirrtheit oder Probleme, die richtigen Wörter zu finden",
@@ -3076,6 +3403,10 @@
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Was passiert bei einer Hirnblutung?",
+        "url": "https://www.gesundheitsinformation.de/was-passiert-bei-einer-hirnblutung.html"
+      },
       {
         "title": "NHS: Subarachnoid haemorrhage",
         "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/"
@@ -3087,8 +3418,9 @@
     },
     "careRoute": {
       "urgency": "emergency",
+      "timeframe": "Sofort 112 anrufen",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
@@ -3113,17 +3445,17 @@
       "thirst": "Durchfall und Erbrechen können zu Flüssigkeitsmangel führen. Sie haben Durst und lassen weniger Wasser."
     },
     "signs": [
-      "Meist durch einen Magen-Darm-Infekt oder durch verunreinigtes Essen verursacht",
+      "Häufig ist ein Infekt die Ursache. Auch verunreinigtes Essen kann Beschwerden auslösen.",
       "Eine Lebensmittelvergiftung beginnt meist wenige Stunden bis einige Tage nach dem Essen, gelegentlich erst Wochen später.",
       "Durchfall, Übelkeit oder Erbrechen, manchmal auch Bauchschmerzen, hohes Fieber und allgemeines Krankheitsgefühl",
       "Durchfall klingt meist innerhalb von 5 bis 7 Tagen ab, Erbrechen innerhalb von 1 bis 2 Tagen.",
       "Trinken Sie viel, bei Übelkeit in kleinen Schlucken. Essen Sie, sobald es geht, und meiden Sie anfangs fettiges oder scharfes Essen.",
-      "Die Erkrankung ist leicht übertragbar. Waschen Sie sich oft die Hände mit Wasser und Seife. Gehen Sie erst wieder zur Arbeit oder zur Schule, wenn Sie 2 Tage keinen Durchfall mehr hatten und nicht mehr erbrochen haben."
+      "Bleiben Sie zu Hause, solange Sie krank sind, und waschen Sie sich oft gründlich die Hände mit Wasser und Seife. Bei ansteckendem Brechdurchfall sollen Kinder unter 6 Jahren frühestens 48 Stunden nach Ende der Beschwerden wieder in die Kita oder den Hort. Wer beruflich mit bestimmten Lebensmitteln arbeitet, darf diese Tätigkeit frühestens 2 Tage nach Ende der Beschwerden wieder aufnehmen. Klären Sie im Zweifel mit dem Gesundheitsamt, welche Regeln gelten."
     ],
     "redFlags": [
       "Blut erbrechen oder Erbrochenes, das wie Kaffeesatz aussieht",
       "Grünes Erbrochenes",
-      "Sie haben möglicherweise etwas Giftiges geschluckt",
+      "Sie haben möglicherweise etwas Giftiges geschluckt. Holen Sie sofort Hilfe. Bei schweren Beschwerden oder Verdacht auf eine schwere Vergiftung wählen Sie 112. Eine regionale Giftnotrufzentrale kann einschätzen, was bei einem unklaren Verdacht zu tun ist.",
       "Steifer Nacken und Schmerzen beim Blick in helles Licht",
       "Plötzliche starke Kopfschmerzen",
       "Plötzliche starke Bauchschmerzen",
@@ -3135,11 +3467,15 @@
       "Sie erbrechen immer wieder und können keine Flüssigkeit bei sich behalten.",
       "Blutiger Durchfall oder Blutung aus dem After",
       "Durchfall länger als 7 Tage oder Erbrechen länger als 2 Tage",
-      "Anzeichen von Flüssigkeitsmangel, die trotz Trinken einer Elektrolytlösung aus Portionsbeuteln anhalten",
+      "Anzeichen von Flüssigkeitsmangel, die trotz Trinken einer Elektrolytlösung aus der Apotheke oder Drogerie anhalten",
       "Ein Kind unter 5 Jahren mit Anzeichen von Austrocknung, wie weniger nasse Windeln",
       "Ein Baby unter 12 Monaten, um das Sie sich Sorgen machen, oder ein krankes Kind, das nicht mehr an der Brust oder aus der Flasche trinkt"
     ],
     "sources": [
+      {
+        "title": "Magen-Darm-Infektion durch Noroviren",
+        "url": "https://gesund.bund.de/norovirus"
+      },
       {
         "title": "NHS: Diarrhoea and vomiting",
         "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
@@ -3151,6 +3487,18 @@
       {
         "title": "MSD Manual Consumer Version: Overview of Gastroenteritis",
         "url": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis"
+      },
+      {
+        "title": "§ 34 IfSG – Einzelnorm",
+        "url": "https://www.gesetze-im-internet.de/ifsg/__34.html"
+      },
+      {
+        "title": "§ 42 IfSG – Einzelnorm",
+        "url": "https://www.gesetze-im-internet.de/ifsg/__42.html"
+      },
+      {
+        "title": "Erste Hilfe bei Vergiftungen",
+        "url": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
       }
     ],
     "msd": {
@@ -3160,14 +3508,9 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": [
-        {
-          "department": "general-practice",
-          "access": "direct"
-        }
-      ]
+      "specialties": []
     },
     "exams": [
       "physical-exam",
@@ -3207,6 +3550,10 @@
     ],
     "sources": [
       {
+        "title": "Verstopfung: Ursachen, Verlauf, Behandlung",
+        "url": "https://gesund.bund.de/verstopfung-bei-erwachsenen"
+      },
+      {
         "title": "NHS: Constipation",
         "url": "https://www.nhs.uk/conditions/constipation/"
       },
@@ -3222,12 +3569,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-practice",
-          "access": "direct"
+          "department": "gastroenterology",
+          "access": "referral"
         }
       ]
     },
@@ -3243,8 +3590,8 @@
       "lower-abdominal-pain": "Meist starke, anhaltende Schmerzen im linken Unterbauch. Manche spüren sie rechts.",
       "fever": "Hohes Fieber oder abwechselnd Hitze und Frieren mit Zittern",
       "gi-bleeding": "Blutung aus dem After oder Blut oder Schleim im Stuhl",
-      "llq-pain": "In westlichen Ländern meist links im Unterbauch. Bei einer Entzündung sind die Schmerzen stark und halten an, oft zusammen mit Fieber.",
-      "rlq-pain": "Bei Menschen asiatischer Herkunft oft rechts im Unterbauch. Bei einer Entzündung sind die Schmerzen stark und halten an, oft zusammen mit Fieber."
+      "llq-pain": "Meist links unten. Bei einer Entzündung sind die Schmerzen stark und halten an, oft zusammen mit Fieber.",
+      "rlq-pain": "Manchmal auch rechts unten. Bei einer Entzündung sind die Schmerzen stark und halten an, oft zusammen mit Fieber."
     },
     "signs": [
       "Bei vielen entstehen mit dem Alter kleine Ausstülpungen in der Dickdarmwand (Divertikel). Meist verursachen sie keine Beschwerden.",
@@ -3252,21 +3599,27 @@
       "Entzünden sich die Ausstülpungen oder kommt eine Infektion dazu, heißt das Divertikulitis. Der Schmerz ist dann stärker und hält an. Oft kommt hohes Fieber dazu.",
       "Verstopfung, Durchfall, Blähungen und Blut oder Schleim im Stuhl",
       "Die Symptome können dem Reizdarmsyndrom (IBS) ähneln",
-      "Selten kommt es zu einer Eiteransammlung (Abszess), einem Darmverschluss oder einem Loch im Darm."
+      "Selten kommt es zu einer Eiteransammlung (Abszess), einem Darmverschluss oder einem Loch im Darm.",
+      "Bei Komplikationen kann im Krankenhaus eine chirurgische Behandlung nötig sein."
     ],
     "redFlags": [
       "Starke Bauchschmerzen mit Erbrechen, einem aufgeblähten Bauch oder wenn weder Stuhl noch Winde abgehen",
       "Starke Blutung aus dem After",
-      "Verwirrtheit, blasse oder fleckige Haut, sehr hohe oder niedrige Körpertemperatur oder schnelle Atmung (mögliche Blutvergiftung, Sepsis)"
+      "Verwirrtheit, blasse oder fleckige Haut, sehr hohe oder niedrige Körpertemperatur oder schnelle Atmung (mögliche Blutvergiftung, Sepsis)",
+      "Starke Schmerzen links im Unterbauch zusammen mit Fieber"
     ],
     "seeDoctorSoon": [
       "Blut oder Schleim im Stuhl",
       "Bauchschmerzen, die schlimmer werden oder nicht verschwinden",
       "Hohes Fieber oder abwechselnd Hitze und Frieren mit Zittern",
       "Sie erbrechen immer wieder und können keine Flüssigkeit bei sich behalten.",
-      "Durchfall länger als 7 Tage oder Erbrechen länger als 2 Tage"
+      "Durchfall oder Erbrechen, das anhält oder stärker wird"
     ],
     "sources": [
+      {
+        "title": "Divertikulitis, Divertikelkrankheit: Symptome, Ursachen, Vorbeugung",
+        "url": "https://gesund.bund.de/divertikulitis"
+      },
       {
         "title": "NHS: Diverticular disease and diverticulitis",
         "url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/"
@@ -3282,17 +3635,14 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Heute oder morgen ärztlich abklären",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-surgery",
-          "access": "direct"
-        },
-        {
-          "department": "emergency",
-          "access": "direct"
+          "department": "gastroenterology",
+          "access": "referral"
         }
       ]
     },
@@ -3324,7 +3674,7 @@
       "Ein Milzriss kann lebensbedrohliche innere Blutungen verursachen und muss sofort behandelt werden. Bei manchen Rissen reicht eine Behandlung ohne Operation oder ein Eingriff, der das blutende Gefäß verschließt. Lässt sich die Blutung nicht stoppen, wird die Milz entfernt."
     ],
     "redFlags": [
-      "Starke Schmerzen im linken Oberbauch oder hinter den linken Rippen nach einer Bauchverletzung, auch wenn diese Tage oder Wochen zurückliegt",
+      "Starke Schmerzen im linken Oberbauch oder hinter den linken Rippen nach einer Bauchverletzung, auch wenn diese Tage oder Wochen zurückliegt. Rufen Sie sofort 112 an und fahren Sie nicht selbst.",
       "Schmerzen außen an der linken Schulter oder links im Brustkorb zusammen mit Schmerzen im linken Oberbauch oder nach einer kürzlich erlittenen Bauchverletzung",
       "Schwindel, schneller Herzschlag, blasse Haut, das Gefühl, gleich ohnmächtig zu werden, oder Verwirrtheit nach einer Bauchverletzung",
       "Plötzliche Schmerzen im linken Oberbauch bei vergrößerter Milz, etwa durch Pfeiffersches Drüsenfieber"
@@ -3350,8 +3700,9 @@
     },
     "careRoute": {
       "urgency": "emergency",
+      "timeframe": "Sofort 112 anrufen",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
@@ -3379,7 +3730,7 @@
       "Die Symptome treten normalerweise nach dem Essen oder Trinken auf und kommen immer wieder",
       "Die Beschwerden heißen funktionell, wenn Untersuchungen wie eine Magenspiegelung kein Geschwür, keine Entzündung und keine andere Ursache finden. Das Zusammenspiel zwischen Darm und Gehirn ist gestört.",
       "Bei einer Magenschleimhautentzündung oder einem Magengeschwür ist in der Magenspiegelung eine entzündete Schleimhaut oder ein Geschwür zu sehen. Häufige Ursachen sind H. pylori oder Schmerzmittel wie Ibuprofen. Bei einem Reizmagen bleiben diese Untersuchungen unauffällig.",
-      "Kaffee, Alkohol, Schokolade, fettiges oder scharfes Essen, Angst, Depressionen und Schmerzmittel wie Ibuprofen oder Aspirin können Beschwerden auslösen.",
+      "Kaffee, Alkohol, Schokolade, fettiges oder scharfes Essen, Angst, Depressionen und Schmerzmittel wie Ibuprofen oder Acetylsalicylsäure (ASS, z. B. Aspirin) können Beschwerden auslösen.",
       "Verdauungsbeschwerden sind bei Übergewicht, Rauchen oder in der Schwangerschaft wahrscheinlicher."
     ],
     "redFlags": [
@@ -3401,6 +3752,10 @@
     ],
     "sources": [
       {
+        "title": "Reizmagensyndrom (funktionelle Dyspepsie)",
+        "url": "https://gesund.bund.de/reizmagen-funktionelle-dyspepsie"
+      },
+      {
         "title": "NHS: Indigestion",
         "url": "https://www.nhs.uk/conditions/indigestion/"
       },
@@ -3420,9 +3775,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "h-pylori-breath-test",
@@ -3446,17 +3806,25 @@
       "Viele Menschen, vor allem Kinder, haben leichte Symptome oder keine",
       "Hepatitis A wird über Stuhl übertragen, etwa durch verunreinigtes Wasser, damit gewaschene oder angebaute Lebensmittel, Lebensmittel, die eine infizierte Person angefasst hat, oder engen Kontakt. Sie heilt meist innerhalb von 3 bis 6 Monaten von selbst ab.",
       "Hepatitis B wird über Blut und Körperflüssigkeiten übertragen, etwa durch Sex ohne Kondom, gemeinsam benutzte Nadeln, nicht sterile Geräte beim Tätowieren, Piercen oder bei medizinischen Eingriffen sowie bei der Geburt von der Mutter auf das Kind. Bei Erwachsenen klingt eine neue Infektion meist innerhalb von 1 bis 3 Monaten ab. Dauert sie länger als 6 Monate, gilt sie als chronisch.",
-      "Trinken Sie während der Erkrankung keinen Alkohol. Fragen Sie vor der Einnahme von Schmerzmitteln in einer Apotheke oder Arztpraxis nach."
+      "Trinken Sie während der Erkrankung keinen Alkohol. Fragen Sie vor der Einnahme von Schmerzmitteln in einer Apotheke oder Arztpraxis nach.",
+      "Eine Impfung schützt vor Hepatitis A, etwa bei Reisen in Regionen mit schlechten Hygienebedingungen. Bei Hepatitis A oder E gelten vorübergehend Einschränkungen für den Besuch und die Arbeit in Gemeinschaftseinrichtungen sowie für die Arbeit mit bestimmten Lebensmitteln. Fragen Sie Ihre Arztpraxis oder das Gesundheitsamt, ab wann Sie zurückkehren dürfen.",
+      "Die STIKO empfiehlt die Impfung gegen Hepatitis B für alle Säuglinge und Kleinkinder sowie für Erwachsene mit erhöhtem Ansteckungsrisiko. Ab 35 gehört ein einmaliger Test auf Hepatitis B und C zum Gesundheits-Check-up der gesetzlichen Krankenkassen."
     ],
-    "redFlags": [],
+    "redFlags": [
+      "Gelbe Haut oder gelbes Augenweiß zusammen mit Verwirrtheit oder Blutungen"
+    ],
     "seeDoctorSoon": [
       "Symptome einer Hepatitis während der Schwangerschaft",
-      "Anzeichen einer Leberentzündung bei Menschen über 60",
+      "Anzeichen einer Leberentzündung wie gelbe Augen oder gelbe Haut, dunkler Urin oder auffallend heller Stuhl",
       "Sie haben bereits eine Lebererkrankung.",
       "Sie waren vor Kurzem in einem Land, in dem Hepatitis A häufig ist, oder hatten engen Kontakt zu jemandem mit Hepatitis A.",
       "Sie hatten möglicherweise Kontakt mit Hepatitis B, etwa beim Sex ohne Kondom oder durch gemeinsam benutzte Nadeln."
     ],
     "sources": [
+      {
+        "title": "Hepatitis A: Ansteckung, Symptome, Vorbeugung",
+        "url": "https://gesund.bund.de/hepatitis-a"
+      },
       {
         "title": "NHS: Hepatitis A",
         "url": "https://www.nhs.uk/conditions/hepatitis-a/"
@@ -3468,6 +3836,22 @@
       {
         "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
         "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      },
+      {
+        "title": "Hepatitis B: Ansteckung, Folgen, Vorbeugung",
+        "url": "https://gesund.bund.de/hepatitis-b"
+      },
+      {
+        "title": "Gesundheits-Check-up für Erwachsene",
+        "url": "https://gesund.bund.de/gesundheits-check-up-fuer-erwachsene"
+      },
+      {
+        "title": "§ 34 IfSG – Einzelnorm",
+        "url": "https://www.gesetze-im-internet.de/ifsg/__34.html"
+      },
+      {
+        "title": "§ 42 IfSG – Einzelnorm",
+        "url": "https://www.gesetze-im-internet.de/ifsg/__42.html"
       }
     ],
     "msd": {
@@ -3476,13 +3860,14 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Heute oder morgen ärztlich abklären",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-practice",
-          "access": "direct"
+          "department": "gastroenterology",
+          "access": "referral"
         }
       ]
     },
@@ -3520,6 +3905,10 @@
     ],
     "sources": [
       {
+        "title": "Hernien: Ursachen, Behandlung, Vorbeugung",
+        "url": "https://gesund.bund.de/hernien"
+      },
+      {
         "title": "NHS: Hernia",
         "url": "https://www.nhs.uk/conditions/hernia/"
       },
@@ -3539,9 +3928,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "general-surgery"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "general-surgery",
+          "access": "direct"
+        }
+      ]
     },
     "exams": [
       "physical-exam"
@@ -3557,13 +3951,13 @@
     "signs": [
       "Ein Hoden verdreht sich. Das verursacht plötzlich starke Schmerzen in diesem Hoden.",
       "Übelkeit, Erbrechen oder Bauchschmerzen können dazukommen.",
-      "Bei Hodenschmerzen, die länger als 1 Stunde dauern oder in Ruhe nicht nachlassen, muss eine Hodenverdrehung in Betracht gezogen und entsprechend behandelt werden.",
+      "Plötzlich einsetzende oder anhaltende Hodenschmerzen müssen sofort im Krankenhaus abgeklärt werden. Gehen Sie in eine Notaufnahme mit Urologie.",
       "Ohne schnelle Behandlung kann der Hoden verloren gehen. Gehen Sie so schnell wie möglich ins Krankenhaus."
     ],
     "redFlags": [
-      "Plötzliche starke Schmerzen in einem Hoden",
+      "Plötzliche starke Schmerzen in einem Hoden. Gehen Sie damit sofort in eine Notaufnahme mit Urologie. Bei sehr starken Schmerzen, Kreislaufproblemen oder wenn Sie nicht sicher dorthin kommen, rufen Sie 112 an.",
       "Hodenschmerzen mit Übelkeit, Erbrechen oder Bauchschmerzen",
-      "Hodenschmerzen, die länger als 1 Stunde dauern oder in Ruhe anhalten"
+      "Hodenschmerzen, die anhalten oder in Ruhe nicht nachlassen. Gehen Sie sofort in die Notaufnahme."
     ],
     "seeDoctorSoon": [
       "Schmerz oder ein unangenehmes Gefühl in einem Hoden, das Ihnen Sorgen macht",
@@ -3586,8 +3980,9 @@
     },
     "careRoute": {
       "urgency": "emergency",
+      "timeframe": "Sofort in die Notaufnahme",
       "first": {
-        "department": "emergency"
+        "service": "urology-emergency"
       },
       "specialties": [
         {
@@ -3619,7 +4014,7 @@
       "Auf der schmerzenden Seite kann das Auge rot sein und tränen. Das Augenlid kann hängen und anschwellen. Die Pupille kann kleiner sein. Auch Schwitzen im Gesicht und eine verstopfte oder laufende Nase sind möglich.",
       "Anfälle können über Wochen oder Monate mehrmals täglich auftreten, oft zur gleichen Jahres- oder Tageszeit. Zwischen diesen Phasen können Wochen bis Jahre liegen. Manchmal gibt es keine Pause.",
       "Häufiger bei Männern in ihren 30ern und 40ern und bei Menschen mit einem nahen betroffenen Familienmitglied. Rauchen, Alkohol, starke Gerüche wie Parfüm, Farbe oder Benzin und Bewegung können einen Anfall auslösen.",
-      "Paracetamol und Ibuprofen helfen nicht. Anfälle werden mit Sauerstoff oder einem Triptan als Spritze oder Nasenspray behandelt."
+      "Paracetamol und Ibuprofen helfen bei einem Anfall nicht. In der ärztlichen Behandlung können Sauerstoff über eine Maske oder ein Triptan als Spritze oder Nasenspray rasch helfen. Rezeptfreie Triptan-Tabletten sind für Migräne gedacht und wirken für einen Clusteranfall zu langsam."
     ],
     "redFlags": [
       "Zum ersten Mal hängt auf einer Seite ein Augenlid herab",
@@ -3634,6 +4029,10 @@
       "Bei Ihnen sind Clusterkopfschmerzen bekannt, aber sie werden stärker, dauern länger oder die übliche Behandlung hilft nicht."
     ],
     "sources": [
+      {
+        "title": "Cluster-Kopfschmerzen: Ursachen, Therapie",
+        "url": "https://gesund.bund.de/cluster-kopfschmerzen"
+      },
       {
         "title": "NHS: Cluster headaches",
         "url": "https://www.nhs.uk/conditions/cluster-headaches/"
@@ -3654,9 +4053,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -3683,10 +4087,10 @@
       "Ohne schnelle Behandlung kann es zur Erblindung oder zu einem Schlaganfall kommen. Wegen der Gefahr für das Sehvermögen beginnt die Behandlung mit Kortison oft schon vor der endgültigen Diagnose."
     ],
     "redFlags": [
-      "Plötzlich auftretende Doppelbilder oder Sehverlust auf einem oder beiden Augen"
+      "Jede neue Sehstörung bei Verdacht auf Riesenzellarteriitis, etwa Doppelbilder oder Sehverlust auf einem oder beiden Augen. Gehen Sie sofort in die Augenklinik oder Notaufnahme."
     ],
     "seeDoctorSoon": [
-      "Sie vermuten eine Arteriitis temporalis. Neue Kopfschmerzen zusammen mit Schmerzen an den Schläfen oder der Kopfhaut oder Kieferschmerzen beim Essen können darauf hinweisen."
+      "Lassen Sie neue Kopfschmerzen mit schmerzhaften Schläfen, empfindlicher Kopfhaut oder Kieferschmerzen beim Kauen noch heute in Ihrer Hausarztpraxis abklären. Das gilt besonders ab 50 Jahren."
     ],
     "sources": [
       {
@@ -3708,17 +4112,18 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Noch heute ärztlich abklären",
       "first": {
-        "department": "rheumatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "ophthalmology",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         },
         {
-          "department": "neurology",
-          "access": "direct"
+          "department": "ophthalmology",
+          "access": "referral"
         }
       ]
     },
@@ -3759,6 +4164,10 @@
     ],
     "sources": [
       {
+        "title": "Hüftarthrose (Coxarthrose): Behandlung",
+        "url": "https://gesund.bund.de/hueftarthrose"
+      },
+      {
         "title": "NHS: Hip pain in adults",
         "url": "https://www.nhs.uk/conditions/hip-pain/"
       },
@@ -3786,15 +4195,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rheumatology",
-          "access": "direct"
-        },
-        {
-          "department": "rehabilitation",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -3831,6 +4236,10 @@
     ],
     "sources": [
       {
+        "title": "Schleimbeutelentzündung: Ursachen, Verlauf",
+        "url": "https://gesund.bund.de/schleimbeutelentzuendung"
+      },
+      {
         "title": "NHS: Hip pain in adults",
         "url": "https://www.nhs.uk/conditions/hip-pain/"
       },
@@ -3858,15 +4267,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -3904,6 +4309,10 @@
     ],
     "sources": [
       {
+        "title": "Sehnenreizung: Symptome und Behandlung",
+        "url": "https://gesund.bund.de/sehnenreizung"
+      },
+      {
         "title": "NHS: Heel pain",
         "url": "https://www.nhs.uk/conditions/heel-pain/"
       },
@@ -3923,11 +4332,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -3965,6 +4374,10 @@
     ],
     "sources": [
       {
+        "title": "Bakerzysten: Ursachen und Behandlung",
+        "url": "https://gesund.bund.de/bakerzyste"
+      },
+      {
         "title": "NHS: Baker's cyst",
         "url": "https://www.nhs.uk/conditions/bakers-cyst/"
       },
@@ -3980,11 +4393,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rheumatology",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -4020,6 +4433,10 @@
     ],
     "sources": [
       {
+        "title": "Muskelfaserriss: Behandlung und Vorbeugung",
+        "url": "https://gesund.bund.de/muskelfaserriss"
+      },
+      {
         "title": "NHS: Hamstring injury",
         "url": "https://www.nhs.uk/conditions/hamstring-injury/"
       },
@@ -4035,11 +4452,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -4083,11 +4500,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -4123,12 +4540,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "neurology",
+          "access": "referral"
         }
       ]
     },
@@ -4148,13 +4565,18 @@
       "Schmerzen, nachdem ein Teil des Körpers immer wieder auf die gleiche Weise bewegt wurde; häufig in den Schultern, Ellbogen, Unterarmen, Handgelenken, Händen und Fingern",
       "Die Beschwerden beginnen meist langsam. Der Schmerz kann brennen, dumpf sein oder pochen. Möglich sind auch Steifheit, Schwäche, Kribbeln, Taubheit, Krämpfe oder Schwellung.",
       "Die Beschwerden können mit Tätigkeiten wie Haareschneiden, Malerarbeiten, Tippen, Fließbandarbeit, Schlägersport oder Golf, ungünstiger Haltung oder Handwerkzeugen zusammenhängen. Wiederholte Bewegungen führen nicht immer dazu. Auch Alter und andere Faktoren spielen eine Rolle.",
-      "Bei den meisten bessert es sich ohne Behandlung. Schonen Sie die betroffene Stelle höchstens ein paar Tage, sonst kann sie steifer und schwächer werden. Fragen Sie bei der Arbeit, ob sich Arbeitsweise oder Arbeitsdauer anpassen lassen."
+      "Bei den meisten bessert es sich ohne Behandlung. Schonen Sie die betroffene Stelle höchstens ein paar Tage, sonst kann sie steifer und schwächer werden. Fragen Sie bei der Arbeit, ob sich Arbeitsweise oder Arbeitsdauer anpassen lassen.",
+      "Wenn die Beschwerden mit Ihrer Arbeit zusammenhängen, können Sie in der Betriebsarztpraxis nach Anpassungen fragen."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Symptome verschwinden nicht oder werden schlimmer"
     ],
     "sources": [
+      {
+        "title": "Sehnenscheidenentzündung: Behandlung",
+        "url": "https://gesund.bund.de/sehnenscheidenentzuendung"
+      },
       {
         "title": "NHS: Repetitive strain injury (RSI)",
         "url": "https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/"
@@ -4167,15 +4589,11 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
+          "department": "orthopedics",
           "access": "direct"
         }
       ]
@@ -4197,7 +4615,7 @@
       "Die Haut kann Blasen bilden. Sie können sich wie bei einer Grippe krank fühlen, mit Fieber oder Schüttelfrost und geschwollenen, schmerzenden Lymphknoten.",
       "Bakterien gelangen durch eine offene Hautstelle in tiefere Schichten, etwa durch einen Biss, Schnitt oder Risse in trockener Haut. Die Stelle kann so klein sein, dass sie nicht auffällt. Die Entzündung ist nicht auf andere Menschen übertragbar.",
       "Häufiger bei schlechter Durchblutung in Armen oder Beinen (etwa durch Übergewicht), eingeschränkter Beweglichkeit, geschwächtem Immunsystem (etwa durch Chemotherapie oder Diabetes), Lymphödem, gespritzten Drogen, einer Operationswunde oder einer früheren solchen Hautentzündung.",
-      "Die Entzündung muss mit Antibiotika behandelt werden. In den ersten 48 Stunden der Behandlung können die Beschwerden stärker werden und sich danach bessern. Die meisten erholen sich nach 7 bis 10 Tagen. Ohne Behandlung kann sich die Infektion auf Blut, Muskeln und Knochen ausbreiten."
+      "Die Entzündung muss mit Antibiotika behandelt werden. Halten Sie sich an den ärztlichen Behandlungsplan. Wird es schlimmer, lassen Sie sich sofort erneut untersuchen. Ohne Behandlung kann sich die Infektion auf Blut, Muskeln und Knochen ausbreiten."
     ],
     "redFlags": [
       "Sehr hohes Fieber, Hitzegefühl, Frieren oder Zittern",
@@ -4206,13 +4624,18 @@
       "Schwindel oder das Gefühl, gleich ohnmächtig zu werden",
       "Verwirrtheit oder Sie wissen nicht, wo Sie sind",
       "Kalte, feuchte oder blasse Haut",
-      "Die Person reagiert nicht oder wird ohnmächtig"
+      "Die Person reagiert nicht oder wird ohnmächtig",
+      "Die Rötung breitet sich rasch aus und Sie haben Fieber."
     ],
     "seeDoctorSoon": [
       "Schmerzhafte, heiße und geschwollene Hautstelle",
-      "Keine Besserung 2 bis 3 Tage nach Beginn der Behandlung mit Antibiotika"
+      "Unter dem Antibiotikum bessern sich die Beschwerden nicht wie erwartet. Melden Sie sich zeitnah in der behandelnden Praxis und halten Sie sich an den vereinbarten Kontrolltermin."
     ],
     "sources": [
+      {
+        "title": "Wundrose und Phlegmone: Behandlung",
+        "url": "https://gesund.bund.de/wundrose-erysipel-phlegmone"
+      },
       {
         "title": "NHS: Cellulitis",
         "url": "https://www.nhs.uk/conditions/cellulitis/"
@@ -4228,13 +4651,14 @@
     },
     "careRoute": {
       "urgency": "soon",
+      "timeframe": "Heute oder morgen ärztlich abklären",
       "first": {
-        "department": "dermatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-surgery",
-          "access": "direct"
+          "department": "dermatology",
+          "access": "referral"
         }
       ]
     },

@@ -1,6 +1,7 @@
 {
   "country": "Deutschland",
   "emergencyNumber": "112",
+  "adviceLine": "116117",
   "guidance": "Empfehlungen für {country}",
   "services": {
     "family-doctor": {
@@ -14,54 +15,71 @@
       "label": "Rettungsdienst",
       "department": "emergency",
       "number": "emergency"
+    },
+    "out-of-hours": {
+      "label": "Ärztlicher Bereitschaftsdienst",
+      "number": "advice"
+    },
+    "eye-emergency": {
+      "label": "Augenklinik",
+      "department": "emergency"
+    },
+    "urology-emergency": {
+      "label": "Notaufnahme mit Urologie",
+      "department": "emergency"
     }
   },
   "departmentLabels": {
     "emergency": "Notaufnahme",
-    "fever-clinic": "Fieberambulanz",
-    "general-practice": "Allgemeinmedizin",
+    "fever-clinic": "Spezielle Fiebersprechstunde",
+    "general-practice": "Hausarztpraxis",
     "cardiology": "Kardiologie",
-    "respiratory": "Lungenheilkunde (Pneumologie)",
+    "respiratory": "Pneumologie",
     "gastroenterology": "Gastroenterologie",
     "neurology": "Neurologie",
-    "endocrinology": "Endokrinologie",
+    "endocrinology": "Endokrinologie und Diabetologie",
     "nephrology": "Nephrologie (Nieren)",
-    "hematology": "Hämatologie (Blut)",
+    "hematology": "Hämatologie und Onkologie",
     "rheumatology": "Rheumatologie",
-    "general-surgery": "Allgemeinchirurgie",
+    "general-surgery": "Allgemein- und Viszeralchirurgie",
     "hepatobiliary-surgery": "Leber- und Gallenchirurgie",
     "vascular-surgery": "Gefäßchirurgie",
     "urology": "Urologie",
-    "orthopedics": "Orthopädie",
+    "orthopedics": "Orthopädie und Unfallchirurgie",
     "spine-surgery": "Wirbelsäulenchirurgie",
-    "pain-management": "Schmerzambulanz",
-    "rehabilitation": "Rehabilitation",
-    "dermatology": "Dermatologie (Haut)",
-    "gynecology": "Gynäkologie",
+    "pain-management": "Schmerztherapie",
+    "rehabilitation": "Physiotherapie und medizinische Reha",
+    "dermatology": "Hautarztpraxis",
+    "gynecology": "Frauenarztpraxis (Gynäkologie)",
     "ophthalmology": "Augenheilkunde",
-    "ent": "Hals-Nasen-Ohren-Heilkunde (HNO)"
+    "ent": "HNO-Praxis"
   },
-  "unavailableDepartments": [],
+  "unavailableDepartments": [
+    "fever-clinic",
+    "hepatobiliary-surgery",
+    "spine-surgery",
+    "rehabilitation"
+  ],
   "labels": {
     "start": "Erste Anlaufstelle",
     "specialties": "Beteiligte Fachrichtungen",
     "referral": "Mit Überweisung",
-    "direct": "Direktzugang",
-    "unavailable": "Diese Abteilung gibt es hier nicht"
+    "direct": "Direkt",
+    "unavailable": "In Deutschland keine reguläre erste Anlaufstelle"
   },
   "copy": {
-    "footer": "Diese Gesundheitsinfos ersetzen keine Diagnose. Wählen Sie bei Notfallzeichen sofort {emergencyNumber}.",
-    "urgentAction": "Gehen Sie sofort in die Notaufnahme oder rufen Sie {emergencyNumber} an.",
-    "directoryIntro": "Die Liste der Fachabteilungen und Fachrichtungen orientiert sich am Aufbau der Ambulanzen auf dem chinesischen Festland. Häufig kommen mehrere Fachabteilungen infrage. Auf jeder Seite steht, ob die Fachabteilung erste Wahl oder eine weitere Anlaufstelle ist.",
+    "footer": "Diese Gesundheitsinfos ersetzen keine Diagnose. Bei Notfallzeichen sofort {emergencyNumber} wählen. Wenn die Praxis geschlossen ist und ein dringendes Problem bis zur nächsten Sprechstunde nicht warten kann, hilft der ärztliche Bereitschaftsdienst unter 116117.",
+    "urgentAction": "Rufen Sie bei Notfallzeichen sofort {emergencyNumber} an. Wenn Sie sicher in die Notaufnahme kommen und keinen Rettungsdienst brauchen, lassen Sie sich hinbringen.",
+    "directoryIntro": "In Deutschland ist die Hausarztpraxis meist die erste Anlaufstelle. Viele Facharztpraxen sind auch direkt erreichbar, etwa für Augenheilkunde, Frauenheilkunde und HNO. Radiologie, Nuklearmedizin und reine Laborpraxen brauchen bei gesetzlich Versicherten in der Regel eine Überweisung. Bei Notfallzeichen wählen Sie 112. Bei dringenden Beschwerden außerhalb der Sprechzeiten hilft 116117, wenn Sie bis zur nächsten Sprechstunde nicht warten können.",
     "organization": {
-      "lead": "Die Gliederung orientiert sich an Krankenhäusern auf dem chinesischen Festland. ",
-      "text": "Bei den Fachabteilungen folgen wir dem Aufbau der dortigen Ambulanzen. Die Liste zeigt, wohin man sich zuerst wenden kann. Untersuchungen stehen in der Reihenfolge, in der sie üblicherweise stattfinden. Bei jeder Erkrankung steht, wie dringend sie ist: möglicherweise sofortige Notfallhilfe, ärztliche Abklärung heute oder morgen oder ein regulärer Termin."
+      "lead": "Die Empfehlungen zur Versorgung gelten für Deutschland. ",
+      "text": "Die Hausarztpraxis klärt Beschwerden ab und koordiniert bei Bedarf die weitere Behandlung. Wer an einem Hausarztprogramm teilnimmt, braucht für die meisten Facharztpraxen eine Überweisung. Augenarzt- und Frauenarztpraxen sind auch dann direkt erreichbar. Physiotherapie verordnet die Arztpraxis. Medizinische Reha wird mit ärztlichem Befund beantragt. Apotheken beraten zur Anwendung von Arzneimitteln und helfen, einen Apothekennotdienst zu finden. Über 116117 können gesetzlich Versicherte auch Termine vermitteln lassen. Für viele Facharzttermine brauchen sie dazu einen Vermittlungscode."
     },
-    "routeHelp": "Auf den Krankheitsseiten steht, wie schnell Sie Hilfe brauchen, an wen Sie sich zuerst wenden können und welche Fachrichtungen beteiligt sind."
+    "routeHelp": "Die Hausarztpraxis koordiniert bei Bedarf die weitere Behandlung."
   },
   "urgency": {
-    "emergency": "Möglicherweise sofortige Notfallhilfe nötig",
+    "emergency": "Sofort Notfallhilfe holen",
     "soon": "Zeitnah ärztlich abklären",
-    "routine": "Regulären Arzttermin vereinbaren"
+    "routine": "Regulärer Termin"
   }
 }

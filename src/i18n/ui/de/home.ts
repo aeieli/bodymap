@@ -6,11 +6,11 @@ const or = new Intl.ListFormat('de', { type: 'disjunction' });
 
 export const home: Dict['home'] = {
   title: 'Wo tut es weh? Mögliche Ursachen am 3D-Körper finden',
-  description: 'Tippen Sie auf eine Stelle am 3D-Körper oder suchen Sie nach einem Symptom. Sehen Sie mögliche Ursachen, passende Fachrichtungen und übliche Untersuchungen.',
+  description: 'Tippen Sie auf den 3D-Körper oder suchen Sie nach einem Symptom. Finden Sie mögliche Ursachen und die erste Anlaufstelle in Deutschland.',
   heading: { first: 'Wo tut es weh?', rest: 'Was Ihre Beschwerden bedeuten können' },
   lede: 'Tippen Sie auf eine Körperstelle oder geben Sie ein Symptom ein. Erfahren Sie, was dahinterstecken kann, wohin Sie sich wenden können und welche Untersuchungen üblich sind.',
   search: { placeholder: 'Zum Beispiel Bauchweh, Schwindel', label: 'Symptom eingeben', button: 'Suchen' },
-  popular: 'Häufig gesucht',
+  popular: 'Beispiele für die Suche',
   viewerLabel: '3D-Körpermodell. Tippen Sie auf eine Stelle, um häufige Beschwerden dort zu sehen',
   regionLine: (names) => `Häufige Ursachen an dieser Stelle: ${or.format(names)}`,
   regionGo: 'Mögliche Ursachen ansehen →',
@@ -23,5 +23,5 @@ export const home: Dict['home'] = {
   vitalsLede: 'Spürt man hohen Blutdruck? Kann eine Smartwatch ihn erkennen?',
   offReading: (label, feelings) => `${label}: ${and.format(feelings)}.`,
   device: (name, direct) => `${name}: ${direct ? 'misst den Wert direkt' : 'gibt nur Hinweise, ohne Messwert'}`,
-  emergencyHeading: `Wenn Sie eines dieser Anzeichen bemerken, gehen Sie sofort in die Notaufnahme oder rufen Sie ${care.emergencyNumber} an. Schlagen Sie vorher nicht erst nach.`,
+  emergencyHeading: `Rufen Sie bei diesen Warnzeichen sofort ${care.emergencyNumber} an. Schlagen Sie vorher nicht erst nach.`,
 };

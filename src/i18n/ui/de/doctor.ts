@@ -1,9 +1,9 @@
 import type { Dict } from '../types';
 
 export const doctor: Dict['doctor'] = {
-  emergencyTitle: 'Wann Sie sofort Notfallhilfe brauchen',
-  soonTitle: 'Lassen Sie sich heute oder morgen ärztlich untersuchen, wenn Sie mindestens eines dieser Anzeichen bemerken',
-  emergencyEmpty: 'Für diese Erkrankungen sind hier keine Anzeichen aufgeführt, die einen sofortigen Notruf erfordern. Wenn es plötzlich viel schlimmer wird oder etwas nicht stimmt, können Sie trotzdem direkt in die Notaufnahme gehen.',
+  emergencyTitle: 'Wann Sie sofort den Notruf 112 wählen oder in die Notaufnahme müssen',
+  soonTitle: 'Heute oder morgen ärztlich abklären. Wenn es außerhalb der Sprechzeiten nicht warten kann, wählen Sie 116117.',
+  emergencyEmpty: 'Bei einer plötzlichen schweren Verschlechterung wählen Sie 112 oder gehen Sie sofort in die Notaufnahme. Bei dringenden Beschwerden außerhalb der Sprechzeiten hilft 116117.',
   general: {
     note: 'Wir stellen hier noch keine Erkrankung vor, bei der diese Schmerzart im Vordergrund steht. Diese Warnzeichen gelten bei allen Schmerzen.',
     emergency: [

@@ -81,7 +81,7 @@
   },
   "office-bp": {
     "name": "Blutdruckmessung in der Praxis und zu Hause",
-    "plain": "Ihr Blutdruck wird über mehrere Tage mehrmals in der Praxis und zu Hause gemessen. Der Durchschnitt der Messwerte zeigt, ob Bluthochdruck vorliegt."
+    "plain": "Zuerst misst die Praxis den Blutdruck. Bei Verdacht auf Bluthochdruck folgt möglichst eine Langzeitmessung. Ist sie nicht möglich, können Messungen zu Hause über mehrere Tage bei der Abklärung helfen."
   },
   "ambulatory-bp": {
     "name": "24-Stunden-Blutdruckmessung",
@@ -193,7 +193,7 @@
   },
   "sleep-study": {
     "name": "Schlafuntersuchung",
-    "plain": "In 1 Nacht messen Sensoren am Körper Ihre Atmung, den Blutsauerstoff und den Schlaf. Das Ergebnis zeigt, wie oft die Atmung pro Stunde aussetzt."
+    "plain": "Bei Verdacht auf Schlafapnoe zeichnen Sensoren meist zuerst zu Hause über Nacht Atmung, Puls und Blutsauerstoff auf. Wenn danach offenbleibt, ob eine Behandlung nötig ist, wird im Schlaflabor auch der Schlaf genauer untersucht."
   },
   "eye-pressure": {
     "name": "Augeninnendruckmessung (Tonometrie)",

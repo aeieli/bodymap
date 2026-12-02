@@ -116,8 +116,8 @@ export const terms: Dict['terms'] = {
   },
   urgency: care.urgency,
   urgencyGroup: {
-    emergency: 'Möglicherweise sofortige Notfallhilfe nötig',
-    soon: 'Heute oder morgen ärztlich abklären',
+    emergency: 'Sofort Notfallhilfe holen',
+    soon: 'Zeitnah ärztlich abklären',
     routine: 'Reguläre Termine und langfristige Betreuung',
   },
   painLevel: {
