@@ -1,0 +1,844 @@
+{
+  "headache": {
+    "name": "Dolor de cabeza",
+    "aliases": [
+      "me duele la cabeza",
+      "dolor de cabeza fuerte",
+      "cefalea",
+      "jaqueca"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/overview-of-headache"
+  },
+  "chest-pain": {
+    "name": "Dolor de pecho",
+    "aliases": [
+      "me duele el pecho",
+      "dolor en el pecho",
+      "punzada en el pecho",
+      "dolor en el tórax"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/chest-pain"
+  },
+  "epigastric-pain": {
+    "name": "Dolor en la boca del estómago (dolor en la parte alta del abdomen)",
+    "aliases": [
+      "me duele la boca del estómago",
+      "dolor de estómago",
+      "dolor de panza arriba",
+      "dolor de barriga arriba",
+      "dolor debajo del esternón"
+    ]
+  },
+  "ruq-pain": {
+    "name": "Dolor en la parte alta derecha del abdomen",
+    "aliases": [
+      "dolor debajo de las costillas del lado derecho",
+      "dolor de panza arriba a la derecha",
+      "me duele el lado derecho de la barriga"
+    ]
+  },
+  "periumbilical-pain": {
+    "name": "Dolor alrededor del ombligo",
+    "aliases": [
+      "me duele el ombligo",
+      "dolor de barriga cerca del ombligo",
+      "dolor de panza en medio"
+    ]
+  },
+  "rlq-pain": {
+    "name": "Dolor en la parte baja derecha del abdomen",
+    "aliases": [
+      "dolor de panza abajo a la derecha",
+      "dolor en el vientre del lado derecho",
+      "dolor en la barriga abajo a la derecha"
+    ],
+    "safety": {
+      "redFlags": [
+        "Puede que estés embarazada (aunque no te hayas hecho una prueba o no estés segura) y tengas dolor en la parte baja de un lado del vientre, especialmente con sangrado vaginal, mareos o desmayos: acude ya a urgencias. Puede ser un embarazo que crece fuera del útero (embarazo ectópico)",
+        "Dolor repentino e intenso en la parte baja de un lado del abdomen con vómitos: puede ser un ovario torcido (torsión ovárica), lo que también es una emergencia. Acude ahora al servicio de urgencias."
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "lower-abdominal-pain": {
+    "name": "Dolor en la parte baja del abdomen",
+    "aliases": [
+      "dolor de vientre bajo",
+      "dolor en el bajo vientre",
+      "dolor de panza abajo",
+      "dolor de barriga abajo"
+    ],
+    "safety": {
+      "redFlags": [
+        "Puede que estés embarazada (aunque no te hayas hecho una prueba o no estés segura) y tengas dolor en la parte baja de un lado del vientre, especialmente con sangrado vaginal, mareos o desmayos: acude ya a urgencias. Puede ser un embarazo que crece fuera del útero (embarazo ectópico)",
+        "Dolor repentino e intenso en la parte baja de un lado del abdomen con vómitos: puede ser un ovario torcido (torsión ovárica), lo que también es una emergencia. Acude ahora al servicio de urgencias."
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "flank-pain": {
+    "name": "Dolor en el costado",
+    "aliases": [
+      "me duele el costado",
+      "dolor al lado de la cintura",
+      "dolor en la zona del riñón",
+      "dolor en el flanco"
+    ]
+  },
+  "low-back-pain": {
+    "name": "Dolor en la espalda baja",
+    "aliases": [
+      "me duele la espalda baja",
+      "dolor lumbar",
+      "dolor de lumbago",
+      "dolor en las lumbares"
+    ],
+    "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+  },
+  "upper-back-pain": {
+    "name": "Dolor en la parte alta de la espalda",
+    "aliases": [
+      "dolor entre los omóplatos",
+      "dolor entre las paletas",
+      "me duele la espalda arriba",
+      "dolor dorsal"
+    ]
+  },
+  "neck-pain": {
+    "name": "Dolor de cuello",
+    "aliases": [
+      "me duele el cuello",
+      "dolor de nuca",
+      "dolor cervical"
+    ],
+    "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/neck-pain"
+  },
+  "shoulder-pain": {
+    "name": "Dolor de hombro",
+    "aliases": [
+      "me duele el hombro",
+      "dolor al levantar el brazo"
+    ]
+  },
+  "arm-hand-pain": {
+    "name": "Dolor en el brazo o la mano",
+    "aliases": [
+      "me duele el brazo",
+      "me duele la mano",
+      "dolor de muñeca",
+      "dolor de codo"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
+  },
+  "leg-pain": {
+    "name": "Dolor de pierna",
+    "aliases": [
+      "me duele la pierna",
+      "dolor en la pantorrilla",
+      "dolor en el muslo"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
+  },
+  "joint-pain": {
+    "name": "Dolor de articulaciones",
+    "aliases": [
+      "me duelen las articulaciones",
+      "dolor articular",
+      "dolor de coyunturas"
+    ],
+    "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/symptoms-of-musculoskeletal-disorders/joint-pain-single-joint"
+  },
+  "foot-pain": {
+    "name": "Dolor de pie",
+    "aliases": [
+      "me duele el pie",
+      "dolor en la planta del pie",
+      "dolor de tobillo"
+    ]
+  },
+  "face-pain": {
+    "name": "Dolor en la cara",
+    "aliases": [
+      "me duele la cara",
+      "dolor facial",
+      "dolor en la mejilla",
+      "dolor en la mandíbula"
+    ]
+  },
+  "skin-band-pain": {
+    "name": "Franja de piel dolorosa de un lado",
+    "aliases": [
+      "me duele la piel de un solo lado",
+      "ardor en una franja de la piel",
+      "dolor en forma de cinturón"
+    ]
+  },
+  "menstrual-pain": {
+    "name": "Dolor menstrual",
+    "aliases": [
+      "cólicos menstruales",
+      "dolor de regla",
+      "dolor del periodo",
+      "dolor de menstruación",
+      "dismenorrea"
+    ],
+    "msd": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-vaginal-bleeding/menstrual-cramps",
+    "safety": {
+      "redFlags": [
+        "Puede que estés embarazada (aunque no te hayas hecho una prueba o no estés segura) y tengas dolor en la parte baja de un lado del vientre, especialmente con sangrado vaginal, mareos o desmayos: acude ya a urgencias. Puede ser un embarazo que crece fuera del útero (embarazo ectópico)",
+        "Dolor repentino e intenso en la parte baja de un lado del abdomen con vómitos: puede ser un ovario torcido (torsión ovárica), lo que también es una emergencia. Acude ahora al servicio de urgencias."
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "body-aches": {
+    "name": "Dolor en todo el cuerpo",
+    "aliases": [
+      "me duele todo el cuerpo",
+      "dolor de cuerpo",
+      "cuerpo cortado",
+      "dolor muscular generalizado"
+    ]
+  },
+  "fever": {
+    "name": "Fiebre",
+    "aliases": [
+      "tengo fiebre",
+      "temperatura alta",
+      "calentura",
+      "fiebre alta"
+    ],
+    "msd": "https://www.msdmanuals.com/home/infections/biology-of-infectious-disease/fever-in-adults"
+  },
+  "fatigue": {
+    "name": "Cansancio (fatiga)",
+    "aliases": [
+      "me siento sin energía",
+      "cansancio extremo",
+      "fatiga",
+      "agotamiento"
+    ]
+  },
+  "sweating": {
+    "name": "Sudoración excesiva",
+    "aliases": [
+      "sudo mucho",
+      "sudor frío",
+      "transpiro mucho",
+      "exceso de sudor"
+    ]
+  },
+  "dizziness": {
+    "name": "Mareo",
+    "aliases": [
+      "me mareo",
+      "me siento mareado",
+      "aturdimiento",
+      "sensación de que me voy a desmayar"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/dizziness-and-vertigo"
+  },
+  "vertigo": {
+    "name": "Sensación de que todo da vueltas (vértigo)",
+    "aliases": [
+      "todo me da vueltas",
+      "siento que gira la habitación",
+      "vértigo al mover la cabeza",
+      "mareo con vueltas"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/dizziness-and-vertigo"
+  },
+  "fainting": {
+    "name": "Desmayo",
+    "aliases": [
+      "me desmayé",
+      "pérdida de conocimiento",
+      "pérdida del conocimiento",
+      "síncope"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/fainting"
+  },
+  "confusion": {
+    "name": "Confusión repentina",
+    "aliases": [
+      "desorientación repentina",
+      "confusión de repente",
+      "no sabe dónde está"
+    ]
+  },
+  "weight-loss": {
+    "name": "Pérdida de peso sin proponérselo",
+    "aliases": [
+      "pierdo peso sin querer",
+      "bajo de peso sin hacer dieta",
+      "adelgazo sin motivo",
+      "pérdida de peso involuntaria"
+    ]
+  },
+  "thirst": {
+    "name": "Sed",
+    "aliases": [
+      "tengo mucha sed",
+      "no se me quita la sed",
+      "sed constante"
+    ]
+  },
+  "cough": {
+    "name": "Tos",
+    "aliases": [
+      "tengo tos",
+      "tos seca",
+      "tos con flema",
+      "no paro de toser"
+    ],
+    "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/cough-in-adults"
+  },
+  "shortness-of-breath": {
+    "name": "Falta de aire",
+    "aliases": [
+      "me falta el aire",
+      "no puedo respirar bien",
+      "me cuesta respirar",
+      "dificultad para respirar",
+      "ahogo",
+      "disnea"
+    ],
+    "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/shortness-of-breath"
+  },
+  "wheezing": {
+    "name": "Silbidos al respirar",
+    "aliases": [
+      "me silba el pecho",
+      "pitidos al respirar",
+      "chillido en el pecho",
+      "sibilancias"
+    ],
+    "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/wheezing"
+  },
+  "chest-tightness": {
+    "name": "Opresión en el pecho",
+    "aliases": [
+      "siento el pecho apretado",
+      "presión en el pecho",
+      "peso en el pecho",
+      "pecho oprimido"
+    ]
+  },
+  "palpitations": {
+    "name": "Palpitaciones",
+    "aliases": [
+      "siento que el corazón se me acelera",
+      "corazón acelerado",
+      "latidos fuertes",
+      "el corazón late raro"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/palpitations"
+  },
+  "nausea-vomiting": {
+    "name": "Náuseas y vómitos",
+    "aliases": [
+      "ganas de vomitar",
+      "tengo náuseas",
+      "estoy vomitando",
+      "asco en el estómago"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/nausea-and-vomiting-in-adults"
+  },
+  "heartburn": {
+    "name": "Acidez y reflujo",
+    "aliases": [
+      "agruras",
+      "ardor de estómago",
+      "acidez estomacal",
+      "reflujo ácido",
+      "ardor que sube a la garganta",
+      "pirosis"
+    ]
+  },
+  "bloating": {
+    "name": "Hinchazón abdominal",
+    "aliases": [
+      "panza hinchada",
+      "barriga hinchada",
+      "vientre inflamado",
+      "distensión abdominal",
+      "gases"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion"
+  },
+  "appetite-loss": {
+    "name": "Falta de apetito",
+    "aliases": [
+      "se me quitó el hambre",
+      "no tengo ganas de comer",
+      "pérdida de apetito"
+    ]
+  },
+  "diarrhea": {
+    "name": "Diarrea",
+    "aliases": [
+      "evacuaciones líquidas",
+      "heces líquidas",
+      "deposiciones sueltas",
+      "hago del baño aguado"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/diarrhea-in-adults"
+  },
+  "constipation": {
+    "name": "Estreñimiento",
+    "aliases": [
+      "no puedo hacer del baño",
+      "me cuesta evacuar",
+      "heces duras",
+      "me cuesta ir al baño"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults"
+  },
+  "gi-bleeding": {
+    "name": "Vómito con sangre o heces negras",
+    "aliases": [
+      "vomité sangre",
+      "heces negras como alquitrán",
+      "caca negra",
+      "sangre en las heces",
+      "sangre al evacuar",
+      "melena"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-bleeding/gastrointestinal-bleeding"
+  },
+  "difficulty-swallowing": {
+    "name": "Dificultad para tragar",
+    "aliases": [
+      "me cuesta tragar",
+      "se me atora la comida",
+      "la comida se me queda pegada",
+      "disfagia"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/difficulty-swallowing"
+  },
+  "painful-urination": {
+    "name": "Dolor al orinar",
+    "aliases": [
+      "me arde al hacer pipí",
+      "ardor al orinar",
+      "dolor al hacer pis",
+      "disuria"
+    ]
+  },
+  "frequent-urination": {
+    "name": "Ganas de orinar a menudo",
+    "aliases": [
+      "orino muy seguido",
+      "hago mucho pipí",
+      "voy al baño a cada rato",
+      "ganas frecuentes de hacer pis"
+    ],
+    "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/symptoms-of-kidney-and-urinary-tract-disorders/excessive-or-frequent-urination"
+  },
+  "urine-change": {
+    "name": "Orina turbia o con sangre",
+    "aliases": [
+      "orina oscura",
+      "sangre en la orina",
+      "orina marrón",
+      "orina color coca cola",
+      "pipí turbio",
+      "pis con sangre"
+    ],
+    "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/symptoms-of-kidney-and-urinary-tract-disorders/blood-in-urine"
+  },
+  "bladder-bowel-control": {
+    "name": "No poder retener o expulsar la orina o las heces",
+    "aliases": [
+      "se me sale la orina",
+      "no puedo orinar",
+      "no controlo las heces",
+      "no puedo evacuar",
+      "incontinencia",
+      "retención de orina"
+    ],
+    "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/disorders-of-urination/urinary-incontinence-in-adults"
+  },
+  "blurred-vision": {
+    "name": "Visión borrosa",
+    "aliases": [
+      "veo borroso",
+      "vista nublada",
+      "no veo bien",
+      "vista borrosa"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/vision-blurred"
+  },
+  "red-eye": {
+    "name": "Ojo rojo",
+    "aliases": [
+      "tengo el ojo rojo",
+      "ojos rojos",
+      "ojo enrojecido",
+      "ojos inyectados en sangre"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eye-redness"
+  },
+  "eye-pain": {
+    "name": "Dolor de ojo",
+    "aliases": [
+      "me duele el ojo",
+      "dolor detrás del ojo",
+      "dolor ocular"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eye-pain"
+  },
+  "eye-irritation": {
+    "name": "Picor, sequedad o lagrimeo en los ojos",
+    "aliases": [
+      "me pican los ojos",
+      "me lloran los ojos",
+      "ojos secos",
+      "comezón en los ojos",
+      "sensación de arenilla"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eyes-watery"
+  },
+  "ear-pain": {
+    "name": "Dolor de oído",
+    "aliases": [
+      "me duele el oído",
+      "dolor dentro del oído",
+      "dolor de oreja"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/earache"
+  },
+  "hearing-loss": {
+    "name": "Pérdida de audición u oído tapado",
+    "aliases": [
+      "no oigo bien",
+      "no escucho bien",
+      "se me tapó el oído",
+      "oído taponado",
+      "pérdida auditiva"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/hearing-loss-and-deafness/hearing-loss"
+  },
+  "sore-throat": {
+    "name": "Dolor de garganta",
+    "aliases": [
+      "me duele la garganta",
+      "garganta irritada",
+      "garganta inflamada",
+      "me arde la garganta"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/sore-throat"
+  },
+  "nasal-congestion": {
+    "name": "Nariz tapada o con moqueo",
+    "aliases": [
+      "congestión nasal",
+      "mocos",
+      "nariz taponada",
+      "se me escurre la nariz",
+      "nariz que gotea"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/nasal-congestion-and-discharge"
+  },
+  "smell-taste-loss": {
+    "name": "Pérdida del olfato o del gusto",
+    "aliases": [
+      "no puedo oler",
+      "no siento el sabor",
+      "no me sabe la comida",
+      "no huelo nada",
+      "anosmia"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/loss-of-smell"
+  },
+  "facial-droop": {
+    "name": "Caída de un lado de la cara",
+    "aliases": [
+      "boca torcida",
+      "se me cayó un lado de la cara",
+      "cara chueca",
+      "cara ladeada"
+    ]
+  },
+  "slurred-speech": {
+    "name": "Habla arrastrada o poco clara",
+    "aliases": [
+      "se me traba la lengua",
+      "no puedo hablar bien",
+      "habla pastosa",
+      "no se le entiende al hablar"
+    ]
+  },
+  "neck-swelling": {
+    "name": "Hinchazón o bulto en el cuello",
+    "aliases": [
+      "bolita en el cuello",
+      "cuello hinchado",
+      "ganglio inflamado",
+      "abultamiento en el cuello"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/neck-lump"
+  },
+  "rash-blisters": {
+    "name": "Sarpullido y ampollas",
+    "aliases": [
+      "ronchas con ampollas",
+      "granitos con líquido",
+      "erupción con ampollas",
+      "salpullido"
+    ]
+  },
+  "itching": {
+    "name": "Picor en la piel",
+    "aliases": [
+      "me pica la piel",
+      "comezón en la piel",
+      "picazón",
+      "prurito"
+    ],
+    "msd": "https://www.msdmanuals.com/home/skin-disorders/itching-and-dermatitis/itching"
+  },
+  "jaundice": {
+    "name": "Piel u ojos amarillos (ictericia)",
+    "aliases": [
+      "ojos amarillos",
+      "piel amarillenta",
+      "parte blanca del ojo amarilla",
+      "me puse amarillo"
+    ],
+    "msd": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/manifestations-of-liver-disease/jaundice-in-adults"
+  },
+  "pale-skin": {
+    "name": "Piel pálida",
+    "aliases": [
+      "palidez",
+      "estoy muy pálido",
+      "cara blanca",
+      "me veo descolorido"
+    ]
+  },
+  "leg-swelling": {
+    "name": "Piernas hinchadas",
+    "aliases": [
+      "tobillos hinchados",
+      "se me hinchan las piernas",
+      "pantorrilla hinchada",
+      "edema en las piernas"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/swelling"
+  },
+  "joint-swelling": {
+    "name": "Articulaciones rojas e hinchadas",
+    "aliases": [
+      "articulación inflamada",
+      "coyuntura hinchada",
+      "articulación roja",
+      "hinchazón de una articulación"
+    ]
+  },
+  "stiffness": {
+    "name": "Rigidez y dificultad para moverse",
+    "aliases": [
+      "me cuesta moverme",
+      "articulaciones rígidas",
+      "me levanto entumido",
+      "rigidez al despertar"
+    ]
+  },
+  "numbness": {
+    "name": "Entumecimiento u hormigueo en manos o pies",
+    "aliases": [
+      "se me duermen las manos",
+      "se me duermen los pies",
+      "hormigueo en dedos",
+      "manos entumidas",
+      "adormecimiento"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/numbness"
+  },
+  "weakness": {
+    "name": "Debilidad en brazos o piernas",
+    "aliases": [
+      "no tengo fuerza en el brazo",
+      "pierna débil",
+      "se me van las fuerzas en las piernas",
+      "brazo sin fuerza"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/weakness"
+  },
+  "snoring": {
+    "name": "Ronquidos y pausas al respirar durante el sueño",
+    "aliases": [
+      "ronquidos fuertes",
+      "dejo de respirar dormido",
+      "pausas respiratorias al dormir",
+      "me ahogo cuando duermo"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/snoring"
+  },
+  "daytime-sleepiness": {
+    "name": "Sueño durante el día",
+    "aliases": [
+      "me quedo dormido durante el día",
+      "tengo sueño todo el día",
+      "somnolencia diurna"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+  },
+  "poor-sleep": {
+    "name": "Dormir mal",
+    "aliases": [
+      "duermo mal",
+      "me despierto mucho de noche",
+      "sueño poco reparador",
+      "no descanso al dormir"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+  },
+  "breast-pain": {
+    "name": "Dolor en la mama",
+    "aliases": [
+      "me duele un seno",
+      "dolor en los senos",
+      "dolor en los pechos",
+      "me duele un pecho",
+      "dolor mamario"
+    ],
+    "msd": "https://www.msdmanuals.com/home/women-s-health-issues/breast-disorders/breast-pain"
+  },
+  "tailbone-pain": {
+    "name": "Dolor en el cóccix",
+    "aliases": [
+      "dolor en el huesito de la cola",
+      "me duele al sentarme",
+      "dolor de coxis",
+      "dolor en la rabadilla",
+      "dolor en la parte final de la columna"
+    ]
+  },
+  "luq-pain": {
+    "name": "Dolor en la parte alta izquierda del abdomen",
+    "aliases": [
+      "dolor debajo de las costillas izquierdas",
+      "dolor de panza arriba a la izquierda",
+      "dolor arriba del vientre del lado izquierdo"
+    ]
+  },
+  "groin-lump": {
+    "name": "Bulto en la ingle",
+    "aliases": [
+      "bolita en la ingle",
+      "abultamiento en la ingle",
+      "bulto entre la pierna y el vientre"
+    ]
+  },
+  "testicle-pain": {
+    "name": "Dolor de testículo",
+    "aliases": [
+      "me duele un testículo",
+      "dolor testicular",
+      "dolor en los testículos",
+      "dolor en el escroto"
+    ],
+    "msd": "https://www.msdmanuals.com/home/men-s-health-issues/men-s-health-symptoms/scrotal-pain"
+  },
+  "hip-pain": {
+    "name": "Dolor de cadera",
+    "aliases": [
+      "me duele la cadera",
+      "dolor al lado de la cadera",
+      "dolor de cadera al caminar"
+    ]
+  },
+  "knee-back-lump": {
+    "name": "Bulto detrás de la rodilla",
+    "aliases": [
+      "bolita detrás de la rodilla",
+      "hinchazón atrás de la rodilla",
+      "bulto en la corva"
+    ]
+  },
+  "red-swollen-skin": {
+    "name": "Piel roja, caliente e hinchada",
+    "aliases": [
+      "piel inflamada y caliente",
+      "zona roja caliente e hinchada",
+      "enrojecimiento con hinchazón"
+    ]
+  },
+  "llq-pain": {
+    "name": "Dolor en la parte baja izquierda del abdomen",
+    "aliases": [
+      "dolor de panza abajo a la izquierda",
+      "dolor en el bajo vientre del lado izquierdo",
+      "dolor de barriga abajo a la izquierda"
+    ],
+    "safety": {
+      "redFlags": [
+        "Puede que estés embarazada (aunque no te hayas hecho una prueba o no estés segura) y tengas dolor en la parte baja de un lado del vientre, especialmente con sangrado vaginal, mareos o desmayos: acude ya a urgencias. Puede ser un embarazo que crece fuera del útero (embarazo ectópico)",
+        "Dolor repentino e intenso en la parte baja de un lado del abdomen con vómitos: puede ser un ovario torcido (torsión ovárica), lo que también es una emergencia. Acude ahora al servicio de urgencias."
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "knee-pain": {
+    "name": "Dolor de rodilla",
+    "aliases": [
+      "me duele la rodilla",
+      "me duelen las rodillas",
+      "dolor en la rodilla al caminar"
+    ]
+  },
+  "heel-pain": {
+    "name": "Dolor de talón",
+    "aliases": [
+      "me duele el talón",
+      "dolor en el talón al pisar",
+      "dolor debajo del talón"
+    ]
+  },
+  "groin-pain": {
+    "name": "Dolor en la ingle",
+    "aliases": [
+      "me duele la ingle",
+      "dolor entre la pierna y el vientre",
+      "dolor inguinal"
+    ]
+  }
+}

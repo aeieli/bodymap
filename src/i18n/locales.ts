@@ -83,7 +83,7 @@ const BASE_LOCALES: Readonly<Record<Locale, Omit<LocaleInfo, keyof LocalePresent
   },
   es: {
     code: 'es',
-    enabled: false,
+    enabled: true,
     tag: 'es',
     ogLocale: 'es_ES',
     native: 'Español',
