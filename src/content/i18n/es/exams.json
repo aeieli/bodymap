@@ -1,0 +1,278 @@
+{
+  "physical-exam": {
+    "name": "Exploración física",
+    "plain": "El médico le pregunta acerca de sus síntomas, luego observa, escucha, presiona y mueve la zona afectada. Muchas condiciones se pueden juzgar de esta manera y es posible que no necesite ninguna prueba con el equipo."
+  },
+  "blood-routine": {
+    "name": "Hemograma completo (biometría hemática)",
+    "plain": "Se extrae un tubo de sangre para contar los glóbulos rojos, los glóbulos blancos y las plaquetas y detectar infección o anemia."
+  },
+  "blood-biochemistry": {
+    "name": "Análisis de química sanguínea",
+    "plain": "Se extrae un tubo de sangre para comprobar la función hepática, la función renal, las grasas (lípidos) en la sangre, los electrolitos y otros marcadores."
+  },
+  "blood-glucose": {
+    "name": "Azúcar en sangre y HbA1c",
+    "plain": "El azúcar en sangre se mide a partir de una muestra de sangre extraída después de un ayuno o después de una bebida azucarada. HbA1c muestra el nivel promedio de azúcar en sangre durante los últimos 2 a 3 meses."
+  },
+  "uric-acid": {
+    "name": "Ácido úrico en sangre",
+    "plain": "Un análisis de sangre para detectar ácido úrico. El ácido úrico que permanece alto durante mucho tiempo es la condición subyacente de la gota."
+  },
+  "iron-studies": {
+    "name": "Ferritina y hierro sérico",
+    "plain": "Un análisis de sangre que muestra si su cuerpo tiene suficiente hierro almacenado para determinar si la anemia es causada por una deficiencia de hierro."
+  },
+  "thyroid-function": {
+    "name": "Pruebas de función tiroidea",
+    "plain": "Un análisis de sangre para detectar hormonas tiroideas y hormona estimulante de la tiroides (TSH), para ver si su tiroides está hiperactiva o hipoactiva."
+  },
+  "troponin": {
+    "name": "Troponina",
+    "plain": "Un análisis de sangre para detectar una proteína que se filtra a la sangre cuando se daña el músculo cardíaco. Se utiliza para saber si usted está sufriendo un ataque cardíaco y, a menudo, se repite unas horas después."
+  },
+  "d-dimer": {
+    "name": "Dímero D",
+    "plain": "Un análisis de sangre que muestra si se están formando y descomponiendo coágulos de sangre en su cuerpo. Un resultado normal descarta en gran medida la existencia de un coágulo."
+  },
+  "amylase-lipase": {
+    "name": "Amilasa y lipasa en sangre",
+    "plain": "Un análisis de sangre para detectar las enzimas digestivas producidas por el páncreas. Los niveles aumentan bruscamente cuando el páncreas está inflamado."
+  },
+  "urine-routine": {
+    "name": "Análisis de orina",
+    "plain": "Se le da una pequeña muestra de orina, que se analiza en busca de glóbulos blancos, glóbulos rojos, proteínas y azúcar."
+  },
+  "urine-culture": {
+    "name": "Cultivo de orina",
+    "plain": "Las bacterias de la orina se cultivan en el laboratorio para determinar de qué tipo son y qué antibióticos funcionan contra ellas."
+  },
+  "stool-test": {
+    "name": "Análisis de heces y sangre oculta en heces",
+    "plain": "Se le da una pequeña muestra de heces, que se analiza para detectar sangrado demasiado pequeño como para verlo y signos de infección."
+  },
+  "throat-swab": {
+    "name": "Muestra de garganta con hisopo (exudado faríngeo)",
+    "plain": "Se frota suavemente un hisopo en la parte posterior de la garganta para recolectar una muestra, que se analiza para detectar bacterias estreptocócicas, virus de la gripe y otros gérmenes."
+  },
+  "ecg": {
+    "name": "ECG (electrocardiograma)",
+    "plain": "Se colocan electrodos adhesivos en el pecho, los brazos y las piernas y se registra la actividad eléctrica del corazón durante unos minutos. Muestra el ritmo cardíaco y si el músculo cardíaco tiene escasez de sangre."
+  },
+  "holter": {
+    "name": "Monitor Holter (ECG de 24 horas)",
+    "plain": "Usted lleva una pequeña grabadora durante uno o varios días para detectar problemas del ritmo cardíaco que sólo ocurren de vez en cuando."
+  },
+  "exercise-ecg": {
+    "name": "Prueba de esfuerzo",
+    "plain": "Usted camina en una cinta de correr o pedalea en una bicicleta estática mientras el esfuerzo aumenta lentamente y se registra un ECG para ver si el músculo cardíaco se queda sin sangre durante el ejercicio."
+  },
+  "echocardiography": {
+    "name": "Ecocardiograma (ecografía del corazón)",
+    "plain": "Una ecografía del corazón que muestra su tamaño, sus válvulas y con qué fuerza bombea."
+  },
+  "coronary-cta": {
+    "name": "Angiotomografía coronaria (angio-TC)",
+    "plain": "Se inyecta un medio de contraste en una vena y luego se realiza una tomografía computarizada para ver si las arterias coronarias que irrigan el corazón están estrechadas."
+  },
+  "coronary-angiography": {
+    "name": "Angiografía coronaria",
+    "plain": "Se pasa un tubo delgado (catéter) desde una arteria en la muñeca o la ingle hasta el corazón. Se inyecta un medio de contraste y se toman imágenes de rayos X. Si es necesario, se puede colocar un stent durante el mismo procedimiento."
+  },
+  "office-bp": {
+    "name": "Medición de la presión arterial en consulta y en casa",
+    "plain": "Su presión arterial se mide varias veces durante varios días, en la clínica y en casa, y se utiliza el promedio para decidir si tiene presión arterial alta."
+  },
+  "ambulatory-bp": {
+    "name": "Monitoreo ambulatorio de presión arterial de 24 horas",
+    "plain": "Llevas un brazalete que se infla solo durante todo un día. Registra tu presión arterial durante el día y la noche."
+  },
+  "leg-vein-ultrasound": {
+    "name": "Ultrasonido de las venas de la pierna",
+    "plain": "Una ecografía que examina las venas profundas de las piernas en busca de coágulos de sangre."
+  },
+  "aortic-cta": {
+    "name": "Angiotomografía de la aorta (angio-TC)",
+    "plain": "Se inyecta un medio de contraste en una vena y luego se realiza una tomografía computarizada para ver si la pared de la aorta se ha desgarrado y hasta dónde llega el desgarro."
+  },
+  "chest-xray": {
+    "name": "Radiografía de tórax",
+    "plain": "Una única radiografía del tórax para buscar inflamación o líquido en los pulmones y ver si el corazón está agrandado."
+  },
+  "chest-ct": {
+    "name": "Tomografía computarizada de tórax",
+    "plain": "Una tomografía computarizada muestra el tórax en cortes finos y muestra más detalles que una radiografía de tórax."
+  },
+  "spirometry": {
+    "name": "Prueba de función pulmonar (espirometría)",
+    "plain": "Soplas con fuerza en una máquina que mide cuánto aire puedes exhalar y a qué velocidad. A menudo se realiza antes y después de inhalar un medicamento que abre las vías respiratorias."
+  },
+  "feno": {
+    "name": "Prueba de FeNO (óxido nítrico exhalado)",
+    "plain": "Exhalas constantemente en una máquina, que mide cuánta inflamación alérgica hay en tus vías respiratorias."
+  },
+  "gastroscopy": {
+    "name": "Gastroscopia (endoscopia digestiva alta)",
+    "plain": "Se pasa un tubo flexible con una cámara a través de la boca para observar directamente el esófago, el estómago y el duodeno (la primera parte del intestino delgado). Al mismo tiempo, se puede tomar un pequeño trozo de tejido para realizar la prueba."
+  },
+  "colonoscopy": {
+    "name": "Colonoscopia",
+    "plain": "Se pasa un tubo flexible con una cámara a través del ano para observar todo el intestino grueso. Se pueden tomar muestras de tejido o extirpar pólipos al mismo tiempo."
+  },
+  "h-pylori-breath-test": {
+    "name": "Prueba de aliento para H. pylori",
+    "plain": "Se bebe o se traga una pequeña dosis de una sustancia de prueba, se espera un momento y luego se sopla en una bolsa. La prueba muestra si hay bacterias H. pylori en el estómago."
+  },
+  "ph-monitoring": {
+    "name": "Monitoreo del pH esofágico de 24 horas",
+    "plain": "Se pasa un tubo delgado a través de la nariz hasta el esófago y se deja allí durante un día. Registra con qué frecuencia y durante cuánto tiempo vuelve a subir el ácido del estómago."
+  },
+  "abdominal-ultrasound": {
+    "name": "Ultrasonido abdominal",
+    "plain": "Una ecografía del hígado, la vesícula biliar, el páncreas, el bazo y otros órganos del abdomen. Es la primera opción para encontrar cálculos biliares."
+  },
+  "abdominal-ct": {
+    "name": "Tomografía computarizada abdominal",
+    "plain": "Una tomografía computarizada muestra el abdomen en cortes finos, a menudo con un medio de contraste inyectado en una vena (TC con contraste). Muestra claramente el apéndice, el páncreas y el tejido que los rodea."
+  },
+  "urinary-ultrasound": {
+    "name": "Ecografía de riñón y vejiga",
+    "plain": "Una ecografía de los riñones, los uréteres y la vejiga. Puede encontrar cálculos y un riñón inflamado con orina atrapada (hidronefrosis)."
+  },
+  "urinary-ct": {
+    "name": "TC de vías urinarias sin contraste",
+    "plain": "Una tomografía computarizada realizada sin medio de contraste. Es la prueba más precisa para encontrar cálculos en el tracto urinario."
+  },
+  "head-ct": {
+    "name": "Tomografía de la cabeza (TC)",
+    "plain": "Una tomografía computarizada de la cabeza que dura solo unos minutos y muestra rápidamente si hay sangrado en el cerebro."
+  },
+  "head-mri": {
+    "name": "Resonancia magnética cerebral",
+    "plain": "Una exploración que utiliza un campo magnético para crear imágenes del cerebro. Muestra un derrame cerebral temprano debido a una arteria bloqueada (infarto cerebral) y presión sobre los nervios con mayor claridad que la TC. No utiliza radiación, pero tarda más y es ruidoso."
+  },
+  "cervical-mri": {
+    "name": "Resonancia magnética del cuello (columna cervical)",
+    "plain": "Una exploración que utiliza un campo magnético para comprobar si se están presionando los discos, la médula espinal o las raíces nerviosas del cuello."
+  },
+  "lumbar-mri": {
+    "name": "Resonancia magnética lumbar",
+    "plain": "Una exploración que utiliza un campo magnético para comprobar si un disco en la parte baja de la espalda está abultado (herniado) y si se está presionando un nervio."
+  },
+  "spine-xray": {
+    "name": "Radiografía de cuello o espalda baja",
+    "plain": "Una radiografía de la columna para buscar espolones óseos, estrechamiento de los espacios entre las vértebras y si los huesos se alinean normalmente."
+  },
+  "joint-xray": {
+    "name": "Radiografía de una articulación",
+    "plain": "Una radiografía de la rodilla, el hombro, el pie u otra zona, para observar el espacio dentro de la articulación y los cambios en los huesos."
+  },
+  "msk-ultrasound": {
+    "name": "Ecografía musculoesquelética",
+    "plain": "Una ecografía de los tendones, la fascia (el tejido que rodea los músculos) y los espacios articulares para buscar engrosamiento, líquido o cristales."
+  },
+  "joint-aspiration": {
+    "name": "Aspiración articular (drenaje del líquido articular)",
+    "plain": "Se utiliza una aguja para extraer una pequeña cantidad de líquido de una articulación inflamada y dolorosa. El líquido se examina bajo un microscopio para detectar cristales de ácido úrico (urato) o bacterias."
+  },
+  "emg": {
+    "name": "Electromiografía y estudios de conducción nerviosa",
+    "plain": "Los electrodos y las agujas finas miden la velocidad con la que viajan las señales a lo largo de los nervios y la actividad eléctrica de los músculos. Esto muestra dónde a lo largo de su recorrido un nervio está comprimido o dañado."
+  },
+  "positional-test": {
+    "name": "Prueba de posición (maniobra de Dix-Hallpike)",
+    "plain": "El médico le ayuda a recostarse rápidamente con la cabeza girada hacia un lado, para comprobar si esto le produce vértigo y los típicos movimientos bruscos de los ojos."
+  },
+  "thyroid-ultrasound": {
+    "name": "Ultrasonido de tiroides",
+    "plain": "Una ecografía de la tiroides que muestra su tamaño, su flujo sanguíneo y cualquier nódulo (bulto)."
+  },
+  "thyroid-uptake": {
+    "name": "Captación de yodo radiactivo o gammagrafía tiroidea",
+    "plain": "Usted traga o le inyectan una pequeña cantidad de marcador radiactivo para ver cuánto yodo absorbe su tiroides y a qué parte de la glándula va."
+  },
+  "sleep-study": {
+    "name": "Estudio del sueño",
+    "plain": "Duermes una noche con sensores en tu cuerpo que registran tu respiración, oxígeno en sangre y sueño. El resultado muestra cuántas veces por hora se detiene la respiración."
+  },
+  "eye-pressure": {
+    "name": "Prueba de presión ocular (tonometría)",
+    "plain": "Un dispositivo mide la presión dentro del ojo. La presión aumenta bruscamente durante un ataque repentino (agudo) de glaucoma."
+  },
+  "slit-lamp": {
+    "name": "Examen con lámpara de hendidura",
+    "plain": "Se utiliza un haz de luz estrecho y un microscopio para observar la parte frontal del ojo: la conjuntiva, la córnea, el espacio lleno de líquido detrás de la córnea (cámara anterior) y el cristalino."
+  },
+  "gonioscopy": {
+    "name": "Gonioscopia",
+    "plain": "Se coloca una lente especial ligeramente sobre la superficie del ojo para ver si se ha cerrado el canal que drena el líquido del ojo."
+  },
+  "otoscopy": {
+    "name": "Examen de oído (otoscopia)",
+    "plain": "Se utiliza un pequeño telescopio con una luz para observar el canal auditivo y el tímpano. Con una infección del oído medio, el tímpano está enrojecido y sobresale hacia afuera."
+  },
+  "nasal-endoscopy": {
+    "name": "Endoscopia nasal",
+    "plain": "Se pasa un endoscopio delgado por la nariz para ver si las aberturas de los senos nasales tienen pus o están bloqueadas."
+  },
+  "sinus-ct": {
+    "name": "Tomografía computarizada de los senos nasales",
+    "plain": "Una tomografía computarizada que muestra si los senos nasales retienen líquido o están bloqueados. Se utiliza principalmente cuando el tratamiento no ha funcionado durante mucho tiempo o cuando se planea una cirugía."
+  },
+  "pelvic-ultrasound": {
+    "name": "Ultrasonido pélvico",
+    "plain": "Una ecografía realizada a través del abdomen o la vagina, para observar el útero y los ovarios en busca de fibromas, quistes o endometriosis."
+  },
+  "esr-crp": {
+    "name": "VSG y proteína C reactiva",
+    "plain": "Un análisis de sangre que muestra si hay inflamación en el cuerpo. Los valores altos significan inflamación, pero no dónde está ni qué la causa."
+  },
+  "hla-b27": {
+    "name": "Prueba del gen HLA-B27",
+    "plain": "Un análisis de sangre para detectar un gen relacionado con la espondilitis anquilosante. La mayoría de las personas con esta afección la padecen, pero tenerla no significa que usted la tenga y no tenerla no la descarta por completo."
+  },
+  "sacroiliac-mri": {
+    "name": "Resonancia magnética de las articulaciones sacroilíacas",
+    "plain": "Una exploración magnética de las articulaciones donde la parte posterior de la pelvis se une con la columna para buscar inflamación. Muestra cambios antes que una radiografía."
+  },
+  "bone-density-scan": {
+    "name": "Densitometría ósea (DEXA)",
+    "plain": "Usted permanece quieto mientras una máquina pasa por la parte inferior de la columna y la cadera. Mide la densidad de tus huesos en unos minutos para detectar osteoporosis. La dosis de radiación es muy baja."
+  },
+  "ctpa": {
+    "name": "Angiotomografía pulmonar (angio-TC pulmonar)",
+    "plain": "Una tomografía computarizada después de inyectar un tinte en una vena, para ver si un coágulo de sangre está bloqueando una arteria en los pulmones."
+  },
+  "lumbar-puncture": {
+    "name": "Punción lumbar",
+    "plain": "Te acuestas de lado y te acurrucas. Se introduce una aguja delgada entre 2 huesos en la parte baja de la espalda para extraer una pequeña cantidad de líquido alrededor del cerebro y la médula espinal, que se analiza para detectar sangre o infección."
+  },
+  "head-cta": {
+    "name": "Angiotomografía de cabeza y cuello",
+    "plain": "Una tomografía computarizada después de inyectar un tinte en una vena, para observar los vasos sanguíneos del cerebro y el cuello en busca de un bulto (aneurisma), un estrechamiento o vasos anormales."
+  },
+  "breast-ultrasound": {
+    "name": "Ultrasonido mamario",
+    "plain": "Una ecografía de la mama para buscar un bulto, líquido o un absceso. No utiliza radiación."
+  },
+  "hepatitis-serology": {
+    "name": "Análisis de sangre para detectar hepatitis viral",
+    "plain": "Un análisis de sangre para detectar antígenos o anticuerpos de la hepatitis A, B, C, E y otros virus, para saber qué hepatitis es y si la infección es nueva o antigua."
+  },
+  "scrotal-ultrasound": {
+    "name": "Ultrasonido escrotal",
+    "plain": "Una ecografía de los testículos y el escroto para comprobar el flujo sanguíneo y buscar líquido o bultos."
+  },
+  "temporal-artery-ultrasound": {
+    "name": "Ecografía de la arteria temporal",
+    "plain": "Una ecografía de las arterias en las sienes; una pared arterial inflamada parece más gruesa."
+  },
+  "temporal-artery-biopsy": {
+    "name": "Biopsia de la arteria temporal",
+    "plain": "Bajo anestesia local, se extrae un pequeño trozo de la arteria en la sien y se examina bajo un microscopio para detectar inflamación."
+  },
+  "joint-mri": {
+    "name": "Resonancia magnética de una articulación",
+    "plain": "Una resonancia magnética de una articulación que muestra el cartílago, los ligamentos y cualquier líquido o quiste alrededor de la articulación. No hay radiación, pero tarda más que una radiografía."
+  }
+}

@@ -1,0 +1,3021 @@
+{
+  "hypertension": {
+    "name": "Presión arterial alta (hipertensión)",
+    "symptomNotes": {
+      "headache": "Algunas personas sufren dolores de cabeza; la mayoría no siente nada en absoluto, y sólo un control de la presión arterial lo muestra",
+      "blurred-vision": "Algunas personas tienen visión borrosa."
+    },
+    "signs": [
+      "La mayoría de la gente no siente nada en absoluto; Sólo un control de la presión arterial lo mostrará.",
+      "Algunas personas tienen dolores de cabeza o visión borrosa y, ocasionalmente, dolor en el pecho.",
+      "Su presión arterial se considera alta si un trabajador de la salud en una clínica, hospital o farmacia mide 140/90 mmHg o más, o si usted mide 135/85 o más en casa.",
+      "Si tienes más de 40 años y hace más de 5 años que no te controlan la presión arterial, hazlo"
+    ],
+    "redFlags": [
+      "Presión arterial superior a 180/120 mmHg junto con dolor en el pecho, dificultad para respirar o dolor de espalda",
+      "Presión arterial superior a 180/120 junto con entumecimiento o debilidad en las manos o los pies, un cambio repentino en la visión o dificultad para hablar.",
+      "Presión arterial superior a 180/120 junto con dolor de cabeza inusualmente intenso, náuseas y vómitos, inquietud, confusión o convulsiones."
+    ],
+    "seeDoctorSoon": [
+      "Presión arterial superior a 180/120 pero se siente bien: descanse al menos 1 minuto y mida nuevamente; Si sigue siendo tan alto, comuníquese con su médico lo antes posible para ajustar su medicamento.",
+      "Dolores de cabeza frecuentes o visión borrosa.",
+      "Dolor en el pecho que aparece y desaparece."
+    ],
+    "sources": [
+      {
+        "title": "NHS: High blood pressure (hypertension)",
+        "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: High Blood Pressure",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure"
+      },
+      {
+        "title": "American Heart Association: Hypertensive crisis, when you should call 911 for high blood pressure",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/hypertensive-crisis-when-you-should-call-911-for-high-blood-pressure"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/hypertension/hypertension"
+    }
+  },
+  "angina": {
+    "name": "Angina de pecho por enfermedad coronaria",
+    "symptomNotes": {
+      "chest-pain": "Opresión o sensación de opresión en el pecho, o un dolor sordo; generalmente provocado por actividad, emoción fuerte o frío, y se detiene después de unos minutos de descanso",
+      "shoulder-pain": "El dolor puede extenderse al hombro.",
+      "arm-hand-pain": "El dolor puede extenderse al brazo, generalmente al izquierdo.",
+      "face-pain": "La mandíbula o el cuello también pueden doler."
+    },
+    "signs": [
+      "Opresión repentina en el pecho, sensación de opresión o presión, o un dolor sordo",
+      "El dolor también se puede sentir en el cuello, la mandíbula, el hombro o el brazo.",
+      "Generalmente provocado por el ejercicio, el estrés, una emoción fuerte o el frío, aunque a veces no hay un desencadenante claro.",
+      "Un ataque suele durar menos de 10 minutos y se detiene después de unos minutos de descanso o después de usar su medicamento para la angina (nitroglicerina).",
+      "Durante un ataque usted puede tener náuseas, con dificultad para respirar, mareado o sudoroso."
+    ],
+    "redFlags": [
+      "Le han diagnosticado angina y el dolor en el pecho no cesa después del descanso o los medicamentos (no conduzca hasta el hospital)",
+      "Usando nitroglicerina: la primera dosis no funciona, tomas una segunda dosis 5 minutos después y todavía tienes síntomas 5 minutos después de la segunda dosis",
+      "Dolor o malestar repentino en el pecho que no desaparece y se siente como opresión, presión, ardor o indigestión.",
+      "Dolor en el pecho que se extiende al brazo izquierdo o derecho, al cuello, a la mandíbula, al hombro, a la parte superior del abdomen o a la espalda.",
+      "Dolor en el pecho con sudoración, náuseas, aturdimiento o dificultad para respirar.",
+      "Le han diagnosticado angina, pero los ataques son peores, más frecuentes o más prolongados que antes, o aparecen mientras está en reposo."
+    ],
+    "seeDoctorSoon": [
+      "Crees que podrías tener angina",
+      "Dolor en el pecho u otros síntomas de angina que aparecen y desaparecen"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Angina",
+        "url": "https://www.nhs.uk/conditions/angina/"
+      },
+      {
+        "title": "NHS: Angina treatment",
+        "url": "https://www.nhs.uk/conditions/angina/treatment/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Angina in Coronary Artery Disease",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina"
+      },
+      {
+        "title": "American Heart Association: Angina (chest pain)",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/angina-chest-pain"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/stable-angina"
+    }
+  },
+  "myocardial-infarction": {
+    "name": "Ataque cardíaco (infarto agudo de miocardio)",
+    "symptomNotes": {
+      "chest-pain": "Se siente como si un peso pesado presionara el centro del pecho; peor y más duradera que la angina, y no se alivia con reposo o nitroglicerina",
+      "arm-hand-pain": "Generalmente se extiende al brazo izquierdo, a veces al derecho.",
+      "face-pain": "Puede extenderse al cuello y la mandíbula.",
+      "upper-back-pain": "Puede extenderse hacia atrás",
+      "heartburn": "Algunas personas lo sienten como una indigestión, con ardor o sensación de plenitud en el pecho."
+    },
+    "signs": [
+      "Una sensación en el centro del pecho como si algo pesado lo estuviera presionando o apretando.",
+      "El dolor puede extenderse a los brazos (generalmente el izquierdo, a veces el derecho), el cuello, la mandíbula o la espalda; a veces solo duelen estos lugares y el pecho no",
+      "Peor y más duradera que la angina, y no se alivia con reposo ni nitroglicerina.",
+      "A menudo se presenta con dificultad para respirar, sudoración, náuseas y vómitos; algunas personas lo sienten como una indigestión, con ardor o plenitud en el pecho",
+      "Aproximadamente un tercio de las personas no siente dolor en el pecho; Las personas mayores pueden sentir principalmente dificultad para respirar y las mujeres suelen tener síntomas menos típicos."
+    ],
+    "redFlags": [
+      "Dolor en el pecho como una opresión o peso (llama de inmediato a emergencias y evita conducir al hospital)",
+      "Dolor en el pecho que se extiende a los brazos, el cuello o la mandíbula.",
+      "Dificultad grave para respirar, con jadeos, sensación de asfixia o imposibilidad de hablar",
+      "Labios o piel pálidos, azulados o grises",
+      "La persona se desploma, no se despierta o no responde como siempre. Si no respira con normalidad, empieza de inmediato la reanimación cardiopulmonar (RCP)",
+      "Falta de aire repentina, mayor de lo habitual",
+      "Dolor en el pecho con náuseas o vómitos.",
+      "Dolor en el pecho con latidos que se sienten muy rápidos, muy lentos, con saltos o como aleteos"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Heart attack symptoms",
+        "url": "https://www.nhs.uk/conditions/heart-attack/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Myocardial Infarction; Unstable Angina)",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      },
+      {
+        "title": "American Heart Association: Warning signs of a heart attack",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/acute-myocardial-infarction-mi"
+    }
+  },
+  "atrial-fibrillation": {
+    "name": "Fibrilación auricular (FA)",
+    "symptomNotes": {
+      "palpitations": "Un latido cardíaco irregular, a menudo más de 100 latidos por minuto.",
+      "dizziness": "Mareos o sensación de desmayo",
+      "chest-tightness": "Algunas personas tienen dolor en el pecho u opresión en el pecho."
+    },
+    "signs": [
+      "Un latido cardíaco irregular; Tu pulso se siente desigual cuando lo revisas.",
+      "Palpitaciones: su corazón late con fuerza, se acelera, se acelera o salta latidos, durante unos segundos a unos minutos.",
+      "Tu frecuencia cardíaca puede superar los 100 latidos por minuto.",
+      "Cansancio, dificultad para hacer ejercicio, dificultad para respirar, mareos o sensación de desmayo",
+      "Algunas personas tienen dolor en el pecho u opresión en el pecho; otros no notan nada en absoluto"
+    ],
+    "redFlags": [
+      "Latidos rápidos o irregulares con dolor en el pecho, dificultad para respirar, sudoración, náuseas o vómitos.",
+      "Latidos rápidos o irregulares con desmayos, mareos o caídas.",
+      "Latidos rápidos o irregulares con dolor de cabeza intenso, debilidad o entumecimiento en un lado de la cara o el cuerpo, visión borrosa o pérdida de la vista, confusión o dificultad para hablar (posible accidente cerebrovascular)"
+    ],
+    "seeDoctorSoon": [
+      "Crees que podrías tener fibrilación auricular",
+      "Palpitaciones que siguen reapareciendo o empeoran.",
+      "Le han diagnosticado fibrilación auricular pero sus síntomas no han mejorado con el tratamiento"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Atrial fibrillation",
+        "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Atrial Fibrillation",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-fibrillation"
+    }
+  },
+  "aortic-dissection": {
+    "name": "Disección aórtica",
+    "symptomNotes": {
+      "chest-pain": "Dolor desgarrante intenso y repentino, generalmente detrás del esternón.",
+      "upper-back-pain": "Dolor intenso entre los omóplatos.",
+      "low-back-pain": "El dolor se mueve hacia el abdomen y la espalda baja a medida que el desgarro se propaga."
+    },
+    "signs": [
+      "Dolor intenso y repentino, a menudo descrito como desgarro o desgarro.",
+      "El dolor suele estar detrás del esternón y también puede estar en la espalda, entre los omóplatos.",
+      "El dolor se mueve a medida que el desgarro se extiende y puede alcanzar el cuello, los brazos, el vientre o la zona lumbar.",
+      "Es posible que se desmaye, se sienta mareado o le falte el aire, o tenga síntomas similares a los de un derrame cerebral; un médico puede encontrar que la presión arterial difiere entre el brazo izquierdo y el derecho",
+      "Más común en personas con presión arterial alta (más de 2/3 de los pacientes la padecen), personas de 40 a 70 años, hombres y personas con trastornos del tejido conectivo como el síndrome de Marfan."
+    ],
+    "redFlags": [
+      "Dolor repentino y intenso como desgarro o como un cuchillo en el pecho o la espalda.",
+      "Dolor en el pecho o la espalda con desmayos, dificultad para respirar o síntomas similares a los de un derrame cerebral, como debilidad repentina o incapacidad para mover un brazo o una pierna."
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "MSD Manual Consumer Version: Aortic Dissection",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+      },
+      {
+        "title": "MedlinePlus: Aortic dissection",
+        "url": "https://medlineplus.gov/ency/article/000181.htm"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+    }
+  },
+  "deep-vein-thrombosis": {
+    "name": "Coágulo de sangre en la pierna (trombosis venosa profunda)",
+    "symptomNotes": {
+      "leg-pain": "Dolor punzante en una pierna, generalmente en la pantorrilla.",
+      "leg-swelling": "Hinchazón en la misma pierna; la piel sobre el área dolorosa se vuelve roja o más oscura",
+      "red-swollen-skin": "La piel sobre el área dolorida está enrojecida o más oscura y cálida, y la misma pierna se hincha."
+    },
+    "signs": [
+      "Dolor punzante en una pierna (rara vez en ambas), generalmente en la pantorrilla o el muslo",
+      "Hinchazón en la misma pierna.",
+      "La piel alrededor del área dolorosa se vuelve roja, azulada o más oscura (más difícil de ver en pieles oscuras) y las venas se hinchan.",
+      "Es más probable si usted: tiene más de 60 años, tiene sobrepeso, fuma, está en el hospital o recientemente tuvo una estadía en el hospital o una cirugía, ha estado en cama durante más de 3 días, viajó en avión, tren o automóvil durante más de 4 horas, está embarazada o dio a luz en las últimas 6 semanas, o toma píldoras anticonceptivas o terapia de reemplazo hormonal que contengan estrógeno."
+    ],
+    "redFlags": [
+      "Dificultad para respirar o dolor en el pecho junto con dolor e hinchazón en las piernas: es posible que el coágulo haya llegado a los pulmones (embolia pulmonar), lo que puede poner en peligro la vida"
+    ],
+    "seeDoctorSoon": [
+      "Cree que podría tener un coágulo de sangre en la pierna"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Deep vein thrombosis (DVT)",
+        "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Deep Vein Thrombosis in the Legs",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt"
+    }
+  },
+  "common-cold": {
+    "name": "Resfriado común (catarro, infección de las vías respiratorias altas)",
+    "symptomNotes": {
+      "sore-throat": "Dolor de garganta y su voz puede volverse ronca.",
+      "fever": "Es posible que tengas fiebre",
+      "smell-taste-loss": "Puede perder el sentido del gusto o del olfato."
+    },
+    "signs": [
+      "Nariz tapada o que moquea, estornudos, dolor de garganta, voz ronca, tos",
+      "Los síntomas aparecen gradualmente en 2 o 3 días y afectan principalmente a la nariz y la garganta.",
+      "Es posible que tenga fiebre, dolor muscular, pérdida del gusto o del olfato y sensación de presión en los oídos y la cara.",
+      "Generalmente mejora en 1 a 2 semanas; La gripe aparece rápidamente (en cuestión de horas) y te hace sentir demasiado mal para continuar con normalidad."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Fiebre que dura más de 3 días.",
+      "Los síntomas empeoran o no mejoran después de 10 días.",
+      "Temperatura muy alta o sensación de calor y frío con escalofríos.",
+      "Dificultad para respirar o dolor en el pecho",
+      "Una tos que dura más de 3 semanas.",
+      "Tiene diabetes, una afección cardíaca, pulmonar o renal crónica, o un sistema inmunológico debilitado (por ejemplo, durante la quimioterapia)."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Common cold",
+        "url": "https://www.nhs.uk/conditions/common-cold/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Common Cold (Upper Respiratory Infection)",
+        "url": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/respiratory-viruses/common-cold"
+    }
+  },
+  "pneumonia": {
+    "name": "Neumonía",
+    "symptomNotes": {
+      "cough": "A menudo produce flema amarilla o verde.",
+      "wheezing": "Su respiración puede sonar sibilante",
+      "chest-pain": "Dolor en el pecho al inhalar o toser.",
+      "confusion": "Las personas mayores a menudo se confunden repentinamente"
+    },
+    "signs": [
+      "Tos, que a menudo produce flema amarilla o verde.",
+      "Fiebre y dificultad para respirar; su respiración puede sonar sibilante",
+      "Dolor en el pecho que aparece y desaparece, o que aparece al inhalar o toser.",
+      "Dolor en todo el cuerpo, cansancio extremo, pérdida de apetito.",
+      "Las personas mayores a menudo se sienten confusas de repente; Los bebés pueden emitir gruñidos o los únicos signos pueden ser una respiración más rápida o una negativa repentina a alimentarse."
+    ],
+    "redFlags": [
+      "Dificultad grave para respirar: asfixia, jadeo o incapacidad para hablar.",
+      "Piel, labios o lengua pálidos, azules o con manchas.",
+      "Toser sangre",
+      "Confusión repentina, como no saber dónde estás.",
+      "Un bebé que no se puede despertar o está flácido"
+    ],
+    "seeDoctorSoon": [
+      "Toser flema amarilla o verde.",
+      "Dolor en el pecho que aparece y desaparece, o que aparece al respirar o toser.",
+      "Sensación de falta de aire",
+      "No hay mejoría después de 2 o 3 días de tomar antibióticos en casa"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pneumonia",
+        "url": "https://www.nhs.uk/conditions/pneumonia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Pneumonia",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pneumonia/overview-of-pneumonia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pneumonia/overview-of-pneumonia",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/overview-of-pneumonia"
+    }
+  },
+  "asthma": {
+    "name": "Asma",
+    "symptomNotes": {
+      "wheezing": "Aparece y desaparece, y puede empeorar por la noche y temprano en la mañana."
+    },
+    "signs": [
+      "Sibilancias (un silbido al respirar), tos, dificultad para respirar, opresión en el pecho.",
+      "Los síntomas van y vienen y pueden empeorar por la noche y temprano en la mañana.",
+      "Desencadenantes: ejercicio, fuerte contaminación del aire, aire frío y alérgenos como polen, polvo, moho y animales; Las infecciones y el humo también pueden provocarlo.",
+      "Generalmente comienza en la niñez, pero puede comenzar a cualquier edad."
+    ],
+    "redFlags": [
+      "Empeoras en cualquier momento durante un ataque de asma",
+      "No mejoras después de usar el máximo de dosis del inhalador de alivio para un ataque (inhalador azul de alivio: 1 inhalación cada 30 a 60 segundos, hasta 10 inhalaciones. También puedes seguir el plan de acción para el asma que te dio tu médico)",
+      "Tienes un ataque de asma y no llevas contigo el inhalador"
+    ],
+    "seeDoctorSoon": [
+      "Después de un ataque de asma, consulte a un médico dentro de los 2 días siguientes, incluso si se siente mejor.",
+      "Tiene síntomas de asma o el tratamiento no funciona y necesita su inhalador cada vez con más frecuencia.",
+      "Los síntomas afectan sus actividades diarias o lo despiertan por la noche."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Asthma",
+        "url": "https://www.nhs.uk/conditions/asthma/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Asthma",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma"
+    }
+  },
+  "copd": {
+    "name": "Enfermedad pulmonar obstructiva crónica (EPOC)",
+    "symptomNotes": {
+      "shortness-of-breath": "Falta de aire durante o después de la actividad, que empeora lentamente con los años.",
+      "cough": "Tos con flema que no desaparece."
+    },
+    "signs": [
+      "Te falta el aire durante o después de una actividad, como caminar cuesta arriba. Ahora te dejan sin aire cosas que antes hacías con facilidad.",
+      "Tos con flema que no desaparece e infecciones respiratorias repetidas.",
+      "Los síntomas aparecen lentamente y empeoran a lo largo de muchos años.",
+      "Más común en personas que fuman o solían fumar, y en personas que han inhalado polvo, vapores o sustancias químicas en el trabajo durante muchos años.",
+      "Las infecciones en el pecho, respirar humo, olores fuertes como productos de limpieza o perfumes, clima muy frío o caluroso o viento pueden empeorar repentinamente la situación."
+    ],
+    "redFlags": [
+      "Dificultad grave para respirar: jadeos, asfixia o incapacidad para hablar.",
+      "Labios o piel muy pálida, azul o gris.",
+      "Confusión repentina, como no saber dónde estás."
+    ],
+    "seeDoctorSoon": [
+      "Más sin aliento de lo habitual",
+      "Toser sangre",
+      "Tos que dura 3 semanas o más, o infecciones respiratorias repetidas."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Chronic obstructive pulmonary disease (COPD)",
+        "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Chronic Obstructive Pulmonary Disease",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd"
+    }
+  },
+  "gastritis": {
+    "name": "Gastritis",
+    "symptomNotes": {
+      "epigastric-pain": "Dolor o malestar en la parte superior del abdomen.",
+      "bloating": "Sensación de hinchazón y saciedad, a menudo con indigestión."
+    },
+    "signs": [
+      "Dolor o malestar en la parte superior del abdomen, a menudo con indigestión.",
+      "Hinchazón, sensación de saciedad y falta de apetito.",
+      "Náuseas y, a veces, vómitos.",
+      "Muchas personas no presentan ningún síntoma",
+      "Causas comunes: infección por la bacteria H. pylori, tomar con frecuencia analgésicos como ibuprofeno o aspirina y beber demasiado alcohol."
+    ],
+    "redFlags": [
+      "Vómitos con sangre de color rojo brillante o vómitos que parecen restos de café molido.",
+      "Heces negras, pegajosas y con muy mal olor.",
+      "Dolor intenso y repentino en el abdomen o el pecho."
+    ],
+    "seeDoctorSoon": [
+      "Pérdida de apetito o sensación de saciedad después de comer muy poco.",
+      "Bajar de peso sin intentarlo",
+      "Un bulto que puedes sentir en tu vientre.",
+      "Dolor al tragar o dificultad para tragar.",
+      "Vomitando una y otra vez."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Gastritis",
+        "url": "https://www.nhs.uk/conditions/gastritis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gastritis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/gastritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/gastritis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/overview-of-gastritis"
+    }
+  },
+  "peptic-ulcer": {
+    "name": "Úlcera péptica (úlcera de estómago o duodenal)",
+    "symptomNotes": {
+      "epigastric-pain": "Un dolor ardiente, sordo o punzante; con úlcera duodenal a menudo duele con el estómago vacío y se alivia después de comer o tomar un antiácido",
+      "poor-sleep": "El dolor puede despertarte por la noche.",
+      "gi-bleeding": "Vomitar sangre o evacuar heces negras necesita atención médica de inmediato."
+    },
+    "signs": [
+      "Dolor en la parte superior del vientre, justo debajo del esternón; puede arder, ser sordo o roer y, a veces, se siente como hambre",
+      "Una úlcera duodenal suele empezar a doler alrededor de las 10 de la mañana y puede despertarte por la noche; La leche, los alimentos o los antiácidos lo alivian, pero el dolor vuelve 2 o 3 horas después.",
+      "También puede haber indigestión, acidez de estómago, hinchazón, náuseas o vómitos.",
+      "Causas comunes: infección por la bacteria H. pylori y, a menudo, tomar analgésicos como el ibuprofeno; fumar y la edad avanzada también aumentan el riesgo"
+    ],
+    "redFlags": [
+      "Vómitos con sangre de color rojo brillante o vómitos que parecen restos de café molido.",
+      "Sangre en las heces o heces negras, pegajosas y con muy mal olor.",
+      "Dolor de vientre severo",
+      "Te duele mucho el vientre al tocarlo.",
+      "Dolor en el pecho que comienza repentinamente"
+    ],
+    "seeDoctorSoon": [
+      "Dolor de vientre que sigue empeorando o no desaparece",
+      "Pérdida de apetito o sensación de saciedad después de comer muy poco.",
+      "Bajar de peso sin intentarlo",
+      "Un bulto que puedes sentir en tu vientre.",
+      "Dolor al tragar o dificultad para tragar.",
+      "Vomitando una y otra vez.",
+      "Sentirse cansado todo el tiempo"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Stomach ulcer",
+        "url": "https://www.nhs.uk/conditions/stomach-ulcer/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+    }
+  },
+  "appendicitis": {
+    "name": "Apendicitis aguda",
+    "symptomNotes": {
+      "periumbilical-pain": "El dolor suele comenzar alrededor del ombligo.",
+      "rlq-pain": "Después de unas horas se desplaza hacia la parte inferior derecha del abdomen y empeora; duele más cuando se libera la presión",
+      "diarrhea": "También puedes tener diarrea.",
+      "constipation": "También puedes estar estreñido",
+      "confusion": "Las personas mayores pueden sentirse confundidas repentinamente"
+    },
+    "signs": [
+      "El dolor generalmente comienza alrededor del ombligo, luego de unas horas pasa al lado inferior derecho del abdomen y empeora.",
+      "Caminar, toser o presionar la parte inferior derecha del vientre hace que duela más; Subir las rodillas al pecho lo alivia un poco.",
+      "Cuando un médico presiona la parte inferior derecha del abdomen y luego lo suelta, el dolor de repente empeora mucho (sensibilidad de rebote)",
+      "Náuseas, vómitos, pérdida de apetito, fiebre y posiblemente estreñimiento o diarrea.",
+      "En mujeres embarazadas, niños y personas mayores, el dolor puede ser más leve, aparecer más lentamente o estar en un lugar inusual; las personas mayores pueden repentinamente sentirse confundidas"
+    ],
+    "redFlags": [
+      "Dolor abdominal intenso, incluido un dolor que disminuye por un tiempo y luego se extiende por todo el abdomen y duele con cualquier movimiento (el apéndice puede haber estallado)",
+      "Confusión o piel con manchas o más pálida de lo habitual (posible sepsis)",
+      "Dificultad para respirar",
+      "Dolor de vientre que empeora lentamente o no desaparece",
+      "Dolor de vientre que se desplaza hacia la parte inferior derecha."
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+    }
+  },
+  "gallstones-cholecystitis": {
+    "name": "Cálculos biliares y colecistitis aguda (piedras en la vesícula)",
+    "symptomNotes": {
+      "ruq-pain": "Dolor intenso debajo de las costillas de la derecha, que dura desde 1/2 hora hasta varias horas, peor al respirar profundamente",
+      "epigastric-pain": "También puede estar en el medio de la parte superior del vientre.",
+      "shoulder-pain": "El dolor se extiende hacia el hombro derecho.",
+      "fever": "Una vesícula biliar inflamada (colecistitis) a menudo causa fiebre.",
+      "jaundice": "A veces la piel y el blanco de los ojos se vuelven amarillos."
+    },
+    "signs": [
+      "Ataque de cálculos biliares: dolor intenso y constante en la mitad de la parte superior del abdomen o debajo de las costillas de la derecha, que dura más de 1/2 hora y hasta varias horas, a menudo con náuseas y vómitos.",
+      "Colecistitis aguda (vesícula biliar inflamada): dolor repentino y agudo en la parte superior derecha del abdomen que se extiende hacia el hombro derecho y no desaparece en unas pocas horas.",
+      "El dolor empeora cuando se respira profundamente y la parte superior derecha del abdomen es muy dolorosa al tocarla.",
+      "La colecistitis a menudo cursa con fiebre, sudoración y pérdida de apetito y, a veces, coloración amarillenta de la piel y la parte blanca de los ojos."
+    ],
+    "redFlags": [
+      "Dolor de vientre intenso y repentino",
+      "Dolor de vientre que se extiende a la espalda, con vómitos.",
+      "Temperatura muy alta o sensación de calor y frío con escalofríos.",
+      "Coloración amarillenta de la piel o del blanco de los ojos."
+    ],
+    "seeDoctorSoon": [
+      "Dolor de vientre que dura más de 30 minutos."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Gallstones",
+        "url": "https://www.nhs.uk/conditions/gallstones/"
+      },
+      {
+        "title": "NHS: Acute cholecystitis",
+        "url": "https://www.nhs.uk/conditions/acute-cholecystitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gallstones and Acute Cholecystitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones",
+      "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/cholelithiasis"
+    }
+  },
+  "acute-pancreatitis": {
+    "name": "Pancreatitis aguda",
+    "symptomNotes": {
+      "epigastric-pain": "Dolor repentino, intenso, parecido a un cuchillo, que no desaparece; inclinarse hacia adelante o abrazar las rodillas lo mejora",
+      "flank-pain": "El dolor puede extenderse a ambos lados del cuerpo.",
+      "upper-back-pain": "El dolor puede extenderse a la espalda.",
+      "luq-pain": "Dolor intenso y repentino que puede estar en un lado de la parte superior del abdomen y no cede"
+    },
+    "signs": [
+      "Dolor de vientre repentino y severo, como si lo cortaran con un cuchillo, que no desaparece; puede estar en el medio de la parte superior del abdomen, en un lado o en todo el abdomen",
+      "El dolor puede extenderse a ambos lados del cuerpo y a la espalda.",
+      "Comer, moverse o acostarse lo empeora; inclinarse hacia adelante o abrazar las rodillas lo alivia",
+      "Fiebre, náuseas, vómitos.",
+      "Las causas más comunes son los cálculos biliares y el consumo excesivo de alcohol."
+    ],
+    "redFlags": [
+      "Dolor de vientre intenso y repentino que se extiende a la espalda.",
+      "Dolor abdominal intenso y repentino con hinchazón que no desaparece o vuelve a aparecer",
+      "Dolor abdominal intenso y repentino con latidos cardíacos muy rápidos o dificultad para respirar",
+      "Dolor abdominal intenso y repentino con piel azulada parecida a un hematoma alrededor del ombligo, en los lados del cuerpo o en la parte superior externa de los muslos.",
+      "Dolor de vientre intenso y repentino que no desaparece o vuelve a aparecer",
+      "Dolor abdominal intenso y repentino con fiebre o sensación de calor y frío con escalofríos"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Acute pancreatitis",
+        "url": "https://www.nhs.uk/conditions/acute-pancreatitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Pancreatitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis"
+      },
+      {
+        "title": "MedlinePlus: Acute pancreatitis",
+        "url": "https://medlineplus.gov/ency/article/000287.htm"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/pancreatitis/acute-pancreatitis"
+    }
+  },
+  "gerd": {
+    "name": "Reflujo gastroesofágico (acidez, reflujo ácido)",
+    "symptomNotes": {
+      "heartburn": "Ardor detrás del esternón y sabor amargo en la boca; peor después de comer, acostarse o inclinarse",
+      "cough": "Una tos que sigue regresando.",
+      "sore-throat": "Una voz ronca",
+      "bloating": "Eructos e hinchazón",
+      "difficulty-swallowing": "La comida se siente atascada en la garganta; ver a un medico pronto",
+      "chest-pain": "Ardor detrás del esternón, peor después de comer, acostarse o inclinarse; Si es nuevo o presenta dificultad para respirar, sudoración o dolor en el brazo o la mandíbula, trátelo como un problema cardíaco y busque atención de emergencia."
+    },
+    "signs": [
+      "Una sensación de ardor en el medio del pecho, detrás del esternón (acidez de estómago)",
+      "Un sabor amargo en la boca, causado por el ácido del estómago que regresa.",
+      "A menudo empeora después de comer, acostarse y agacharse.",
+      "También puede tener tos o hipo recurrente, voz ronca, mal aliento, hinchazón o náuseas.",
+      "El café, los tomates, el alcohol, el chocolate, las comidas grasas o picantes, además del sobrepeso, el tabaquismo, el embarazo, el estrés y algunos medicamentos pueden desencadenarlo o empeorarlo."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Los síntomas siguen empeorando",
+      "La comida se siente atascada en la garganta cuando la tragas.",
+      "Vomitar a menudo",
+      "Bajar de peso sin motivo conocido"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Heartburn and acid reflux",
+        "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gastroesophageal Reflux Disease (GERD)",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd"
+    }
+  },
+  "ibs": {
+    "name": "Síndrome del intestino irritable (colon irritable)",
+    "symptomNotes": {
+      "lower-abdominal-pain": "Generalmente en la parte inferior del abdomen; peor después de comer y mejor después de defecar",
+      "llq-pain": "Dolor de vientre o calambres, pueden estar en la parte inferior izquierda; se alivia después de hacer caca",
+      "rlq-pain": "Dolor de vientre o calambres, pueden estar en la parte inferior derecha; se alivia después de hacer caca"
+    },
+    "signs": [
+      "Dolor de vientre o calambres, generalmente en la parte inferior del abdomen, peor después de comer y mejor después de defecar.",
+      "Hinchazón: tu vientre se siente hinchado e incómodamente lleno.",
+      "Diarrea (heces acuosas y necesidad de defecar repentinamente) o estreñimiento (esfuerzo y sensación de que no ha vaciado completamente los intestinos); los síntomas van y vienen",
+      "También puede haber muchos gases, mucosidad en las heces, cansancio, náuseas o dolor de espalda.",
+      "El alcohol, la cafeína, los alimentos picantes o grasos, el estrés y la ansiedad pueden desencadenar un brote"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Pérdida de peso notable sin causa conocida",
+      "Sangrado del trasero o diarrea con sangre.",
+      "Un bulto duro o hinchazón en el abdomen",
+      "Dificultad para respirar, latidos cardíacos fuertes y piel más pálida de lo habitual."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Irritable bowel syndrome (IBS) symptoms",
+        "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Irritable Bowel Syndrome",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs"
+    }
+  },
+  "kidney-stone": {
+    "name": "Cálculos renales (piedras en el riñón, cólico renal)",
+    "symptomNotes": {
+      "flank-pain": "Oleadas de dolor intenso en el costado o en la parte baja de la espalda de un lado, que pueden extenderse hasta la ingle",
+      "frequent-urination": "Necesidad de orinar con frecuencia",
+      "urine-change": "Orina turbia, oscura o con sangre",
+      "llq-pain": "El dolor en un lado de la espalda, debajo de las costillas, se extiende hacia ese lado del bajo vientre y la ingle, en oleadas.",
+      "rlq-pain": "El dolor en un lado de la espalda, debajo de las costillas, se extiende hacia ese lado del bajo vientre y la ingle, en oleadas.",
+      "groin-pain": "El dolor se extiende desde el costado hasta la parte interna de la ingle.",
+      "testicle-pain": "El dolor puede extenderse hasta el área alrededor de los testículos.",
+      "painful-urination": "Un cálculo cerca de la vejiga puede hacer que orinar duela y resulte urgente; Si tiene fiebre o escalofríos, acuda ahora al servicio de urgencias."
+    },
+    "signs": [
+      "El dolor suele comenzar en el costado del abdomen o en la zona lumbar de un lado, entre las costillas y la cadera.",
+      "El dolor puede extenderse hasta la parte interna de la ingle y al área alrededor de los testículos o la abertura de la vagina.",
+      "El dolor llega en oleadas y puede ser extremadamente intenso en el peor de los casos.",
+      "Necesidad de orinar con frecuencia; orina turbia, oscura o con sangre",
+      "Náuseas, vómitos"
+    ],
+    "redFlags": [
+      "Dolor extremadamente fuerte",
+      "Fiebre o sensación de calor y frío con escalofríos: un riñón bloqueado que también está infectado necesita tratamiento inmediato"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Kidney stones",
+        "url": "https://www.nhs.uk/conditions/kidney-stones/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Quick Facts: Stones in the Urinary Tract (Kidney Stones)",
+        "url": "https://www.msdmanuals.com/home/quick-facts-kidney-and-urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract-kidney-stones"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Kidney Stones (Renal Colic)",
+        "url": "https://www.msdmanuals.com/home/urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract"
+      },
+      {
+        "title": "European Association of Urology: Urolithiasis guidelines",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract",
+      "professional": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+    }
+  },
+  "uti": {
+    "name": "Infección urinaria (cistitis, pielonefritis)",
+    "symptomNotes": {
+      "painful-urination": "Dolor o ardor al orinar",
+      "frequent-urination": "Necesidad de orinar con frecuencia y urgencia, y levantarse por la noche para orinar más de lo habitual",
+      "lower-abdominal-pain": "Dolor en la parte baja del vientre.",
+      "flank-pain": "El dolor en el costado debajo de las costillas, con fiebre, puede significar una infección renal.",
+      "confusion": "Las personas mayores o frágiles pueden sentirse confundidas o agitadas."
+    },
+    "signs": [
+      "Dolor o sensación de ardor al orinar.",
+      "Necesidad de orinar con frecuencia y urgencia, y levantarse por la noche para orinar más de lo habitual",
+      "Orina turbia o con sangre, dolor en la parte inferior del abdomen, sensación de cansancio o debilidad",
+      "Dolor en la espalda o en el costado debajo de las costillas, con fiebre, escalofríos o escalofríos, puede significar que la infección ha llegado a un riñón.",
+      "Las personas mayores o frágiles pueden sentirse confundidas o agitadas, o perder orina más que antes; Los niños pueden tener fiebre, estar irritables, comer y beber menos, mojar la cama o vomitar."
+    ],
+    "redFlags": [
+      "Usted o su hijo están confundidos, tienen mucho sueño o tienen dificultad para hablar."
+    ],
+    "seeDoctorSoon": [
+      "Sangre en la orina o dolor en la espalda o el costado.",
+      "Los síntomas empeoran rápidamente, no mejoran después de 48 horas o siguen reapareciendo.",
+      "Temperatura muy alta o muy baja, o escalofríos.",
+      "Síntomas de ITU en alguien de 65 años o más, 15 años o menos, hombre, embarazada, con diabetes, con un catéter urinario o con un sistema inmunológico debilitado"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Urinary tract infections (UTIs)",
+        "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bladder Infection",
+        "url": "https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/bladder-infection"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/overview-of-urinary-tract-infections-utis",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/urinary-tract-infections/introduction-to-urinary-tract-infections"
+    }
+  },
+  "lumbar-disc-herniation": {
+    "name": "Hernia discal lumbar (ciática)",
+    "symptomNotes": {
+      "leg-pain": "Dolor agudo o ardiente en las nalgas y en la parte posterior de una pierna, que a menudo llega hasta el pie.",
+      "numbness": "Entumecimiento o hormigueo en la pierna o el pie",
+      "weakness": "Debilidad en la pierna",
+      "bladder-bowel-control": "Perder el control de la vejiga o los intestinos, o no poder vaciarlos, es una emergencia"
+    },
+    "signs": [
+      "El dolor suele aparecer en las nalgas y en la parte posterior de una pierna, llegando a menudo al pie y a los dedos de los pies.",
+      "El dolor que recorre la parte posterior de la pierna suele ser agudo o ardiente.",
+      "Puedes notar entumecimiento, hormigueo o debilidad en la pierna o el pie.",
+      "Moverse, estornudar o toser puede hacer que duela más",
+      "A menudo viene con dolor lumbar; generalmente causado por un disco en la parte inferior de la columna que sobresale y presiona o frota el nervio ciático"
+    ],
+    "redFlags": [
+      "Ciática en ambas piernas.",
+      "Debilidad o entumecimiento en ambas piernas que es severo o empeora, o pérdida de sensibilidad en una o ambas piernas.",
+      "Entumecimiento alrededor de los genitales o alrededor del ano",
+      "Dificultad para orinar, no poder orinar o no poder controlar la vejiga, cuando esto no es normal para usted",
+      "No poder sentir cuándo necesita defecar o no poder controlar sus intestinos, cuando esto no es normal para usted.",
+      "Dolor de espalda después de un accidente grave, como un accidente de tráfico."
+    ],
+    "seeDoctorSoon": [
+      "No mejora después de algunas semanas de cuidarlo en casa, o está empeorando o está afectando sus actividades diarias.",
+      "Dolor de espalda con fiebre alta o sensación de calor y frío con escalofríos.",
+      "Dolor de espalda con pérdida de peso sin motivo conocido o un bulto en la espalda.",
+      "Dolor de espalda que empeora por la noche."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sciatica",
+        "url": "https://www.nhs.uk/conditions/sciatica/"
+      },
+      {
+        "title": "NHS: Slipped disc",
+        "url": "https://www.nhs.uk/conditions/slipped-disc/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Herniated Disc in the Lower Back (Sciatica)",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
+    }
+  },
+  "cervical-spondylosis": {
+    "name": "Espondilosis cervical",
+    "symptomNotes": {
+      "neck-pain": "Dolor o rigidez de cuello y hombros que aparece y desaparece",
+      "headache": "Dolores de cabeza que a menudo comienzan en la parte posterior del cuello.",
+      "arm-hand-pain": "Dolor en un brazo",
+      "numbness": "Hormigueo en un brazo. Si te pasa, consulta pronto a un médico.",
+      "upper-back-pain": "Dolor entre los omóplatos."
+    },
+    "signs": [
+      "Dolor o rigidez de cuello y hombros que aparece y desaparece",
+      "Dolores de cabeza que a menudo comienzan en la parte posterior del cuello.",
+      "Es el desgaste normal de la columna del cuello que se produce con la edad, más común después de los 40 años, y muchas personas no presentan ningún síntoma.",
+      "Algunas personas sienten hormigueo en un brazo o dolor entre los omóplatos; Si esto sucede, consulte a un médico pronto."
+    ],
+    "redFlags": [
+      "Nueva dificultad para caminar",
+      "Perder el control de la vejiga o los intestinos.",
+      "Manos que de repente se vuelven torpes, como no poder abrocharse los botones.",
+      "Signos de un derrame cerebral: un lado de la cara caído, incapacidad para levantar ambos brazos y mantenerlos en alto, o hablar arrastrando las palabras o confuso."
+    ],
+    "seeDoctorSoon": [
+      "Dolor de cuello intenso y repentino o dolor que empeora rápidamente",
+      "Brazos o piernas que se sienten pesados o débiles.",
+      "Dolor de cuello o brazo junto con hormigueo en un brazo.",
+      "Dolor entre los omóplatos.",
+      "Dolor o rigidez de cuello que no ha mejorado después de algunas semanas o empeora cuando se mueve"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cervical spondylosis",
+        "url": "https://www.nhs.uk/conditions/cervical-spondylosis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cervical Spondylosis",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/cervical-spondylosis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/cervical-spondylosis",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/cervical-spondylosis-and-spondylotic-cervical-myelopathy"
+    }
+  },
+  "frozen-shoulder": {
+    "name": "Hombro congelado (capsulitis adhesiva)",
+    "symptomNotes": {
+      "shoulder-pain": "Puede ser peor por la noche",
+      "stiffness": "El hombro está rígido y difícil de levantar.",
+      "poor-sleep": "El dolor de hombro perturba tu sueño"
+    },
+    "signs": [
+      "Dolor de hombro que puede empeorar por la noche y perturbar el sueño.",
+      "Un hombro rígido que es difícil de mover.",
+      "A menudo no existe una causa clara; es más probable después de una lesión en el hombro o una cirugía que le impidió mover el brazo con normalidad y en personas con diabetes.",
+      "Puede llevar meses o años mejorar, pero el dolor y la rigidez generalmente desaparecen al final."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Dolor y rigidez en el hombro que no desaparecen.",
+      "Dolor que dificulta mover el brazo y el hombro."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Frozen shoulder",
+        "url": "https://www.nhs.uk/conditions/frozen-shoulder/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "knee-osteoarthritis": {
+    "name": "Artrosis de rodilla (osteoartritis de rodilla)",
+    "symptomNotes": {
+      "joint-pain": "Dolor de rodilla, notable al caminar y subir o bajar escaleras y pendientes.",
+      "stiffness": "Rígido después de un período de descanso; la rigidez matutina no dura más de 30 minutos",
+      "joint-swelling": "La rodilla puede hincharse",
+      "knee-pain": "Dolor de rodilla, notable al caminar y subir o bajar escaleras y pendientes."
+    },
+    "signs": [
+      "Dolor de rodilla, rigidez y dificultad para moverse; duele más al caminar, especialmente al subir o bajar pendientes y escaleras",
+      "La articulación es sensible al tacto y puede hincharse, y es posible que escuche o sienta un chirrido cuando se mueve; a veces la rodilla cede repentinamente",
+      "Dolor y rigidez después de un período de inmovilidad; por la mañana no hay rigidez o no dura más de 30 minutos, y la rigidez matinal que dura más puede indicar artritis reumatoide",
+      "Los síntomas pueden aparecer y desaparecer, dependiendo de qué tan activo sea e incluso del clima.",
+      "Más común con la edad; Las mujeres, las personas con obesidad, las personas que se han lesionado la articulación y las personas con antecedentes familiares tienen mayor riesgo."
+    ],
+    "redFlags": [
+      "Dolor intenso y repentino en una articulación, con hinchazón alrededor, cambio en el color de la piel y dificultad para moverla, o dolor en las articulaciones con fiebre o sensación de calor y frío con escalofríos: esto puede ser una infección de las articulaciones (artritis séptica)"
+    ],
+    "seeDoctorSoon": [
+      "Síntomas de osteoartritis que no desaparecen"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "title": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Osteoarthritis of the Knee",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa"
+    }
+  },
+  "gout": {
+    "name": "Gota",
+    "symptomNotes": {
+      "joint-pain": "Dolor repentino e intenso en las articulaciones, que a menudo comienza por la noche.",
+      "foot-pain": "Más a menudo en la base del dedo gordo del pie.",
+      "joint-swelling": "La articulación está enrojecida, hinchada y caliente, y es muy doloroso al tocarla.",
+      "knee-pain": "La rodilla también puede enrojecerse repentinamente, hincharse y causar mucho dolor.",
+      "red-swollen-skin": "La piel sobre la articulación está enrojecida, hinchada y caliente."
+    },
+    "signs": [
+      "Dolor repentino e intenso en las articulaciones, con mayor frecuencia en la base del dedo gordo del pie, pero también puede aparecer en el pie, el tobillo, la rodilla, la mano, la muñeca o el codo.",
+      "A menudo comienza por la noche y el dolor sigue empeorando.",
+      "La articulación está roja, hinchada y caliente, y duele más cuando la mueves o algo la toca.",
+      "Sin tratamiento, un ataque suele durar de 1 a 2 semanas.",
+      "Una enfermedad con fiebre, beber demasiado alcohol, comer en exceso, deshidratación, una lesión en las articulaciones y algunos medicamentos pueden desencadenar un ataque."
+    ],
+    "redFlags": [
+      "Dolor e hinchazón de las articulaciones que empeoran, junto con fiebre alta o sensación de calor y frío con escalofríos, o náuseas y no poder comer: esto puede ser una infección dentro de la articulación.",
+      "Temperatura superior a 38,3°C, escalofríos o síntomas graves como debilidad, vómitos, sarpullido o dificultad para respirar."
+    ],
+    "seeDoctorSoon": [
+      "Tienes síntomas de gota por primera vez."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gout",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/crystal-induced-arthritides/gout"
+    }
+  },
+  "plantar-fasciitis": {
+    "name": "Fascitis plantar",
+    "symptomNotes": {
+      "foot-pain": "Dolor en el talón y el arco, peor al levantarse de la cama por la mañana o al empezar a caminar después de descansar.",
+      "heel-pain": "Dolor en el talón y el arco, peor al levantarse de la cama por la mañana o al empezar a caminar después de descansar."
+    },
+    "signs": [
+      "Dolor en la planta del pie, alrededor del talón y el arco.",
+      "El dolor es peor cuando comienza a caminar después de despertarse o descansar y disminuye a medida que se mueve.",
+      "El dolor empeora después de estar de pie, caminar o correr durante mucho tiempo y cuando se estira la planta del pie.",
+      "Es más probable si tiene entre 40 y 60 años, tiene sobrepeso, acaba de empezar a hacer ejercicio en superficies duras o usa zapatos con poca amortiguación o soporte."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "No mejora después de 2 semanas de tratarlo usted mismo",
+      "Hormigueo o pérdida de sensibilidad en el pie.",
+      "Dolor de pies cuando tienes diabetes."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Plantar fasciitis",
+        "url": "https://www.nhs.uk/conditions/plantar-fasciitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Plantar Fasciitis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/plantar-fasciitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/plantar-fasciitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/plantar-fasciitis"
+    }
+  },
+  "tennis-elbow": {
+    "name": "Codo de tenista (epicondilitis lateral)",
+    "symptomNotes": {
+      "arm-hand-pain": "Dolor en la parte exterior del codo, peor al levantar, agarrar o girar la muñeca.",
+      "poor-sleep": "Los casos graves pueden perturbar el sueño."
+    },
+    "signs": [
+      "Dolor en la parte exterior del codo; el antebrazo también puede doler",
+      "Los casos leves causan molestias sólo cuando se utiliza el brazo; Los casos graves causan dolor constante que perturba el sueño.",
+      "El dolor empeora al levantar, doblar el brazo, agarrar o girar la muñeca.",
+      "El codo duele al tocarlo o está ligeramente hinchado.",
+      "Generalmente causado por agarrar y girar repetidamente la muñeca y el antebrazo, como al escribir, usar un mouse, coser, usar un destornillador, jugar tenis o tocar un instrumento."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "El codo todavía duele después de al menos 2 semanas de descanso y cuidados personales"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tennis elbow",
+        "url": "https://www.nhs.uk/conditions/tennis-elbow/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Tennis Elbow (Lateral Epicondylitis)",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/lateral-epicondylitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/lateral-epicondylitis",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/lateral-epicondylitis"
+    }
+  },
+  "low-back-strain": {
+    "name": "Distensión lumbar y dolor lumbar inespecífico",
+    "symptomNotes": {
+      "low-back-pain": "Principalmente en la zona lumbar; generalmente mejora en unas pocas semanas"
+    },
+    "signs": [
+      "El dolor de espalda es muy común, especialmente en la zona lumbar.",
+      "Una causa común es una lesión como un tirón muscular.",
+      "Por lo general, mejora en unas pocas semanas, pero a veces dura más o vuelve a aparecer."
+    ],
+    "redFlags": [
+      "Dolor de espalda con dolor, hormigueo, debilidad o entumecimiento en ambas piernas.",
+      "Sin sensación alrededor de los genitales o el ano.",
+      "Cambios al orinar o evacuar, como dificultad para orinar o pérdida de control de la orina o de las heces",
+      "Cambio de sensación en el pene o la vagina durante las relaciones sexuales, o de repente no poder tener una erección o alcanzar el orgasmo.",
+      "Dolor de espalda junto con dolor de pecho.",
+      "Dolor de espalda que comienza después de un accidente grave, como un accidente de tráfico."
+    ],
+    "seeDoctorSoon": [
+      "Dolor de espalda con fiebre, sensación de calor y escalofríos o malestar general",
+      "Dolor de espalda que es repentino y severo, o que empeora rápidamente",
+      "Pérdida de peso inexplicable, un bulto en la espalda o un cambio en la forma de la espalda.",
+      "Dolor que no desaparece con el reposo o empeora por la noche; dolor que empeora al estornudar, toser o defecar",
+      "No mejora después de algunas semanas de cuidados en el hogar, o el dolor está en la parte superior de la espalda, entre los hombros, en lugar de en la parte baja de la espalda."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Low Back Strain and Non-specific Low Back Pain",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/overview-of-neck-and-back-pain"
+    }
+  },
+  "costochondritis": {
+    "name": "Costocondritis",
+    "symptomNotes": {
+      "chest-pain": "Dolor agudo en la parte delantera o lateral del pecho; presionar al lado del esternón o en las costillas duele y empeora con la respiración profunda y el movimiento de la parte superior del cuerpo."
+    },
+    "signs": [
+      "Dolor agudo en la parte delantera o lateral del pecho.",
+      "Peor cuando mueve la parte superior del cuerpo, se acuesta o respira profundamente",
+      "Presionar la mitad del pecho o las costillas duele.",
+      "Puede durar desde unas pocas semanas hasta unos meses."
+    ],
+    "redFlags": [
+      "Dolor en el pecho que comienza repentinamente o se extiende al brazo, el cuello o la mandíbula, o una sensación de opresión en el pecho: esto podría ser un ataque cardíaco",
+      "Dolor en el pecho con dificultad para respirar, latidos del corazón muy rápidos o tos con sangre: esto podría ser un coágulo de sangre en el pulmón (embolia pulmonar)",
+      "Dolor intenso y repentino en el pecho o la espalda que se siente como si algo se desgarrara por dentro, con dificultad para respirar o dificultad para caminar, ver o hablar: podría ser un desgarro en la arteria principal del cuerpo (disección aórtica)"
+    ],
+    "seeDoctorSoon": [
+      "Incluso si cree que se trata de costocondritis, consulte a un médico pronto para descartar primero las causas más graves de dolor en el pecho."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Costochondritis",
+        "url": "https://www.nhs.uk/conditions/costochondritis/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "migraine": {
+    "name": "Migraña",
+    "symptomNotes": {
+      "headache": "A menudo, un dolor punzante en un lado de la cabeza que empeora al moverse y que dura de 4 horas a 3 días; La luz y el sonido son difíciles de soportar.",
+      "blurred-vision": "Un ataque puede comenzar con una señal de advertencia (aura): líneas en zigzag o luces intermitentes.",
+      "numbness": "El aura también puede ser entumecimiento o hormigueo.",
+      "vertigo": "Algunas personas tienen ataques giratorios relacionados con la migraña (migraña vestibular). Por lo general, no son un aura; El giro es parte del aura sólo en un tipo más raro de migraña."
+    },
+    "signs": [
+      "Un dolor de cabeza punzante, que puede ser intenso, a menudo en un lado de la cabeza y peor al moverse.",
+      "Un ataque suele durar de 4 horas a 3 días.",
+      "Náuseas o vómitos y mucha sensibilidad a la luz y el sonido.",
+      "Algunas personas reciben señales de advertencia (un aura) antes de un ataque: líneas en zigzag o luces intermitentes, entumecimiento o hormigueo, mareos o dificultad para hablar; el aura no suele durar más de 1 hora"
+    ],
+    "redFlags": [
+      "Un dolor de cabeza repentino y extremadamente intenso.",
+      "Dificultad para hablar o problemas con la memoria.",
+      "Pérdida de la vista, visión borrosa o visión doble.",
+      "Somnolencia o confusión",
+      "Una convulsión (ataque)",
+      "Fiebre alta con signos de meningitis, como rigidez en el cuello o sarpullido que no desaparece al presionar un vaso contra él.",
+      "Debilidad o incapacidad para mover un brazo o una pierna, o un lado de la cara.",
+      "Una lesión reciente en la cabeza"
+    ],
+    "seeDoctorSoon": [
+      "Un ataque dura más de 72 horas.",
+      "El aura dura más de 1 hora.",
+      "Migraña durante el embarazo o poco después del parto.",
+      "Los ataques son graves, empeoran, duran más de lo habitual o ocurren más de una vez por semana."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Migraine",
+        "url": "https://www.nhs.uk/conditions/migraine/"
+      },
+      {
+        "title": "NHS: Meningitis",
+        "url": "https://www.nhs.uk/conditions/meningitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Migraine",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/migraines"
+      },
+      {
+        "title": "International Headache Society: ICHD-3 A1.6.6 Vestibular migraine",
+        "url": "https://ichd-3.org/appendix/a1-migraine/a1-6-episodic-syndromes-that-may-be-associated-with-migraine/a1-6-6-vestibular-migraine/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/migraines",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/migraine"
+    }
+  },
+  "tension-headache": {
+    "name": "Dolor de cabeza tensional (cefalea tensional)",
+    "symptomNotes": {
+      "headache": "Dolor en ambos lados de la cabeza, como una banda apretada alrededor de ella; peor cuando se toca el cuero cabelludo",
+      "neck-pain": "El cuello también puede doler",
+      "face-pain": "La cara también puede doler"
+    },
+    "signs": [
+      "Dolor en ambos lados de la cabeza, en la cara o en el cuello.",
+      "Se siente como presión en la cabeza o como una banda apretada que la aprieta",
+      "El área dolorosa puede estar sensible y tocar el cuero cabelludo empeora la situación.",
+      "Cada episodio dura al menos 30 minutos y puede durar varios días.",
+      "A menudo relacionado con el estrés, la falta de sueño y la cafeína; tomar analgésicos con demasiada frecuencia o durante demasiado tiempo también puede causar dolores de cabeza"
+    ],
+    "redFlags": [
+      "Un dolor de cabeza después de una lesión en la cabeza.",
+      "Un dolor de cabeza repentino y extremadamente intenso.",
+      "Dificultad repentina para hablar o problemas con la memoria.",
+      "Pérdida de visión",
+      "Somnolencia o confusión",
+      "Fiebre alta con signos de meningitis, como rigidez en el cuello o sarpullido que no desaparece al presionar un vaso contra él.",
+      "Dolor de cabeza con la parte blanca del ojo roja.",
+      "Un dolor de cabeza intenso con entumecimiento o debilidad en un brazo o pierna."
+    ],
+    "seeDoctorSoon": [
+      "Un dolor de cabeza intenso con dolor en la mandíbula al comer, visión borrosa o doble, o dolor en el cuero cabelludo.",
+      "Dolores de cabeza varias veces por semana, o fuertes dolores de cabeza, que los analgésicos y relajantes no ayudan",
+      "Dolor punzante en un lado de la cabeza o en la frente, o dolores de cabeza con náuseas, vómitos o sensibilidad a la luz y al sonido: puede ser migraña u otro tipo de dolor de cabeza."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tension headaches",
+        "url": "https://www.nhs.uk/conditions/tension-headaches/"
+      },
+      {
+        "title": "NHS: Meningitis",
+        "url": "https://www.nhs.uk/conditions/meningitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Tension-Type Headaches",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches"
+      },
+      {
+        "title": "CDC: Signs and symptoms of stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/tension-type-headache"
+    }
+  },
+  "stroke": {
+    "name": "Accidente cerebrovascular (ictus, derrame cerebral)",
+    "symptomNotes": {
+      "facial-droop": "Un lado de la cara cae; Es posible que la persona no pueda sonreír.",
+      "weakness": "Debilidad en un brazo o en un lado del cuerpo; la persona no puede levantar ambos brazos al mismo tiempo",
+      "numbness": "Entumecimiento en un lado del cuerpo.",
+      "slurred-speech": "Habla con dificultad o dificultad para encontrar palabras",
+      "blurred-vision": "Visión borrosa o pérdida de la visión en uno o ambos ojos.",
+      "dizziness": "Mareos o caídas",
+      "headache": "Un dolor de cabeza severo",
+      "vertigo": "Giro repentino, pérdida del equilibrio o caída",
+      "difficulty-swallowing": "La deglución puede volverse difícil y la comida o la bebida pueden tragarse de manera incorrecta."
+    },
+    "signs": [
+      "Cara: un lado de la cara está caído y es posible que la persona no pueda sonreír.",
+      "Brazos: la persona no puede levantar ambos brazos por completo y mantenerlos allí.",
+      "Habla: habla arrastrada o que suena confusa",
+      "Otros signos: debilidad o entumecimiento en un lado del cuerpo, visión borrosa o pérdida de la vista en uno o ambos ojos, dificultad para encontrar palabras.",
+      "Otras señales son confusión, pérdida de memoria, mareos o caídas, dolor intenso de cabeza, náuseas o vómitos."
+    ],
+    "redFlags": [
+      "Un lado de la cara cae y la persona no puede sonreír.",
+      "La persona no puede levantar ambos brazos y mantenerlos ahí.",
+      "Habla arrastrada o confusa",
+      "Señales de un accidente cerebrovascular en cualquier momento de las últimas 24 horas. Llama a emergencias aunque ya hayan desaparecido",
+      "Pérdida repentina del equilibrio o dificultad para mantenerse de pie o caminar con estabilidad"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Stroke symptoms",
+        "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Stroke",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke"
+      },
+      {
+        "title": "CDC: Signs and symptoms of stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke"
+    }
+  },
+  "trigeminal-neuralgia": {
+    "name": "Neuralgia del trigémino",
+    "symptomNotes": {
+      "face-pain": "Dolor repentino e intenso, como una descarga eléctrica, en la mitad inferior de un lado de la cara, que dura desde unos segundos hasta 2 minutos; lavarse la cara, comer, cepillarse los dientes o una brisa puede desencadenarlo"
+    },
+    "signs": [
+      "Por lo general, solo en un lado de la cara, a menudo en la mitad inferior: dolor repentino, agudo y punzante en la mandíbula, los dientes o las encías, o dolor como una descarga eléctrica.",
+      "Cada ataque dura desde unos segundos hasta aproximadamente 2 minutos y comienza y se detiene repentinamente.",
+      "A menudo se desencadena al tocarse ligeramente la cara, como al lavarse, comer o cepillarse los dientes; una ligera brisa o el aire de un aire acondicionado también pueden activarlo y, a veces, no hay ningún disparador",
+      "Más común en mujeres que en hombres; Por lo general comienza entre los 50 y 60 años y es raro en adultos menores de 40 años."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Consulte a un médico si le duele la cara con frecuencia o todo el tiempo; Es posible que los analgésicos comunes no funcionen y es mejor consultar primero a un dentista para descartar un problema dental."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Trigeminal neuralgia",
+        "url": "https://www.nhs.uk/conditions/trigeminal-neuralgia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Trigeminal Neuralgia",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/trigeminal-neuralgia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/trigeminal-neuralgia",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/trigeminal-neuralgia"
+    }
+  },
+  "herpes-zoster": {
+    "name": "Culebrilla (herpes zóster)",
+    "symptomNotes": {
+      "skin-band-pain": "2 a 3 días antes de la erupción, una zona de piel en un lado del cuerpo comienza a sentir hormigueo, dolor o picazón.",
+      "rash-blisters": "Luego aparecen manchas rojas y ampollas en la misma zona de piel, en un solo lado."
+    },
+    "signs": [
+      "El primer signo es una zona de piel que hormiguea, duele o pica, a veces con dolor de cabeza o sensación de malestar general; esto puede comenzar de 2 a 3 días antes de la erupción",
+      "Luego aparecen manchas rojas y ampollas en la misma zona de la piel.",
+      "La erupción se presenta sólo en un lado del cuerpo, con mayor frecuencia en el pecho y el abdomen, pero también puede aparecer en la cara, alrededor de los ojos o en los genitales; una erupción en el lado izquierdo y derecho del cuerpo generalmente no es culebrilla",
+      "Algunas personas sienten dolor sin sarpullido."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Consulte a un médico pronto si cree que tiene culebrilla; El medicamento antiviral funciona mejor cuando se comienza a administrar dentro de los 3 días posteriores a la aparición de la erupción y es posible que no funcione después de 3 días.",
+      "La erupción está en el ojo o la nariz, o su visión cambia",
+      "Estás embarazada; está amamantando y la erupción está en su seno; su sistema inmunológico está gravemente debilitado, por ejemplo por la quimioterapia; o tienes 17 años o menos"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Shingles",
+        "url": "https://www.nhs.uk/conditions/shingles/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shingles",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/herpes-zoster"
+    }
+  },
+  "postherpetic-neuralgia": {
+    "name": "Dolor nervioso después del herpes zóster (neuralgia posherpética)",
+    "symptomNotes": {
+      "skin-band-pain": "Dolor, ardor o dolor agudo donde estaba la erupción; incluso un ligero toque duele",
+      "itching": "La piel también puede picar o sentirse entumecida."
+    },
+    "signs": [
+      "El dolor es donde estaba la erupción del herpes zóster; a menudo comienza mientras la erupción está presente o poco después de que sana, y en algunas personas semanas o meses después",
+      "Dolor doloroso, ardor o agudo, que puede ser constante o ir y venir",
+      "La piel es muy sensible al dolor: un ligero toque, una presión o el calor y el frío pueden doler; también puede picar o sentirse entumecido",
+      "Por lo general, mejora lentamente, desde unos pocos meses hasta más de un año.",
+      "Más probable si el herpes zóster era grave o la erupción cubría un área grande, y en personas mayores y personas con diabetes o un sistema inmunológico debilitado."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Después del herpes zóster, el área donde estaba la erupción sigue doliendo y no mejora"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Post-herpetic neuralgia",
+        "url": "https://www.nhs.uk/conditions/post-herpetic-neuralgia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Postherpetic Neuralgia",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/postherpetic-neuralgia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/postherpetic-neuralgia",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/herpes-zoster"
+    }
+  },
+  "carpal-tunnel-syndrome": {
+    "name": "Síndrome del túnel carpiano",
+    "symptomNotes": {
+      "numbness": "Entumecimiento u hormigueo en el pulgar, el índice y el dedo medio, peor por la noche y que se alivia al estrechar la mano.",
+      "arm-hand-pain": "Dolor en los dedos, la mano o el brazo.",
+      "weakness": "Un pulgar débil y dificultad para agarrar",
+      "poor-sleep": "Despertado por la noche por el entumecimiento"
+    },
+    "signs": [
+      "Entumecimiento, hormigueo o hormigueo, principalmente en el pulgar, el índice, el medio y la mitad del dedo anular del lado del pulgar; También pueden doler los dedos, la mano o el brazo.",
+      "Peor por la noche: es posible que se despierte con ardor y entumecimiento, y al estrechar la mano, la sensación regresa.",
+      "Un pulgar débil y dificultad para agarrar; Con el tiempo, los músculos de la base del pulgar pueden debilitarse y agotarse.",
+      "Es más probable si tiene sobrepeso o está embarazada, su trabajo o pasatiempos implican doblar repetidamente la muñeca o agarrarla con fuerza (como usar herramientas vibratorias), tiene artritis o diabetes, uno de sus padres, un hermano o una hermana la padece, o se ha lesionado la muñeca."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Los síntomas empeoran o no desaparecen, o tratarlos en casa no ha ayudado"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Carpal tunnel syndrome",
+        "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Carpal Tunnel Syndrome",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/carpal-tunnel-syndrome"
+    }
+  },
+  "bppv": {
+    "name": "Vértigo posicional (vértigo posicional paroxístico benigno, VPPB)",
+    "symptomNotes": {
+      "vertigo": "Giros repentinos cuando se da vuelta, gira la cabeza, se agacha o mira hacia arriba, que duran de unos segundos a unos minutos cada vez."
+    },
+    "signs": [
+      "Una sensación repentina de que usted o todo lo que le rodea está dando vueltas; en los casos malos no puedes mantenerte firme",
+      "Provocado por un cambio en la posición de la cabeza, como girar la cabeza sobre la almohada al despertar, darse vuelta en la cama, agacharse o inclinar la cabeza hacia atrás para alcanzar algo alto.",
+      "Cada episodio dura sólo unos segundos a unos minutos.",
+      "Puede venir con náuseas o vómitos; No causa pérdida de audición ni zumbidos en los oídos.",
+      "Por lo general, no es peligroso en sí mismo, pero puede caerse durante un ataque, y un ataque mientras se conduce es peligroso."
+    ],
+    "redFlags": [
+      "Vértigo con visión doble o pérdida de la vista.",
+      "Vértigo con pérdida de audición.",
+      "Vértigo con dificultad para hablar.",
+      "Vértigo con debilidad, entumecimiento u hormigueo en brazos o piernas.",
+      "No se puede despertar a la persona"
+    ],
+    "seeDoctorSoon": [
+      "Vértigo con dolor de cabeza intenso.",
+      "Vértigo con vómitos o muchas náuseas.",
+      "Vértigo con temperatura muy alta o sensación de calor y escalofríos."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Vertigo",
+        "url": "https://www.nhs.uk/conditions/vertigo/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Benign Paroxysmal Positional Vertigo",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo"
+    }
+  },
+  "bells-palsy": {
+    "name": "Parálisis de Bell (neuritis facial)",
+    "symptomNotes": {
+      "facial-droop": "Un lado de la cara se debilita o no puede moverse en unos pocos días; el ojo es difícil de cerrar",
+      "ear-pain": "El dolor detrás de la oreja suele aparecer entre unas horas y 1 o 2 días antes de que la cara se debilite.",
+      "eye-irritation": "Un ojo seco o lloroso",
+      "smell-taste-loss": "Pérdida del gusto"
+    },
+    "signs": [
+      "Un lado de la cara se vuelve débil o completamente incapaz de moverse, generalmente en unos pocos días.",
+      "El párpado o la comisura de la boca caen y el ojo de ese lado es difícil de cerrar.",
+      "Babeo, boca seca, pérdida del gusto y ojos secos o llorosos.",
+      "El dolor detrás de la oreja suele ser lo primero, desde unas horas hasta 1 o 2 días antes de que la cara se debilite.",
+      "La mayoría de las personas mejoran en 6 meses; algunos tardan más"
+    ],
+    "redFlags": [
+      "Un lado de la cara caído, incapacidad para levantar ambos brazos y mantenerlos allí, o dificultad para hablar: estos pueden ser signos de un derrame cerebral"
+    ],
+    "seeDoctorSoon": [
+      "Consulte a un médico pronto si su rostro se debilita así; El tratamiento funciona mejor si comienza dentro de las 72 horas.",
+      "Consulte a un médico nuevamente si sus síntomas no mejoran después de 3 semanas."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Bell's palsy",
+        "url": "https://www.nhs.uk/conditions/bells-palsy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bell Palsy",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy"
+    }
+  },
+  "type-2-diabetes": {
+    "name": "Diabetes tipo 2",
+    "symptomNotes": {
+      "frequent-urination": "Orinar más de lo habitual",
+      "itching": "Picazón alrededor de los genitales o aftas (infecciones por hongos) que siguen reapareciendo."
+    },
+    "signs": [
+      "Sentirse cansado todo el tiempo, orinar más de lo habitual y tener siempre sed",
+      "Bajar de peso sin intentarlo",
+      "Visión borrosa, cortes y heridas que sanan lentamente, picazón alrededor del pene o la vagina, o aftas que siguen reapareciendo.",
+      "No todo el mundo presenta síntomas y pueden aparecer lentamente; se necesita una prueba de azúcar en la sangre para encontrarlo",
+      "Mayor riesgo: personas de ascendencia china, sudasiática o africana mayores de 25 años, personas blancas mayores de 40 años, personas cuyos padres, hermanos o hermanas tienen diabetes tipo 2, personas con sobrepeso e inactivas, y personas con presión arterial alta."
+    ],
+    "redFlags": [
+      "Sed y orinar mucho, junto con confusión, somnolencia o imposibilidad de despertarse (posiblemente estado hiperglucémico hiperosmolar, que es más común en la diabetes tipo 2)",
+      "Sed y orinar mucho, junto con dolor de barriga, náuseas o vómitos, respiración más profunda y rápida de lo habitual, o aliento con olor a fruta o a quitaesmalte (posiblemente cetoacidosis diabética).",
+      "Si usa insulina: un nivel de cetonas en sangre superior a 3 mmol/L, o cetonas en orina de 2+ o más"
+    ],
+    "seeDoctorSoon": [
+      "Cree que usted o su hijo pueden tener diabetes tipo 2 o están en un grupo de alto riesgo",
+      "Si usa insulina: su nivel de azúcar en la sangre es alto y no baja después de tomar insulina; sus cetonas en sangre están entre 0,6 y 1,5 mmol/l y se siente mal; o sus cetonas en sangre están entre 1,6 y 3 mmol/L, incluso si se siente bien"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Type 2 diabetes symptoms",
+        "url": "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/"
+      },
+      {
+        "title": "NHS: Diabetic ketoacidosis",
+        "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Complications of Diabetes",
+        "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/acute-complications-of-diabetes-mellitus"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Type 2 Diabetes",
+        "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus",
+      "professional": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/type-2-diabetes-mellitus"
+    }
+  },
+  "hyperthyroidism": {
+    "name": "Tiroides hiperactiva (hipertiroidismo)",
+    "symptomNotes": {
+      "palpitations": "Latidos rápidos o irregulares, a menudo con manos temblorosas.",
+      "sweating": "Sentir demasiado calor y sudar mucho.",
+      "weight-loss": "Perder peso comiendo más",
+      "fatigue": "Siempre cansado, con músculos débiles.",
+      "poor-sleep": "Nervioso, irritable y durmiendo mal",
+      "neck-swelling": "Hinchazón en la parte delantera del cuello.",
+      "eye-irritation": "Ojos rojos, secos u ojos saltones"
+    },
+    "signs": [
+      "Palpitaciones, latidos cardíacos rápidos o irregulares y manos temblorosas.",
+      "Sensación de demasiado calor, sudoración excesiva y piel cálida.",
+      "Comer más pero perder peso; Las personas mayores a menudo sólo pierden peso, se sienten débiles, hablan menos y parecen tener poca energía.",
+      "Sentirse nervioso, irritable e inquieto, dormir mal y tener cambios de humor, pero siempre sentirse cansado y con músculos débiles.",
+      "Hinchazón en la parte delantera del cuello (bocio); ojos rojos o secos, problemas de visión u ojos saltones"
+    ],
+    "redFlags": [
+      "Fiebre, debilidad extrema e inquietud, con pulso muy rápido o latidos cardíacos irregulares (posiblemente una tormenta tiroidea)",
+      "Una persona con tiroides hiperactiva se confunde, tiene un cambio en el estado mental o cae en coma."
+    ],
+    "seeDoctorSoon": [
+      "Tiene alguno de los síntomas o signos de tiroides hiperactiva mencionados anteriormente (puede ser útil anotar sus síntomas para mostrárselos al médico)."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Overactive thyroid (hyperthyroidism) symptoms",
+        "url": "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Hyperthyroidism",
+        "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism",
+      "professional": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hyperthyroidism"
+    }
+  },
+  "iron-deficiency-anaemia": {
+    "name": "Anemia por deficiencia de hierro",
+    "symptomNotes": {},
+    "signs": [
+      "Cansancio, falta de energía, dificultad para respirar y palpitaciones.",
+      "Piel pálida y dolores de cabeza.",
+      "Menos comunes: zumbidos en los oídos, cambios en el gusto, picazón en la piel, dolor en la lengua, caída del cabello, dificultad para tragar, llagas en las comisuras de la boca, uñas en forma de cuchara y antojos de hielo, papel u otras cosas que no sean comida.",
+      "Causas comunes: períodos abundantes, embarazo y sangrado en el estómago o el intestino (que pueden ser causados por analgésicos como el ibuprofeno o la aspirina, úlceras estomacales, inflamación del intestino o del esófago, hemorroides o tumores del estómago o el intestino)."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Cree que puede tener anemia por deficiencia de hierro"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Iron deficiency anaemia",
+        "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Iron Deficiency Anemia",
+        "url": "https://www.msdmanuals.com/home/blood-disorders/anemia/iron-deficiency-anemia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/blood-disorders/anemia/iron-deficiency-anemia",
+      "professional": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia"
+    }
+  },
+  "acute-otitis-media": {
+    "name": "Infección del oído medio (otitis media aguda)",
+    "symptomNotes": {
+      "ear-pain": "Dolor y sensación de obstrucción dentro del oído, posiblemente con salida de líquido; Los bebés y los niños pequeños se frotan o tiran de las orejas.",
+      "hearing-loss": "Dificultad para escuchar"
+    },
+    "signs": [
+      "Dolor dentro del oído, con sensación de presión u obstrucción en el oído.",
+      "Fiebre y dificultad para oír.",
+      "Líquido que sale del oído.",
+      "Los bebés y niños pequeños pueden frotarse o tirarse de la oreja, no reaccionar ante algunos sonidos, estar irritables, negarse a alimentarse o seguir perdiendo el equilibrio al caminar.",
+      "A menudo viene con un resfriado y es más común en niños."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Sentirse mal en general",
+      "Temperatura muy alta o sensación de calor y escalofríos.",
+      "Hinchazón alrededor de la oreja",
+      "Líquido que sale del oído.",
+      "Cambios en la audición o nueva pérdida auditiva.",
+      "Náuseas, vómitos o mareos, o mucho dolor de garganta.",
+      "Un niño menor de 1 año con dolor en ambos oídos.",
+      "Tiene diabetes, una afección cardíaca, pulmonar, renal o del sistema nervioso, o un sistema inmunológico debilitado."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Ear infections",
+        "url": "https://www.nhs.uk/conditions/ear-infections/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Earache",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/earache"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Otitis Media",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/middle-ear-and-tympanic-membrane-disorders/otitis-media-acute"
+    }
+  },
+  "tonsillitis": {
+    "name": "Amigdalitis aguda",
+    "symptomNotes": {
+      "sore-throat": "Amígdalas rojas e hinchadas, posiblemente con manchas de pus o manchas blancas.",
+      "neck-swelling": "Glándulas inflamadas y dolorosas en el cuello."
+    },
+    "signs": [
+      "Dolor de garganta y dificultad para tragar.",
+      "Amígdalas rojas e hinchadas, posiblemente con manchas de pus o manchas blancas.",
+      "Fiebre, dolor de cabeza, tos, dolor de oído, náuseas o vómitos y cansancio.",
+      "Glándulas inflamadas y dolorosas en el cuello y mal aliento.",
+      "Generalmente mejora en 3 a 4 días, pero puede tardar más"
+    ],
+    "redFlags": [
+      "Un dolor de garganta muy intenso que empeora rápidamente.",
+      "Hinchazón dentro de la boca y la garganta.",
+      "Dificultad para hablar, no poder abrir la boca o no poder tragar.",
+      "Dificultad para respirar"
+    ],
+    "seeDoctorSoon": [
+      "Manchas de pus en las amígdalas.",
+      "Dolor de garganta tan intenso que resulta difícil comer o beber."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tonsillitis",
+        "url": "https://www.nhs.uk/conditions/tonsillitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Tonsillitis",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/tonsillopharyngitis"
+    }
+  },
+  "sinusitis": {
+    "name": "Sinusitis",
+    "symptomNotes": {
+      "face-pain": "Dolor en las mejillas, alrededor de los ojos o en la frente que duele al presionar; peor al acostarse o inclinarse hacia adelante",
+      "nasal-congestion": "Moco amarillo o verde",
+      "hearing-loss": "Una sensación de plenitud en los oídos."
+    },
+    "signs": [
+      "Dolor e hinchazón en las mejillas, alrededor de los ojos o en la frente, que duele al presionar",
+      "Nariz tapada o que moquea con moco amarillo o verde y disminución del sentido del olfato.",
+      "Puede presentarse con fiebre, dolor de cabeza, dolor de muelas, mal aliento, tos o sensación de plenitud en los oídos.",
+      "El dolor de cabeza y de cara puede empeorar al acostarse o inclinarse hacia adelante.",
+      "Por lo general, desaparece por sí solo en 4 semanas."
+    ],
+    "redFlags": [
+      "Enrojecimiento marcado e hinchazón alrededor de los ojos o cambios en la visión.",
+      "Un fuerte dolor de cabeza con confusión."
+    ],
+    "seeDoctorSoon": [
+      "Sentirse muy mal",
+      "Los analgésicos no ayudan o los síntomas empeoran.",
+      "Un sistema inmunológico debilitado, por ejemplo durante la quimioterapia."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sinusitis (sinus infection)",
+        "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Sinusitis",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/sinusitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/sinusitis",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/nose-and-paranasal-sinus-disorders/sinusitis"
+    }
+  },
+  "acute-angle-closure-glaucoma": {
+    "name": "Glaucoma agudo de ángulo cerrado",
+    "symptomNotes": {
+      "eye-pain": "Dolor ocular intenso y repentino; el área alrededor del ojo duele al presionar",
+      "blurred-vision": "Anillos de colores del arco iris alrededor de las luces; la visión puede caer repentinamente"
+    },
+    "signs": [
+      "Dolor ocular intenso y repentino y ojos rojos; el área alrededor del ojo duele al presionar",
+      "Visión borrosa y anillos de colores del arco iris alrededor de luces brillantes; la visión puede caer repentinamente",
+      "Dolor de cabeza, náuseas y vómitos.",
+      "Sin un tratamiento oportuno, un ataque agudo puede provocar una pérdida total de la visión en un plazo de 2 a 3 horas.",
+      "El glaucoma crónico generalmente no causa síntomas y se detecta principalmente durante un examen ocular de rutina."
+    ],
+    "redFlags": [
+      "Dolor ocular repentino, ojos rojos, visión borrosa, anillos de arcoíris alrededor de las luces, dolor de cabeza o náuseas y vómitos; no conduzcas hasta el hospital"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Glaucoma",
+        "url": "https://www.nhs.uk/conditions/glaucoma/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Glaucoma",
+        "url": "https://www.msdmanuals.com/home/eye-disorders/glaucoma/glaucoma"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/eye-disorders/glaucoma/glaucoma",
+      "professional": "https://www.msdmanuals.com/professional/eye-disorders/glaucoma/angle-closure-glaucoma"
+    }
+  },
+  "conjunctivitis": {
+    "name": "Ojo rojo por conjuntivitis",
+    "symptomNotes": {
+      "eye-irritation": "Ojos llorosos y con picazón que se sienten arenosos, con secreción pegada a las pestañas."
+    },
+    "signs": [
+      "Ojos rojos que arden o se sienten arenosos.",
+      "Secreción parecida a pus que se pega a las pestañas, con picazón en los ojos y lagrimeo.",
+      "Suele afectar a ambos ojos.",
+      "El dolor ocular no es un signo habitual de conjuntivitis; El dolor puede significar un problema ocular más grave."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Dolor de ojos",
+      "Sensibilidad a la luz",
+      "Cambios en la visión, como ver líneas onduladas o luces intermitentes.",
+      "Ojos muy rojos (uno o ambos)",
+      "Un bebé de menos de 30 días tiene los ojos rojos con secreción pegajosa"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Conjunctivitis",
+        "url": "https://www.nhs.uk/conditions/conjunctivitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Conjunctivitis (Pink Eye)",
+        "url": "https://www.msdmanuals.com/home/eye-disorders/conjunctival-and-scleral-disorders/infectious-conjunctivitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/eye-disorders/conjunctival-and-scleral-disorders/infectious-conjunctivitis",
+      "professional": "https://www.msdmanuals.com/professional/eye-disorders/conjunctival-and-scleral-disorders/overview-of-conjunctivitis"
+    }
+  },
+  "dysmenorrhea": {
+    "name": "Dolor menstrual (dismenorrea)",
+    "symptomNotes": {
+      "menstrual-pain": "Dolor tipo calambre en la parte baja del abdomen que viene en oleadas cerca de la menstruación. Puede ser intenso y localizado o sordo, y normalmente dura 3 días como máximo.",
+      "low-back-pain": "Puede extenderse a la parte baja de la espalda y los muslos."
+    },
+    "signs": [
+      "Dolor de barriga cuando comienza o está por comenzar su período",
+      "Dolor tipo calambre en la parte inferior del abdomen que aparece en oleadas y puede extenderse a la parte inferior de la espalda y los muslos.",
+      "Puede ser un dolor agudo o un dolor sordo.",
+      "Por lo general, no dura más de 3 días y puede interferir con las actividades diarias.",
+      "La endometriosis, la adenomiosis, los fibromas, la enfermedad inflamatoria pélvica y un DIU (espiral), especialmente en los primeros 3 a 6 meses después de su colocación, también pueden causar dolor menstrual."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Dolor pélvico o dolor menstrual que es muy intenso o peor de lo habitual y los analgésicos no ayudan",
+      "Los períodos se vuelven más dolorosos, más abundantes o irregulares.",
+      "Sangrado entre periodos",
+      "Barriga hinchada, pérdida de apetito o pérdida de peso inexplicable.",
+      "Dolor durante las relaciones sexuales, al orinar o al defecar"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Period pain",
+        "url": "https://www.nhs.uk/conditions/period-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Period Pain",
+        "url": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-uterine-bleeding/menstrual-cramps"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-uterine-bleeding/menstrual-cramps",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea"
+    }
+  },
+  "obstructive-sleep-apnoea": {
+    "name": "Apnea obstructiva del sueño",
+    "symptomNotes": {
+      "snoring": "Ronquidos muy fuertes; la respiración se detiene y comienza durante el sueño, con jadeos o asfixia al despertar",
+      "poor-sleep": "Despertarse frecuentemente por la noche, generalmente sin saberlo.",
+      "headache": "Dolor de cabeza al despertar por la mañana."
+    },
+    "signs": [
+      "La respiración se detiene y comienza durante el sueño, con jadeos, resoplidos o asfixia al despertar.",
+      "Ronquidos muy fuertes y despertarse frecuentemente por la noche.",
+      "Sentirse muy somnoliento durante el día, dificultad para concentrarse, cambios de humor y dolor de cabeza al despertar por la mañana.",
+      "Las personas a menudo no saben que se han despertado muchas veces durante la noche; Generalmente lo nota alguien que vive con ellos.",
+      "Más común en personas con sobrepeso, cuello grueso, personas mayores, antecedentes familiares de este problema, que beben alcohol, fuman, tienen amígdalas o adenoides grandes o duermen boca arriba."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Su respiración se detiene y comienza durante el sueño, o emite jadeos o ruidos de asfixia (es útil traer a la cita a alguien que lo haya visto dormir)",
+      "Siempre tienes mucho sueño durante el día."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sleep apnoea",
+        "url": "https://www.nhs.uk/conditions/sleep-apnoea/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Sleep Apnea",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea-osa"
+    }
+  },
+  "back-muscle-strain": {
+    "name": "Distensión muscular de la espalda alta y media",
+    "symptomNotes": {
+      "upper-back-pain": "Dolor entre los omóplatos o en la mitad de la espalda, a menudo con rigidez.",
+      "stiffness": "Espalda rígida con músculos tensos o espasmos."
+    },
+    "signs": [
+      "El dolor de espalda es muy común; una causa común es una lesión como un tirón muscular",
+      "Puede haber rigidez, espasmos musculares o hinchazón en la espalda.",
+      "A menudo no existe una causa clara; Por lo general, mejora por sí solo en unas pocas semanas, pero puede durar más o volver a aparecer."
+    ],
+    "redFlags": [
+      "Dolor de espalda con dolor, hormigueo, debilidad o entumecimiento en ambas piernas.",
+      "Sin sensación alrededor de los genitales o el ano.",
+      "Cambios al orinar o evacuar, como dificultad para orinar o pérdida de control de la orina o de las heces",
+      "Cambio de sensación en el pene o la vagina durante las relaciones sexuales, o de repente no poder tener una erección o alcanzar el orgasmo.",
+      "Dolor de espalda junto con dolor de pecho.",
+      "Dolor de espalda que comienza después de un accidente grave, como un accidente de tráfico."
+    ],
+    "seeDoctorSoon": [
+      "Dolor de espalda con fiebre, sensación de calor y escalofríos o malestar general",
+      "Dolor de espalda que es repentino y severo, o que empeora rápidamente",
+      "Dolor en la parte superior de la espalda entre los hombros: el dolor en este lugar debe ser controlado por un médico para detectar causas distintas a las musculares.",
+      "Pérdida de peso inexplicable, un bulto en la espalda o un cambio en la forma de la espalda.",
+      "Dolor que no desaparece con el reposo o empeora por la noche; dolor que empeora al estornudar, toser o defecar",
+      "No mejora después de algunas semanas de cuidados en el hogar, o el dolor le impide hacer las cosas cotidianas."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "ankylosing-spondylitis": {
+    "name": "Espondilitis anquilosante (espondiloartritis axial)",
+    "symptomNotes": {
+      "low-back-pain": "Peor por la mañana y por la noche y puede despertarle; se alivia con el ejercicio, no con el descanso",
+      "stiffness": "Espalda rígida, peor por la mañana.",
+      "leg-pain": "Dolor alrededor de las nalgas",
+      "foot-pain": "Dolor debajo del talón o en la parte posterior del talón (tendón de Aquiles)",
+      "joint-pain": "Dolor, hinchazón y calor en articulaciones como las caderas y las rodillas, doloroso al moverlas.",
+      "chest-pain": "Dolor donde las costillas se unen al esternón; Respirar profundamente puede ser difícil.",
+      "fatigue": "Cansancio extremo",
+      "red-eye": "La parte frontal del ojo está enrojecida e hinchada (iritis)",
+      "knee-pain": "La rodilla puede estar dolorosa, hinchada y caliente.",
+      "heel-pain": "Dolor debajo del talón o en la parte posterior del talón (tendón de Aquiles)"
+    },
+    "signs": [
+      "Suele empezar entre los 18 y los 40 años.",
+      "Los síntomas generalmente se desarrollan lentamente durante meses o años y pueden aparecer y desaparecer; para algunas personas mejoran, para otras empeoran",
+      "El dolor de espalda y la rigidez son los síntomas principales; También puede afectar articulaciones como las caderas y las rodillas, y lugares donde los tendones se unen al hueso, como el talón y la parte frontal del pecho.",
+      "A menudo se acompaña de iritis, psoriasis o enfermedad inflamatoria intestinal.",
+      "Se desconoce la causa; está relacionado con una variante genética llamada HLA-B27",
+      "En casos graves, la columna puede fusionarse y endurecerse, lo que puede provocar osteoporosis y fracturas de columna."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Dolor de espalda y rigidez que no desaparecen o siguen reapareciendo, especialmente si empeora por la mañana y mejora con el ejercicio."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Ankylosing spondylitis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
+      },
+      {
+        "title": "NHS: Ankylosing spondylitis – Symptoms",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/"
+      },
+      {
+        "title": "NHS: Ankylosing spondylitis – Diagnosis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/diagnosis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/ankylosing-spondylitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/ankylosing-spondylitis"
+    }
+  },
+  "osteoporotic-vertebral-fracture": {
+    "name": "Fractura osteoporótica de columna (fractura por compresión vertebral)",
+    "symptomNotes": {
+      "upper-back-pain": "Dolor en la mitad de la espalda que no mejora después de unas semanas.",
+      "low-back-pain": "Dolor de espalda que no mejora después de unas semanas."
+    },
+    "signs": [
+      "La osteoporosis vuelve los huesos frágiles, por lo que una caída o lesión menor puede romperlos; Este es a menudo el primer signo de osteoporosis.",
+      "Pequeñas roturas en los huesos de la columna pueden provocar dolor de espalda, espalda curvada o encorvada y acortamiento.",
+      "Muchas personas con osteoporosis no presentan síntomas.",
+      "Es más probable en personas mayores, mujeres después de la menopausia, personas cuyos padres tenían osteoporosis, personas que toman tabletas de esteroides durante mucho tiempo, fumadores, bebedores empedernidos y personas con bajo peso o niveles bajos de calcio o vitamina D."
+    ],
+    "redFlags": [
+      "Dolor intenso después de una caída o lesión.",
+      "Dolor de espalda con dolor, hormigueo, debilidad o entumecimiento en ambas piernas, o cambios en los hábitos de orinar o defecar"
+    ],
+    "seeDoctorSoon": [
+      "Una caída o lesión reciente y el dolor no mejora",
+      "Dolor de espalda que no mejora después de algunas semanas.",
+      "Tu columna se ha vuelto curvada, tu postura encorvada o te has acortado."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Osteoporosis",
+        "url": "https://www.nhs.uk/conditions/osteoporosis/"
+      },
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/fractures/compression-fractures-of-the-spine",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/vertebral-compression-fractures"
+    }
+  },
+  "intercostal-neuralgia": {
+    "name": "Neuralgia intercostal",
+    "symptomNotes": {
+      "skin-band-pain": "Dolor en una banda que envuelve el pecho o el abdomen a lo largo de una costilla",
+      "chest-pain": "Dolor en la pared torácica de un lado, peor al toser, estornudar o respirar",
+      "upper-back-pain": "El dolor se puede sentir en la espalda o en el omóplato.",
+      "numbness": "Entumecimiento u hormigueo en la zona dolorosa de la piel."
+    },
+    "signs": [
+      "Dolor debido a un nervio lesionado o irritado entre las costillas, a menudo en una banda alrededor del pecho o el abdomen.",
+      "El dolor puede ser agudo, doloroso, ardiente, punzante o extendido a lo largo de la costilla; puede ser constante o ir y venir",
+      "Toser, estornudar, saltar y respirar lo empeoran.",
+      "Causas comunes: cirugía de tórax, culebrilla, lesión, drenaje de tórax o cirugía de mama; El embarazo, un nervio atrapado, una infección o una inflamación también pueden causarlo.",
+      "El dolor puede durar mucho tiempo después de que la causa original haya sanado."
+    ],
+    "redFlags": [
+      "Dolor en el pecho o la parte superior de la espalda con dificultad repentina para respirar, latidos cardíacos muy rápidos o desmayos: esto puede ser un coágulo de sangre en el pulmón (embolia pulmonar)"
+    ],
+    "seeDoctorSoon": [
+      "Dolor en el pecho por primera vez: haga que un médico descarte primero problemas cardíacos y pulmonares",
+      "Un parche de sarpullido o ampollas en el lado doloroso: puede ser culebrilla y cuanto antes se vea, mejor"
+    ],
+    "sources": [
+      {
+        "title": "WebMD: What to Know About Intercostal Neuralgia",
+        "url": "https://www.webmd.com/pain-management/what-to-know-intercostal-neuralgia"
+      },
+      {
+        "title": "NHS: Pulmonary embolism",
+        "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "torticollis": {
+    "name": "Rigidez de cuello aguda (tortícolis aguda)",
+    "symptomNotes": {
+      "neck-pain": "Dolor de cuello; girar la cabeza es difícil",
+      "stiffness": "Un cuello rígido; la cabeza puede inclinarse hacia un lado",
+      "headache": "A veces con dolor de cabeza"
+    },
+    "signs": [
+      "Los músculos del cuello sufren espasmos o calambres, lo que provoca dolor y rigidez; la cabeza puede estar tirada hacia un lado",
+      "Causas comunes: el cuello se queda atascado en una posición incómoda durante el sueño, estar sentado de manera incómoda durante mucho tiempo (por ejemplo, en un vuelo) o una distensión menor de un músculo del cuello.",
+      "Es común en personas jóvenes y generalmente no está relacionado con una lesión anterior en el cuello.",
+      "Por lo general, mejora dentro de 7 a 10 días."
+    ],
+    "redFlags": [
+      "Fiebre, o también dolor de garganta, dificultad para tragar o babeo más de lo habitual.",
+      "Problemas para respirar"
+    ],
+    "seeDoctorSoon": [
+      "Cambios en la visión",
+      "Cambios en la sensación o el movimiento de los brazos o las piernas, como entumecimiento, hormigueo, brazo frío o debilidad.",
+      "Dolor que empeora o no mejora después de 7 a 10 días",
+      "Los analgésicos no ayudan"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Neck pain",
+        "url": "https://www.nhs.uk/conditions/neck-pain/"
+      },
+      {
+        "title": "healthdirect (Australia): Torticollis",
+        "url": "https://www.healthdirect.gov.au/torticollis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/neck-pain",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/overview-of-neck-and-back-pain"
+    }
+  },
+  "coccydynia": {
+    "name": "Dolor en el cóccix (coccigodinia)",
+    "symptomNotes": {
+      "tailbone-pain": "Dolor y sensibilidad en la base de la columna, justo encima de las nalgas; peor al sentarse, sentarse o levantarse, inclinarse hacia adelante y defecar"
+    },
+    "signs": [
+      "El dolor suele ser sordo y doloroso, con dolores ocasionales agudos.",
+      "Sentarse, sentarse o ponerse de pie, inclinarse hacia adelante y defecar lo empeora; puede dificultar el sueño y la vida diaria",
+      "Causas comunes: embarazo y parto, caída sobre el coxis, largos períodos de conducir o andar en bicicleta, mala postura, sobrepeso o bajo peso y una articulación demasiado floja o demasiado rígida; a veces no se encuentra la causa",
+      "Puede mejorar después de algunas semanas, pero a veces dura más"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "No mejora después de unas semanas de cuidados domiciliarios.",
+      "El dolor afecta tu vida diaria.",
+      "Temperatura alta junto con dolor en el coxis y dolor en algún otro lugar, como el abdomen o la espalda baja."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tailbone (coccyx) pain",
+        "url": "https://www.nhs.uk/conditions/tailbone-coccyx-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/coccyx-disorders/coccygeal-area-pain"
+    }
+  },
+  "pulmonary-embolism": {
+    "name": "Embolia pulmonar",
+    "symptomNotes": {
+      "shortness-of-breath": "Dificultad repentina para respirar",
+      "chest-pain": "Peor cuando respiras",
+      "upper-back-pain": "Dolor de espalda superior",
+      "cough": "Toser sangre",
+      "palpitations": "Un latido muy rápido",
+      "leg-swelling": "Dolor e hinchazón en una pierna (generalmente la pantorrilla), con piel roja, azul u más oscura: signos de un coágulo de sangre en la pierna"
+    },
+    "signs": [
+      "Suele ocurrir cuando un coágulo de sangre de la pierna (trombosis venosa profunda) se desprende y bloquea un vaso sanguíneo en los pulmones.",
+      "Las personas hospitalizadas por otras afecciones y las personas que permanecen sentadas quietas en un viaje de avión, tren o automóvil de 4 horas o más tienen más probabilidades de tener un coágulo en la pierna.",
+      "La mayoría de las personas se recuperan completamente cuando se detecta y se trata a tiempo; El tratamiento es con medicamentos anticoagulantes durante al menos 3 meses."
+    ],
+    "redFlags": [
+      "Dificultad repentina para respirar",
+      "Dolor en el pecho o la parte superior de la espalda.",
+      "Latidos muy rápidos",
+      "La persona se desmaya"
+    ],
+    "seeDoctorSoon": [
+      "Toser sangre"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pulmonary embolism",
+        "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pulmonary-embolism/pulmonary-embolism-pe",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/pulmonary-embolism/pulmonary-embolism-pe"
+    }
+  },
+  "mastitis": {
+    "name": "Mastitis",
+    "symptomNotes": {
+      "breast-pain": "Un área enrojecida, hinchada, caliente y dolorosa en un seno, a veces un bulto en forma de cuña; el dolor puede arder",
+      "fever": "Temperatura alta o sensación de calor, frío y escalofríos.",
+      "body-aches": "Dolores parecidos a la gripe",
+      "red-swollen-skin": "Un parche de piel en el seno está enrojecido, hinchado y caliente."
+    },
+    "signs": [
+      "Es más común en mujeres que están amamantando, generalmente debido a una acumulación de leche; Las mujeres que no están amamantando y los hombres también pueden contraerlo.",
+      "Por lo general, afecta un seno y los síntomas suelen aparecer rápidamente.",
+      "El enrojecimiento puede ser más difícil de ver en la piel negra o morena.",
+      "El pezón puede perder un líquido blanco o con vetas de sangre.",
+      "Fumar, un pezón dañado (piercing o eccema), implantes mamarios, un sistema inmunológico debilitado, como por ejemplo por diabetes, y afeitarse o arrancarse el vello alrededor del pezón aumentan el riesgo."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Te sientes muy mal",
+      "Los síntomas empeoran rápidamente",
+      "No comienza a mejorar 12 a 24 horas después de tratarlo en casa.",
+      "No empezar a mejorar 48 horas después de comenzar con los antibióticos",
+      "Tienes mastitis y no estás amamantando."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Mastitis",
+        "url": "https://www.nhs.uk/conditions/mastitis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/postpartum-care/mastitis",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/mastitis"
+    }
+  },
+  "breast-pain": {
+    "name": "Dolor de mama",
+    "symptomNotes": {
+      "breast-pain": "Un dolor intenso, sordo o doloroso en uno o ambos senos, que a veces se extiende hasta la axila."
+    },
+    "signs": [
+      "El dolor de mama relacionado con la regla comienza hasta 2 semanas antes de la regla, empeora y desaparece cuando termina la regla; A menudo afecta a ambos senos y puede extenderse a la axila.",
+      "Otras causas: un esguince o distensión en el cuello, hombro o espalda que se siente como dolor en los senos; la píldora anticonceptiva, la terapia de reemplazo hormonal y algunos antidepresivos; mastitis o absceso mamario; embarazo; cambios hormonales en la menopausia; un sostén que no le queda bien",
+      "Es poco probable que el dolor de mama por sí solo sea un signo de cáncer de mama"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Dolor en los senos con temperatura muy alta o sensación de calor, frío y escalofríos.",
+      "Parte del seno está caliente, hinchado o ha cambiado de color (rojo o más oscuro)",
+      "Un bulto, hinchazón, un cambio en el pezón o hoyuelos en la piel del seno",
+      "El dolor no mejora o los analgésicos no ayudan",
+      "Antecedentes familiares de cáncer de mama.",
+      "El dolor es nuevo o diferente al anterior."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Breast pain",
+        "url": "https://www.nhs.uk/conditions/breast-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/breast-disorders/breast-pain",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/breast-disorders/mastalgia-breast-pain"
+    }
+  },
+  "subarachnoid-haemorrhage": {
+    "name": "Hemorragia subaracnoidea",
+    "symptomNotes": {
+      "headache": "Un dolor de cabeza repentino y extremadamente intenso que no desaparece (dolor de cabeza en trueno)",
+      "neck-pain": "Dolor de cuello",
+      "stiffness": "Un cuello rígido",
+      "confusion": "Confusión o somnolencia",
+      "facial-droop": "Un lado de la cara está débil o caído; no puedo sonreír",
+      "slurred-speech": "Dificultad para hablar o encontrar palabras.",
+      "weakness": "Debilidad en un brazo o un lado del cuerpo.",
+      "blurred-vision": "Visión borrosa o pérdida de la visión en uno o ambos ojos."
+    },
+    "signs": [
+      "Un tipo poco común de accidente cerebrovascular: un vaso sanguíneo en la superficie del cerebro sangra en el espacio alrededor del cerebro, lo que puede poner en peligro la vida.",
+      "La causa más común es la rotura de un aneurisma cerebral (un bulto en la pared de un vaso sanguíneo); una lesión grave en la cabeza o una falla en la forma en que se formaron los vasos sanguíneos del cerebro también pueden causarlo; un historial familiar de aneurismas lo hace más probable",
+      "Puede ocurrir en cualquier momento, pero es más probable al toser, hacer esfuerzo para ir al baño, levantar algo pesado o durante las relaciones sexuales.",
+      "También puede haber sensibilidad a la luz, convulsiones o temblores incontrolados.",
+      "La recuperación puede llevar meses o años y algunas personas quedan con problemas físicos o mentales duraderos."
+    ],
+    "redFlags": [
+      "Un dolor de cabeza repentino y extremadamente doloroso que no desaparece.",
+      "Un lado de la cara está débil o caído, o la persona no puede sonreír.",
+      "Debilidad o entumecimiento en un brazo o en un lado del cuerpo, o no puede levantar ambos brazos y mantenerlos en alto.",
+      "Dificultad para hablar, confusión o problemas para encontrar palabras.",
+      "Visión borrosa o pérdida de la visión en uno o ambos ojos."
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Subarachnoid haemorrhage",
+        "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/subarachnoid-hemorrhage",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage"
+    }
+  },
+  "gastroenteritis": {
+    "name": "Gastroenteritis (infección intestinal)",
+    "symptomNotes": {
+      "diarrhea": "Caca líquida o acuosa, que generalmente desaparece en 5 a 7 días",
+      "nausea-vomiting": "El vómito generalmente cesa en 1 o 2 días.",
+      "periumbilical-pain": "Dolor de barriga",
+      "epigastric-pain": "Dolor de barriga",
+      "thirst": "La diarrea y los vómitos pueden deshidratarte: sed y orinar menos"
+    },
+    "signs": [
+      "Generalmente causado por un virus estomacal o por alimentos que no eran seguros para comer",
+      "La intoxicación alimentaria suele comenzar entre unas horas y unos días después de la comida y, en ocasiones, unas semanas después.",
+      "Diarrea, náuseas o vómitos y, a veces, dolor abdominal, fiebre y malestar general.",
+      "La diarrea suele desaparecer al cabo de 5 a 7 días y los vómitos al cabo de 1 o 2 días.",
+      "Beba muchos líquidos, en pequeños sorbos si se siente mal; Coma cuando pueda y evite los alimentos grasos o picantes al principio.",
+      "Se propaga fácilmente: lávese las manos con agua y jabón con frecuencia y no vaya al trabajo ni a la escuela hasta que no haya tenido diarrea ni vómitos durante 2 días."
+    ],
+    "redFlags": [
+      "Vómitos con sangre o vómitos que parecen restos de café molido.",
+      "Vómito verde",
+      "Es posible que hayas tragado algo venenoso.",
+      "Rigidez en el cuello y dolor al mirar luces brillantes.",
+      "Un dolor de cabeza intenso y repentino",
+      "Un dolor de barriga intenso y repentino.",
+      "Piel, labios o lengua azules, grises, pálidos o con manchas",
+      "Dificultad grave para respirar o respiración rápida y superficial",
+      "Confusión o no responder como de costumbre"
+    ],
+    "seeDoctorSoon": [
+      "Sigues vomitando y no puedes retener líquidos.",
+      "Diarrea con sangre o sangrado del fondo.",
+      "Diarrea durante más de 7 días o vómitos durante más de 2 días.",
+      "Signos de deshidratación que persisten después del uso de sobres de rehidratación oral",
+      "Un niño menor de 5 años con signos de deshidratación, como menos pañales mojados",
+      "Un bebé menor de 12 meses que le preocupa, o un niño que deja de alimentarse con pecho o biberón mientras está enfermo"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diarrhoea and vomiting",
+        "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
+      },
+      {
+        "title": "NHS: Food poisoning",
+        "url": "https://www.nhs.uk/conditions/food-poisoning/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Gastroenteritis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis",
+      "professional": null
+    }
+  },
+  "constipation": {
+    "name": "Estreñimiento",
+    "symptomNotes": {
+      "constipation": "Menos de 3 deposiciones en una semana; caca seca, dura o grumosa que necesita ser colada",
+      "bloating": "Barriga hinchada",
+      "lower-abdominal-pain": "Dolor de barriga",
+      "nausea-vomiting": "Tener náuseas",
+      "confusion": "Es posible que las personas mayores o las personas con demencia no digan que sienten dolor; confusión o un cambio de comportamiento puede ser el único signo",
+      "llq-pain": "Puede venir con dolor de vientre o hinchazón, a veces en la parte inferior izquierda."
+    },
+    "signs": [
+      "Menos de 3 deposiciones en la última semana o defecar con menos frecuencia de lo habitual.",
+      "Caca que es inusualmente grande o pequeña y seca, dura o grumosa",
+      "Esfuerzo o dolor al defecar y sensación de que no ha vaciado completamente los intestinos.",
+      "Dolor abdominal, hinchazón y náuseas.",
+      "Causas comunes: muy poca fibra, muy poca bebida, sentarse o acostarse mucho, ignorar las ganas de hacer caca, cambios en la dieta o la rutina, algunos medicamentos, estrés, ansiedad o depresión.",
+      "Más común durante y después del embarazo y mayores de 65 años; rara vez causado por una afección como enfermedad diverticular o cáncer de intestino",
+      "El estreñimiento prolongado puede hacer que se acumule caca en el ano; un signo común es la caca que gotea a su alrededor"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "No mejora con el tratamiento o está estreñido regularmente",
+      "Hinchado regularmente",
+      "Sangre en tu caca",
+      "Bajar de peso sin intentarlo",
+      "Estreñido y cansado todo el tiempo.",
+      "Un medicamento que usted toma lo está causando, como un analgésico opioide.",
+      "Un cambio repentino en sus hábitos intestinales.",
+      "Dolor de barriga"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Constipation",
+        "url": "https://www.nhs.uk/conditions/constipation/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Constipation in Adults",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/constipation"
+    }
+  },
+  "diverticulitis": {
+    "name": "Diverticulitis",
+    "symptomNotes": {
+      "lower-abdominal-pain": "Generalmente en el vientre inferior izquierdo, severo y constante; algunas personas lo sienten a la derecha",
+      "fever": "Temperatura alta o sensación de calor y frío con escalofríos.",
+      "gi-bleeding": "Sangrado desde el trasero, o sangre o moco en las heces.",
+      "llq-pain": "En los países occidentales suele estar en la parte inferior izquierda; cuando está inflamado el dolor es intenso y constante, a menudo con fiebre",
+      "rlq-pain": "En las personas de ascendencia asiática suele estar en la parte inferior derecha; cuando está inflamado el dolor es intenso y constante, a menudo con fiebre"
+    },
+    "signs": [
+      "A medida que muchas personas envejecen, se forman pequeñas bolsas llamadas divertículos en la pared del intestino grueso; la mayoría nunca causa síntomas",
+      "Cuando causan síntomas se llama enfermedad diverticular: generalmente dolor en la parte inferior izquierda del abdomen que empeora después de comer y mejora después de defecar o expulsar gases.",
+      "Cuando las bolsas se inflaman o infectan se trata de diverticulitis: el dolor es más intenso y constante, a menudo acompañado de temperatura elevada.",
+      "Estreñimiento, diarrea, hinchazón y sangre o moco en las heces.",
+      "Los síntomas pueden ser similares al síndrome del intestino irritable (SII).",
+      "En raras ocasiones provoca un absceso, una obstrucción intestinal o un agujero en el intestino."
+    ],
+    "redFlags": [
+      "Dolor de barriga intenso con vómitos, barriga hinchada o incapacidad para defecar o expulsar gases.",
+      "Sangrado abundante por el ano",
+      "Confusión, piel pálida o con manchas, temperatura muy alta o baja o respiración rápida (posible sepsis)"
+    ],
+    "seeDoctorSoon": [
+      "Sangre o moco en tu caca",
+      "Dolor de barriga que empeora o no desaparece",
+      "Temperatura alta o sensación de calor y frío con escalofríos.",
+      "Vómitos repetidos y no puede retener líquidos.",
+      "Diarrea durante más de 7 días o vómitos durante más de 2 días."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diverticular disease and diverticulitis",
+        "url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Diverticulitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/diverticular-disease/colonic-diverticulitis"
+    }
+  },
+  "ruptured-spleen": {
+    "name": "Rotura del bazo",
+    "symptomNotes": {
+      "luq-pain": "Dolor detrás de las costillas izquierdas que duele más cuando se presiona.",
+      "shoulder-pain": "El dolor puede extenderse hasta la punta del hombro izquierdo o el lado izquierdo del pecho y empeora al inhalar.",
+      "dizziness": "Mareos por hemorragia interna y presión arterial baja.",
+      "palpitations": "Un latido rápido",
+      "fainting": "Sensación de desmayo",
+      "confusion": "Confusión, inquietud o ansiedad.",
+      "nausea-vomiting": "Tener náuseas"
+    },
+    "signs": [
+      "El bazo se encuentra en la parte superior izquierda del abdomen, detrás de las costillas izquierdas; La causa más común de rotura es una lesión como un accidente de tráfico, un golpe en un deporte, un puñetazo o una fractura de costillas.",
+      "El bazo puede romperse en el momento de la lesión o días o incluso semanas después.",
+      "Un bazo agrandado, por ejemplo debido a fiebre glandular (mononucleosis), malaria o linfoma, se rompe más fácilmente y, en ocasiones, se rompe sin sufrir lesión.",
+      "Dolor detrás de las costillas izquierdas sensible al tacto; El dolor puede extenderse a la punta del hombro izquierdo o al pecho izquierdo y empeora al inhalar.",
+      "El sangrado interno puede causar mareos, taquicardia, piel pálida, inquietud o confusión, náuseas y visión borrosa.",
+      "Otras lesiones del mismo accidente, como costillas rotas, pueden dificultar saber de dónde viene el dolor.",
+      "Puede provocar una hemorragia interna potencialmente mortal y necesita atención de urgencia; algunos desgarros se tratan sin cirugía o con un procedimiento para bloquear el sangrado, y el bazo se extirpa cuando no se puede detener el sangrado"
+    ],
+    "redFlags": [
+      "Dolor intenso en la parte superior izquierda del abdomen o detrás de las costillas izquierdas después de una lesión en el abdomen, incluso si la lesión fue hace días o semanas.",
+      "Dolor en la punta del hombro izquierdo o en el lado izquierdo del pecho con dolor en la parte superior izquierda del abdomen o una lesión reciente en el abdomen.",
+      "Mareos, latidos cardíacos rápidos, piel pálida, sensación de desmayo o confusión después de una lesión en el abdomen.",
+      "Dolor repentino en la parte alta izquierda del abdomen si tienes el bazo agrandado, por ejemplo, por mononucleosis"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Spleen problems and spleen removal",
+        "url": "https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/"
+      },
+      {
+        "title": "Cleveland Clinic: Ruptured Spleen",
+        "url": "https://my.clevelandclinic.org/health/diseases/17953-ruptured-spleen"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Spleen Injury",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/abdominal-trauma/splenic-injury"
+    }
+  },
+  "functional-dyspepsia": {
+    "name": "Dispepsia funcional (indigestión)",
+    "symptomNotes": {
+      "epigastric-pain": "Dolor, ardor o malestar en la parte superior del abdomen, generalmente después de comer o beber.",
+      "bloating": "Sentirse lleno después de algunos bocados, o incómodamente lleno después de una comida pequeña; hinchazón y eructos",
+      "nausea-vomiting": "Tener náuseas",
+      "heartburn": "La acidez de estómago puede acompañarla, pero la acidez de estómago y la indigestión son dos problemas diferentes."
+    },
+    "signs": [
+      "Dolor, ardor o malestar en la parte alta del abdomen. También puede haber sensación de llenura muy pronto o después de comer hasta el punto de resultar molesta, hinchazón, náuseas o eructos.",
+      "Los síntomas generalmente aparecen después de comer o beber y siguen reapareciendo.",
+      "Se llama funcional cuando pruebas como una endoscopia no encuentran úlcera, inflamación u otra causa; es un problema con la forma en que el intestino y el cerebro trabajan juntos",
+      "En qué se diferencia de la gastritis y las úlceras de estómago: aquellas muestran un revestimiento del estómago inflamado o una úlcera en la endoscopia, a menudo causada por H. pylori o por analgésicos como el ibuprofeno; en la dispepsia funcional estas pruebas no encuentran nada",
+      "Cosas que pueden desencadenar los síntomas: café, alcohol, chocolate, alimentos grasos o picantes, ansiedad o depresión y analgésicos como el ibuprofeno o la aspirina.",
+      "La indigestión es más probable si tienes sobrepeso, fumas o estás embarazada."
+    ],
+    "redFlags": [
+      "Dolor en el pecho, mandíbula, cuello o brazo.",
+      "Falta de aire",
+      "Vómito con sangre",
+      "Heces negras como alquitrán",
+      "Dolor de barriga intenso y constante."
+    ],
+    "seeDoctorSoon": [
+      "Indigestión que sigue reapareciendo o dolor intenso.",
+      "Dificultad para tragar o dolor al tragar.",
+      "Vómitos repetidos",
+      "Perder peso sin intentarlo o perder el apetito",
+      "Hinchazón duradera o barriga hinchada.",
+      "Piel amarilla o blanco de los ojos.",
+      "Anemia por deficiencia de hierro",
+      "Sensación de un bulto en la barriga."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Indigestion",
+        "url": "https://www.nhs.uk/conditions/indigestion/"
+      },
+      {
+        "title": "NIDDK: Symptoms & Causes of Indigestion",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Indigestion",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/dyspepsia"
+    }
+  },
+  "acute-hepatitis": {
+    "name": "Hepatitis viral aguda",
+    "symptomNotes": {
+      "jaundice": "Piel y blanco de los ojos amarillos.",
+      "urine-change": "Orina de color marrón oscuro",
+      "body-aches": "Músculos doloridos, como gripe.",
+      "ruq-pain": "Dolor en la parte superior del abdomen.",
+      "itching": "Picazón en la piel, a veces con sarpullido elevado (urticaria)",
+      "diarrhea": "Diarrea o estreñimiento"
+    },
+    "signs": [
+      "Al principio puede parecer gripe: fiebre alta, cansancio, dolor de cabeza y dolores musculares.",
+      "Náuseas o vómitos, dolor en la parte alta del abdomen, diarrea o estreñimiento.",
+      "Piel y parte blanca de los ojos amarilla, orina oscura, caca de color amarillo pálido o gris y picazón en la piel.",
+      "Muchas personas, especialmente los niños, tienen síntomas leves o ninguno.",
+      "La hepatitis A se transmite a través de las heces: agua sucia, alimentos lavados o cultivados en agua sucia, alimentos manipulados por alguien con ellas o contacto cercano; Por lo general, desaparece por sí solo en un plazo de 3 a 6 meses.",
+      "La hepatitis B se transmite a través de la sangre y los fluidos corporales: relaciones sexuales sin condón, agujas compartidas, equipo no esterilizado para tatuajes, perforaciones o tratamientos médicos, y de la madre al bebé al nacer; En los adultos, una nueva infección suele desaparecer en 1 a 3 meses y se denomina crónica si dura más de 6 meses.",
+      "No beba alcohol mientras esté enfermo y consulte a un farmacéutico o médico antes de tomar analgésicos."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Síntomas de hepatitis durante el embarazo.",
+      "Síntomas de hepatitis cuando tienes más de 60 años",
+      "Ya tienes una afección hepática.",
+      "Ha estado recientemente en un país donde la hepatitis A es común o ha estado en contacto cercano con alguien que la tiene.",
+      "Es posible que haya estado expuesto a la hepatitis B, por ejemplo, a través de relaciones sexuales sin condón o al compartir agujas."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hepatitis A",
+        "url": "https://www.nhs.uk/conditions/hepatitis-a/"
+      },
+      {
+        "title": "NHS: Hepatitis B",
+        "url": "https://www.nhs.uk/conditions/hepatitis-b/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis",
+      "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+    }
+  },
+  "inguinal-hernia": {
+    "name": "Hernia inguinal",
+    "symptomNotes": {
+      "groin-lump": "Un bulto en la ingle que aumenta cuando tose, estornuda o hace esfuerzo, y se hace más pequeño cuando se acuesta",
+      "groin-pain": "Dolor o sensación de pesadez y arrastre en el bulto de la ingle, peor al hacer esfuerzo",
+      "testicle-pain": "Cuando la hernia sobresale hacia el escroto, el área del testículo puede doler o sentirse pesada."
+    },
+    "signs": [
+      "Parte del intestino u otro tejido del interior del abdomen empuja a través de un punto débil en la ingle.",
+      "Un bulto en la ingle que se hace más grande cuando tose, estornuda o llora, y se hace más pequeño o desaparece cuando se acuesta",
+      "La piel sobre el bulto puede verse tirante y estirada.",
+      "Una sensación de pesadez y arrastre en la pierna.",
+      "Las hernias más pequeñas tienen más probabilidades de doler; El dolor en la hernia puede significar que ha quedado atrapada y apretada.",
+      "Una hernia grande puede parecer incómoda pero no doler",
+      "El tratamiento habitual es la cirugía para repararlo; a veces se observa primero una hernia que no causa síntomas"
+    ],
+    "redFlags": [
+      "La hernia repentinamente se vuelve muy dolorosa o sensible, el bulto repentinamente se hace más grande o se enrojece, o ya no vuelve a entrar como solía hacerlo (la hernia puede estar atascada)",
+      "Hernia con hinchazón del abdomen, náuseas o vómitos, o imposibilidad de evacuar",
+      "Una hernia con temperatura alta o sensación de calor y frío con escalofríos.",
+      "Vómitos con sangre o vómitos que parecen restos de café molido.",
+      "Confusión repentina"
+    ],
+    "seeDoctorSoon": [
+      "Dolor dentro o alrededor de la hernia, cuando no apareció repentina o severamente y el bulto aún vuelve a aparecer."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hernia",
+        "url": "https://www.nhs.uk/conditions/hernia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Inguinal Hernia",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia"
+      },
+      {
+        "title": "NIDDK: Inguinal hernia",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/inguinal-hernia"
+    }
+  },
+  "testicular-torsion": {
+    "name": "Torsión testicular",
+    "symptomNotes": {
+      "testicle-pain": "Dolor repentino e intenso en un testículo.",
+      "lower-abdominal-pain": "El dolor de barriga puede acompañarlo",
+      "groin-pain": "Dolor intenso y repentino en un testículo, que algunas personas describen como dolor en la ingle o en el abdomen."
+    },
+    "signs": [
+      "El testículo se tuerce, provocando un dolor intenso y repentino en un testículo.",
+      "Junto con el dolor de testículo puedes tener náuseas, vómitos o dolor abdominal.",
+      "El dolor testicular que dura más de 1 hora o que no desaparece con el reposo debe tratarse como una posible torsión.",
+      "Sin un tratamiento rápido el testículo puede perderse, así que acuda al hospital lo antes posible."
+    ],
+    "redFlags": [
+      "Dolor repentino y severo en un testículo.",
+      "Dolor de testículo con náuseas, vómitos o dolor abdominal",
+      "Dolor de testículo que dura más de 1 hora o sigue en reposo"
+    ],
+    "seeDoctorSoon": [
+      "Dolor o malestar en un testículo que te preocupa",
+      "Un testículo hinchado, un bulto o un cambio en la forma o sensación",
+      "Un testículo más grande que el otro."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Testicle pain",
+        "url": "https://www.nhs.uk/conditions/testicle-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Testicular Torsion",
+        "url": "https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion",
+      "professional": "https://www.msdmanuals.com/professional/genitourinary-disorders/penile-and-scrotal-disorders/testicular-torsion"
+    }
+  },
+  "cluster-headache": {
+    "name": "Dolor de cabeza en racimos (cefalea en racimos)",
+    "symptomNotes": {
+      "headache": "Dolor intenso alrededor de un ojo, que dura de 15 minutos a 3 horas, varias veces al día.",
+      "eye-pain": "Dolor alrededor de un ojo",
+      "red-eye": "Un ojo rojo en el lado del dolor.",
+      "eye-irritation": "Un ojo lloroso del lado del dolor.",
+      "nasal-congestion": "Nariz tapada o que moquea del mismo lado",
+      "sweating": "Una cara sudorosa",
+      "nausea-vomiting": "Tener náuseas"
+    },
+    "signs": [
+      "Dolor intenso, agudo, ardiente o punzante en un lado de la cabeza, alrededor del ojo.",
+      "Los ataques comienzan y cesan rápidamente sin previo aviso y duran entre 15 minutos y 3 horas.",
+      "El dolor te inquieta, por lo que quizás quieras caminar.",
+      "Del mismo lado del dolor: ojo enrojecido y lloroso, párpado caído e hinchado, pupila más pequeña, cara sudorosa y nariz tapada o que moquea.",
+      "Los ataques pueden ocurrir varias veces al día durante semanas o meses, a menudo en la misma época del año o a la misma hora del día; los intervalos entre estos períodos pueden durar de semanas a años, o puede que no haya ningún intervalo",
+      "Más común en hombres de entre 30 y 40 años y en personas con un pariente cercano que los padece; fumar, el alcohol, los olores fuertes como perfume, pintura o gasolina y el ejercicio pueden desencadenar un ataque",
+      "El paracetamol y el ibuprofeno no ayudan; los ataques se tratan con oxígeno o una inyección de triptano o aerosol nasal"
+    ],
+    "redFlags": [
+      "Un párpado caído de un lado por primera vez.",
+      "La pupila de un ojo es más pequeña que la del otro por primera vez",
+      "Un dolor de cabeza intenso con entumecimiento o debilidad en los brazos o las piernas."
+    ],
+    "seeDoctorSoon": [
+      "Un fuerte dolor de cabeza con dolor en la mandíbula al comer.",
+      "Un dolor de cabeza intenso con visión borrosa o doble.",
+      "Un fuerte dolor de cabeza con dolor en el cuero cabelludo.",
+      "Dolores de cabeza que siguen reapareciendo y los analgésicos no ayudan",
+      "Le han diagnosticado pero los dolores de cabeza están empeorando, duran más o su tratamiento habitual no está funcionando."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cluster Headaches",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches"
+      },
+      {
+        "title": "CDC: Signs and symptoms of stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/cluster-headache"
+    }
+  },
+  "giant-cell-arteritis": {
+    "name": "Arteritis de células gigantes (arteritis temporal)",
+    "symptomNotes": {
+      "headache": "Dolores de cabeza intensos y frecuentes; las sienes o el cuero cabelludo están sensibles al tacto",
+      "face-pain": "Dolor de mandíbula al comer o hablar.",
+      "blurred-vision": "Visión doble o pérdida de la visión en uno o ambos ojos.",
+      "body-aches": "Sensación de malestar general, como gripe.",
+      "stiffness": "Algunas personas tienen dolor y rigidez alrededor de los hombros, el cuello y las caderas."
+    },
+    "signs": [
+      "Arterias inflamadas, más a menudo las arterias de las sienes.",
+      "Dolores de cabeza intensos y frecuentes",
+      "Dolor o sensibilidad en las sienes o en el cuero cabelludo.",
+      "Dolor de mandíbula al comer o hablar.",
+      "Visión doble o pérdida de la visión en uno o ambos ojos.",
+      "Síntomas parecidos a los de la gripe, cansancio, pérdida de peso sin intentarlo y mal humor.",
+      "Algunas personas también presentan dolor y rigidez alrededor de los hombros, el cuello y las caderas (polimialgia reumática).",
+      "Sin un tratamiento rápido puede provocar ceguera o un derrame cerebral; Debido al riesgo para la vista, los médicos suelen comenzar a tomar esteroides antes de que se confirme el diagnóstico."
+    ],
+    "redFlags": [
+      "Visión doble repentina o pérdida de la visión en uno o ambos ojos."
+    ],
+    "seeDoctorSoon": [
+      "Cree que podría tener arteritis temporal: un nuevo dolor de cabeza con dolor en las sienes o el cuero cabelludo, o dolor en la mandíbula al comer."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Temporal arteritis",
+        "url": "https://www.nhs.uk/conditions/giant-cell-arteritis/"
+      },
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Giant Cell Arteritis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/giant-cell-arteritis"
+    }
+  },
+  "hip-osteoarthritis": {
+    "name": "Artrosis de cadera (osteoartritis de cadera)",
+    "symptomNotes": {
+      "hip-pain": "Dolor en la ingle o en la parte externa de la cadera, peor al caminar o moverse",
+      "stiffness": "La cadera está rígida después de sentarse o al despertar; ponerse zapatos y calcetines o entrar y salir de un coche es difícil",
+      "joint-pain": "A veces también duele la rodilla, aunque el problema está en la cadera",
+      "knee-pain": "A veces también duele la rodilla, aunque el problema está en la cadera",
+      "groin-pain": "Dolor en la ingle, peor al caminar o moverse."
+    },
+    "signs": [
+      "El dolor suele aparecer en la ingle o en la parte externa de la cadera y puede extenderse hasta el muslo, las nalgas o la rodilla.",
+      "Por lo general, comienza lentamente y empeora con el tiempo; duele más al caminar o moverse, y luego puede doler en reposo y por la noche",
+      "La cadera está rígida después de estar sentado por un tiempo o al despertar, por lo que ponerse zapatos y calcetines o entrar y salir de un automóvil se vuelve difícil.",
+      "La cadera puede rechinar o trabarse cuando se mueve; se mueve menos que antes y es posible que cojees",
+      "Los síntomas van y vienen y pueden cambiar según su nivel de actividad y el clima.",
+      "Más común a partir de los 50 años; Es más probable si tiene sobrepeso, se ha lesionado la cadera anteriormente, tiene familiares con esta enfermedad o nació con una articulación de la cadera mal formada (displasia de cadera)."
+    ],
+    "redFlags": [
+      "Dolor intenso en la cadera después de una caída o lesión.",
+      "No puedes caminar ni poner peso en tu pierna.",
+      "Hormigueo o pérdida de sensibilidad en la cadera o la pierna después de una lesión",
+      "Dolor de cadera con temperatura alta, sensación de calor y escalofríos o malestar general"
+    ],
+    "seeDoctorSoon": [
+      "Dolor intenso en la cadera que comenzó repentinamente, sin caída ni lesión.",
+      "La cadera está hinchada o caliente, o la piel alrededor ha cambiado de color.",
+      "Dolor de cadera que interrumpe las actividades normales o afecta el sueño, sigue empeorando o regresando, o no mejora después de 2 semanas de atención domiciliaria.",
+      "Rigidez de cadera que dura más de 30 minutos después de despertarse"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      },
+      {
+        "title": "AAOS OrthoInfo: Osteoarthritis of the Hip",
+        "url": "https://www.orthoinfo.org/en/diseases--conditions/osteoarthritis-of-the-hip/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Osteoarthritis (OA)",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa"
+    }
+  },
+  "greater-trochanteric-pain": {
+    "name": "Dolor en la parte externa de la cadera (síndrome de dolor trocantérico)",
+    "symptomNotes": {
+      "hip-pain": "Dolor en la parte exterior de la cadera, peor al acostarse de ese lado, al subir escaleras o después de estar de pie o sentado por mucho tiempo",
+      "poor-sleep": "Acostarse sobre el lado doloroso duele y perturba el sueño."
+    },
+    "signs": [
+      "Dolor en la parte exterior de la cadera, que también se puede sentir en la parte exterior del muslo o en las nalgas.",
+      "Acostarse sobre el lado dolorido, caminar, subir escaleras, pararse sobre una pierna por mucho tiempo, sentarse por mucho tiempo, levantarse de una silla o cruzar las piernas puede provocarlo.",
+      "El punto dolorido duele cuando se presiona; el dolor suele ser un dolor sordo",
+      "Solía llamarse bursitis trocantérea; Ahora se cree que se debe principalmente a la tensión repetida en los tendones de las nalgas que se unen al hueso externo de la cadera (tendinopatía glútea).",
+      "Mejora lentamente, generalmente en un plazo de 6 a 9 meses y, a veces, más tiempo; Los brotes a lo largo del camino generalmente desaparecen en aproximadamente 6 semanas.",
+      "Más común entre los 40 y 60 años, y aproximadamente 4 veces más común en mujeres; más probable con dolor lumbar, osteoartritis de cadera o rodilla, sobrepeso, aumento repentino de la actividad o estar sentado en sillas bajas"
+    ],
+    "redFlags": [
+      "Dolor intenso en la cadera después de una caída o lesión.",
+      "No puedes caminar ni poner peso en tu pierna.",
+      "Hormigueo o pérdida de sensibilidad en la cadera o la pierna después de una lesión",
+      "Dolor de cadera con temperatura alta o sensación de calor, frío o escalofríos."
+    ],
+    "seeDoctorSoon": [
+      "La cadera está hinchada o caliente, o la piel alrededor ha cambiado de color.",
+      "No puede mover la articulación o el dolor es muy intenso, agudo o punzante.",
+      "No mejora o empeora después de 1 a 2 semanas de cuidarlo usted mismo"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Bursitis",
+        "url": "https://www.nhs.uk/conditions/bursitis/"
+      },
+      {
+        "title": "NHS Lanarkshire: Greater Trochanteric Pain Syndrome (GTPS)",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/greater-trochanteric-pain-syndrome/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bursitis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/bursa-muscle-and-tendon-disorders/bursitis"
+    }
+  },
+  "achilles-tendinopathy": {
+    "name": "Tendinopatía de Aquiles",
+    "symptomNotes": {
+      "foot-pain": "Dolor en la parte posterior del talón, peor al levantarse de la cama o después de sentarse",
+      "stiffness": "El tendón está rígido por la mañana o después del descanso.",
+      "leg-pain": "El dolor puede llegar hasta el tobillo y la pantorrilla.",
+      "heel-pain": "Dolor en la parte posterior del talón, peor al levantarse de la cama o después de sentarse"
+    },
+    "signs": [
+      "Dolor en el tendón grueso en la parte posterior del tobillo (el tendón de Aquiles), generalmente de 2 a 6 cm por encima del talón, o donde el tendón se une al hueso del talón.",
+      "Suele aparecer de forma gradual; la parte posterior del talón duele y está rígida en los primeros pasos después de levantarse o después de descansar",
+      "El tendón puede sentirse caliente y sensible y puede verse hinchado o engrosado; Puede hacer clic cuando mueves el tobillo.",
+      "Algunas personas sienten dolor durante el ejercicio, otras después o al caminar y cargar peso.",
+      "Más común entre los 30 y 50 años, y más común en hombres; Es más probable después de un aumento repentino de la actividad y con sobrepeso, diabetes, artritis inflamatoria como la artritis reumatoide, tabletas de esteroides a largo plazo, algunos antibióticos de fluoroquinolona, tabaquismo o zapatos duros y muy planos.",
+      "La mayoría de las personas mejoran dentro de los 6 meses siguientes a seguir los consejos; algunos tardan hasta un año"
+    ],
+    "redFlags": [
+      "Escuchó un chasquido o un estallido cuando se lesionó y tuvo un dolor intenso y repentino en la parte posterior del talón o la pantorrilla (es posible que el tendón se haya desgarrado)",
+      "No puede caminar, ponerse de puntillas ni subir escaleras."
+    ],
+    "seeDoctorSoon": [
+      "Hinchazón y hematomas en la pantorrilla y el tobillo.",
+      "El dolor te causa sensación de desmayo, mareo o náuseas.",
+      "No mejora después de 2 semanas de tratamiento en el hogar o empeora",
+      "Hormigueo o entumecimiento en el pie; o dolor en el talón cuando tienes diabetes"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Heel pain",
+        "url": "https://www.nhs.uk/conditions/heel-pain/"
+      },
+      {
+        "title": "NHS Lanarkshire: Achilles Tendinopathy",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/achilles-tendinopathy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Achilles Tendinopathy",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/achilles-tendinopathy"
+    }
+  },
+  "bakers-cyst": {
+    "name": "Quiste de Baker (quiste poplíteo)",
+    "symptomNotes": {
+      "knee-back-lump": "Un bulto suave detrás de la rodilla, más fácil de ver al estar de pie.",
+      "joint-pain": "Dolor y opresión en las rodillas o piernas, peor después de caminar.",
+      "stiffness": "La rodilla está rígida y difícil de doblar.",
+      "leg-swelling": "Si el quiste estalla, la pantorrilla puede volverse repentinamente más dolorosa e hinchada.",
+      "knee-pain": "Dolor u opresión en la rodilla, con un bulto suave detrás de la rodilla"
+    },
+    "signs": [
+      "Un bulto suave y lleno de líquido detrás de la rodilla, más fácil de ver cuando estás de pie.",
+      "Dolor, opresión, rigidez o dolor en las rodillas o piernas; la rodilla es difícil de doblar y puede hacer clic; peor después de caminar",
+      "En los adultos suele venir de otro problema de rodilla, como una lesión en la rodilla, artrosis, artritis reumatoide o gota; más común entre 35 y 70 años",
+      "Si el quiste estalla, el dolor y la hinchazón en las piernas son peores de lo habitual durante algunas semanas. Dolor e hinchazón repentinos y peores en la pantorrilla, con piel enrojecida o más oscura que se siente caliente, se parece mucho a un coágulo de sangre en la pierna (trombosis venosa profunda); Sólo un médico puede diferenciarlos.",
+      "Puede desaparecer por sí solo o encogerse una vez que se trata el problema de la rodilla; la recuperación completa puede tardar meses o años"
+    ],
+    "redFlags": [
+      "Dificultad para respirar o dolor en el pecho junto con dolor e hinchazón en las piernas: es posible que un coágulo haya llegado a los pulmones (embolia pulmonar), lo que puede poner en peligro la vida"
+    ],
+    "seeDoctorSoon": [
+      "Dolor o hinchazón en la pierna que empeora repentinamente",
+      "Hinchazón, moretones y piel caliente en la pierna.",
+      "Piel roja o más oscura en la pierna (más difícil de ver en piel marrón o negra)",
+      "Hinchazón en la pierna que se vuelve más dura o más suave.",
+      "Un bulto en cualquier parte de tu cuerpo y no sabes qué es"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Baker's cyst",
+        "url": "https://www.nhs.uk/conditions/bakers-cyst/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Baker Cysts",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/baker-cysts"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/baker-cysts",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/bursa-muscle-and-tendon-disorders/popliteal-cysts"
+    }
+  },
+  "hamstring-injury": {
+    "name": "Lesión de los músculos de atrás del muslo (isquiotibiales)",
+    "symptomNotes": {
+      "leg-pain": "Dolor repentino y agudo en la parte posterior del muslo durante el ejercicio.",
+      "leg-swelling": "Hinchazón y hematomas en la parte posterior del muslo a las pocas horas."
+    },
+    "signs": [
+      "Dolor repentino y agudo en la parte posterior del muslo durante el ejercicio o el deporte; con una lesión grave, es posible que sienta un chasquido o escuche un pop",
+      "La parte posterior del muslo está sensible y aparecen hinchazón y hematomas a las pocas horas.",
+      "Es difícil pararse o caminar con la pierna lesionada.",
+      "Las lesiones leves mejoran en unos pocos días; los malos tardan semanas o meses, y varios meses después de la cirugía",
+      "Lo más probable es que no estés en forma, tengas los músculos cansados o te saltes el calentamiento."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Es muy doloroso o el dolor está empeorando.",
+      "Hay mucha hinchazón o hematomas, o está empeorando.",
+      "Duele estar de pie o caminar con la pierna lesionada.",
+      "Su pierna se siente muy rígida o le resulta difícil moverse",
+      "No mejora después de tratarlo usted mismo.",
+      "Temperatura muy alta o sensación de calor y escalofríos."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hamstring injury",
+        "url": "https://www.nhs.uk/conditions/hamstring-injury/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Hamstring Injury",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/hamstring-injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/hamstring-injury",
+      "professional": null
+    }
+  },
+  "shin-splints": {
+    "name": "Dolor en la espinilla (síndrome de estrés tibial medial)",
+    "symptomNotes": {
+      "leg-pain": "Dolor en la parte delantera de la parte inferior de la pierna que es sensible al tacto, generalmente después de correr o hacer ejercicio similar."
+    },
+    "signs": [
+      "Dolor en la parte delantera de la parte inferior de la pierna (la espinilla), que es sensible al tacto.",
+      "Por lo general, sigue a ejercicios como correr o saltar, cuando se ejerce demasiada presión sobre la pierna.",
+      "Más probable cuando empiezas a hacer ejercicio después de un descanso, corres o saltas en terreno duro, o corres con mala técnica.",
+      "Por lo general, mejora en unas pocas semanas; cambie a ejercicios suaves como natación o yoga mientras se cura, luego vuelva a aumentar lentamente"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "El dolor es severo",
+      "Te has lastimado la espinilla",
+      "El dolor empeora o no mejora después de intentarlo usted mismo."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Shin splints",
+        "url": "https://www.nhs.uk/conditions/shin-splints/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shin Splints",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/shin-splints"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/shin-splints",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/shin-splints"
+    }
+  },
+  "meralgia-paraesthetica": {
+    "name": "Meralgia parestésica (compresión de un nervio del muslo)",
+    "symptomNotes": {
+      "leg-pain": "Un parche de piel entumecida, hormigueante y dolorosa en la parte externa del muslo, con bordes que se pueden trazar con un dedo."
+    },
+    "signs": [
+      "Un doloroso parche de entumecimiento en la parte externa del muslo, con bordes claros que se pueden delinear con un dedo.",
+      "Hormigueo en esa misma zona, que puede resultar muy molesto.",
+      "No hay otros síntomas en las piernas.",
+      "Se comprime un nervio que transporta la sensibilidad desde la piel de la parte externa del muslo (el nervio cutáneo lateral del muslo), generalmente en la ingle; El aumento de peso reciente y el embarazo son las causas más comunes.",
+      "Es inofensivo y la mayoría de las personas no necesitan tratamiento; puede durar un tiempo y un médico puede sugerirle tabletas si el dolor es molesto"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS Borders Right Decisions: Meralgia paraesthetica",
+        "url": "https://rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/neurology/nerve-entrapment-syndromes/meralgia-paraesthetica"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "repetitive-strain-injury": {
+    "name": "Lesión por esfuerzo repetitivo",
+    "symptomNotes": {
+      "arm-hand-pain": "Dolor en el hombro, codo, antebrazo, muñeca o dedos que puede arder, doler o palpitar.",
+      "stiffness": "Rigidez",
+      "numbness": "Hormigueo, hormigueo o entumecimiento",
+      "weakness": "Debilidad"
+    },
+    "signs": [
+      "Dolor después de mover una parte del cuerpo de la misma manera una y otra vez; común en los hombros, codos, antebrazos, muñecas, manos y dedos",
+      "Generalmente comienza gradualmente; el dolor puede arder, doler o palpitar, y puede haber rigidez, debilidad, hormigueo, entumecimiento, calambres o hinchazón.",
+      "Vinculados al trabajo y al deporte como peluquería, decoración, mecanografía, trabajos en cadenas de montaje, deportes de raqueta o golf, malas posturas en el trabajo y herramientas eléctricas de mano; El trabajo repetitivo no siempre lo causa, y la edad y otras cosas influyen.",
+      "La mayoría de las personas mejoran sin tratamiento; No deje descansar la parte dolorosa durante más de unos pocos días, ya que puede volverse más rígida y más débil, y pregúntele a su empleador si puede cambiar cómo o cuánto tiempo trabaja."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Los síntomas no desaparecen o empeoran."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Repetitive strain injury (RSI)",
+        "url": "https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "cellulitis": {
+    "name": "Celulitis",
+    "symptomNotes": {
+      "red-swollen-skin": "Un parche de piel doloroso, caliente, hinchado y sensible, generalmente en la parte inferior de la pierna.",
+      "fever": "Temperatura alta o escalofríos.",
+      "rash-blisters": "La piel hinchada puede formar ampollas."
+    },
+    "signs": [
+      "Un parche de piel doloroso, caliente, hinchado y sensible; Por lo general, se ve rojo, lo cual es más difícil de ver en la piel morena o negra.",
+      "Más común en la parte inferior de las piernas; también en las manos, dedos o pies (cerca de los dedos, especialmente en el caso del pie de atleta); alrededor del ojo es raro pero muy grave",
+      "La piel puede ampollarse; Puede sentirse mal como si tuviera gripe, con fiebre o escalofríos y glándulas inflamadas y dolorosas.",
+      "Las bacterias penetran en la piel más profunda a través de una rotura, como una mordedura, un corte o piel seca agrietada, que puede ser demasiado pequeña para notarse; no se transmite a otras personas",
+      "Es más probable con mala circulación en brazos o piernas (por ejemplo, por sobrepeso), dificultad para moverse, un sistema inmunológico débil (por ejemplo, por quimioterapia o diabetes), linfedema, drogas inyectables, una herida quirúrgica o celulitis antes.",
+      "Necesita antibióticos; Los síntomas pueden empeorar en las primeras 48 horas de tratamiento y luego mejorar, y la mayoría de las personas se recuperan en 7 a 10 días. Si no se trata, la infección puede extenderse a la sangre, los músculos y los huesos."
+    ],
+    "redFlags": [
+      "Temperatura muy alta, o sensación de calor, frío o escalofríos.",
+      "Un latido cardíaco rápido o respiración rápida.",
+      "Manchas moradas en la piel (más difíciles de ver en pieles morenas o negras)",
+      "Mareo o sensación de que te vas a desmayar",
+      "Confusión o no saber dónde estás",
+      "Piel fría, húmeda o pálida",
+      "No responder o desmayarse"
+    ],
+    "seeDoctorSoon": [
+      "Un parche de piel doloroso, caliente e hinchado.",
+      "No mejora 2 a 3 días después de comenzar con los antibióticos"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cellulitis",
+        "url": "https://www.nhs.uk/conditions/cellulitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cellulitis",
+        "url": "https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/bacterial-skin-infections/cellulitis"
+    }
+  }
+}
