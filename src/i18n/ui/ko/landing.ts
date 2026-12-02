@@ -20,7 +20,11 @@ export const landing: Dict['landing'] = {
   derived: {
     before: (n: number) => (n === 1 ? '이 페이지의 내용은 다음 1개 질환 페이지에서 가져왔습니다: ' : `이 페이지의 내용은 다음 ${n}개 질환 페이지에서 가져왔습니다: `),
     link: (name: string) => `${shortName(name)} 출처`,
-    after: (publishers: readonly string[]) => `. 주요 출처는 ${list(publishers)} 등(대부분 영어 원문)입니다.`,
+    after: (publishers: readonly string[]) => {
+      const names = [...new Set(publishers.map((title) =>
+        title.endsWith(' | 국가건강정보포털 | 질병관리청') ? '질병관리청 국가건강정보포털' : title))];
+      return `. 주요 출처는 ${list(names)} 등입니다.`;
+    },
   },
   usedFor: (items: readonly string[]) => `${names(items)} 확인에 사용`,
   symptomsTitle: '이 질환들의 흔한 증상',
@@ -65,7 +69,7 @@ export const landing: Dict['landing'] = {
     ctaTitle: '증상 확인 도구로 더 좁혀 보기',
     ctaNote: '통증 느낌과 동반 증상을 함께 선택해 어떤 질환과 가장 가까운지 확인해 보세요',
     soonTitle: '오늘이나 내일 안에 진료가 필요한 경우',
-    safetySources: '질환 이름이 적히지 않은 응급 신호는 이 사이트에 아직 수록되지 않은 원인을 다룹니다. 출처(영어 원문): ',
+    safetySources: '질환 이름이 적히지 않은 응급 신호는 이 사이트에 아직 수록되지 않은 원인을 다룹니다. 참고 출처: ',
   },
   department: {
     role: {
@@ -77,12 +81,12 @@ export const landing: Dict['landing'] = {
     ledeOne: (total: number, items: readonly string[], _department: string) =>
       `이 사이트의 흔한 질환 ${total}가지 중 이 진료과 방문을 안내하는 질환은 ${names(items)}뿐입니다. 이 밖에도 여기에 실리지 않은 다양한 질환을 진료합니다.`,
     ledeMany: (total: number, n: number, firsts: number, _department: string) =>
-      `이 사이트의 흔한 질환 ${total}가지 중 ${n}가지를 이 진료과에서 볼 수 있으며, 그중 ${firsts}가지는 이곳이 첫 번째 선택입니다.`,
+      `이 사이트의 흔한 질환 ${total}가지 중 ${n}가지를 이 진료과에서 볼 수 있습니다.${firsts > 0 ? ` 그중 ${firsts}가지는 이곳에서 먼저 진료받을 수 있습니다.` : ''}`,
     order: (departments: readonly string[]) => `방문 순서: ${departments.join(' → ')}`,
     diseasesTitle: (department: string) => `${department}에서 다루는 흔한 질환`,
     examsTitle: '주요 검사',
     emergencyTitle: `이런 증상이 있으면 지금 바로 ${care.emergencyNumber}에 신고하세요`,
-    skipClinicTitle: '외래를 기다리지 말고 바로 응급실로 가야 하는 경우',
+    skipClinicTitle: '외래를 기다리지 않고 즉시 119에 신고하거나 응급실로 가야 하는 경우',
     emergencyEmpty:
       `이 사이트에 수록된 해당 질환에는 즉시 ${care.emergencyNumber} 신고가 필요한 별도 위험 신호가 적혀 있지 않습니다. 다만 증상이 갑자기 악화되거나 이상하다고 느껴지면 바로 응급실로 가세요.`,
     alongsideTitle: '이 질환들을 함께 다루는 다른 진료과',

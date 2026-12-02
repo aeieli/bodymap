@@ -3,9 +3,9 @@ import type { Dict } from '../types';
 export const credits: Dict['credits'] = {
   title: '저작권 및 참고 출처',
   description:
-    'BodyMap의 3D 인체 모델은 Z-Anatomy와 BodyParts3D를 바탕으로 제작했습니다. 전체 라이선스와 NHS, MSD 매뉴얼 등 출처를 안내합니다.',
+    'BodyMap의 3D 인체 모델은 Z-Anatomy와 BodyParts3D를 바탕으로 제작했습니다. 전체 라이선스와 질병관리청, 국내 학회, NHS, MSD 매뉴얼 등 출처를 안내합니다.',
   intro:
-    '이 사이트는 진단이 아닌 건강 정보를 제공합니다. 아래 출처(대부분 영어 원문)를 바탕으로 알기 쉽게 다시 썼습니다. 의사의 항목별 감수가 끝나기 전까지는 담당 의사의 판단을 따르세요.',
+    '이 사이트는 진단이 아닌 건강 정보를 제공합니다. 아래 국내외 출처를 바탕으로 알기 쉽게 다시 썼습니다. 의사의 항목별 감수가 끝나기 전까지는 담당 의사의 판단을 따르세요.',
   diseases: '질환',
   model: {
     before: '3D 인체 모델과 애니메이션 클립은 ',

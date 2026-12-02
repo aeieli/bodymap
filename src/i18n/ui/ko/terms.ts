@@ -116,8 +116,8 @@ export const terms: Dict['terms'] = {
   },
   urgency: care.urgency,
   urgencyGroup: {
-    emergency: '즉시 응급실에 가야 할 수 있는 질환',
-    soon: '1~2일 안에 진료가 필요한 질환',
+    emergency: '즉시 응급 진료가 필요한 질환',
+    soon: '오늘 또는 내일 진료가 필요한 질환',
     routine: '일반 외래 및 장기 관리 질환',
   },
   painLevel: {

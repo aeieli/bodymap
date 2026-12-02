@@ -21,14 +21,14 @@ export const site: Dict['site'] = {
   },
   links: {
     symptoms: '흔한 증상',
-    departments: '병원 진료과',
+    departments: '의원·병원 진료과',
     exams: '병원 검사',
     diseases: '흔한 질환',
     about: '사이트 소개',
     credits: '출처 및 저작권',
   },
   footer: {
-    note: care.copy.footer.replace('{emergencyNumber}', care.emergencyNumber),
+    note: care.copy.footer.replace('{emergencyNumber}', care.emergencyNumber).replace('{adviceLine}', care.adviceLine),
     nav: '하단 메뉴',
   },
   tabs: { label: '하단 탐색', home: '홈', symptom: '증상', disease: '질환', pain: '통증', vital: '수치' },
@@ -57,7 +57,7 @@ export const site: Dict['site'] = {
   sources: {
     heading: '참고 출처 (영어 원문 포함)',
     line: (shown: readonly string[], total: number) =>
-      `이 페이지의 출처: ${shown.join(', ')}${total > shown.length ? ` 외 ${total - shown.length}건` : ''} (대부분 영어 원문).`,
+      `이 페이지의 출처: ${shown.join(', ')}${total > shown.length ? ` 외 ${total - shown.length}건` : ''}.`,
     all: '이 페이지의 전체 출처 보기',
   },
   language: {
