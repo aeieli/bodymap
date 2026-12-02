@@ -16,7 +16,8 @@
       "douleur thoracique",
       "mal à la poitrine",
       "point dans la poitrine",
-      "douleur au milieu du thorax"
+      "douleur au milieu du thorax",
+      "douleur au cœur"
     ],
     "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/chest-pain"
   },
@@ -35,7 +36,7 @@
     "aliases": [
       "mal au ventre en haut à droite",
       "douleur sous les côtes à droite",
-      "point sous les côtes droites",
+      "point sous les côtes du côté droit",
       "mal au foie",
       "mal au ventre"
     ]
@@ -60,7 +61,7 @@
     ],
     "safety": {
       "redFlags": [
-        "Il est possible que vous soyez enceinte, même sans test ou si vous avez un doute. Si vous avez mal d’un côté du bas du ventre, allez immédiatement aux urgences, surtout si vous avez un saignement vaginal, des étourdissements ou un évanouissement. Il peut s’agir d’une grossesse hors de l’utérus (grossesse extra-utérine)",
+        "Vous êtes peut-être enceinte (même sans avoir fait de test ou sans en être sûre) et vous avez mal d’un côté, dans le bas du ventre, surtout avec un saignement vaginal, des étourdissements ou un évanouissement : allez immédiatement aux urgences. Il peut s’agir d’une grossesse qui se développe hors de l’utérus (grossesse extra-utérine)",
         "Une douleur soudaine et intense d’un côté du bas du ventre, avec des vomissements, peut venir d’un ovaire qui s’est tordu (torsion de l’ovaire). C’est aussi une urgence. Allez aux urgences maintenant."
       ],
       "sources": [
@@ -85,7 +86,7 @@
     ],
     "safety": {
       "redFlags": [
-        "Il est possible que vous soyez enceinte, même sans test ou si vous avez un doute. Si vous avez mal d’un côté du bas du ventre, allez immédiatement aux urgences, surtout si vous avez un saignement vaginal, des étourdissements ou un évanouissement. Il peut s’agir d’une grossesse hors de l’utérus (grossesse extra-utérine)",
+        "Vous êtes peut-être enceinte (même sans avoir fait de test ou sans en être sûre) et vous avez mal d’un côté, dans le bas du ventre, surtout avec un saignement vaginal, des étourdissements ou un évanouissement : allez immédiatement aux urgences. Il peut s’agir d’une grossesse qui se développe hors de l’utérus (grossesse extra-utérine)",
         "Une douleur soudaine et intense d’un côté du bas du ventre, avec des vomissements, peut venir d’un ovaire qui s’est tordu (torsion de l’ovaire). C’est aussi une urgence. Allez aux urgences maintenant."
       ],
       "sources": [
@@ -119,7 +120,8 @@
       "lombalgie",
       "lumbago",
       "tour de reins",
-      "dos barré"
+      "dos barré",
+      "mal aux reins"
     ],
     "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
   },
@@ -189,7 +191,7 @@
       "mal au pied",
       "douleur sous le pied",
       "mal à la plante du pied",
-      "douleur quand je marche"
+      "douleur au pied en marchant"
     ]
   },
   "face-pain": {
@@ -222,7 +224,7 @@
     "msd": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-vaginal-bleeding/menstrual-cramps",
     "safety": {
       "redFlags": [
-        "Il est possible que vous soyez enceinte, même sans test ou si vous avez un doute. Si vous avez mal d’un côté du bas du ventre, allez immédiatement aux urgences, surtout si vous avez un saignement vaginal, des étourdissements ou un évanouissement. Il peut s’agir d’une grossesse hors de l’utérus (grossesse extra-utérine)",
+        "Vous êtes peut-être enceinte (même sans avoir fait de test ou sans en être sûre) et vous avez mal d’un côté, dans le bas du ventre, surtout avec un saignement vaginal, des étourdissements ou un évanouissement : allez immédiatement aux urgences. Il peut s’agir d’une grossesse qui se développe hors de l’utérus (grossesse extra-utérine)",
         "Une douleur soudaine et intense d’un côté du bas du ventre, avec des vomissements, peut venir d’un ovaire qui s’est tordu (torsion de l’ovaire). C’est aussi une urgence. Allez aux urgences maintenant."
       ],
       "sources": [
@@ -478,7 +480,7 @@
       "brûlure en urinant",
       "mal quand je fais pipi",
       "brûlures urinaires",
-      "dysurie"
+      "brûlures mictionnelles"
     ]
   },
   "frequent-urination": {
@@ -775,7 +777,7 @@
     "aliases": [
       "mal au ventre en haut à gauche",
       "douleur sous les côtes à gauche",
-      "point sous les côtes gauches"
+      "point sous les côtes du côté gauche"
     ]
   },
   "groin-lump": {
@@ -832,7 +834,7 @@
     ],
     "safety": {
       "redFlags": [
-        "Il est possible que vous soyez enceinte, même sans test ou si vous avez un doute. Si vous avez mal d’un côté du bas du ventre, allez immédiatement aux urgences, surtout si vous avez un saignement vaginal, des étourdissements ou un évanouissement. Il peut s’agir d’une grossesse hors de l’utérus (grossesse extra-utérine)",
+        "Vous êtes peut-être enceinte (même sans avoir fait de test ou sans en être sûre) et vous avez mal d’un côté, dans le bas du ventre, surtout avec un saignement vaginal, des étourdissements ou un évanouissement : allez immédiatement aux urgences. Il peut s’agir d’une grossesse qui se développe hors de l’utérus (grossesse extra-utérine)",
         "Une douleur soudaine et intense d’un côté du bas du ventre, avec des vomissements, peut venir d’un ovaire qui s’est tordu (torsion de l’ovaire). C’est aussi une urgence. Allez aux urgences maintenant."
       ],
       "sources": [

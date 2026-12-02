@@ -16,7 +16,7 @@ export const doctor: Dict['doctor'] = {
       'Douleur forte après une chute ou un choc, avec une zone déformée ou impossible à bouger',
     ],
     soon: [
-      'Douleur qui persiste après quelques jours ou continue de s’aggraver',
+      'Douleur qui ne s’améliore pas après quelques jours, ou qui continue de s’aggraver',
       'Douleur accompagnée de fièvre',
       'Douleur qui vous réveille la nuit',
       'Si votre peau est rouge, chaude, gonflée et douloureuse, consultez aujourd’hui. Si la rougeur s’étend ou si vous avez de la fièvre, faites-vous soigner sans attendre.',

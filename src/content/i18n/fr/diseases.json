@@ -14,10 +14,10 @@
     "redFlags": [
       "Pression artérielle supérieure à 180/120 mmHg accompagnée de douleurs thoraciques, d’essoufflement ou de maux de dos",
       "Tension artérielle supérieure à 180/120 accompagnée d’un engourdissement ou d’une faiblesse des mains ou des pieds, d’un changement soudain de la vision ou de difficultés à parler",
-      "Tension artérielle supérieure à 180/120 accompagnée de maux de tête inhabituellement sévères, de nausées et de vomissements, d’agitation, de confusion ou de convulsions"
+      "Tension artérielle supérieure à 180/120 accompagnée d’un mal de tête inhabituellement intense, de nausées et de vomissements, d’agitation, de confusion ou de convulsions"
     ],
     "seeDoctorSoon": [
-      "Tension artérielle supérieure à 180/120 mais vous vous sentez bien : reposez-vous au moins 1 minute et mesurez à nouveau ; s’il est toujours aussi élevé, contactez votre médecin dès que possible pour ajuster votre traitement.",
+      "Tension artérielle supérieure à 180/120 mais vous vous sentez bien : reposez-vous au moins 1 minute et reprenez la mesure ; si elle est toujours aussi élevée, contactez votre médecin dès que possible pour adapter votre traitement",
       "Maux de tête fréquents ou vision floue",
       "Douleur thoracique qui va et vient"
     ],
@@ -43,29 +43,29 @@
   "angina": {
     "name": "Angine de poitrine liée à une maladie des coronaires (angor)",
     "symptomNotes": {
-      "chest-pain": "Une sensation d’oppression ou de pincement dans la poitrine, ou une douleur sourde ; généralement provoqué par une activité, une émotion forte ou le froid, et s’arrête après quelques minutes de repos",
+      "chest-pain": "Sensation d’oppression ou de serrement dans la poitrine, ou douleur sourde ; en général déclenchée par l’effort, une émotion forte ou le froid, et qui s’arrête après quelques minutes de repos",
       "shoulder-pain": "La douleur peut se propager à l’épaule",
       "arm-hand-pain": "La douleur peut se propager au bras, généralement le gauche",
       "face-pain": "La mâchoire ou le cou peuvent également faire mal"
     },
     "signs": [
-      "Une oppression soudaine dans la poitrine, une sensation de compression ou de pression, ou une douleur sourde",
+      "Une oppression soudaine dans la poitrine, une sensation de serrement ou de pression, ou une douleur sourde",
       "La douleur peut également être ressentie au niveau du cou, de la mâchoire, de l’épaule ou du bras.",
-      "Généralement provoqué par l’exercice, le stress, une émotion forte ou le froid, même si parfois il n’y a pas de déclencheur clair",
-      "Une crise dure généralement moins de 10 minutes et s’arrête après quelques minutes de repos ou après avoir utilisé votre médicament contre l’angine (nitroglycérine).",
-      "Pendant une crise, vous pouvez vous sentir malade, essoufflé, étourdi ou en sueur."
+      "En général déclenchée par l’effort, le stress, une émotion forte ou le froid, même si parfois il n’y a pas de déclencheur évident",
+      "Une crise dure en général moins de 10 minutes et s’arrête après quelques minutes de repos ou après la prise de votre médicament contre l’angine de poitrine (trinitrine, aussi appelée nitroglycérine)",
+      "Pendant une crise, vous pouvez avoir la nausée, être essoufflé, avoir des étourdissements ou transpirer"
     ],
     "redFlags": [
-      "Vous avez reçu un diagnostic d’angine de poitrine et la douleur thoracique ne s’arrête pas après le repos ou les médicaments (ne vous rendez pas à l’hôpital en voiture).",
-      "Utilisation de nitroglycérine : la première dose ne fonctionne pas, vous prenez une deuxième dose 5 minutes plus tard, et vous avez toujours des symptômes 5 minutes après la deuxième dose",
-      "Douleur ou inconfort thoracique soudain qui ne disparaît pas et donne l’impression d’une compression, d’une pression, d’une brûlure ou d’une indigestion",
+      "Un médecin vous a diagnostiqué une angine de poitrine et la douleur thoracique ne passe pas avec le repos ou le médicament (ne prenez pas le volant vous-même pour aller à l’hôpital)",
+      "Vous prenez de la trinitrine (nitroglycérine) : la première dose ne fait pas effet, vous prenez une deuxième dose 5 minutes plus tard et vous avez encore des symptômes 5 minutes après cette deuxième dose",
+      "Douleur ou gêne soudaine dans la poitrine, qui ne passe pas et qui serre, appuie, brûle ou ressemble à une indigestion",
       "Douleur thoracique qui se propage au bras gauche ou droit, au cou, à la mâchoire, à l’épaule, au haut du ventre ou au dos",
       "Douleur thoracique accompagnée de transpiration, de nausées, d’étourdissements ou d’essoufflement",
-      "On vous a diagnostiqué une angine de poitrine, mais les crises sont pires, plus fréquentes ou plus longues qu’avant, ou surviennent pendant que vous vous reposez."
+      "Un médecin vous a diagnostiqué une angine de poitrine, mais les crises sont plus fortes, plus fréquentes ou plus longues qu’avant, ou surviennent au repos"
     ],
     "seeDoctorSoon": [
       "Vous pensez que vous pourriez souffrir d’angine de poitrine",
-      "Douleurs thoraciques ou autres symptômes d’angine qui vont et viennent"
+      "Douleurs thoraciques ou autres symptômes d’angine de poitrine qui vont et viennent"
     ],
     "sources": [
       {
@@ -93,26 +93,26 @@
   "myocardial-infarction": {
     "name": "Crise cardiaque (infarctus aigu du myocarde)",
     "symptomNotes": {
-      "chest-pain": "On a l’impression qu’un poids lourd appuie sur le centre de la poitrine ; pire et plus durable que l’angine de poitrine, et non soulagé par le repos ou la nitroglycérine",
+      "chest-pain": "Sensation d’un poids lourd qui appuie au centre de la poitrine ; plus forte et plus longue que dans l’angine de poitrine, et non soulagée par le repos ni par la trinitrine (nitroglycérine)",
       "arm-hand-pain": "Se propage généralement au bras gauche, parfois au bras droit",
       "face-pain": "Peut se propager au cou et à la mâchoire",
       "upper-back-pain": "Peut se propager au dos",
-      "heartburn": "Certaines personnes ressentent cela comme une indigestion, avec une sensation de brûlure ou de plénitude dans la poitrine."
+      "heartburn": "Certaines personnes la ressentent comme une indigestion, avec une brûlure ou une sensation de poids dans la poitrine"
     },
     "signs": [
       "Une sensation au centre de la poitrine comme si quelque chose de lourd appuyait dessus ou la serrait",
       "La douleur peut se propager aux bras (généralement le gauche, parfois le droit), au cou, à la mâchoire ou au dos ; parfois, seuls ces endroits font mal et la poitrine ne fait pas mal",
-      "Pire et plus durable que l’angine de poitrine, et non soulagé par le repos ou la nitroglycérine",
-      "S’accompagne souvent d’essoufflement, de transpiration, de nausées et de vomissements ; certaines personnes le ressentent comme une indigestion, avec une sensation de brûlure ou de plénitude dans la poitrine",
+      "Plus forte et plus longue que dans l’angine de poitrine, et non soulagée par le repos ni par la trinitrine (nitroglycérine)",
+      "S’accompagne souvent d’essoufflement, de sueurs, de nausées et de vomissements ; certaines personnes la ressentent comme une indigestion, avec une brûlure ou une sensation de poids dans la poitrine",
       "Environ un tiers des personnes ne ressentent aucune douleur thoracique ; les personnes âgées peuvent principalement se sentir essoufflées et les femmes présentent souvent des symptômes moins typiques"
     ],
     "redFlags": [
-      "Douleur à la poitrine avec sensation de serrement ou de compression. Appelez les secours immédiatement et ne prenez pas le volant pour aller à l’hôpital",
+      "Douleur à la poitrine qui serre ou qui comprime (appelez les secours immédiatement ; ne prenez pas le volant vous-même pour aller à l’hôpital)",
       "Douleur thoracique qui se propage aux bras, au cou ou à la mâchoire",
-      "Difficultés respiratoires sévères : haletant, étouffement ou incapacité de parler",
+      "Grande difficulté à respirer : la personne halète, s’étouffe ou n’arrive pas à parler",
       "Lèvres ou peau pâles, bleues ou grises",
-      "La personne s’effondre, ne se réveille pas ou ne réagit pas comme d’habitude. Si elle ne respire pas normalement, commencez immédiatement la réanimation cardio-pulmonaire",
-      "Soudain, plus essoufflé que d’habitude",
+      "La personne s’effondre, on n’arrive pas à la réveiller ou elle ne réagit pas normalement ; si elle ne respire pas normalement, commencez immédiatement la réanimation cardio-pulmonaire",
+      "Essoufflement soudain, plus fort que d’habitude",
       "Douleur thoracique accompagnée de nausées ou de vomissements",
       "Douleur à la poitrine avec l’impression que le cœur bat très vite, très lentement, saute des battements ou palpite"
     ],
@@ -140,20 +140,20 @@
     "name": "Fibrillation auriculaire (FA)",
     "symptomNotes": {
       "palpitations": "Un rythme cardiaque irrégulier, souvent supérieur à 100 battements par minute",
-      "dizziness": "Étourdissements ou sensation de faiblesse",
+      "dizziness": "Étourdissements, ou impression d’être sur le point de s’évanouir",
       "chest-tightness": "Certaines personnes ressentent des douleurs ou une oppression thoracique"
     },
     "signs": [
-      "Un rythme cardiaque irrégulier ; votre pouls est inégal lorsque vous le vérifiez",
-      "Palpitations : votre cœur bat, s’emballe, palpite ou saute des battements, pendant quelques secondes à quelques minutes",
+      "Un rythme cardiaque irrégulier ; votre pouls est irrégulier quand vous le prenez",
+      "Palpitations : votre cœur bat fort, s’emballe, palpite ou semble sauter des battements, pendant quelques secondes à quelques minutes",
       "Votre fréquence cardiaque peut dépasser 100 battements par minute",
-      "Fatigue, difficulté à faire de l’exercice, essoufflement, étourdissements ou sensation d’évanouissement",
+      "Fatigue, difficulté à faire un effort, essoufflement, étourdissements ou impression d’être sur le point de s’évanouir",
       "Certaines personnes ressentent des douleurs ou une oppression thoracique ; d’autres ne remarquent rien du tout"
     ],
     "redFlags": [
       "Un rythme cardiaque rapide ou irrégulier accompagné de douleurs thoraciques, d’essoufflement, de transpiration, de nausées ou de vomissements",
       "Un rythme cardiaque rapide ou irrégulier avec évanouissement, étourdissements ou chute",
-      "Un rythme cardiaque rapide ou irrégulier avec un mal de tête sévère, une faiblesse ou un engourdissement d’un côté du visage ou du corps, une vision floue ou une perte de la vue, une confusion ou des difficultés à parler (accident vasculaire cérébral possible)"
+      "Un rythme cardiaque rapide ou irrégulier avec un mal de tête intense, une faiblesse ou un engourdissement d’un côté du visage ou du corps, une vision floue ou une perte de la vue, une confusion ou des difficultés à parler (accident vasculaire cérébral possible)"
     ],
     "seeDoctorSoon": [
       "Vous pensez souffrir de fibrillation auriculaire",
@@ -183,11 +183,11 @@
       "low-back-pain": "La douleur se déplace vers le ventre et le bas du dos à mesure que la déchirure se propage"
     },
     "signs": [
-      "Douleur intense et soudaine, souvent décrite comme un déchirement ou une déchirure",
+      "Douleur intense et soudaine, souvent décrite comme une sensation de déchirement",
       "La douleur se situe généralement derrière le sternum et peut également se situer dans le dos, entre les omoplates.",
       "La douleur se déplace à mesure que la déchirure se propage et peut atteindre le cou, les bras, le ventre ou le bas du dos.",
       "Vous pouvez vous évanouir, vous sentir étourdi ou essoufflé, ou présenter des symptômes semblables à ceux d’un accident vasculaire cérébral ; un médecin peut constater que la tension artérielle diffère entre vos bras gauche et droit",
-      "Plus fréquent chez les personnes souffrant d’hypertension artérielle (plus des deux tiers des patients en souffrent), les personnes âgées de 40 à 70 ans, les hommes et les personnes souffrant de troubles du tissu conjonctif tels que le syndrome de Marfan."
+      "Plus fréquente chez les personnes qui ont une hypertension artérielle (plus des deux tiers des patients en ont une), les personnes de 40 à 70 ans, les hommes et les personnes atteintes d’une maladie du tissu conjonctif comme le syndrome de Marfan"
     ],
     "redFlags": [
       "Douleur soudaine et intense dans la poitrine ou le dos, comme une déchirure ou un coup de couteau",
@@ -217,13 +217,13 @@
       "red-swollen-skin": "La peau sur la zone douloureuse est rouge ou plus foncée et chaude, et la même jambe enfle"
     },
     "signs": [
-      "Douleur lancinante dans une jambe (rarement les deux), généralement au mollet ou à la cuisse",
+      "Douleur pulsatile dans une jambe (rarement les deux), en général au mollet ou à la cuisse",
       "Gonflement dans la même jambe",
       "La peau autour de la zone douloureuse devient rouge, bleuâtre ou plus foncée (plus difficile à voir sur une peau foncée) et les veines gonflent.",
-      "Plus probable si vous : avez plus de 60 ans, êtes en surpoids, fumez, êtes à l’hôpital ou avez récemment subi un séjour à l’hôpital ou une intervention chirurgicale, êtes au lit depuis plus de 3 jours, voyagez en avion, en train ou en voiture pendant plus de 4 heures, êtes enceinte ou avez accouché au cours des 6 dernières semaines, ou prenez des pilules contraceptives ou un traitement hormonal substitutif contenant des œstrogènes."
+      "Plus probable si vous : avez plus de 60 ans, êtes en surpoids, fumez, êtes hospitalisé ou avez récemment été hospitalisé ou opéré, êtes alité depuis plus de 3 jours, faites un trajet de plus de 4 heures en avion, en train ou en voiture, êtes enceinte ou avez accouché au cours des 6 dernières semaines, ou prenez une pilule contraceptive ou un traitement hormonal substitutif contenant des œstrogènes"
     ],
     "redFlags": [
-      "Essoufflement ou douleur thoracique accompagnée de douleurs et d’un gonflement des jambes : le caillot peut avoir atteint vos poumons (embolie pulmonaire), ce qui peut mettre la vie en danger."
+      "Essoufflement ou douleur thoracique, avec une jambe douloureuse et gonflée : le caillot a pu migrer jusqu’aux poumons (embolie pulmonaire), ce qui peut mettre la vie en danger"
     ],
     "seeDoctorSoon": [
       "Vous pensez avoir un caillot de sang dans la jambe"
@@ -248,13 +248,13 @@
     "symptomNotes": {
       "sore-throat": "Mal de gorge et votre voix peut devenir rauque",
       "fever": "Vous pourriez avoir de la fièvre",
-      "smell-taste-loss": "Vous pourriez perdre votre sens du goût ou de l’odorat"
+      "smell-taste-loss": "Vous pouvez perdre le goût ou l’odorat"
     },
     "signs": [
       "Nez bouché ou qui coule, éternuements, mal de gorge, voix rauque, toux",
       "Les symptômes apparaissent progressivement sur deux ou trois jours et touchent principalement le nez et la gorge.",
       "Vous pouvez avoir de la fièvre, des douleurs musculaires, une perte du goût ou de l’odorat et une sensation de pression dans les oreilles et le visage.",
-      "S’améliore généralement en 1 à 2 semaines ; la grippe apparaît rapidement (en quelques heures) et vous fait vous sentir trop mal pour continuer à vivre normalement"
+      "S’améliore en général en 1 à 2 semaines ; la grippe arrive vite (en quelques heures) et vous rend trop malade pour continuer vos activités habituelles"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -263,7 +263,7 @@
       "Une température très élevée ou une sensation de chaud et de froid accompagnée de frissons",
       "Essoufflement ou douleur thoracique",
       "Une toux qui dure plus de 3 semaines",
-      "Vous souffrez de diabète, d’une maladie cardiaque, pulmonaire ou rénale de longue durée ou d’un système immunitaire affaibli (par exemple, pendant une chimiothérapie)"
+      "Vous avez du diabète, une maladie chronique du cœur, des poumons ou des reins, ou des défenses immunitaires affaiblies (par exemple pendant une chimiothérapie)"
     ],
     "sources": [
       {
@@ -283,23 +283,23 @@
   "pneumonia": {
     "name": "Pneumonie",
     "symptomNotes": {
-      "cough": "Fait souvent apparaître des mucosités jaunes ou vertes",
+      "cough": "Ramène souvent des crachats jaunes ou verts",
       "wheezing": "Votre respiration peut sembler sifflante",
       "chest-pain": "Douleur thoracique lorsque vous inspirez ou toussez",
-      "confusion": "Les personnes âgées sont souvent soudainement confuses"
+      "confusion": "Chez les personnes âgées, une confusion apparaît souvent brutalement"
     },
     "signs": [
-      "Une toux, provoquant souvent des mucosités jaunes ou vertes",
+      "Une toux, souvent avec des crachats jaunes ou verts",
       "Fièvre et essoufflement ; votre respiration peut sembler sifflante",
       "Douleur thoracique qui va et vient, ou apparaît lorsque vous inspirez ou toussez",
-      "Douleurs partout, fatigue extrême, perte d’appétit",
+      "Courbatures dans tout le corps, fatigue extrême, perte d’appétit",
       "Les personnes âgées deviennent souvent soudainement confuses ; les bébés peuvent émettre des grognements, ou les seuls signes peuvent être une respiration plus rapide ou un refus soudain de s’alimenter"
     ],
     "redFlags": [
-      "Difficultés respiratoires sévères : étouffement, halètement ou incapacité de parler",
-      "Peau, lèvres ou langue pâles, bleues ou tachées",
+      "Grande difficulté à respirer : la personne s’étouffe, halète ou n’arrive pas à parler",
+      "Peau, lèvres ou langue pâles, bleues ou marbrées",
       "Cracher du sang",
-      "Confusion soudaine, comme ne pas savoir où vous êtes",
+      "Confusion soudaine, par exemple vous ne savez plus où vous êtes",
       "Un bébé qu’on n’arrive pas à réveiller ou dont le corps est tout mou"
     ],
     "seeDoctorSoon": [
@@ -332,11 +332,11 @@
       "Une respiration sifflante (un sifflement lorsque vous respirez), une toux, un essoufflement, une oppression thoracique",
       "Les symptômes vont et viennent et peuvent s’aggraver la nuit et tôt le matin",
       "Déclencheurs : exercice, forte pollution atmosphérique, air froid et allergènes tels que le pollen, la poussière, les moisissures et les animaux ; les infections et la fumée peuvent également le déclencher",
-      "Commence généralement dans l’enfance, mais peut commencer à tout âge"
+      "Débute en général dans l’enfance, mais peut apparaître à tout âge"
     ],
     "redFlags": [
-      "Lors d’une crise d’asthme, vous vous sentez pire à tout moment",
-      "Aucune amélioration après le nombre maximal de bouffées de votre inhalateur de secours pour une crise. Avec l’inhalateur de secours bleu, prenez 1 bouffée toutes les 30 à 60 secondes, jusqu’à 10 bouffées, ou suivez le plan d’action donné par votre médecin",
+      "À n’importe quel moment d’une crise d’asthme, vous vous sentez plus mal",
+      "Votre inhalateur de secours, utilisé comme l’indique votre médecin ou votre plan d’action contre l’asthme, ne vous soulage pas. Si la crise s’aggrave, appelez le numéro d’urgence sans attendre d’avoir pris le nombre maximal de bouffées",
       "Vous faites une crise d’asthme et n’avez pas votre inhalateur avec vous"
     ],
     "seeDoctorSoon": [
@@ -362,20 +362,20 @@
   "copd": {
     "name": "Bronchopneumopathie chronique obstructive (BPCO)",
     "symptomNotes": {
-      "shortness-of-breath": "Essoufflement pendant ou après une activité, s’aggravant lentement au fil des années",
-      "cough": "Une toux avec des mucosités qui ne veulent pas disparaître"
+      "shortness-of-breath": "Essoufflement pendant ou après un effort, qui s’aggrave lentement au fil des années",
+      "cough": "Une toux avec des crachats, qui ne passe pas"
     },
     "signs": [
-      "Essoufflement pendant ou après une activité, comme marcher en montée ; les choses qui étaient faciles auparavant te coupent le souffle",
-      "Une toux avec des mucosités qui ne disparaissent pas et des infections pulmonaires répétées",
+      "Essoufflement pendant ou après un effort, par exemple en montée ; des choses qui étaient faciles auparavant vous essoufflent",
+      "Une toux grasse qui ne passe pas, et des infections respiratoires à répétition",
       "Les symptômes apparaissent lentement et s’aggravent au fil des années",
-      "Plus fréquent chez les personnes qui fument ou avaient l’habitude de fumer, ainsi que chez les personnes qui ont respiré de la poussière, des fumées ou des produits chimiques au travail pendant de nombreuses années.",
-      "Les infections pulmonaires, l’inhalation de fumée, les odeurs fortes telles que les produits de nettoyage ou le parfum, le temps très froid ou chaud ou le temps venteux peuvent aggraver soudainement la situation."
+      "Plus fréquente chez les fumeurs et les anciens fumeurs, et chez les personnes qui ont respiré de la poussière, des fumées ou des produits chimiques au travail pendant de nombreuses années",
+      "Les infections respiratoires, la fumée inhalée, les odeurs fortes comme celles des produits ménagers ou du parfum, le temps très froid ou très chaud, ou le vent peuvent l’aggraver brusquement"
     ],
     "redFlags": [
-      "Difficultés respiratoires sévères : haletant, étouffement ou incapacité de parler",
+      "Grande difficulté à respirer : la personne halète, s’étouffe ou n’arrive pas à parler",
       "Lèvres ou peau très pâles, bleues ou grises",
-      "Confusion soudaine, comme ne pas savoir où vous êtes"
+      "Confusion soudaine, par exemple vous ne savez plus où vous êtes"
     ],
     "seeDoctorSoon": [
       "Plus essoufflé que d’habitude",
@@ -401,11 +401,11 @@
     "name": "Gastrite",
     "symptomNotes": {
       "epigastric-pain": "Douleur ou inconfort dans le haut du ventre",
-      "bloating": "Sensation de ballonnement et de satiété, souvent accompagnée d’indigestion"
+      "bloating": "Ventre gonflé et trop plein, souvent avec une indigestion"
     },
     "signs": [
-      "Douleur ou inconfort dans la partie supérieure du ventre, souvent accompagné d’une indigestion",
-      "Ballonnements, sensation de satiété et perte d’appétit",
+      "Douleur ou gêne dans le haut du ventre, souvent avec une indigestion",
+      "Ballonnements, sensation de ventre plein, et moins d’appétit",
       "Nausées et parfois vomissements",
       "De nombreuses personnes ne présentent aucun symptôme",
       "Causes courantes : infection par la bactérie H. pylori, prise fréquente d’analgésiques tels que l’ibuprofène ou l’aspirine et consommation excessive d’alcool."
@@ -417,10 +417,10 @@
     ],
     "seeDoctorSoon": [
       "Perte d’appétit ou sensation de satiété après avoir très peu mangé",
-      "Perdre du poids sans essayer",
-      "Une boule que vous pouvez sentir dans votre ventre",
+      "Perte de poids sans l’avoir cherché",
+      "Une grosseur que vous sentez dans le ventre",
       "Douleur en avalant ou difficulté à avaler",
-      "Vomir encore et encore"
+      "Vomissements à répétition"
     ],
     "sources": [
       {
@@ -441,11 +441,11 @@
     "name": "Ulcère de l’estomac ou du duodénum (ulcère gastroduodénal)",
     "symptomNotes": {
       "epigastric-pain": "Une douleur brûlante, sourde ou rongeante ; avec un ulcère duodénal, cela fait souvent mal à jeun et s’atténue après avoir mangé ou pris un antiacide",
-      "poor-sleep": "La douleur peut te réveiller la nuit",
-      "gi-bleeding": "Les vomissements de sang ou les selles noires nécessitent une aide médicale immédiate."
+      "poor-sleep": "La douleur peut vous réveiller la nuit",
+      "gi-bleeding": "Vomir du sang ou avoir des selles noires demande des soins médicaux immédiats"
     },
     "signs": [
-      "Douleur dans la partie supérieure du ventre, juste en dessous du sternum ; cela peut être brûlant, terne ou rongeant, et donne parfois l’impression d’avoir faim",
+      "Douleur dans le haut du ventre, juste sous le sternum ; elle peut être brûlante, sourde ou donner une impression de rongement, et ressemble parfois à une sensation de faim",
       "Un ulcère duodénal commence souvent à faire mal vers 10 heures du matin et peut vous réveiller la nuit ; le lait, la nourriture ou les antiacides le soulagent, mais la douleur revient deux ou trois heures plus tard",
       "Il peut également y avoir une indigestion, des brûlures d’estomac, des ballonnements, des nausées ou des vomissements.",
       "Causes courantes : infection par la bactérie H. pylori et prise fréquente d’analgésiques tels que l’ibuprofène ; le tabagisme et l’âge avancé augmentent également le risque"
@@ -460,11 +460,11 @@
     "seeDoctorSoon": [
       "Douleur au ventre qui ne cesse de s’aggraver ou qui ne disparaît pas",
       "Perte d’appétit ou sensation de satiété après avoir très peu mangé",
-      "Perdre du poids sans essayer",
-      "Une boule que vous pouvez sentir dans votre ventre",
+      "Perte de poids sans l’avoir cherché",
+      "Une grosseur que vous sentez dans le ventre",
       "Douleur en avalant ou difficulté à avaler",
-      "Vomir encore et encore",
-      "Se sentir fatigué tout le temps"
+      "Vomissements à répétition",
+      "Fatigue permanente"
     ],
     "sources": [
       {
@@ -485,24 +485,24 @@
     "name": "Appendicite aiguë",
     "symptomNotes": {
       "periumbilical-pain": "La douleur commence souvent autour du nombril",
-      "rlq-pain": "Après quelques heures, la sensation se déplace vers le bas du ventre droit et s’aggrave ; ça fait plus mal quand la pression est relâchée",
+      "rlq-pain": "Après quelques heures, la douleur se déplace en bas à droite du ventre et s’aggrave ; elle fait plus mal quand on relâche la pression à cet endroit",
       "diarrhea": "Vous pouvez également avoir la diarrhée",
       "constipation": "Vous pouvez également être constipé",
       "confusion": "Les personnes âgées peuvent soudainement devenir confuses"
     },
     "signs": [
-      "La douleur commence généralement autour du nombril, puis, après quelques heures, se déplace vers le côté inférieur droit du ventre et s’aggrave.",
-      "Marcher, tousser ou appuyer sur le ventre inférieur droit fait encore plus mal ; ramener vos genoux jusqu’à votre poitrine facilite un peu la tâche",
-      "Lorsqu’un médecin appuie sur le ventre inférieur droit puis lâche prise, la douleur s’aggrave soudainement (sensibilité au rebond).",
+      "La douleur commence en général autour du nombril, puis, après quelques heures, se déplace en bas à droite du ventre et s’aggrave",
+      "Marcher, tousser ou appuyer sur le bas du ventre à droite augmente la douleur ; ramener les genoux contre la poitrine la soulage un peu",
+      "Quand un médecin appuie sur le bas du ventre à droite puis relâche, la douleur augmente brusquement (douleur au relâchement)",
       "Nausées, vomissements, perte d’appétit, fièvre et éventuellement constipation ou diarrhée",
       "Chez les femmes enceintes, les enfants et les personnes âgées, la douleur peut être plus légère, apparaître plus lentement ou se situer dans un endroit inhabituel ; les personnes âgées peuvent soudainement devenir confuses"
     ],
     "redFlags": [
-      "Douleur abdominale sévère, y compris une douleur qui s’atténue pendant un certain temps puis se propage à tout le ventre et fait mal à tout mouvement (l’appendice peut avoir éclaté)",
-      "Confusion ou peau tachée ou plus pâle que d’habitude (réaction grave à une infection possible, appelée sepsis)",
+      "Douleur intense au ventre, y compris une douleur qui se calme un moment puis s’étend à tout le ventre et fait mal au moindre mouvement (l’appendice a pu se rompre)",
+      "Confusion, ou peau marbrée ou plus pâle que d’habitude (signe possible de sepsis, une réaction grave à une infection)",
       "Difficulté à respirer",
       "Douleur au ventre qui s’aggrave lentement ou ne disparaît pas",
-      "Douleur au ventre qui se déplace vers le côté inférieur droit"
+      "Douleur au ventre qui se déplace vers le bas du ventre, à droite"
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -530,9 +530,9 @@
       "jaundice": "Parfois, la peau et le blanc des yeux jaunissent"
     },
     "signs": [
-      "Crise de calculs biliaires : douleur intense et constante au milieu de la partie supérieure du ventre ou sous les côtes à droite, durant plus d’une demi-heure et jusqu’à plusieurs heures, souvent accompagnée de nausées et de vomissements.",
-      "Cholécystite aiguë (vésicule biliaire enflammée) : douleur soudaine et aiguë dans la partie supérieure droite du ventre qui se propage vers l’épaule droite et ne s’atténue pas en quelques heures",
-      "La douleur est pire lorsque vous inspirez profondément et le ventre supérieur droit est très douloureux au toucher.",
+      "Crise de colique hépatique (calculs biliaires) : douleur intense et continue au milieu du haut du ventre ou sous les côtes à droite, qui dure plus d’une demi-heure et jusqu’à plusieurs heures, souvent avec des nausées et des vomissements",
+      "Cholécystite aiguë (vésicule biliaire enflammée) : douleur soudaine et vive en haut à droite du ventre, qui s’étend vers l’épaule droite et ne se calme pas en quelques heures",
+      "La douleur augmente quand vous inspirez profondément, et le haut du ventre à droite est très douloureux quand on le touche",
       "La cholécystite s’accompagne souvent de fièvre, de sueurs et d’une perte d’appétit, et parfois d’un jaunissement de la peau et du blanc des yeux."
     ],
     "redFlags": [
@@ -566,15 +566,15 @@
   "acute-pancreatitis": {
     "name": "Pancréatite aiguë",
     "symptomNotes": {
-      "epigastric-pain": "Douleur soudaine, intense, semblable à celle d’un couteau, qui ne s’atténue pas ; se pencher en avant ou serrer ses genoux rend les choses meilleures",
+      "epigastric-pain": "Douleur soudaine, intense, comme un coup de couteau, qui ne se calme pas ; se pencher en avant ou ramener les genoux contre la poitrine la soulage",
       "flank-pain": "La douleur peut se propager aux deux côtés du corps",
       "upper-back-pain": "La douleur peut se propager au dos",
-      "luq-pain": "Douleur soudaine et intense qui peut se situer sur un côté de la partie supérieure du ventre et qui ne s’arrête pas"
+      "luq-pain": "Douleur soudaine et intense, parfois d’un côté du haut du ventre, qui ne cède pas"
     },
     "signs": [
-      "Douleur abdominale soudaine et intense, comme si on se coupait avec un couteau, qui ne s’atténue pas ; cela peut être au milieu du haut du ventre, sur un côté ou sur tout le ventre",
+      "Douleur au ventre soudaine et intense, comme un coup de couteau, qui ne se calme pas ; elle peut se situer au milieu du haut du ventre, d’un côté ou dans tout le ventre",
       "La douleur peut se propager aux deux côtés du corps et au dos",
-      "Manger, bouger ou s’allonger à plat aggrave la situation ; se pencher en avant ou serrer ses genoux le soulage",
+      "Manger, bouger ou s’allonger à plat l’aggrave ; se pencher en avant ou ramener les genoux contre la poitrine la soulage",
       "Fièvre, nausées, vomissements",
       "Les causes les plus courantes sont les calculs biliaires et la consommation excessive d’alcool."
     ],
@@ -582,7 +582,7 @@
       "Douleur abdominale soudaine et intense qui se propage au dos",
       "Douleurs abdominales soudaines et sévères avec ballonnements qui ne disparaissent pas ou reviennent sans cesse",
       "Douleur abdominale soudaine et intense accompagnée d’un rythme cardiaque très rapide ou de difficultés respiratoires",
-      "Douleur abdominale soudaine et intense avec une peau bleuâtre ressemblant à une ecchymose autour du nombril, sur les côtés du corps ou sur le haut des cuisses.",
+      "Douleur soudaine et intense au ventre avec une peau bleutée, comme un bleu, autour du nombril, sur les flancs ou en haut et sur l’extérieur des cuisses",
       "Douleurs abdominales soudaines et sévères qui ne disparaissent pas ou reviennent sans cesse",
       "Douleurs abdominales soudaines et intenses accompagnées de fièvre, ou sensation de chaud et de froid avec des frissons"
     ],
@@ -613,22 +613,22 @@
       "cough": "Une toux qui revient sans cesse",
       "sore-throat": "Une voix rauque",
       "bloating": "Rots et ballonnements",
-      "difficulty-swallowing": "La nourriture semble coincée dans la gorge ; voir un médecin bientôt",
-      "chest-pain": "Brûlure derrière le sternum, pire après avoir mangé, en position couchée ou en se penchant ; s’il est nouveau ou s’il s’accompagne d’un essoufflement, d’une transpiration ou d’une douleur au bras ou à la mâchoire, traitez-le comme un problème cardiaque et obtenez des soins d’urgence."
+      "difficulty-swallowing": "La nourriture semble rester coincée dans la gorge ; consultez rapidement un médecin",
+      "chest-pain": "Brûlure derrière le sternum, pire après avoir mangé, en position allongée ou en se penchant ; si elle est nouvelle, ou si elle s’accompagne d’essoufflement, de sueurs ou d’une douleur au bras ou à la mâchoire, considérez-la comme un problème cardiaque et faites-vous soigner en urgence"
     },
     "signs": [
       "Une sensation de brûlure au milieu de la poitrine, derrière le sternum (brûlures d’estomac)",
       "Un goût aigre dans la bouche, causé par la remontée d’acide gastrique",
-      "Souvent pire après avoir mangé, s’être allongé et se pencher",
+      "Souvent pire après les repas, en position allongée et quand vous vous penchez en avant",
       "Vous pouvez également avoir une toux ou un hoquet qui revient sans cesse, une voix rauque, une mauvaise haleine, des ballonnements ou des nausées.",
       "Le café, les tomates, l’alcool, le chocolat, les aliments gras ou épicés, mais aussi le surpoids, le tabagisme, la grossesse, le stress et certains médicaments peuvent le déclencher ou l’aggraver."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Les symptômes ne cessent de s’aggraver",
-      "La nourriture semble coincée dans votre gorge lorsque vous avalez",
-      "Vomir souvent",
-      "Perdre du poids sans raison connue"
+      "Vous avez l’impression que les aliments restent coincés dans la gorge quand vous avalez",
+      "Vomissements fréquents",
+      "Perte de poids sans raison connue"
     ],
     "sources": [
       {
@@ -648,23 +648,23 @@
   "ibs": {
     "name": "Syndrome de l’intestin irritable (côlon irritable)",
     "symptomNotes": {
-      "lower-abdominal-pain": "Habituellement dans le bas du ventre ; pire après avoir mangé et mieux après une selle",
-      "llq-pain": "Des douleurs ou crampes abdominales peuvent se situer en bas à gauche ; la douleur se calme après être allé à la selle",
-      "rlq-pain": "Des douleurs ou crampes abdominales peuvent se situer en bas à droite ; la douleur se calme après être allé à la selle"
+      "lower-abdominal-pain": "En général dans le bas du ventre ; pire après avoir mangé, et soulagée après être allé à la selle",
+      "llq-pain": "Douleurs ou crampes au ventre, parfois en bas à gauche ; elles se calment une fois qu’on est allé à la selle",
+      "rlq-pain": "Douleurs ou crampes au ventre, parfois en bas à droite ; elles se calment une fois qu’on est allé à la selle"
     },
     "signs": [
       "Douleurs ou crampes abdominales, généralement dans le bas du ventre, s’aggravant après avoir mangé et s’améliorant après une selle.",
       "Ballonnements : votre ventre est gonflé et inconfortablement plein",
-      "Diarrhée (selles liquides et besoin d’y aller soudainement) ou constipation (effort et sensation de ne pas avoir complètement vidé vos intestins) ; les symptômes vont et viennent",
+      "Diarrhée (selles liquides et besoin urgent d’aller aux toilettes) ou constipation (vous devez pousser fort et avez l’impression de ne pas avoir complètement vidé l’intestin) ; les symptômes vont et viennent",
       "Il peut également y avoir beaucoup de gaz, du mucus dans les selles, de la fatigue, des nausées ou des maux de dos.",
       "L’alcool, la caféine, les aliments épicés ou gras, le stress et l’anxiété peuvent déclencher une poussée"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Perte de poids notable sans cause connue",
-      "Saignement des fesses ou diarrhée sanglante",
+      "Saignement par l’anus, ou diarrhée avec du sang",
       "Une bosse dure ou un gonflement dans le ventre",
-      "Essoufflement, battements de cœur battants et peau plus pâle que d’habitude"
+      "Essoufflement, cœur qui bat fort, et peau plus pâle que d’habitude"
     ],
     "sources": [
       {
@@ -685,24 +685,24 @@
     "name": "Calculs rénaux (colique néphrétique)",
     "symptomNotes": {
       "flank-pain": "Vagues de douleur intense sur le côté ou dans le bas du dos d’un côté, pouvant se propager jusqu’à l’aine",
-      "frequent-urination": "Besoin de faire pipi souvent",
+      "frequent-urination": "Besoin d’uriner souvent",
       "urine-change": "Urine trouble, foncée ou sanglante",
-      "llq-pain": "La douleur d’un côté du dos, sous les côtes, se propage vers ce côté du bas du ventre et de l’aine, par vagues",
-      "rlq-pain": "La douleur d’un côté du dos, sous les côtes, se propage vers ce côté du bas du ventre et de l’aine, par vagues",
+      "llq-pain": "La douleur, d’un côté du dos sous les côtes, descend par vagues vers le bas du ventre et l’aine du même côté",
+      "rlq-pain": "La douleur, d’un côté du dos sous les côtes, descend par vagues vers le bas du ventre et l’aine du même côté",
       "groin-pain": "La douleur se propage du côté vers l’intérieur de l’aine",
       "testicle-pain": "La douleur peut se propager à la zone autour des testicules",
-      "painful-urination": "Un calcul près de la vessie peut rendre la miction douloureuse et urgente ; avec de la fièvre ou des frissons, rendez-vous aux urgences maintenant"
+      "painful-urination": "Un calcul près de la vessie peut rendre les mictions douloureuses et donner un besoin pressant d’uriner ; en cas de fièvre ou de frissons, allez aux urgences maintenant"
     },
     "signs": [
       "La douleur commence généralement sur le côté du ventre ou dans le bas du dos d’un côté, entre les côtes et la hanche.",
       "La douleur peut se propager jusqu’à l’intérieur de l’aine et à la zone autour des testicules ou à l’ouverture du vagin.",
-      "La douleur arrive par vagues et peut être extrêmement intense, au pire.",
-      "Avoir besoin de faire pipi souvent ; urine trouble, foncée ou sanglante",
+      "La douleur vient par vagues et peut devenir extrêmement intense au plus fort de la crise",
+      "Besoin d’uriner souvent ; urine trouble, foncée ou avec du sang",
       "Nausées, vomissements"
     ],
     "redFlags": [
       "Douleur extrêmement intense",
-      "Fièvre, sensation de chaud ou de froid accompagnée de frissons : un rein bloqué et infecté nécessite un traitement immédiat"
+      "Fièvre, ou une sensation de chaud et de froid avec des frissons : un rein bouché qui est aussi infecté doit être traité immédiatement"
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -731,18 +731,18 @@
   "uti": {
     "name": "Infection urinaire (cystite, pyélonéphrite)",
     "symptomNotes": {
-      "painful-urination": "Douleur ou brûlure lorsque vous faites pipi",
-      "frequent-urination": "Besoin d’uriner souvent et de toute urgence, et se lever la nuit pour faire pipi plus que d’habitude",
+      "painful-urination": "Douleur ou brûlure quand vous urinez",
+      "frequent-urination": "Besoin d’uriner souvent et de façon pressante, et besoin de se lever la nuit pour uriner plus que d’habitude",
       "lower-abdominal-pain": "Douleur dans le bas du ventre",
       "flank-pain": "Une douleur au côté sous les côtes, accompagnée de fièvre, peut indiquer une infection rénale.",
       "confusion": "Les personnes âgées ou fragiles peuvent devenir confuses ou agitées"
     },
     "signs": [
-      "Douleur ou sensation de brûlure lorsque vous faites pipi",
-      "Besoin d’uriner souvent et de toute urgence, et se lever la nuit pour faire pipi plus que d’habitude",
+      "Douleur ou sensation de brûlure quand vous urinez",
+      "Besoin d’uriner souvent et de façon pressante, et besoin de se lever la nuit pour uriner plus que d’habitude",
       "Urine trouble ou sanglante, douleur dans le bas du ventre, sensation de fatigue ou de faiblesse",
-      "Une douleur dans le dos ou sur le côté sous les côtes, accompagnée de fièvre, de frissons ou de frissons, peut signifier que l’infection a atteint un rein.",
-      "Les personnes âgées ou fragiles peuvent devenir confuses ou agitées, ou avoir des fuites urinaires plus importantes qu’auparavant ; les enfants peuvent avoir de la fièvre, être irritables, manger et boire moins, mouiller leur lit ou vomir"
+      "Une douleur dans le dos ou sur le côté, sous les côtes, avec de la fièvre, des frissons ou des tremblements, peut indiquer que l’infection a atteint un rein",
+      "Les personnes âgées ou fragiles peuvent devenir confuses ou agitées, ou avoir plus de fuites urinaires qu’avant ; les enfants peuvent avoir de la fièvre, être irritables, manger et boire moins, faire pipi au lit ou vomir"
     ],
     "redFlags": [
       "Vous ou votre enfant êtes confus, très somnolent ou avez des difficultés à parler"
@@ -751,7 +751,7 @@
       "Sang dans les urines ou douleur dans le dos ou sur le côté",
       "Les symptômes s’aggravent rapidement, ne se sont pas améliorés après 48 heures ou reviennent sans cesse.",
       "Une température très élevée ou très basse, ou des frissons",
-      "Symptômes d’infection urinaire chez une personne âgée de 65 ans ou plus, de 15 ans ou moins, de sexe masculin, enceinte, diabétique, porteuse d’un cathéter urinaire ou dont le système immunitaire est affaibli"
+      "Symptômes d’infection urinaire chez une personne de 65 ans ou plus, de 15 ans ou moins, de sexe masculin, enceinte, diabétique, porteuse d’une sonde urinaire, ou dont le système immunitaire est affaibli"
     ],
     "sources": [
       {
@@ -774,26 +774,26 @@
       "leg-pain": "Douleur aiguë ou brûlante dans la fesse et à l’arrière d’une jambe, atteignant souvent le pied",
       "numbness": "Engourdissement ou fourmillements dans la jambe ou le pied",
       "weakness": "Faiblesse dans la jambe",
-      "bladder-bowel-control": "Perdre le contrôle de votre vessie ou de vos intestins, ou être incapable de les vider, est une urgence"
+      "bladder-bowel-control": "Ne plus contrôler vos urines ou vos selles, ou ne plus arriver à uriner ou à aller à la selle, est une urgence"
     },
     "signs": [
-      "La douleur se situe généralement dans la fesse et à l’arrière d’une jambe, atteignant souvent le pied et les orteils.",
-      "La douleur qui coule à l’arrière de la jambe est souvent vive ou brûlante.",
-      "La jambe ou le pied peut être engourdi, picoter comme des fourmillements ou être faible.",
-      "Bouger, éternuer ou tousser peut rendre la douleur encore plus douloureuse.",
-      "S’accompagne souvent de douleurs dans le bas du dos ; généralement causé par un disque dans la colonne vertébrale inférieure qui dépasse et appuie sur ou frotte le nerf sciatique"
+      "La douleur se situe en général dans la fesse et descend à l’arrière d’une jambe, souvent jusqu’au pied et aux orteils",
+      "La douleur qui descend à l’arrière de la jambe est souvent vive ou brûlante",
+      "La jambe ou le pied peut être engourdi, fourmiller ou sembler faible",
+      "Bouger, éternuer ou tousser peut augmenter la douleur",
+      "S’accompagne souvent de douleurs dans le bas du dos ; le plus souvent due à un disque du bas de la colonne qui fait saillie et appuie sur le nerf sciatique ou le frotte"
     ],
     "redFlags": [
       "Sciatique dans les deux jambes",
-      "Faiblesse ou engourdissement grave ou qui s’aggrave dans les deux jambes, ou perte de sensation dans une ou les deux jambes",
+      "Faiblesse ou engourdissement des deux jambes, important ou qui s’aggrave, ou perte de sensibilité dans une jambe ou les deux",
       "Engourdissement autour de vos organes génitaux ou autour de votre anus",
-      "Difficulté à uriner, impossibilité d’uriner ou fuites urinaires, alors que cela n’est pas normal pour vous",
-      "Ne plus sentir quand vous devez aller à la selle ou ne plus pouvoir retenir vos selles, alors que cela n’est pas normal pour vous",
+      "Difficulté à uriner, impossibilité d’uriner ou perte du contrôle de la vessie, si ce n’est pas habituel chez vous",
+      "Vous ne sentez plus le besoin d’aller à la selle, ou vous ne pouvez plus retenir vos selles, si ce n’est pas habituel chez vous",
       "Maux de dos après un accident grave, comme un accident de voiture"
     ],
     "seeDoctorSoon": [
-      "Aucune amélioration après quelques semaines de soins à la maison, ou cela s’aggrave, ou cela affecte vos activités quotidiennes",
-      "Maux de dos accompagnés d’une forte fièvre ou sensation de chaud et de froid avec des frissons",
+      "Pas d’amélioration après quelques semaines de soins à la maison, ou aggravation, ou la douleur gêne vos activités quotidiennes",
+      "Maux de dos avec une forte fièvre, ou avec une sensation de chaud et de froid avec des frissons",
       "Maux de dos avec perte de poids sans raison connue ou grosseur dans le dos",
       "Maux de dos qui s’aggravent la nuit"
     ],
@@ -828,18 +828,18 @@
     "signs": [
       "Douleurs ou raideurs au cou et aux épaules qui vont et viennent",
       "Maux de tête qui commencent souvent à la nuque",
-      "Il s’agit de l’usure normale de la colonne cervicale qui survient avec l’âge, la plus courante après 40 ans, et de nombreuses personnes ne présentent aucun symptôme.",
+      "Il s’agit de l’usure normale de la colonne cervicale avec l’âge, surtout fréquente après 40 ans, et beaucoup de personnes n’ont aucun symptôme",
       "Certaines personnes ont des fourmillements dans un bras ou des douleurs entre les omoplates ; si cela se produit, consultez rapidement un médecin"
     ],
     "redFlags": [
       "Nouvelle difficulté à marcher",
-      "Perdre le contrôle de votre vessie ou de vos intestins",
-      "Des mains qui deviennent soudainement maladroites, par exemple incapables de fermer des boutons",
+      "Perte du contrôle de la vessie ou des selles",
+      "Des mains qui deviennent soudain maladroites, par exemple vous n’arrivez plus à boutonner un vêtement",
       "Signes d’un accident vasculaire cérébral : affaissement d’un côté du visage, incapacité de lever les deux bras et de les maintenir en l’air, ou élocution difficile ou peu claire."
     ],
     "seeDoctorSoon": [
       "Douleur soudaine et intense au cou ou douleur qui s’aggrave rapidement",
-      "Bras ou jambes qui semblent lourds ou faibles",
+      "Sensation de lourdeur ou de faiblesse dans les bras ou les jambes",
       "Douleur au cou ou au bras accompagnée de fourmillements dans un bras",
       "Douleur entre les omoplates",
       "Douleur ou raideur au cou qui ne s’est pas améliorée après quelques semaines ou qui s’aggrave lorsque vous bougez"
@@ -862,8 +862,8 @@
   "frozen-shoulder": {
     "name": "Épaule gelée (capsulite rétractile)",
     "symptomNotes": {
-      "shoulder-pain": "Peut-être pire la nuit",
-      "stiffness": "L’épaule est raide et difficile à soulever",
+      "shoulder-pain": "Peut être pire la nuit",
+      "stiffness": "L’épaule est raide et le bras est difficile à lever",
       "poor-sleep": "Les douleurs à l’épaule perturbent votre sommeil"
     },
     "signs": [
@@ -891,20 +891,20 @@
   "knee-osteoarthritis": {
     "name": "Arthrose du genou (gonarthrose)",
     "symptomNotes": {
-      "joint-pain": "Douleur au genou, perceptible en marchant et en montant ou descendant les escaliers et les pentes",
+      "joint-pain": "Douleur au genou, qui se fait sentir en marchant et en montant ou en descendant des escaliers ou des pentes",
       "stiffness": "Raideur après une période de repos ; la raideur matinale ne dure pas plus de 30 minutes",
       "joint-swelling": "Le genou peut enfler",
-      "knee-pain": "Douleur au genou, perceptible en marchant et en montant ou descendant les escaliers et les pentes"
+      "knee-pain": "Douleur au genou, qui se fait sentir en marchant et en montant ou en descendant des escaliers ou des pentes"
     },
     "signs": [
-      "Douleur au genou, raideur et difficulté à bouger ; cela fait le plus mal en marchant, en particulier dans les montées ou les descentes des pentes et des escaliers",
+      "Douleur au genou, raideur et difficulté à bouger ; la douleur est la plus forte à la marche, surtout pour monter ou descendre une pente ou des escaliers",
       "L’articulation est sensible au toucher et peut enfler, et vous pouvez entendre ou sentir un grincement lorsqu’elle bouge ; parfois le genou cède soudainement",
-      "Douleur et raideur après une période d’immobilité ; le matin, il n’y a pas de raideur ou cela ne dure pas plus de 30 minutes, et une raideur matinale qui dure plus longtemps peut indiquer une polyarthrite rhumatoïde",
+      "Douleur et raideur après une période d’immobilité ; le matin, il n’y a pas de raideur ou elle ne dure pas plus de 30 minutes, et une raideur matinale plus longue peut faire penser à une polyarthrite rhumatoïde",
       "Les symptômes peuvent aller et venir, en fonction de votre niveau d’activité et même de la météo.",
-      "Plus fréquent avec l’âge ; les femmes, les personnes obèses, les personnes ayant subi une blessure à l’articulation et les personnes ayant des antécédents familiaux courent un risque plus élevé."
+      "Plus fréquente avec l’âge ; les femmes, les personnes obèses, les personnes qui se sont blessées à l’articulation et celles qui ont des antécédents familiaux d’arthrose ont un risque plus élevé"
     ],
     "redFlags": [
-      "Douleur soudaine et intense au niveau d’une articulation, avec gonflement autour, changement de couleur de la peau et difficulté à la bouger, ou douleur articulaire accompagnée de fièvre ou sensation de chaud et de froid avec frissons : il peut s’agir d’une infection articulaire (arthrite septique)."
+      "Douleur soudaine et intense dans une articulation, avec un gonflement autour, un changement de couleur de la peau et une difficulté à la bouger, ou douleur articulaire avec de la fièvre ou une sensation de chaud et de froid avec des frissons : il peut s’agir d’une infection de l’articulation (arthrite septique)"
     ],
     "seeDoctorSoon": [
       "Des symptômes d’arthrose qui ne disparaissent pas"
@@ -935,21 +935,21 @@
   "gout": {
     "name": "Goutte",
     "symptomNotes": {
-      "joint-pain": "Douleurs articulaires soudaines et sévères, commençant souvent la nuit",
+      "joint-pain": "Douleur articulaire soudaine et intense, qui commence souvent la nuit",
       "foot-pain": "Le plus souvent à la base du gros orteil",
       "joint-swelling": "L’articulation est rouge, enflée et chaude, et très douloureuse au toucher",
       "knee-pain": "Le genou peut aussi devenir soudainement rouge, enflé et très douloureux",
       "red-swollen-skin": "La peau au-dessus de l’articulation est rouge, enflée et chaude"
     },
     "signs": [
-      "Douleurs articulaires sévères et soudaines, le plus souvent à la base du gros orteil, mais elles peuvent également se situer au niveau du pied, de la cheville, du genou, de la main, du poignet ou du coude.",
+      "Douleur articulaire soudaine et intense, le plus souvent à la base du gros orteil, mais elle peut aussi toucher le pied, la cheville, le genou, la main, le poignet ou le coude",
       "Commence souvent la nuit et la douleur ne cesse de s’aggraver",
       "L’articulation est rouge, enflée et chaude, et elle fait encore plus mal lorsque vous la bougez ou que quelque chose la touche.",
       "Sans traitement, une crise dure généralement 1 à 2 semaines",
-      "Une maladie accompagnée de fièvre, une consommation excessive d’alcool, une alimentation excessive, une déshydratation, une blessure aux articulations et certains médicaments peuvent déclencher une crise."
+      "Une maladie avec de la fièvre, trop d’alcool, un repas trop copieux, une déshydratation, une blessure à une articulation et certains médicaments peuvent déclencher une crise"
     ],
     "redFlags": [
-      "Des douleurs et gonflements articulaires qui s’aggravent, accompagnés d’une forte fièvre ou d’une sensation de chaud et de froid accompagnée de frissons, ou de nausées et d’une incapacité à manger : il peut s’agir d’une infection à l’intérieur de l’articulation.",
+      "Douleur et gonflement d’une articulation qui s’aggravent, avec une forte fièvre ou une sensation de chaud et de froid avec des frissons, ou avec des nausées et l’impossibilité de manger : il peut s’agir d’une infection à l’intérieur de l’articulation",
       "Une température supérieure à 38,3 °C, des frissons ou des symptômes graves tels qu’une faiblesse, des vomissements, une éruption cutanée ou un essoufflement."
     ],
     "seeDoctorSoon": [
@@ -977,20 +977,20 @@
   "plantar-fasciitis": {
     "name": "Fasciite plantaire (aponévrosite plantaire)",
     "symptomNotes": {
-      "foot-pain": "Douleur au talon et à la voûte plantaire, pire lorsque vous vous levez pour la première fois le matin ou que vous commencez à marcher après le repos",
-      "heel-pain": "Douleur au talon et à la voûte plantaire, pire lorsque vous vous levez pour la première fois le matin ou que vous commencez à marcher après le repos"
+      "foot-pain": "Douleur au talon et à la voûte plantaire, plus forte aux premiers pas le matin au lever, ou quand vous recommencez à marcher après un repos",
+      "heel-pain": "Douleur au talon et à la voûte plantaire, plus forte aux premiers pas le matin au lever, ou quand vous recommencez à marcher après un repos"
     },
     "signs": [
-      "Douleur au bas du pied, autour du talon et de la voûte plantaire",
+      "Douleur sous le pied, autour du talon et de la voûte plantaire",
       "La douleur est pire lorsque vous commencez à marcher après le réveil ou le repos, et s’atténue à mesure que vous vous déplacez.",
       "La douleur s’aggrave après une longue période de position debout, de marche ou de course et lorsque la plante du pied est étirée",
       "Plus probable si vous avez entre 40 et 60 ans, si vous êtes en surpoids, si vous venez de commencer à faire de l’exercice sur des surfaces dures ou si vous portez des chaussures avec un mauvais amorti ou un mauvais soutien."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Pas mieux après 2 semaines de traitement soi-même",
+      "Pas d’amélioration après 2 semaines de soins par vous-même",
       "Des picotements ou une perte de sensation dans le pied",
-      "Douleur aux pieds quand on est diabétique"
+      "Douleur au pied si vous êtes diabétique"
     ],
     "sources": [
       {
@@ -1011,18 +1011,18 @@
     "name": "Coude du tennisman (épicondylite latérale)",
     "symptomNotes": {
       "arm-hand-pain": "Douleur à l’extérieur du coude, pire en soulevant, en saisissant ou en tournant le poignet",
-      "poor-sleep": "Les cas graves peuvent perturber le sommeil"
+      "poor-sleep": "Dans les cas graves, la douleur peut perturber le sommeil"
     },
     "signs": [
       "Douleur à l’extérieur du coude ; l’avant-bras peut aussi faire mal",
       "Les cas légers provoquent une gêne uniquement lorsque vous utilisez le bras ; les cas graves provoquent une douleur constante qui perturbe le sommeil",
       "La douleur est pire lorsque vous soulevez, pliez le bras, saisissez ou tournez le poignet",
       "Le coude fait mal au toucher ou est légèrement enflé",
-      "Habituellement causé par la saisie et la torsion répétées du poignet et de l’avant-bras, comme en tapant à la machine, en utilisant une souris, en cousant, en utilisant un tournevis, en jouant au tennis ou en jouant d’un instrument."
+      "Le plus souvent dû à des gestes répétés de prise et de torsion du poignet et de l’avant-bras, par exemple en tapant au clavier, en utilisant une souris, en cousant, en utilisant un tournevis, en jouant au tennis ou d’un instrument"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Le coude fait toujours mal après au moins 2 semaines de repos et de soins personnels"
+      "Le coude fait toujours mal après au moins 2 semaines de repos et de soins par vous-même"
     ],
     "sources": [
       {
@@ -1058,8 +1058,8 @@
       "Maux de dos qui surviennent après un accident grave, comme un accident de voiture"
     ],
     "seeDoctorSoon": [
-      "Maux de dos accompagnés de fièvre, sensation de chaleur et de frissons, ou sensation de malaise général",
-      "Maux de dos soudains et sévères, ou qui s’aggravent rapidement",
+      "Maux de dos avec de la fièvre, une sensation de chaleur avec des frissons, ou une sensation de malaise général",
+      "Maux de dos soudains et intenses, ou qui s’aggravent rapidement",
       "Perte de poids inexpliquée, bosse dans le dos ou modification de la forme de votre dos",
       "Douleur qui ne s’atténue pas avec le repos ou qui s’aggrave la nuit ; douleur qui s’aggrave lorsque vous éternuez, toussez ou allez à la selle",
       "Pas mieux après quelques semaines de soins à domicile, ou la douleur se situe dans le haut du dos, entre les épaules plutôt que dans le bas du dos."
@@ -1082,10 +1082,10 @@
   "costochondritis": {
     "name": "Costochondrite",
     "symptomNotes": {
-      "chest-pain": "Douleur aiguë à l’avant ou sur le côté de la poitrine ; appuyer près du sternum ou sur les côtes fait mal, et c’est pire avec des respirations profondes et des mouvements du haut du corps"
+      "chest-pain": "Douleur vive à l’avant ou sur le côté de la poitrine ; appuyer à côté du sternum ou sur les côtes fait mal, et c’est pire quand on respire profondément ou qu’on bouge le haut du corps"
     },
     "signs": [
-      "Douleur aiguë à l’avant ou sur le côté de la poitrine",
+      "Douleur vive à l’avant ou sur le côté de la poitrine",
       "Pire lorsque vous bougez le haut du corps, vous allongez ou respirez profondément",
       "Appuyer au milieu de la poitrine ou sur les côtes fait mal",
       "Peut durer de quelques semaines à quelques mois"
@@ -1093,10 +1093,10 @@
     "redFlags": [
       "Douleur thoracique qui apparaît soudainement ou s’étend au bras, au cou ou à la mâchoire, ou sensation d’oppression dans la poitrine : il peut s’agir d’une crise cardiaque.",
       "Douleur thoracique avec difficulté à respirer, rythme cardiaque très rapide ou crachats de sang : il peut s’agir d’un caillot de sang dans le poumon (embolie pulmonaire)",
-      "Douleur soudaine et intense dans la poitrine ou dans le dos, donnant l’impression de déchirer l’intérieur, avec essoufflement ou difficulté à marcher, à voir ou à parler : il peut s’agir d’une déchirure de l’artère principale du corps (dissection aortique)."
+      "Douleur soudaine et intense dans la poitrine ou le dos, comme si quelque chose se déchirait à l’intérieur, avec un essoufflement ou une difficulté à marcher, à voir ou à parler : il peut s’agir d’une déchirure de la principale artère du corps (dissection aortique)"
     ],
     "seeDoctorSoon": [
-      "Même si vous pensez qu’il s’agit d’une costochondrite, consultez rapidement un médecin afin que des causes plus graves de douleurs thoraciques puissent être exclues en premier."
+      "Même si vous pensez qu’il s’agit d’une costochondrite, consultez rapidement un médecin pour écarter d’abord les causes plus graves de douleur thoracique"
     ],
     "sources": [
       {
@@ -1112,15 +1112,15 @@
   "migraine": {
     "name": "Migraine",
     "symptomNotes": {
-      "headache": "Souvent une douleur lancinante d’un côté de la tête qui s’aggrave lorsque l’on bouge, durant 4 heures à 3 jours ; la lumière et le son sont difficiles à supporter",
-      "blurred-vision": "Une attaque peut commencer par un panneau d’avertissement (aura) : lignes en zigzag ou feux clignotants.",
+      "headache": "Souvent une douleur qui bat (pulsatile) d’un côté de la tête et qui augmente quand on bouge, pendant 4 heures à 3 jours ; la lumière et le bruit sont difficiles à supporter",
+      "blurred-vision": "Une crise peut commencer par un signe d’alerte (aura) : lignes en zigzag ou éclairs lumineux",
       "numbness": "L’aura peut également être un engourdissement ou des fourmillements",
       "vertigo": "Certaines personnes ont des épisodes de vertige liés à la migraine (migraine vestibulaire). Ce n’est généralement pas une aura. La sensation que tout tourne ne fait partie de l’aura que dans une forme de migraine plus rare"
     },
     "signs": [
-      "Un mal de tête lancinant, qui peut être sévère, souvent d’un côté de la tête et pire lorsque vous bougez",
+      "Un mal de tête pulsatile, qui peut être intense, souvent d’un seul côté de la tête et aggravé quand vous bougez",
       "Une crise dure généralement de 4 heures à 3 jours",
-      "Se sentir ou être malade et être très sensible à la lumière et au son",
+      "Nausées ou vomissements, et grande sensibilité à la lumière et au bruit",
       "Certaines personnes ont des signes avant la crise (aura) : lignes en zigzag ou lumières qui clignotent, engourdissements ou fourmillements, étourdissements ou difficulté à parler. L’aura ne dure généralement pas plus de 1 heure"
     ],
     "redFlags": [
@@ -1129,15 +1129,15 @@
       "Perte de la vue, vision floue ou vision double",
       "Somnolence ou confusion",
       "Une crise de convulsions",
-      "Une forte fièvre accompagnée de signes de méningite, comme une raideur de la nuque ou une éruption cutanée qui ne s’estompe pas lorsque vous appuyez un verre contre celle-ci.",
+      "Une forte fièvre avec des signes de méningite, comme une raideur de la nuque ou des taches sur la peau qui ne s’effacent pas quand on appuie un verre dessus",
       "Faiblesse ou incapacité à bouger un bras ou une jambe, ou un côté du visage",
       "Un récent traumatisme crânien"
     ],
     "seeDoctorSoon": [
-      "Une attaque dure plus de 72 heures",
+      "Une crise dure plus de 72 heures",
       "L’aura dure plus de 1 heure",
       "Migraine pendant la grossesse ou peu après l’accouchement",
-      "Les crises sont graves, s’aggravent, durent plus longtemps que d’habitude ou surviennent plus d’une fois par semaine."
+      "Les crises sont intenses, s’aggravent, durent plus longtemps que d’habitude ou surviennent plus d’une fois par semaine"
     ],
     "sources": [
       {
@@ -1165,14 +1165,14 @@
   "tension-headache": {
     "name": "Mal de tête de tension (céphalée de tension)",
     "symptomNotes": {
-      "headache": "Douleur des deux côtés de la tête, comme une bande serrée autour de celle-ci ; pire quand le cuir chevelu est touché",
+      "headache": "Douleur des deux côtés de la tête, comme un bandeau serré ; pire quand on touche le cuir chevelu",
       "neck-pain": "Le cou peut aussi faire mal",
       "face-pain": "Le visage peut aussi faire mal"
     },
     "signs": [
       "Douleur des deux côtés de la tête, au visage ou au cou",
-      "On a l’impression d’avoir une pression sur la tête ou un bandeau serré qui la serre",
-      "La zone douloureuse peut être sensible et toucher le cuir chevelu aggrave la situation.",
+      "Impression de pression sur la tête, ou d’un bandeau qui la serre",
+      "La zone douloureuse peut être sensible au toucher, et toucher le cuir chevelu augmente la douleur",
       "Chaque épisode dure au moins 30 minutes et peut durer plusieurs jours",
       "Souvent lié au stress, au manque de sommeil et à la caféine ; prendre des analgésiques trop souvent ou pendant trop longtemps peut également provoquer des maux de tête"
     ],
@@ -1180,16 +1180,16 @@
       "Un mal de tête après un traumatisme crânien",
       "Un mal de tête soudain et extrêmement intense",
       "Difficultés soudaines à parler ou problèmes de mémoire",
-      "Perte de vue",
+      "Perte de la vue",
       "Somnolence ou confusion",
-      "Une forte fièvre accompagnée de signes de méningite, comme une raideur de la nuque ou une éruption cutanée qui ne s’estompe pas lorsque vous appuyez un verre contre celle-ci.",
-      "Un mal de tête avec un blanc rouge de l’oeil",
-      "Un mal de tête sévère avec engourdissement ou faiblesse dans un bras ou une jambe"
+      "Une forte fièvre avec des signes de méningite, comme une raideur de la nuque ou des taches sur la peau qui ne s’effacent pas quand on appuie un verre dessus",
+      "Un mal de tête avec le blanc de l’œil rouge",
+      "Un mal de tête intense avec un engourdissement ou une faiblesse dans un bras ou une jambe"
     ],
     "seeDoctorSoon": [
-      "Un mal de tête sévère avec douleur à la mâchoire en mangeant, une vision floue ou double, ou un cuir chevelu sensible",
-      "Des maux de tête plusieurs fois par semaine, ou des maux de tête sévères, que les analgésiques et les relaxants n’aident pas",
-      "Douleur lancinante d’un côté de la tête ou au niveau du front, ou maux de tête accompagnés de nausées, de vomissements ou de sensibilité à la lumière et au son : il peut s’agir d’une migraine ou d’un autre type de mal de tête."
+      "Un mal de tête intense avec une douleur à la mâchoire en mangeant, une vision floue ou double, ou un cuir chevelu douloureux au toucher",
+      "Des maux de tête plusieurs fois par semaine, ou des maux de tête intenses, que ni les antidouleurs ni la détente ne soulagent",
+      "Douleur qui bat (pulsatile) d’un côté de la tête ou au front, ou maux de tête avec des nausées, des vomissements ou une sensibilité à la lumière et au bruit : il peut s’agir d’une migraine ou d’un autre type de mal de tête"
     ],
     "sources": [
       {
@@ -1217,28 +1217,28 @@
   "stroke": {
     "name": "Accident vasculaire cérébral (AVC)",
     "symptomNotes": {
-      "facial-droop": "Un côté du visage s’affaisse ; la personne peut ne pas être capable de sourire",
+      "facial-droop": "Un côté du visage s’affaisse ; la personne n’arrive parfois plus à sourire",
       "weakness": "Faiblesse dans un bras ou un côté du corps ; la personne ne peut pas lever les deux bras en même temps",
       "numbness": "Engourdissement d’un côté du corps",
       "slurred-speech": "Troubles d’élocution ou difficulté à trouver les mots",
       "blurred-vision": "Vision floue ou perte de la vue d’un ou des deux yeux",
       "dizziness": "Vertiges ou chutes",
       "headache": "Un violent mal de tête",
-      "vertigo": "Rotation soudaine, perte d’équilibre ou chute",
-      "difficulty-swallowing": "La déglutition peut devenir difficile et la nourriture ou la boisson peut mal se passer."
+      "vertigo": "Impression soudaine que tout tourne, perte d’équilibre ou chute",
+      "difficulty-swallowing": "Avaler peut devenir difficile, et les aliments ou les boissons peuvent passer de travers (fausse route)"
     },
     "signs": [
-      "Visage : un côté du visage est tombant et la personne peut ne pas être capable de sourire",
-      "Bras : la personne ne peut pas lever complètement les deux bras et les y maintenir",
-      "Discours : discours trouble ou discours qui semble tronqué",
+      "Visage : un côté du visage s’est affaissé, et la personne n’arrive peut-être pas à sourire",
+      "Bras : la personne n’arrive pas à lever complètement les deux bras et à les garder levés",
+      "Parole : la personne articule mal ou ses paroles sont confuses",
       "Autres signes : faiblesse ou engourdissement d’un côté du corps, vision floue ou perte de la vue d’un ou des deux yeux, difficulté à trouver les mots",
-      "Autres signes : confusion, perte de mémoire, étourdissements ou chutes, maux de tête sévères, sensation ou nausée"
+      "Autres signes : confusion, perte de mémoire, étourdissements ou chutes, mal de tête intense, nausées ou vomissements"
     ],
     "redFlags": [
       "Un côté du visage s’affaisse et la personne ne peut pas sourire",
-      "La personne ne peut pas lever les deux bras et les maintenir là",
+      "La personne n’arrive pas à lever les deux bras et à les garder levés",
       "Paroles mal articulées ou incompréhensibles",
-      "Signes d’AVC à un moment quelconque des dernières 24 heures. Appelez les secours même si les signes ont disparu",
+      "Signes d’AVC à n’importe quel moment au cours des dernières 24 heures : appelez les secours même s’ils ont disparu",
       "Perte d’équilibre soudaine ou incapacité à tenir debout ou à marcher sans chanceler"
     ],
     "seeDoctorSoon": [],
@@ -1264,17 +1264,17 @@
   "trigeminal-neuralgia": {
     "name": "Névralgie du trijumeau",
     "symptomNotes": {
-      "face-pain": "Douleur soudaine et intense semblable à un choc électrique dans la moitié inférieure d’un côté du visage, durant quelques secondes à 2 minutes ; se laver le visage, manger, se brosser les dents ou une brise peut le déclencher"
+      "face-pain": "Douleur soudaine et intense, comme une décharge électrique, dans la moitié inférieure d’un côté du visage, pendant quelques secondes à 2 minutes ; se laver le visage, manger, se brosser les dents ou un courant d’air peut la déclencher"
     },
     "signs": [
-      "Généralement sur un seul côté du visage, souvent la moitié inférieure : douleur soudaine, aiguë et lancinante dans la mâchoire, les dents ou les gencives, ou douleur semblable à un choc électrique",
-      "Chaque attaque dure de quelques secondes à environ 2 minutes, commençant et s’arrêtant soudainement",
+      "En général d’un seul côté du visage, souvent dans sa moitié inférieure : douleur soudaine, vive et fulgurante dans la mâchoire, les dents ou les gencives, ou douleur comme une décharge électrique",
+      "Chaque crise dure de quelques secondes à environ 2 minutes, et commence et s’arrête brusquement",
       "Se déclenche souvent en touchant légèrement le visage, par exemple lorsque vous vous lavez, mangez ou vous brossez les dents ; une légère brise ou l’air d’un climatiseur peut également le déclencher, et parfois il n’y a pas de déclencheur",
-      "Plus fréquent chez les femmes que chez les hommes ; elle débute généralement entre 50 et 60 ans et est rare chez les adultes de moins de 40 ans"
+      "Plus fréquente chez les femmes que chez les hommes ; elle débute en général entre 50 et 60 ans et est rare chez les adultes de moins de 40 ans"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Consultez un médecin si vous avez souvent ou tout le temps mal au visage ; les analgésiques ordinaires peuvent ne pas fonctionner, et il est préférable de consulter d’abord un dentiste pour écarter un problème dentaire."
+      "Consultez un médecin si vous avez souvent ou tout le temps mal au visage ; les antidouleurs habituels peuvent ne pas soulager, et mieux vaut voir d’abord un dentiste pour écarter un problème dentaire"
     ],
     "sources": [
       {
@@ -1305,8 +1305,8 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Consultez rapidement un médecin si vous pensez avoir un zona ; les médicaments antiviraux fonctionnent mieux lorsqu’ils sont commencés dans les 3 jours suivant l’apparition de l’éruption cutanée et peuvent ne plus fonctionner après 3 jours.",
-      "L’éruption cutanée est sur vos yeux ou votre nez, ou votre vision change",
+      "Consultez rapidement un médecin si vous pensez avoir un zona ; les antiviraux sont plus efficaces s’ils sont commencés dans les 3 jours après l’apparition de l’éruption, et peuvent ne plus agir après 3 jours",
+      "L’éruption touche un œil ou le nez, ou votre vision change",
       "Vous êtes enceinte ; vous allaitez et l’éruption cutanée est présente sur votre sein ; votre système immunitaire est gravement affaibli, par exemple par la chimiothérapie ; ou vous avez 17 ans ou moins"
     ],
     "sources": [
@@ -1327,15 +1327,15 @@
   "postherpetic-neuralgia": {
     "name": "Douleur nerveuse après un zona (névralgie post-zostérienne)",
     "symptomNotes": {
-      "skin-band-pain": "Douleur douloureuse, brûlante ou aiguë à l’endroit où se trouvait l’éruption cutanée ; même un léger contact fait mal",
+      "skin-band-pain": "Douleur sourde, brûlante ou vive à l’endroit où se trouvait l’éruption ; même un léger contact fait mal",
       "itching": "La peau peut également démanger ou être engourdie"
     },
     "signs": [
       "La douleur est là où se trouvait l’éruption du zona ; cela commence souvent pendant que l’éruption cutanée est présente ou peu de temps après sa guérison, et chez quelques personnes, des semaines ou des mois plus tard",
-      "Douleur douloureuse, brûlante ou aiguë, qui peut être constante ou intermittente",
-      "La peau est très sensible à la douleur : un léger contact, une pression, de la chaleur ou du froid peuvent faire mal ; cela peut aussi démanger ou être engourdi",
+      "Douleur sourde, brûlante ou vive, constante ou intermittente",
+      "La peau est très sensible à la douleur : un léger contact, une pression, le chaud ou le froid peuvent faire mal ; elle peut aussi démanger ou être engourdie",
       "Cela s’améliore généralement lentement, sur une période allant de quelques mois à plus d’un an.",
-      "Plus probable si le zona était grave ou si l’éruption cutanée couvrait une grande surface, ainsi que chez les personnes âgées et les personnes souffrant de diabète ou d’un système immunitaire affaibli."
+      "Plus probable si le zona était grave ou si l’éruption couvrait une grande surface, ainsi que chez les personnes âgées, diabétiques ou dont les défenses immunitaires sont affaiblies"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -1359,20 +1359,20 @@
   "carpal-tunnel-syndrome": {
     "name": "Syndrome du canal carpien",
     "symptomNotes": {
-      "numbness": "Engourdissement ou picotement dans le pouce, l’index et le majeur, aggravés la nuit et atténués en secouant la main",
+      "numbness": "Engourdissement ou fourmillements dans le pouce, l’index et le majeur, pires la nuit et soulagés quand on secoue la main",
       "arm-hand-pain": "Douleurs dans les doigts, la main ou le bras",
       "weakness": "Un pouce faible et des difficultés à saisir",
-      "poor-sleep": "Réveillé la nuit par un engourdissement"
+      "poor-sleep": "Réveils la nuit à cause de l’engourdissement"
     },
     "signs": [
       "Engourdissements, picotements ou fourmillements, principalement au niveau du pouce, de l’index, du majeur et de la moitié de l’annulaire côté pouce ; les doigts, la main ou le bras peuvent également faire mal",
-      "Pire la nuit : vous pouvez vous réveiller avec une douleur brûlante et un engourdissement, et serrer la main ramène cette sensation.",
-      "Un pouce faible et des difficultés à saisir ; avec le temps, les muscles à la base du pouce peuvent s’affaiblir et dépérir",
-      "Plus probable si vous êtes en surpoids ou enceinte, si votre travail ou vos passe-temps impliquent de plier le poignet ou de le saisir fort à plusieurs reprises (par exemple en utilisant des outils vibrants), si vous souffrez d’arthrite ou de diabète, si un parent, un frère ou une sœur en est atteint ou si vous vous êtes blessé au poignet."
+      "Pire la nuit : vous pouvez vous réveiller avec une douleur brûlante et un engourdissement, et secouer la main fait revenir la sensibilité.",
+      "Un pouce faible et des difficultés à saisir les objets ; avec le temps, les muscles à la base du pouce peuvent s’affaiblir et fondre",
+      "Plus probable si vous êtes en surpoids ou enceinte, si votre travail ou vos loisirs vous font plier le poignet de façon répétée ou serrer fort (par exemple avec des outils qui vibrent), si vous avez de l’arthrite ou un diabète, si un parent, un frère ou une sœur en est atteint, ou si vous vous êtes blessé au poignet"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Les symptômes s’aggravent ou ne disparaissent pas, ou le traitement à domicile n’a pas aidé"
+      "Les symptômes s’aggravent ou ne disparaissent pas, ou les soins à la maison n’ont pas suffi"
     ],
     "sources": [
       {
@@ -1392,26 +1392,26 @@
   "bppv": {
     "name": "Vertige positionnel (vertige positionnel paroxystique bénin, VPPB)",
     "symptomNotes": {
-      "vertigo": "Rotation soudaine lorsque vous vous retournez, tournez la tête, vous penchez ou levez les yeux, durant quelques secondes à quelques minutes à chaque fois"
+      "vertigo": "Impression soudaine que tout tourne quand vous vous retournez dans le lit, tournez la tête, vous penchez ou levez la tête, pendant quelques secondes à quelques minutes chaque fois"
     },
     "signs": [
-      "Sensation soudaine que vous tournez ou que tout tourne autour de vous. Dans les cas les plus forts, vous avez du mal à garder l’équilibre",
+      "Sensation soudaine que vous tournez ou que tout tourne autour de vous ; dans les cas sévères, vous n’arrivez pas à tenir debout de façon stable",
       "Provoqué par un changement de position de la tête, comme tourner la tête sur l’oreiller au réveil, se retourner dans le lit, se pencher ou incliner la tête en arrière pour atteindre quelque chose de haut.",
       "Chaque épisode ne dure que quelques secondes à quelques minutes",
       "Peut s’accompagner de nausées ou de vomissements ; il ne provoque pas de perte auditive ni de bourdonnement dans les oreilles",
-      "Ce n’est généralement pas dangereux en soi, mais vous pouvez tomber lors d’une attaque, et une attaque en conduisant est dangereuse"
+      "Ce n’est en général pas dangereux en soi, mais vous pouvez tomber pendant une crise, et une crise au volant est dangereuse"
     ],
     "redFlags": [
       "Vertiges avec vision double ou perte de la vue",
       "Vertiges avec perte auditive",
       "Vertige avec difficulté à parler",
       "Vertiges avec faiblesse, engourdissement ou picotements dans les bras ou les jambes",
-      "La personne ne peut pas être réveillée"
+      "On n’arrive pas à réveiller la personne"
     ],
     "seeDoctorSoon": [
       "Vertige avec un mal de tête intense",
-      "Vertiges accompagnés de vomissements ou sensation de nausée",
-      "Vertiges accompagnés d’une température très élevée ou sensation de chaleur et de frissons"
+      "Vertiges avec vomissements, ou nausées très fortes",
+      "Vertiges avec une température très élevée, ou une sensation de chaleur avec des frissons"
     ],
     "sources": [
       {
@@ -1432,22 +1432,22 @@
     "name": "Paralysie de Bell (névrite faciale)",
     "symptomNotes": {
       "facial-droop": "Un côté du visage devient faible ou incapable de bouger en quelques jours ; l’œil est difficile à fermer",
-      "ear-pain": "La douleur derrière l’oreille survient souvent quelques heures à un jour ou deux avant que le visage ne s’affaisse",
+      "ear-pain": "Une douleur derrière l’oreille apparaît souvent quelques heures à un ou deux jours avant que le visage ne s’affaiblisse",
       "eye-irritation": "Un œil sec ou larmoyant",
-      "smell-taste-loss": "Perte de goût"
+      "smell-taste-loss": "Perte du goût"
     },
     "signs": [
-      "Un côté du visage devient faible ou complètement incapable de bouger, généralement après quelques jours",
+      "Un côté du visage devient faible ou complètement immobile, en général en l’espace de quelques jours",
       "La paupière ou le coin de la bouche s’affaisse et l’œil de ce côté est difficile à fermer",
-      "Bave, bouche sèche, perte de goût et yeux secs ou larmoyants",
-      "La douleur derrière l’oreille apparaît souvent en premier, quelques heures à un jour ou deux avant que le visage ne s’affaisse",
+      "Écoulement de salive, bouche sèche, perte du goût, et un œil sec ou qui larmoie",
+      "Une douleur derrière l’oreille apparaît souvent en premier, quelques heures à un jour ou deux avant que le visage ne s’affaiblisse",
       "La plupart des gens vont mieux dans les 6 mois ; certains prennent plus de temps"
     ],
     "redFlags": [
-      "Un côté du visage affaissé, une incapacité à lever les deux bras et à les maintenir là, ou des troubles de l’élocution : ceux-ci peuvent être les signes d’un accident vasculaire cérébral."
+      "Un côté du visage qui s’affaisse, une incapacité à lever les deux bras et à les garder levés, ou une parole mal articulée : ce peuvent être des signes d’accident vasculaire cérébral"
     ],
     "seeDoctorSoon": [
-      "Consultez rapidement un médecin si votre visage s’affaiblit ainsi ; le traitement fonctionne mieux s’il commence dans les 72 heures",
+      "Consultez rapidement un médecin si votre visage s’affaiblit ainsi ; le traitement est plus efficace s’il est commencé dans les 72 heures",
       "Consultez à nouveau un médecin si vos symptômes ne s’améliorent pas après 3 semaines"
     ],
     "sources": [
@@ -1468,23 +1468,23 @@
   "type-2-diabetes": {
     "name": "Diabète de type 2",
     "symptomNotes": {
-      "frequent-urination": "Faire pipi plus que d’habitude",
-      "itching": "Démangeaisons autour des organes génitaux ou muguet (infections à levures) qui reviennent sans cesse"
+      "frequent-urination": "Uriner plus que d’habitude",
+      "itching": "Démangeaisons autour des parties génitales, ou mycoses génitales qui reviennent sans cesse"
     },
     "signs": [
-      "Se sentir fatigué tout le temps, faire pipi plus que d’habitude et avoir toujours soif",
-      "Perdre du poids sans essayer",
-      "Vision floue, coupures et plaies qui guérissent lentement, démangeaisons autour du pénis ou du vagin, ou muguet qui revient sans cesse.",
-      "Tout le monde ne présente pas de symptômes, et ils peuvent apparaître lentement ; un test de glycémie est nécessaire pour le trouver",
+      "Fatigue permanente, besoin d’uriner plus que d’habitude et soif constante",
+      "Perte de poids sans raison",
+      "Vision floue, coupures et plaies qui cicatrisent lentement, démangeaisons autour du pénis ou du vagin, ou mycoses génitales qui reviennent sans cesse",
+      "Tout le monde n’a pas de symptômes, et ils peuvent apparaître lentement ; seule une analyse de la glycémie permet de le dépister",
       "Risque plus élevé : personnes d’origine chinoise, sud-asiatique ou africaine de plus de 25 ans, personnes blanches de plus de 40 ans, personnes dont un parent, un frère ou une sœur souffre de diabète de type 2, personnes en surpoids et inactives et personnes souffrant d’hypertension artérielle."
     ],
     "redFlags": [
-      "Soif et pipi abondant, accompagnés de confusion, de somnolence ou d’impossibilité de se réveiller (éventuellement état d’hyperglycémie hyperosmolaire, plus fréquent dans le diabète de type 2)",
-      "Soif et pipi abondant, accompagnés de douleurs au ventre, de nausées ou de vomissements, d’une respiration plus profonde et plus rapide que d’habitude, ou d’une haleine qui sent le fruit ou le dissolvant pour vernis à ongles (éventuellement acidocétose diabétique)",
+      "Grande soif et urines abondantes, avec une confusion, une somnolence, ou une personne impossible à réveiller (peut-être un état hyperosmolaire hyperglycémique, plus fréquent dans le diabète de type 2)",
+      "Grande soif et urines abondantes, avec un mal de ventre, des nausées ou des vomissements, une respiration plus profonde et plus rapide que d’habitude, ou une haleine qui sent le fruit ou le dissolvant pour vernis à ongles (peut-être une acidocétose diabétique)",
       "Si vous utilisez de l’insuline : un taux de cétones dans le sang supérieur à 3 mmol/L ou des cétones urinaires de 2+ ou plus"
     ],
     "seeDoctorSoon": [
-      "Vous pensez que vous ou votre enfant souffrez de diabète de type 2 ou que vous faites partie d’un groupe à haut risque.",
+      "Vous pensez que vous ou votre enfant pourriez avoir un diabète de type 2, ou vous faites partie d’un groupe à risque élevé",
       "Si vous utilisez de l’insuline : votre glycémie est élevée et ne diminue pas après la prise d’insuline ; vos cétones sanguines sont comprises entre 0,6 et 1,5 mmol/L et vous ne vous sentez pas bien ; ou vos cétones sanguines sont comprises entre 1,6 et 3 mmol/L, même si vous vous sentez bien"
     ],
     "sources": [
@@ -1517,9 +1517,9 @@
       "sweating": "Avoir trop chaud et transpirer beaucoup",
       "weight-loss": "Perdre du poids en mangeant plus",
       "fatigue": "Toujours fatigué, avec des muscles faibles",
-      "poor-sleep": "Nerveux, irritable et mal dormant",
+      "poor-sleep": "Nervosité, irritabilité et mauvais sommeil",
       "neck-swelling": "Gonflement à l’avant du cou",
-      "eye-irritation": "Yeux rouges, secs ou yeux exorbités"
+      "eye-irritation": "Yeux rouges et secs, ou yeux exorbités"
     },
     "signs": [
       "Palpitations, rythme cardiaque rapide ou irrégulier et mains tremblantes",
@@ -1533,7 +1533,7 @@
       "Une personne souffrant d’hyperthyroïdie devient confuse, présente un changement d’état mental ou tombe dans le coma."
     ],
     "seeDoctorSoon": [
-      "Vous présentez l’un des symptômes ou signes d’hyperactivité thyroïdienne ci-dessus (il peut être utile de noter vos symptômes pour les montrer au médecin)"
+      "Vous avez l’un des symptômes ou signes d’hyperthyroïdie ci-dessus (il peut être utile de noter vos symptômes pour les montrer au médecin)"
     ],
     "sources": [
       {
@@ -1556,8 +1556,8 @@
     "signs": [
       "Fatigue, manque d’énergie, essoufflement et palpitations",
       "Peau pâle et maux de tête",
-      "Moins fréquent : bourdonnements d’oreilles, changements de goût, démangeaisons cutanées, langue douloureuse, perte de cheveux, difficulté à avaler, plaies aux commissures de la bouche, ongles en forme de cuillère et envie de glace, de papier ou d’autres choses qui ne sont pas de la nourriture.",
-      "Causes courantes : règles abondantes, grossesse et saignements de l’estomac ou de l’intestin (qui peuvent être causés par des analgésiques tels que l’ibuprofène ou l’aspirine, des ulcères d’estomac, une inflammation de l’intestin ou du tube alimentaire, des hémorroïdes ou des tumeurs de l’estomac ou de l’intestin)"
+      "Moins fréquent : bourdonnements d’oreilles, goût modifié, démangeaisons, langue douloureuse, chute de cheveux, difficulté à avaler, petites plaies aux coins de la bouche, ongles creusés en cuillère, et envie de croquer des glaçons, du papier ou d’autres choses qui ne sont pas des aliments",
+      "Causes fréquentes : règles abondantes, grossesse, et saignements de l’estomac ou de l’intestin (qui peuvent venir d’antidouleurs comme l’ibuprofène ou l’aspirine, d’ulcères de l’estomac, d’une inflammation de l’intestin ou de l’œsophage, d’hémorroïdes, ou de tumeurs de l’estomac ou de l’intestin)"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -1581,26 +1581,26 @@
   "acute-otitis-media": {
     "name": "Infection de l’oreille moyenne (otite moyenne aiguë)",
     "symptomNotes": {
-      "ear-pain": "Douleur et sensation de blocage à l’intérieur de l’oreille, éventuellement avec sortie de liquide ; les bébés et les tout-petits se frottent ou tirent sur leurs oreilles",
+      "ear-pain": "Douleur et sensation d’oreille bouchée, parfois avec un écoulement de liquide ; les bébés et les jeunes enfants se frottent l’oreille ou tirent dessus",
       "hearing-loss": "Difficulté à entendre"
     },
     "signs": [
-      "Douleur à l’intérieur de l’oreille, avec une sensation de pression ou de blocage dans l’oreille",
+      "Douleur à l’intérieur de l’oreille, avec une sensation de pression ou d’oreille bouchée",
       "Fièvre et difficulté à entendre",
-      "Liquide sortant de l’oreille",
-      "Les bébés et les jeunes enfants peuvent se frotter ou tirer l’oreille, ne pas réagir à certains sons, être irritables, refuser de se nourrir ou continuer à perdre l’équilibre en marchant.",
-      "S’accompagne souvent d’un rhume et est plus fréquent chez les enfants"
+      "Écoulement de liquide par l’oreille",
+      "Les bébés et les jeunes enfants peuvent se frotter l’oreille ou tirer dessus, ne pas réagir à certains sons, être grognons, refuser de téter ou de manger, ou perdre souvent l’équilibre en marchant",
+      "S’accompagne souvent d’un rhume et touche surtout les enfants"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Se sentir généralement mal",
+      "Sensation de malaise général",
       "Une température très élevée ou une sensation de chaleur et de frissons",
       "Gonflement autour de l’oreille",
-      "Liquide sortant de l’oreille",
+      "Écoulement de liquide par l’oreille",
       "Modifications de l’audition ou nouvelle perte auditive",
-      "Nausées, vomissements ou étourdissements, ou très mal de gorge",
+      "Nausées, vomissements ou étourdissements, ou un très fort mal de gorge",
       "Un enfant de moins de 1 an avec des douleurs aux deux oreilles",
-      "Vous souffrez de diabète, d’une maladie cardiaque, pulmonaire, rénale ou du système nerveux, ou d’un système immunitaire affaibli."
+      "Vous avez du diabète, une maladie du cœur, des poumons, des reins ou du système nerveux, ou des défenses immunitaires affaiblies"
     ],
     "sources": [
       {
@@ -1624,15 +1624,15 @@
   "tonsillitis": {
     "name": "Angine aiguë (amygdalite aiguë)",
     "symptomNotes": {
-      "sore-throat": "Amygdales rouges et enflées, éventuellement avec des taches de pus ou des taches blanches",
-      "neck-swelling": "Glandes enflées et douloureuses dans le cou"
+      "sore-throat": "Amygdales rouges et gonflées, parfois avec des points de pus ou des plaques blanches",
+      "neck-swelling": "Ganglions gonflés et douloureux dans le cou"
     },
     "signs": [
       "Un mal de gorge et des difficultés à avaler",
-      "Amygdales rouges et enflées, éventuellement avec des taches de pus ou des taches blanches",
-      "Fièvre, maux de tête, toux, maux d’oreilles, sensation ou nausée et fatigue",
-      "Glandes enflées et douloureuses dans le cou et mauvaise haleine",
-      "L’amélioration s’améliore généralement en 3 à 4 jours, mais cela peut prendre plus de temps"
+      "Amygdales rouges et gonflées, parfois avec des points de pus ou des plaques blanches",
+      "Fièvre, mal de tête, toux, mal d’oreille, nausées ou vomissements, et fatigue",
+      "Ganglions gonflés et douloureux dans le cou, et mauvaise haleine",
+      "S’améliore en général en 3 à 4 jours, mais peut prendre plus longtemps"
     ],
     "redFlags": [
       "Mal de gorge très intense qui s’aggrave vite",
@@ -1664,23 +1664,23 @@
     "symptomNotes": {
       "face-pain": "Douleur dans les joues, autour des yeux ou au front, sensible à la pression. Elle est plus forte quand on s’allonge ou se penche en avant",
       "nasal-congestion": "Mucus jaune ou vert",
-      "hearing-loss": "Une sensation de plénitude dans les oreilles"
+      "hearing-loss": "Sensation d’oreilles bouchées"
     },
     "signs": [
-      "Douleur et gonflement des joues, autour des yeux ou du front, qui font mal à la pression",
-      "Un nez bouché ou qui coule avec du mucus jaune ou vert et un odorat réduit",
-      "Peut s’accompagner de fièvre, de maux de tête, de maux de dents, de mauvaise haleine, de toux ou d’une sensation de plénitude dans les oreilles",
+      "Douleur et gonflement au niveau des joues, autour des yeux ou du front, qui font mal quand on appuie",
+      "Nez bouché ou qui coule, avec des sécrétions jaunes ou vertes, et odorat diminué",
+      "Peut s’accompagner de fièvre, de mal de tête, de mal de dents, de mauvaise haleine, de toux ou d’une sensation d’oreilles bouchées",
       "Les maux de tête et les douleurs au visage peuvent s’aggraver lorsque vous vous allongez ou vous penchez en avant.",
-      "Cela disparaît généralement tout seul dans les 4 semaines"
+      "Elle guérit en général toute seule en 4 semaines"
     ],
     "redFlags": [
       "Rougeur et gonflement marqués autour des yeux ou modifications de la vision",
-      "Un mal de tête sévère avec confusion"
+      "Un mal de tête intense avec une confusion"
     ],
     "seeDoctorSoon": [
-      "Je me sens très mal",
-      "Les analgésiques n’aident pas ou les symptômes s’aggravent",
-      "Un système immunitaire affaibli, par exemple lors d’une chimiothérapie"
+      "Vous vous sentez très mal",
+      "Les antidouleurs ne soulagent pas, ou les symptômes s’aggravent",
+      "Vous avez des défenses immunitaires affaiblies, par exemple pendant une chimiothérapie"
     ],
     "sources": [
       {
@@ -1700,18 +1700,18 @@
   "acute-angle-closure-glaucoma": {
     "name": "Glaucome aigu par fermeture de l’angle",
     "symptomNotes": {
-      "eye-pain": "Douleur oculaire soudaine et intense ; la zone autour de l’œil fait mal à appuyer",
-      "blurred-vision": "Anneaux de couleur arc-en-ciel autour des lumières ; la vision peut chuter soudainement"
+      "eye-pain": "Douleur à l’œil soudaine et intense ; la zone autour de l’œil fait mal quand on appuie",
+      "blurred-vision": "Halos colorés, comme un arc-en-ciel, autour des lumières ; la vue peut baisser brutalement"
     },
     "signs": [
-      "Douleur oculaire soudaine et intense et œil rouge ; la zone autour de l’œil fait mal à appuyer",
-      "Vision floue et anneaux de couleur arc-en-ciel autour des lumières vives ; la vision peut chuter soudainement",
+      "Douleur à l’œil soudaine et intense, et œil rouge ; la zone autour de l’œil fait mal quand on appuie",
+      "Vision floue et halos colorés, comme un arc-en-ciel, autour des lumières vives ; la vue peut baisser brutalement",
       "Maux de tête, nausées et vomissements",
       "Sans traitement rapide, une crise aiguë peut entraîner une perte totale de la vue en 2 à 3 heures.",
-      "Le glaucome chronique ne provoque généralement aucun symptôme et est généralement détecté lors d’un examen de la vue de routine."
+      "Le glaucome chronique ne donne en général aucun symptôme et est surtout découvert lors d’un examen de la vue de routine"
     ],
     "redFlags": [
-      "Douleur soudaine à l’œil, œil rouge, vue trouble, halos colorés autour des lumières, mal de tête, ou nausées et vomissements. Ne prenez pas le volant pour aller à l’hôpital"
+      "Douleur soudaine à l’œil, œil rouge, vision trouble, halos colorés autour des lumières, mal de tête, ou nausées et vomissements ; ne prenez pas le volant vous-même pour aller à l’hôpital"
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -1732,10 +1732,10 @@
   "conjunctivitis": {
     "name": "Œil rouge (conjonctivite)",
     "symptomNotes": {
-      "eye-irritation": "Yeux irritants et larmoyants, granuleux, avec écoulement collant aux cils"
+      "eye-irritation": "Yeux qui démangent et qui larmoient, avec une sensation de sable, et des sécrétions qui collent aux cils"
     },
     "signs": [
-      "Yeux rouges qui brûlent ou sont granuleux",
+      "Yeux rouges qui brûlent ou qui grattent comme s’il y avait du sable dedans",
       "Écoulement ressemblant à du pus qui colle aux cils, avec des yeux larmoyants et qui démangent",
       "Affecte généralement les deux yeux",
       "La douleur oculaire n’est pas un signe habituel de conjonctivite ; la douleur peut signifier un problème oculaire plus grave"
@@ -1744,9 +1744,9 @@
     "seeDoctorSoon": [
       "Douleur oculaire",
       "Sensibilité à la lumière",
-      "Modifications de la vision, comme voir des lignes ondulées ou des lumières clignotantes",
-      "Yeux très rouges (un ou les deux)",
-      "Un bébé de moins de 30 jours a les yeux rouges avec des écoulements collants"
+      "Modifications de la vision, par exemple vous voyez des lignes ondulées ou des éclairs lumineux",
+      "Un œil ou les deux très rouges",
+      "Un bébé de moins de 30 jours a un œil rouge avec des sécrétions collantes"
     ],
     "sources": [
       {
@@ -1766,7 +1766,7 @@
   "dysmenorrhea": {
     "name": "Règles douloureuses (dysménorrhée)",
     "symptomNotes": {
-      "menstrual-pain": "Des crampes qui reviennent par vagues dans le bas du ventre pendant les règles. La douleur peut être vive ou sourde et ne dure généralement pas plus de 3 jours",
+      "menstrual-pain": "Des crampes dans le bas du ventre, qui viennent par vagues au moment des règles. La douleur peut être vive ou sourde et ne dure en général pas plus de 3 jours",
       "low-back-pain": "Peut se propager au bas du dos et aux cuisses"
     },
     "signs": [
@@ -1774,15 +1774,15 @@
       "Crampes douloureuses dans le bas du ventre qui surviennent par vagues et peuvent se propager au bas du dos et aux cuisses.",
       "Cela peut être une douleur aiguë ou une douleur sourde",
       "Ne dure généralement pas plus de 3 jours et peut gêner les activités quotidiennes",
-      "L’endométriose, l’adénomyose, les fibromes, la maladie inflammatoire pelvienne et le DIU (spiral), en particulier dans les 3 à 6 premiers mois suivant sa pose, peuvent également provoquer des douleurs menstruelles."
+      "L’endométriose, l’adénomyose, les fibromes, l’infection génitale haute (maladie inflammatoire pelvienne) et le stérilet (DIU), surtout dans les 3 à 6 premiers mois après sa pose, peuvent aussi provoquer des règles douloureuses"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Douleurs pelviennes ou douleurs menstruelles très intenses ou pires que d’habitude, et les analgésiques ne soulagent pas",
+      "Douleurs pelviennes ou douleurs de règles très fortes ou plus fortes que d’habitude, que les antidouleurs ne soulagent pas",
       "Les règles deviennent plus douloureuses, plus abondantes ou irrégulières",
       "Saignement entre les règles",
       "Un ventre gonflé, une perte d’appétit ou une perte de poids inexpliquée",
-      "Douleur pendant les rapports sexuels, en faisant pipi ou en allant à la selle"
+      "Douleur pendant les rapports sexuels, en urinant ou en allant à la selle"
     ],
     "sources": [
       {
@@ -1802,21 +1802,21 @@
   "obstructive-sleep-apnoea": {
     "name": "Apnée obstructive du sommeil",
     "symptomNotes": {
-      "snoring": "Ronflement très fort ; la respiration s’arrête et reprend pendant le sommeil, avec des halètements ou des étouffements au réveil",
-      "poor-sleep": "Se réveiller souvent la nuit, généralement sans le savoir",
+      "snoring": "Ronflement très fort ; la respiration s’arrête et reprend pendant le sommeil, la personne halète ou se réveille en s’étouffant",
+      "poor-sleep": "Réveils fréquents la nuit, le plus souvent sans s’en rendre compte",
       "headache": "Un mal de tête au réveil le matin"
     },
     "signs": [
-      "La respiration s’arrête et reprend pendant le sommeil, avec des halètements, des reniflements ou des étouffements au réveil",
+      "La respiration s’arrête puis reprend pendant le sommeil, avec des halètements, des ronflements brusques ou des réveils avec une sensation d’étouffement",
       "Ronflements très bruyants et réveils fréquents la nuit",
-      "Très somnolence pendant la journée, difficultés de concentration, sautes d’humeur et maux de tête au réveil le matin",
-      "Souvent, les gens ne savent pas qu’ils se réveillent plusieurs fois pendant la nuit ; c’est généralement remarqué par quelqu’un qui vit avec eux",
-      "Plus fréquent chez les personnes en surpoids, qui ont un cou épais, qui sont plus âgées, qui ont des antécédents familiaux, qui boivent de l’alcool, qui fument, qui ont de grosses amygdales ou végétations adénoïdes ou qui dorment sur le dos."
+      "Forte envie de dormir pendant la journée, difficultés de concentration, sautes d’humeur et mal de tête au réveil le matin",
+      "Souvent, les personnes ne savent pas qu’elles se sont réveillées de nombreuses fois dans la nuit ; c’est en général quelqu’un qui vit avec elles qui le remarque",
+      "Plus fréquente chez les personnes en surpoids, qui ont un cou large, plus âgées, qui ont des antécédents familiaux, qui boivent de l’alcool, qui fument, qui ont de grosses amygdales ou de grosses végétations, ou qui dorment sur le dos"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Votre respiration s’arrête et redémarre pendant votre sommeil, ou vous faites des bruits de halètement ou d’étouffement (cela aide d’amener quelqu’un qui vous a vu dormir au rendez-vous)",
-      "Vous vous sentez toujours très somnolent pendant la journée"
+      "Votre respiration s’arrête et reprend pendant le sommeil, ou vous faites des bruits comme si vous suffoquiez ou vous étouffiez (il est utile de venir au rendez-vous avec quelqu’un qui vous a vu dormir)",
+      "Vous avez toujours très sommeil dans la journée"
     ],
     "sources": [
       {
@@ -1837,12 +1837,12 @@
     "name": "Lésion musculaire du haut ou du milieu du dos",
     "symptomNotes": {
       "upper-back-pain": "Douleur entre les omoplates ou au milieu du dos, souvent accompagnée de raideur",
-      "stiffness": "Un dos raide avec des muscles tendus ou spasmés"
+      "stiffness": "Un dos raide, avec des muscles contractés ou pris de spasmes"
     },
     "signs": [
       "Les maux de dos sont très courants ; une cause fréquente est une blessure telle qu’une élongation musculaire",
       "Il peut y avoir une raideur, des spasmes musculaires ou un gonflement du dos.",
-      "Souvent, il n’y a pas de cause claire ; la situation s’améliore généralement d’elle-même en quelques semaines, mais peut durer plus longtemps ou réapparaître sans cesse."
+      "Souvent, il n’y a pas de cause claire ; la douleur s’améliore en général d’elle-même en quelques semaines, mais elle peut durer plus longtemps ou revenir régulièrement"
     ],
     "redFlags": [
       "Maux de dos avec douleur, picotements, faiblesse ou engourdissement dans les deux jambes",
@@ -1853,9 +1853,9 @@
       "Maux de dos qui surviennent après un accident grave, comme un accident de voiture"
     ],
     "seeDoctorSoon": [
-      "Maux de dos accompagnés de fièvre, sensation de chaleur et de frissons, ou sensation de malaise général",
-      "Maux de dos soudains et sévères, ou qui s’aggravent rapidement",
-      "Douleur en haut du dos entre les épaules : la douleur à cet endroit doit être vérifiée par un médecin pour des causes autres que musculaires",
+      "Maux de dos avec de la fièvre, une sensation de chaleur avec des frissons, ou une sensation de malaise général",
+      "Maux de dos soudains et intenses, ou qui s’aggravent rapidement",
+      "Douleur en haut du dos, entre les épaules : à cet endroit, un médecin doit rechercher une cause autre que musculaire",
       "Perte de poids inexpliquée, bosse dans le dos ou modification de la forme de votre dos",
       "Douleur qui ne s’atténue pas avec le repos ou qui s’aggrave la nuit ; douleur qui s’aggrave lorsque vous éternuez, toussez ou allez à la selle",
       "Pas d’amélioration après quelques semaines de soins à domicile, ou la douleur vous empêche de faire les choses du quotidien"
@@ -1874,12 +1874,12 @@
   "ankylosing-spondylitis": {
     "name": "Spondylarthrite ankylosante (spondyloarthrite axiale)",
     "symptomNotes": {
-      "low-back-pain": "Pire le matin et le soir et peut vous réveiller ; soulage avec l’exercice, pas avec le repos",
+      "low-back-pain": "Pire le matin et la nuit, et peut vous réveiller ; soulagée par l’exercice, pas par le repos",
       "stiffness": "Un dos raide, pire le matin",
       "leg-pain": "Douleur autour des fesses",
       "foot-pain": "Douleur sous le talon ou à l’arrière du talon (tendon d’Achille)",
-      "joint-pain": "Douleur, gonflement et chaleur dans les articulations telles que les hanches et les genoux, douloureux pour bouger",
-      "chest-pain": "Douleur à l’endroit où les côtes rejoignent le sternum ; les respirations profondes peuvent être difficiles",
+      "joint-pain": "Douleur, gonflement et chaleur dans des articulations comme les hanches et les genoux, qui font mal quand on les bouge",
+      "chest-pain": "Douleur là où les côtes rejoignent le sternum ; respirer profondément peut être difficile",
       "fatigue": "Fatigue extrême",
       "red-eye": "Le devant de l’œil est rouge et enflé (iritis)",
       "knee-pain": "Le genou peut être douloureux, enflé et chaud",
@@ -1889,13 +1889,13 @@
       "Cela commence généralement entre 18 et 40 ans",
       "Les symptômes se développent généralement lentement sur des mois ou des années et peuvent apparaître et disparaître ; pour certaines personnes, ils s’améliorent, pour d’autres, ils empirent",
       "Les maux de dos et les raideurs sont les principaux symptômes ; elle peut également affecter les articulations telles que les hanches et les genoux, ainsi que les endroits où les tendons s’attachent aux os, comme le talon et le devant de la poitrine.",
-      "L’iritis, le psoriasis ou les maladies inflammatoires de l’intestin surviennent souvent à côté.",
-      "La cause n’est pas connue ; il est lié à une variante génétique appelée HLA-B27",
-      "Dans les cas graves, la colonne vertébrale peut fusionner et se raidir, ce qui peut entraîner de l’ostéoporose et des fractures de la colonne vertébrale."
+      "Une iritis, un psoriasis ou une maladie inflammatoire de l’intestin l’accompagnent souvent",
+      "La cause n’est pas connue ; la maladie est liée à une variante d’un gène appelée HLA-B27",
+      "Dans les cas graves, les vertèbres peuvent se souder et la colonne se raidir, et une ostéoporose et des fractures de la colonne vertébrale peuvent suivre"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Maux de dos et raideurs qui ne disparaissent pas ou reviennent sans cesse, surtout s’ils s’aggravent le matin et s’améliorent avec l’exercice."
+      "Maux de dos et raideurs qui ne disparaissent pas ou reviennent sans cesse, surtout s’ils sont plus forts le matin et diminuent avec l’exercice"
     ],
     "sources": [
       {
@@ -1923,10 +1923,10 @@
       "low-back-pain": "Des maux de dos qui ne s’améliorent pas après quelques semaines"
     },
     "signs": [
-      "L’ostéoporose fragilise les os, de sorte qu’une chute ou une blessure mineure peut en briser un ; c’est souvent le premier signe de l’ostéoporose",
-      "De petites fractures dans les os de la colonne vertébrale peuvent provoquer des maux de dos, un dos courbé ou voûté et un raccourcissement.",
+      "L’ostéoporose rend les os fragiles : une petite chute ou un petit choc peut suffire à casser un os ; c’est souvent le premier signe de l’ostéoporose",
+      "De petites fractures des vertèbres peuvent provoquer des douleurs dans le dos, un dos courbé ou voûté et une perte de taille",
       "De nombreuses personnes atteintes d’ostéoporose ne présentent aucun symptôme",
-      "Plus probable chez les personnes âgées, les femmes après la ménopause, les personnes dont un parent souffre d’ostéoporose, les personnes prenant des comprimés de stéroïdes pendant une longue période, les fumeurs, les gros buveurs et les personnes ayant un poids insuffisant ou un faible taux de calcium ou de vitamine D."
+      "Plus probable chez les personnes âgées, les femmes après la ménopause, les personnes dont un parent a eu de l’ostéoporose, les personnes qui prennent des corticoïdes en comprimés pendant longtemps, les fumeurs, les gros buveurs et les personnes trop maigres ou qui manquent de calcium ou de vitamine D"
     ],
     "redFlags": [
       "Douleur intense après une chute ou une blessure",
@@ -1935,7 +1935,7 @@
     "seeDoctorSoon": [
       "Une chute ou une blessure récente et la douleur ne s’améliore pas",
       "Des maux de dos qui ne s’améliorent pas après quelques semaines",
-      "Votre colonne vertébrale est devenue courbée, votre posture est courbée ou vous êtes devenu plus court"
+      "Votre colonne s’est courbée, vous vous tenez voûté ou vous avez perdu de la taille"
     ],
     "sources": [
       {
@@ -1955,15 +1955,15 @@
   "intercostal-neuralgia": {
     "name": "Névralgie intercostale",
     "symptomNotes": {
-      "skin-band-pain": "Douleur dans une bande qui s’enroule autour de la poitrine ou du ventre le long d’une côte",
+      "skin-band-pain": "Douleur en bande qui fait le tour de la poitrine ou du ventre, le long d’une côte",
       "chest-pain": "Douleur dans la paroi thoracique d’un côté, pire lorsque vous toussez, éternuez ou respirez",
       "upper-back-pain": "La douleur peut être ressentie dans le dos ou l’omoplate",
-      "numbness": "Engourdissement ou picotement dans la zone douloureuse de la peau"
+      "numbness": "Engourdissement ou picotements dans la zone de peau douloureuse"
     },
     "signs": [
-      "Douleur provenant d’un nerf blessé ou irrité entre les côtes, souvent dans une bande autour de la poitrine ou du ventre",
-      "La douleur peut être aiguë, douloureuse, brûlante, lancinante ou se propager le long de la côte ; ça peut être constant ou aller et venir",
-      "La toux, les éternuements, les sauts et la respiration aggravent la situation.",
+      "Douleur due à un nerf blessé ou irrité entre les côtes, souvent en bande autour de la poitrine ou du ventre",
+      "La douleur peut être vive, sourde, brûlante, en coup de poignard, ou s’étendre le long de la côte ; elle peut être permanente ou aller et venir",
+      "La toux, les éternuements, les sauts et la respiration l’aggravent",
       "Causes courantes : chirurgie thoracique, zona, blessure, drain thoracique ou chirurgie mammaire ; une grossesse, un nerf coincé, une infection ou une inflammation peuvent également en être la cause",
       "La douleur peut persister longtemps après la guérison de la cause initiale"
     ],
@@ -1971,8 +1971,8 @@
       "Douleur dans la poitrine ou dans le haut du dos avec difficulté respiratoire soudaine, rythme cardiaque très rapide ou évanouissement : il peut s’agir d’un caillot de sang dans le poumon (embolie pulmonaire)"
     ],
     "seeDoctorSoon": [
-      "Douleur thoracique pour la première fois : demandez à un médecin d’exclure d’abord les problèmes cardiaques et pulmonaires",
-      "Une éruption cutanée ou des cloques sur le côté douloureux : il peut s’agir d’un zona, et plus tôt cela sera constaté, mieux ce sera."
+      "Première douleur thoracique : faites d’abord écarter par un médecin un problème cardiaque ou pulmonaire",
+      "Une plaque de boutons ou de cloques du côté douloureux : il peut s’agir d’un zona, et plus vite un médecin l’examine, mieux c’est"
     ],
     "sources": [
       {
@@ -1997,20 +1997,20 @@
       "headache": "Parfois avec mal de tête"
     },
     "signs": [
-      "Les muscles du cou provoquent des spasmes ou des crampes, provoquant des douleurs et des raideurs ; la tête peut être tirée d’un côté",
-      "Causes courantes : le cou reste coincé dans une position inconfortable pendant le sommeil, reste assis inconfortablement pendant une longue période (par exemple lors d’un vol) ou une légère tension d’un muscle du cou",
+      "Les muscles du cou se contractent en spasme ou en crampe, ce qui cause douleur et raideur ; la tête peut être tirée d’un côté",
+      "Causes fréquentes : le cou est resté dans une mauvaise position pendant le sommeil, une position assise inconfortable pendant longtemps (par exemple en avion), ou un petit étirement d’un muscle du cou",
       "Elle est fréquente chez les jeunes et n’est généralement pas liée à une blessure antérieure au cou.",
       "Cela s’améliore généralement en 7 à 10 jours"
     ],
     "redFlags": [
-      "De la fièvre, ou encore un mal de gorge, des difficultés à avaler ou une bave plus importante que d’habitude",
+      "De la fièvre, ou aussi un mal de gorge, une difficulté à avaler ou une salivation qui coule plus que d’habitude",
       "Difficulté à respirer"
     ],
     "seeDoctorSoon": [
       "Changements de vision",
       "Modifications de la sensation ou du mouvement des bras ou des jambes, comme un engourdissement, des fourmillements, un bras froid ou une faiblesse",
       "Douleur qui s’aggrave ou ne s’améliore pas après 7 à 10 jours",
-      "Les analgésiques n’aident pas"
+      "Les antidouleurs ne soulagent pas"
     ],
     "sources": [
       {
@@ -2030,18 +2030,18 @@
   "coccydynia": {
     "name": "Douleur au coccyx (coccygodynie)",
     "symptomNotes": {
-      "tailbone-pain": "Douleur et sensibilité à la base de la colonne, juste au-dessus des fesses. C’est pire quand on est assis, quand on s’assoit ou se relève, quand on se penche en avant ou quand on va à la selle"
+      "tailbone-pain": "Douleur à la base de la colonne, juste au-dessus des fesses, qui fait mal quand on appuie. C’est pire quand on est assis, quand on s’assoit ou se relève, quand on se penche en avant ou quand on va à la selle"
     },
     "signs": [
-      "La douleur est généralement sourde et douloureuse, avec des douleurs aiguës occasionnelles.",
+      "La douleur est en général sourde, avec parfois des douleurs vives",
       "La douleur s’aggrave quand on est assis, qu’on s’assoit ou se relève, qu’on se penche en avant ou qu’on va à la selle. Elle peut gêner le sommeil et la vie de tous les jours",
       "Causes fréquentes : grossesse et accouchement, chute sur le coccyx, longues périodes de conduite ou de vélo, mauvaise posture, surpoids ou insuffisance pondérale et articulation trop lâche ou trop raide ; parfois aucune cause n’est trouvée",
       "Cela peut s’améliorer après quelques semaines, mais cela dure parfois plus longtemps"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Pas mieux après quelques semaines de soins à domicile",
-      "La douleur affecte votre vie quotidienne",
+      "Pas d’amélioration après quelques semaines de soins à la maison",
+      "La douleur gêne votre vie quotidienne",
       "Une température élevée accompagnée de douleurs au coccyx et de douleurs ailleurs, comme dans le ventre ou le bas du dos"
     ],
     "sources": [
@@ -2059,7 +2059,7 @@
     "name": "Embolie pulmonaire",
     "symptomNotes": {
       "shortness-of-breath": "Difficulté soudaine à respirer",
-      "chest-pain": "Pire quand tu inspires",
+      "chest-pain": "Pire quand vous inspirez",
       "upper-back-pain": "Douleur dans le haut du dos",
       "cough": "Cracher du sang",
       "palpitations": "Un rythme cardiaque très rapide",
@@ -2068,7 +2068,7 @@
     "signs": [
       "Cela se produit généralement lorsqu’un caillot sanguin provenant de la jambe (thrombose veineuse profonde) se détache et bloque un vaisseau sanguin dans les poumons.",
       "Les personnes hospitalisées pour d’autres pathologies et les personnes assises immobiles lors d’un voyage en avion, en train ou en voiture de 4 heures ou plus sont plus susceptibles d’avoir un caillot dans la jambe.",
-      "La plupart des gens se rétablissent complètement lorsqu’ils sont détectés et traités rapidement ; le traitement repose sur un médicament anticoagulant pendant au moins 3 mois"
+      "La plupart des gens guérissent complètement quand elle est détectée et traitée tôt ; le traitement repose sur un médicament anticoagulant pendant au moins 3 mois"
     ],
     "redFlags": [
       "Difficulté soudaine à respirer",
@@ -2096,22 +2096,22 @@
       "breast-pain": "Une zone rouge, enflée, chaude et douloureuse sur un sein, parfois une bosse en forme de coin ; la douleur peut brûler",
       "fever": "Une température élevée ou une sensation de chaud, de froid et de frissons",
       "body-aches": "Douleurs pseudo-grippales",
-      "red-swollen-skin": "Une zone de peau sur la poitrine est rouge, enflée et chaude"
+      "red-swollen-skin": "Une zone de peau du sein est rouge, gonflée et chaude"
     },
     "signs": [
       "Elle est plus fréquente chez les femmes qui allaitent, généralement à cause d’une accumulation de lait ; les femmes qui n’allaitent pas et les hommes peuvent également en être atteints.",
       "Elle affecte généralement un sein et les symptômes apparaissent souvent rapidement.",
       "Les rougeurs peuvent être plus difficiles à voir sur une peau noire ou brune",
       "Le mamelon peut laisser échapper un liquide blanc ou strié de sang",
-      "Le tabagisme, un mamelon endommagé (piercing ou eczéma), les implants mammaires, un système immunitaire affaibli comme par exemple à cause du diabète et le rasage ou l’épilation des poils autour du mamelon augmentent le risque."
+      "Le tabac, un mamelon abîmé (piercing ou eczéma), des implants mammaires, des défenses immunitaires affaiblies (par exemple par un diabète), et le rasage ou l’épilation des poils autour du mamelon augmentent le risque"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Vous vous sentez très mal",
       "Les symptômes s’aggravent rapidement",
-      "Ne commence pas à aller mieux 12 à 24 heures après le traitement à la maison",
-      "Ne commence pas à aller mieux 48 heures après le début des antibiotiques",
-      "Vous avez une mammite et vous n’allaitez pas"
+      "Pas de début d’amélioration 12 à 24 heures après le début des soins à la maison",
+      "Pas de début d’amélioration 48 heures après le début des antibiotiques",
+      "Vous avez une mastite et vous n’allaitez pas"
     ],
     "sources": [
       {
@@ -2127,20 +2127,20 @@
   "breast-pain": {
     "name": "Douleur au sein (mastodynie)",
     "symptomNotes": {
-      "breast-pain": "Une douleur intense, sourde ou douloureuse dans un ou les deux seins, s’étendant parfois à l’aisselle"
+      "breast-pain": "Douleur lourde, sourde ou diffuse dans un sein ou les deux, qui s’étend parfois jusqu’à l’aisselle"
     },
     "signs": [
-      "Les douleurs mammaires liées aux règles débutent jusqu’à 2 semaines avant les règles, s’aggravent et disparaissent à la fin des règles ; elle affecte souvent les deux seins et peut se propager aux aisselles",
-      "Autres causes : une entorse ou une foulure au cou, à l’épaule ou au dos ressentie comme une douleur mammaire ; la pilule contraceptive, l’hormonothérapie substitutive et certains antidépresseurs ; mammite ou abcès du sein; grossesse; changements hormonaux à la ménopause ; un soutien-gorge mal ajusté",
+      "La douleur mammaire liée aux règles commence jusqu’à 2 semaines avant les règles, augmente, puis disparaît à la fin des règles ; elle touche souvent les deux seins et peut s’étendre jusqu’à l’aisselle",
+      "Autres causes : une entorse ou une élongation au cou, à l’épaule ou au dos, ressentie comme une douleur au sein ; la pilule contraceptive, le traitement hormonal de la ménopause et certains antidépresseurs ; une mastite ou un abcès du sein ; une grossesse ; les changements hormonaux de la ménopause ; un soutien-gorge mal ajusté",
       "Il est peu probable que la douleur mammaire à elle seule soit un signe de cancer du sein"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Douleur mammaire accompagnée d’une température très élevée ou sensation de chaud, de froid et de frissons",
+      "Douleur au sein avec une température très élevée, ou une sensation de chaud, de froid et des frissons",
       "Une partie du sein est chaude, enflée ou a changé de couleur (rouge ou plus foncée)",
-      "Une grosseur, un gonflement, un changement au niveau du mamelon ou une peau capitonnée sur le sein",
-      "La douleur ne s’améliore pas ou les analgésiques n’aident pas",
-      "Une histoire familiale de cancer du sein",
+      "Une grosseur, un gonflement, un changement du mamelon, ou une peau qui se creuse de petites fossettes sur le sein",
+      "La douleur ne s’améliore pas, ou les antidouleurs ne soulagent pas",
+      "Des antécédents de cancer du sein dans la famille",
       "La douleur est nouvelle ou différente d’avant"
     ],
     "sources": [
@@ -2157,7 +2157,7 @@
   "subarachnoid-haemorrhage": {
     "name": "Hémorragie sous-arachnoïdienne (hémorragie méningée)",
     "symptomNotes": {
-      "headache": "Un mal de tête soudain, extrêmement sévère, qui ne s’atténue pas (céphalée en coup de tonnerre)",
+      "headache": "Un mal de tête soudain, d’une violence extrême, qui ne se calme pas (céphalée en coup de tonnerre)",
       "neck-pain": "Douleur au cou",
       "stiffness": "Une raideur de la nuque",
       "confusion": "Confusion ou somnolence",
@@ -2175,7 +2175,7 @@
     ],
     "redFlags": [
       "Un mal de tête soudain et extrêmement douloureux qui ne disparaît pas",
-      "Un côté du visage est faible ou tombant, ou la personne ne peut pas sourire",
+      "Un côté du visage est faible ou s’affaisse, ou la personne n’arrive pas à sourire",
       "Faiblesse ou engourdissement d’un bras ou d’un côté du corps, ou incapacité de lever les deux bras et de les maintenir en l’air",
       "Difficulté à parler, confusion ou difficulté à trouver les mots",
       "Vision floue ou perte de la vue d’un ou des deux yeux"
@@ -2199,29 +2199,29 @@
       "nausea-vomiting": "Les vomissements s’arrêtent généralement en 1 ou 2 jours",
       "periumbilical-pain": "Douleur au ventre",
       "epigastric-pain": "Douleur au ventre",
-      "thirst": "La diarrhée et les vomissements peuvent vous déshydrater : vous avez moins soif et vous urinez moins."
+      "thirst": "La diarrhée et les vomissements peuvent vous déshydrater : vous avez soif et vous urinez moins."
     },
     "signs": [
-      "Habituellement causé par un problème d’estomac ou par des aliments impropres à la consommation",
-      "L’intoxication alimentaire commence généralement quelques heures à quelques jours après la nourriture, parfois quelques semaines plus tard.",
-      "Diarrhée, nausées ou nausées, et parfois douleurs au ventre, température élevée et sensation de malaise général",
+      "Le plus souvent due à un virus ou une bactérie qui s’attrape facilement, ou à des aliments qui n’étaient pas sains",
+      "L’intoxication alimentaire commence en général quelques heures à quelques jours après avoir mangé l’aliment en cause, parfois quelques semaines plus tard",
+      "Diarrhée, nausées ou vomissements, et parfois mal au ventre, forte fièvre et sensation générale de malaise",
       "La diarrhée s’arrête généralement en 5 à 7 jours et les vomissements en 1 ou 2 jours.",
-      "Buvez beaucoup de liquides, par petites gorgées, si vous vous sentez malade ; mangez quand vous le pouvez et évitez les aliments gras ou épicés au début",
-      "Il se propage facilement : lavez-vous souvent les mains avec de l’eau et du savon et ne travaillez pas ou n’allez pas à l’école jusqu’à ce que vous n’ayez plus eu de diarrhée ni de vomissements pendant 2 jours."
+      "Buvez beaucoup, par petites gorgées si vous avez la nausée ; mangez quand vous le pouvez et évitez au début les aliments gras ou épicés",
+      "Elle se transmet facilement : lavez-vous souvent les mains à l’eau et au savon, et n’allez ni au travail ni à l’école tant que vous n’avez pas passé 2 jours sans diarrhée ni vomissements"
     ],
     "redFlags": [
       "Vomissements de sang ou vomissements qui ressemblent à du marc de café",
-      "Vomi vert",
+      "Vomissements verts",
       "Vous avez peut-être avalé quelque chose de toxique",
       "Une raideur de la nuque et des douleurs en regardant des lumières vives",
       "Un mal de tête soudain et intense",
       "Un mal de ventre soudain et intense",
-      "Peau, lèvres ou langue bleues, grises, pâles ou tachées",
-      "Difficulté sévère à respirer ou respiration rapide et superficielle",
-      "Confusion ou réactions inhabituelles"
+      "Peau, lèvres ou langue bleues, grises, pâles ou marbrées",
+      "Grande difficulté à respirer, ou respiration rapide et superficielle",
+      "Confusion, ou la personne ne réagit pas comme d’habitude"
     ],
     "seeDoctorSoon": [
-      "Vous continuez à vomir et ne parvenez pas à garder les liquides",
+      "Vous vomissez sans arrêt et vous ne gardez pas ce que vous buvez",
       "Diarrhée sanglante ou saignement par l’anus",
       "Diarrhée pendant plus de 7 jours ou vomissements pendant plus de 2 jours",
       "Signes de déshydratation qui persistent après l’utilisation des sachets de réhydratation orale",
@@ -2253,28 +2253,28 @@
       "constipation": "Moins de 3 selles par semaine. Les selles sont sèches, dures ou en petites boules, et vous devez pousser pour les évacuer",
       "bloating": "Ventre gonflé",
       "lower-abdominal-pain": "Mal au ventre",
-      "nausea-vomiting": "Se sentir malade",
+      "nausea-vomiting": "Nausées",
       "confusion": "Les personnes âgées ou atteintes de démence peuvent ne pas dire qu’elles souffrent ; la confusion ou un changement de comportement peut être le seul signe",
       "llq-pain": "Peut s’accompagner de douleurs au ventre ou de ballonnements, parfois en bas à gauche"
     },
     "signs": [
-      "Moins de 3 selles la semaine dernière, ou moins de selles que d’habitude",
+      "Moins de 3 selles au cours des 7 derniers jours, ou des selles moins fréquentes que d’habitude",
       "Selles plus grosses ou plus petites que d’habitude, sèches, dures ou en petites boules",
       "Vous devez pousser ou avez mal en allant à la selle, et vous avez l’impression de ne pas avoir tout évacué",
       "Maux de ventre, ballonnements et nausées",
       "Causes fréquentes : manque de fibres ou de boisson, temps prolongé en position assise ou allongée, envie d’aller à la selle qu’on retient, changement d’alimentation ou d’habitudes, certains médicaments, stress, anxiété ou dépression",
-      "Plus fréquent pendant et après la grossesse et chez les personnes de plus de 65 ans ; rarement causé par une maladie telle qu’une maladie diverticulaire ou un cancer de l’intestin",
+      "Plus fréquente pendant et après la grossesse et après 65 ans ; rarement due à une maladie comme la maladie diverticulaire ou un cancer de l’intestin",
       "Quand la constipation dure, les selles peuvent s’accumuler dans le rectum. Il est fréquent que des selles liquides s’écoulent autour du bouchon"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Ne s’améliore pas avec le traitement ou est régulièrement constipé",
-      "Ballonné régulièrement",
+      "Pas d’amélioration avec le traitement, ou constipation fréquente",
+      "Ballonnements fréquents",
       "Du sang dans les selles",
-      "Perdre du poids sans essayer",
-      "Constipé et fatigué tout le temps",
-      "Un médicament que vous prenez en est la cause, comme un analgésique opioïde",
-      "Un changement soudain dans vos habitudes intestinales",
+      "Perte de poids sans l’avoir cherché",
+      "Constipation et fatigue permanente",
+      "Un médicament que vous prenez en est la cause, par exemple un antidouleur opioïde",
+      "Un changement soudain de votre transit",
       "Douleur au ventre"
     ],
     "sources": [
@@ -2295,30 +2295,30 @@
   "diverticulitis": {
     "name": "Diverticulite",
     "symptomNotes": {
-      "lower-abdominal-pain": "Habituellement dans le ventre inférieur gauche, sévère et constant ; quelques personnes le sentent à droite",
+      "lower-abdominal-pain": "En général en bas à gauche du ventre, intense et constante ; quelques personnes la ressentent à droite",
       "fever": "Une température élevée ou une sensation de chaud et de froid accompagnée de frissons",
       "gi-bleeding": "Saignement par l’anus, ou sang ou glaires dans les selles",
       "llq-pain": "Dans les pays occidentaux, généralement en bas à gauche ; en cas d’inflammation, la douleur est intense et constante, souvent accompagnée de fièvre",
-      "rlq-pain": "Chez les personnes d’origine asiatique, il se trouve souvent en bas à droite ; en cas d’inflammation, la douleur est intense et constante, souvent accompagnée de fièvre"
+      "rlq-pain": "Chez les personnes d’origine asiatique, elle se situe souvent en bas à droite ; en cas d’inflammation, la douleur est intense et constante, souvent avec de la fièvre"
     },
     "signs": [
-      "De petites poches appelées diverticules se forment dans la paroi du gros intestin à mesure que de nombreuses personnes vieillissent ; la plupart ne provoquent jamais de symptômes",
+      "Chez beaucoup de personnes, de petites poches appelées diverticules se forment avec l’âge dans la paroi du gros intestin ; la plupart ne donnent jamais de symptômes",
       "Quand ces poches provoquent des symptômes, on parle de maladie diverticulaire. La douleur, généralement en bas du ventre à gauche, s’aggrave après avoir mangé et diminue après être allé à la selle ou avoir évacué des gaz",
       "Lorsque les poches s’enflamment ou s’infectent, il s’agit d’une diverticulite : la douleur est plus intense et constante, souvent accompagnée d’une température élevée.",
       "Constipation, diarrhée, ballonnements et sang ou mucus dans vos selles",
-      "Les symptômes peuvent être similaires à ceux du syndrome du côlon irritable (SCI)",
+      "Les symptômes peuvent ressembler à ceux du syndrome de l’intestin irritable (côlon irritable)",
       "Rarement, cela entraîne un abcès, une obstruction intestinale ou un trou dans l’intestin."
     ],
     "redFlags": [
       "Douleur intense au ventre avec vomissements, ventre gonflé ou impossibilité d’aller à la selle ou d’évacuer des gaz",
       "Saignement abondant par l’anus",
-      "Confusion, peau pâle ou tachée, température très élevée ou basse ou respiration rapide (réaction grave à une infection possible, appelée sepsis)"
+      "Confusion, peau pâle ou marbrée, température très élevée ou très basse, ou respiration rapide (signe possible de sepsis, une réaction grave à une infection)"
     ],
     "seeDoctorSoon": [
       "Sang ou glaires dans les selles",
       "Des douleurs au ventre qui s’aggravent ou ne disparaissent pas",
       "Une température élevée ou une sensation de chaud et de froid accompagnée de frissons",
-      "Vous vomissez à répétition et ne parvenez pas à garder les liquides",
+      "Vous vomissez à répétition et vous ne gardez pas ce que vous buvez",
       "Diarrhée pendant plus de 7 jours ou vomissements pendant plus de 2 jours"
     ],
     "sources": [
@@ -2342,25 +2342,25 @@
       "luq-pain": "Douleur derrière les côtes gauches qui fait plus mal lorsqu’on appuie dessus",
       "shoulder-pain": "La douleur peut se propager au bout de l’épaule gauche ou au côté gauche de la poitrine et s’aggrave lors de l’inspiration.",
       "dizziness": "Étourdissements dus à une hémorragie interne et à une hypotension artérielle",
-      "palpitations": "Un battement de coeur rapide",
-      "fainting": "Se sentir faible",
+      "palpitations": "Un cœur qui bat vite",
+      "fainting": "Impression d’être sur le point de s’évanouir",
       "confusion": "Confusion, agitation ou anxiété",
-      "nausea-vomiting": "Se sentir malade"
+      "nausea-vomiting": "Nausées"
     },
     "signs": [
-      "La rate se trouve dans la partie supérieure gauche du ventre, derrière les côtes gauches ; la cause de rupture la plus fréquente est une blessure telle qu’un accident de voiture, un coup sportif, un coup de poing ou des côtes cassées",
+      "La rate se trouve en haut à gauche du ventre, derrière les côtes gauches ; la cause de rupture la plus fréquente est un choc, comme un accident de voiture, un coup reçu pendant le sport, un coup de poing ou des côtes cassées",
       "La rate peut se rompre au moment de la blessure ou des jours, voire des semaines plus tard.",
-      "Une hypertrophie de la rate, due par exemple à une fièvre glandulaire (mononucléose), au paludisme ou à un lymphome, se rompt plus facilement et se rompt parfois sans blessure.",
-      "Douleur derrière les côtes gauches, sensible au toucher ; la douleur peut se propager au bout de l’épaule gauche ou à la poitrine gauche et s’aggraver lors de l’inspiration",
+      "Une rate augmentée de volume, par exemple à cause d’une mononucléose, du paludisme ou d’un lymphome, se rompt plus facilement, et parfois même sans choc",
+      "Douleur derrière les côtes gauches, qui fait mal quand on appuie ; elle peut s’étendre jusqu’au bout de l’épaule gauche ou au côté gauche de la poitrine, et augmente quand on inspire",
       "Une hémorragie interne peut provoquer des étourdissements, un rythme cardiaque rapide, une peau pâle, de l’agitation ou de la confusion, des nausées et une vision floue.",
-      "D’autres blessures causées par le même accident, comme des côtes cassées, peuvent rendre difficile la détermination de l’origine de la douleur.",
+      "D’autres blessures dues au même accident, comme des côtes cassées, peuvent rendre difficile de savoir d’où vient la douleur",
       "Une rupture de la rate peut provoquer une hémorragie interne qui met la vie en danger et nécessite des soins d’urgence. Certaines déchirures se traitent sans opération ou par une intervention pour bloquer le saignement. Si on ne peut pas arrêter le saignement, on retire la rate"
     ],
     "redFlags": [
-      "Douleur intense dans le haut du ventre gauche ou derrière les côtes gauches après une blessure au ventre, même si la blessure remonte à des jours ou des semaines",
-      "Douleur au bout de l’épaule gauche ou dans la poitrine gauche avec douleur dans le haut du ventre gauche ou blessure récente au ventre",
-      "Étourdissements, rythme cardiaque rapide, peau pâle, sensation d’évanouissement ou confusion après une blessure au ventre",
-      "Douleur soudaine en haut du ventre à gauche chez une personne dont la rate est gonflée, par exemple à cause d’une mononucléose"
+      "Douleur intense en haut à gauche du ventre ou derrière les côtes à gauche après un coup au ventre, même si ce coup remonte à des jours ou des semaines",
+      "Douleur à la pointe de l’épaule gauche ou dans le côté gauche de la poitrine, avec une douleur en haut à gauche du ventre ou un coup récent au ventre",
+      "Étourdissements, cœur rapide, peau pâle, impression d’être sur le point de s’évanouir ou confusion après un coup au ventre",
+      "Douleur soudaine en haut à gauche du ventre chez une personne dont la rate est augmentée de volume, par exemple à cause d’une mononucléose"
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -2386,16 +2386,16 @@
     "name": "Digestion difficile (dyspepsie fonctionnelle)",
     "symptomNotes": {
       "epigastric-pain": "Douleur, brûlure ou inconfort dans la partie supérieure du ventre, généralement après avoir mangé ou bu",
-      "bloating": "Se sentir rassasié après quelques bouchées, ou inconfortablement rassasié après un petit repas ; ballonnements et rots",
-      "nausea-vomiting": "Se sentir malade",
+      "bloating": "Ventre plein après quelques bouchées, ou trop plein et inconfortable après un petit repas ; ballonnements et rots",
+      "nausea-vomiting": "Nausées",
       "heartburn": "Les brûlures d’estomac peuvent accompagner ce problème, mais les brûlures d’estomac et l’indigestion sont deux problèmes différents."
     },
     "signs": [
-      "Douleur, brûlure ou inconfort dans la partie supérieure du ventre ; se sentir rassasié trop tôt ou inconfortablement rassasié après avoir mangé ; ballonnements, nausées et rots",
+      "Douleur, brûlure ou gêne dans le haut du ventre ; sensation d’être rassasié trop vite ou d’avoir l’estomac trop plein après le repas ; ballonnements, nausées et rots",
       "Les symptômes apparaissent généralement après avoir mangé ou bu et reviennent régulièrement.",
-      "Elle est dite fonctionnelle lorsque des tests tels qu’une endoscopie ne trouvent aucun ulcère, inflammation ou autre cause ; c’est un problème avec la façon dont l’intestin et le cerveau fonctionnent ensemble",
-      "En quoi cela diffère-t-il de la gastrite et des ulcères d’estomac : ceux-ci montrent une muqueuse gastrique enflammée ou un ulcère à l’endoscopie, souvent provoqués par H. pylori ou par des analgésiques tels que l’ibuprofène ; dans la dyspepsie fonctionnelle ces tests ne trouvent rien",
-      "Choses qui peuvent déclencher des symptômes : café, alcool, chocolat, aliments gras ou épicés, anxiété ou dépression et analgésiques comme l’ibuprofène ou l’aspirine.",
+      "On parle de dyspepsie fonctionnelle quand les examens, comme une endoscopie, ne trouvent ni ulcère, ni inflammation, ni autre cause ; c’est un trouble du fonctionnement entre l’intestin et le cerveau",
+      "Différence avec la gastrite et l’ulcère de l’estomac : dans ces maladies, l’endoscopie montre une muqueuse de l’estomac enflammée ou un ulcère, souvent dus à H. pylori ou à des antidouleurs comme l’ibuprofène ; dans la dyspepsie fonctionnelle, ces examens ne trouvent rien",
+      "Ce qui peut déclencher les symptômes : café, alcool, chocolat, aliments gras ou épicés, anxiété ou dépression, et antidouleurs comme l’ibuprofène ou l’aspirine",
       "L’indigestion est plus probable si vous êtes en surpoids, si vous fumez ou si vous êtes enceinte"
     ],
     "redFlags": [
@@ -2409,9 +2409,9 @@
       "Indigestion qui revient sans cesse ou douleur intense",
       "Difficulté à avaler ou douleur en avalant",
       "Vomissements répétés",
-      "Perdre du poids sans essayer ou perdre l’appétit",
+      "Perte de poids sans l’avoir cherché, ou perte d’appétit",
       "Ballonnements persistants ou ventre gonflé",
-      "Peau jaune ou blanc des yeux",
+      "Peau ou blanc des yeux jaunes",
       "Anémie ferriprive",
       "Une sensation de boule dans le ventre"
     ],
@@ -2437,26 +2437,26 @@
   "acute-hepatitis": {
     "name": "Hépatite virale aiguë",
     "symptomNotes": {
-      "jaundice": "Peau jaune et blanc des yeux",
-      "urine-change": "Pipi marron foncé",
-      "body-aches": "Des douleurs musculaires, comme la grippe",
+      "jaundice": "Peau et blanc des yeux jaunes",
+      "urine-change": "Urines marron foncé",
+      "body-aches": "Douleurs musculaires, comme lors d’une grippe",
       "ruq-pain": "Douleur dans le haut du ventre",
       "itching": "Démangeaisons cutanées, parfois accompagnées d’une éruption cutanée en relief (urticaire)",
       "diarrhea": "Diarrhée ou constipation"
     },
     "signs": [
       "Au début, cela peut ressembler à une grippe : une température élevée, de la fatigue, des maux de tête et des douleurs musculaires.",
-      "Sentiment ou nausée, douleur dans le haut du ventre, diarrhée ou constipation",
+      "Nausées ou vomissements, douleur dans le haut du ventre, diarrhée ou constipation",
       "Peau et blanc des yeux jaunes, urines foncées, selles jaune pâle ou grises, et démangeaisons",
-      "De nombreuses personnes, en particulier les enfants, présentent des symptômes légers ou inexistants.",
-      "L’hépatite A se propage par les excréments : l’eau impure, les aliments lavés ou cultivés dans de l’eau impure, les aliments manipulés par quelqu’un avec ou par contact étroit ; il disparaît généralement tout seul en 3 à 6 mois",
-      "L’hépatite B se propage par le sang et les fluides corporels : rapports sexuels sans préservatif, partage d’aiguilles, matériel non stérilisé pour les tatouages, les perçages ou les traitements médicaux, et de la mère au bébé à la naissance ; chez les adultes, une nouvelle infection disparaît généralement en 1 à 3 mois, et elle est dite chronique si elle dure plus de 6 mois",
-      "Ne buvez pas d’alcool lorsque vous êtes malade et demandez à un pharmacien ou à un médecin avant de prendre des analgésiques."
+      "Beaucoup de personnes, surtout les enfants, n’ont que des symptômes légers, ou aucun",
+      "L’hépatite A se transmet par les selles : eau souillée, aliments lavés ou cultivés avec de l’eau souillée, aliments préparés par une personne infectée, ou contact rapproché ; elle guérit en général d’elle-même en 3 à 6 mois",
+      "L’hépatite B se transmet par le sang et les autres liquides du corps : rapports sexuels sans préservatif, partage d’aiguilles, matériel non stérilisé pour les tatouages, les piercings ou les soins médicaux, et de la mère au bébé à la naissance ; chez l’adulte, une infection récente guérit en général en 1 à 3 mois, et on parle d’hépatite chronique si elle dure plus de 6 mois",
+      "Ne buvez pas d’alcool pendant la maladie, et demandez conseil à un pharmacien ou à un médecin avant de prendre des antidouleurs"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Symptômes de l’hépatite pendant la grossesse",
-      "Symptômes de l’hépatite à plus de 60 ans",
+      "Symptômes d’hépatite pendant la grossesse",
+      "Symptômes d’hépatite après 60 ans",
       "Vous souffrez déjà d’une maladie du foie",
       "Vous avez récemment visité un pays où l’hépatite A est courante ou avez été en contact étroit avec une personne qui en est atteinte.",
       "Vous avez peut-être été exposé à l’hépatite B, par exemple lors de rapports sexuels sans préservatif ou en partageant des aiguilles"
@@ -2483,28 +2483,28 @@
   "inguinal-hernia": {
     "name": "Hernie inguinale",
     "symptomNotes": {
-      "groin-lump": "Un renflement à l’aine qui s’agrandit lorsque vous toussez, éternuez ou faites un effort, et qui diminue lorsque vous vous allongez",
-      "groin-pain": "Douleur ou sensation de lourdeur et de tiraillement au niveau du renflement de l’aine, pire lors d’un effort",
-      "testicle-pain": "Lorsque la hernie fait saillie dans le scrotum, la zone des testicules peut être douloureuse ou lourde."
+      "groin-lump": "Une grosseur à l’aine qui grossit quand vous toussez, éternuez ou forcez, et qui diminue quand vous vous allongez",
+      "groin-pain": "Douleur ou sensation de lourdeur et de tiraillement au niveau de la grosseur, pire quand vous forcez",
+      "testicle-pain": "Quand la hernie descend dans le scrotum, la région des testicules peut faire mal ou paraître lourde"
     },
     "signs": [
       "Une partie de l’intestin ou d’autres tissus de l’intérieur du ventre passe à travers un point faible de l’aine.",
-      "Un renflement à l’aine qui s’agrandit lorsque vous toussez, éternuez ou pleurez, et qui diminue ou disparaît lorsque vous vous allongez",
-      "La peau au-dessus du renflement peut paraître tendue et tendue",
-      "Une sensation de lourdeur et de traînée dans la jambe",
-      "Les hernies plus petites sont plus susceptibles de faire mal ; la douleur dans la hernie peut signifier qu’elle est coincée et pressée",
+      "Une grosseur dans l’aine qui grossit quand vous toussez, éternuez ou pleurez, et qui diminue ou disparaît quand vous vous allongez",
+      "La peau au-dessus de la grosseur peut paraître tendue et étirée",
+      "Sensation de lourdeur et de tiraillement dans la jambe",
+      "Les petites hernies font plus souvent mal ; une douleur dans la hernie peut vouloir dire qu’elle est coincée et comprimée",
       "Une grosse hernie peut gêner sans faire mal",
-      "Le traitement habituel est la chirurgie pour le réparer ; une hernie qui ne provoque aucun symptôme est parfois surveillée en premier"
+      "Le traitement habituel est une opération pour la réparer ; une hernie qui ne donne aucun symptôme est parfois d’abord simplement surveillée"
     ],
     "redFlags": [
-      "La hernie devient soudainement très douloureuse ou sensible, le renflement grossit soudainement ou devient rouge, ou il ne rentre plus comme avant (la hernie peut être coincée)",
+      "La hernie devient soudain très douloureuse ou douloureuse au toucher, la grosseur augmente soudain ou devient rouge, ou elle ne rentre plus alors qu’elle rentrait avant (la hernie est peut-être coincée)",
       "Hernie avec ventre gonflé, nausées, vomissements ou impossibilité d’aller à la selle",
       "Une hernie avec une température élevée ou une sensation de chaud et de froid avec des frissons",
       "Vomissements de sang ou vomissements qui ressemblent à du marc de café",
       "Confusion soudaine"
     ],
     "seeDoctorSoon": [
-      "Douleur dans ou autour de la hernie, lorsqu’elle n’est pas apparue soudainement ou sévèrement et que le renflement réapparaît toujours."
+      "Douleur dans la hernie ou autour, si elle n’est pas apparue brutalement ni de façon intense et que la grosseur rentre encore"
     ],
     "sources": [
       {
@@ -2529,14 +2529,14 @@
     "name": "Torsion du testicule (torsion testiculaire)",
     "symptomNotes": {
       "testicle-pain": "Douleur soudaine et intense dans un testicule",
-      "lower-abdominal-pain": "Des douleurs au ventre peuvent accompagner",
+      "lower-abdominal-pain": "Elle peut s’accompagner de douleurs au ventre",
       "groin-pain": "Douleur soudaine et intense dans un testicule, que certaines personnes décrivent comme une douleur à l’aine ou au ventre"
     },
     "signs": [
       "Le testicule se tord, provoquant une douleur soudaine et intense dans un testicule",
-      "Se sentir malade, avoir des nausées ou des douleurs au ventre peuvent accompagner",
-      "Les douleurs testiculaires qui durent plus de 1 heure ou qui ne s’atténuent pas au repos doivent être traitées comme une possible torsion.",
-      "Sans traitement rapide, le testicule peut être perdu, alors allez à l’hôpital dès que possible"
+      "Elle peut s’accompagner de nausées, de vomissements ou d’un mal de ventre",
+      "Une douleur au testicule qui dure plus d’une heure ou ne se calme pas au repos doit être considérée comme une torsion possible",
+      "Sans traitement rapide, on peut perdre le testicule : allez à l’hôpital le plus vite possible"
     ],
     "redFlags": [
       "Douleur soudaine et intense dans un testicule",
@@ -2545,7 +2545,7 @@
     ],
     "seeDoctorSoon": [
       "Douleur ou inconfort dans un testicule qui vous inquiète",
-      "Un testicule enflé, une grosseur ou un changement de forme ou de sensation",
+      "Un testicule gonflé, une grosseur, ou un changement de forme ou de consistance au toucher",
       "Un testicule plus gros que l’autre"
     ],
     "sources": [
@@ -2568,32 +2568,32 @@
     "symptomNotes": {
       "headache": "Douleur intense autour d’un œil, durant 15 minutes à 3 heures, plusieurs fois par jour",
       "eye-pain": "Douleur autour d’un œil",
-      "red-eye": "Un oeil rouge du côté de la douleur",
-      "eye-irritation": "Un larme à l’oeil du côté de la douleur",
+      "red-eye": "Un œil rouge du côté de la douleur",
+      "eye-irritation": "Un œil qui larmoie du côté de la douleur",
       "nasal-congestion": "Un nez bouché ou qui coule du même côté",
       "sweating": "Un visage en sueur",
-      "nausea-vomiting": "Se sentir malade"
+      "nausea-vomiting": "Nausées"
     },
     "signs": [
       "Douleur intense, aiguë, brûlante ou perçante d’un côté de la tête, autour de l’œil",
       "Les crises commencent et s’arrêtent brusquement, sans avertissement, et durent environ 15 minutes à 3 heures",
-      "La douleur vous rend agité, alors vous voudrez peut-être vous promener",
+      "La douleur vous rend agité, et vous pouvez avoir besoin de marcher de long en large",
       "Du même côté que la douleur : un œil rouge et larmoyant, une paupière tombante et gonflée, une pupille plus petite, un visage en sueur et un nez bouché ou qui coule",
-      "Les crises peuvent survenir plusieurs fois par jour pendant des semaines ou des mois, souvent à la même période de l’année ou à la même heure de la journée ; les écarts entre ces périodes peuvent durer des semaines, voire des années, ou il peut n’y avoir aucun écart",
+      "Les crises peuvent revenir plusieurs fois par jour pendant des semaines ou des mois, souvent à la même période de l’année ou à la même heure ; les intervalles entre ces périodes peuvent durer de quelques semaines à plusieurs années, ou il peut n’y en avoir aucun",
       "Plus fréquente chez les hommes de 30 à 39 ans ou de 40 à 49 ans et chez les personnes qui ont un proche parent atteint. Le tabac, l’alcool, les odeurs fortes comme le parfum, la peinture ou l’essence et l’exercice peuvent déclencher une crise",
-      "Le paracétamol et l’ibuprofène ne soulagent pas la douleur. Les crises se traitent avec de l’oxygène ou un triptan en injection ou en pulvérisation nasale"
+      "Le paracétamol (acétaminophène) et l’ibuprofène ne soulagent pas ; les crises se traitent par oxygène ou par un triptan en injection ou en spray nasal"
     ],
     "redFlags": [
       "Une paupière tombante d’un côté pour la première fois",
       "La pupille d’un œil plus petite que l’autre pour la première fois",
-      "Un mal de tête sévère avec engourdissement ou faiblesse dans les bras ou les jambes"
+      "Un mal de tête intense avec un engourdissement ou une faiblesse dans les bras ou les jambes"
     ],
     "seeDoctorSoon": [
-      "Un mal de tête sévère accompagné de douleurs à la mâchoire en mangeant",
-      "Un mal de tête sévère avec une vision floue ou double",
-      "Un mal de tête sévère avec un cuir chevelu douloureux",
-      "Les maux de tête qui reviennent sans cesse et les analgésiques n’aident pas",
-      "Vous avez reçu un diagnostic mais les maux de tête s’aggravent, durent plus longtemps ou votre traitement habituel ne fonctionne pas"
+      "Un mal de tête intense avec une douleur à la mâchoire en mangeant",
+      "Un mal de tête intense avec une vision floue ou double",
+      "Un mal de tête intense avec un cuir chevelu douloureux",
+      "Des maux de tête qui reviennent sans cesse et que les antidouleurs ne soulagent pas",
+      "Le diagnostic a été posé, mais les maux de tête s’aggravent, durent plus longtemps, ou votre traitement habituel ne fait plus effet"
     ],
     "sources": [
       {
@@ -2617,27 +2617,27 @@
   "giant-cell-arteritis": {
     "name": "Artérite à cellules géantes (maladie de Horton, artérite temporale)",
     "symptomNotes": {
-      "headache": "Maux de tête fréquents et sévères ; les tempes ou le cuir chevelu sont sensibles au toucher",
+      "headache": "Maux de tête fréquents et intenses ; les tempes ou le cuir chevelu font mal au toucher",
       "face-pain": "Douleur à la mâchoire en mangeant ou en parlant",
       "blurred-vision": "Vision double ou perte de la vue d’un ou des deux yeux",
-      "body-aches": "Se sentir généralement mal, comme la grippe",
+      "body-aches": "Sensation de malaise général, comme lors d’une grippe",
       "stiffness": "Certaines personnes ressentent des douleurs et des raideurs au niveau des épaules, du cou et des hanches."
     },
     "signs": [
       "Artères enflammées, le plus souvent les artères des tempes",
-      "Maux de tête fréquents et sévères",
-      "Douleur ou sensibilité au niveau des tempes ou sur le cuir chevelu",
+      "Maux de tête fréquents et intenses",
+      "Douleur au niveau des tempes ou du cuir chevelu, ou douleur quand on y touche",
       "Douleur à la mâchoire en mangeant ou en parlant",
       "Vision double ou perte de la vue d’un ou des deux yeux",
-      "Symptômes pseudo-grippaux, fatigue, perte de poids sans essayer et mauvaise humeur",
+      "Symptômes ressemblant à la grippe, fatigue, perte de poids sans raison et moral en baisse",
       "Certaines personnes ressentent également des douleurs et des raideurs autour des épaules, du cou et des hanches (polymyalgie rhumatismale).",
-      "Sans traitement rapide, cela peut provoquer la cécité ou un accident vasculaire cérébral ; en raison du risque pour la vue, les médecins commencent souvent à prendre des stéroïdes avant que le diagnostic ne soit confirmé"
+      "Sans traitement rapide, elle peut rendre aveugle ou provoquer un accident vasculaire cérébral ; à cause du risque pour la vue, les médecins commencent souvent un traitement par corticoïdes avant même que le diagnostic soit confirmé"
     ],
     "redFlags": [
       "Vision double soudaine ou perte de la vue d’un ou des deux yeux"
     ],
     "seeDoctorSoon": [
-      "Vous pensez souffrir d’artérite temporale : un nouveau mal de tête avec des douleurs aux tempes ou au cuir chevelu, ou des douleurs à la mâchoire en mangeant"
+      "Vous pensez avoir une artérite temporale : un mal de tête nouveau avec des douleurs aux tempes ou au cuir chevelu, ou une douleur à la mâchoire en mangeant"
     ],
     "sources": [
       {
@@ -2662,7 +2662,7 @@
     "name": "Arthrose de la hanche (coxarthrose)",
     "symptomNotes": {
       "hip-pain": "Douleur à l’aine ou à l’extérieur de la hanche, pire en marchant ou en bougeant",
-      "stiffness": "La hanche est raide après s’être assise ou au réveil ; mettre des chaussures et des chaussettes ou monter et descendre d’une voiture est difficile",
+      "stiffness": "La hanche est raide après être resté assis ou au réveil ; mettre ses chaussures et ses chaussettes, ou monter en voiture et en descendre, est difficile",
       "joint-pain": "Parfois, le genou fait aussi mal, même si le problème se situe au niveau de la hanche",
       "knee-pain": "Parfois, le genou fait aussi mal, même si le problème se situe au niveau de la hanche",
       "groin-pain": "Douleur à l’aine, pire en marchant ou en bougeant"
@@ -2671,20 +2671,20 @@
       "La douleur se situe généralement à l’aine ou à l’extérieur de la hanche et peut se propager jusqu’à la cuisse, la fesse ou le genou.",
       "Cela commence généralement lentement et s’aggrave avec le temps ; cela fait plus mal lorsque vous marchez ou bougez, et plus tard, cela peut faire mal au repos et la nuit",
       "La hanche est raide après une position assise prolongée ou au réveil, il devient donc difficile de mettre des chaussures et des chaussettes ou de monter et descendre d’une voiture.",
-      "La hanche peut grincer ou s’accrocher lorsqu’elle bouge ; ça bouge moins qu’avant et tu peux boiter",
+      "La hanche peut grincer ou se bloquer quand elle bouge ; elle bouge moins loin qu’avant, et vous pouvez boiter",
       "Les symptômes vont et viennent et peuvent changer en fonction de votre niveau d’activité et de la météo.",
       "Plus fréquente après 50 ans. Le risque augmente en cas de surpoids, de blessure passée à la hanche, d’arthrose de la hanche dans votre famille ou de malformation de la hanche présente dès la naissance (dysplasie de la hanche)."
     ],
     "redFlags": [
       "Douleur intense à la hanche après une chute ou une blessure",
-      "Vous ne pouvez pas marcher ou mettre du poids sur votre jambe",
+      "Impossible de marcher ou de vous appuyer sur votre jambe",
       "Des picotements ou une perte de sensation dans la hanche ou la jambe après une blessure",
-      "Douleur à la hanche accompagnée d’une température élevée, sensation de chaleur et de frissons, ou sensation de malaise général"
+      "Douleur à la hanche avec de la fièvre, une sensation de chaleur avec des frissons, ou une sensation de malaise général"
     ],
     "seeDoctorSoon": [
       "Douleur intense à la hanche qui a commencé soudainement, sans chute ni blessure",
       "La hanche est enflée ou chaude, ou la peau qui l’entoure a changé de couleur",
-      "Douleur à la hanche qui interrompt les activités normales ou affecte le sommeil, continue de s’aggraver ou réapparaît, ou ne s’améliore pas après 2 semaines de soins à domicile",
+      "Douleur à la hanche qui empêche les activités habituelles ou gêne le sommeil, qui continue de s’aggraver ou revient, ou qui ne s’améliore pas après 2 semaines de soins à la maison",
       "Raideur de la hanche durant plus de 30 minutes après le réveil"
     ],
     "sources": [
@@ -2717,27 +2717,27 @@
   "greater-trochanteric-pain": {
     "name": "Douleur sur le côté de la hanche (syndrome douloureux du grand trochanter)",
     "symptomNotes": {
-      "hip-pain": "Douleur à l’extérieur de la hanche, pire en étant allongé sur ce côté, en montant les escaliers ou après être resté debout ou assis longtemps",
+      "hip-pain": "Douleur à l’extérieur de la hanche, pire quand on est allongé de ce côté, quand on monte des escaliers ou après être resté longtemps debout ou assis",
       "poor-sleep": "S’allonger du côté douloureux fait mal et perturbe le sommeil"
     },
     "signs": [
       "Douleur à l’extérieur de la hanche, qui peut également être ressentie à l’extérieur de la cuisse ou dans la fesse",
-      "S’allonger sur le côté douloureux, marcher, monter les escaliers, rester longtemps debout sur une jambe, rester assis longtemps, se lever d’une chaise ou croiser les jambes peut provoquer ce problème.",
+      "S’allonger sur le côté douloureux, marcher, monter les escaliers, rester longtemps debout sur une jambe, rester longtemps assis, se lever d’une chaise ou croiser les jambes peut déclencher la douleur",
       "Le point sensible fait mal lorsqu’on appuie dessus ; la douleur est généralement sourde",
-      "On l’appelait autrefois bursite trochantérienne ; On pense maintenant qu’elle provient principalement d’une tension répétée sur les tendons des fesses qui s’attachent à l’os externe de la hanche (tendinopathie fessière).",
-      "Elle s’améliore lentement, généralement sur 6 à 9 mois et parfois plus ; les poussées en cours de route s’installent généralement en 6 semaines environ",
-      "Plus fréquent entre 40 et 60 ans, et environ 4 fois plus fréquent chez les femmes ; plus probable en cas de lombalgie, d’arthrose de la hanche ou du genou, de surpoids, d’augmentation soudaine de l’activité ou d’être assis sur des chaises basses"
+      "On l’appelait autrefois bursite trochantérienne ; on pense aujourd’hui qu’elle vient surtout d’une sollicitation répétée des tendons des muscles fessiers, qui s’attachent sur la face externe de l’os de la hanche (tendinopathie des fessiers)",
+      "Elle s’améliore lentement, en général en 6 à 9 mois, parfois plus ; les poussées en cours de route se calment en général en 6 semaines environ",
+      "Plus fréquente entre 40 et 60 ans, et environ 4 fois plus fréquente chez les femmes ; plus probable en cas de lombalgie, d’arthrose de la hanche ou du genou, de surpoids, d’augmentation soudaine de l’activité, ou si l’on s’assoit sur des sièges bas"
     ],
     "redFlags": [
       "Douleur intense à la hanche après une chute ou une blessure",
-      "Vous ne pouvez pas marcher ou mettre du poids sur votre jambe",
+      "Impossible de marcher ou de vous appuyer sur votre jambe",
       "Des picotements ou une perte de sensation dans la hanche ou la jambe après une blessure",
-      "Douleur à la hanche accompagnée d’une température élevée, ou sensation de chaud, de froid ou de frissons"
+      "Douleur à la hanche avec de la fièvre, ou une sensation de chaud, de froid ou des frissons"
     ],
     "seeDoctorSoon": [
       "La hanche est enflée ou chaude, ou la peau qui l’entoure a changé de couleur",
-      "Vous ne pouvez pas bouger l’articulation ou la douleur est très intense, aiguë ou lancinante.",
-      "Pas d’amélioration, ni d’aggravation, après 1 à 2 semaines d’entretien soi-même"
+      "Vous ne pouvez pas bouger l’articulation, ou la douleur est très intense, vive ou fulgurante",
+      "Pas d’amélioration, ou aggravation, après 1 à 2 semaines de soins par vous-même"
     ],
     "sources": [
       {
@@ -2769,28 +2769,28 @@
   "achilles-tendinopathy": {
     "name": "Tendinopathie d’Achille",
     "symptomNotes": {
-      "foot-pain": "Douleur à l’arrière du talon, pire lors des premiers pas hors du lit ou après s’être assis",
+      "foot-pain": "Douleur à l’arrière du talon, plus forte aux premiers pas au lever ou après être resté assis",
       "stiffness": "Le tendon est raide le matin ou après le repos",
       "leg-pain": "La douleur peut atteindre la cheville et le mollet",
-      "heel-pain": "Douleur à l’arrière du talon, pire lors des premiers pas hors du lit ou après s’être assis"
+      "heel-pain": "Douleur à l’arrière du talon, plus forte aux premiers pas au lever ou après être resté assis"
     },
     "signs": [
       "Douleur dans le tendon épais à l’arrière de la cheville (tendon d’Achille), généralement 2 à 6 cm au-dessus du talon, ou à l’endroit où le tendon s’attache à l’os du talon",
       "Cela apparaît généralement progressivement ; l’arrière du talon est douloureux et raide lors des premiers pas après le lever ou après le repos",
-      "Le tendon peut être chaud et sensible et peut paraître enflé ou épaissi ; il peut y avoir un clic lorsque vous bougez la cheville",
+      "Le tendon peut être chaud et douloureux quand on appuie, et paraître gonflé ou épaissi ; il peut craquer quand vous bougez la cheville",
       "Certaines personnes ressentent des douleurs pendant l’exercice, d’autres après ou en marchant et en portant du poids.",
-      "Plus fréquent entre 30 et 50 ans, et plus fréquent chez les hommes ; plus probable après une augmentation soudaine de l’activité et en cas de surpoids, de diabète, d’arthrite inflammatoire telle que la polyarthrite rhumatoïde, de comprimés de stéroïdes à long terme, de certains antibiotiques fluoroquinolones, de tabagisme ou de chaussures très plates et dures",
-      "La plupart des gens s’améliorent dans les 6 mois suivant les conseils ; certains prennent jusqu’à un an"
+      "Plus fréquente entre 30 et 50 ans, et plus fréquente chez les hommes ; plus probable après une augmentation soudaine de l’activité, et en cas de surpoids, de diabète, d’arthrite inflammatoire comme la polyarthrite rhumatoïde, de corticoïdes en comprimés pris longtemps, de certains antibiotiques (fluoroquinolones), de tabagisme ou de chaussures très plates et dures",
+      "La plupart des gens vont mieux dans les 6 mois en suivant les conseils ; pour certains, il faut jusqu’à un an"
     ],
     "redFlags": [
       "Vous avez entendu un claquement lorsque vous avez été blessé et avez ressenti une douleur soudaine et intense à l’arrière du talon ou du mollet (le tendon s’est peut-être déchiré)",
-      "Vous ne pouvez pas marcher, vous tenir sur la pointe des pieds ou monter les escaliers"
+      "Impossible de marcher, de vous mettre sur la pointe des pieds ou de monter un escalier"
     ],
     "seeDoctorSoon": [
       "Gonflement et ecchymoses au mollet et à la cheville",
-      "La douleur vous fait vous sentir faible, étourdi ou malade",
-      "Pas d’amélioration après 2 semaines de traitement à domicile, ou s’aggrave",
-      "Des picotements ou un engourdissement dans le pied ; ou douleur au talon lorsque vous souffrez de diabète"
+      "La douleur vous donne l’impression que vous allez vous évanouir, des étourdissements ou la nausée",
+      "Pas d’amélioration après 2 semaines de soins à la maison, ou aggravation",
+      "Des picotements ou un engourdissement dans le pied ; ou une douleur au talon si vous êtes diabétique"
     ],
     "sources": [
       {
@@ -2815,27 +2815,27 @@
     "name": "Kyste de Baker (kyste poplité)",
     "symptomNotes": {
       "knee-back-lump": "Une bosse molle derrière le genou, plus facile à voir en position debout",
-      "joint-pain": "Douleur et tiraillement au genou ou à la jambe, aggravée après la marche",
+      "joint-pain": "Douleur et sensation de tension au genou ou à la jambe, pire après la marche",
       "stiffness": "Le genou est raide et difficile à plier",
-      "leg-swelling": "Si le kyste éclate, le mollet peut soudainement devenir plus douloureux et enflé.",
-      "knee-pain": "Douleur ou oppression au genou, avec une bosse molle derrière le genou"
+      "leg-swelling": "Si le kyste se rompt, le mollet peut devenir brusquement plus douloureux et plus gonflé",
+      "knee-pain": "Douleur ou sensation de tension au genou, avec une bosse molle derrière le genou"
     },
     "signs": [
       "Une bosse molle et remplie de liquide derrière le genou, plus facile à voir lorsque vous êtes debout",
-      "Douleur, tiraillement, raideur ou douleur au genou ou à la jambe ; le genou est difficile à plier et peut claquer ; pire après avoir marché",
-      "Chez l’adulte, cela provient généralement d’un autre problème de genou, comme une blessure au genou, de l’arthrose, de la polyarthrite rhumatoïde ou de la goutte ; le plus fréquent entre 35 et 70 ans",
-      "Si le kyste éclate, la douleur et l’enflure dans les jambes sont pires que d’habitude pendant quelques semaines. Une douleur et un gonflement soudains au niveau du mollet, avec une peau rouge ou plus foncée qui semble chaude, ressemblent beaucoup à un caillot de sang dans la jambe (thrombose veineuse profonde) ; seul un médecin peut les distinguer",
+      "Douleur, sensation de tension, raideur ou douleur sourde au genou ou à la jambe ; le genou est difficile à plier et peut craquer ; pire après la marche",
+      "Chez l’adulte, il vient en général d’un autre problème du genou, comme une blessure, de l’arthrose, une polyarthrite rhumatoïde ou de la goutte ; surtout entre 35 et 70 ans",
+      "Si le kyste se rompt, la douleur et le gonflement de la jambe sont plus forts que d’habitude pendant quelques semaines. Une douleur et un gonflement soudains et plus forts au mollet, avec une peau rouge ou plus foncée et chaude au toucher, ressemblent beaucoup à un caillot de sang dans la jambe (thrombose veineuse profonde) ; seul un médecin peut faire la différence",
       "Il peut disparaître tout seul ou diminuer une fois le problème du genou traité ; le rétablissement complet peut prendre des mois, voire des années"
     ],
     "redFlags": [
-      "Essoufflement ou douleur thoracique accompagnée de douleurs et d’un gonflement des jambes : un caillot peut avoir atteint vos poumons (embolie pulmonaire), ce qui peut mettre la vie en danger."
+      "Essoufflement ou douleur thoracique, avec une jambe douloureuse et gonflée : un caillot a pu migrer jusqu’aux poumons (embolie pulmonaire), ce qui peut mettre la vie en danger"
     ],
     "seeDoctorSoon": [
       "Douleur ou gonflement de la jambe qui s’aggrave soudainement",
       "Gonflement, ecchymoses et peau chaude sur votre jambe",
       "Peau rouge ou plus foncée sur votre jambe (plus difficile à voir sur une peau brune ou noire)",
       "Gonflement de la jambe qui devient plus dur ou plus mou",
-      "Une bosse n’importe où sur votre corps et vous ne savez pas ce que c’est"
+      "Une grosseur n’importe où sur le corps, sans que vous sachiez ce que c’est"
     ],
     "sources": [
       {
@@ -2860,18 +2860,18 @@
     },
     "signs": [
       "Douleur soudaine et aiguë à l’arrière de la cuisse pendant l’exercice ou le sport ; en cas de blessure grave, vous pouvez ressentir un claquement ou entendre un bruit sec",
-      "L’arrière de la cuisse est sensible et un gonflement et des ecchymoses apparaissent en quelques heures",
+      "L’arrière de la cuisse fait mal quand on appuie, et un gonflement et des bleus apparaissent en quelques heures",
       "Il est difficile de se tenir debout ou de marcher sur la jambe blessée",
-      "Les blessures légères s’améliorent en quelques jours ; les mauvais prennent des semaines ou des mois, et plusieurs mois après la chirurgie",
-      "Plus probablement lorsque vous n’êtes pas en forme, que vos muscles sont fatigués ou que vous sautez l’échauffement"
+      "Les blessures légères s’améliorent en quelques jours ; les blessures graves demandent des semaines ou des mois, et plusieurs mois après une opération",
+      "Plus probable quand vous n’êtes pas en forme, que vos muscles sont fatigués ou que vous ne vous échauffez pas"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "C’est très douloureux, ou la douleur s’aggrave",
-      "Il y a beaucoup d’enflure ou d’ecchymoses, ou la situation s’aggrave",
+      "Il y a beaucoup de gonflement ou de bleus, ou cela s’aggrave",
       "Ça fait mal de se tenir debout ou de marcher sur la jambe blessée",
       "Votre jambe est très raide ou difficile à bouger",
-      "La situation ne s’améliore pas après l’avoir traité vous-même",
+      "Pas d’amélioration malgré les soins par vous-même",
       "Une température très élevée ou une sensation de chaleur et de frissons"
     ],
     "sources": [
@@ -2892,11 +2892,11 @@
   "shin-splints": {
     "name": "Douleur au tibia à l’effort (périostite tibiale)",
     "symptomNotes": {
-      "leg-pain": "Douleur le long du devant de la jambe, sensible au toucher, généralement après une course ou un exercice similaire"
+      "leg-pain": "Douleur le long de l’avant de la jambe, qui fait mal au toucher, en général après la course ou un effort du même type"
     },
     "signs": [
       "Douleur le long du devant de la jambe (le tibia), qui est sensible au toucher",
-      "Cela suit généralement un exercice tel que courir ou sauter, lorsque trop de pression est exercée sur la jambe.",
+      "Elle survient en général après un effort comme la course ou les sauts, quand la jambe a été trop sollicitée",
       "Plus probable lorsque vous commencez à faire de l’exercice après une pause, que vous courez ou sautez sur un sol dur, ou que vous courez avec une mauvaise technique.",
       "Cela s’améliore généralement en quelques semaines ; passez à des exercices doux comme la natation ou le yoga pendant la guérison, puis reprenez lentement"
     ],
@@ -2904,7 +2904,7 @@
     "seeDoctorSoon": [
       "La douleur est intense",
       "Vous vous êtes blessé au tibia",
-      "La douleur s’aggrave ou ne s’améliore pas après avoir essayé des choses vous-même"
+      "La douleur s’aggrave, ou ne s’améliore pas malgré ce que vous avez essayé par vous-même"
     ],
     "sources": [
       {
@@ -2924,14 +2924,14 @@
   "meralgia-paraesthetica": {
     "name": "Nerf coincé dans la cuisse (méralgie paresthésique)",
     "symptomNotes": {
-      "leg-pain": "Une zone de peau engourdie, picotante et douloureuse sur l’extérieur de la cuisse, avec des bords que vous pouvez tracer avec un doigt"
+      "leg-pain": "Une zone de peau engourdie, qui picote et fait mal, sur l’extérieur de la cuisse, avec des contours que vous pouvez suivre du doigt"
     },
     "signs": [
-      "Une zone d’engourdissement douloureuse à l’extérieur de la cuisse, avec des bords clairs que vous pouvez délimiter avec un doigt",
+      "Une zone engourdie et douloureuse à l’extérieur de la cuisse, aux bords nets que vous pouvez suivre du doigt",
       "Des fourmillements dans la même zone, parfois très gênants",
       "Aucun autre symptôme dans les jambes",
-      "Un nerf qui transporte la sensation depuis la peau de l’extérieur de la cuisse (le nerf cutané latéral de la cuisse) est comprimé, généralement dans l’aine ; la prise de poids récente et la grossesse sont les causes les plus fréquentes",
-      "C’est inoffensif et la plupart des gens n’ont besoin d’aucun traitement ; cela peut durer un certain temps et un médecin peut suggérer des comprimés si la douleur est gênante"
+      "Un nerf qui transmet la sensibilité de la peau de l’extérieur de la cuisse (le nerf cutané latéral de la cuisse) est comprimé, en général au niveau de l’aine ; une prise de poids récente et la grossesse sont les causes les plus fréquentes",
+      "C’est sans gravité et la plupart des gens n’ont besoin d’aucun traitement ; cela peut durer un certain temps, et un médecin peut proposer des comprimés si la douleur est gênante"
     ],
     "redFlags": [],
     "seeDoctorSoon": [],
@@ -2949,16 +2949,16 @@
   "repetitive-strain-injury": {
     "name": "Troubles liés aux gestes répétitifs (TMS)",
     "symptomNotes": {
-      "arm-hand-pain": "Douleur à l’épaule, au coude, à l’avant-bras, au poignet ou aux doigts pouvant brûler, faire mal ou palpiter",
-      "stiffness": "Rigidité",
+      "arm-hand-pain": "Douleur à l’épaule, au coude, à l’avant-bras, au poignet ou aux doigts, qui peut être brûlante, sourde ou pulsatile",
+      "stiffness": "Raideur",
       "numbness": "Des picotements, des fourmillements ou des engourdissements",
       "weakness": "Faiblesse"
     },
     "signs": [
-      "Douleur après avoir bougé une partie du corps de la même manière, encore et encore ; fréquent dans les épaules, les coudes, les avant-bras, les poignets, les mains et les doigts",
-      "Cela commence généralement progressivement ; la douleur peut brûler, faire mal ou lanciner, et il peut y avoir une raideur, une faiblesse, des picotements, un engourdissement, des crampes ou un gonflement",
-      "Liés au travail et au sport comme la coiffure, la décoration, la dactylographie, le travail à la chaîne, les sports de raquette ou le golf, les mauvaises postures de travail et les outils électriques portatifs ; le travail répétitif n’en est pas toujours la cause, et l’âge et d’autres facteurs jouent un rôle",
-      "La plupart des gens s’améliorent sans traitement ; ne reposez pas la partie douloureuse pendant plus de quelques jours, car elle peut devenir plus raide et plus faible, et demandez à votre employeur de modifier la façon dont vous travaillez et la durée de votre travail."
+      "Douleur après avoir répété encore et encore le même mouvement avec une partie du corps ; fréquente aux épaules, aux coudes, aux avant-bras, aux poignets, aux mains et aux doigts",
+      "Elle commence en général progressivement ; la douleur peut être brûlante, sourde ou lancinante, avec parfois raideur, faiblesse, picotements, engourdissement, crampes ou gonflement",
+      "Liée à certains métiers et sports, comme la coiffure, la peinture en bâtiment, la saisie au clavier, le travail à la chaîne, les sports de raquette ou le golf, aux mauvaises postures au travail et aux outils électriques tenus à la main ; le travail répétitif n’en est pas toujours la cause, et l’âge et d’autres facteurs jouent un rôle",
+      "La plupart des gens vont mieux sans traitement ; ne mettez pas la partie douloureuse au repos plus de quelques jours, car elle peut devenir plus raide et plus faible, et parlez avec votre employeur d’un changement dans votre façon de travailler ou votre temps de travail"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -2978,30 +2978,30 @@
   "cellulitis": {
     "name": "Infection profonde de la peau (cellulite infectieuse)",
     "symptomNotes": {
-      "red-swollen-skin": "Une zone cutanée douloureuse, chaude, enflée et sensible, généralement sur le bas de la jambe.",
+      "red-swollen-skin": "Une zone de peau douloureuse, chaude, gonflée et sensible au toucher, en général sur le bas de la jambe",
       "fever": "Une température élevée ou des frissons",
       "rash-blisters": "La peau enflée peut former des cloques"
     },
     "signs": [
-      "Une zone de peau douloureuse, chaude, enflée et sensible ; il est généralement rouge, ce qui est plus difficile à voir sur une peau brune ou noire",
-      "Plus fréquent sur le bas des jambes ; également sur les mains, les doigts ou les pieds (près des orteils, notamment dans le cas du pied d’athlète) ; autour des yeux c’est rare mais très grave",
-      "La peau peut présenter des cloques ; vous pourriez vous sentir mal comme si vous aviez la grippe, avec de la fièvre ou des frissons et des glandes enflées et douloureuses",
-      "Les bactéries pénètrent dans la peau plus profondément par une coupure, comme une morsure, une coupure ou une peau sèche et craquelée, qui peut être trop petite pour être remarquée ; ça ne se propage pas à d’autres personnes",
-      "Plus probablement en cas de mauvaise circulation dans les bras ou les jambes (par exemple en raison d’un surpoids), de difficultés à se déplacer, d’un système immunitaire affaibli (par exemple en raison d’une chimiothérapie ou du diabète), d’un lymphœdème, de drogues injectables, d’une plaie chirurgicale ou d’une cellulite avant",
-      "Il lui faut des antibiotiques ; les symptômes peuvent s’aggraver au cours des 48 premières heures de traitement, puis s’améliorer, et la plupart des gens se rétablissent en 7 à 10 jours. Non traitée, l’infection peut se propager au sang, aux muscles et aux os."
+      "Une zone de peau douloureuse, chaude, gonflée et sensible au toucher ; elle est en général rouge, ce qui se voit moins sur une peau brune ou noire",
+      "Plus fréquente sur le bas des jambes ; aussi sur les mains, les doigts ou les pieds (près des orteils, surtout en cas de pied d’athlète) ; autour d’un œil, elle est rare mais très grave",
+      "Des cloques peuvent se former sur la peau ; vous pouvez vous sentir mal comme si vous aviez la grippe, avec de la fièvre ou des frissons et des ganglions gonflés et douloureux",
+      "Les bactéries pénètrent dans les couches profondes de la peau par une brèche, comme une morsure, une coupure ou une peau sèche et crevassée, parfois trop petite pour être remarquée ; elle ne se transmet pas aux autres",
+      "Plus probable en cas de mauvaise circulation dans les bras ou les jambes (par exemple à cause d’un surpoids), de difficultés à se déplacer, de défenses immunitaires affaiblies (par exemple par une chimiothérapie ou un diabète), de lymphœdème, d’injection de drogues, de plaie chirurgicale, ou d’une cellulite infectieuse dans le passé",
+      "Elle se traite par antibiotiques ; les symptômes peuvent s’aggraver pendant les 48 premières heures du traitement puis s’améliorer, et la plupart des gens guérissent en 7 à 10 jours. Sans traitement, l’infection peut se propager au sang, aux muscles et aux os"
     ],
     "redFlags": [
       "Une température très élevée, ou une sensation de chaud, de froid ou des frissons",
       "Un rythme cardiaque rapide ou une respiration rapide",
       "Taches violettes sur la peau (plus difficiles à voir sur une peau brune ou noire)",
-      "Sensation de vertige ou d’évanouissement",
-      "Confusion ou ne pas savoir où vous êtes",
+      "Étourdissements ou impression d’être sur le point de s’évanouir",
+      "Confusion, ou vous ne savez plus où vous êtes",
       "Peau froide, moite ou pâle",
-      "Ne répond pas ou s’évanouit"
+      "La personne ne réagit pas ou perd connaissance"
     ],
     "seeDoctorSoon": [
       "Une zone de peau douloureuse, chaude et enflée",
-      "Pas mieux 2 à 3 jours après le début des antibiotiques"
+      "Pas d’amélioration 2 à 3 jours après le début des antibiotiques"
     ],
     "sources": [
       {
