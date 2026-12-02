@@ -12,7 +12,7 @@ export const vital: Dict['vital'] = {
   hintOnly: (devices) => `Simple indice : ${devices}`,
   index: {
     title: 'Tension, pouls et SpO2 : quelles valeurs sont normales ?',
-    description: 'Tension, pouls, oxygène dans le sang, température et glycémie : les valeurs normales, les signes d’une mesure inhabituelle et les appareils qui les mesurent.',
+    description: 'Tension, pouls, saturation, température et glycémie. Comparez vos mesures aux repères utilisés en France et apprenez quand demander un avis médical.',
     lede: 'Peut-on sentir que sa tension est trop élevée ? Une montre peut-elle le détecter ?',
     bandCount: (count) => `${count} plages de valeurs`,
     bandTitle: (label, range) => `${label} : ${range}`,
@@ -35,11 +35,11 @@ export const vital: Dict['vital'] = {
     feltIn: (where) => `Zone ressentie : ${where}`,
     nothingFelt: 'Dans cette plage, on ne ressent généralement rien',
     check: {
-      heading: 'Vérifiez votre mesure',
+      heading: 'Situez votre mesure selon les seuils du cabinet',
       top: 'Chiffre du haut (systolique)',
       bottom: 'Chiffre du bas (diastolique)',
       result: '{reading} correspond à la plage « {band} »',
-      split: 'Les chiffres sont dans 2 plages différentes. C’est la plus élevée qui compte.',
+      split: 'La catégorie la plus élevée des deux chiffres s’applique.',
       invalid: 'Entrez des nombres entiers : de 60 à 300 en haut et de 30 à 200 en bas. Le chiffre du haut doit être le plus grand.',
     },
   },

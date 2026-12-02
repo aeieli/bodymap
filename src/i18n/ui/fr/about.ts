@@ -5,24 +5,24 @@ export const about: Dict['about'] = {
   title: 'À propos de BodyMap : qui écrit les fiches et comment',
   description: 'BodyMap est le guide santé de Safafish. Découvrez nos sources, comment nous rédigeons et vérifions les fiches et comment signaler une erreur.',
   heading: 'À propos de BodyMap',
-  intro: 'BodyMap situe la douleur et d’autres gênes sur un corps en 3D. Le site vous aide à comprendre quelles maladies fréquentes peuvent en être la cause, où consulter, quels examens les médecins prescrivent en général et quand aller aux urgences sans attendre. Ces informations de santé ne remplacent pas le diagnostic d’un médecin.',
+  intro: 'BodyMap situe la douleur et d’autres gênes sur un corps en 3D. Le site vous aide à comprendre quelles maladies fréquentes peuvent en être la cause, où consulter, quels examens les médecins prescrivent en général et quand appeler le 15 ou le 112. Ces informations de santé ne remplacent pas le diagnostic d’un médecin.',
   who: {
     heading: 'Qui fait le site ?',
     before: 'BodyMap est créé et tenu à jour par ',
-    after: (c) => `, à l’adresse bodymap.safafish.com. Il couvre actuellement ${c.diseases} maladies fréquentes, ${c.symptoms} symptômes, ${c.departments} services hospitaliers, ${c.exams} examens, ${c.painTypes} types de douleur et ${c.vitals} mesures du corps.`,
+    after: (c) => `, à l’adresse bodymap.safafish.com. Il couvre actuellement ${c.diseases} maladies fréquentes, ${c.symptoms} symptômes, ${c.departments} services et spécialités, ${c.exams} examens, ${c.painTypes} types de douleur et ${c.vitals} mesures du corps.`,
   },
   method: {
     heading: 'Comment nous rédigeons les fiches',
     sources: {
       lead: 'Nous partons de sources médicales. ',
-      before: 'Nous nous appuyons surtout sur le service public de santé britannique (NHS) et le Manuel MSD grand public, ainsi que sur l’American Heart Association et MedlinePlus. Chaque fiche de maladie, de douleur ou de mesure indique ses références en bas de page. Vous pouvez aussi consulter ',
+      before: 'Pour les recommandations en France, nous consultons notamment l’Assurance Maladie, la Haute Autorité de santé, Santé publique France et Santé.fr. D’autres références médicales complètent ces sources. Chaque fiche de maladie, de douleur ou de mesure indique ses références en bas de page. Vous pouvez aussi consulter ',
       link: 'la liste complète des sources',
       after: ' sur une seule page.',
     },
     steps: [
       {
         lead: 'Nous écrivons avec nos propres mots. ',
-        text: 'Nous reformulons les sources en langage courant et ajoutons ensuite les termes médicaux pour préciser le sens. Un programme compare chaque phrase en chinois à ses sources chinoises. Quand 16 caractères ou plus se suivent à l’identique, nous réécrivons la phrase.',
+        text: 'Nous reformulons les sources en langage courant et ajoutons ensuite les termes médicaux pour préciser le sens.',
       },
       care.copy.organization,
       {
@@ -46,14 +46,14 @@ export const about: Dict['about'] = {
     items: [
       'Ce site propose des informations générales pour comprendre les maladies fréquentes. Ne vous en servez pas pour vous diagnostiquer. Il ne remplace pas une consultation médicale.',
       'Un même symptôme peut avoir de nombreuses causes. Ce site en couvre seulement certaines parmi les plus fréquentes. Une maladie absente du site reste possible.',
-      'Si vous avez des signes d’urgence ou si la situation vous paraît grave, appelez les secours ou allez immédiatement aux urgences les plus proches, sans attendre de chercher sur Internet.',
+      'Si vous avez des signes d’urgence ou si la situation vous paraît grave, appelez immédiatement le 15 ou le 112, sans attendre de chercher sur Internet.',
       'Suivez les conseils de votre médecin sur les médicaments, les examens et les traitements. Les mesures de tension, d’oxygène ou de montre à domicile donnent seulement des repères.',
     ],
   },
   contact: {
     heading: 'Nous contacter',
     before: 'Si vous repérez une erreur ou si quelque chose vous semble difficile à comprendre, écrivez à ',
-    after: ' en indiquant l’adresse de la page et ce que vous avez remarqué. Nous ne pouvons pas répondre aux questions sur votre santé. Si vous vous sentez mal, adressez-vous à un hôpital.',
+    after: ' en indiquant l’adresse de la page et ce que vous avez remarqué. Nous ne pouvons pas répondre aux questions sur votre santé. Pour un problème de santé, contactez votre médecin traitant. Si vous avez besoin d’un avis rapide et que vous ne pouvez pas le joindre, appelez le 15.',
   },
   model: {
     before: 'Le corps en 3D est adapté des modèles anatomiques libres Z-Anatomy et BodyParts3D. Pour les licences et les crédits, consultez ',
