@@ -538,7 +538,7 @@
       ]
     },
     "definition": "Dolor con sensación de pesadez y opresión en el pecho, como si un peso lo aplastara o una banda lo apretara. Algunas personas solo sienten presión, opresión o pesadez y no lo describen como dolor.",
-    "mechanism": "Cuando las arterias coronarias que irrigan el corazón se estrechan, la sangre y el oxígeno que el corazón necesita para su funcionamiento pueden exceder lo que las arterias pueden suministrar. El músculo cardíaco al que le falta sangre (isquemia) duele de esta manera. Los nervios del dolor del corazón se superponen con los nervios del brazo, la mandíbula y otras áreas de los ganglios nerviosos junto a la médula espinal, por lo que el dolor a menudo se extiende al hombro izquierdo, la parte interna del brazo, la mandíbula o la espalda. La angina estable suele aparecer con la actividad, dura unos minutos y mejora con el reposo. El dolor de un infarto suele ser más intenso y persistente. Ante una opresión nueva o persistente, llame de inmediato al 112, sin esperar a ver si mejora.",
+    "mechanism": "Cuando las arterias coronarias que irrigan el corazón se estrechan, la sangre y el oxígeno que el corazón necesita para su funcionamiento pueden exceder lo que las arterias pueden suministrar. El músculo cardíaco al que le falta sangre (isquemia) duele de esta manera. Los nervios del dolor del corazón se superponen con los nervios del brazo, la mandíbula y otras áreas de los ganglios nerviosos junto a la médula espinal, por lo que el dolor a menudo se extiende al hombro izquierdo, la parte interna del brazo, la mandíbula o la espalda. La angina estable suele aparecer con la actividad, dura unos minutos y mejora con el reposo. Si nota una opresión nueva en el pecho u otras señales de un posible infarto, llame de inmediato al 112, aunque las molestias vayan y vengan.",
     "examples": [
       "Angina estable (provocada por la actividad, dura unos minutos, mejora con el reposo)",
       "Ataque cardíaco o infarto agudo de miocardio (peor y más prolongado, no mejora con el reposo)"
@@ -555,6 +555,14 @@
       {
         "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Unstable Angina)",
         "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      },
+      {
+        "title": "Dolor torácico de origen cardiaco",
+        "url": "https://www.saludcastillayleon.es/es/asistencia-sanitaria/urgencias-emergencias/emergencias-sanitarias-castilla-leon/actuar/dolor-toracico-origen-cardiaco"
+      },
+      {
+        "title": "Infarto Agudo de Miocardio. Código Infarto — Hospital Universitario Puerta de Hierro",
+        "url": "https://www.comunidad.madrid/hospital/puertadehierro/ciudadanos/infarto-agudo-miocardio-codigo-infarto"
       }
     ]
   },
@@ -568,7 +576,7 @@
       ]
     },
     "definition": "Un dolor leve, soportable y débil. Puede aparecer y desaparecer o permanecer allí durante mucho tiempo.",
-    "mechanism": "Este dolor suele empezar en órganos internos o tejidos profundos y llegar al cerebro por fibras nerviosas finas y lentas. Es sordo y constante, aparece poco a poco y cuesta ubicarlo. Una molestia leve puede tener una causa grave. Consulte pronto a un médico si además tiene fiebre, pérdida de peso, dolor que lo despierta de noche, vómitos con sangre, sangre en las heces, o la piel y el blanco de los ojos amarillentos.",
+    "mechanism": "Este dolor suele empezar en órganos internos o tejidos profundos y llegar al cerebro por fibras nerviosas finas y lentas. Es sordo y constante, aparece poco a poco y cuesta ubicarlo. Una molestia leve puede tener una causa grave. Si vomita sangre o las heces son negras o tienen sangre, vaya de inmediato a urgencias hospitalarias o llame al 112. Consulte pronto si también tiene fiebre, pérdida de peso, dolor que le despierta por la noche o color amarillento en la piel o el blanco de los ojos.",
     "examples": [
       "Úlcera de estómago o duodenal, o úlcera péptica (dolor leve en la parte superior del abdomen que puede aliviarse después de comer o tomar antiácidos)",
       "Síndrome del intestino irritable o SII (dolor abdominal repetido, a menudo con cambios en los hábitos intestinales)"

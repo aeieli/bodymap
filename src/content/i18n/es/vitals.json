@@ -3,18 +3,15 @@
     "name": "Tensión arterial",
     "en": "Blood pressure",
     "unit": "mmHg",
-    "standard": "La tabla usa la clasificación en consulta de la Sociedad Española de Hipertensión (SEH-LELHA), basada en la Sociedad Europea de Hipertensión (ESH). Si los dos números caen en categorías distintas, cuenta la más alta. Para confirmar la hipertensión se usan límites distintos en casa y con un monitor ambulatorio. La categoría óptima indica que la lectura queda por debajo de los límites de tensión alta. Si la cifra es muy baja o nota síntomas, consulte las indicaciones sobre tensión baja.",
+    "standard": "La tabla usa la clasificación en consulta de la Sociedad Española de Hipertensión (SEH-LELHA), basada en la Sociedad Europea de Hipertensión (ESH). Si los dos números caen en categorías distintas, cuenta la más alta. Para confirmar la hipertensión se usan límites distintos en casa y con un monitor ambulatorio. Una cifra por debajo de 120/80 puede ser habitual, pero también puede ser demasiado baja para usted. Si es mucho más baja de lo habitual o nota síntomas, consulte las indicaciones sobre tensión baja.",
     "bands": [
       {
         "id": "tension-optima",
-        "label": "Tensión óptima",
-        "range": "Sistólica < 120 y diastólica < 80",
+        "label": "Por debajo de 120/80",
+        "range": "Sistólica < 120 y diastólica < 80. Si la lectura es mucho más baja de lo habitual, se marea o se desmaya, consulte las indicaciones sobre tensión baja.",
         "severity": "normal",
-        "feelings": [
-          "Normalmente no se nota nada"
-        ],
-        "regions": [],
-        "usual": true
+        "feelings": [],
+        "regions": []
       },
       {
         "id": "tension-normal",
@@ -43,14 +40,9 @@
         "range": "Sistólica 140–159 o diastólica 90–99, sin cifras de un grado superior",
         "severity": "high",
         "feelings": [
-          "Normalmente no se nota nada",
-          "Puede haber dolor de cabeza, visión borrosa o dolor de pecho"
+          "Puede que no sienta nada"
         ],
-        "regions": [
-          "head",
-          "eye",
-          "chest-center"
-        ]
+        "regions": []
       },
       {
         "id": "hta-grado-2",
@@ -58,32 +50,19 @@
         "range": "Sistólica 160–179 o diastólica 100–109, sin cifras de un grado superior",
         "severity": "high",
         "feelings": [
-          "Normalmente no se nota nada",
-          "Puede haber dolor de cabeza, visión borrosa o dolor de pecho"
+          "Puede que no sienta nada"
         ],
-        "regions": [
-          "head",
-          "eye",
-          "chest-center"
-        ]
+        "regions": []
       },
       {
         "id": "hta-grado-3",
-        "label": "Hipertensión de grado 3",
-        "range": "Sistólica ≥ 180 o diastólica ≥ 110",
+        "label": "Hipertensión de grado 3 si no hay señales de alarma",
+        "range": "Sistólica ≥ 180 o diastólica ≥ 110, sin señales de alarma",
         "severity": "high",
         "feelings": [
-          "Puede que no sienta nada",
-          "Dolor de cabeza",
-          "Opresión en el pecho",
-          "Hemorragia nasal",
-          "Inquietud o agitación"
+          "Puede que no sienta nada"
         ],
-        "regions": [
-          "head",
-          "chest-center",
-          "face-jaw"
-        ]
+        "regions": []
       },
       {
         "id": "sospecha-emergencia",
@@ -205,7 +184,7 @@
       "Si tiene fibrilación auricular, pregunte qué tensiómetro y qué técnica le convienen. Si se marea al levantarse, coméntelo en su centro de salud. Una caída de al menos 20 mmHg en la sistólica o 10 mmHg en la diastólica al ponerse de pie, en el primer minuto o hasta los 3 minutos, puede indicar hipotensión ortostática.",
       "Si tiene dolor de pecho o de espalda intenso, falta de aire, debilidad, entumecimiento, dificultad para hablar, alteraciones de la visión, dolor de cabeza muy intenso, vómitos, confusión o convulsiones con una sistólica de 180 mmHg o más o una diastólica de 110 mmHg o más, llame al 112 sin repetir la toma. Llame también ante señales de infarto o ictus aunque la tensión sea menor.",
       "Si la sistólica llega a 180 mmHg o la diastólica llega a 110 mmHg y se encuentra bien, descanse y vuelva a medir. Si se mantiene así, pida valoración hoy en su centro de salud. Siga los objetivos y la pauta de tratamiento que le hayan indicado.",
-      "Si nota mareos, visión borrosa, debilidad o náuseas con lecturas inferiores a las habituales, consulte en su centro de salud. Si hay un desmayo con pérdida de respuesta o confusión repentina, llame al 112."
+      "Consulte en su centro de salud si la tensión es mucho más baja de lo habitual, sobre todo si nota mareo, visión borrosa, debilidad o náuseas. Llame al 112 si la persona se desmaya y no responde, presenta confusión repentina o tiene señales de choque, como piel fría y húmeda, respiración rápida o pulso rápido y débil."
     ],
     "devices": [
       {
@@ -360,8 +339,9 @@
       "Busque el pulso en la cara interna de la muñeca, justo debajo de la base del pulgar, o en el hueco blando al lado de la nuez de Adán. Apoye los dedos índice y medio, presione y cuente los latidos durante 1 minuto completo. También puede contarlos durante 30 segundos y multiplicar por 2.",
       "Siéntese o recuéstese antes de tomarse el pulso en el cuello y presione solo un lado a la vez. Presionar ambos lados a la vez reduce el flujo de sangre hacia la cabeza.",
       "Su frecuencia cardíaca puede caer por debajo de 60 mientras duerme. Los atletas y las personas que hacen ejercicio con regularidad también pueden tener una frecuencia cardíaca en reposo inferior a 60.",
-      "Consulte en su centro de salud si el pulso en reposo es demasiado rápido, demasiado lento o irregular.",
-      "Si nota dolor, opresión o presión en el pecho, llame al 112 sin esperar a que el reloj le avise."
+      "Consulte en su centro de salud si el pulso en reposo se mantiene demasiado rápido o demasiado lento, o si es irregular.",
+      "Llame al 112 si el pulso se vuelve de repente muy rápido o muy lento para usted, si esos cambios en el pulso van acompañados de mareo o desmayo, o si nota dolor, opresión o presión en el pecho. No espere a que su dispositivo le avise.",
+      "La frecuencia cardíaca en reposo de los niños varía con la edad. Los rangos de la tabla son para adultos."
     ],
     "devices": [
       {
@@ -552,7 +532,7 @@
     "bands": [
       {
         "id": "emergency",
-        "label": "Busque ayuda urgente",
+        "label": "Busque ayuda inmediata: llame al 112 o acuda a urgencias hospitalarias",
         "range": "≤ 88 %",
         "severity": "critical",
         "feelings": [
@@ -575,18 +555,9 @@
         "range": "89–92 %",
         "severity": "low",
         "feelings": [
-          "Labios, uñas o cara de color azul o morado",
-          "Dificultad para respirar o falta de aire",
-          "Dolor u opresión en el pecho",
-          "Latido rápido"
+          "Puede notar cansancio"
         ],
-        "regions": [
-          "face-jaw",
-          "wrist-hand-l",
-          "wrist-hand-r",
-          "chest-center",
-          "chest-l"
-        ]
+        "regions": []
       },
       {
         "id": "below-normal",
@@ -731,9 +702,12 @@
     ],
     "notes": [
       "Anote la cifra y dónde tomó la temperatura. Use el termómetro según sus instrucciones. La temperatura puede cambiar a lo largo del día y subir un poco después del ejercicio.",
-      "Si la fiebre de más de 38 °C dura más de 3 días, consulte en el centro de salud. Consulte antes si empeora.",
-      "Si tiene fiebre con confusión, vómitos o diarrea intensos, o dolor fuerte en el abdomen, en la espalda o en un costado, busque atención inmediata. Llame al 112 si hay confusión, convulsiones o cuesta despertar a la persona.",
-      "Si sospecha hipotermia o la temperatura es muy alta, busque ayuda de inmediato. Si la persona está confusa, respira lentamente o tiene la piel o los labios azulados, llame al 112. No conduzca si no puede hacerlo con seguridad."
+      "Si un bebé de 3 meses o menos tiene 38 °C o más, contacte de inmediato con su pediatra. Si no pueden atenderlo enseguida, llévelo a urgencias hospitalarias.",
+      "Consulte con el pediatra si la fiebre dura más de 24 horas en un menor de 2 años o más de 3 días en un niño de 2 años o más. Consulte antes si empeora o el niño parece muy enfermo.",
+      "En adultos, si la fiebre de más de 38 °C dura más de 3 días, consulte en su centro de salud. Consulte antes si empeora.",
+      "Llame al 112 si la fiebre va acompañada de dificultad para respirar, dolor de cabeza muy intenso, rigidez de nuca, convulsiones, confusión o labios azulados, o si cuesta despertar a la persona.",
+      "Si tiene fiebre con vómitos o diarrea intensos, o dolor fuerte en el abdomen, la espalda o un costado, busque atención inmediata.",
+      "Si sospecha hipotermia, llame al 112. Si la temperatura es muy alta, busque ayuda de inmediato. Llame al 112 si la persona está confusa, respira lentamente o tiene la piel o los labios azulados."
     ],
     "devices": [
       {
@@ -765,6 +739,10 @@
         "url": "https://canalsalut.gencat.cat/ca/salut-a-z/f/febre/"
       },
       {
+        "title": "Fiebre infantil — Junta de Castilla y León",
+        "url": "https://www.saludcastillayleon.es/ventanafamilias/es/infancia/problemas-salud/fiebre"
+      },
+      {
         "title": "Directiva 2007/51/CE del Parlamento Europeo y del Consejo, de 25 de septiembre de 2007, por la que se modifica la Directiva 76/769/CEE del Consejo en lo relativo a las restricciones a la comercialización de determinados dispositivos de medición que contienen mercurio",
         "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32007L0051"
       },
@@ -793,7 +771,7 @@
     "name": "Glucosa en sangre (glucemia)",
     "en": "Blood glucose",
     "unit": "mg/dL",
-    "standard": "La Estrategia en Diabetes del Sistema Nacional de Salud recoge los criterios de la OMS para la glucosa en plasma medida en laboratorio. Los valores de hipoglucemia se refieren a personas con diabetes que toman fármacos que pueden bajarles demasiado la glucosa.",
+    "standard": "La tabla usa los criterios de la OMS para la glucosa en plasma medida en laboratorio. Los valores de hipoglucemia se refieren a personas con diabetes que toman fármacos que pueden bajarles demasiado la glucosa.",
     "bands": [
       {
         "id": "hipoglucemia-grave",
@@ -873,7 +851,7 @@
       {
         "id": "tolerancia-alterada",
         "label": "Tolerancia alterada a la glucosa (prediabetes)",
-        "range": "Más de 140 y menos de 200 mg/dL a las 2 horas de una sobrecarga oral con 75 g de glucosa",
+        "range": "De 140 a menos de 200 mg/dL a las 2 horas de una sobrecarga oral con 75 g de glucosa",
         "severity": "elevated",
         "feelings": [],
         "regions": []
@@ -926,7 +904,8 @@
       "La hemoglobina glucosilada (HbA1c) se expresa en % o en mmol/mol. Un resultado del 6,5 % (48 mmol/mol) o más es otro criterio de diabetes. El laboratorio debe repetir el análisis otro día para confirmar, salvo que haya glucosa de 200 mg/dL o más a cualquier hora con síntomas típicos.",
       "Una muestra a cualquier hora no sirve para clasificar la glucosa en ayunas. Si le piden un análisis en ayunas, siga las instrucciones de su centro de salud o laboratorio.",
       "Los resultados de un glucómetro o de un sensor sirven para el seguimiento. El diagnóstico requiere un análisis de laboratorio. El Ministerio de Sanidad no recomienda usar el pinchazo en el dedo como cribado para toda la población.",
-      "Una infección aguda o una lesión puede subir la glucosa temporalmente. Si usa insulina y la glucosa supera los 250 mg/dL dos veces, compruebe las cetonas según su plan de diabetes. Si la glucosa sigue alta o aparecen cetonas, contacte hoy con su equipo. Ante señales de crisis, llame al 112."
+      "Una infección aguda o una lesión puede subir la glucosa temporalmente. Si usa insulina y la glucosa supera los 250 mg/dL dos veces, compruebe las cetonas según su plan de diabetes. Si la glucosa sigue alta o aparecen cetonas, contacte hoy con su equipo. Ante señales de crisis, llame al 112.",
+      "Si la glucosa se mantiene muy alta, le cuesta respirar, el aliento le huele a fruta o tiene vómitos que le impiden beber, vaya de inmediato a urgencias hospitalarias o llame al 112."
     ],
     "devices": [
       {
@@ -956,6 +935,10 @@
       {
         "title": "Estrategia en Diabetes del Sistema Nacional de Salud. Actualización",
         "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/diabetes/docs/Estrategia_en_diabetes_del_SNS_Accesible.pdf"
+      },
+      {
+        "title": "Criterios de diagnóstico de la diabetes y la hiperglucemia intermedia (anexo A, en inglés) — OMS",
+        "url": "https://apps.who.int/iris/bitstream/10665/204871/1/9789241565257_eng.pdf#page=83"
       },
       {
         "title": "Sistema FreeStyle Libre 3 | Abbott",
@@ -1059,8 +1042,9 @@
     ],
     "notes": [
       "La respiración rápida y superficial es común en el asma, la neumonía, la EPOC, la insuficiencia cardíaca, un coágulo de sangre en el pulmón (embolia pulmonar) y la ansiedad o el pánico. En la cetoacidosis diabética, la respiración es rápida y profunda.",
-      "La respiración lenta puede estar relacionada con los medicamentos opioides, el alcohol, una tiroides hipoactiva (hipotiroidismo), una lesión en la cabeza o una intoxicación como la intoxicación por monóxido de carbono. Consulte a un médico para encontrar la causa.",
-      "Llame al 112 tras una lesión en la cabeza o si tiene dificultad para respirar o la piel o los labios azulados o grises.",
+      "Si una persona respira lentamente o cuesta despertarla después de tomar opioides, alcohol u otra sustancia, o si sospecha una intoxicación por monóxido de carbono, llame al 112. Si su respiración es más lenta de lo habitual y no hay señales de alarma, consulte en su centro de salud.",
+      "Llame al 112 tras una lesión en la cabeza, si le cuesta respirar, si tiene la piel o los labios azulados o grises, o si respira rápido y presenta alguna de las señales de peligro de la tabla.",
+      "Ante otra posible intoxicación, si la persona está despierta y respira con normalidad, llame al Servicio de Información Toxicológica (91 562 04 20).",
       "Según la Clínica Cleveland, los rangos normales son de 12 a 20 respiraciones por minuto entre los 18 y los 50 años, y de 13 a 20 respiraciones por minuto para mayores de 50 años."
     ],
     "devices": [
@@ -1089,6 +1073,10 @@
       {
         "title": "Cleveland Clinic: Bradypnea",
         "url": "https://my.clevelandclinic.org/health/symptoms/24832-bradypnea"
+      },
+      {
+        "title": "Teléfono de urgencias toxicológicas — Ministerio de Justicia",
+        "url": "https://www.mjusticia.gob.es/BUSCADIR/ServletControlador?apartado=buscadorToxicologicos"
       }
     ],
     "review": [

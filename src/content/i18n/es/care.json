@@ -20,7 +20,7 @@
       "department": "general-practice"
     },
     "pharmacist-or-paediatrician": {
-      "label": "Farmacia o centro de salud",
+      "label": "Farmacia o centro de salud (pediatra para niños)",
       "department": "general-practice"
     },
     "ambulance": {
@@ -62,15 +62,15 @@
     "specialties": "Especialidades",
     "referral": "Derivación",
     "direct": "Acceso directo",
-    "unavailable": "No es un servicio al que se acuda directamente en España"
+    "unavailable": "No existe en España"
   },
   "copy": {
     "footer": "Información de salud. Si hay una emergencia, llame al {emergencyNumber}.",
-    "urgentAction": "Llame al {emergencyNumber} o vaya de inmediato a urgencias hospitalarias si puede hacerlo con seguridad.",
-    "directoryIntro": "En el Sistema Nacional de Salud, pida cita en su centro de salud. Su médico de familia o pediatra le derivará a un especialista si lo necesita. Puede acudir a urgencias hospitalarias directamente.",
+    "urgentAction": "Si sospecha un infarto, un ictus u otra emergencia vital, o si el traslado no es seguro, llame al {emergencyNumber} y no conduzca. Ante otras señales de alarma, vaya de inmediato a urgencias hospitalarias.",
+    "directoryIntro": "Acuda al centro de salud o al PAC fuera de horario. Si es grave, vaya a urgencias. En emergencias, 112. Su médico de familia o pediatra le derivará a un especialista si lo necesita.",
     "organization": {
       "lead": "Así se accede a la atención sanitaria en España. ",
-      "text": "Para una consulta, acuda a su centro de salud. Allí le atenderá su médico de familia o, si se trata de un niño, su pediatra. En algunos centros también hay matronas y fisioterapeutas. Si necesita un especialista, el equipo de atención primaria le derivará. Para un problema que no puede esperar, pida atención ese mismo día. Fuera de horario, consulte el punto de atención continuada o las urgencias de atención primaria de su zona (PAC, SUAP o CUAP). Las urgencias hospitalarias atienden las 24 horas. En una emergencia, llame al 112. En Andalucía, Aragón, Illes Balears, Cantabria, Cataluña, Galicia, Murcia, La Rioja, Ceuta y Melilla también se publica el 061 para urgencias sanitarias. Para orientación, en Cataluña puede llamar al 061 Salut Respon, en Andalucía a Salud Responde (955 545 060) y en la Comunidad de Madrid al 900 102 112. El 024 es la línea nacional de atención a la conducta suicida. Si hay riesgo inmediato, llame al 112. En la farmacia pueden orientarle sobre medicamentos sin receta para molestias leves."
+      "text": "Para una consulta, acuda a su centro de salud. Allí le atenderá su médico de familia o, si se trata de un niño, su pediatra. En algunos centros también hay matronas y fisioterapeutas. Si necesita un especialista, el equipo de atención primaria le derivará. Para un problema que no puede esperar, pida atención ese mismo día. Fuera de horario, consulte el punto de atención continuada o las urgencias de atención primaria de su zona (PAC, SUAP o CUAP). Las urgencias hospitalarias atienden las 24 horas. En una emergencia, llame al 112. En Andalucía, Aragón, Illes Balears, Cantabria, Galicia, Murcia, La Rioja, Ceuta y Melilla también se publica el 061 para urgencias sanitarias. En Cataluña, llame al 061 Salut Respon si necesita orientación o atención urgente y no hay riesgo vital. Para emergencias, llame al 112. Para orientación en Andalucía, llame a Salud Responde (955 545 060) y, en la Comunidad de Madrid, al 900 102 112. El 024 es la línea nacional de atención a la conducta suicida. Si hay riesgo inmediato, llame al 112. En la farmacia pueden orientarle sobre medicamentos sin receta para molestias leves."
     },
     "routeHelp": "Pida cita en su centro de salud. Su médico de familia le derivará si necesita atención especializada."
   },

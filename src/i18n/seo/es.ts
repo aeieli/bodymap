@@ -1,3 +1,4 @@
+import careProfile from '../../content/i18n/es/care.json' with { type: 'json' };
 import type { DepartmentId } from '../../domain/departments';
 import type { Disease, Exam, PainType, Symptom, Vital } from '../../domain/types';
 import { shortName } from '../../lib/names';
@@ -47,6 +48,7 @@ const doctors: Partial<Record<DepartmentId, string>> = {
 };
 const department = (id: DepartmentId) => shortName(terms.departments[id]);
 const departmentList = (ids: readonly DepartmentId[]) => alternatives.format(ids.slice(0, 2).map(department));
+const unavailableDepartments: readonly string[] = careProfile.unavailableDepartments;
 
 function diseaseTitle(disease: Disease, symptoms: ReadonlyMap<string, Symptom>): string {
   const full = disease.name;
@@ -74,17 +76,18 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   const tests = disease.exams.filter((id) => id !== 'physical-exam').map((id) => name(exams.get(id)!));
   const facts = disease.signs.map((sign) => sentence(firstSentence(sign)));
   const emergency = disease.urgency === 'emergency';
-  const action = ' Busque atención de urgencia de inmediato.';
+  const action = emergency
+    ? sentence(disease.care.timeframe)
+    : disease.urgency === 'soon'
+      ? 'Pida atención hoy en su centro de salud.'
+      : `Primer contacto: ${lower(disease.care.steps[0]!.label)}.`;
   const leads = [
     ...examples(signs, 3).map((signs) => `${brief}: síntomas como ${signs}.`),
     `${brief}. Conozca los síntomas y cómo se investiga la causa.`,
-  ].map((lead) => emergency ? lead + action : lead);
+    `${brief}.`,
+  ].map((lead) => `${lead} ${action}`);
   const checks = examples(tests, 2).map((tests) => `Pueden pedir pruebas como ${tests}.`);
-  return describe(leads, ...(emergency ? [facts, checks] : [checks, facts, [
-    ...(disease.departments.some((id) => id !== 'emergency')
-      ? [`Pida cita con su médico de familia.`]
-      : []),
-  ]]), [
+  return describe(leads, ...(emergency ? [facts, checks] : [checks, facts]), [
     'Revise también las señales de alarma.',
     'Conozca cuándo buscar atención médica.',
     'Mire dónde aparecen los síntomas.',
@@ -159,7 +162,7 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
     return 'Vomitar sangre o tener heces negras puede indicar una úlcera que sangra. Vaya a urgencias de inmediato. La diverticulitis puede causar sangre en las heces.';
   }
   if (symptom.id === 'chest-pain') {
-    return 'Si le duele el pecho de repente o el dolor no cede, llame al 112. Puede indicar un infarto, una disección aórtica o una embolia pulmonar.';
+    return 'Dolor de pecho repentino, persistente u opresión nueva: llame al 112 aunque vaya y venga. Puede ser un infarto, una disección aórtica o una embolia pulmonar.';
   }
   const brief = shortName(symptom.name);
   const conditions = diseases.map(name).filter((condition) => condition !== lower(brief));
@@ -185,10 +188,12 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
 }
 
 function departmentHeading(id: DepartmentId): string {
+  if (unavailableDepartments.includes(id)) return `${department(id)}: ${lower(careProfile.labels.unavailable)}`;
   return `¿Qué se atiende en ${department(id)}?`;
 }
 
 function departmentTitle(id: DepartmentId): string {
+  if (unavailableDepartments.includes(id)) return departmentHeading(id);
   const heading = doctors[id] ? `¿Qué trata ${doctors[id]}?` : departmentHeading(id);
   return title(`${heading} Síntomas y pruebas`, heading, `${department(id)}: qué atiende`);
 }
