@@ -75,8 +75,8 @@ export const landing: Dict['landing'] = {
     order: (departments: readonly string[]) => `受診順の目安：${departments.join(' → ')}`,
     diseasesTitle: (department: string) => `${department}で診る主な病気`,
     examsTitle: 'よく行われる検査',
-    emergencyTitle: '次のサインがあれば、今すぐ119番（救急車）へ',
-    skipClinicTitle: '次のサインがあれば、通常外来を待たず救急外来へ',
+    emergencyTitle: '次のサインのどれか一つでもあれば、今すぐ119番（救急車）へ',
+    skipClinicTitle: '次のサインのどれか一つでもあれば、通常外来を待たず救急外来へ',
     emergencyEmpty:
       '本サイト上では、これらの病気にただちに119番（救急車）を呼ぶべき特定のサインは記載されていません。ただし、急に大きく悪化した場合や、何かいつもと違うと感じる場合は、救急外来を直接受診できます。',
     alongsideTitle: '同じ病気を診るほかの診療科',

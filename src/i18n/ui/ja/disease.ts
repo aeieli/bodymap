@@ -23,7 +23,7 @@ export const disease: Dict['disease'] = {
   departments: '受診する診療科',
   severePain: (department) => `強い痛みがあるとき · ${department}`,
   exams: 'よく行われる検査',
-  redFlags: '次のサインがあれば、今すぐ119番（救急車）または救急外来へ',
-  seeDoctorSoon: '次のサインがあれば、今日から明日にかけて受診を',
+  redFlags: '次のサインのどれか一つでもあれば、今すぐ119番（救急車）または救急外来へ',
+  seeDoctorSoon: '次のサインのどれか一つでもあれば、今日から明日にかけて受診を',
   related: '同じ部位のほかの病気',
 };
