@@ -11,7 +11,7 @@ export const disease: Dict['disease'] = {
   regionsTag: 'Häufig betroffene Körperstellen',
   regionsLine: (where) => `${where}. Schmerzen sind bei dieser Erkrankung meist kein Hauptsymptom.`,
   symptoms: 'Häufige Symptome',
-  signs: 'Was du außerdem wissen solltest',
+  signs: 'Was Sie außerdem wissen sollten',
   devices: 'Was Smartwatches und Geräte für zu Hause anzeigen können',
   measuresDirectly: (devices) => `Misst den Wert direkt: ${devices}`,
   hintsOnly: (devices) => `Gibt Hinweise, ersetzt keine Diagnose: ${devices}`,
@@ -25,7 +25,7 @@ export const disease: Dict['disease'] = {
   departments: 'Fachabteilungen',
   severePain: (department) => `Bei starken Schmerzen: ${department}`,
   exams: 'Übliche Untersuchungen',
-  redFlags: 'Ruf bei diesen Anzeichen sofort 112 an oder geh in die Notaufnahme',
-  seeDoctorSoon: 'Lass diese Anzeichen heute oder morgen ärztlich abklären',
+  redFlags: 'Rufen Sie bei diesen Anzeichen sofort 112 an oder gehen Sie in die Notaufnahme',
+  seeDoctorSoon: 'Lassen Sie diese Anzeichen heute oder morgen ärztlich abklären',
   related: 'Andere Erkrankungen an dieser Körperstelle',
 };

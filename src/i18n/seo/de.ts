@@ -26,8 +26,8 @@ const DISEASE_NAMES: Partial<Record<string, string>> = {
 };
 
 const diseaseName = (disease: Disease) => DISEASE_NAMES[disease.id] ?? nameOf(disease);
-const emergencyAction = 'Hol sofort Notfallhilfe.';
-const summary = 'Hier findest du typische Anzeichen und Informationen zur ärztlichen Abklärung.';
+const emergencyAction = 'Holen Sie sofort Notfallhilfe.';
+const summary = 'Hier finden Sie typische Anzeichen und Informationen zur ärztlichen Abklärung.';
 const symptomInSentence = (name: string) =>
   name.replace(/^(Gelbe|Geschwollene|Häufiges|Juckende|Plötzliche|Rote[rs]?|Seitliche|Schlechter|Starkes|Trüber|Ungewollter|Verstopfte|Verschwommenes|Pfeifende|Schwache|Verwaschene)\b/, (word) => word.toLowerCase());
 
@@ -62,8 +62,8 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   return describe(
     [...leads, `${name}: Welche Symptome sind typisch?`].map((lead) => emergency ? `${lead} ${emergencyAction}` : lead),
     ...(emergency ? [facts, diagnostic] : [diagnostic, facts, care.length ? [`Mögliche Anlaufstellen: ${or.format(care)}.`] : []]),
-    [summary, 'Hier stehen auch die Warnzeichen.', 'Achte auf Warnzeichen.'],
-    ['Sieh, wo am Körper die Beschwerden auftreten.', 'Hier findest du Anzeichen am Körper.'],
+    [summary, 'Hier stehen auch die Warnzeichen.', 'Achten Sie auf Warnzeichen.'],
+    ['Sehen Sie, wo am Körper die Beschwerden auftreten.', 'Hier finden Sie Anzeichen am Körper.'],
   );
 }
 
@@ -85,8 +85,8 @@ function painDescription(pain: PainType, diseaseNames: readonly string[]): strin
   return describe(
     [PAIN_LEADS[pain.id] ?? sentence(firstSentence(pain.definition)), `${name}: So können sich die Schmerzen anfühlen.`],
     diseaseNames.length ? [`Ein Beispiel dafür: ${diseaseNames[0]}.`] : [],
-    ['Sieh am 3D-Körper, wo und wie der Schmerz auftritt.', 'Sieh das Schmerzmuster am 3D-Körper.'],
-    ['Vergleiche ihn mit anderen Schmerzarten.', 'Mit Beispielen und Schmerzvergleich.'],
+    ['Sehen Sie am 3D-Körper, wo und wie der Schmerz auftritt.', 'Sehen Sie das Schmerzmuster am 3D-Körper.'],
+    ['Vergleichen Sie ihn mit anderen Schmerzarten.', 'Mit Beispielen und Schmerzvergleich.'],
   );
 }
 
@@ -97,11 +97,11 @@ const VITAL_TOPICS: Partial<Record<string, { title: string; lead: string }>> = {
   },
   'heart-rhythm': {
     title: 'Herzrhythmus: Wie erkennt man Vorhofflimmern?',
-    lead: 'Wie fühlt sich Vorhofflimmern an? Erfahre, wie Geräte einen unregelmäßigen Herzrhythmus erkennen können.',
+    lead: 'Wie fühlt sich Vorhofflimmern an? Erfahren Sie, wie Geräte einen unregelmäßigen Herzrhythmus erkennen können.',
   },
   'sleep-breathing': {
     title: 'Schlafapnoe: Was bedeuten die Schweregrade?',
-    lead: 'Wie wird der Schweregrad einer Schlafapnoe gemessen? Erfahre, welche Beschwerden nachts und tagsüber auftreten können.',
+    lead: 'Wie wird der Schweregrad einer Schlafapnoe gemessen? Erfahren Sie, welche Beschwerden nachts und tagsüber auftreten können.',
   },
   'body-weight': {
     title: 'Körpergewicht und BMI: Was sagen die Werte aus?',
@@ -109,7 +109,7 @@ const VITAL_TOPICS: Partial<Record<string, { title: string; lead: string }>> = {
   },
   hrv: {
     title: 'Herzfrequenzvariabilität (HRV): Was bedeutet der Wert?',
-    lead: 'Die Herzfrequenzvariabilität (HRV) zeigt, wie sich der Abstand zwischen Herzschlägen verändert. Vergleiche deine eigenen Messwerte.',
+    lead: 'Die Herzfrequenzvariabilität (HRV) zeigt, wie sich der Abstand zwischen Herzschlägen verändert. Vergleichen Sie Ihre eigenen Messwerte.',
   },
 };
 
@@ -123,7 +123,7 @@ function vitalDescription(vital: Vital): string {
   return describe(
     [VITAL_TOPICS[vital.id]?.lead ?? `${nameOf(vital)}: Welche Werte sind normal und wie können sich Abweichungen anfühlen?`],
     tools,
-    ['Hier steht, welche Messwerte du ärztlich abklären lassen solltest.', 'Erfahre, wann ärztlicher Rat nötig ist.'],
+    ['Hier steht, welche Messwerte Sie ärztlich abklären lassen sollten.', 'Erfahren Sie, wann ärztlicher Rat nötig ist.'],
     ['Mit Tipps zum Messen und zur Einordnung.'],
   );
 }
@@ -156,8 +156,8 @@ function symptomTitle(symptom: Symptom): string {
 
 const SYMPTOM_DESCRIPTIONS: Partial<Record<string, string>> = {
   'urine-change': 'Nierensteine können Blut im Urin verursachen. Bei akuter Virushepatitis kann Urin dunkelbraun werden, bei einem Harnwegsinfekt trüb.',
-  'gi-bleeding': 'Blut erbrechen oder schwarzer Stuhl: Ein Geschwür kann bluten. Hol sofort Notfallhilfe. Bei Divertikulitis kann Blut im Stuhl auftreten.',
-  'chest-pain': 'Plötzliche oder anhaltende Brustschmerzen? Hol sofort Notfallhilfe. Ursachen können Herzinfarkt, Aortendissektion oder Lungenembolie sein.',
+  'gi-bleeding': 'Blut erbrechen oder schwarzer Stuhl: Ein Geschwür kann bluten. Holen Sie sofort Notfallhilfe. Bei Divertikulitis kann Blut im Stuhl auftreten.',
+  'chest-pain': 'Plötzliche oder anhaltende Brustschmerzen? Holen Sie sofort Notfallhilfe. Ursachen können Herzinfarkt, Aortendissektion oder Lungenembolie sein.',
 };
 
 function symptomDescription(symptom: Symptom, diseases: readonly Disease[], departmentIds: readonly DepartmentId[]): string {
@@ -171,18 +171,18 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
       `${name}: Was können die Beschwerden bedeuten?`];
   if (diseases[0]?.urgency === 'emergency') {
     const action = symptom.id === 'slurred-speech'
-      ? 'Hol bei plötzlich verwaschener Sprache sofort Notfallhilfe.'
+      ? 'Holen Sie bei plötzlich verwaschener Sprache sofort Notfallhilfe.'
       : diseases[1]?.urgency === 'emergency'
         ? 'Bei Notfallzeichen sofort 112 wählen.'
-        : `Hol bei Verdacht auf ${names[0]} sofort Notfallhilfe.`;
+        : `Holen Sie bei Verdacht auf ${names[0]} sofort Notfallhilfe.`;
     return describe(leads.map((lead) => `${lead} ${action}`),
       ['Hier stehen die Warnzeichen und üblichen Untersuchungen.', 'Hier stehen die Warnzeichen.']);
   }
   const care = departmentIds.filter((id) => id !== 'emergency').slice(0, 2).map(nameOfDepartment);
   return describe(leads,
-    [...(care.length ? [`Mögliche Anlaufstellen: ${or.format(care)}.`] : []), 'Erfahre, welche Fachrichtung zuständig ist.'],
-    [diseases.some((disease) => disease.redFlags.length) ? 'Hier stehen die Warnzeichen für einen Notfall.' : 'Hier steht, wann du zum Arzt solltest.'],
-    ['Sieh, welche Untersuchungen üblich sind.']);
+    [...(care.length ? [`Mögliche Anlaufstellen: ${or.format(care)}.`] : []), 'Erfahren Sie, welche Fachrichtung zuständig ist.'],
+    [diseases.some((disease) => disease.redFlags.length) ? 'Hier stehen die Warnzeichen für einen Notfall.' : 'Hier steht, wann Sie zum Arzt sollten.'],
+    ['Sehen Sie, welche Untersuchungen üblich sind.']);
 }
 
 const nameOfDepartment = (id: DepartmentId) => shortName(departments[id]);
@@ -222,8 +222,8 @@ function departmentDescription(id: DepartmentId, diseases: readonly Disease[], s
     [...fewer(conditions).map((condition) => `${name} – Beispiele für behandelte Erkrankungen: ${condition}.`), `${name}: Welche Erkrankungen werden dort behandelt?`],
     fewer(signs).map((sign) => `Häufige Symptome: ${sign}.`),
     fewer(tests).map((test) => `Übliche Untersuchungen: ${test}.`),
-    [id === 'emergency' ? 'Erfahre, wann du 112 wählen solltest.' : 'Erfahre, wann du direkt in die Notaufnahme solltest.', 'Erfahre, wann du dort Hilfe findest.'],
-    ['Hier findest du typische Beschwerden und Untersuchungen.'],
+    [id === 'emergency' ? 'Erfahren Sie, wann Sie 112 wählen sollten.' : 'Erfahren Sie, wann Sie direkt in die Notaufnahme sollten.', 'Erfahren Sie, wann Sie dort Hilfe finden.'],
+    ['Hier finden Sie typische Beschwerden und Untersuchungen.'],
   );
 }
 
@@ -240,10 +240,10 @@ const EXAM_LEADS: Partial<Record<string, string>> = {
   'head-cta': 'Ein CT mit Kontrastmittel zeigt Aussackungen oder Engstellen der Blutgefäße in Kopf und Hals.',
   'hepatitis-serology': 'Bluttests auf Virusbestandteile oder Antikörper zeigen, welches Hepatitisvirus vorliegt und ob die Infektion frisch ist.',
   'office-bp': 'Der Blutdruck wird in der Praxis und über mehrere Tage zu Hause gemessen. Der Mittelwert hilft, Bluthochdruck zu erkennen.',
-  'exercise-ecg': 'Beim Belastungs-EKG wird die Herzaktivität aufgezeichnet, während du auf einem Fahrrad trittst oder auf einem Laufband gehst.',
+  'exercise-ecg': 'Beim Belastungs-EKG wird die Herzaktivität aufgezeichnet, während Sie auf einem Fahrrad treten oder auf einem Laufband gehen.',
   gastroscopy: 'Bei der Magenspiegelung zeigt eine Kamera an einem biegsamen Schlauch Speiseröhre, Magen und Zwölffingerdarm.',
   'lumbar-puncture': 'Bei der Lumbalpunktion wird mit einer dünnen Nadel am unteren Rücken Flüssigkeit entnommen und auf Blut oder eine Infektion untersucht.',
-  'positional-test': 'Beim Dix-Hallpike-Test legst du dich mit Hilfe und gedrehtem Kopf zurück. Dabei werden Schwindel und Augenbewegungen geprüft.',
+  'positional-test': 'Beim Dix-Hallpike-Test legen Sie sich mit Hilfe und gedrehtem Kopf zurück. Dabei werden Schwindel und Augenbewegungen geprüft.',
   'slit-lamp': 'Bei der Spaltlampenuntersuchung wird der vordere Teil des Auges mit einem hellen Licht und einem Mikroskop untersucht.',
 };
 
@@ -251,11 +251,11 @@ function examDescription(exam: Exam, diseases: readonly Disease[], departmentIds
   const definition = EXAM_LEADS[exam.id] ?? sentence(firstSentence(exam.plain));
   const names = diseases.map(diseaseName).filter((name) => !definition.toLowerCase().includes(name.toLowerCase())).slice(0, 2);
   return describe(
-    [definition, `${nameOf(exam)}: Erfahre, wie die Untersuchung abläuft und was dabei geprüft wird.`],
+    [definition, `${nameOf(exam)}: Erfahren Sie, wie die Untersuchung abläuft und was dabei geprüft wird.`],
     fewer(names).map((name) => `Zur Abklärung: ${name}.`),
     fewer(departmentIds.slice(0, 2).map(nameOfDepartment)).map((name) => `Mögliche Fachabteilungen: ${name}.`),
     [exam.radiation ? 'Dabei kommt ionisierende Strahlung zum Einsatz.' : 'Die Untersuchung kommt ohne ionisierende Strahlung aus.'],
-    ['Erfahre, wann die Untersuchung infrage kommt.'],
+    ['Erfahren Sie, wann die Untersuchung infrage kommt.'],
   );
 }
 

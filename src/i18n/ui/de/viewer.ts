@@ -16,5 +16,5 @@ export const viewer: Dict['viewer'] = {
   play: 'Animation starten',
   loading: 'Körpermodell wird geladen …',
   noWebgl: 'Dieses Gerät kann das 3D-Modell nicht anzeigen.',
-  loadFailed: 'Das 3D-Modell konnte nicht geladen werden. Lade die Seite erneut.',
+  loadFailed: 'Das 3D-Modell konnte nicht geladen werden. Laden Sie die Seite erneut.',
 };

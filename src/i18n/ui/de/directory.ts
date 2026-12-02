@@ -7,7 +7,7 @@ export const directory: Dict['directory'] = {
     title: (n: number) => `${n} häufige Symptome: Ursachen und welche Arztpraxis hilft`,
     description: (n: number) => `Kopfweh, Brustschmerzen, Bauchweh, Schwindel, Husten und ${n - 5} weitere Symptome. Mögliche Ursachen, Notfallzeichen, Fachrichtungen und Untersuchungen.`,
     heading: 'Häufige Symptome',
-    lede: (n: number) => `${n} häufige Symptome in Alltagssprache. Öffne eines, um mögliche Ursachen, passende Fachrichtungen, übliche Untersuchungen und Anzeichen für einen Notfall zu sehen.`,
+    lede: (n: number) => `${n} häufige Symptome in Alltagssprache. Öffnen Sie eines, um mögliche Ursachen, passende Fachrichtungen, übliche Untersuchungen und Anzeichen für einen Notfall zu sehen.`,
     hint: (shown: readonly string[], total: number) => list.format([...shown, ...(total > shown.length ? [`${total - shown.length} weitere`] : [])]),
   },
   departments: {
@@ -18,9 +18,9 @@ export const directory: Dict['directory'] = {
   },
   exams: {
     title: (n: number) => `${n} häufige medizinische Untersuchungen einfach erklärt`,
-    description: (n: number) => `Blutbild, EKG, Röntgen, Ultraschall, Spiegelung, CT, MRT und mehr. Bei ${n} Untersuchungen erfährst du, wie sie ablaufen, was sie prüfen und ob Strahlung anfällt.`,
+    description: (n: number) => `Blutbild, EKG, Röntgen, Ultraschall, Spiegelung, CT, MRT u. a. Zu ${n} Untersuchungen: Erfahren Sie, wie sie ablaufen, was sie prüfen und ob Strahlung anfällt.`,
     heading: 'Häufige medizinische Untersuchungen',
-    lede: 'Zu jeder Untersuchung erfährst du in einem Satz, wie sie abläuft und was sie prüft. „Instrument im Körper“ bedeutet, dass ein Instrument in deinen Körper eingeführt wird. „Mit Strahlung“ bedeutet, dass du einer geringen Strahlendosis ausgesetzt bist.',
+    lede: 'Zu jeder Untersuchung erfahren Sie in einem Satz, wie sie abläuft und was sie prüft. „Instrument im Körper“ bedeutet, dass ein Instrument in Ihren Körper eingeführt wird. „Mit Strahlung“ bedeutet, dass Sie einer geringen Strahlendosis ausgesetzt sind.',
     invasive: 'Instrument im Körper',
     radiation: 'Mit Strahlung',
   },
@@ -35,19 +35,19 @@ export const directory: Dict['directory'] = {
     system: { label: 'Organsystem' },
     department: {
       label: 'Fachabteilung',
-      hint: 'Wähle zuerst eine Fachabteilung. Eine Erkrankung lässt sich häufig in mehreren Abteilungen behandeln. Bei starken Schmerzen oder Notfallzeichen geh in die Notaufnahme.',
-      emergencyNote: 'Geh zuerst in die Notaufnahme. Von dort wirst du an die passende Fachabteilung weitergeleitet.',
+      hint: 'Wählen Sie zuerst eine Fachabteilung. Eine Erkrankung lässt sich häufig in mehreren Abteilungen behandeln. Bei starken Schmerzen oder Notfallzeichen gehen Sie in die Notaufnahme.',
+      emergencyNote: 'Gehen Sie zuerst in die Notaufnahme. Von dort werden Sie an die passende Fachabteilung weitergeleitet.',
     },
     pain: {
       label: 'Schmerzart',
-      hint: 'Suche nach der Art der Schmerzen. Tippe auf die kleine Bezeichnung, um die Animation zu sehen.',
+      hint: 'Suchen Sie nach der Art der Schmerzen. Tippen Sie auf die kleine Bezeichnung, um die Animation zu sehen.',
       card: (card: readonly string[]) => card.join(', '),
       term: (name: string) => `Der medizinische Begriff lautet „${name}“`,
     },
     urgency: {
       label: 'Dringlichkeit',
-      hint: 'Dieselbe Erkrankung kann leicht oder schwer verlaufen. Je nach Verlauf ist eine andere Anlaufstelle zuständig. Achte auf die Warnzeichen auf der jeweiligen Seite.',
-      emergencyNote: 'Ruf bei Notfallzeichen 112 an oder geh direkt in die Notaufnahme.',
+      hint: 'Dieselbe Erkrankung kann leicht oder schwer verlaufen. Je nach Verlauf ist eine andere Anlaufstelle zuständig. Achten Sie auf die Warnzeichen auf der jeweiligen Seite.',
+      emergencyNote: 'Rufen Sie bei Notfallzeichen 112 an oder gehen Sie direkt in die Notaufnahme.',
     },
     device: {
       label: 'Messungen zu Hause',
@@ -57,8 +57,8 @@ export const directory: Dict['directory'] = {
       term: 'Wertebereiche ansehen',
     },
     showAll: 'Alle anzeigen',
-    noneBefore: 'Keine passenden Erkrankungen. Versuch es mit anderen Wörtern oder ',
-    noneLink: 'suche nach einem Symptom',
+    noneBefore: 'Keine passenden Erkrankungen. Versuchen Sie es mit anderen Wörtern oder ',
+    noneLink: 'suchen Sie nach einem Symptom',
     noneAfter: '.',
     client: {
       count: '{n} Erkrankungen',

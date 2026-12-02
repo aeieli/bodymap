@@ -3,9 +3,9 @@ import type { AboutCounts } from '../zh/about';
 
 export const about: Dict['about'] = {
   title: 'Über BodyMap: Wer dahintersteht und wie die Texte entstehen',
-  description: 'BodyMap bietet Gesundheitsinfos von Safafish. Erfahre, welche Quellen wir nutzen, wie wir die Texte schreiben und prüfen und wie du einen Fehler melden kannst.',
+  description: 'BodyMap bietet Gesundheitsinfos von Safafish. Erfahren Sie, welche Quellen wir nutzen, wie wir Texte schreiben und prüfen und wie Sie Fehler melden können.',
   heading: 'Über BodyMap',
-  intro: 'BodyMap zeigt Schmerzen und andere Beschwerden am 3D-Körper. Du erfährst, welche häufigen Erkrankungen infrage kommen, welche Fachrichtung zuständig ist, welche Untersuchungen üblich sind und wann du sofort Notfallhilfe brauchst. Diese Informationen ersetzen keine ärztliche Diagnose.',
+  intro: 'BodyMap zeigt Schmerzen und andere Beschwerden am 3D-Körper. Sie erfahren, welche häufigen Erkrankungen infrage kommen, welche Fachrichtung zuständig ist, welche Untersuchungen üblich sind und wann Sie sofort Notfallhilfe brauchen. Diese Informationen ersetzen keine ärztliche Diagnose.',
   who: {
     heading: 'Wer dahintersteht',
     before: 'BodyMap wird erstellt und betreut von ',
@@ -15,7 +15,7 @@ export const about: Dict['about'] = {
     heading: 'Wie unsere Texte entstehen',
     sources: {
       lead: 'Wir beginnen mit den Quellen. ',
-      before: 'Jeder Text zu einer Erkrankung, einer Schmerzart oder einem Körpermesswert stützt sich auf veröffentlichte medizinische Quellen. Dazu zählen vor allem die Gesundheitsseiten des britischen National Health Service (NHS), die allgemein verständliche Ausgabe des MSD Manual sowie einige Beiträge der American Heart Association und von MedlinePlus. Die Quellen findest du unten auf jeder Seite. Außerdem gibt es ',
+      before: 'Jeder Text zu einer Erkrankung, einer Schmerzart oder einem Körpermesswert stützt sich auf veröffentlichte medizinische Quellen. Dazu zählen vor allem die Gesundheitsseiten des britischen National Health Service (NHS), die allgemein verständliche Ausgabe des MSD Manual sowie einige Beiträge der American Heart Association und von MedlinePlus. Die Quellen finden Sie unten auf jeder Seite. Außerdem gibt es ',
       link: 'eine Übersicht aller Quellen (überwiegend auf Englisch)',
       after: '.',
     },
@@ -40,26 +40,26 @@ export const about: Dict['about'] = {
   },
   review: {
     heading: 'Ärztliche Prüfung',
-    checklist: 'Alle Inhalte stehen in einer Checkliste für die ärztliche Prüfung. Für jede Erkrankung lassen sich die Symptome, die Fachabteilungen, die Reihenfolge der Untersuchungen und die Dringlichkeit bestätigen oder korrigieren. Das gilt auch für Warnzeichen, bei denen du sofort den Notruf wählen oder zeitnah ärztliche Hilfe suchen solltest. Punkte, bei denen wir uns beim Schreiben unsicher waren, sind zur genaueren Prüfung vermerkt.',
+    checklist: 'Alle Inhalte stehen in einer Checkliste für die ärztliche Prüfung. Für jede Erkrankung lassen sich die Symptome, die Fachabteilungen, die Reihenfolge der Untersuchungen und die Dringlichkeit bestätigen oder korrigieren. Das gilt auch für Warnzeichen, bei denen Sie sofort den Notruf wählen oder zeitnah ärztliche Hilfe suchen sollten. Punkte, bei denen wir uns beim Schreiben unsicher waren, sind zur genaueren Prüfung vermerkt.',
     none: (notice: string) => `Eine ärztliche Prüfung steht noch aus. Deshalb steht auf jeder Seite „${notice}“. Nach der Prüfung stehen dort der Name, die berufliche Qualifikation und das Datum.`,
     some: (n: number, notice: string) => `${n === 1 ? '1 Seite wurde' : `${n} Seiten wurden`} ärztlich geprüft. Dort stehen der Name, die berufliche Qualifikation und das Datum. Auf den übrigen Seiten steht „${notice}“.`,
   },
   disclaimer: {
     heading: 'Hinweise zur Nutzung',
     items: [
-      'Diese Website hilft dir, häufige Erkrankungen allgemein zu verstehen. Nutze sie nicht zur Selbstdiagnose. Sie ersetzt keine ärztliche Untersuchung.',
+      'Diese Website hilft Ihnen, häufige Erkrankungen allgemein zu verstehen. Nutzen Sie sie nicht zur Selbstdiagnose. Sie ersetzt keine ärztliche Untersuchung.',
       'Dasselbe Symptom kann viele Ursachen haben. Die Website behandelt nur einige häufige Erkrankungen. Auch andere Erkrankungen kommen infrage.',
-      'Bei Notfallzeichen oder wenn du das Gefühl hast, dass es ernst ist, ruf sofort 112 an oder geh direkt in die nächste Notaufnahme. Suche vorher nicht erst im Internet.',
-      'Halte dich bei Medikamenten, Untersuchungen und Behandlungen an ärztlichen Rat. Messwerte von Blutdruckmessgeräten für zu Hause, Pulsoximetern und Smartwatches dienen nur zur Orientierung.',
+      'Bei Notfallzeichen oder wenn Sie das Gefühl haben, dass es ernst ist, rufen Sie sofort 112 an oder gehen Sie direkt in die nächste Notaufnahme. Suchen Sie vorher nicht erst im Internet.',
+      'Halten Sie sich bei Medikamenten, Untersuchungen und Behandlungen an ärztlichen Rat. Messwerte von Blutdruckmessgeräten für zu Hause, Pulsoximetern und Smartwatches dienen nur zur Orientierung.',
     ],
   },
   contact: {
     heading: 'Kontakt',
-    before: 'Wenn du einen Fehler findest oder etwas schwer verständlich ist, schreib an ',
-    after: ' und nenne die Seitenadresse und was dir aufgefallen ist. Fragen zu deiner Gesundheit können wir nicht beantworten. Wende dich bei Beschwerden bitte an ein Krankenhaus.',
+    before: 'Wenn Sie einen Fehler finden oder etwas schwer verständlich ist, schreiben Sie an ',
+    after: ' und nennen Sie die Seitenadresse und was Ihnen aufgefallen ist. Fragen zu Ihrer Gesundheit können wir nicht beantworten. Wenden Sie sich bei Beschwerden bitte an ein Krankenhaus.',
   },
   model: {
-    before: 'Der 3D-Körper auf diesen Seiten basiert auf den offenen Anatomiemodellen Z-Anatomy und BodyParts3D. Die Lizenzen und Urheberangaben findest du unter ',
+    before: 'Der 3D-Körper auf diesen Seiten basiert auf den offenen Anatomiemodellen Z-Anatomy und BodyParts3D. Die Lizenzen und Urheberangaben finden Sie unter ',
     after: '.',
   },
 };

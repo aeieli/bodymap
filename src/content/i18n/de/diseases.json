@@ -8,8 +8,8 @@
     "signs": [
       "Die meisten spüren gar nichts. Nur eine Blutdruckmessung zeigt, ob der Blutdruck erhöht ist.",
       "Manche haben Kopfschmerzen oder sehen verschwommen. Gelegentlich treten Brustschmerzen auf.",
-      "Dein Blutdruck gilt als erhöht, wenn medizinisches Personal in einer Praxis, einem Krankenhaus oder einer Apotheke 140/90 mmHg oder mehr misst oder wenn du zu Hause 135/85 oder mehr misst.",
-      "Wenn du über 40 bist und dein Blutdruck seit mehr als 5 Jahren nicht gemessen wurde, lass ihn überprüfen."
+      "Ihr Blutdruck gilt als erhöht, wenn medizinisches Personal in einer Praxis, einem Krankenhaus oder einer Apotheke 140/90 mmHg oder mehr misst oder wenn Sie zu Hause 135/85 oder mehr messen.",
+      "Wenn Sie über 40 sind und Ihr Blutdruck seit mehr als 5 Jahren nicht gemessen wurde, lassen Sie ihn überprüfen."
     ],
     "redFlags": [
       "Blutdruck über 180/120 mmHg zusammen mit Brustschmerzen, Atemnot oder Rückenschmerzen",
@@ -17,7 +17,7 @@
       "Blutdruck über 180/120 zusammen mit ungewöhnlich starken Kopfschmerzen, Übelkeit und Erbrechen, Unruhe, Verwirrtheit oder Krampfanfällen"
     ],
     "seeDoctorSoon": [
-      "Dein Blutdruck liegt über 180/120 und du fühlst dich gut. Ruhe dich mindestens 1 Minute aus und miss erneut. Ist der Wert immer noch so hoch, lass deine Medikamente so schnell wie möglich in deiner Arztpraxis anpassen.",
+      "Ihr Blutdruck liegt über 180/120 und Sie fühlen sich gut. Ruhen Sie sich mindestens 1 Minute aus und messen Sie erneut. Ist der Wert immer noch so hoch, lassen Sie Ihre Medikamente so schnell wie möglich in Ihrer Arztpraxis anpassen.",
       "Häufige Kopfschmerzen oder verschwommenes Sehen",
       "Brustschmerzen, die kommen und gehen"
     ],
@@ -56,15 +56,15 @@
       "Bei einem Anfall können Übelkeit, Atemnot, Schwindel und Schwitzen auftreten."
     ],
     "redFlags": [
-      "Bei dir ist eine Angina pectoris bekannt und die Brustschmerzen hören trotz Ruhe oder Medikament nicht auf. Fahr nicht selbst ins Krankenhaus.",
-      "Die erste Dosis Nitroglycerin wirkt nicht. Du nimmst 5 Minuten später eine zweite Dosis und hast 5 Minuten danach immer noch Beschwerden.",
+      "Bei Ihnen ist eine Angina pectoris bekannt und die Brustschmerzen hören trotz Ruhe oder Medikament nicht auf. Fahren Sie nicht selbst ins Krankenhaus.",
+      "Die erste Dosis Nitroglycerin wirkt nicht. Sie nehmen 5 Minuten später eine zweite Dosis und haben 5 Minuten danach immer noch Beschwerden.",
       "Plötzliche, anhaltende Schmerzen oder Beschwerden im Brustkorb, die sich wie ein Zusammenschnüren, Druck, Brennen oder Verdauungsbeschwerden anfühlen",
       "Brustschmerzen, die in den linken oder rechten Arm, den Hals, den Kiefer, die Schulter, den Oberbauch oder den Rücken ausstrahlen",
       "Brustschmerzen mit Schwitzen, Übelkeit, Benommenheit oder Atemnot",
-      "Bei dir ist eine Angina pectoris bekannt und die Anfälle sind stärker, häufiger oder länger als zuvor oder treten in Ruhe auf."
+      "Bei Ihnen ist eine Angina pectoris bekannt und die Anfälle sind stärker, häufiger oder länger als zuvor oder treten in Ruhe auf."
     ],
     "seeDoctorSoon": [
-      "Du vermutest, dass du Angina pectoris hast.",
+      "Sie vermuten, dass Sie Angina pectoris haben.",
       "Brustschmerzen oder andere Anzeichen einer Angina pectoris, die kommen und gehen"
     ],
     "sources": [
@@ -107,11 +107,11 @@
       "Etwa 1 von 3 Betroffenen hat keine Brustschmerzen. Bei älteren Menschen steht oft Atemnot im Vordergrund. Frauen haben häufig weniger typische Beschwerden."
     ],
     "redFlags": [
-      "Brustschmerzen mit Engegefühl oder starkem Druck. Ruf sofort 112 an und fahr nicht selbst ins Krankenhaus.",
+      "Brustschmerzen mit Engegefühl oder starkem Druck. Rufen Sie sofort 112 an und fahren Sie nicht selbst ins Krankenhaus.",
       "Brustschmerzen, die in die Arme, den Hals oder den Kiefer ausstrahlen",
       "Schwere Atemnot, etwa wenn die Person nach Luft ringt, zu ersticken droht oder nicht sprechen kann",
       "Blasse, blaue oder graue Lippen oder Haut",
-      "Die Person bricht zusammen, lässt sich nicht wecken oder reagiert nicht wie sonst. Wenn sie nicht normal atmet, beginne sofort mit der Wiederbelebung.",
+      "Die Person bricht zusammen, lässt sich nicht wecken oder reagiert nicht wie sonst. Wenn sie nicht normal atmet, beginnen Sie sofort mit der Wiederbelebung.",
       "Plötzlich stärkere Atemnot als sonst",
       "Brustschmerzen mit Übelkeit oder Erbrechen",
       "Brustschmerzen zusammen mit sehr schnellem oder sehr langsamem Herzschlag, Herzstolpern oder Herzflattern"
@@ -144,8 +144,8 @@
       "chest-tightness": "Manche haben Brustschmerzen oder ein Engegefühl im Brustkorb."
     },
     "signs": [
-      "Der Herzschlag ist unregelmäßig. Das fällt auf, wenn du deinen Puls tastest.",
-      "Dein Herz klopft, rast, flattert oder stolpert. Das dauert ein paar Sekunden bis ein paar Minuten.",
+      "Der Herzschlag ist unregelmäßig. Das fällt auf, wenn Sie Ihren Puls tasten.",
+      "Ihr Herz klopft, rast, flattert oder stolpert. Das dauert ein paar Sekunden bis ein paar Minuten.",
       "Das Herz kann mehr als 100-mal pro Minute schlagen.",
       "Müdigkeit, weniger Belastbarkeit, Atemnot, Schwindel oder Ohnmacht",
       "Manche haben Brustschmerzen oder ein Engegefühl im Brustkorb. Andere merken gar nichts."
@@ -156,9 +156,9 @@
       "Schneller oder unregelmäßiger Herzschlag zusammen mit starken Kopfschmerzen, einseitiger Schwäche oder Taubheit im Gesicht oder Körper, verschwommenem Sehen oder Sehverlust, Verwirrtheit oder Schwierigkeiten beim Sprechen (möglicher Schlaganfall)"
     ],
     "seeDoctorSoon": [
-      "Du vermutest, dass du Vorhofflimmern hast.",
+      "Sie vermuten, dass Sie Vorhofflimmern haben.",
       "Herzklopfen, das immer wiederkommt oder stärker wird",
-      "Bei dir ist Vorhofflimmern bekannt, aber die Beschwerden bessern sich trotz Behandlung nicht."
+      "Bei Ihnen ist Vorhofflimmern bekannt, aber die Beschwerden bessern sich trotz Behandlung nicht."
     ],
     "sources": [
       {
@@ -220,13 +220,13 @@
       "Pochende Schmerzen in einem Bein, selten in beiden, meist in der Wade oder im Oberschenkel",
       "Schwellung im selben Bein",
       "Die Haut an der schmerzenden Stelle wird rot, bläulich oder dunkler. Auf dunkler Haut fällt das weniger auf. Die Venen schwellen an.",
-      "Das Risiko ist erhöht, wenn du über 60 bist, Übergewicht hast, rauchst, im Krankenhaus bist oder vor Kurzem im Krankenhaus warst oder operiert wurdest. Es steigt auch bei mehr als 3 Tagen Bettruhe, Reisen von mehr als 4 Stunden im Flugzeug, Zug oder Auto, in der Schwangerschaft oder bis 6 Wochen nach einer Geburt sowie bei östrogenhaltiger Pille oder Hormonersatztherapie."
+      "Das Risiko ist erhöht, wenn Sie über 60 sind, Übergewicht haben, rauchen, im Krankenhaus sind oder vor Kurzem im Krankenhaus waren oder operiert wurden. Es steigt auch bei mehr als 3 Tagen Bettruhe, Reisen von mehr als 4 Stunden im Flugzeug, Zug oder Auto, in der Schwangerschaft oder bis 6 Wochen nach einer Geburt sowie bei östrogenhaltiger Pille oder Hormonersatztherapie."
     ],
     "redFlags": [
       "Atemnot oder Brustschmerzen zusammen mit Schmerzen und Schwellung im Bein. Das Gerinnsel kann in die Lunge gelangt sein (Lungenembolie). Das kann lebensbedrohlich sein."
     ],
     "seeDoctorSoon": [
-      "Du vermutest ein Blutgerinnsel im Bein."
+      "Sie vermuten ein Blutgerinnsel im Bein."
     ],
     "sources": [
       {
@@ -254,7 +254,7 @@
       "Verstopfte oder laufende Nase, Niesen, Halsschmerzen, Heiserkeit und Husten",
       "Die Beschwerden entwickeln sich über 2 bis 3 Tage und betreffen vor allem Nase und Hals.",
       "Auch Fieber, Muskelschmerzen, der Verlust von Geschmack oder Geruch und Druck in den Ohren oder im Gesicht sind möglich.",
-      "Meist geht es dir nach 1 bis 2 Wochen besser. Eine Grippe beginnt rasch, innerhalb von Stunden, und macht so krank, dass du deinen Alltag nicht wie gewohnt bewältigst."
+      "Meist geht es Ihnen nach 1 bis 2 Wochen besser. Eine Grippe beginnt rasch, innerhalb von Stunden, und macht so krank, dass Sie Ihren Alltag nicht wie gewohnt bewältigen."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -263,7 +263,7 @@
       "Sehr hohes Fieber oder abwechselnd Hitze und Frieren mit Zittern",
       "Atemnot oder Brustschmerzen",
       "Ein Husten, der länger als 3 Wochen dauert",
-      "Du hast Diabetes, eine chronische Herz-, Lungen- oder Nierenerkrankung oder ein geschwächtes Immunsystem, etwa während einer Chemotherapie."
+      "Sie haben Diabetes, eine chronische Herz-, Lungen- oder Nierenerkrankung oder ein geschwächtes Immunsystem, etwa während einer Chemotherapie."
     ],
     "sources": [
       {
@@ -299,14 +299,14 @@
       "Schwere Atemnot, etwa wenn die Person zu ersticken droht, nach Luft ringt oder nicht sprechen kann",
       "Blasse, blaue oder fleckige Haut, Lippen oder Zunge",
       "Blut abhusten",
-      "Plötzliche Verwirrtheit, etwa wenn du nicht weißt, wo du bist",
+      "Plötzliche Verwirrtheit, etwa wenn Sie nicht wissen, wo Sie sind",
       "Ein Baby lässt sich nicht wecken oder ist ganz schlaff"
     ],
     "seeDoctorSoon": [
       "Husten mit gelbem oder grünem Auswurf",
       "Brustschmerzen, die kommen und gehen oder beim Atmen oder Husten auftreten",
       "Atemnot",
-      "Keine Besserung, nachdem du zu Hause 2 bis 3 Tage lang Antibiotika genommen hast"
+      "Keine Besserung, nachdem Sie zu Hause 2 bis 3 Tage lang Antibiotika genommen haben"
     ],
     "sources": [
       {
@@ -335,14 +335,14 @@
       "Asthma beginnt meist in der Kindheit, kann aber in jedem Alter auftreten."
     ],
     "redFlags": [
-      "Deine Beschwerden verschlimmern sich zu irgendeinem Zeitpunkt während eines Asthmaanfalls",
-      "Dein Notfallspray bringt auch nach der höchstens vorgesehenen Zahl an Sprühstößen keine Besserung (beim blauen Notfallspray 1 Sprühstoß alle 30 bis 60 Sekunden, höchstens 10 Sprühstöße, oder halte dich an deinen ärztlichen Asthma-Notfallplan)",
-      "Du hast einen Asthmaanfall und dein Inhalator ist nicht griffbereit"
+      "Ihre Beschwerden verschlimmern sich zu irgendeinem Zeitpunkt während eines Asthmaanfalls",
+      "Ihr Notfallspray bringt auch nach der höchstens vorgesehenen Zahl an Sprühstößen keine Besserung (beim blauen Notfallspray 1 Sprühstoß alle 30 bis 60 Sekunden, höchstens 10 Sprühstöße, oder halten Sie sich an Ihren ärztlichen Asthma-Notfallplan)",
+      "Sie haben einen Asthmaanfall und Ihr Inhalator ist nicht griffbereit"
     ],
     "seeDoctorSoon": [
-      "Lass dich innerhalb von 2 Tagen nach einem Asthmaanfall ärztlich untersuchen, auch wenn du dich besser fühlst.",
-      "Du hast Asthmabeschwerden oder die Behandlung hilft nicht und du brauchst den Inhalator immer öfter.",
-      "Die Beschwerden schränken dich im Alltag ein oder wecken dich nachts."
+      "Lassen Sie sich innerhalb von 2 Tagen nach einem Asthmaanfall ärztlich untersuchen, auch wenn Sie sich besser fühlen.",
+      "Sie haben Asthmabeschwerden oder die Behandlung hilft nicht und Sie brauchen den Inhalator immer öfter.",
+      "Die Beschwerden schränken Sie im Alltag ein oder wecken Sie nachts."
     ],
     "sources": [
       {
@@ -366,7 +366,7 @@
       "cough": "Anhaltender Husten mit Auswurf"
     },
     "signs": [
-      "Atemnot bei oder nach Belastung, etwa beim Bergaufgehen. Tätigkeiten, die früher leichtfielen, machen dich jetzt kurzatmig.",
+      "Atemnot bei oder nach Belastung, etwa beim Bergaufgehen. Tätigkeiten, die früher leichtfielen, machen Sie jetzt kurzatmig.",
       "Anhaltender Husten mit Auswurf und wiederkehrende Infektionen der Atemwege",
       "Die Beschwerden beginnen langsam und nehmen über viele Jahre zu.",
       "Am häufigsten betroffen sind Menschen, die rauchen oder früher geraucht haben, und Menschen, die bei der Arbeit jahrelang Staub, Dämpfe oder Chemikalien eingeatmet haben.",
@@ -375,7 +375,7 @@
     "redFlags": [
       "Schwere Atemnot, etwa wenn die Person nach Luft ringt, zu ersticken droht oder nicht sprechen kann",
       "Sehr blasse, blaue oder graue Lippen oder Haut",
-      "Plötzliche Verwirrtheit, etwa wenn du nicht weißt, wo du bist"
+      "Plötzliche Verwirrtheit, etwa wenn Sie nicht wissen, wo Sie sind"
     ],
     "seeDoctorSoon": [
       "Stärkere Atemnot als sonst",
@@ -441,12 +441,12 @@
     "name": "Magen- oder Zwölffingerdarmgeschwür (peptisches Ulkus)",
     "symptomNotes": {
       "epigastric-pain": "Brennender, dumpfer oder nagender Schmerz. Bei einem Zwölffingerdarmgeschwür tut es oft auf nüchternen Magen weh. Essen oder säurebindende Mittel lindern den Schmerz.",
-      "poor-sleep": "Der Schmerz kann dich nachts wecken",
-      "gi-bleeding": "Hol sofort medizinische Hilfe, wenn du Blut erbrichst oder schwarzen Stuhl bemerkst."
+      "poor-sleep": "Der Schmerz kann Sie nachts wecken",
+      "gi-bleeding": "Holen Sie sofort medizinische Hilfe, wenn Sie Blut erbrechen oder schwarzen Stuhl bemerken."
     },
     "signs": [
       "Schmerzen im Oberbauch direkt unter dem Brustbein. Sie können brennen, dumpf sein, nagen oder sich wie Hunger anfühlen.",
-      "Ein Zwölffingerdarmgeschwür fängt oft gegen 10 Uhr morgens an wehzutun und kann dich nachts wecken. Milch, Essen oder säurebindende Mittel lindern den Schmerz. Nach 2 bis 3 Stunden kommt er wieder.",
+      "Ein Zwölffingerdarmgeschwür fängt oft gegen 10 Uhr morgens an wehzutun und kann Sie nachts wecken. Milch, Essen oder säurebindende Mittel lindern den Schmerz. Nach 2 bis 3 Stunden kommt er wieder.",
       "Es kann auch Verdauungsstörungen, Sodbrennen, Blähungen, Übelkeit oder Erbrechen geben",
       "Häufige Ursachen sind eine Infektion mit H. pylori und die häufige Einnahme von Schmerzmitteln wie Ibuprofen. Rauchen und höheres Alter erhöhen das Risiko."
     ],
@@ -492,7 +492,7 @@
     },
     "signs": [
       "Der Schmerz beginnt meist um den Bauchnabel, wandert nach ein paar Stunden in den rechten Unterbauch und wird stärker.",
-      "Gehen, Husten oder Druck auf den rechten Unterbauch verstärken den Schmerz. Ziehst du die Knie zur Brust, kann er etwas nachlassen.",
+      "Gehen, Husten oder Druck auf den rechten Unterbauch verstärken den Schmerz. Ziehen Sie die Knie zur Brust, kann er etwas nachlassen.",
       "Wenn bei der Untersuchung auf den rechten Unterbauch gedrückt und dann losgelassen wird, kann der Schmerz plötzlich viel stärker werden (Loslassschmerz).",
       "Übelkeit, Erbrechen, Appetitlosigkeit, Fieber und möglicherweise Verstopfung oder Durchfall",
       "Bei Schwangeren, Kindern und älteren Menschen können die Schmerzen leichter sein, langsamer beginnen oder an einer anderen Stelle sitzen. Ältere Menschen können plötzlich verwirrt sein."
@@ -613,8 +613,8 @@
       "cough": "Ein Husten, der immer wieder kommt",
       "sore-throat": "Eine heisere Stimme",
       "bloating": "Aufstoßen und Blähungen",
-      "difficulty-swallowing": "Es fühlt sich an, als bliebe Essen im Hals stecken. Lass das zeitnah ärztlich abklären.",
-      "chest-pain": "Brennen hinter dem Brustbein, stärker nach dem Essen, im Liegen oder beim Vorbeugen. Ist es neu oder kommt Atemnot, Schwitzen oder Schmerz im Arm oder Kiefer dazu, geh von einem möglichen Herzproblem aus und hol sofort Notfallhilfe."
+      "difficulty-swallowing": "Es fühlt sich an, als bliebe Essen im Hals stecken. Lassen Sie das zeitnah ärztlich abklären.",
+      "chest-pain": "Brennen hinter dem Brustbein, stärker nach dem Essen, im Liegen oder beim Vorbeugen. Ist es neu oder kommt Atemnot, Schwitzen oder Schmerz im Arm oder Kiefer dazu, gehen Sie von einem möglichen Herzproblem aus und holen Sie sofort Notfallhilfe."
     },
     "signs": [
       "Ein brennendes Gefühl in der Mitte der Brust, hinter dem Brustbein (Sodbrennen)",
@@ -626,7 +626,7 @@
     "redFlags": [],
     "seeDoctorSoon": [
       "Symptome werden immer schlimmer",
-      "Es fühlt sich an, als würde dir Essen beim Schlucken im Hals stecken bleiben.",
+      "Es fühlt sich an, als würde Ihnen Essen beim Schlucken im Hals stecken bleiben.",
       "Häufiges Erbrechen",
       "Gewichtsverlust ohne erkennbaren Grund"
     ],
@@ -655,7 +655,7 @@
     "signs": [
       "Bauchschmerzen oder Krämpfe, meist im Unterbauch, schlimmer nach dem Essen und besser nach dem Stuhlgang",
       "Blähbauch. Der Bauch fühlt sich aufgebläht und unangenehm voll an.",
-      "Durchfall mit wässrigem Stuhl und plötzlichem Stuhldrang oder Verstopfung, bei der du pressen musst und das Gefühl hast, der Darm sei noch nicht leer. Die Beschwerden kommen und gehen.",
+      "Durchfall mit wässrigem Stuhl und plötzlichem Stuhldrang oder Verstopfung, bei der Sie pressen müssen und das Gefühl haben, der Darm sei noch nicht leer. Die Beschwerden kommen und gehen.",
       "Auch viele Darmgase, Schleim im Stuhl, Müdigkeit, Übelkeit oder Rückenschmerzen sind möglich.",
       "Alkohol, Koffein, scharfes oder fettiges Essen, Stress und Angst können einen Schub auslösen."
     ],
@@ -691,7 +691,7 @@
       "rlq-pain": "Der Schmerz sitzt auf einer Seite des Rückens unter den Rippen und zieht in Wellen in den seitlichen Unterbauch und die Leiste.",
       "groin-pain": "Der Schmerz zieht von der Seite nach innen in die Leiste.",
       "testicle-pain": "Der Schmerz kann bis in die Gegend um die Hoden ziehen.",
-      "painful-urination": "Ein Stein nahe der Blase kann Schmerzen beim Wasserlassen und starken Harndrang auslösen. Geh bei Fieber oder Schüttelfrost sofort in die Notaufnahme."
+      "painful-urination": "Ein Stein nahe der Blase kann Schmerzen beim Wasserlassen und starken Harndrang auslösen. Gehen Sie bei Fieber oder Schüttelfrost sofort in die Notaufnahme."
     },
     "signs": [
       "Der Schmerz beginnt meist seitlich am Bauch oder auf einer Seite des unteren Rückens, zwischen Rippen und Hüfte.",
@@ -732,20 +732,20 @@
     "name": "Harnwegsinfekt (Harnwegsinfektion, Blasenentzündung, Nierenbeckenentzündung)",
     "symptomNotes": {
       "painful-urination": "Schmerzen oder Brennen beim Wasserlassen",
-      "frequent-urination": "Du musst oft und dringend Wasser lassen und nachts häufiger als sonst dafür aufstehen.",
+      "frequent-urination": "Sie müssen oft und dringend Wasser lassen und nachts häufiger als sonst dafür aufstehen.",
       "lower-abdominal-pain": "Unterbauchschmerzen",
       "flank-pain": "Seitliche Schmerzen unter den Rippen zusammen mit Fieber können auf eine Niereninfektion hinweisen.",
       "confusion": "Ältere oder gebrechliche Menschen können verwirrt oder unruhig werden."
     },
     "signs": [
       "Schmerzen oder Brennen beim Wasserlassen",
-      "Du musst oft und dringend Wasser lassen und nachts häufiger als sonst dafür aufstehen.",
+      "Sie müssen oft und dringend Wasser lassen und nachts häufiger als sonst dafür aufstehen.",
       "Trüber oder blutiger Urin, Unterbauchschmerzen, Müdigkeit oder Schwäche",
       "Schmerzen im Rücken oder seitlich unter den Rippen zusammen mit Fieber, Schüttelfrost oder Zittern können darauf hinweisen, dass die Infektion eine Niere erreicht hat.",
       "Ältere oder gebrechliche Menschen können verwirrt oder unruhig werden oder öfter ungewollt Urin verlieren. Kinder können Fieber haben, gereizt sein, weniger essen und trinken, ins Bett machen oder erbrechen."
     ],
     "redFlags": [
-      "Du oder dein Kind seid verwirrt, sehr schläfrig oder habt Schwierigkeiten beim Sprechen"
+      "Sie sind verwirrt, sehr schläfrig oder haben Schwierigkeiten beim Sprechen, oder Ihr Kind zeigt eines dieser Anzeichen"
     ],
     "seeDoctorSoon": [
       "Blut im Urin oder Schmerzen im Rücken oder an der Seite",
@@ -774,7 +774,7 @@
       "leg-pain": "Scharfer oder brennender Schmerz im Gesäß und an der Rückseite eines Beins, oft bis zum Fuß",
       "numbness": "Taubheit oder Kribbeln im Bein oder Fuß",
       "weakness": "Schwäche im Bein",
-      "bladder-bowel-control": "Es ist ein Notfall, wenn du Urin oder Stuhl nicht mehr halten oder nicht mehr ausscheiden kannst."
+      "bladder-bowel-control": "Es ist ein Notfall, wenn Sie Urin oder Stuhl nicht mehr halten oder nicht mehr ausscheiden können."
     },
     "signs": [
       "Der Schmerz zieht meist vom Gesäß an der Rückseite eines Beins entlang, oft bis in den Fuß und die Zehen.",
@@ -788,7 +788,7 @@
       "Starke oder zunehmende Schwäche oder Taubheit in beiden Beinen oder Gefühlsverlust in einem oder beiden Beinen",
       "Taubheit im Genitalbereich oder rund um den After",
       "Neue Schwierigkeiten beim Wasserlassen, kein Wasserlassen möglich oder ungewollter Urinverlust",
-      "Du spürst neu nicht mehr, wann du Stuhlgang hast, oder kannst den Stuhl nicht mehr halten",
+      "Sie spüren neu nicht mehr, wann Sie Stuhlgang haben, oder können den Stuhl nicht mehr halten",
       "Rückenschmerzen nach einem schweren Unfall, etwa einem Autounfall"
     ],
     "seeDoctorSoon": [
@@ -822,19 +822,19 @@
       "neck-pain": "Nacken- und Schulterschmerzen oder Steifheit, die kommen und gehen",
       "headache": "Kopfschmerzen, die oft im Nacken beginnen",
       "arm-hand-pain": "Schmerzen in einem Arm",
-      "numbness": "Kribbeln in einem Arm. Lass es zeitnah ärztlich abklären, wenn es auftritt.",
+      "numbness": "Kribbeln in einem Arm. Lassen Sie es zeitnah ärztlich abklären, wenn es auftritt.",
       "upper-back-pain": "Schmerzen zwischen den Schulterblättern"
     },
     "signs": [
       "Nacken- und Schulterschmerzen oder Steifheit, die kommen und gehen",
       "Kopfschmerzen, die oft im Nacken beginnen",
       "Die Halswirbelsäule nutzt sich mit dem Alter ab. Das kommt vor allem nach dem 40. Lebensjahr vor. Viele haben gar keine Beschwerden.",
-      "Manche spüren Kribbeln in einem Arm oder Schmerzen zwischen den Schulterblättern. Lass das zeitnah ärztlich abklären, wenn es bei dir auftritt."
+      "Manche spüren Kribbeln in einem Arm oder Schmerzen zwischen den Schulterblättern. Lassen Sie das zeitnah ärztlich abklären, wenn es bei Ihnen auftritt."
     ],
     "redFlags": [
       "Neu aufgetretene Schwierigkeiten beim Gehen",
-      "Du kannst Urin oder Stuhl nicht mehr halten",
-      "Die Hände sind plötzlich ungeschickt, etwa wenn du keine Knöpfe mehr schließen kannst",
+      "Sie können Urin oder Stuhl nicht mehr halten",
+      "Die Hände sind plötzlich ungeschickt, etwa wenn Sie keine Knöpfe mehr schließen können",
       "Anzeichen eines Schlaganfalls: Eine Gesichtshälfte hängt herab, beide Arme lassen sich nicht gleichzeitig heben und oben halten oder die Sprache ist verwaschen oder undeutlich."
     ],
     "seeDoctorSoon": [
@@ -898,9 +898,9 @@
     },
     "signs": [
       "Schmerzen und Steifheit im Knie und Probleme beim Bewegen. Am meisten schmerzt es beim Gehen, besonders an Steigungen, auf abschüssigen Wegen oder auf Treppen.",
-      "Das Gelenk ist druckempfindlich und kann anschwellen. Beim Bewegen kannst du ein Reiben hören oder spüren. Manchmal gibt das Knie plötzlich nach.",
+      "Das Gelenk ist druckempfindlich und kann anschwellen. Beim Bewegen können Sie ein Reiben hören oder spüren. Manchmal gibt das Knie plötzlich nach.",
       "Schmerzen und Steifheit nach einer Ruhephase. Morgens ist das Gelenk entweder nicht steif oder die Steifheit dauert höchstens 30 Minuten. Hält sie länger an, kann das auf rheumatoide Arthritis hinweisen.",
-      "Wie oft die Beschwerden auftreten, kann davon abhängen, wie viel du dich bewegst, und sogar vom Wetter.",
+      "Wie oft die Beschwerden auftreten, kann davon abhängen, wie viel Sie sich bewegen, und sogar vom Wetter.",
       "Die Erkrankung wird mit dem Alter häufiger. Frauen, Menschen mit starkem Übergewicht, früherer Gelenkverletzung oder Arthrose in der Familie haben ein höheres Risiko."
     ],
     "redFlags": [
@@ -949,11 +949,11 @@
       "Eine fiebrige Erkrankung, zu viel Alkohol oder Essen, Flüssigkeitsmangel, eine Gelenkverletzung und manche Medikamente können einen Anfall auslösen."
     ],
     "redFlags": [
-      "Zunehmende Gelenkschmerzen und Schwellung zusammen mit hohem Fieber oder abwechselnd Hitze und Frieren mit Zittern oder mit Übelkeit, sodass du nichts essen kannst. Dahinter kann eine Gelenkinfektion stecken.",
+      "Zunehmende Gelenkschmerzen und Schwellung zusammen mit hohem Fieber oder abwechselnd Hitze und Frieren mit Zittern oder mit Übelkeit, sodass Sie nichts essen können. Dahinter kann eine Gelenkinfektion stecken.",
       "Temperatur über 38,3 °C, Schüttelfrost oder schwere Beschwerden wie Schwäche, Erbrechen, Hautausschlag oder Atemnot"
     ],
     "seeDoctorSoon": [
-      "Du hast zum ersten Mal Beschwerden wie bei Gicht."
+      "Sie haben zum ersten Mal Beschwerden wie bei Gicht."
     ],
     "sources": [
       {
@@ -1015,7 +1015,7 @@
     },
     "signs": [
       "Schmerzen außen am Ellenbogen, manchmal auch im Unterarm",
-      "Leichte Beschwerden merkst du nur bei Belastung des Arms. Starke Schmerzen können dauerhaft sein und den Schlaf stören.",
+      "Leichte Beschwerden merken Sie nur bei Belastung des Arms. Starke Schmerzen können dauerhaft sein und den Schlaf stören.",
       "Heben, Beugen des Arms, Zugreifen und Drehen des Handgelenks verstärken den Schmerz.",
       "Der Ellenbogen schmerzt bei Berührung oder ist leicht geschwollen.",
       "Meist entsteht der Schmerz durch wiederholtes Greifen und Drehen von Handgelenk und Unterarm, etwa beim Tippen, bei der Arbeit mit einer Maus, beim Nähen und Schrauben, beim Tennis oder beim Spielen eines Instruments."
@@ -1096,7 +1096,7 @@
       "Plötzliche starke Brust- oder Rückenschmerzen, als würde etwas im Inneren reißen, mit Atemnot oder Schwierigkeiten beim Gehen, Sehen oder Sprechen. Dahinter kann ein Einriss der Hauptschlagader (Aortendissektion) stecken."
     ],
     "seeDoctorSoon": [
-      "Lass die Brustschmerzen zeitnah ärztlich abklären, auch wenn du eine Rippenknorpelentzündung vermutest. Ernstere Ursachen müssen zuerst ausgeschlossen werden."
+      "Lassen Sie die Brustschmerzen zeitnah ärztlich abklären, auch wenn Sie eine Rippenknorpelentzündung vermuten. Ernstere Ursachen müssen zuerst ausgeschlossen werden."
     ],
     "sources": [
       {
@@ -1238,7 +1238,7 @@
       "Eine Gesichtshälfte hängt herab und die Person kann nicht lächeln",
       "Die Person kann nicht beide Arme heben und oben halten",
       "Verwaschene oder unverständliche Sprache",
-      "Anzeichen eines Schlaganfalls irgendwann in den letzten 24 Stunden. Ruf auch dann sofort 112 an, wenn die Anzeichen schon wieder weg sind.",
+      "Anzeichen eines Schlaganfalls irgendwann in den letzten 24 Stunden. Rufen Sie auch dann sofort 112 an, wenn die Anzeichen schon wieder weg sind.",
       "Plötzlicher Verlust des Gleichgewichts oder Schwierigkeiten, sicher zu stehen oder zu gehen"
     ],
     "seeDoctorSoon": [],
@@ -1274,7 +1274,7 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Lass häufige oder anhaltende Gesichtsschmerzen ärztlich abklären. Übliche Schmerzmittel helfen womöglich nicht. Geh am besten zuerst in eine Zahnarztpraxis, um ein Zahnproblem auszuschließen."
+      "Lassen Sie häufige oder anhaltende Gesichtsschmerzen ärztlich abklären. Übliche Schmerzmittel helfen womöglich nicht. Gehen Sie am besten zuerst in eine Zahnarztpraxis, um ein Zahnproblem auszuschließen."
     ],
     "sources": [
       {
@@ -1305,9 +1305,9 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Lass den Verdacht auf Gürtelrose zeitnah ärztlich abklären. Medikamente gegen das Virus wirken am besten in den ersten 3 Tagen nach Beginn des Ausschlags. Nach 3 Tagen wirken sie womöglich nicht mehr.",
+      "Lassen Sie den Verdacht auf Gürtelrose zeitnah ärztlich abklären. Medikamente gegen das Virus wirken am besten in den ersten 3 Tagen nach Beginn des Ausschlags. Nach 3 Tagen wirken sie womöglich nicht mehr.",
       "Ausschlag am Auge oder an der Nase oder eine Sehstörung",
-      "Du bist schwanger, du stillst und hast Ausschlag an der Brust, deine Abwehr ist stark geschwächt (etwa durch Chemotherapie) oder du bist 17 Jahre alt oder jünger."
+      "Sie sind schwanger, Sie stillen und haben Ausschlag an der Brust, Ihre Abwehr ist stark geschwächt (etwa durch Chemotherapie) oder Sie sind 17 Jahre alt oder jünger."
     ],
     "sources": [
       {
@@ -1366,7 +1366,7 @@
     },
     "signs": [
       "Taubheit oder Kribbeln vor allem in Daumen, Zeige- und Mittelfinger und auf der Daumenseite des Ringfingers. Auch Finger, Hand oder Arm können schmerzen.",
-      "Nachts ist es oft schlimmer. Brennen oder Taubheit können dich wecken. Wenn du die Hand ausschüttelst, kommt das Gefühl zurück.",
+      "Nachts ist es oft schlimmer. Brennen oder Taubheit können Sie wecken. Wenn Sie die Hand ausschütteln, kommt das Gefühl zurück.",
       "Der Daumen ist schwach und Zugreifen fällt schwer. Mit der Zeit können die Muskeln am Daumenballen schwächer werden und sich zurückbilden.",
       "Das Risiko ist höher bei Übergewicht, Schwangerschaft, häufigem Abknicken des Handgelenks oder kräftigem Greifen bei Arbeit oder Hobbys (etwa mit vibrierendem Werkzeug), bei Arthritis, Diabetes, einer früheren Handgelenksverletzung oder wenn Eltern oder Geschwister betroffen sind."
     ],
@@ -1395,11 +1395,11 @@
       "vertigo": "Plötzlicher Drehschwindel beim Umdrehen, Drehen des Kopfs, Bücken oder Hochschauen. Er dauert jeweils wenige Sekunden bis wenige Minuten."
     },
     "signs": [
-      "Plötzlich hast du das Gefühl, dass du dich drehst oder sich alles um dich dreht. Bei einem starken Anfall kannst du kaum sicher stehen.",
-      "Der Schwindel beginnt, wenn du den Kopf anders hältst, etwa beim Drehen des Kopfs auf dem Kissen nach dem Aufwachen, beim Umdrehen im Bett, beim Bücken oder wenn du nach oben greifst und den Kopf in den Nacken legst.",
+      "Plötzlich haben Sie das Gefühl, dass Sie sich drehen oder sich alles um Sie dreht. Bei einem starken Anfall können Sie kaum sicher stehen.",
+      "Der Schwindel beginnt, wenn Sie den Kopf anders halten, etwa beim Drehen des Kopfs auf dem Kissen nach dem Aufwachen, beim Umdrehen im Bett, beim Bücken oder wenn Sie nach oben greifen und den Kopf in den Nacken legen.",
       "Jede Episode dauert nur wenige Sekunden bis wenige Minuten",
       "Übelkeit oder Erbrechen können dazukommen. Der Schwindel verursacht keinen Hörverlust und keine Ohrgeräusche.",
-      "Der Schwindel selbst ist meist harmlos. Bei einem Anfall kannst du aber stürzen. Beim Fahren ist ein Anfall gefährlich."
+      "Der Schwindel selbst ist meist harmlos. Bei einem Anfall können Sie aber stürzen. Beim Fahren ist ein Anfall gefährlich."
     ],
     "redFlags": [
       "Drehschwindel mit Doppelbildern oder Sehverlust",
@@ -1447,8 +1447,8 @@
       "Eine Gesichtshälfte hängt herab, beide Arme lassen sich nicht gleichzeitig heben und oben halten oder die Sprache ist verwaschen. Das können Anzeichen eines Schlaganfalls sein."
     ],
     "seeDoctorSoon": [
-      "Lass die Schwäche im Gesicht zeitnah ärztlich abklären. Die Behandlung wirkt besser, wenn sie innerhalb von 72 Stunden beginnt.",
-      "Lass dich erneut ärztlich untersuchen, wenn die Beschwerden nach 3 Wochen nicht besser sind."
+      "Lassen Sie die Schwäche im Gesicht zeitnah ärztlich abklären. Die Behandlung wirkt besser, wenn sie innerhalb von 72 Stunden beginnt.",
+      "Lassen Sie sich erneut ärztlich untersuchen, wenn die Beschwerden nach 3 Wochen nicht besser sind."
     ],
     "sources": [
       {
@@ -1481,11 +1481,11 @@
     "redFlags": [
       "Durst und viel Urin zusammen mit Verwirrtheit, Schläfrigkeit oder wenn die Person sich nicht wecken lässt. Dahinter kann eine schwere Entgleisung des Blutzuckers (hyperosmolarer hyperglykämischer Zustand) stecken, die bei Typ-2-Diabetes häufiger vorkommt.",
       "Durst und viel Urin zusammen mit Bauchschmerzen, Übelkeit oder Erbrechen, tieferer und schnellerer Atmung als sonst oder einem Atem, der fruchtig oder nach Nagellackentferner riecht. Dahinter kann eine diabetische Ketoazidose stecken.",
-      "Wenn du Insulin verwendest: Ketone im Blut über 3 mmol/L oder Ketone im Urin bei 2+ oder höher"
+      "Wenn Sie Insulin verwenden: Ketone im Blut über 3 mmol/L oder Ketone im Urin bei 2+ oder höher"
     ],
     "seeDoctorSoon": [
-      "Du vermutest Typ-2-Diabetes bei dir oder deinem Kind oder hast ein hohes Risiko dafür.",
-      "Wenn du Insulin verwendest: Dein Blutzucker ist hoch und sinkt nach der Insulingabe nicht. Oder deine Ketone im Blut liegen bei 0,6 bis 1,5 mmol/L und dir geht es schlecht. Oder sie liegen bei 1,6 bis 3 mmol/L, auch wenn du dich gut fühlst."
+      "Sie vermuten Typ-2-Diabetes bei sich oder Ihrem Kind oder haben ein hohes Risiko dafür.",
+      "Wenn Sie Insulin verwenden: Ihr Blutzucker ist hoch und sinkt nach der Insulingabe nicht. Oder Ihre Ketone im Blut liegen bei 0,6 bis 1,5 mmol/L und Ihnen geht es schlecht. Oder sie liegen bei 1,6 bis 3 mmol/L, auch wenn Sie sich gut fühlen."
     ],
     "sources": [
       {
@@ -1514,8 +1514,8 @@
     "name": "Schilddrüsenüberfunktion (Hyperthyreose)",
     "symptomNotes": {
       "palpitations": "Schneller oder unregelmäßiger Herzschlag, oft mit zitternden Händen",
-      "sweating": "Dir ist schnell zu heiß und du schwitzt viel.",
-      "weight-loss": "Du nimmst ab, obwohl du mehr isst.",
+      "sweating": "Ihnen ist schnell zu heiß und Sie schwitzen viel.",
+      "weight-loss": "Sie nehmen ab, obwohl Sie mehr essen.",
       "fatigue": "Ständige Müdigkeit und schwache Muskeln",
       "poor-sleep": "Nervosität, Reizbarkeit und schlechter Schlaf",
       "neck-swelling": "Schwellung an der Vorderseite des Halses",
@@ -1523,9 +1523,9 @@
     },
     "signs": [
       "Herzklopfen, schneller oder unregelmäßiger Herzschlag und zitternde Hände",
-      "Dir ist schnell zu heiß, du schwitzt viel und deine Haut ist warm.",
-      "Du isst mehr und nimmst trotzdem ab. Bei älteren Menschen fällt oft nur auf, dass sie abnehmen, schwach wirken, weniger sprechen und wenig Energie haben.",
-      "Nervosität, Reizbarkeit und Unruhe, schlechter Schlaf und Stimmungsschwankungen. Trotzdem bist du müde und deine Muskeln fühlen sich schwach an.",
+      "Ihnen ist schnell zu heiß, Sie schwitzen viel und Ihre Haut ist warm.",
+      "Sie essen mehr und nehmen trotzdem ab. Bei älteren Menschen fällt oft nur auf, dass sie abnehmen, schwach wirken, weniger sprechen und wenig Energie haben.",
+      "Nervosität, Reizbarkeit und Unruhe, schlechter Schlaf und Stimmungsschwankungen. Trotzdem sind Sie müde und Ihre Muskeln fühlen sich schwach an.",
       "Schwellung vorne am Hals (Kropf). Die Augen können rot oder trocken sein oder hervortreten. Auch Sehstörungen sind möglich."
     ],
     "redFlags": [
@@ -1533,7 +1533,7 @@
       "Jemand mit einer Schilddrüsenüberfunktion wird verwirrt, zeigt Veränderungen des Bewusstseins oder Verhaltens oder fällt ins Koma"
     ],
     "seeDoctorSoon": [
-      "Du hast eines der oben genannten Anzeichen einer Schilddrüsenüberfunktion. Es kann helfen, deine Beschwerden für den Arzttermin aufzuschreiben."
+      "Sie haben eines der oben genannten Anzeichen einer Schilddrüsenüberfunktion. Es kann helfen, Ihre Beschwerden für den Arzttermin aufzuschreiben."
     ],
     "sources": [
       {
@@ -1561,7 +1561,7 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Du vermutest eine Blutarmut durch Eisenmangel."
+      "Sie vermuten eine Blutarmut durch Eisenmangel."
     ],
     "sources": [
       {
@@ -1600,7 +1600,7 @@
       "Das Gehör hat sich verändert oder ein Hörverlust ist neu aufgetreten.",
       "Übelkeit, Erbrechen oder Schwindel oder sehr starke Halsschmerzen",
       "Ein Kind unter 1 Jahr hat Schmerzen in beiden Ohren.",
-      "Du hast Diabetes, eine Erkrankung des Herzens, der Lunge, der Nieren oder des Nervensystems oder ein geschwächtes Immunsystem."
+      "Sie haben Diabetes, eine Erkrankung des Herzens, der Lunge, der Nieren oder des Nervensystems oder ein geschwächtes Immunsystem."
     ],
     "sources": [
       {
@@ -1711,7 +1711,7 @@
       "Ein chronisches Glaukom macht meist keine Beschwerden und fällt häufig bei einer regulären Augenuntersuchung auf."
     ],
     "redFlags": [
-      "Plötzliche Augenschmerzen, ein rotes Auge, verschwommenes Sehen, bunte Ringe um Lichtquellen, Kopfschmerzen oder Übelkeit und Erbrechen. Fahr nicht selbst ins Krankenhaus."
+      "Plötzliche Augenschmerzen, ein rotes Auge, verschwommenes Sehen, bunte Ringe um Lichtquellen, Kopfschmerzen oder Übelkeit und Erbrechen. Fahren Sie nicht selbst ins Krankenhaus."
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -1773,7 +1773,7 @@
       "Bauchschmerzen zu Beginn der Regel oder kurz davor",
       "Krampfartige Schmerzen im Unterbauch, die in Wellen kommen und in den unteren Rücken oder in die Oberschenkel ziehen können",
       "Der Schmerz kann scharf oder dumpf sein.",
-      "Die Beschwerden dauern meist höchstens 3 Tage und können dich im Alltag einschränken.",
+      "Die Beschwerden dauern meist höchstens 3 Tage und können Sie im Alltag einschränken.",
       "Auch Endometriose, Adenomyose, Myome, Entzündungen im Becken und eine Spirale (vor allem in den ersten 3 bis 6 Monaten nach dem Einsetzen) können Regelschmerzen verursachen."
     ],
     "redFlags": [],
@@ -1803,11 +1803,11 @@
     "name": "Obstruktive Schlafapnoe",
     "symptomNotes": {
       "snoring": "Sehr lautes Schnarchen. Die Atmung setzt im Schlaf wiederholt aus, begleitet von Luftschnappen oder Erstickungsgeräuschen.",
-      "poor-sleep": "Häufiges Aufwachen in der Nacht, meist ohne dass du es merkst",
+      "poor-sleep": "Häufiges Aufwachen in der Nacht, meist ohne dass Sie es merken",
       "headache": "Kopfschmerzen beim Aufwachen am Morgen"
     },
     "signs": [
-      "Die Atmung setzt im Schlaf wiederholt aus. Du wachst auf und ringst nach Luft, schnaubst oder hast das Gefühl zu ersticken.",
+      "Die Atmung setzt im Schlaf wiederholt aus. Sie wachen auf und ringen nach Luft, schnauben oder haben das Gefühl zu ersticken.",
       "Sehr lautes Schnarchen und häufiges Aufwachen in der Nacht",
       "Starke Schläfrigkeit am Tag, Konzentrationsprobleme, Stimmungsschwankungen und morgendliche Kopfschmerzen",
       "Viele merken nicht, dass sie nachts oft wach werden. Meist fällt es jemandem auf, der mit ihnen zusammenlebt.",
@@ -1815,8 +1815,8 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Deine Atmung setzt im Schlaf wiederholt aus oder du ringst nach Luft oder machst Erstickungsgeräusche. Wenn möglich, bring jemanden zum Termin mit, der dich schon schlafen gesehen hat.",
-      "Du bist tagsüber ständig sehr schläfrig."
+      "Ihre Atmung setzt im Schlaf wiederholt aus oder Sie ringen nach Luft oder machen Erstickungsgeräusche. Wenn möglich, bringen Sie jemanden zum Termin mit, der Sie schon schlafen gesehen hat.",
+      "Sie sind tagsüber ständig sehr schläfrig."
     ],
     "sources": [
       {
@@ -1855,10 +1855,10 @@
     "seeDoctorSoon": [
       "Rückenschmerzen mit Fieber, Hitzegefühl und Zittern oder allgemeinem Krankheitsgefühl",
       "Rückenschmerzen, die plötzlich und stark sind oder sich schnell verschlimmern",
-      "Schmerzen im oberen Rücken zwischen den Schultern. Lass ärztlich abklären, ob sie eine andere Ursache als die Muskeln haben.",
+      "Schmerzen im oberen Rücken zwischen den Schultern. Lassen Sie ärztlich abklären, ob sie eine andere Ursache als die Muskeln haben.",
       "Gewichtsverlust ohne erkennbaren Grund, ein Knoten am Rücken oder eine veränderte Rückenform",
       "Schmerzen, die in Ruhe anhalten oder nachts stärker werden, oder Schmerzen, die beim Niesen, Husten oder Stuhlgang zunehmen",
-      "Keine Besserung nach ein paar Wochen Behandlung zu Hause oder Schmerzen, die dich im Alltag einschränken"
+      "Keine Besserung nach ein paar Wochen Behandlung zu Hause oder Schmerzen, die Sie im Alltag einschränken"
     ],
     "sources": [
       {
@@ -1874,7 +1874,7 @@
   "ankylosing-spondylitis": {
     "name": "Morbus Bechterew (ankylosierende Spondylitis, axiale Spondyloarthritis)",
     "symptomNotes": {
-      "low-back-pain": "Morgens und nachts stärker. Der Schmerz kann dich wecken. Bewegung lindert ihn, Ruhe hilft dabei nicht.",
+      "low-back-pain": "Morgens und nachts stärker. Der Schmerz kann Sie wecken. Bewegung lindert ihn, Ruhe hilft dabei nicht.",
       "stiffness": "Ein steifer Rücken, am schlimmsten am Morgen",
       "leg-pain": "Schmerzen um das Gesäß",
       "foot-pain": "Schmerzen unter der Ferse oder hinten an der Ferse an der Achillessehne",
@@ -1924,7 +1924,7 @@
     },
     "signs": [
       "Osteoporose macht die Knochen brüchig. Schon ein kleiner Sturz oder eine leichte Verletzung kann einen Bruch verursachen. Oft fällt die Osteoporose dadurch zum ersten Mal auf.",
-      "Kleine Wirbelbrüche können Rückenschmerzen verursachen. Der Rücken kann sich krümmen und du kannst kleiner werden.",
+      "Kleine Wirbelbrüche können Rückenschmerzen verursachen. Der Rücken kann sich krümmen und Sie können kleiner werden.",
       "Viele Menschen mit Osteoporose haben keine Symptome",
       "Häufiger bei älteren Menschen, Frauen nach den Wechseljahren, Osteoporose bei den Eltern, langfristiger Einnahme von Kortisontabletten, Rauchen, hohem Alkoholkonsum, Untergewicht oder einem Mangel an Kalzium oder Vitamin D"
     ],
@@ -1935,7 +1935,7 @@
     "seeDoctorSoon": [
       "Schmerzen nach einem kürzlichen Sturz oder einer Verletzung, die nicht nachlassen",
       "Rückenschmerzen, die nach ein paar Wochen nicht besser werden",
-      "Deine Wirbelsäule hat sich gekrümmt, deine Haltung ist gebeugter oder du bist kleiner geworden."
+      "Ihre Wirbelsäule hat sich gekrümmt, Ihre Haltung ist gebeugter oder Sie sind kleiner geworden."
     ],
     "sources": [
       {
@@ -1971,8 +1971,8 @@
       "Schmerzen im Brustkorb oder oberen Rücken zusammen mit plötzlichen Atembeschwerden, sehr schnellem Herzschlag oder Ohnmacht. Dahinter kann ein Blutgerinnsel in der Lunge (Lungenembolie) stecken."
     ],
     "seeDoctorSoon": [
-      "Brustschmerzen zum ersten Mal. Lass zuerst Erkrankungen von Herz und Lunge ärztlich ausschließen.",
-      "Ausschlag oder Bläschen auf der Seite, die wehtut. Es kann Gürtelrose sein. Lass es möglichst früh abklären."
+      "Brustschmerzen zum ersten Mal. Lassen Sie zuerst Erkrankungen von Herz und Lunge ärztlich ausschließen.",
+      "Ausschlag oder Bläschen auf der Seite, die wehtut. Es kann Gürtelrose sein. Lassen Sie es möglichst früh abklären."
     ],
     "sources": [
       {
@@ -2041,7 +2041,7 @@
     "redFlags": [],
     "seeDoctorSoon": [
       "Keine Besserung nach ein paar Wochen Behandlung zu Hause",
-      "Die Schmerzen schränken dich im Alltag ein.",
+      "Die Schmerzen schränken Sie im Alltag ein.",
       "Hohes Fieber zusammen mit Steißbeinschmerzen und Schmerzen an einer anderen Stelle, etwa im Bauch oder unteren Rücken"
     ],
     "sources": [
@@ -2067,7 +2067,7 @@
     },
     "signs": [
       "Meist löst sich ein Blutgerinnsel aus einer tiefen Beinvene und verstopft ein Blutgefäß in der Lunge.",
-      "Ein Gerinnsel im Bein entsteht leichter, wenn du wegen einer anderen Erkrankung im Krankenhaus liegst oder bei einer Reise von 4 Stunden oder länger im Flugzeug, Zug oder Auto still sitzt.",
+      "Ein Gerinnsel im Bein entsteht leichter, wenn Sie wegen einer anderen Erkrankung im Krankenhaus liegen oder bei einer Reise von 4 Stunden oder länger im Flugzeug, Zug oder Auto still sitzen.",
       "Wird die Lungenembolie früh erkannt und behandelt, erholen sich die meisten vollständig. Die Behandlung mit Gerinnungshemmern dauert mindestens 3 Monate."
     ],
     "redFlags": [
@@ -2111,7 +2111,7 @@
       "Symptome verschlimmern sich schnell",
       "Nach 12 bis 24 Stunden Behandlung zu Hause zeigt sich noch keine Besserung.",
       "Keine Besserung 48 Stunden nach Beginn der Antibiotika",
-      "Du hast eine Brustdrüsenentzündung und stillst nicht."
+      "Sie haben eine Brustdrüsenentzündung und stillen nicht."
     ],
     "sources": [
       {
@@ -2199,20 +2199,20 @@
       "nausea-vomiting": "Erbrechen klingt meist innerhalb von 1 bis 2 Tagen ab.",
       "periumbilical-pain": "Bauchschmerzen",
       "epigastric-pain": "Bauchschmerzen",
-      "thirst": "Durchfall und Erbrechen können zu Flüssigkeitsmangel führen. Du hast Durst und lässt weniger Wasser."
+      "thirst": "Durchfall und Erbrechen können zu Flüssigkeitsmangel führen. Sie haben Durst und lassen weniger Wasser."
     },
     "signs": [
       "Meist durch einen Magen-Darm-Infekt oder durch verunreinigtes Essen verursacht",
       "Eine Lebensmittelvergiftung beginnt meist wenige Stunden bis einige Tage nach dem Essen, gelegentlich erst Wochen später.",
       "Durchfall, Übelkeit oder Erbrechen, manchmal auch Bauchschmerzen, hohes Fieber und allgemeines Krankheitsgefühl",
       "Durchfall klingt meist innerhalb von 5 bis 7 Tagen ab, Erbrechen innerhalb von 1 bis 2 Tagen.",
-      "Trink viel, bei Übelkeit in kleinen Schlucken. Iss, sobald es geht, und meide anfangs fettiges oder scharfes Essen.",
-      "Die Erkrankung ist leicht übertragbar. Wasch dir oft die Hände mit Wasser und Seife. Geh erst wieder zur Arbeit oder zur Schule, wenn du 2 Tage keinen Durchfall mehr hattest und nicht mehr erbrochen hast."
+      "Trinken Sie viel, bei Übelkeit in kleinen Schlucken. Essen Sie, sobald es geht, und meiden Sie anfangs fettiges oder scharfes Essen.",
+      "Die Erkrankung ist leicht übertragbar. Waschen Sie sich oft die Hände mit Wasser und Seife. Gehen Sie erst wieder zur Arbeit oder zur Schule, wenn Sie 2 Tage keinen Durchfall mehr hatten und nicht mehr erbrochen haben."
     ],
     "redFlags": [
       "Blut erbrechen oder Erbrochenes, das wie Kaffeesatz aussieht",
       "Grünes Erbrochenes",
-      "Du hast möglicherweise etwas Giftiges geschluckt",
+      "Sie haben möglicherweise etwas Giftiges geschluckt",
       "Steifer Nacken und Schmerzen beim Blick in helles Licht",
       "Plötzliche starke Kopfschmerzen",
       "Plötzliche starke Bauchschmerzen",
@@ -2221,12 +2221,12 @@
       "Verwirrtheit oder die Person reagiert nicht wie sonst"
     ],
     "seeDoctorSoon": [
-      "Du erbrichst immer wieder und kannst keine Flüssigkeit bei dir behalten.",
+      "Sie erbrechen immer wieder und können keine Flüssigkeit bei sich behalten.",
       "Blutiger Durchfall oder Blutung aus dem After",
       "Durchfall länger als 7 Tage oder Erbrechen länger als 2 Tage",
       "Anzeichen von Flüssigkeitsmangel, die trotz Trinken einer Elektrolytlösung aus Portionsbeuteln anhalten",
       "Ein Kind unter 5 Jahren mit Anzeichen von Austrocknung, wie weniger nasse Windeln",
-      "Ein Baby unter 12 Monaten, um das du dir Sorgen machst, oder ein krankes Kind, das nicht mehr an der Brust oder aus der Flasche trinkt"
+      "Ein Baby unter 12 Monaten, um das Sie sich Sorgen machen, oder ein krankes Kind, das nicht mehr an der Brust oder aus der Flasche trinkt"
     ],
     "sources": [
       {
@@ -2250,7 +2250,7 @@
   "constipation": {
     "name": "Verstopfung",
     "symptomNotes": {
-      "constipation": "Weniger als 3-mal Stuhlgang in 1 Woche. Der Stuhl ist trocken, hart oder klumpig und du musst pressen.",
+      "constipation": "Weniger als 3-mal Stuhlgang in 1 Woche. Der Stuhl ist trocken, hart oder klumpig und Sie müssen pressen.",
       "bloating": "Aufgeblähter Bauch",
       "lower-abdominal-pain": "Bauchschmerzen",
       "nausea-vomiting": "Übelkeit",
@@ -2273,8 +2273,8 @@
       "Blut im Stuhl",
       "Ungewollter Gewichtsverlust",
       "Verstopfung und ständige Müdigkeit",
-      "Ein Medikament, das du nimmst, verursacht die Verstopfung, etwa ein Opioid gegen Schmerzen.",
-      "Dein Stuhlgang verändert sich plötzlich.",
+      "Ein Medikament, das Sie nehmen, verursacht die Verstopfung, etwa ein Opioid gegen Schmerzen.",
+      "Ihr Stuhlgang verändert sich plötzlich.",
       "Bauchschmerzen"
     ],
     "sources": [
@@ -2318,7 +2318,7 @@
       "Blut oder Schleim im Stuhl",
       "Bauchschmerzen, die schlimmer werden oder nicht verschwinden",
       "Hohes Fieber oder abwechselnd Hitze und Frieren mit Zittern",
-      "Du erbrichst immer wieder und kannst keine Flüssigkeit bei dir behalten.",
+      "Sie erbrechen immer wieder und können keine Flüssigkeit bei sich behalten.",
       "Durchfall länger als 7 Tage oder Erbrechen länger als 2 Tage"
     ],
     "sources": [
@@ -2451,15 +2451,15 @@
       "Viele Menschen, vor allem Kinder, haben leichte Symptome oder keine",
       "Hepatitis A wird über Stuhl übertragen, etwa durch verunreinigtes Wasser, damit gewaschene oder angebaute Lebensmittel, Lebensmittel, die eine infizierte Person angefasst hat, oder engen Kontakt. Sie heilt meist innerhalb von 3 bis 6 Monaten von selbst ab.",
       "Hepatitis B wird über Blut und Körperflüssigkeiten übertragen, etwa durch Sex ohne Kondom, gemeinsam benutzte Nadeln, nicht sterile Geräte beim Tätowieren, Piercen oder bei medizinischen Eingriffen sowie bei der Geburt von der Mutter auf das Kind. Bei Erwachsenen klingt eine neue Infektion meist innerhalb von 1 bis 3 Monaten ab. Dauert sie länger als 6 Monate, gilt sie als chronisch.",
-      "Trink während der Erkrankung keinen Alkohol. Frag vor der Einnahme von Schmerzmitteln in einer Apotheke oder Arztpraxis nach."
+      "Trinken Sie während der Erkrankung keinen Alkohol. Fragen Sie vor der Einnahme von Schmerzmitteln in einer Apotheke oder Arztpraxis nach."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Symptome einer Hepatitis während der Schwangerschaft",
       "Anzeichen einer Leberentzündung bei Menschen über 60",
-      "Du hast bereits eine Lebererkrankung.",
-      "Du warst vor Kurzem in einem Land, in dem Hepatitis A häufig ist, oder hattest engen Kontakt zu jemandem mit Hepatitis A.",
-      "Du hattest möglicherweise Kontakt mit Hepatitis B, etwa beim Sex ohne Kondom oder durch gemeinsam benutzte Nadeln."
+      "Sie haben bereits eine Lebererkrankung.",
+      "Sie waren vor Kurzem in einem Land, in dem Hepatitis A häufig ist, oder hatten engen Kontakt zu jemandem mit Hepatitis A.",
+      "Sie hatten möglicherweise Kontakt mit Hepatitis B, etwa beim Sex ohne Kondom oder durch gemeinsam benutzte Nadeln."
     ],
     "sources": [
       {
@@ -2536,7 +2536,7 @@
       "Ein Hoden verdreht sich. Das verursacht plötzlich starke Schmerzen in diesem Hoden.",
       "Übelkeit, Erbrechen oder Bauchschmerzen können dazukommen.",
       "Bei Hodenschmerzen, die länger als 1 Stunde dauern oder in Ruhe nicht nachlassen, muss eine Hodenverdrehung in Betracht gezogen und entsprechend behandelt werden.",
-      "Ohne schnelle Behandlung kann der Hoden verloren gehen. Geh so schnell wie möglich ins Krankenhaus."
+      "Ohne schnelle Behandlung kann der Hoden verloren gehen. Gehen Sie so schnell wie möglich ins Krankenhaus."
     ],
     "redFlags": [
       "Plötzliche starke Schmerzen in einem Hoden",
@@ -2544,7 +2544,7 @@
       "Hodenschmerzen, die länger als 1 Stunde dauern oder in Ruhe anhalten"
     ],
     "seeDoctorSoon": [
-      "Schmerz oder ein unangenehmes Gefühl in einem Hoden, das dir Sorgen macht",
+      "Schmerz oder ein unangenehmes Gefühl in einem Hoden, das Ihnen Sorgen macht",
       "Ein geschwollener Hoden, ein Knoten oder eine veränderte Form oder Beschaffenheit",
       "Ein Hoden größer als der andere"
     ],
@@ -2577,7 +2577,7 @@
     "signs": [
       "Starke, scharfe, brennende oder bohrende Schmerzen auf einer Kopfseite, rund um das Auge",
       "Die Anfälle beginnen und enden rasch und ohne Vorwarnung und dauern etwa 15 Minuten bis 3 Stunden.",
-      "Der Schmerz macht dich unruhig, also möchtest du vielleicht herumlaufen",
+      "Der Schmerz macht Sie unruhig, also möchten Sie vielleicht herumlaufen",
       "Auf der schmerzenden Seite kann das Auge rot sein und tränen. Das Augenlid kann hängen und anschwellen. Die Pupille kann kleiner sein. Auch Schwitzen im Gesicht und eine verstopfte oder laufende Nase sind möglich.",
       "Anfälle können über Wochen oder Monate mehrmals täglich auftreten, oft zur gleichen Jahres- oder Tageszeit. Zwischen diesen Phasen können Wochen bis Jahre liegen. Manchmal gibt es keine Pause.",
       "Häufiger bei Männern in ihren 30ern und 40ern und bei Menschen mit einem nahen betroffenen Familienmitglied. Rauchen, Alkohol, starke Gerüche wie Parfüm, Farbe oder Benzin und Bewegung können einen Anfall auslösen.",
@@ -2593,7 +2593,7 @@
       "Starke Kopfschmerzen mit verschwommenem oder doppeltem Sehen",
       "Starke Kopfschmerzen mit berührungsempfindlicher Kopfhaut",
       "Kopfschmerzen, die immer wiederkommen und gegen die Schmerzmittel nicht helfen",
-      "Bei dir sind Clusterkopfschmerzen bekannt, aber sie werden stärker, dauern länger oder die übliche Behandlung hilft nicht."
+      "Bei Ihnen sind Clusterkopfschmerzen bekannt, aber sie werden stärker, dauern länger oder die übliche Behandlung hilft nicht."
     ],
     "sources": [
       {
@@ -2637,7 +2637,7 @@
       "Plötzlich auftretende Doppelbilder oder Sehverlust auf einem oder beiden Augen"
     ],
     "seeDoctorSoon": [
-      "Du vermutest eine Arteriitis temporalis. Neue Kopfschmerzen zusammen mit Schmerzen an den Schläfen oder der Kopfhaut oder Kieferschmerzen beim Essen können darauf hinweisen."
+      "Sie vermuten eine Arteriitis temporalis. Neue Kopfschmerzen zusammen mit Schmerzen an den Schläfen oder der Kopfhaut oder Kieferschmerzen beim Essen können darauf hinweisen."
     ],
     "sources": [
       {
@@ -2671,13 +2671,13 @@
       "Der Schmerz sitzt meist in der Leiste oder außen an der Hüfte und kann in Oberschenkel, Gesäß oder Knie ziehen.",
       "Der Schmerz beginnt meist langsam und nimmt mit der Zeit zu. Gehen oder Bewegen verstärken ihn. Später kann er auch in Ruhe und nachts auftreten.",
       "Nach längerem Sitzen oder beim Aufwachen ist die Hüfte steif. Schuhe und Socken anzuziehen oder ins Auto einzusteigen und auszusteigen kann schwerfallen.",
-      "Die Hüfte kann bei Bewegung reiben oder haken. Sie lässt sich weniger weit bewegen. Vielleicht hinkst du.",
+      "Die Hüfte kann bei Bewegung reiben oder haken. Sie lässt sich weniger weit bewegen. Vielleicht hinken Sie.",
       "Die Beschwerden kommen und gehen. Sie können sich je nach Bewegung und Wetter verändern.",
       "Am häufigsten bei Menschen über 50. Das Risiko ist höher bei Übergewicht, einer früheren Hüftverletzung, Hüftarthrose in der Familie oder einem von Geburt an fehlgeformten Hüftgelenk (Hüftdysplasie)."
     ],
     "redFlags": [
       "Starke Hüftschmerzen nach einem Sturz oder einer Verletzung",
-      "Du kannst nicht gehen oder das Bein nicht belasten",
+      "Sie können nicht gehen oder das Bein nicht belasten",
       "Kribbeln oder Gefühlsverlust in der Hüfte oder im Bein nach einer Verletzung",
       "Hüftschmerzen mit hohem Fieber, Hitzegefühl und Zittern oder allgemeinem Krankheitsgefühl"
     ],
@@ -2730,13 +2730,13 @@
     ],
     "redFlags": [
       "Starke Hüftschmerzen nach einem Sturz oder einer Verletzung",
-      "Du kannst nicht gehen oder das Bein nicht belasten",
+      "Sie können nicht gehen oder das Bein nicht belasten",
       "Kribbeln oder Gefühlsverlust in der Hüfte oder im Bein nach einer Verletzung",
       "Hüftschmerzen mit hohem Fieber, Hitzegefühl, Frieren oder Zittern"
     ],
     "seeDoctorSoon": [
       "Die Hüfte ist geschwollen oder heiß, oder die Haut dort hat ihre Farbe verändert.",
-      "Du kannst das Gelenk nicht bewegen oder der Schmerz ist sehr stark, scharf oder einschießend.",
+      "Sie können das Gelenk nicht bewegen oder der Schmerz ist sehr stark, scharf oder einschießend.",
       "Keine Besserung oder stärkere Schmerzen nach 1 bis 2 Wochen Behandlung zu Hause"
     ],
     "sources": [
@@ -2783,12 +2783,12 @@
       "Wer die Empfehlungen befolgt, merkt meist innerhalb von 6 Monaten eine Besserung. Manchmal dauert es bis zu 1 Jahr."
     ],
     "redFlags": [
-      "Bei der Verletzung hast du ein Knacken oder einen Knall gehört und plötzlich starke Schmerzen hinten an der Ferse oder in der Wade gespürt. Die Sehne kann gerissen sein.",
-      "Du kannst nicht gehen, auf den Zehen stehen oder Treppen steigen"
+      "Bei der Verletzung haben Sie ein Knacken oder einen Knall gehört und plötzlich starke Schmerzen hinten an der Ferse oder in der Wade gespürt. Die Sehne kann gerissen sein.",
+      "Sie können nicht gehen, auf den Zehen stehen oder Treppen steigen"
     ],
     "seeDoctorSoon": [
       "Schwellung und Blutergüsse an Wade und Knöchel",
-      "Durch die Schmerzen wird dir schwindlig oder übel oder du hast das Gefühl, gleich ohnmächtig zu werden.",
+      "Durch die Schmerzen wird Ihnen schwindlig oder übel oder Sie haben das Gefühl, gleich ohnmächtig zu werden.",
       "Keine Besserung nach 2 Wochen Behandlung zu Hause oder stärkere Beschwerden",
       "Kribbeln oder Taubheit im Fuß oder Fersenschmerzen bei Diabetes"
     ],
@@ -2835,7 +2835,7 @@
       "Schwellungen, Blutergüsse und warme Haut am Bein",
       "Rote oder dunklere Haut am Bein. Auf brauner oder schwarzer Haut ist das schwerer zu sehen.",
       "Schwellung im Bein, die härter oder weicher wird",
-      "Ein Knoten an irgendeiner Körperstelle, dessen Ursache du nicht kennst"
+      "Ein Knoten an irgendeiner Körperstelle, dessen Ursache Sie nicht kennen"
     ],
     "sources": [
       {
@@ -2859,18 +2859,18 @@
       "leg-swelling": "Schwellungen und Blutergüsse an der Rückseite des Oberschenkels innerhalb weniger Stunden"
     },
     "signs": [
-      "Plötzliche scharfe Schmerzen hinten am Oberschenkel beim Training oder Sport. Bei einer schweren Verletzung kannst du ein Reißen spüren oder ein Knallen hören.",
+      "Plötzliche scharfe Schmerzen hinten am Oberschenkel beim Training oder Sport. Bei einer schweren Verletzung können Sie ein Reißen spüren oder ein Knallen hören.",
       "Die Rückseite des Oberschenkels ist druckempfindlich. Innerhalb weniger Stunden entstehen eine Schwellung und Blutergüsse.",
       "Es ist schwer, auf dem verletzten Bein zu stehen oder zu gehen",
       "Leichte Verletzungen bessern sich in ein paar Tagen. Schwere brauchen Wochen oder Monate. Nach einer Operation kann es mehrere Monate dauern.",
-      "Wahrscheinlicher bei schlechter Kondition, ermüdeten Muskeln oder wenn du dich nicht aufwärmst"
+      "Wahrscheinlicher bei schlechter Kondition, ermüdeten Muskeln oder wenn Sie sich nicht aufwärmen"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Es ist sehr schmerzhaft, oder der Schmerz wird schlimmer",
       "Starke oder zunehmende Schwellung oder Blutergüsse",
       "Es tut weh, auf dem verletzten Bein zu stehen oder zu gehen",
-      "Dein Bein fühlt sich sehr steif an oder lässt sich schwer bewegen.",
+      "Ihr Bein fühlt sich sehr steif an oder lässt sich schwer bewegen.",
       "Keine Besserung nach Behandlung zu Hause",
       "Sehr hohes Fieber oder Hitzegefühl und Zittern"
     ],
@@ -2898,12 +2898,12 @@
       "Schmerzen vorne am Unterschenkel entlang des Schienbeins. Die Stelle ist druckempfindlich.",
       "Meist treten die Schmerzen nach Belastung durch Laufen oder Springen auf, wenn das Bein überlastet wurde.",
       "Wahrscheinlicher beim Trainingsbeginn nach einer Pause, beim Laufen oder Springen auf hartem Boden oder bei ungünstiger Lauftechnik",
-      "Meist wird es innerhalb weniger Wochen besser. In der Zwischenzeit kannst du auf sanfte Bewegung wie Schwimmen oder Yoga ausweichen und die Belastung danach langsam wieder steigern."
+      "Meist wird es innerhalb weniger Wochen besser. In der Zwischenzeit können Sie auf sanfte Bewegung wie Schwimmen oder Yoga ausweichen und die Belastung danach langsam wieder steigern."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Der Schmerz ist stark",
-      "Du hast dein Schienbein verletzt",
+      "Sie haben Ihr Schienbein verletzt",
       "Stärkere Schmerzen oder keine Besserung trotz eigener Maßnahmen"
     ],
     "sources": [
@@ -2927,7 +2927,7 @@
       "leg-pain": "Eine taube, kribbelnde, schmerzende Hautstelle außen am Oberschenkel. Der Rand lässt sich mit einem Finger nachziehen."
     },
     "signs": [
-      "Eine klar begrenzte, schmerzende und taube Stelle außen am Oberschenkel, deren Rand du mit einem Finger nachzeichnen kannst",
+      "Eine klar begrenzte, schmerzende und taube Stelle außen am Oberschenkel, deren Rand Sie mit einem Finger nachzeichnen können",
       "Kribbeln an derselben Stelle, das sehr unangenehm sein kann",
       "Keine weiteren Symptome in den Beinen",
       "Ein Hautnerv, der das Gefühl an der Außenseite des Oberschenkels vermittelt, wird eingeengt, meist in der Leiste. Häufigste Ursachen sind eine vor Kurzem erfolgte Gewichtszunahme und Schwangerschaft.",
@@ -2958,7 +2958,7 @@
       "Schmerzen, nachdem ein Teil des Körpers immer wieder auf die gleiche Weise bewegt wurde; häufig in den Schultern, Ellbogen, Unterarmen, Handgelenken, Händen und Fingern",
       "Die Beschwerden beginnen meist langsam. Der Schmerz kann brennen, dumpf sein oder pochen. Möglich sind auch Steifheit, Schwäche, Kribbeln, Taubheit, Krämpfe oder Schwellung.",
       "Die Beschwerden können mit Tätigkeiten wie Haareschneiden, Malerarbeiten, Tippen, Fließbandarbeit, Schlägersport oder Golf, ungünstiger Haltung oder Handwerkzeugen zusammenhängen. Wiederholte Bewegungen führen nicht immer dazu. Auch Alter und andere Faktoren spielen eine Rolle.",
-      "Bei den meisten bessert es sich ohne Behandlung. Schone die betroffene Stelle höchstens ein paar Tage, sonst kann sie steifer und schwächer werden. Frag bei der Arbeit, ob sich Arbeitsweise oder Arbeitsdauer anpassen lassen."
+      "Bei den meisten bessert es sich ohne Behandlung. Schonen Sie die betroffene Stelle höchstens ein paar Tage, sonst kann sie steifer und schwächer werden. Fragen Sie bei der Arbeit, ob sich Arbeitsweise oder Arbeitsdauer anpassen lassen."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -2985,7 +2985,7 @@
     "signs": [
       "Eine schmerzhafte, heiße, geschwollene und druckempfindliche Hautstelle. Meist ist sie rot, was auf brauner oder schwarzer Haut schwerer zu sehen ist.",
       "Am häufigsten an den Unterschenkeln, aber auch an Händen, Fingern oder Füßen, besonders in Zehennähe bei Fußpilz. Eine Entzündung rund um das Auge ist selten, aber sehr ernst.",
-      "Die Haut kann Blasen bilden. Du kannst dich wie bei einer Grippe krank fühlen, mit Fieber oder Schüttelfrost und geschwollenen, schmerzenden Lymphknoten.",
+      "Die Haut kann Blasen bilden. Sie können sich wie bei einer Grippe krank fühlen, mit Fieber oder Schüttelfrost und geschwollenen, schmerzenden Lymphknoten.",
       "Bakterien gelangen durch eine offene Hautstelle in tiefere Schichten, etwa durch einen Biss, Schnitt oder Risse in trockener Haut. Die Stelle kann so klein sein, dass sie nicht auffällt. Die Entzündung ist nicht auf andere Menschen übertragbar.",
       "Häufiger bei schlechter Durchblutung in Armen oder Beinen (etwa durch Übergewicht), eingeschränkter Beweglichkeit, geschwächtem Immunsystem (etwa durch Chemotherapie oder Diabetes), Lymphödem, gespritzten Drogen, einer Operationswunde oder einer früheren solchen Hautentzündung.",
       "Die Entzündung muss mit Antibiotika behandelt werden. In den ersten 48 Stunden der Behandlung können die Beschwerden stärker werden und sich danach bessern. Die meisten erholen sich nach 7 bis 10 Tagen. Ohne Behandlung kann sich die Infektion auf Blut, Muskeln und Knochen ausbreiten."
@@ -2995,7 +2995,7 @@
       "Schneller Herzschlag oder schnelle Atmung",
       "Violette Flecken auf der Haut, die auf brauner oder schwarzer Haut schwerer zu sehen sind",
       "Schwindel oder das Gefühl, gleich ohnmächtig zu werden",
-      "Verwirrtheit oder du weißt nicht, wo du bist",
+      "Verwirrtheit oder Sie wissen nicht, wo Sie sind",
       "Kalte, feuchte oder blasse Haut",
       "Die Person reagiert nicht oder wird ohnmächtig"
     ],

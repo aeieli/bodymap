@@ -148,9 +148,9 @@ export const terms: Dict['terms'] = {
     routine: 'Reguläre Termine und langfristige Betreuung',
   },
   painLevel: {
-    mild: 'Du kannst weitermachen, aber der Schmerz lenkt dich ab',
+    mild: 'Sie können weitermachen, aber der Schmerz lenkt Sie ab',
     moderate: 'Die Schmerzen stören bei der Arbeit und beim Schlafen',
-    severe: 'Du kannst nichts mehr tun und weder still sitzen noch liegen',
+    severe: 'Sie können nichts mehr tun und weder still sitzen noch liegen',
   },
   onset: {
     sudden: 'Innerhalb von Sekunden bis Minuten am stärksten',

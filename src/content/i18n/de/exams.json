@@ -1,7 +1,7 @@
 {
   "physical-exam": {
     "name": "Körperliche Untersuchung",
-    "plain": "In der ärztlichen Untersuchung wirst du zuerst nach deinen Beschwerden gefragt. Danach wird die betroffene Stelle angeschaut, abgehört, abgetastet und bewegt. Viele Erkrankungen lassen sich so beurteilen, oft ohne weitere Untersuchungen mit Geräten."
+    "plain": "In der ärztlichen Untersuchung werden Sie zuerst nach Ihren Beschwerden gefragt. Danach wird die betroffene Stelle angeschaut, abgehört, abgetastet und bewegt. Viele Erkrankungen lassen sich so beurteilen, oft ohne weitere Untersuchungen mit Geräten."
   },
   "blood-routine": {
     "name": "Blutbild",
@@ -13,7 +13,7 @@
   },
   "blood-glucose": {
     "name": "Blutzucker und HbA1c",
-    "plain": "Der Blutzucker wird im Blut gemessen, entweder nüchtern oder nachdem du ein zuckerhaltiges Getränk getrunken hast. Der HbA1c-Wert zeigt, wie hoch dein Blutzucker im Durchschnitt der letzten 2 bis 3 Monate war."
+    "plain": "Der Blutzucker wird im Blut gemessen, entweder nüchtern oder nachdem Sie ein zuckerhaltiges Getränk getrunken haben. Der HbA1c-Wert zeigt, wie hoch Ihr Blutzucker im Durchschnitt der letzten 2 bis 3 Monate war."
   },
   "uric-acid": {
     "name": "Harnsäure im Blut",
@@ -21,11 +21,11 @@
   },
   "iron-studies": {
     "name": "Ferritin und Serumeisen",
-    "plain": "Ein Bluttest zeigt, ob dein Körper genug Eisen gespeichert hat und ob Eisenmangel die Ursache einer Blutarmut ist."
+    "plain": "Ein Bluttest zeigt, ob Ihr Körper genug Eisen gespeichert hat und ob Eisenmangel die Ursache einer Blutarmut ist."
   },
   "thyroid-function": {
     "name": "Schilddrüsenwerte im Blut",
-    "plain": "Im Blut werden die Schilddrüsenhormone und das schilddrüsenstimulierende Hormon (TSH) gemessen. Das zeigt, ob deine Schilddrüse zu viel oder zu wenig arbeitet."
+    "plain": "Im Blut werden die Schilddrüsenhormone und das schilddrüsenstimulierende Hormon (TSH) gemessen. Das zeigt, ob Ihre Schilddrüse zu viel oder zu wenig arbeitet."
   },
   "troponin": {
     "name": "Troponin",
@@ -41,11 +41,11 @@
   },
   "urine-routine": {
     "name": "Urinuntersuchung (Urintest)",
-    "plain": "Du gibst eine kleine Urinprobe ab. Sie wird auf weiße und rote Blutkörperchen, Eiweiß und Zucker untersucht."
+    "plain": "Sie geben eine kleine Urinprobe ab. Sie wird auf weiße und rote Blutkörperchen, Eiweiß und Zucker untersucht."
   },
   "urine-culture": {
     "name": "Urinkultur",
-    "plain": "Bakterien aus deinem Urin werden im Labor angezüchtet. So lässt sich feststellen, um welche Bakterien es sich handelt und welche Antibiotika wirken."
+    "plain": "Bakterien aus Ihrem Urin werden im Labor angezüchtet. So lässt sich feststellen, um welche Bakterien es sich handelt und welche Antibiotika wirken."
   },
   "stool-test": {
     "name": "Stuhluntersuchung und Test auf verborgenes Blut",
@@ -61,11 +61,11 @@
   },
   "holter": {
     "name": "Langzeit-EKG (24-Stunden-EKG)",
-    "plain": "Du trägst 1 bis mehrere Tage ein kleines Aufzeichnungsgerät. So lassen sich Herzrhythmusstörungen erfassen, die nur gelegentlich auftreten."
+    "plain": "Sie tragen 1 bis mehrere Tage ein kleines Aufzeichnungsgerät. So lassen sich Herzrhythmusstörungen erfassen, die nur gelegentlich auftreten."
   },
   "exercise-ecg": {
     "name": "Belastungs-EKG",
-    "plain": "Du gehst auf einem Laufband oder trittst auf einem Fahrradergometer. Die Belastung steigt langsam, während ein EKG aufgezeichnet wird. Das zeigt, ob der Herzmuskel bei Belastung zu wenig Blut bekommt."
+    "plain": "Sie gehen auf einem Laufband oder treten auf einem Fahrradergometer. Die Belastung steigt langsam, während ein EKG aufgezeichnet wird. Das zeigt, ob der Herzmuskel bei Belastung zu wenig Blut bekommt."
   },
   "echocardiography": {
     "name": "Herzultraschall (Echokardiografie)",
@@ -81,11 +81,11 @@
   },
   "office-bp": {
     "name": "Blutdruckmessung in der Praxis und zu Hause",
-    "plain": "Dein Blutdruck wird über mehrere Tage mehrmals in der Praxis und zu Hause gemessen. Der Durchschnitt der Messwerte zeigt, ob Bluthochdruck vorliegt."
+    "plain": "Ihr Blutdruck wird über mehrere Tage mehrmals in der Praxis und zu Hause gemessen. Der Durchschnitt der Messwerte zeigt, ob Bluthochdruck vorliegt."
   },
   "ambulatory-bp": {
     "name": "24-Stunden-Blutdruckmessung",
-    "plain": "Du trägst 1 Tag lang eine Manschette, die sich von selbst aufpumpt. Das Gerät zeichnet deinen Blutdruck tagsüber und nachts auf."
+    "plain": "Sie tragen 1 Tag lang eine Manschette, die sich von selbst aufpumpt. Das Gerät zeichnet Ihren Blutdruck tagsüber und nachts auf."
   },
   "leg-vein-ultrasound": {
     "name": "Ultraschall der Beinvenen",
@@ -105,11 +105,11 @@
   },
   "spirometry": {
     "name": "Lungenfunktionstest (Spirometrie)",
-    "plain": "Du pustest kräftig in ein Gerät. Es misst, wie viel Luft du ausatmen kannst und wie schnell. Die Messung findet oft vor und nach dem Inhalieren eines Medikaments statt, das die Atemwege erweitert."
+    "plain": "Sie pusten kräftig in ein Gerät. Es misst, wie viel Luft Sie ausatmen können und wie schnell. Die Messung findet oft vor und nach dem Inhalieren eines Medikaments statt, das die Atemwege erweitert."
   },
   "feno": {
     "name": "FeNO-Messung (Stickstoffmonoxid in der Ausatemluft)",
-    "plain": "Du atmest gleichmäßig in ein Gerät aus. Die Messung zeigt, wie stark die allergische Entzündung in den Atemwegen ist."
+    "plain": "Sie atmen gleichmäßig in ein Gerät aus. Die Messung zeigt, wie stark die allergische Entzündung in den Atemwegen ist."
   },
   "gastroscopy": {
     "name": "Magenspiegelung (Gastroskopie)",
@@ -121,7 +121,7 @@
   },
   "h-pylori-breath-test": {
     "name": "Atemtest auf H. pylori",
-    "plain": "Du trinkst oder schluckst eine kleine Menge einer Testsubstanz, wartest kurz und pustest dann in einen Beutel. Der Test zeigt, ob sich H. pylori im Magen befindet."
+    "plain": "Sie trinken oder schlucken eine kleine Menge einer Testsubstanz, warten kurz und pusten dann in einen Beutel. Der Test zeigt, ob sich H. pylori im Magen befindet."
   },
   "ph-monitoring": {
     "name": "24-Stunden-Säuremessung in der Speiseröhre (pH-Metrie)",
@@ -181,7 +181,7 @@
   },
   "positional-test": {
     "name": "Lagerungsprüfung (Dix-Hallpike-Test)",
-    "plain": "Dein Kopf wird zu einer Seite gedreht und dir wird geholfen, dich rasch nach hinten hinzulegen. Dabei wird beobachtet, ob Drehschwindel und typische ruckartige Augenbewegungen auftreten."
+    "plain": "Ihr Kopf wird zu einer Seite gedreht und Ihnen wird geholfen, sich rasch nach hinten hinzulegen. Dabei wird beobachtet, ob Drehschwindel und typische ruckartige Augenbewegungen auftreten."
   },
   "thyroid-ultrasound": {
     "name": "Ultraschall der Schilddrüse",
@@ -189,11 +189,11 @@
   },
   "thyroid-uptake": {
     "name": "Radiojodtest oder Schilddrüsenszintigrafie",
-    "plain": "Du schluckst eine kleine Menge eines radioaktiven Markierstoffs oder bekommst ihn gespritzt. Die Untersuchung zeigt, wie viel Jod die Schilddrüse aufnimmt und an welchen Stellen es sich sammelt."
+    "plain": "Sie schlucken eine kleine Menge eines radioaktiven Markierstoffs oder bekommen ihn gespritzt. Die Untersuchung zeigt, wie viel Jod die Schilddrüse aufnimmt und an welchen Stellen es sich sammelt."
   },
   "sleep-study": {
     "name": "Schlafuntersuchung",
-    "plain": "In 1 Nacht messen Sensoren am Körper deine Atmung, den Blutsauerstoff und den Schlaf. Das Ergebnis zeigt, wie oft die Atmung pro Stunde aussetzt."
+    "plain": "In 1 Nacht messen Sensoren am Körper Ihre Atmung, den Blutsauerstoff und den Schlaf. Das Ergebnis zeigt, wie oft die Atmung pro Stunde aussetzt."
   },
   "eye-pressure": {
     "name": "Augeninnendruckmessung (Tonometrie)",
@@ -237,7 +237,7 @@
   },
   "bone-density-scan": {
     "name": "Knochendichtemessung (DEXA)",
-    "plain": "Du liegst still, während das Gerät über den unteren Rücken und die Hüfte fährt. Es misst in wenigen Minuten die Knochendichte, um Osteoporose zu erkennen. Die Strahlendosis ist sehr gering."
+    "plain": "Sie liegen still, während das Gerät über den unteren Rücken und die Hüfte fährt. Es misst in wenigen Minuten die Knochendichte, um Osteoporose zu erkennen. Die Strahlendosis ist sehr gering."
   },
   "ctpa": {
     "name": "CT der Lungenarterien (CT-Angiografie)",
@@ -245,7 +245,7 @@
   },
   "lumbar-puncture": {
     "name": "Nervenwasserentnahme (Lumbalpunktion)",
-    "plain": "Du liegst auf der Seite und machst den Rücken rund. Mit einer dünnen Nadel wird zwischen 2 Wirbeln im unteren Rücken etwas Flüssigkeit entnommen, die Gehirn und Rückenmark umgibt. Sie wird auf Blut oder Anzeichen einer Infektion untersucht."
+    "plain": "Sie liegen auf der Seite und machen den Rücken rund. Mit einer dünnen Nadel wird zwischen 2 Wirbeln im unteren Rücken etwas Flüssigkeit entnommen, die Gehirn und Rückenmark umgibt. Sie wird auf Blut oder Anzeichen einer Infektion untersucht."
   },
   "head-cta": {
     "name": "CT der Kopf- und Halsgefäße (CT-Angiografie)",

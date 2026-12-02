@@ -2,8 +2,8 @@ import type { Dict } from '../types';
 
 export const credits: Dict['credits'] = {
   title: 'Urheberrecht und Quellen',
-  description: 'Das 3D-Körpermodell von BodyMap beruht auf Z-Anatomy und BodyParts3D. Hier findest du die Lizenz, die Urheber und die medizinischen Quellen aller Seiten.',
-  intro: 'Diese Gesundheitsinformationen ersetzen keine Diagnose. Wir haben die Texte anhand der unten stehenden Quellen selbst formuliert. Bis sie Satz für Satz ärztlich geprüft sind, halte dich an den Rat deiner Ärztin oder deines Arztes.',
+  description: 'Das 3D-Körpermodell von BodyMap beruht auf Z-Anatomy und BodyParts3D. Hier finden Sie die Lizenz, die Urheber und die medizinischen Quellen aller Seiten.',
+  intro: 'Diese Gesundheitsinformationen ersetzen keine Diagnose. Wir haben die Texte anhand der unten stehenden Quellen selbst formuliert. Bis sie Satz für Satz ärztlich geprüft sind, halten Sie sich an den Rat Ihrer Ärztin oder Ihres Arztes.',
   diseases: 'Erkrankungen',
   model: {
     before: 'Das 3D-Körpermodell und die Animationen basieren auf ',
