@@ -23,10 +23,10 @@ function examples(items: readonly string[], max: number, formatter = list): stri
 }
 
 const doctors: Partial<Record<DepartmentId, string>> = {
-  'general-practice': 'un médico general',
+  'general-practice': 'un médico de familia',
   cardiology: 'un cardiólogo',
   respiratory: 'un neumólogo',
-  gastroenterology: 'un gastroenterólogo',
+  gastroenterology: 'un especialista en Aparato Digestivo',
   neurology: 'un neurólogo',
   endocrinology: 'un endocrinólogo',
   nephrology: 'un nefrólogo',
@@ -36,7 +36,7 @@ const doctors: Partial<Record<DepartmentId, string>> = {
   'hepatobiliary-surgery': 'un cirujano hepatobiliar',
   'vascular-surgery': 'un cirujano vascular',
   urology: 'un urólogo',
-  orthopedics: 'un traumatólogo u ortopedista',
+  orthopedics: 'un traumatólogo',
   'spine-surgery': 'un cirujano de columna',
   'pain-management': 'un especialista en dolor',
   rehabilitation: 'un médico rehabilitador',
@@ -82,7 +82,7 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   const checks = examples(tests, 2).map((tests) => `Pueden pedir pruebas como ${tests}.`);
   return describe(leads, ...(emergency ? [facts, checks] : [checks, facts, [
     ...(disease.departments.some((id) => id !== 'emergency')
-      ? [`Consulte en ${departmentList(disease.departments.filter((id) => id !== 'emergency'))}.`]
+      ? [`Pida cita con su médico de familia.`]
       : []),
   ]]), [
     'Revise también las señales de alarma.',
@@ -159,7 +159,7 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
     return 'Vomitar sangre o tener heces negras puede indicar una úlcera que sangra. Vaya a urgencias de inmediato. La diverticulitis puede causar sangre en las heces.';
   }
   if (symptom.id === 'chest-pain') {
-    return 'Si le duele el pecho de repente o el dolor no cede, vaya a urgencias de inmediato. Puede indicar un infarto, una disección aórtica o una embolia pulmonar.';
+    return 'Si le duele el pecho de repente o el dolor no cede, llame al 112. Puede indicar un infarto, una disección aórtica o una embolia pulmonar.';
   }
   const brief = shortName(symptom.name);
   const conditions = diseases.map(name).filter((condition) => condition !== lower(brief));
@@ -167,7 +167,7 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
     `${brief}: qué puede sentir y qué revisa el médico para averiguar la causa.`];
   if (diseases[0]?.urgency === 'emergency') {
     const action = symptom.id === 'slurred-speech'
-      ? ' Si de repente le cuesta articular las palabras, vaya a urgencias de inmediato.'
+      ? ' Si de repente le cuesta articular las palabras, llame al 112.'
       : diseases[1]?.urgency === 'emergency'
         ? ' Ante cualquier señal de alarma, vaya a urgencias de inmediato.'
         : ` Ante sospecha de ${name(diseases[0])}, vaya a urgencias de inmediato.`;
@@ -177,7 +177,7 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
   }
   const care = departmentList(departments.filter((id) => id !== 'emergency'));
   return describe(leads, [
-    ...(care ? [`Averigüe cuándo consultar en ${care}.`] : []),
+    ...(care ? [`En su centro de salud valorarán si necesita derivación.`] : []),
     'Descubra a qué médico acudir.',
   ], [diseases.some((disease) => disease.redFlags.length)
     ? 'Identifique las señales que requieren ir a urgencias.'
@@ -202,13 +202,13 @@ function departmentDescription(id: DepartmentId, diseases: readonly Disease[], s
     `${area}: descubra qué problemas se atienden, qué síntomas puede notar y qué pruebas suelen pedir en consulta.`,
   ], signs.map((signs) => `Algunos síntomas son ${signs}.`),
   tests.map((tests) => `Entre las pruebas habituales están ${tests}.`),
-  [id === 'emergency' ? 'Conozca cuándo llamar a emergencias.' : 'Conozca cuándo acudir a urgencias.', 'Averigüe cuándo consultar.']);
+  [id === 'emergency' ? 'Conozca cuándo llamar al 112.' : 'Conozca cuándo acudir a urgencias.', 'Averigüe cuándo consultar.']);
 }
 
 const examLeads: Partial<Record<string, string>> = {
   'head-cta': 'La angiotomografía de cabeza y cuello usa un medio de contraste para buscar aneurismas o estrechamientos en los vasos sanguíneos.',
   'hepatitis-serology': 'Los análisis de hepatitis buscan antígenos o anticuerpos en la sangre para saber qué virus causó la infección y si es reciente.',
-  'office-bp': 'La presión arterial se mide en consulta y en casa durante varios días. El promedio ayuda a saber si tiene la presión alta.',
+  'office-bp': 'La tensión arterial se mide en consulta y puede confirmarse con un promedio de tomas en casa o con un monitor ambulatorio.',
   'exercise-ecg': 'En la prueba de esfuerzo, un electrocardiograma registra la actividad del corazón mientras pedalea o camina en una cinta.',
   gastroscopy: 'En una gastroscopia, un tubo flexible con una cámara permite examinar el esófago, el estómago y el duodeno.',
   'lumbar-puncture': 'En una punción lumbar se extrae líquido de la parte baja de la espalda con una aguja fina para buscar sangre o una infección.',
@@ -231,7 +231,7 @@ function examDescription(exam: Exam, diseases: readonly Disease[], departments: 
     `${shortName(exam.name)}: cómo se realiza la prueba, qué problemas ayuda a detectar y en qué casos suelen pedirla.`,
   ], examples(diseases.map(name).filter((condition) => !definition.toLowerCase().includes(condition)), 2, alternatives)
     .map((conditions) => `Se usa para evaluar casos de ${conditions}.`),
-  departments.length ? [`Pueden pedirla en ${departmentList(departments)}.`] : [],
+  departments.length ? [`Se puede indicar desde ${departmentList(departments)}.`] : [],
   [exam.radiation ? 'La prueba usa radiación ionizante.' : 'La prueba no usa radiación ionizante.']);
 }
 

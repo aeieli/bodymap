@@ -2,9 +2,9 @@ import type { Dict } from '../types';
 
 export const doctor: Dict['doctor'] = {
   emergencyTitle: 'Cuándo buscar atención urgente',
-  soonTitle: 'Consulte a un médico hoy o mañana si nota estas señales',
+  soonTitle: 'Pida valoración hoy en su centro de salud si nota estas señales',
   emergencyEmpty:
-    'En las fichas de estas afecciones no se indican señales para llamar a emergencias de inmediato. Si empeora de golpe o siente que algo va mal, puede ir directamente a urgencias.',
+    'En las fichas de estas afecciones no se indican señales para llamar al 112 de inmediato. Si empeora de golpe o siente que algo va mal, puede ir directamente a urgencias.',
   general: {
     note: 'Este sitio aún no cubre una afección en la que este sea el tipo principal de dolor. Estos signos se aplican a cualquier dolor.',
     emergency: [

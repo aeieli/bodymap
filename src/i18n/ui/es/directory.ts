@@ -11,7 +11,7 @@ export const directory: Dict['directory'] = {
       `Dolor de cabeza, de pecho o de estómago, mareo, tos y ${n - 5} síntomas más. Descubra qué los puede causar, cuándo ir a urgencias y qué pruebas suelen pedir.`,
     heading: 'Síntomas comunes',
     lede: (n: number) =>
-      `${n} síntomas comunes, explicados con palabras sencillas. Elija uno para ver sus posibles causas, a qué especialidad acudir, qué pruebas suelen pedir y cuándo ir a urgencias de inmediato.`,
+      `${n} síntomas comunes, explicados con palabras sencillas. Elija uno para ver sus posibles causas, a quién consultar en el centro de salud, qué pruebas suelen pedir y cuándo ir a urgencias de inmediato.`,
     hint: (shown: readonly string[], total: number) => `${shown.join(', ')}${total > shown.length ? ` y ${total - shown.length} más` : ''}`,
   },
   departments: {
@@ -32,7 +32,7 @@ export const directory: Dict['directory'] = {
     radiation: 'Radiación',
   },
   diseases: {
-    title: (n: number) => `${n} afecciones comunes por departamento, dolor y urgencia`,
+    title: (n: number) => `${n} afecciones comunes por especialidad, dolor y urgencia`,
     description: (n: number) =>
       `${n} afecciones comunes por zona, especialidad, tipo de dolor, urgencia y mediciones en casa. Consulte los síntomas y pruebas de cada afección.`,
     heading: 'Directorio de afecciones comunes',
@@ -44,9 +44,9 @@ export const directory: Dict['directory'] = {
       label: 'Sistema del cuerpo',
     },
     department: {
-      label: 'Departamento',
-      hint: 'Elija primero una especialidad. Varias pueden atender el mismo problema. Si el dolor es intenso o tiene señales de alarma, vaya a urgencias.',
-      emergencyNote: 'Vaya primero a urgencias. Allí lo derivarán a un especialista.',
+      label: 'Especialidad',
+      hint: 'Use este filtro para explorar qué especialidades intervienen. Para una consulta, empiece por su centro de salud. Si tiene señales de alarma, llame al 112 o vaya a urgencias.',
+      emergencyNote: 'Si es una emergencia, llame al 112 o acuda a urgencias hospitalarias. Allí valorarán qué especialista necesita.',
     },
     pain: {
       label: 'Cómo duele',
@@ -57,7 +57,7 @@ export const directory: Dict['directory'] = {
     urgency: {
       label: 'Urgencia',
       hint: 'El mismo problema puede ser leve o grave. Consulte las señales de alarma de cada ficha para saber adónde acudir.',
-      emergencyNote: 'Si nota señales de alarma, llame a emergencias o vaya directamente a urgencias.',
+      emergencyNote: 'Si nota señales de alarma, llame al 112 o vaya directamente a urgencias.',
     },
     device: {
       label: 'Mediciones en casa',

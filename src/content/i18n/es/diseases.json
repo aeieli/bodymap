@@ -1,27 +1,39 @@
 {
   "hypertension": {
-    "name": "Presión arterial alta (hipertensión)",
+    "name": "Tensión alta (hipertensión arterial)",
     "symptomNotes": {
-      "headache": "Algunas personas sufren dolores de cabeza; la mayoría no siente nada en absoluto, y sólo un control de la presión arterial lo muestra",
+      "headache": "Algunas personas tienen dolor de cabeza. La mayoría no nota síntomas y solo lo descubre al medirse la tensión.",
       "blurred-vision": "Algunas personas tienen visión borrosa."
     },
     "signs": [
-      "La mayoría de la gente no siente nada en absoluto; Sólo un control de la presión arterial lo mostrará.",
+      "La mayoría de las personas con tensión alta no nota síntomas. Hay que medirla para detectarla.",
       "Algunas personas tienen dolores de cabeza o visión borrosa y, ocasionalmente, dolor en el pecho.",
-      "Su presión arterial se considera alta si un trabajador de la salud en una clínica, hospital o farmacia mide 140/90 mmHg o más, o si usted mide 135/85 o más en casa.",
-      "Si tiene más de 40 años y hace más de 5 años que no le controlan la presión arterial, hágalo"
+      "Se considera alta si la sistólica es de 140 mmHg o más o la diastólica de 90 mmHg o más en consulta. En casa, los límites del promedio son 135 y 85 mmHg, respectivamente. El equipo sanitario repite las mediciones en distintas visitas y puede confirmarlas en casa o con un monitor de 24 horas.",
+      "Aproveche las visitas a su centro de salud para tomarse la tensión. La guía europea recomienda medirla al menos cada 3 años antes de los 40 y al menos una vez al año a partir de los 40."
     ],
     "redFlags": [
-      "Presión arterial superior a 180/120 mmHg junto con dolor en el pecho, dificultad para respirar o dolor de espalda",
-      "Presión arterial superior a 180/120 junto con entumecimiento o debilidad en las manos o los pies, un cambio repentino en la visión o dificultad para hablar.",
-      "Presión arterial superior a 180/120 junto con dolor de cabeza inusualmente intenso, náuseas y vómitos, inquietud, confusión o convulsiones."
+      "Tensión de 180 mmHg o más en la sistólica o de 110 mmHg o más en la diastólica, junto con dolor en el pecho, dificultad para respirar o dolor de espalda. Llame al 112 sin esperar a repetir la medición.",
+      "Tensión de 180 mmHg o más en la sistólica o de 110 mmHg o más en la diastólica, junto con entumecimiento o debilidad en las manos o los pies, un cambio repentino en la visión o dificultad para hablar. Llame al 112 sin esperar a repetir la medición.",
+      "Tensión de 180 mmHg o más en la sistólica o de 110 mmHg o más en la diastólica, junto con dolor de cabeza inusualmente intenso, náuseas y vómitos, inquietud, confusión o convulsiones. Llame al 112 sin esperar a repetir la medición."
     ],
     "seeDoctorSoon": [
-      "Presión arterial superior a 180/120 pero se siente bien: descanse al menos 1 minuto y mida nuevamente; Si sigue siendo tan alto, comuníquese con su médico lo antes posible para ajustar su medicamento.",
+      "Si la sistólica es de 180 mmHg o más o la diastólica de 110 mmHg o más y se encuentra bien, descanse y vuelva a medirla. Si sigue así, solicite valoración hoy en su centro de salud.",
       "Dolores de cabeza frecuentes o visión borrosa.",
       "Dolor en el pecho que aparece y desaparece."
     ],
     "sources": [
+      {
+        "title": "Hipertensión Arterial (HTA)",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/hipertension-arterial-hta"
+      },
+      {
+        "title": "Guía práctica sobre el diagnóstico y tratamiento de la hipertensión arterial en España, 2022. Sociedad Española de Hipertensión - Liga Española para la Lucha contra la Hipertensión Arterial (SEH-LELHA)",
+        "url": "https://seh-lelha.org/wp-content/uploads/2022/10/Guia-Practica-sobre-el-diagnostivo-y-tratamiento-de-la-hipertension-arterial-Logo-OK.pdf"
+      },
+      {
+        "title": "Guía ESC 2024 sobre el manejo de la presión arterial elevada y la hipertensión",
+        "url": "https://escuelapacientes.riojasalud.es/files/erc/informacion-profesionales/2024_GUIASSEC-HTA_Espa%C3%B1ol.pdf"
+      },
       {
         "title": "NHS: High blood pressure (hypertension)",
         "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
@@ -29,10 +41,6 @@
       {
         "title": "MSD Manual Consumer Version: High Blood Pressure",
         "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure"
-      },
-      {
-        "title": "American Heart Association: Hypertensive crisis, when you should call 911 for high blood pressure",
-        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/hypertensive-crisis-when-you-should-call-911-for-high-blood-pressure"
       }
     ],
     "msd": {
@@ -42,9 +50,18 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "cardiology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "cardiology",
+          "access": "referral"
+        },
+        {
+          "department": "nephrology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "office-bp",
@@ -63,15 +80,15 @@
       "face-pain": "La mandíbula o el cuello también pueden doler."
     },
     "signs": [
-      "Opresión repentina en el pecho, sensación de opresión o presión, o un dolor sordo",
+      "Opresión, presión o dolor sordo que aparece de repente en el pecho.",
       "El dolor también se puede sentir en el cuello, la mandíbula, el hombro o el brazo.",
       "Generalmente provocado por el ejercicio, el estrés, una emoción fuerte o el frío, aunque a veces no hay un desencadenante claro.",
-      "Un ataque suele durar menos de 10 minutos y se detiene después de unos minutos de descanso o después de usar su medicamento para la angina (nitroglicerina).",
+      "El dolor de la angina estable suele ceder en pocos minutos con el reposo o con la nitroglicerina recetada. Úsela según su plan y el prospecto de su medicamento.",
       "Durante un ataque usted puede tener náuseas, con dificultad para respirar, mareado o sudoroso."
     ],
     "redFlags": [
-      "Le han diagnosticado angina y el dolor en el pecho no cesa después del descanso o los medicamentos (no conduzca hasta el hospital)",
-      "Usando nitroglicerina: la primera dosis no funciona, usted toma una segunda dosis 5 minutos después y todavía tiene síntomas 5 minutos después de la segunda dosis",
+      "Dolor de pecho nuevo o que aparece en reposo, empeora o no cede con el reposo. Llame al 112 y no conduzca.",
+      "Si le han recetado nitroglicerina y la primera dosis no le alivia, llame al 112. Siga la pauta de su plan y el prospecto de su medicamento.",
       "Dolor o malestar repentino en el pecho que no desaparece y se siente como opresión, presión, ardor o indigestión.",
       "Dolor en el pecho que se extiende al brazo izquierdo o derecho, al cuello, a la mandíbula, al hombro, a la parte superior del abdomen o a la espalda.",
       "Dolor en el pecho con sudoración, náuseas, aturdimiento o dificultad para respirar.",
@@ -82,6 +99,26 @@
       "Dolor en el pecho u otros síntomas de angina que aparecen y desaparecen"
     ],
     "sources": [
+      {
+        "title": "Angina de pecho",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/angina-pecho"
+      },
+      {
+        "title": ".:: CIMA ::. PROSPECTO SOLINITRINA 0,8 mg comprimidos recubiertos sublinguales",
+        "url": "https://cima.aemps.es/cima/dochtml/p/55768/P_55768.html"
+      },
+      {
+        "title": ".:: CIMA ::. PROSPECTO TRINISPRAY 0,4 mg / 0,05 ml SOLUCION PARA PULVERIZACION SUBLINGUAL",
+        "url": "https://cima.aemps.es/cima/dochtml/p/56574/P_56574.html"
+      },
+      {
+        "title": ".:: CIMA ::. PROSPECTO CAFINITRINA 1 MG/25 MG COMPRIMIDOS SUBLINGUALES",
+        "url": "https://cima.aemps.es/cima/dochtml/p/35534/P_35534.html"
+      },
+      {
+        "title": "Dolor torácico de origen cardiaco",
+        "url": "https://www.saludcastillayleon.es/es/asistencia-sanitaria/urgencias-emergencias/emergencias-sanitarias-castilla-leon/actuar/dolor-toracico-origen-cardiaco"
+      },
       {
         "title": "NHS: Angina",
         "url": "https://www.nhs.uk/conditions/angina/"
@@ -106,9 +143,14 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "cardiology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "cardiology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "ecg",
@@ -121,7 +163,7 @@
   "myocardial-infarction": {
     "name": "Ataque cardíaco (infarto agudo de miocardio)",
     "symptomNotes": {
-      "chest-pain": "Se siente como si un peso pesado presionara el centro del pecho; peor y más duradera que la angina, y no se alivia con reposo o nitroglicerina",
+      "chest-pain": "Como un peso que oprime el centro del pecho. Llame al 112 ante la sospecha de infarto, aunque las molestias disminuyan.",
       "arm-hand-pain": "Generalmente se extiende al brazo izquierdo, a veces al derecho.",
       "face-pain": "Puede extenderse al cuello y la mandíbula.",
       "upper-back-pain": "Puede extenderse a la espalda",
@@ -129,13 +171,13 @@
     },
     "signs": [
       "Una sensación en el centro del pecho como si algo pesado lo estuviera presionando o apretando.",
-      "El dolor puede extenderse a los brazos (generalmente el izquierdo, a veces el derecho), el cuello, la mandíbula o la espalda; a veces solo duelen estos lugares y el pecho no",
-      "Peor y más duradera que la angina, y no se alivia con reposo ni nitroglicerina.",
-      "A menudo se presenta con dificultad para respirar, sudoración, náuseas y vómitos; algunas personas lo sienten como una indigestión, con ardor o plenitud en el pecho",
+      "El dolor puede extenderse a los brazos (generalmente el izquierdo, a veces el derecho), el cuello, la mandíbula o la espalda; a veces solo duelen estos lugares y el pecho no.",
+      "El dolor suele ser más intenso y durar más que el de una angina. Ante la sospecha de infarto, llame al 112 sin esperar a que ceda con el reposo o la nitroglicerina.",
+      "A menudo se presenta con dificultad para respirar, sudoración, náuseas y vómitos; algunas personas lo sienten como una indigestión, con ardor o plenitud en el pecho.",
       "Aproximadamente un tercio de las personas no siente dolor en el pecho; Las personas mayores pueden sentir principalmente dificultad para respirar y las mujeres suelen tener síntomas menos típicos."
     ],
     "redFlags": [
-      "Dolor en el pecho como una opresión o peso (llame de inmediato a emergencias y evite conducir al hospital)",
+      "Dolor en el pecho como una opresión o un peso. Llame de inmediato al 112 y no conduzca al hospital.",
       "Dolor en el pecho que se extiende a los brazos, el cuello o la mandíbula.",
       "Dificultad grave para respirar, con jadeos, sensación de asfixia o imposibilidad de hablar",
       "Labios o piel pálidos, azulados o grises",
@@ -146,6 +188,10 @@
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Infarto agudo de miocardio",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/infarto-agudo-miocardio"
+      },
       {
         "title": "NHS: Heart attack symptoms",
         "url": "https://www.nhs.uk/conditions/heart-attack/symptoms/"
@@ -166,14 +212,15 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "cardiology",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Llame al 112 ahora"
     },
     "exams": [
       "ecg",
@@ -193,11 +240,11 @@
       "Un latido cardíaco irregular; Su pulso se siente desigual cuando lo revisa.",
       "Palpitaciones: puede sentir que el corazón late con fuerza, se acelera, aletea o se salta latidos. Pueden durar desde unos segundos hasta unos minutos.",
       "Su frecuencia cardíaca puede superar los 100 latidos por minuto.",
-      "Cansancio, dificultad para hacer ejercicio, dificultad para respirar, mareos o sensación de desmayo",
-      "Algunas personas tienen dolor en el pecho u opresión en el pecho; otros no notan nada en absoluto"
+      "Cansancio, dificultad para hacer ejercicio, dificultad para respirar, mareos o sensación de desmayo.",
+      "Algunas personas tienen dolor en el pecho u opresión en el pecho; otros no notan nada en absoluto."
     ],
     "redFlags": [
-      "Latidos rápidos o irregulares con dolor en el pecho, dificultad para respirar, sudoración, náuseas o vómitos.",
+      "Latidos rápidos o irregulares con dolor en el pecho, dificultad para respirar, sudoración, náuseas o vómitos. Llame al 112.",
       "Latidos rápidos o irregulares con desmayos, mareos o caídas.",
       "Latidos rápidos o irregulares con dolor de cabeza intenso, debilidad o entumecimiento en un lado de la cara o el cuerpo, visión borrosa o pérdida de la vista, confusión o dificultad para hablar (posible accidente cerebrovascular)"
     ],
@@ -207,6 +254,10 @@
       "Le han diagnosticado fibrilación auricular pero sus síntomas no han mejorado con el tratamiento"
     ],
     "sources": [
+      {
+        "title": "Fibrilación Auricular",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/fibrilacion-auricular"
+      },
       {
         "title": "NHS: Atrial fibrillation",
         "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
@@ -223,9 +274,14 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "cardiology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "cardiology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "ecg",
@@ -245,11 +301,12 @@
       "Dolor intenso y repentino, a menudo descrito como un desgarro o como si algo se rasgara.",
       "El dolor suele estar detrás del esternón y también puede estar en la espalda, entre los omóplatos.",
       "El dolor se mueve a medida que el desgarro se extiende y puede alcanzar el cuello, los brazos, el vientre o la zona lumbar.",
-      "Es posible que se desmaye, se sienta mareado o le falte el aire, o tenga síntomas similares a los de un accidente cerebrovascular; un médico puede encontrar que la presión arterial difiere entre el brazo izquierdo y el derecho",
-      "Más común en personas con presión arterial alta (más de 2/3 de los pacientes la padecen), personas de 40 a 70 años, hombres y personas con trastornos del tejido conectivo como el síndrome de Marfan."
+      "Es posible que se desmaye, se sienta mareado o le falte el aire, o tenga síntomas similares a los de un accidente cerebrovascular; un médico puede encontrar que la presión arterial difiere entre el brazo izquierdo y el derecho.",
+      "El riesgo es mayor con la tensión alta, con la edad y con trastornos del tejido conjuntivo como el síndrome de Marfan. Es más frecuente en hombres.",
+      "En el hospital, el equipo de urgencias puede pedir valoración a Cirugía Cardiovascular o a Angiología y Cirugía Vascular."
     ],
     "redFlags": [
-      "Dolor repentino y intenso como desgarro o como un cuchillo en el pecho o la espalda.",
+      "Dolor repentino y intenso como desgarro o como un cuchillo en el pecho o la espalda. Llame al 112 y no conduzca.",
       "Dolor en el pecho o en la espalda acompañado de cualquiera de estas señales: desmayo, dificultad para respirar o síntomas de un accidente cerebrovascular, como debilidad repentina o incapacidad para mover un brazo o una pierna."
     ],
     "seeDoctorSoon": [],
@@ -270,14 +327,15 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "vascular-surgery",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Llame al 112 ahora"
     },
     "exams": [
       "ecg",
@@ -294,18 +352,23 @@
       "red-swollen-skin": "La piel sobre el área dolorida está enrojecida o más oscura y cálida, y la misma pierna se hincha."
     },
     "signs": [
-      "Dolor pulsátil en una pierna (rara vez en ambas), generalmente en la pantorrilla o el muslo",
+      "Dolor pulsátil en una pierna (rara vez en ambas), generalmente en la pantorrilla o el muslo.",
       "Hinchazón en la misma pierna.",
       "La piel alrededor del área dolorosa se vuelve roja, azulada o más oscura (más difícil de ver en pieles oscuras) y las venas se hinchan.",
-      "Es más probable si usted: tiene más de 60 años, tiene sobrepeso, fuma, está en el hospital o recientemente tuvo una estadía en el hospital o una cirugía, ha estado en cama durante más de 3 días, viajó en avión, tren o automóvil durante más de 4 horas, está embarazada o dio a luz en las últimas 6 semanas, o toma píldoras anticonceptivas o terapia de reemplazo hormonal que contengan estrógeno."
+      "El riesgo aumenta con la edad, el sobrepeso y el tabaco, tras una hospitalización o una operación, al pasar mucho tiempo en cama o en un viaje largo, durante el embarazo o después del parto, y si toma anticonceptivos o terapia hormonal sustitutiva con estrógenos."
     ],
     "redFlags": [
       "Dolor e hinchazón en una pierna, junto con dificultad para respirar o dolor en el pecho. Es posible que el coágulo haya llegado a los pulmones (embolia pulmonar), lo que puede poner en peligro la vida."
     ],
     "seeDoctorSoon": [
+      "Si sospecha un coágulo por dolor e hinchazón de una pierna, pida valoración hoy en su centro de salud. Fuera de horario, acuda a urgencias si no puede recibir atención ese mismo día.",
       "Cree que podría tener un coágulo de sangre en la pierna"
     ],
     "sources": [
+      {
+        "title": "Trombosis venosa profunda",
+        "url": "https://www.fesemi.org/informacion-pacientes/conozca-mejor-su-enfermedad/trombosis-venosa-profunda"
+      },
       {
         "title": "NHS: Deep vein thrombosis (DVT)",
         "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
@@ -322,9 +385,14 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "vascular-surgery"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "vascular-surgery",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "d-dimer",
@@ -339,14 +407,16 @@
       "smell-taste-loss": "Puede perder el sentido del gusto o del olfato."
     },
     "signs": [
-      "Nariz tapada o que moquea, estornudos, dolor de garganta, voz ronca, tos",
+      "Nariz tapada o que moquea, estornudos, dolor de garganta, voz ronca, tos.",
       "Los síntomas aparecen gradualmente en 2 o 3 días y afectan principalmente a la nariz y la garganta.",
       "Es posible que tenga fiebre, dolor muscular, pérdida del gusto o del olfato y sensación de presión en los oídos y la cara.",
-      "Generalmente mejora en 1 a 2 semanas; La gripe aparece rápidamente (en cuestión de horas) y lo hace sentir demasiado mal para continuar con normalidad."
+      "El resfriado suele mejorar por sí solo en 3 a 10 días. La gripe suele empezar de golpe y causar más malestar.",
+      "Si necesita aliviar las molestias, pida consejo en la farmacia y siga el prospecto. Los antibióticos requieren receta y no curan el resfriado.",
+      "Si necesita consulta médica, pida cita con su médico de familia o con el pediatra en el centro de salud."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Fiebre que dura más de 3 días.",
+      "Fiebre de 38 °C o más que dura más de 3 días.",
       "Los síntomas empeoran o no mejoran después de 10 días.",
       "Temperatura muy alta o sensación de calor y frío con escalofríos.",
       "Dificultad para respirar o dolor en el pecho",
@@ -354,6 +424,10 @@
       "Tiene diabetes, una afección cardíaca, pulmonar o renal crónica, o un sistema inmunológico debilitado (por ejemplo, durante la quimioterapia)."
     ],
     "sources": [
+      {
+        "title": "Recomendaciones útiles para el resfriado común",
+        "url": "https://www.euskadi.eus/gobierno-vasco/-/recomendaciones-utiles-resfriado-comun/"
+      },
       {
         "title": "NHS: Common cold",
         "url": "https://www.nhs.uk/conditions/common-cold/"
@@ -370,16 +444,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "general-practice"
+        "service": "pharmacist"
       },
       "specialties": [
         {
-          "department": "respiratory",
-          "access": "direct"
-        },
-        {
-          "department": "fever-clinic",
-          "access": "direct"
+          "department": "ent",
+          "access": "referral"
         }
       ]
     },
@@ -397,7 +467,7 @@
     },
     "signs": [
       "Tos, que a menudo produce flema amarilla o verde.",
-      "Fiebre y dificultad para respirar; su respiración puede sonar sibilante",
+      "Fiebre y dificultad para respirar; su respiración puede sonar sibilante.",
       "Dolor en el pecho que aparece y desaparece, o que aparece al inhalar o toser.",
       "Dolor en todo el cuerpo, cansancio extremo, pérdida de apetito.",
       "Las personas mayores a menudo se sienten confusas de repente; Los bebés pueden emitir gruñidos o los únicos signos pueden ser una respiración más rápida o una negativa repentina a alimentarse."
@@ -412,10 +482,18 @@
     "seeDoctorSoon": [
       "Toser flema amarilla o verde.",
       "Dolor en el pecho que aparece y desaparece, o que aparece al respirar o toser.",
-      "Sensación de falta de aire",
-      "No hay mejoría después de 2 o 3 días de tomar antibióticos en casa"
+      "Si le falta el aire o el pulsioxímetro marca un valor bajo, vaya a urgencias. Si le cuesta mucho respirar o aparece confusión, llame al 112.",
+      "Si no empieza a mejorar con los antibióticos recetados en el plazo que le indicó su médico, o si empeora antes, pida valoración hoy."
     ],
     "sources": [
+      {
+        "title": "Neumonía",
+        "url": "https://www.fesemi.org/informacion-pacientes/conozca-mejor-su-enfermedad/neumonia"
+      },
+      {
+        "title": "Sobre la resistencia",
+        "url": "https://resistenciaantibioticos.es/es/sobre-la-resistencia"
+      },
       {
         "title": "NHS: Pneumonia",
         "url": "https://www.nhs.uk/conditions/pneumonia/"
@@ -432,12 +510,12 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "respiratory"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "fever-clinic",
-          "access": "direct"
+          "department": "respiratory",
+          "access": "referral"
         }
       ]
     },
@@ -457,19 +535,32 @@
       "Sibilancias (un silbido al respirar), tos, dificultad para respirar, opresión en el pecho.",
       "Los síntomas van y vienen y pueden empeorar por la noche y temprano en la mañana.",
       "Desencadenantes: ejercicio, fuerte contaminación del aire, aire frío y alérgenos como polen, polvo, moho y animales; Las infecciones y el humo también pueden provocarlo.",
-      "Generalmente comienza en la niñez, pero puede comenzar a cualquier edad."
+      "Generalmente comienza en la niñez, pero puede comenzar a cualquier edad.",
+      "Pida a su equipo sanitario un plan de acción que indique qué inhalador de rescate debe usar, cómo utilizarlo y cuándo pedir ayuda."
     ],
     "redFlags": [
-      "Durante un ataque de asma, se siente peor en cualquier momento.",
-      "El inhalador de rescate no le alivia tras usarlo según las indicaciones de su médico o de su plan de acción para el asma. Si el ataque empeora, llame al número de emergencias sin esperar a alcanzar el máximo de inhalaciones.",
-      "Tiene un ataque de asma y no lleva consigo el inhalador"
+      "Llame al 112 si la crisis empeora, le cuesta hablar, nota los labios azulados, se le hunde la piel entre las costillas al respirar o siente somnolencia.",
+      "Llame al 112 si el inhalador de rescate no le alivia. Úselo según su plan de acción y el prospecto de su medicamento. Si empeora, llame sin esperar a completar la pauta.",
+      "Tiene una crisis de asma y no lleva el inhalador de rescate. Llame al 112."
     ],
     "seeDoctorSoon": [
-      "Después de un ataque de asma, consulte a un médico dentro de los 2 días siguientes, incluso si se siente mejor.",
+      "Tras una crisis, solicite una revisión en su centro de salud hoy, aunque se encuentre mejor.",
       "Tiene síntomas de asma o el tratamiento no funciona y necesita su inhalador cada vez con más frecuencia.",
       "Los síntomas afectan sus actividades diarias o lo despiertan por la noche."
     ],
     "sources": [
+      {
+        "title": "Asma",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/asma"
+      },
+      {
+        "title": "GEMA pacientes. Recomendaciones sobre ASMA",
+        "url": "https://www.gemasma.com/wp-content/uploads/2025/06/GEMA_pacientes_s_logo.pdf"
+      },
+      {
+        "title": ".:: CIMA ::. PROSPECTO VENTOLIN 100 microgramos/INHALACIÓN SUSPENSIÓN PARA INHALACIÓN EN ENVASE A PRESIÓN",
+        "url": "https://cima.aemps.es/cima/dochtml/p/53010/P_53010.html"
+      },
       {
         "title": "NHS: Asthma",
         "url": "https://www.nhs.uk/conditions/asthma/"
@@ -486,9 +577,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "respiratory"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "respiratory",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "spirometry",
@@ -520,6 +616,10 @@
     ],
     "sources": [
       {
+        "title": "Enfermedad Pulmonar Obstructiva Crónica (EPOC)",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/enfermedad-pulmonar-obstructiva-cronica-epoc"
+      },
+      {
         "title": "NHS: Chronic obstructive pulmonary disease (COPD)",
         "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/"
       },
@@ -535,9 +635,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "respiratory"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "respiratory",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "spirometry",
@@ -555,7 +660,7 @@
       "Dolor o malestar en la parte superior del abdomen, a menudo con indigestión.",
       "Hinchazón, sensación de saciedad y falta de apetito.",
       "Náuseas y, a veces, vómitos.",
-      "Muchas personas no presentan ningún síntoma",
+      "Muchas personas no presentan ningún síntoma.",
       "Causas comunes: infección por la bacteria H. pylori, tomar con frecuencia analgésicos como ibuprofeno o aspirina y beber demasiado alcohol."
     ],
     "redFlags": [
@@ -572,6 +677,10 @@
     ],
     "sources": [
       {
+        "title": "Gastritis",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/gastritis"
+      },
+      {
         "title": "NHS: Gastritis",
         "url": "https://www.nhs.uk/conditions/gastritis/"
       },
@@ -587,9 +696,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "h-pylori-breath-test",
@@ -607,7 +721,7 @@
       "Dolor en la parte alta del abdomen, justo debajo del esternón. Puede ser ardiente, sordo o sentirse como si algo royera por dentro. A veces se parece al hambre.",
       "Una úlcera duodenal suele empezar a doler alrededor de las 10 de la mañana y puede despertarlo por la noche; La leche, los alimentos o los antiácidos lo alivian, pero el dolor vuelve 2 o 3 horas después.",
       "También puede haber indigestión, acidez de estómago, hinchazón, náuseas o vómitos.",
-      "Causas comunes: infección por la bacteria H. pylori y, a menudo, tomar analgésicos como el ibuprofeno; fumar y la edad avanzada también aumentan el riesgo"
+      "Causas comunes: infección por la bacteria H. pylori y, a menudo, tomar analgésicos como el ibuprofeno; fumar y la edad avanzada también aumentan el riesgo."
     ],
     "redFlags": [
       "Vómitos con sangre de color rojo brillante o vómitos que parecen restos de café molido.",
@@ -627,6 +741,10 @@
     ],
     "sources": [
       {
+        "title": "Ulcera péptica",
+        "url": "https://saludigestivo.es/enciclopedia-de-salud/ulcera-peptica/"
+      },
+      {
         "title": "NHS: Stomach ulcer",
         "url": "https://www.nhs.uk/conditions/stomach-ulcer/"
       },
@@ -642,9 +760,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "gastroscopy",
@@ -663,12 +786,12 @@
     "signs": [
       "El dolor generalmente comienza alrededor del ombligo, luego de unas horas pasa al lado inferior derecho del abdomen y empeora.",
       "Caminar, toser o presionar la parte inferior derecha del vientre hace que duela más; Subir las rodillas al pecho lo alivia un poco.",
-      "Cuando un médico presiona la parte inferior derecha del abdomen y luego retira la mano, el dolor aumenta mucho de golpe (dolor de rebote)",
+      "Cuando un médico presiona la parte inferior derecha del abdomen y luego retira la mano, el dolor aumenta mucho de golpe (dolor de rebote).",
       "Náuseas, vómitos, pérdida de apetito, fiebre y posiblemente estreñimiento o diarrea.",
-      "En mujeres embarazadas, niños y personas mayores, el dolor puede ser más leve, aparecer más lentamente o estar en un lugar inusual; las personas mayores pueden repentinamente sentirse confundidas"
+      "En mujeres embarazadas, niños y personas mayores, el dolor puede ser más leve, aparecer más lentamente o estar en un lugar inusual; las personas mayores pueden repentinamente sentirse confundidas."
     ],
     "redFlags": [
-      "Dolor abdominal intenso, incluido un dolor que disminuye por un tiempo y luego se extiende por todo el abdomen y duele con cualquier movimiento (el apéndice puede haber estallado)",
+      "Dolor abdominal intenso, incluido un dolor que disminuye por un tiempo y luego se extiende por todo el abdomen y duele con cualquier movimiento (el apéndice puede haber estallado). Vaya de inmediato a urgencias hospitalarias. Si el traslado no es seguro, llame al 112.",
       "Confusión o piel con manchas o más pálida de lo habitual (posible sepsis)",
       "Dificultad para respirar",
       "Dolor de vientre que empeora lentamente o no desaparece",
@@ -676,6 +799,10 @@
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Apendicitis",
+        "url": "https://www.fesemi.org/informacion-pacientes/conozca-mejor-su-enfermedad/apendicitis"
+      },
       {
         "title": "NHS: Appendicitis",
         "url": "https://www.nhs.uk/conditions/appendicitis/"
@@ -697,9 +824,10 @@
       "specialties": [
         {
           "department": "general-surgery",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Vaya a urgencias ahora"
     },
     "exams": [
       "physical-exam",
@@ -721,10 +849,11 @@
       "Ataque de cálculos biliares: dolor intenso y constante en el centro de la parte superior del abdomen o debajo de las costillas de la derecha, que dura más de 1/2 hora y hasta varias horas, a menudo con náuseas y vómitos.",
       "Colecistitis aguda (vesícula biliar inflamada): dolor repentino y agudo en la parte superior derecha del abdomen que se extiende hacia el hombro derecho y no se alivia en unas pocas horas.",
       "El dolor empeora cuando se respira profundamente y la parte superior derecha del abdomen es muy dolorosa al tocarla.",
-      "La colecistitis a menudo cursa con fiebre, sudoración y pérdida de apetito y, a veces, coloración amarillenta de la piel y la parte blanca de los ojos."
+      "La colecistitis a menudo cursa con fiebre, sudoración y pérdida de apetito y, a veces, coloración amarillenta de la piel y la parte blanca de los ojos.",
+      "En el hospital le atenderá el equipo de Cirugía General y, según lo que necesite, el de Aparato Digestivo."
     ],
     "redFlags": [
-      "Dolor de vientre intenso y repentino",
+      "Dolor de vientre intenso y repentino. Vaya de inmediato a urgencias hospitalarias. Si el traslado no es seguro, llame al 112.",
       "Dolor de vientre que se extiende a la espalda, con vómitos.",
       "Temperatura muy alta o sensación de calor y frío con escalofríos.",
       "Coloración amarillenta de la piel o del blanco de los ojos."
@@ -733,6 +862,10 @@
       "Dolor de vientre que dura más de 30 minutos."
     ],
     "sources": [
+      {
+        "title": "Colecistitis",
+        "url": "https://www.fesemi.org/informacion-pacientes/conozca-mejor-su-enfermedad/colecistitis"
+      },
       {
         "title": "NHS: Gallstones",
         "url": "https://www.nhs.uk/conditions/gallstones/"
@@ -757,14 +890,11 @@
       },
       "specialties": [
         {
-          "department": "hepatobiliary-surgery",
-          "access": "direct"
-        },
-        {
-          "department": "gastroenterology",
-          "access": "direct"
+          "department": "general-surgery",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Vaya a urgencias ahora"
     },
     "exams": [
       "abdominal-ultrasound",
@@ -782,14 +912,14 @@
       "luq-pain": "Dolor intenso y repentino que puede estar en un lado de la parte superior del abdomen y no cede"
     },
     "signs": [
-      "Dolor de vientre repentino y severo, como si lo cortaran con un cuchillo, que no se alivia; puede estar en el medio de la parte superior del abdomen, en un lado o en todo el abdomen",
+      "Dolor de vientre repentino y severo, como si lo cortaran con un cuchillo, que no se alivia; puede estar en el medio de la parte superior del abdomen, en un lado o en todo el abdomen.",
       "El dolor puede extenderse a ambos lados del cuerpo y a la espalda.",
       "Comer, moverse o acostarse sin elevar el tronco empeora el dolor. Inclinarse hacia delante o abrazarse las rodillas lo alivia.",
       "Fiebre, náuseas, vómitos.",
       "Las causas más comunes son los cálculos biliares y el consumo excesivo de alcohol."
     ],
     "redFlags": [
-      "Dolor de vientre intenso y repentino que se extiende a la espalda.",
+      "Dolor de vientre intenso y repentino que se extiende a la espalda. Vaya de inmediato a urgencias hospitalarias. Si el traslado no es seguro, llame al 112.",
       "Dolor abdominal intenso y repentino con hinchazón que no desaparece o vuelve a aparecer",
       "Dolor abdominal intenso y repentino con latidos cardíacos muy rápidos o dificultad para respirar",
       "Dolor abdominal intenso y repentino con piel azulada parecida a un hematoma alrededor del ombligo, en los lados del cuerpo o en la parte superior externa de los muslos.",
@@ -798,6 +928,10 @@
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Pancreatitis Aguda",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/pancreatitis-aguda"
+      },
       {
         "title": "NHS: Acute pancreatitis",
         "url": "https://www.nhs.uk/conditions/acute-pancreatitis/"
@@ -823,13 +957,14 @@
       "specialties": [
         {
           "department": "gastroenterology",
-          "access": "direct"
+          "access": "referral"
         },
         {
-          "department": "hepatobiliary-surgery",
-          "access": "direct"
+          "department": "general-surgery",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Vaya a urgencias ahora"
     },
     "exams": [
       "amylase-lipase",
@@ -850,7 +985,7 @@
       "chest-pain": "Ardor detrás del esternón, peor después de comer, acostarse o inclinarse; Si es nuevo o presenta dificultad para respirar, sudoración o dolor en el brazo o la mandíbula, trátelo como un problema cardíaco y busque atención de emergencia."
     },
     "signs": [
-      "Una sensación de ardor en el medio del pecho, detrás del esternón (acidez de estómago)",
+      "Una sensación de ardor en el medio del pecho, detrás del esternón (acidez de estómago).",
       "Un sabor ácido en la boca, causado por el ácido del estómago que regresa.",
       "A menudo empeora después de comer, acostarse y agacharse.",
       "También puede tener tos o hipo recurrente, voz ronca, mal aliento, hinchazón o náuseas.",
@@ -864,6 +999,10 @@
       "Bajar de peso sin motivo conocido"
     ],
     "sources": [
+      {
+        "title": "Enfermedad por Reflujo Gastroesofágico (ERGE)",
+        "url": "https://saludigestivo.es/enciclopedia-de-salud/enfermedad-por-reflujo-gastroesofagico-erge/"
+      },
       {
         "title": "NHS: Heartburn and acid reflux",
         "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
@@ -880,9 +1019,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "gastroscopy",
@@ -899,9 +1043,9 @@
     "signs": [
       "Dolor de vientre o calambres, generalmente en la parte inferior del abdomen, peor después de comer y mejor después de defecar.",
       "Hinchazón: su vientre se siente hinchado e incómodamente lleno.",
-      "Diarrea (heces acuosas y necesidad de defecar repentinamente) o estreñimiento (esfuerzo y sensación de que no ha vaciado completamente los intestinos); los síntomas van y vienen",
+      "Diarrea (heces acuosas y necesidad de defecar repentinamente) o estreñimiento (esfuerzo y sensación de que no ha vaciado completamente los intestinos); los síntomas van y vienen.",
       "También puede haber muchos gases, mucosidad en las heces, cansancio, náuseas o dolor de espalda.",
-      "El alcohol, la cafeína, los alimentos picantes o grasos, el estrés y la ansiedad pueden desencadenar un brote"
+      "El alcohol, la cafeína, los alimentos picantes o grasos, el estrés y la ansiedad pueden desencadenar un brote."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -911,6 +1055,10 @@
       "Dificultad para respirar, latidos cardíacos fuertes y piel más pálida de lo habitual."
     ],
     "sources": [
+      {
+        "title": "Síndrome de Intestino Irritable (SII)",
+        "url": "https://saludigestivo.es/enciclopedia-de-salud/sindrome-de-intestino-irritable-sii/"
+      },
       {
         "title": "NHS: Irritable bowel syndrome (IBS) symptoms",
         "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/"
@@ -927,9 +1075,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -954,15 +1107,20 @@
       "El dolor suele comenzar en el costado del abdomen o en la zona lumbar de un lado, entre las costillas y la cadera.",
       "El dolor puede extenderse hasta la parte interna de la ingle y al área alrededor de los testículos o la abertura de la vagina.",
       "El dolor llega en oleadas y puede ser extremadamente intenso en el peor de los casos.",
-      "Necesidad de orinar con frecuencia; orina turbia, oscura o con sangre",
-      "Náuseas, vómitos"
+      "Necesidad de orinar con frecuencia; orina turbia, oscura o con sangre.",
+      "Náuseas, vómitos."
     ],
     "redFlags": [
-      "Dolor extremadamente fuerte",
-      "Fiebre o sensación de calor y frío con escalofríos: un riñón bloqueado que también está infectado necesita tratamiento inmediato"
+      "Dolor extremadamente fuerte. Vaya a urgencias.",
+      "Fiebre o sensación de calor y frío con escalofríos: un riñón bloqueado que también está infectado necesita tratamiento inmediato. Vaya a urgencias.",
+      "Dolor muy intenso por un posible cólico renal. Vaya a urgencias."
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Cálculos renales",
+        "url": "https://www.fesemi.org/informacion-pacientes/conozca-mejor-su-enfermedad/calculos-renales"
+      },
       {
         "title": "NHS: Kidney stones",
         "url": "https://www.nhs.uk/conditions/kidney-stones/"
@@ -987,16 +1145,16 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "urology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "emergency",
-          "access": "direct"
+          "department": "urology",
+          "access": "referral"
         },
         {
           "department": "nephrology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1017,21 +1175,30 @@
     },
     "signs": [
       "Dolor o sensación de ardor al orinar.",
-      "Necesidad de orinar con frecuencia y urgencia, y levantarse por la noche para orinar más de lo habitual",
-      "Orina turbia o con sangre, dolor en la parte inferior del abdomen, sensación de cansancio o debilidad",
+      "Necesidad de orinar con frecuencia y urgencia, y levantarse por la noche para orinar más de lo habitual.",
+      "Orina turbia o con sangre, dolor en la parte inferior del abdomen, sensación de cansancio o debilidad.",
       "Dolor en la espalda o en el costado debajo de las costillas, con fiebre, escalofríos o escalofríos, puede significar que la infección ha llegado a un riñón.",
       "Las personas mayores o frágiles pueden sentirse confundidas o agitadas, o perder orina más que antes; Los niños pueden tener fiebre, estar irritables, comer y beber menos, mojar la cama o vomitar."
     ],
     "redFlags": [
-      "Usted o su hijo están confundidos, tienen mucho sueño o tienen dificultad para hablar."
+      "Usted o su hijo están confundidos, tienen mucho sueño o tienen dificultad para hablar.",
+      "Dolor en un costado o en la espalda bajo las costillas con fiebre o escalofríos, o vómitos. Puede ser una infección del riñón. Vaya a urgencias."
     ],
     "seeDoctorSoon": [
       "Sangre en la orina o dolor en la espalda o el costado.",
       "Los síntomas empeoran rápidamente, no mejoran después de 48 horas o siguen reapareciendo.",
       "Temperatura muy alta o muy baja, o escalofríos.",
-      "Síntomas de ITU en alguien de 65 años o más, 15 años o menos, hombre, embarazada, con diabetes, con un catéter urinario o con un sistema inmunológico debilitado"
+      "Síntomas de infección de orina en un niño, un hombre, una persona mayor o embarazada, o en alguien con diabetes, sonda urinaria o defensas bajas. Pida valoración hoy."
     ],
     "sources": [
+      {
+        "title": "Infección del Tracto Urinario (ITU)",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/infeccion-tracto-urinario-itu"
+      },
+      {
+        "title": "Sobre la resistencia",
+        "url": "https://resistenciaantibioticos.es/es/sobre-la-resistencia"
+      },
       {
         "title": "NHS: Urinary tract infections (UTIs)",
         "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
@@ -1048,12 +1215,16 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "urology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "urology",
+          "access": "referral"
+        },
+        {
           "department": "nephrology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1075,8 +1246,9 @@
       "El dolor suele aparecer en una nalga y por la parte posterior de la pierna del mismo lado, llegando a menudo al pie y a los dedos de los pies.",
       "El dolor que recorre la parte posterior de la pierna suele ser agudo o ardiente.",
       "Puede notar entumecimiento, hormigueo o debilidad en la pierna o el pie.",
-      "Moverse, estornudar o toser puede hacer que duela más",
-      "A menudo viene con dolor lumbar; generalmente causado por un disco en la parte inferior de la columna que sobresale y presiona o frota el nervio ciático"
+      "Moverse, estornudar o toser puede hacer que duela más.",
+      "A menudo viene con dolor lumbar; generalmente causado por un disco en la parte inferior de la columna que sobresale y presiona o frota el nervio ciático.",
+      "Su médico de familia puede orientar la fisioterapia o derivarle a Rehabilitación. Según el caso, puede intervenir Traumatología, Neurocirugía o la Unidad del Dolor."
     ],
     "redFlags": [
       "Ciática en ambas piernas.",
@@ -1093,6 +1265,10 @@
       "Dolor de espalda que empeora por la noche."
     ],
     "sources": [
+      {
+        "title": "Hernia de disco",
+        "url": "https://www.fesemi.org/informacion-pacientes/conozca-mejor-su-enfermedad/hernia-de-disco"
+      },
       {
         "title": "NHS: Sciatica",
         "url": "https://www.nhs.uk/conditions/sciatica/"
@@ -1113,16 +1289,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "spine-surgery",
-          "access": "direct"
+          "department": "rehabilitation",
+          "access": "referral"
         },
         {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         }
       ]
     },
@@ -1142,10 +1318,11 @@
       "upper-back-pain": "Dolor entre los omóplatos."
     },
     "signs": [
-      "Dolor o rigidez de cuello y hombros que aparece y desaparece",
+      "Dolor o rigidez de cuello y hombros que aparece y desaparece.",
       "Dolores de cabeza que a menudo comienzan en la parte posterior del cuello.",
       "Es el desgaste normal de la columna del cuello que se produce con la edad, más común después de los 40 años, y muchas personas no presentan ningún síntoma.",
-      "Algunas personas sienten hormigueo en un brazo o dolor entre los omóplatos; Si esto sucede, consulte a un médico pronto."
+      "Algunas personas sienten hormigueo en un brazo o dolor entre los omóplatos; Si esto sucede, consulte a un médico pronto.",
+      "Su médico de familia puede orientar la fisioterapia o derivarle a Rehabilitación. Según el caso, puede intervenir Traumatología, Neurocirugía o la Unidad del Dolor."
     ],
     "redFlags": [
       "Nueva dificultad para caminar",
@@ -1162,6 +1339,10 @@
     ],
     "sources": [
       {
+        "title": "Artrosis cervical: qué es, síntomas, diagnóstico y tratamiento",
+        "url": "https://inforeuma.com/enfermedades-reumaticas/artrosis-cervical/"
+      },
+      {
         "title": "NHS: Cervical spondylosis",
         "url": "https://www.nhs.uk/conditions/cervical-spondylosis/"
       },
@@ -1177,16 +1358,20 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "spine-surgery",
-          "access": "direct"
+          "department": "rehabilitation",
+          "access": "referral"
         },
         {
-          "department": "rehabilitation",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
+        },
+        {
+          "department": "pain-management",
+          "access": "referral"
         }
       ]
     },
@@ -1227,16 +1412,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         },
         {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "rehabilitation",
+          "access": "referral"
         }
       ]
     },
@@ -1255,9 +1440,9 @@
       "knee-pain": "Dolor de rodilla, notable al caminar y subir o bajar escaleras y pendientes."
     },
     "signs": [
-      "Dolor de rodilla, rigidez y dificultad para moverse; duele más al caminar, especialmente al subir o bajar pendientes y escaleras",
-      "La articulación es sensible al tacto y puede hincharse, y es posible que escuche o sienta un chirrido cuando se mueve; a veces la rodilla cede repentinamente",
-      "Dolor y rigidez después de un período de inmovilidad; por la mañana no hay rigidez o no dura más de 30 minutos, y la rigidez matinal que dura más puede indicar artritis reumatoide",
+      "Dolor de rodilla, rigidez y dificultad para moverse; duele más al caminar, especialmente al subir o bajar pendientes y escaleras.",
+      "La articulación es sensible al tacto y puede hincharse, y es posible que escuche o sienta un chirrido cuando se mueve; a veces la rodilla cede repentinamente.",
+      "Dolor y rigidez después de un período de inmovilidad; por la mañana no hay rigidez o no dura más de 30 minutos, y la rigidez matinal que dura más puede indicar artritis reumatoide.",
       "Los síntomas pueden aparecer y desaparecer, dependiendo de qué tan activo sea e incluso del clima.",
       "Más común con la edad; Las mujeres, las personas con obesidad, las personas que se han lesionado la articulación y las personas con antecedentes familiares tienen mayor riesgo."
     ],
@@ -1268,6 +1453,10 @@
       "Síntomas de osteoartritis que no desaparecen"
     ],
     "sources": [
+      {
+        "title": "Artrosis de rodilla",
+        "url": "https://www.saludinforma.es/portalsi/web/escuela-de-salud/artrosis-de-rodilla"
+      },
       {
         "title": "NHS: Osteoarthritis",
         "url": "https://www.nhs.uk/conditions/osteoarthritis/"
@@ -1292,16 +1481,20 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rheumatology",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         },
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
+        },
+        {
+          "department": "rheumatology",
+          "access": "referral"
         }
       ]
     },
@@ -1328,12 +1521,16 @@
     ],
     "redFlags": [
       "Dolor e hinchazón de las articulaciones que empeoran, junto con fiebre alta o sensación de calor y frío con escalofríos, o náuseas y no poder comer: esto puede ser una infección dentro de la articulación.",
-      "Temperatura superior a 38,3°C, escalofríos o síntomas graves como debilidad, vómitos, sarpullido o dificultad para respirar."
+      "Temperatura superior a 38,3 °C, escalofríos o síntomas graves como debilidad, vómitos, sarpullido o dificultad para respirar."
     ],
     "seeDoctorSoon": [
       "Tiene síntomas de gota por primera vez."
     ],
     "sources": [
+      {
+        "title": "Gota",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/gota"
+      },
       {
         "title": "NHS: Gout",
         "url": "https://www.nhs.uk/conditions/gout/"
@@ -1354,12 +1551,12 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "rheumatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "endocrinology",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         }
       ]
     },
@@ -1390,6 +1587,10 @@
     ],
     "sources": [
       {
+        "title": "Fascitis plantar",
+        "url": "https://www.fesemi.org/informacion-pacientes/conozca-mejor-su-enfermedad/fascitis-plantar"
+      },
+      {
         "title": "NHS: Plantar fasciitis",
         "url": "https://www.nhs.uk/conditions/plantar-fasciitis/"
       },
@@ -1405,12 +1606,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "orthopedics",
+          "access": "referral"
+        },
+        {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1426,17 +1631,30 @@
       "poor-sleep": "Los casos graves pueden perturbar el sueño."
     },
     "signs": [
-      "Dolor en la parte exterior del codo; el antebrazo también puede doler",
+      "Dolor en la parte exterior del codo; el antebrazo también puede doler.",
       "Los casos leves causan molestias sólo cuando se utiliza el brazo; Los casos graves causan dolor constante que perturba el sueño.",
       "El dolor empeora al levantar, doblar el brazo, agarrar o girar la muñeca.",
       "El codo duele al tocarlo o está ligeramente hinchado.",
-      "Generalmente causado por agarrar y girar repetidamente la muñeca y el antebrazo, como al escribir, usar un mouse, coser, usar un destornillador, jugar tenis o tocar un instrumento."
+      "Generalmente causado por agarrar y girar repetidamente la muñeca y el antebrazo, como al escribir, usar un mouse, coser, usar un destornillador, jugar tenis o tocar un instrumento.",
+      "Si cree que sus tareas en el trabajo están relacionadas con el dolor, consulte al servicio de prevención de riesgos laborales."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "El codo todavía duele después de al menos 2 semanas de descanso y cuidados personales"
     ],
     "sources": [
+      {
+        "title": "Tendinitis, tendinopatia o tendinosis",
+        "url": "https://www.fesemi.org/informacion-pacientes/conozca-mejor-su-enfermedad/tendinitis-tendinopatia-o-tendinosis"
+      },
+      {
+        "title": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+      },
+      {
+        "title": "Real Decreto 1299/2006, de 10 de noviembre, por el que se aprueba el cuadro de enfermedades profesionales en el sistema de la Seguridad Social y se establecen criterios para su notificación y registro",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-22169"
+      },
       {
         "title": "NHS: Tennis elbow",
         "url": "https://www.nhs.uk/conditions/tennis-elbow/"
@@ -1453,16 +1671,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         },
         {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "rehabilitation",
+          "access": "referral"
         }
       ]
     },
@@ -1478,7 +1696,8 @@
     "signs": [
       "El dolor de espalda es muy común, especialmente en la zona lumbar.",
       "Una causa común es una lesión como un tirón muscular.",
-      "Por lo general, mejora en unas pocas semanas, pero a veces dura más o vuelve a aparecer."
+      "Por lo general, mejora en unas pocas semanas, pero a veces dura más o vuelve a aparecer.",
+      "Su médico de familia puede orientar la fisioterapia o derivarle a Rehabilitación. Según el caso, puede intervenir Traumatología, Neurocirugía o la Unidad del Dolor."
     ],
     "redFlags": [
       "Dolor de espalda con dolor, hormigueo, debilidad o entumecimiento en ambas piernas.",
@@ -1497,6 +1716,10 @@
     ],
     "sources": [
       {
+        "title": "Lumbalgia",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/lumbalgia"
+      },
+      {
         "title": "NHS: Back pain",
         "url": "https://www.nhs.uk/conditions/back-pain/"
       },
@@ -1512,16 +1735,20 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
+        },
+        {
+          "department": "orthopedics",
+          "access": "referral"
         },
         {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1536,12 +1763,12 @@
     },
     "signs": [
       "Dolor agudo en la parte delantera o lateral del pecho.",
-      "Peor cuando mueve la parte superior del cuerpo, se acuesta o respira profundamente",
+      "Peor cuando mueve la parte superior del cuerpo, se acuesta o respira profundamente.",
       "Duele al presionar el centro del pecho o las costillas.",
       "Puede durar desde unas pocas semanas hasta unos meses."
     ],
     "redFlags": [
-      "Dolor en el pecho que comienza repentinamente o se extiende al brazo, el cuello o la mandíbula, o una sensación de opresión en el pecho: esto podría ser un ataque cardíaco",
+      "Llame al 112 si el dolor en el pecho podría deberse a un problema del corazón. Dolor en el pecho que comienza repentinamente o se extiende al brazo, el cuello o la mandíbula, o una sensación de opresión en el pecho: esto podría ser un ataque cardíaco",
       "Dolor en el pecho con dificultad para respirar, latidos del corazón muy rápidos o tos con sangre: esto podría ser un coágulo de sangre en el pulmón (embolia pulmonar)",
       "Dolor intenso y repentino en el pecho o la espalda que se siente como si algo se desgarrara por dentro, con dificultad para respirar o dificultad para caminar, ver o hablar: podría ser un desgarro en la arteria principal del cuerpo (disección aórtica)"
     ],
@@ -1561,16 +1788,16 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "general-practice"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "cardiology",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         },
         {
-          "department": "orthopedics",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         }
       ]
     },
@@ -1592,7 +1819,7 @@
       "Un dolor de cabeza pulsátil, que puede ser intenso, a menudo en un lado de la cabeza y peor al moverse.",
       "Un ataque suele durar de 4 horas a 3 días.",
       "Náuseas o vómitos y mucha sensibilidad a la luz y el sonido.",
-      "Algunas personas reciben señales de advertencia (un aura) antes de un ataque: líneas en zigzag o luces intermitentes, entumecimiento o hormigueo, mareos o dificultad para hablar; el aura no suele durar más de 1 hora"
+      "Algunas personas reciben señales de advertencia (un aura) antes de un ataque: líneas en zigzag o luces intermitentes, entumecimiento o hormigueo, mareos o dificultad para hablar; el aura no suele durar más de 1 hora."
     ],
     "redFlags": [
       "Un dolor de cabeza repentino y extremadamente intenso.",
@@ -1611,6 +1838,10 @@
       "Los ataques son graves, empeoran, duran más de lo habitual o ocurren más de una vez por semana."
     ],
     "sources": [
+      {
+        "title": "Migraña",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/migrana"
+      },
       {
         "title": "NHS: Migraine",
         "url": "https://www.nhs.uk/conditions/migraine/"
@@ -1635,9 +1866,18 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "referral"
+        },
+        {
+          "department": "pain-management",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -1653,10 +1893,10 @@
     },
     "signs": [
       "Dolor en ambos lados de la cabeza, en la cara o en el cuello.",
-      "Se siente como presión en la cabeza o como una banda apretada que la aprieta",
+      "Se siente como presión en la cabeza o como una banda apretada que la aprieta.",
       "El área dolorosa puede estar sensible y tocar el cuero cabelludo empeora la situación.",
       "Cada episodio dura al menos 30 minutos y puede durar varios días.",
-      "A menudo relacionado con el estrés, la falta de sueño y la cafeína; tomar analgésicos con demasiada frecuencia o durante demasiado tiempo también puede causar dolores de cabeza"
+      "A menudo relacionado con el estrés, la falta de sueño y la cafeína; tomar analgésicos con demasiada frecuencia o durante demasiado tiempo también puede causar dolores de cabeza."
     ],
     "redFlags": [
       "Un dolor de cabeza después de una lesión en la cabeza.",
@@ -1674,6 +1914,10 @@
       "Dolor pulsátil en un lado de la cabeza o en la frente, o dolor de cabeza acompañado de náuseas, vómitos o sensibilidad tanto a la luz como al sonido. Cualquiera de estas señales puede indicar migraña u otro tipo de dolor de cabeza."
     ],
     "sources": [
+      {
+        "title": "Cefalea",
+        "url": "https://www.fesemi.org/informacion-pacientes/conozca-mejor-su-enfermedad/cefalea"
+      },
       {
         "title": "NHS: Tension headaches",
         "url": "https://www.nhs.uk/conditions/tension-headaches/"
@@ -1698,16 +1942,25 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "referral"
+        },
+        {
+          "department": "pain-management",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam"
     ]
   },
   "stroke": {
-    "name": "Accidente cerebrovascular (ictus)",
+    "name": "Ictus (accidente cerebrovascular)",
     "symptomNotes": {
       "facial-droop": "Un lado de la cara cae; Es posible que la persona no pueda sonreír.",
       "weakness": "Debilidad en un brazo o en un lado del cuerpo. Al intentar levantar los dos brazos a la vez, uno no sube.",
@@ -1722,7 +1975,7 @@
     "signs": [
       "Cara: un lado de la cara está caído y es posible que la persona no pueda sonreír.",
       "Brazos: al intentar levantar los dos, uno no sube del todo o se baja.",
-      "Habla: habla arrastrada o que suena confusa",
+      "Habla: habla arrastrada o que suena confusa.",
       "Otros signos: debilidad o entumecimiento en un lado del cuerpo, visión borrosa o pérdida de la vista en uno o ambos ojos, dificultad para encontrar palabras.",
       "Otras señales son confusión, pérdida de memoria, mareos o caídas, dolor intenso de cabeza, náuseas o vómitos."
     ],
@@ -1730,11 +1983,15 @@
       "Un lado de la cara cae y la persona no puede sonreír.",
       "Al intentar levantar ambos brazos y mantenerlos en alto, uno no sube o se baja.",
       "Habla arrastrada o confusa",
-      "Señales de un accidente cerebrovascular en cualquier momento de las últimas 24 horas. Llame a emergencias aunque ya hayan desaparecido",
+      "Llame de inmediato al 112 ante cualquier señal de ictus, aunque haya desaparecido. No conduzca.",
       "Pérdida repentina del equilibrio o dificultad para mantenerse de pie o caminar con estabilidad"
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Ictus",
+        "url": "https://www.euskadi.eus/gobierno-vasco/-/ictus/"
+      },
       {
         "title": "NHS: Stroke symptoms",
         "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
@@ -1755,14 +2012,15 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "neurology",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Llame al 112 ahora"
     },
     "exams": [
       "head-ct",
@@ -1779,14 +2037,18 @@
     "signs": [
       "Por lo general, solo en un lado de la cara, a menudo en la mitad inferior: dolor repentino, agudo y punzante en la mandíbula, los dientes o las encías, o dolor como una descarga eléctrica.",
       "Cada ataque dura desde unos segundos hasta aproximadamente 2 minutos y comienza y se detiene repentinamente.",
-      "A menudo se desencadena al tocarse ligeramente la cara, como al lavarse, comer o cepillarse los dientes; una ligera brisa o el aire de un aire acondicionado también pueden activarlo y, a veces, no hay ningún disparador",
+      "A menudo se desencadena al tocarse ligeramente la cara, como al lavarse, comer o cepillarse los dientes; una ligera brisa o el aire de un aire acondicionado también pueden activarlo y, a veces, no hay ningún disparador.",
       "Más común en mujeres que en hombres; Por lo general comienza entre los 50 y 60 años y es raro en adultos menores de 40 años."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Consulte a un médico si le duele la cara con frecuencia o todo el tiempo; Es posible que los analgésicos comunes no funcionen y es mejor consultar primero a un dentista para descartar un problema dental."
+      "Si el dolor de cara es frecuente o persistente, pida cita en su centro de salud. Si parece venir de una muela u otro problema dental, consulte a un dentista."
     ],
     "sources": [
+      {
+        "title": "Neuralgia del trigémino",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/neuralgia-trigemino"
+      },
       {
         "title": "NHS: Trigeminal neuralgia",
         "url": "https://www.nhs.uk/conditions/trigeminal-neuralgia/"
@@ -1803,12 +2065,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "neurology",
+          "access": "referral"
+        },
+        {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1824,18 +2090,32 @@
       "rash-blisters": "Luego aparecen manchas rojas y ampollas en la misma zona de piel, en un solo lado."
     },
     "signs": [
-      "El primer signo es una zona de piel que hormiguea, duele o pica, a veces con dolor de cabeza o sensación de malestar general; esto puede comenzar de 2 a 3 días antes de la erupción",
+      "El primer signo es una zona de piel que hormiguea, duele o pica, a veces con dolor de cabeza o sensación de malestar general; esto puede comenzar de 2 a 3 días antes de la erupción.",
       "Luego aparecen manchas rojas y ampollas en la misma zona de la piel.",
-      "La erupción se presenta sólo en un lado del cuerpo, con mayor frecuencia en el pecho y el abdomen, pero también puede aparecer en la cara, alrededor de los ojos o en los genitales; una erupción en el lado izquierdo y derecho del cuerpo generalmente no es culebrilla",
-      "Algunas personas sienten dolor sin sarpullido."
+      "La erupción se presenta sólo en un lado del cuerpo, con mayor frecuencia en el pecho y el abdomen, pero también puede aparecer en la cara, alrededor de los ojos o en los genitales; una erupción en el lado izquierdo y derecho del cuerpo generalmente no es culebrilla.",
+      "Algunas personas sienten dolor sin sarpullido.",
+      "En España se recomienda la vacuna frente al herpes zóster de forma sistemática a los 65 años y a adultos con determinadas condiciones de riesgo. Pregunte en su centro de salud si le corresponde por edad o por su situación de salud.",
+      "El equipo de atención primaria puede derivarle a Dermatología o, si el dolor persiste, a la Unidad del Dolor. Si afecta al ojo, Oftalmología puede intervenir por la vía urgente."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Consulte a un médico pronto si cree que tiene culebrilla; El medicamento antiviral funciona mejor cuando se comienza a administrar dentro de los 3 días posteriores a la aparición de la erupción y es posible que no funcione después de 3 días.",
-      "La erupción está en el ojo o la nariz, o su visión cambia",
-      "Está embarazada; está amamantando y la erupción está en su seno; su sistema inmunológico está gravemente debilitado, por ejemplo por la quimioterapia; o tiene 17 años o menos"
+      "Si cree que tiene herpes zóster, pida valoración hoy. Los antivirales funcionan mejor si se inician en las primeras 72 horas desde que aparece la erupción.",
+      "Erupción cerca del ojo o en la nariz, o cambios en la visión. Acuda hoy a urgencias para que puedan valorar el ojo.",
+      "Está embarazada, está dando el pecho y tiene la erupción en la mama, tiene las defensas muy bajas o se trata de un menor. Pida valoración hoy."
     ],
     "sources": [
+      {
+        "title": "Herpes zóster",
+        "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/enfermedades/ciudadanos/zoster.htm"
+      },
+      {
+        "title": "Recomendaciones de vacunación frente a herpes zóster",
+        "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/programasDeVacunacion/docs/HerpesZoster_RecomendacionesVacunacion.pdf"
+      },
+      {
+        "title": ".:: CIMA ::. PROSPECTO NERVINEX 125 mg COMPRIMIDOS",
+        "url": "https://cima.aemps.es/cima/dochtml/p/64917/P_64917.html"
+      },
       {
         "title": "NHS: Shingles",
         "url": "https://www.nhs.uk/conditions/shingles/"
@@ -1852,14 +2132,23 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "dermatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "dermatology",
+          "access": "referral"
+        },
+        {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
+        },
+        {
+          "department": "ophthalmology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Consulte hoy, dentro de las primeras 72 horas de la erupción"
     },
     "exams": [
       "physical-exam"
@@ -1872,9 +2161,9 @@
       "itching": "La piel también puede picar o sentirse entumecida."
     },
     "signs": [
-      "El dolor es donde estaba la erupción del herpes zóster; a menudo comienza mientras la erupción está presente o poco después de que sana, y en algunas personas semanas o meses después",
+      "El dolor es donde estaba la erupción del herpes zóster; a menudo comienza mientras la erupción está presente o poco después de que sana, y en algunas personas semanas o meses después.",
       "Molestia de fondo, dolor con ardor o dolor agudo. Puede ser constante o aparecer y desaparecer.",
-      "La piel es muy sensible al dolor: un ligero toque, una presión o el calor y el frío pueden doler; también puede picar o sentirse entumecido",
+      "La piel es muy sensible al dolor: un ligero toque, una presión o el calor y el frío pueden doler; también puede picar o sentirse entumecido.",
       "Por lo general, mejora lentamente, desde unos pocos meses hasta más de un año.",
       "Más probable si el herpes zóster era grave o la erupción cubría un área grande, y en personas mayores y personas con diabetes o un sistema inmunológico debilitado."
     ],
@@ -1883,6 +2172,10 @@
       "Después del herpes zóster, el área donde estaba la erupción sigue doliendo y no mejora"
     ],
     "sources": [
+      {
+        "title": "Herpes zóster",
+        "url": "https://www.comunidad.madrid/salud/herpes-zoster"
+      },
       {
         "title": "NHS: Post-herpetic neuralgia",
         "url": "https://www.nhs.uk/conditions/post-herpetic-neuralgia/"
@@ -1899,12 +2192,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "pain-management"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "dermatology",
-          "access": "direct"
+          "department": "neurology",
+          "access": "referral"
+        },
+        {
+          "department": "pain-management",
+          "access": "referral"
         }
       ]
     },
@@ -1924,13 +2221,26 @@
       "Entumecimiento, hormigueo o hormigueo, principalmente en el pulgar, el índice, el medio y la mitad del dedo anular del lado del pulgar; También pueden doler los dedos, la mano o el brazo.",
       "Empeora por la noche. Puede despertarse con ardor y entumecimiento, y recuperar la sensibilidad al sacudir la mano.",
       "Debilidad en el pulgar y dificultad para agarrar objetos. Con el tiempo, los músculos de la base del pulgar pueden debilitarse y atrofiarse (perder volumen).",
-      "Es más probable si tiene sobrepeso o está embarazada, su trabajo o pasatiempos implican doblar repetidamente la muñeca o agarrarla con fuerza (como usar herramientas vibratorias), tiene artritis o diabetes, uno de sus padres, un hermano o una hermana la padece, o se ha lesionado la muñeca."
+      "Es más probable si tiene sobrepeso o está embarazada, su trabajo o pasatiempos implican doblar repetidamente la muñeca o agarrarla con fuerza (como usar herramientas vibratorias), tiene artritis o diabetes, uno de sus padres, un hermano o una hermana la padece, o se ha lesionado la muñeca.",
+      "Si cree que sus tareas en el trabajo están relacionadas con el dolor, consulte al servicio de prevención de riesgos laborales."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Los síntomas empeoran o no desaparecen, o tratarlos en casa no ha ayudado"
     ],
     "sources": [
+      {
+        "title": "Síndrome del túnel carpiano",
+        "url": "https://www.fesemi.org/informacion-pacientes/conozca-mejor-su-enfermedad/sindrome-del-tunel-carpiano"
+      },
+      {
+        "title": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+      },
+      {
+        "title": "Real Decreto 1299/2006, de 10 de noviembre, por el que se aprueba el cuadro de enfermedades profesionales en el sistema de la Seguridad Social y se establecen criterios para su notificación y registro",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-22169"
+      },
       {
         "title": "NHS: Carpal tunnel syndrome",
         "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/"
@@ -1947,12 +2257,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "neurology",
-          "access": "direct"
+          "access": "referral"
+        },
+        {
+          "department": "orthopedics",
+          "access": "referral"
         }
       ]
     },
@@ -1968,7 +2282,7 @@
       "vertigo": "Sensación repentina de que todo da vueltas al darse la vuelta, girar la cabeza, agacharse o mirar hacia arriba. Dura de unos segundos a unos minutos cada vez."
     },
     "signs": [
-      "Una sensación repentina de que usted o todo lo que le rodea está dando vueltas; en los casos malos no puede mantenerse firme",
+      "Una sensación repentina de que usted o todo lo que le rodea está dando vueltas; en los casos malos no puede mantenerse firme.",
       "Provocado por un cambio en la posición de la cabeza, como girar la cabeza sobre la almohada al despertar, darse vuelta en la cama, agacharse o inclinar la cabeza hacia atrás para alcanzar algo alto.",
       "Cada episodio dura sólo unos segundos a unos minutos.",
       "Puede venir con náuseas o vómitos; No causa pérdida de audición ni zumbidos en los oídos.",
@@ -1988,6 +2302,10 @@
     ],
     "sources": [
       {
+        "title": "¿Qué es el VPPB?",
+        "url": "https://seorl.net/que-es-el-vppb/"
+      },
+      {
         "title": "NHS: Vertigo",
         "url": "https://www.nhs.uk/conditions/vertigo/"
       },
@@ -2003,12 +2321,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ent"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "ent",
+          "access": "referral"
+        },
+        {
           "department": "neurology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2029,16 +2351,20 @@
       "El párpado o la comisura de la boca caen y el ojo de ese lado es difícil de cerrar.",
       "Babeo, boca seca, pérdida del gusto y ojos secos o llorosos.",
       "El dolor detrás de la oreja suele ser lo primero, desde unas horas hasta 1 o 2 días antes de que la cara se debilite.",
-      "La mayoría de las personas mejoran en 6 meses; algunos tardan más"
+      "La mayoría de las personas mejoran en 6 meses; algunos tardan más."
     ],
     "redFlags": [
       "Un lado de la cara se cae, un brazo no sube o se baja al intentar mantener ambos en alto, o el habla suena arrastrada. Cualquiera de estas señales puede indicar un ictus."
     ],
     "seeDoctorSoon": [
-      "Consulte a un médico pronto si su rostro se debilita así; El tratamiento funciona mejor si comienza dentro de las 72 horas.",
+      "Si nota que se debilita un lado de la cara, pida valoración hoy o vaya a urgencias para descartar un ictus. Si aparece debilidad en otra parte del cuerpo o dificultad para hablar, llame al 112. El tratamiento de la parálisis de Bell funciona mejor si empieza en las primeras 72 horas.",
       "Consulte a un médico nuevamente si sus síntomas no mejoran después de 3 semanas."
     ],
     "sources": [
+      {
+        "title": "La parálisis facial: tipos, diagnóstico y tratamiento",
+        "url": "https://seorl.net/la-paralisis-facial-tipos-diagnostico-y-tratamiento/"
+      },
       {
         "title": "NHS: Bell's palsy",
         "url": "https://www.nhs.uk/conditions/bells-palsy/"
@@ -2055,12 +2381,16 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "neurology",
+          "access": "referral"
+        },
+        {
           "department": "ent",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2076,22 +2406,35 @@
       "itching": "Picazón alrededor de los genitales o candidiasis (infección por hongos) que reaparece."
     },
     "signs": [
-      "Sentirse cansado todo el tiempo, orinar más de lo habitual y tener siempre sed",
-      "Bajar de peso sin intentarlo",
+      "Sentirse cansado todo el tiempo, orinar más de lo habitual y tener siempre sed.",
+      "Bajar de peso sin intentarlo.",
       "Puede haber visión borrosa, cortes y heridas que tardan en sanar, picazón alrededor del pene o la vagina, o candidiasis que reaparece.",
-      "No todo el mundo presenta síntomas y pueden aparecer lentamente; se necesita una prueba de azúcar en la sangre para encontrarlo",
-      "Mayor riesgo: personas de ascendencia china, sudasiática o africana mayores de 25 años, personas blancas mayores de 40 años, personas cuyos padres, hermanos o hermanas tienen diabetes tipo 2, personas con sobrepeso e inactivas, y personas con presión arterial alta."
+      "No todo el mundo presenta síntomas y pueden aparecer lentamente; se necesita una prueba de azúcar en la sangre para encontrarlo.",
+      "En España, el Ministerio de Sanidad recomienda medir la glucosa en ayunas cada 3 años a partir de los 45 dentro de los programas de prevención cardiovascular, y cada año si hay factores de riesgo.",
+      "Entre los factores de riesgo están tener un familiar directo con diabetes, sobrepeso, hipertensión, alteraciones del colesterol o los triglicéridos, antecedentes de diabetes gestacional u otros antecedentes obstétricos, o análisis previos con glucosa alterada. El cribado anual también se recomienda a personas de grupos con alta prevalencia, como los de origen africano, asiático o latinoamericano."
     ],
     "redFlags": [
       "Sed y orinar mucho, junto con confusión, somnolencia o imposibilidad de despertarse (posiblemente estado hiperglucémico hiperosmolar, que es más común en la diabetes tipo 2)",
       "Sed y orinar mucho, junto con dolor de barriga, náuseas o vómitos, respiración más profunda y rápida de lo habitual, o aliento con olor a fruta o a quitaesmalte (posiblemente cetoacidosis diabética).",
-      "Si usa insulina: un nivel de cetonas en sangre superior a 3 mmol/L, o cetonas en orina de 2+ o más"
+      "Si usa insulina y las cetonas en sangre o en orina están muy elevadas o alcanzan el nivel que su plan marca como una emergencia, llame al 112. Si además tiene síntomas de cetoacidosis, llame sin esperar a medir las cetonas."
     ],
     "seeDoctorSoon": [
-      "Cree que usted o su hijo pueden tener diabetes tipo 2 o están en un grupo de alto riesgo",
-      "Si usa insulina: su nivel de azúcar en la sangre es alto y no baja después de tomar insulina; sus cetonas en sangre están entre 0,6 y 1,5 mmol/l y se siente mal; o sus cetonas en sangre están entre 1,6 y 3 mmol/L, incluso si se siente bien"
+      "Cree que usted o su hijo pueden tener diabetes tipo 2 o pertenecen a un grupo de riesgo. En niños sin síntomas, el Ministerio recomienda un análisis cada 3 años solo en mayores de 9 años con sobrepeso que además tengan antecedentes familiares de diabetes tipo 2, antecedentes maternos de diabetes gestacional u otra condición asociada a la resistencia a la insulina.",
+      "Si usa insulina y la glucosa sigue alta a pesar del tratamiento o detecta cetonas, contacte hoy con su equipo sanitario, aunque se encuentre bien. Si supera los 250 mg/dL en dos mediciones, compruebe las cetonas según su plan de diabetes."
     ],
     "sources": [
+      {
+        "title": "Diabetes",
+        "url": "https://www.comunidad.madrid/salud/diabetes"
+      },
+      {
+        "title": "Estrategia en Diabetes del Sistema Nacional de Salud. Actualización",
+        "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/diabetes/docs/Estrategia_en_diabetes_del_SNS_Accesible.pdf"
+      },
+      {
+        "title": "Coronavirus y Diabetes: recomendaciones de buenas prácticas",
+        "url": "https://www.sediabetes.org/comunicacion/sala-de-prensa/coronavirus-y-diabetes-recomendaciones-de-buenas-practicas/"
+      },
       {
         "title": "NHS: Type 2 diabetes symptoms",
         "url": "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/"
@@ -2116,9 +2459,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "endocrinology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "endocrinology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "blood-glucose"
@@ -2140,7 +2488,7 @@
       "Sensación de demasiado calor, sudoración excesiva y piel cálida.",
       "Comer más pero perder peso; Las personas mayores a menudo sólo pierden peso, se sienten débiles, hablan menos y parecen tener poca energía.",
       "Sentirse nervioso, irritable e inquieto, dormir mal y tener cambios de humor, pero siempre sentirse cansado y con músculos débiles.",
-      "Hinchazón en la parte delantera del cuello (bocio); ojos rojos o secos, problemas de visión u ojos saltones"
+      "Hinchazón en la parte delantera del cuello (bocio); ojos rojos o secos, problemas de visión u ojos saltones."
     ],
     "redFlags": [
       "Fiebre, debilidad extrema e inquietud, con pulso muy rápido o latidos cardíacos irregulares (posiblemente una tormenta tiroidea)",
@@ -2150,6 +2498,10 @@
       "Tiene alguno de los síntomas o signos de tiroides hiperactiva mencionados anteriormente (puede ser útil anotar sus síntomas para mostrárselos al médico)."
     ],
     "sources": [
+      {
+        "title": "Hipertiroidismo",
+        "url": "https://www.comunidad.madrid/hospital/gregoriomaranon/profesionales/servicios-medicos/endocrinologia-nutricion/paciente/hipertiroidismo"
+      },
       {
         "title": "NHS: Overactive thyroid (hyperthyroidism) symptoms",
         "url": "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/symptoms/"
@@ -2166,9 +2518,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "endocrinology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "endocrinology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "thyroid-function",
@@ -2183,13 +2540,23 @@
       "Cansancio, falta de energía, dificultad para respirar y palpitaciones.",
       "Piel pálida y dolores de cabeza.",
       "Menos comunes: zumbidos en los oídos, cambios en el gusto, picazón en la piel, dolor en la lengua, caída del cabello, dificultad para tragar, llagas en las comisuras de la boca, uñas en forma de cuchara y antojos de hielo, papel u otras cosas que no sean comida.",
-      "Causas comunes: períodos abundantes, embarazo y sangrado en el estómago o el intestino (que pueden ser causados por analgésicos como el ibuprofeno o la aspirina, úlceras estomacales, inflamación del intestino o del esófago, hemorroides o tumores del estómago o el intestino)."
+      "Causas comunes: períodos abundantes, embarazo y sangrado en el estómago o el intestino (que pueden ser causados por analgésicos como el ibuprofeno o la aspirina, úlceras estomacales, inflamación del intestino o del esófago, hemorroides o tumores del estómago o el intestino).",
+      "El SNS ofrece un análisis de sangre oculta en heces cada 2 años a las personas de 50 a 74 años. Si tiene síntomas o sangrado, consulte en su centro de salud sin esperar a la invitación del programa.",
+      "Según la causa, atención primaria puede derivarle a Aparato Digestivo o Ginecología. En algunos casos interviene Hematología."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Cree que puede tener anemia por deficiencia de hierro"
     ],
     "sources": [
+      {
+        "title": "Anemia",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/anemia"
+      },
+      {
+        "title": "Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-16212"
+      },
       {
         "title": "NHS: Iron deficiency anaemia",
         "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
@@ -2206,12 +2573,20 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "hematology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "gastroenterology",
-          "access": "direct"
+          "access": "referral"
+        },
+        {
+          "department": "gynecology",
+          "access": "referral"
+        },
+        {
+          "department": "hematology",
+          "access": "referral"
         }
       ]
     },
@@ -2249,6 +2624,10 @@
     ],
     "sources": [
       {
+        "title": "Otitis media aguda",
+        "url": "https://www.aeped.es/enfamilia/salud-en-familia/otitis-media-aguda"
+      },
+      {
         "title": "NHS: Ear infections",
         "url": "https://www.nhs.uk/conditions/ear-infections/"
       },
@@ -2268,9 +2647,14 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "ent"
+        "service": "primary-care"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "ent",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "otoscopy"
@@ -2287,7 +2671,8 @@
       "Amígdalas rojas e hinchadas, posiblemente con manchas de pus o manchas blancas.",
       "Fiebre, dolor de cabeza, tos, dolor de oído, náuseas o vómitos y cansancio.",
       "Glándulas inflamadas y dolorosas en el cuello y mal aliento.",
-      "Generalmente mejora en 3 a 4 días, pero puede tardar más"
+      "Generalmente mejora en 3 a 4 días, pero puede tardar más.",
+      "Para molestias leves, pida consejo en la farmacia. Si necesita consulta médica, pida cita con su médico de familia o con el pediatra en el centro de salud."
     ],
     "redFlags": [
       "Un dolor de garganta muy intenso que empeora rápidamente.",
@@ -2300,6 +2685,10 @@
       "Dolor de garganta tan intenso que resulta difícil comer o beber."
     ],
     "sources": [
+      {
+        "title": "Faringoamigdalitis. Dolor de garganta",
+        "url": "https://www.aeped.es/enfamilia/salud-en-familia/faringoamigdalitis-dolor-garganta-0"
+      },
       {
         "title": "NHS: Tonsillitis",
         "url": "https://www.nhs.uk/conditions/tonsillitis/"
@@ -2316,16 +2705,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ent"
+        "service": "pharmacist-or-paediatrician"
       },
       "specialties": [
         {
-          "department": "general-practice",
-          "access": "direct"
-        },
-        {
-          "department": "fever-clinic",
-          "access": "direct"
+          "department": "ent",
+          "access": "referral"
         }
       ]
     },
@@ -2342,11 +2727,12 @@
       "hearing-loss": "Una sensación de plenitud en los oídos."
     },
     "signs": [
-      "Dolor e hinchazón en las mejillas, alrededor de los ojos o en la frente, que duele al presionar",
+      "Dolor e hinchazón en las mejillas, alrededor de los ojos o en la frente, que duele al presionar.",
       "Nariz tapada o que moquea con moco amarillo o verde y disminución del sentido del olfato.",
       "Puede presentarse con fiebre, dolor de cabeza, dolor de muelas, mal aliento, tos o sensación de plenitud en los oídos.",
       "El dolor de cabeza y de cara puede empeorar al acostarse o inclinarse hacia adelante.",
-      "Por lo general, desaparece por sí solo en 4 semanas."
+      "Por lo general, desaparece por sí solo en 4 semanas.",
+      "Para molestias leves, pida consejo en la farmacia. Si necesita consulta médica, pida cita con su médico de familia o con el pediatra en el centro de salud."
     ],
     "redFlags": [
       "Enrojecimiento marcado e hinchazón alrededor de los ojos o cambios en la visión.",
@@ -2358,6 +2744,10 @@
       "Un sistema inmunológico debilitado, por ejemplo durante la quimioterapia."
     ],
     "sources": [
+      {
+        "title": "¿Cuáles son los síntomas de la rinosinusitis?",
+        "url": "https://seorl.net/cuales-son-los-sintomas-de-la-rinosinusitis/"
+      },
       {
         "title": "NHS: Sinusitis (sinus infection)",
         "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/"
@@ -2374,9 +2764,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ent"
+        "service": "pharmacist"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "ent",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -2394,14 +2789,18 @@
       "Dolor intenso y repentino en un ojo, con enrojecimiento. Al presionar alrededor de ese ojo, duele.",
       "Visión borrosa y anillos de colores del arco iris alrededor de luces brillantes. La vista puede empeorar de golpe.",
       "Dolor de cabeza, náuseas y vómitos.",
-      "Sin un tratamiento oportuno, un ataque agudo puede provocar una pérdida total de la visión en un plazo de 2 a 3 horas.",
+      "Un ataque agudo puede dañar la vista en poco tiempo. Se necesita atención en urgencias de inmediato.",
       "El glaucoma crónico generalmente no causa síntomas y se detecta principalmente durante un examen ocular de rutina."
     ],
     "redFlags": [
-      "Cualquiera de estas señales requiere atención urgente: dolor ocular repentino, un ojo rojo, visión borrosa, halos de colores alrededor de las luces, dolor de cabeza o náuseas con vómitos. No conduzca al hospital."
+      "Cualquiera de estas señales requiere atención urgente: dolor ocular repentino, un ojo rojo, visión borrosa, halos de colores alrededor de las luces, dolor de cabeza o náuseas con vómitos. No conduzca al hospital. Vaya de inmediato a urgencias hospitalarias. Si el traslado no es seguro, llame al 112."
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Glaucoma de ángulo cerrado",
+        "url": "https://www.oftalmoseo.com/patologias-frecuentes-2/glaucoma-de-angulo-cerrado/"
+      },
       {
         "title": "NHS: Glaucoma",
         "url": "https://www.nhs.uk/conditions/glaucoma/"
@@ -2423,9 +2822,10 @@
       "specialties": [
         {
           "department": "ophthalmology",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Vaya a urgencias ahora"
     },
     "exams": [
       "eye-pressure",
@@ -2442,17 +2842,22 @@
       "Ojos rojos que arden o se sienten arenosos.",
       "Secreción parecida a pus que se pega a las pestañas, con picazón en los ojos y lagrimeo.",
       "Suele afectar a ambos ojos.",
-      "El dolor ocular no es un signo habitual de conjuntivitis; El dolor puede significar un problema ocular más grave."
+      "El dolor ocular no es un signo habitual de conjuntivitis; El dolor puede significar un problema ocular más grave.",
+      "Para molestias leves, pida consejo en la farmacia. Si necesita consulta médica, pida cita con su médico de familia o con el pediatra en el centro de salud."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Dolor de ojos",
-      "Sensibilidad a la luz",
-      "Cambios en la visión, como ver líneas onduladas o luces intermitentes.",
+      "Sensibilidad a la luz. Pida valoración hoy.",
+      "Cambios en la visión, como ver líneas onduladas o luces intermitentes. Pida valoración hoy.",
       "Ojos muy rojos (uno o ambos)",
-      "Un bebé de menos de 30 días tiene un ojo rojo con secreción pegajosa."
+      "Un bebé de menos de 30 días tiene un ojo rojo con secreción pegajosa. Pida valoración hoy."
     ],
     "sources": [
+      {
+        "title": "Conjuntivitis infecciosa",
+        "url": "https://www.oftalmoseo.com/patologias-frecuentes-2/conjuntivitis-infecciosa/"
+      },
       {
         "title": "NHS: Conjunctivitis",
         "url": "https://www.nhs.uk/conditions/conjunctivitis/"
@@ -2469,9 +2874,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ophthalmology"
+        "service": "pharmacist-or-paediatrician"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "ophthalmology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -2485,7 +2895,7 @@
       "low-back-pain": "Puede extenderse a la parte baja de la espalda y los muslos."
     },
     "signs": [
-      "Dolor de barriga cuando comienza o está por comenzar su período",
+      "Dolor de barriga cuando comienza o está por comenzar su período.",
       "Dolor tipo calambre en la parte inferior del abdomen que aparece en oleadas y puede extenderse a la parte inferior de la espalda y los muslos.",
       "Puede ser un dolor agudo o un dolor sordo.",
       "Por lo general, no dura más de 3 días y puede interferir con las actividades diarias.",
@@ -2500,6 +2910,10 @@
       "Dolor durante las relaciones sexuales, al orinar o al defecar"
     ],
     "sources": [
+      {
+        "title": "Regla dolorosa (dismenorrea)",
+        "url": "https://www.aeped.es/enfamilia/salud-en-familia/regla-dolorosa-dismenorrea-0"
+      },
       {
         "title": "NHS: Period pain",
         "url": "https://www.nhs.uk/conditions/period-pain/"
@@ -2516,9 +2930,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gynecology"
+        "service": "maternity-care"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gynecology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -2537,7 +2956,9 @@
       "Ronquidos muy fuertes y despertarse frecuentemente por la noche.",
       "Sentirse muy somnoliento durante el día, dificultad para concentrarse, cambios de humor y dolor de cabeza al despertar por la mañana.",
       "Las personas a menudo no saben que se han despertado muchas veces durante la noche; Generalmente lo nota alguien que vive con ellos.",
-      "Más común en personas con sobrepeso, cuello grueso, personas mayores, antecedentes familiares de este problema, que beben alcohol, fuman, tienen amígdalas o adenoides grandes o duermen boca arriba."
+      "Más común en personas con sobrepeso, cuello grueso, personas mayores, antecedentes familiares de este problema, que beben alcohol, fuman, tienen amígdalas o adenoides grandes o duermen boca arriba.",
+      "Para confirmar el diagnóstico hace falta un estudio del sueño, como una poligrafía respiratoria o una polisomnografía.",
+      "Su médico de familia puede derivarle a Neumología o a la unidad del sueño. En algunos casos interviene Otorrinolaringología."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -2545,6 +2966,14 @@
       "Siempre tiene mucho sueño durante el día."
     ],
     "sources": [
+      {
+        "title": "Apnea del sueño",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/apnea-sueno"
+      },
+      {
+        "title": "Documento internacional de consenso sobre apnea obstructiva del sueño",
+        "url": "https://www.archbronconeumol.org/es-documento-internacional-consenso-sobre-apnea-articulo-S0300289621001150"
+      },
       {
         "title": "NHS: Sleep apnoea",
         "url": "https://www.nhs.uk/conditions/sleep-apnoea/"
@@ -2561,12 +2990,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "respiratory"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "ent",
-          "access": "direct"
+          "department": "respiratory",
+          "access": "referral"
         }
       ]
     },
@@ -2581,9 +3010,10 @@
       "stiffness": "Espalda rígida con músculos tensos o espasmos."
     },
     "signs": [
-      "El dolor de espalda es muy común; una causa común es una lesión como un tirón muscular",
+      "El dolor de espalda es muy común; una causa común es una lesión como un tirón muscular.",
       "Puede haber rigidez, espasmos musculares o hinchazón en la espalda.",
-      "A menudo no existe una causa clara; Por lo general, mejora por sí solo en unas pocas semanas, pero puede durar más o volver a aparecer."
+      "A menudo no existe una causa clara; Por lo general, mejora por sí solo en unas pocas semanas, pero puede durar más o volver a aparecer.",
+      "Su médico de familia puede orientar la fisioterapia o derivarle a Rehabilitación. Según el caso, puede intervenir Traumatología, Neurocirugía o la Unidad del Dolor."
     ],
     "redFlags": [
       "Dolor de espalda con dolor, hormigueo, debilidad o entumecimiento en ambas piernas.",
@@ -2614,16 +3044,20 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
+        },
+        {
+          "department": "orthopedics",
+          "access": "referral"
         },
         {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2647,10 +3081,10 @@
     },
     "signs": [
       "Suele empezar entre los 18 y los 40 años.",
-      "Los síntomas generalmente se desarrollan lentamente durante meses o años y pueden aparecer y desaparecer; para algunas personas mejoran, para otras empeoran",
+      "Los síntomas generalmente se desarrollan lentamente durante meses o años y pueden aparecer y desaparecer; para algunas personas mejoran, para otras empeoran.",
       "El dolor de espalda y la rigidez son los síntomas principales; También puede afectar articulaciones como las caderas y las rodillas, y lugares donde los tendones se unen al hueso, como el talón y la parte frontal del pecho.",
       "A menudo se acompaña de iritis, psoriasis o enfermedad inflamatoria intestinal.",
-      "Se desconoce la causa; está relacionado con una variante genética llamada HLA-B27",
+      "Se desconoce la causa; está relacionado con una variante genética llamada HLA-B27.",
       "En casos graves, la columna puede fusionarse y endurecerse, lo que puede provocar osteoporosis y fracturas de columna."
     ],
     "redFlags": [],
@@ -2658,6 +3092,10 @@
       "Dolor de espalda y rigidez que no desaparecen o siguen reapareciendo, especialmente si empeora por la mañana y mejora con el ejercicio."
     ],
     "sources": [
+      {
+        "title": "Espondiloartritis Axial: qué es, síntomas, diagnóstico y tratamiento",
+        "url": "https://inforeuma.com/enfermedades-reumaticas/espondiloartritis-axial/"
+      },
       {
         "title": "NHS: Ankylosing spondylitis",
         "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
@@ -2678,12 +3116,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "rheumatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "orthopedics",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         }
       ]
     },
@@ -2705,7 +3143,8 @@
       "La osteoporosis vuelve los huesos frágiles, por lo que una caída o lesión menor puede romperlos; Este es a menudo el primer signo de osteoporosis.",
       "Las pequeñas fracturas de las vértebras pueden causar dolor de espalda, curvatura o encorvamiento de la espalda y pérdida de estatura.",
       "Muchas personas con osteoporosis no presentan síntomas.",
-      "Es más probable en personas mayores, mujeres después de la menopausia, personas cuyos padres tenían osteoporosis, personas que toman tabletas de esteroides durante mucho tiempo, fumadores, bebedores empedernidos y personas con bajo peso o niveles bajos de calcio o vitamina D."
+      "Es más probable en personas mayores, mujeres después de la menopausia, personas cuyos padres tenían osteoporosis, personas que toman tabletas de esteroides durante mucho tiempo, fumadores, bebedores empedernidos y personas con bajo peso o niveles bajos de calcio o vitamina D.",
+      "Según el caso, el equipo de atención primaria puede pedir valoración a Traumatología, Reumatología, Endocrinología o la Unidad del Dolor."
     ],
     "redFlags": [
       "Dolor intenso después de una caída o lesión.",
@@ -2717,6 +3156,10 @@
       "La columna se le ha curvado, se le ha encorvado la postura o ha perdido estatura."
     ],
     "sources": [
+      {
+        "title": "Osteoporosis",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/osteoporosis"
+      },
       {
         "title": "NHS: Osteoporosis",
         "url": "https://www.nhs.uk/conditions/osteoporosis/"
@@ -2733,16 +3176,20 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "spine-surgery",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
+        },
+        {
+          "department": "rheumatology",
+          "access": "referral"
         },
         {
           "department": "endocrinology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2790,12 +3237,16 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "neurology",
+          "access": "referral"
+        },
+        {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2812,10 +3263,11 @@
       "headache": "A veces con dolor de cabeza"
     },
     "signs": [
-      "Los músculos del cuello sufren espasmos o calambres, lo que provoca dolor y rigidez; la cabeza puede estar tirada hacia un lado",
+      "Los músculos del cuello sufren espasmos o calambres, lo que provoca dolor y rigidez; la cabeza puede estar tirada hacia un lado.",
       "Causas comunes: el cuello se queda atascado en una posición incómoda durante el sueño, estar sentado de manera incómoda durante mucho tiempo (por ejemplo, en un vuelo) o una distensión menor de un músculo del cuello.",
       "Es común en personas jóvenes y generalmente no está relacionado con una lesión anterior en el cuello.",
-      "Por lo general, mejora dentro de 7 a 10 días."
+      "Por lo general, mejora dentro de 7 a 10 días.",
+      "Su médico de familia puede orientar la fisioterapia o derivarle a Rehabilitación. Según el caso, puede intervenir Traumatología, Neurocirugía o la Unidad del Dolor."
     ],
     "redFlags": [
       "Fiebre, o también dolor de garganta, dificultad para tragar o babeo más de lo habitual.",
@@ -2844,16 +3296,20 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
+        },
+        {
+          "department": "orthopedics",
+          "access": "referral"
         },
         {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2868,9 +3324,10 @@
     },
     "signs": [
       "El dolor suele ser sordo y con una molestia de fondo, con episodios de dolor agudo.",
-      "Sentarse, sentarse o ponerse de pie, inclinarse hacia adelante y defecar lo empeora; puede dificultar el sueño y la vida diaria",
-      "Causas comunes: embarazo y parto, caída sobre el coxis, largos períodos de conducir o andar en bicicleta, mala postura, sobrepeso o bajo peso y una articulación demasiado floja o demasiado rígida; a veces no se encuentra la causa",
-      "Puede mejorar después de algunas semanas, pero a veces dura más"
+      "Sentarse, sentarse o ponerse de pie, inclinarse hacia adelante y defecar lo empeora; puede dificultar el sueño y la vida diaria.",
+      "Causas comunes: embarazo y parto, caída sobre el coxis, largos períodos de conducir o andar en bicicleta, mala postura, sobrepeso o bajo peso y una articulación demasiado floja o demasiado rígida; a veces no se encuentra la causa.",
+      "Puede mejorar después de algunas semanas, pero a veces dura más.",
+      "Su médico de familia puede orientar la fisioterapia o derivarle a Rehabilitación. Según el caso, puede intervenir Traumatología, Neurocirugía o la Unidad del Dolor."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -2891,16 +3348,20 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "rehabilitation",
+          "access": "referral"
         },
         {
-          "department": "rehabilitation",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
+        },
+        {
+          "department": "pain-management",
+          "access": "referral"
         }
       ]
     },
@@ -2924,7 +3385,7 @@
       "La mayoría de las personas se recuperan completamente cuando se detecta y se trata a tiempo; El tratamiento es con medicamentos anticoagulantes durante al menos 3 meses."
     ],
     "redFlags": [
-      "Dificultad repentina para respirar",
+      "Dificultad repentina para respirar. Llame al 112 y no conduzca.",
       "Dolor en el pecho o la parte superior de la espalda.",
       "Latidos muy rápidos",
       "La persona se desmaya"
@@ -2933,6 +3394,10 @@
       "Toser sangre"
     ],
     "sources": [
+      {
+        "title": "Tromboembolia pulmonar",
+        "url": "https://www.comunidad.madrid/salud/tromboembolia-pulmonar"
+      },
       {
         "title": "NHS: Pulmonary embolism",
         "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
@@ -2945,14 +3410,15 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "respiratory",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Llame al 112 ahora"
     },
     "exams": [
       "d-dimer",
@@ -2982,10 +3448,18 @@
       "Se siente muy mal",
       "Los síntomas empeoran rápidamente",
       "No comienza a mejorar 12 a 24 horas después de tratarlo en casa.",
-      "No empezar a mejorar 48 horas después de comenzar con los antibióticos",
+      "Si está tomando los antibióticos recetados y no empieza a mejorar en el plazo que le dieron, pida valoración hoy. Si empeora, consulte antes.",
       "Tiene mastitis y no está amamantando."
     ],
     "sources": [
+      {
+        "title": "Mastitis. ¿Qué hay que saber?",
+        "url": "https://www.aeped.es/enfamilia/salud-en-familia/mastitis-que-hay-que-saber"
+      },
+      {
+        "title": "Sobre la resistencia",
+        "url": "https://resistenciaantibioticos.es/es/sobre-la-resistencia"
+      },
       {
         "title": "NHS: Mastitis",
         "url": "https://www.nhs.uk/conditions/mastitis/"
@@ -2998,9 +3472,18 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "general-surgery"
+        "service": "maternity-care"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gynecology",
+          "access": "referral"
+        },
+        {
+          "department": "general-surgery",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -3014,8 +3497,9 @@
     },
     "signs": [
       "El dolor de mama relacionado con la regla comienza hasta 2 semanas antes de la regla, empeora y desaparece cuando termina la regla; A menudo afecta a ambos senos y puede extenderse a la axila.",
-      "Otras causas: un esguince o distensión en el cuello, hombro o espalda que se siente como dolor en los senos; la píldora anticonceptiva, la terapia de reemplazo hormonal y algunos antidepresivos; mastitis o absceso mamario; embarazo; cambios hormonales en la menopausia; un sostén que no le queda bien",
-      "Es poco probable que el dolor de mama por sí solo sea un signo de cáncer de mama"
+      "Otras causas: un esguince o distensión en el cuello, hombro o espalda que se siente como dolor en los senos; la píldora anticonceptiva, la terapia de reemplazo hormonal y algunos antidepresivos; mastitis o absceso mamario; embarazo; cambios hormonales en la menopausia; un sostén que no le queda bien.",
+      "Es poco probable que el dolor de mama por sí solo sea un signo de cáncer de mama.",
+      "El SNS ofrece una mamografía cada 2 años a las mujeres de 50 a 69 años. Si encuentra un bulto u otro cambio en la mama, consulte sin esperar a la siguiente mamografía de cribado."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -3028,6 +3512,10 @@
     ],
     "sources": [
       {
+        "title": "Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-16212"
+      },
+      {
         "title": "NHS: Breast pain",
         "url": "https://www.nhs.uk/conditions/breast-pain/"
       }
@@ -3039,9 +3527,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "general-surgery"
+        "service": "maternity-care"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gynecology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -3062,13 +3555,14 @@
     },
     "signs": [
       "Un tipo poco común de accidente cerebrovascular: un vaso sanguíneo en la superficie del cerebro sangra en el espacio alrededor del cerebro, lo que puede poner en peligro la vida.",
-      "La causa más común es la rotura de un aneurisma cerebral (un bulto en la pared de un vaso sanguíneo); una lesión grave en la cabeza o una falla en la forma en que se formaron los vasos sanguíneos del cerebro también pueden causarlo; un historial familiar de aneurismas lo hace más probable",
+      "La causa más común es la rotura de un aneurisma cerebral (un bulto en la pared de un vaso sanguíneo); una lesión grave en la cabeza o una falla en la forma en que se formaron los vasos sanguíneos del cerebro también pueden causarlo; un historial familiar de aneurismas lo hace más probable.",
       "Puede ocurrir en cualquier momento, pero es más probable al toser, hacer esfuerzo para ir al baño, levantar algo pesado o durante las relaciones sexuales.",
       "También puede haber sensibilidad a la luz, convulsiones o temblores incontrolados.",
-      "La recuperación puede llevar meses o años y algunas personas quedan con problemas físicos o mentales duraderos."
+      "La recuperación puede llevar meses o años y algunas personas quedan con problemas físicos o mentales duraderos.",
+      "En el hospital pueden intervenir Neurocirugía y Neurología."
     ],
     "redFlags": [
-      "Un dolor de cabeza repentino y extremadamente doloroso que no desaparece.",
+      "Un dolor de cabeza repentino y extremadamente doloroso que no desaparece. Llame al 112 y no conduzca.",
       "Un lado de la cara está débil o caído, o la persona no puede sonreír.",
       "Debilidad o entumecimiento en un brazo o en un lado del cuerpo, o dificultad para levantar y mantener ambos brazos en alto porque uno no sube o se baja.",
       "Dificultad para hablar, confusión o problemas para encontrar palabras.",
@@ -3076,6 +3570,10 @@
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "HEMORRAGIA SUBARACNOIDEA",
+        "url": "https://senec.es/images/site/pacientes/TRPTICO_HEMORRAGIA_SUBARACNOIDEA.pdf"
+      },
       {
         "title": "NHS: Subarachnoid haemorrhage",
         "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/"
@@ -3088,14 +3586,15 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "neurology",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Llame al 112 ahora"
     },
     "exams": [
       "head-ct",
@@ -3113,12 +3612,13 @@
       "thirst": "La diarrea y los vómitos pueden deshidratarlo: sed y orinar menos"
     },
     "signs": [
-      "Generalmente causado por un virus estomacal o por alimentos que no eran seguros para comer",
+      "Generalmente causado por un virus estomacal o por alimentos que no eran seguros para comer.",
       "La intoxicación alimentaria suele comenzar entre unas horas y unos días después de la comida y, en ocasiones, unas semanas después.",
       "Diarrea, náuseas o vómitos y, a veces, dolor abdominal, fiebre y malestar general.",
       "La diarrea suele desaparecer al cabo de 5 a 7 días y los vómitos al cabo de 1 o 2 días.",
       "Beba abundantes líquidos, a sorbos pequeños si tiene náuseas. Coma cuando pueda y evite al principio los alimentos grasos o picantes.",
-      "Se propaga fácilmente: lávese las manos con agua y jabón con frecuencia y no vaya al trabajo ni a la escuela hasta que no haya tenido diarrea ni vómitos durante 2 días."
+      "Se propaga fácilmente. Lávese las manos con agua y jabón. Mientras tenga diarrea o vómitos, quédese en casa y no lleve al niño al colegio o la guardería. Siga las indicaciones de su centro de salud para la vuelta.",
+      "Para molestias leves, pida consejo en la farmacia. Si necesita consulta médica, pida cita con su médico de familia o con el pediatra en el centro de salud."
     ],
     "redFlags": [
       "Vómitos con sangre o vómitos que parecen restos de café molido.",
@@ -3135,11 +3635,19 @@
       "Sigue vomitando y no puede retener líquidos.",
       "Diarrea con sangre o sangrado por el ano.",
       "Diarrea durante más de 7 días o vómitos durante más de 2 días.",
-      "Signos de deshidratación que persisten después del uso de sobres de rehidratación oral",
+      "Sigue teniendo signos de deshidratación tras tomar sales de rehidratación oral (suero oral). Puede pedir consejo en la farmacia sobre cómo prepararlas según el prospecto.",
       "Un niño menor de 5 años con signos de deshidratación, como menos pañales mojados",
       "Un bebé menor de 12 meses que le preocupa, o un niño que deja de alimentarse con pecho o biberón mientras está enfermo"
     ],
     "sources": [
+      {
+        "title": "GASTROENTERITIS AGUDA",
+        "url": "https://www.comunidad.madrid/hospital/gregoriomaranon/file/3379/download?token=sbU9AMRD"
+      },
+      {
+        "title": ".:: CIMA ::. PROSPECTO SUERORAL CASEN POLVO PARA SOLUCION ORAL",
+        "url": "https://cima.aemps.es/cima/dochtml/p/55838/P_55838.html"
+      },
       {
         "title": "NHS: Diarrhoea and vomiting",
         "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
@@ -3160,12 +3668,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "pharmacist-or-paediatrician"
       },
       "specialties": [
         {
-          "department": "general-practice",
-          "access": "direct"
+          "department": "gastroenterology",
+          "access": "referral"
         }
       ]
     },
@@ -3187,12 +3695,13 @@
     },
     "signs": [
       "Menos de 3 deposiciones en la última semana o defecar con menos frecuencia de lo habitual.",
-      "Caca que es inusualmente grande o pequeña y seca, dura o grumosa",
+      "Caca que es inusualmente grande o pequeña y seca, dura o grumosa.",
       "Esfuerzo o dolor al defecar y sensación de que no ha vaciado completamente los intestinos.",
       "Dolor abdominal, hinchazón y náuseas.",
       "Causas comunes: muy poca fibra, muy poca bebida, sentarse o acostarse mucho, ignorar las ganas de hacer caca, cambios en la dieta o la rutina, algunos medicamentos, estrés, ansiedad o depresión.",
-      "Más común durante y después del embarazo y mayores de 65 años; rara vez causado por una afección como enfermedad diverticular o cáncer de intestino",
-      "El estreñimiento prolongado puede hacer que se acumule caca en el ano; un signo común es la caca que gotea a su alrededor"
+      "Más común durante y después del embarazo y mayores de 65 años; rara vez causado por una afección como enfermedad diverticular o cáncer de intestino.",
+      "El estreñimiento prolongado puede hacer que se acumule caca en el ano; un signo común es la caca que gotea a su alrededor.",
+      "El SNS ofrece un análisis de sangre oculta en heces cada 2 años a las personas de 50 a 74 años. Si tiene síntomas o sangrado, consulte en su centro de salud sin esperar a la invitación del programa."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -3206,6 +3715,14 @@
       "Dolor de barriga"
     ],
     "sources": [
+      {
+        "title": "Estreñimiento crónico",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/estrenimiento-cronico"
+      },
+      {
+        "title": "Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-16212"
+      },
       {
         "title": "NHS: Constipation",
         "url": "https://www.nhs.uk/conditions/constipation/"
@@ -3222,12 +3739,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-practice",
-          "access": "direct"
+          "department": "gastroenterology",
+          "access": "referral"
         }
       ]
     },
@@ -3243,11 +3760,11 @@
       "lower-abdominal-pain": "Generalmente en el vientre inferior izquierdo, severo y constante; algunas personas lo sienten a la derecha",
       "fever": "Temperatura alta o sensación de calor y frío con escalofríos.",
       "gi-bleeding": "Sangrado desde el trasero, o sangre o moco en las heces.",
-      "llq-pain": "En los países occidentales suele estar en la parte inferior izquierda; cuando está inflamado el dolor es intenso y constante, a menudo con fiebre",
-      "rlq-pain": "En las personas de ascendencia asiática suele estar en la parte inferior derecha; cuando está inflamado el dolor es intenso y constante, a menudo con fiebre"
+      "llq-pain": "El dolor suele aparecer en la parte baja izquierda del abdomen. Cuando hay inflamación puede ser intenso y constante, con fiebre.",
+      "rlq-pain": "A veces el dolor aparece en la parte baja derecha del abdomen. Si hay inflamación, puede ser intenso y constante y acompañarse de fiebre."
     },
     "signs": [
-      "A medida que muchas personas envejecen, se forman pequeñas bolsas llamadas divertículos en la pared del intestino grueso; la mayoría nunca causa síntomas",
+      "A medida que muchas personas envejecen, se forman pequeñas bolsas llamadas divertículos en la pared del intestino grueso; la mayoría nunca causa síntomas.",
       "Cuando causan síntomas se llama enfermedad diverticular: generalmente dolor en la parte inferior izquierda del abdomen que empeora después de comer y mejora después de defecar o expulsar gases.",
       "Cuando las bolsas se inflaman o infectan se trata de diverticulitis: el dolor es más intenso y constante, a menudo acompañado de temperatura elevada.",
       "Estreñimiento, diarrea, hinchazón y sangre o moco en las heces.",
@@ -3257,7 +3774,8 @@
     "redFlags": [
       "Dolor de barriga intenso con vómitos, barriga hinchada o incapacidad para defecar o expulsar gases.",
       "Sangrado abundante por el ano",
-      "Confusión, piel pálida o con manchas, temperatura muy alta o baja o respiración rápida (posible sepsis)"
+      "Confusión, piel pálida o con manchas, temperatura muy alta o baja o respiración rápida (posible sepsis)",
+      "Dolor abdominal intenso con fiebre. Vaya a urgencias."
     ],
     "seeDoctorSoon": [
       "Sangre o moco en su caca",
@@ -3267,6 +3785,10 @@
       "Diarrea durante más de 7 días o vómitos durante más de 2 días."
     ],
     "sources": [
+      {
+        "title": "INFORMACION PARA EL PACIENTE: ¿QUÉ ES UNA DIVERTICULITIS?",
+        "url": "https://alicante.san.gva.es/documents/d/alicante/diverticulitis-informacion-paciente"
+      },
       {
         "title": "NHS: Diverticular disease and diverticulitis",
         "url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/"
@@ -3283,16 +3805,16 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-surgery",
-          "access": "direct"
+          "department": "gastroenterology",
+          "access": "referral"
         },
         {
-          "department": "emergency",
-          "access": "direct"
+          "department": "general-surgery",
+          "access": "referral"
         }
       ]
     },
@@ -3321,10 +3843,10 @@
       "Dolor detrás de las costillas izquierdas sensible al tacto; El dolor puede extenderse a la punta del hombro izquierdo o al pecho izquierdo y empeora al inhalar.",
       "El sangrado interno puede causar mareos, taquicardia, piel pálida, inquietud o confusión, náuseas y visión borrosa.",
       "Otras lesiones del mismo accidente, como costillas rotas, pueden dificultar saber de dónde viene el dolor.",
-      "Puede provocar una hemorragia interna potencialmente mortal y necesita atención de urgencia; algunos desgarros se tratan sin cirugía o con un procedimiento para bloquear el sangrado, y el bazo se extirpa cuando no se puede detener el sangrado"
+      "Puede provocar una hemorragia interna potencialmente mortal y necesita atención de urgencia; algunos desgarros se tratan sin cirugía o con un procedimiento para bloquear el sangrado, y el bazo se extirpa cuando no se puede detener el sangrado."
     ],
     "redFlags": [
-      "Dolor intenso en la parte superior izquierda del abdomen o detrás de las costillas izquierdas después de una lesión en el abdomen, incluso si la lesión fue hace días o semanas.",
+      "Dolor intenso en la parte superior izquierda del abdomen o detrás de las costillas izquierdas después de una lesión en el abdomen, incluso si la lesión fue hace días o semanas. Llame al 112 y no conduzca.",
       "Dolor en la punta del hombro izquierdo o en el lado izquierdo del pecho con dolor en la parte superior izquierda del abdomen o una lesión reciente en el abdomen.",
       "Mareos, latidos cardíacos rápidos, piel pálida, sensación de desmayo o confusión después de una lesión en el abdomen.",
       "Dolor repentino en la parte alta izquierda del abdomen si tiene el bazo agrandado, por ejemplo, por mononucleosis"
@@ -3351,14 +3873,15 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "general-surgery",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Llame al 112 ahora"
     },
     "exams": [
       "abdominal-ultrasound",
@@ -3377,8 +3900,8 @@
     "signs": [
       "Dolor, ardor o malestar en la parte alta del abdomen. También puede haber sensación de llenura muy pronto o después de comer hasta el punto de resultar molesta, hinchazón, náuseas o eructos.",
       "Los síntomas generalmente aparecen después de comer o beber y siguen reapareciendo.",
-      "Se llama funcional cuando pruebas como una endoscopia no encuentran úlcera, inflamación u otra causa; es un problema con la forma en que el intestino y el cerebro trabajan juntos",
-      "En qué se diferencia de la gastritis y las úlceras de estómago: aquellas muestran un revestimiento del estómago inflamado o una úlcera en la endoscopia, a menudo causada por H. pylori o por analgésicos como el ibuprofeno; en la dispepsia funcional estas pruebas no encuentran nada",
+      "Se llama funcional cuando pruebas como una endoscopia no encuentran úlcera, inflamación u otra causa; es un problema con la forma en que el intestino y el cerebro trabajan juntos.",
+      "En qué se diferencia de la gastritis y las úlceras de estómago: aquellas muestran un revestimiento del estómago inflamado o una úlcera en la endoscopia, a menudo causada por H. pylori o por analgésicos como el ibuprofeno; en la dispepsia funcional estas pruebas no encuentran nada.",
       "Cosas que pueden desencadenar los síntomas: café, alcohol, chocolate, alimentos grasos o picantes, ansiedad o depresión y analgésicos como el ibuprofeno o la aspirina.",
       "La indigestión es más probable si tiene sobrepeso, fuma o está embarazada."
     ],
@@ -3401,6 +3924,10 @@
     ],
     "sources": [
       {
+        "title": "Dispepsia Funcional",
+        "url": "https://www.saludcastillayleon.es/escueladepacientes/es/enfermedades/dispepsia-funcional"
+      },
+      {
         "title": "NHS: Indigestion",
         "url": "https://www.nhs.uk/conditions/indigestion/"
       },
@@ -3420,9 +3947,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "h-pylori-breath-test",
@@ -3446,17 +3978,21 @@
       "Muchas personas, especialmente los niños, tienen síntomas leves o ninguno.",
       "La hepatitis A se transmite a través de las heces. Puede contraerse por agua contaminada, por alimentos lavados o cultivados con esa agua, por alimentos manipulados por una persona infectada o por contacto cercano. Suele resolverse por sí sola en un plazo de 3 a 6 meses.",
       "La hepatitis B se transmite a través de la sangre y los fluidos corporales: relaciones sexuales sin condón, agujas compartidas, equipo no esterilizado para tatuajes, perforaciones o tratamientos médicos, y de la madre al bebé al nacer; En los adultos, una nueva infección suele desaparecer en 1 a 3 meses y se denomina crónica si dura más de 6 meses.",
-      "No beba alcohol mientras esté enfermo y consulte a un farmacéutico o médico antes de tomar analgésicos."
+      "No beba alcohol mientras esté enfermo. Antes de tomar analgésicos, consulte a su médico o farmacéutico."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Síntomas de hepatitis durante el embarazo.",
-      "Síntomas de hepatitis cuando tiene más de 60 años",
+      "Síntomas de hepatitis en una persona mayor. Pida valoración hoy.",
       "Ya tiene una afección hepática.",
       "Ha estado recientemente en un país donde la hepatitis A es común o ha estado en contacto cercano con alguien que la tiene.",
       "Es posible que haya estado expuesto a la hepatitis B, por ejemplo, a través de relaciones sexuales sin condón o al compartir agujas."
     ],
     "sources": [
+      {
+        "title": "Hepatitis A",
+        "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/enfermedades/ciudadanos/hepatitisA.htm"
+      },
       {
         "title": "NHS: Hepatitis A",
         "url": "https://www.nhs.uk/conditions/hepatitis-a/"
@@ -3477,12 +4013,12 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-practice",
-          "access": "direct"
+          "department": "gastroenterology",
+          "access": "referral"
         }
       ]
     },
@@ -3501,12 +4037,12 @@
     },
     "signs": [
       "Parte del intestino u otro tejido del interior del abdomen empuja a través de un punto débil en la ingle.",
-      "Un bulto en la ingle que se hace más grande cuando tose, estornuda o llora, y se hace más pequeño o desaparece cuando se acuesta",
+      "Un bulto en la ingle que se hace más grande cuando tose, estornuda o llora, y se hace más pequeño o desaparece cuando se acuesta.",
       "La piel sobre el bulto puede verse tirante y estirada.",
       "Una sensación de pesadez y arrastre en la pierna.",
       "Las hernias más pequeñas tienen más probabilidades de doler; El dolor en la hernia puede significar que ha quedado atrapada y apretada.",
-      "Una hernia grande puede parecer incómoda pero no doler",
-      "El tratamiento habitual es la cirugía para repararlo; a veces se observa primero una hernia que no causa síntomas"
+      "Una hernia grande puede parecer incómoda pero no doler.",
+      "El tratamiento habitual es la cirugía para repararlo; a veces se observa primero una hernia que no causa síntomas."
     ],
     "redFlags": [
       "La hernia repentinamente se vuelve muy dolorosa o sensible, el bulto repentinamente se hace más grande o se enrojece, o ya no vuelve a entrar como solía hacerlo (la hernia puede estar atascada)",
@@ -3519,6 +4055,10 @@
       "Dolor dentro o alrededor de la hernia que no empezó de golpe ni con mucha intensidad, y el bulto todavía se puede empujar hacia dentro."
     ],
     "sources": [
+      {
+        "title": "Guía para pacientes con patología de hernia inguinal",
+        "url": "https://www.aecirujanos.es/files/portalmenus/810/documentos/Guia_para_pacientes_con_patologia_de_hernia_inguinal.pdf"
+      },
       {
         "title": "NHS: Hernia",
         "url": "https://www.nhs.uk/conditions/hernia/"
@@ -3539,9 +4079,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "general-surgery"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "general-surgery",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam"
@@ -3557,13 +4102,13 @@
     "signs": [
       "El testículo se tuerce, provocando un dolor intenso y repentino en un testículo.",
       "Junto con el dolor de testículo puede tener náuseas, vómitos o dolor abdominal.",
-      "El dolor testicular que dura más de 1 hora o que no se alivia con el reposo debe tratarse como una posible torsión.",
+      "Si aparece dolor agudo en un testículo o dolor que continúa en reposo, vaya a urgencias de inmediato. Llame al 112 si el traslado va a demorarse o no es seguro.",
       "Sin un tratamiento rápido el testículo puede perderse, así que acuda al hospital lo antes posible."
     ],
     "redFlags": [
       "Dolor repentino y severo en un testículo.",
       "Dolor de testículo con náuseas, vómitos o dolor abdominal",
-      "Dolor de testículo que dura más de 1 hora o sigue en reposo"
+      "Dolor de testículo que persiste o aparece en reposo. Vaya a urgencias de inmediato."
     ],
     "seeDoctorSoon": [
       "Dolor o malestar en un testículo que le preocupa",
@@ -3571,6 +4116,10 @@
       "Un testículo más grande que el otro."
     ],
     "sources": [
+      {
+        "title": "Torsión Testicular",
+        "url": "https://www.aeped.es/enfamilia/salud-en-familia/torsion-testicular"
+      },
       {
         "title": "NHS: Testicle pain",
         "url": "https://www.nhs.uk/conditions/testicle-pain/"
@@ -3592,9 +4141,10 @@
       "specialties": [
         {
           "department": "urology",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Vaya a urgencias ahora"
     },
     "exams": [
       "physical-exam",
@@ -3617,9 +4167,9 @@
       "Los ataques comienzan y cesan rápidamente sin previo aviso y duran entre 15 minutos y 3 horas.",
       "El dolor lo inquieta, por lo que quizás quiera caminar.",
       "Del mismo lado del dolor: ojo enrojecido y lloroso, párpado caído e hinchado, pupila más pequeña, cara sudorosa y nariz tapada o que moquea.",
-      "Los ataques pueden ocurrir varias veces al día durante semanas o meses, a menudo en la misma época del año o a la misma hora del día; los intervalos entre estos períodos pueden durar de semanas a años, o puede que no haya ningún intervalo",
-      "Más común en hombres de entre 30 y 40 años y en personas con un pariente cercano que los padece; fumar, el alcohol, los olores fuertes como perfume, pintura o gasolina y el ejercicio pueden desencadenar un ataque",
-      "El paracetamol y el ibuprofeno no ayudan; los ataques se tratan con oxígeno o una inyección de triptano o aerosol nasal"
+      "Los ataques pueden ocurrir varias veces al día durante semanas o meses, a menudo en la misma época del año o a la misma hora del día; los intervalos entre estos períodos pueden durar de semanas a años, o puede que no haya ningún intervalo.",
+      "Más común en hombres de entre 30 y 40 años y en personas con un pariente cercano que los padece; fumar, el alcohol, los olores fuertes como perfume, pintura o gasolina y el ejercicio pueden desencadenar un ataque.",
+      "El paracetamol y el ibuprofeno suelen ser insuficientes. El equipo sanitario puede indicar oxígeno medicinal, sumatriptán inyectable o zolmitriptán en pulverización nasal."
     ],
     "redFlags": [
       "Un párpado caído de un lado por primera vez.",
@@ -3634,6 +4184,14 @@
       "Le han diagnosticado pero los dolores de cabeza están empeorando, duran más o su tratamiento habitual no está funcionando."
     ],
     "sources": [
+      {
+        "title": "PROSPECTO IMIGRAN 6 mg solución inyectable",
+        "url": "https://cima.aemps.es/cima/dochtml/p/59973/P_59973.html"
+      },
+      {
+        "title": "PROSPECTO ZOMIG 5 mg SOLUCION PARA PULVERIZACION NASAL",
+        "url": "https://cima.aemps.es/cima/dochtml/p/65163/P_65163.html"
+      },
       {
         "title": "NHS: Cluster headaches",
         "url": "https://www.nhs.uk/conditions/cluster-headaches/"
@@ -3654,9 +4212,18 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "referral"
+        },
+        {
+          "department": "pain-management",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -3674,7 +4241,7 @@
     },
     "signs": [
       "Arterias inflamadas, más a menudo las arterias de las sienes.",
-      "Dolores de cabeza intensos y frecuentes",
+      "Dolores de cabeza intensos y frecuentes.",
       "Dolor o sensibilidad en las sienes o en el cuero cabelludo.",
       "Dolor de mandíbula al comer o hablar.",
       "Visión doble o pérdida de la visión en uno o ambos ojos.",
@@ -3683,12 +4250,16 @@
       "Sin tratamiento rápido, puede causar ceguera o un accidente cerebrovascular. Por el riesgo para la vista, los médicos suelen iniciar el tratamiento con esteroides antes de confirmar el diagnóstico."
     ],
     "redFlags": [
-      "Visión doble repentina o pérdida de la visión en uno o ambos ojos."
+      "Visión doble repentina o pérdida de la visión en uno o ambos ojos. Vaya de inmediato a urgencias."
     ],
     "seeDoctorSoon": [
       "Cree que podría tener arteritis temporal: un nuevo dolor de cabeza con dolor en las sienes o el cuero cabelludo, o dolor en la mandíbula al comer."
     ],
     "sources": [
+      {
+        "title": "Arteritis de la Temporal",
+        "url": "https://inforeuma.com/enfermedades-reumaticas/vasculitis/arteritis-de-la-temporal/"
+      },
       {
         "title": "NHS: Temporal arteritis",
         "url": "https://www.nhs.uk/conditions/giant-cell-arteritis/"
@@ -3709,16 +4280,16 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "rheumatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "ophthalmology",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         },
         {
-          "department": "neurology",
-          "access": "direct"
+          "department": "ophthalmology",
+          "access": "referral"
         }
       ]
     },
@@ -3739,9 +4310,9 @@
     },
     "signs": [
       "El dolor suele aparecer en la ingle o en la parte externa de la cadera y puede extenderse hasta el muslo, las nalgas o la rodilla.",
-      "Por lo general, comienza lentamente y empeora con el tiempo; duele más al caminar o moverse, y luego puede doler en reposo y por la noche",
+      "Por lo general, comienza lentamente y empeora con el tiempo; duele más al caminar o moverse, y luego puede doler en reposo y por la noche.",
       "La cadera está rígida después de estar sentado por un tiempo o al despertar, por lo que ponerse zapatos y calcetines o entrar y salir de un automóvil se vuelve difícil.",
-      "La cadera puede rechinar o trabarse cuando se mueve; se mueve menos que antes y es posible que cojee",
+      "La cadera puede rechinar o trabarse cuando se mueve; se mueve menos que antes y es posible que cojee.",
       "Los síntomas van y vienen y pueden cambiar según su nivel de actividad y el clima.",
       "Más común a partir de los 50 años; Es más probable si tiene sobrepeso, se ha lesionado la cadera anteriormente, tiene familiares con esta enfermedad o nació con una articulación de la cadera mal formada (displasia de cadera)."
     ],
@@ -3758,6 +4329,10 @@
       "Rigidez de cadera que dura más de 30 minutos después de despertarse"
     ],
     "sources": [
+      {
+        "title": "Artrosis de cadera: qué es, síntomas, diagnóstico y tratamiento",
+        "url": "https://inforeuma.com/enfermedades-reumaticas/artrosis-de-cadera/"
+      },
       {
         "title": "NHS: Hip pain in adults",
         "url": "https://www.nhs.uk/conditions/hip-pain/"
@@ -3786,16 +4361,20 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rheumatology",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         },
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
+        },
+        {
+          "department": "rheumatology",
+          "access": "referral"
         }
       ]
     },
@@ -3813,10 +4392,10 @@
     "signs": [
       "Dolor en la parte exterior de la cadera, que también se puede sentir en la parte exterior del muslo o en la nalga del mismo lado.",
       "Acostarse sobre el lado dolorido, caminar, subir escaleras, pararse sobre una pierna por mucho tiempo, sentarse por mucho tiempo, levantarse de una silla o cruzar las piernas puede provocarlo.",
-      "El punto dolorido duele cuando se presiona; el dolor suele ser un dolor sordo",
+      "El punto dolorido duele cuando se presiona; el dolor suele ser un dolor sordo.",
       "Solía llamarse bursitis trocantérea; Ahora se cree que se debe principalmente a la tensión repetida en los tendones de las nalgas que se unen al hueso externo de la cadera (tendinopatía glútea).",
       "Mejora lentamente, generalmente en un plazo de 6 a 9 meses y, a veces, más tiempo; Los brotes a lo largo del camino generalmente desaparecen en aproximadamente 6 semanas.",
-      "Más común entre los 40 y 60 años, y aproximadamente 4 veces más común en mujeres; más probable con dolor lumbar, osteoartritis de cadera o rodilla, sobrepeso, aumento repentino de la actividad o estar sentado en sillas bajas"
+      "Más común entre los 40 y 60 años, y aproximadamente 4 veces más común en mujeres; más probable con dolor lumbar, osteoartritis de cadera o rodilla, sobrepeso, aumento repentino de la actividad o estar sentado en sillas bajas."
     ],
     "redFlags": [
       "Dolor intenso en la cadera después de una caída o lesión.",
@@ -3858,16 +4437,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         },
         {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "rehabilitation",
+          "access": "referral"
         }
       ]
     },
@@ -3886,11 +4465,11 @@
     },
     "signs": [
       "Dolor en el tendón grueso en la parte posterior del tobillo (el tendón de Aquiles), generalmente de 2 a 6 cm por encima del talón, o donde el tendón se une al hueso del talón.",
-      "Suele aparecer de forma gradual; la parte posterior del talón duele y está rígida en los primeros pasos después de levantarse o después de descansar",
+      "Suele aparecer de forma gradual; la parte posterior del talón duele y está rígida en los primeros pasos después de levantarse o después de descansar.",
       "El tendón puede sentirse caliente y sensible y puede verse hinchado o engrosado; Puede hacer clic cuando mueve el tobillo.",
       "Algunas personas sienten dolor durante el ejercicio, otras después o al caminar y cargar peso.",
-      "Más común entre los 30 y 50 años, y más común en hombres; Es más probable después de un aumento repentino de la actividad y con sobrepeso, diabetes, artritis inflamatoria como la artritis reumatoide, tabletas de esteroides a largo plazo, algunos antibióticos de fluoroquinolona, tabaquismo o zapatos duros y muy planos.",
-      "La mayoría de las personas mejoran dentro de los 6 meses siguientes a seguir los consejos; algunos tardan hasta un año"
+      "Más común entre los 30 y 50 años, y más común en hombres; Es más probable después de un aumento repentino de la actividad y con sobrepeso, diabetes, artritis inflamatoria como la artritis reumatoide, corticoides durante mucho tiempo, algunas fluoroquinolonas como el ciprofloxacino, tabaquismo o zapatos duros y muy planos.",
+      "La mayoría de las personas mejoran dentro de los 6 meses siguientes a seguir los consejos; algunos tardan hasta un año."
     ],
     "redFlags": [
       "Escuchó un chasquido o un estallido cuando se lesionó y tuvo un dolor intenso y repentino en la parte posterior del talón o la pantorrilla (es posible que el tendón se haya desgarrado)",
@@ -3903,6 +4482,10 @@
       "Hormigueo o entumecimiento en el pie; o dolor en el talón cuando tiene diabetes"
     ],
     "sources": [
+      {
+        "title": ".:: CIMA ::. PROSPECTO CIPROFLOXACINO CINFA 500 MG COMPRIMIDOS RECUBIERTOS EFG",
+        "url": "https://cima.aemps.es/cima/dochtml/p/62765/P_62765.html"
+      },
       {
         "title": "NHS: Heel pain",
         "url": "https://www.nhs.uk/conditions/heel-pain/"
@@ -3923,12 +4506,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "orthopedics",
+          "access": "referral"
+        },
+        {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -3949,9 +4536,10 @@
     "signs": [
       "Un bulto suave y lleno de líquido detrás de la rodilla, más fácil de ver cuando está de pie.",
       "Dolor, tirantez, rigidez o molestia en la rodilla o la pierna. Puede costar doblar la rodilla y esta puede chasquear. Los síntomas empeoran después de caminar.",
-      "En los adultos suele venir de otro problema de rodilla, como una lesión en la rodilla, artrosis, artritis reumatoide o gota; más común entre 35 y 70 años",
+      "En los adultos suele venir de otro problema de rodilla, como una lesión en la rodilla, artrosis, artritis reumatoide o gota; más común entre 35 y 70 años.",
       "Si el quiste se rompe, el dolor y la hinchazón de la pierna empeoran durante unas semanas. El empeoramiento repentino del dolor y la hinchazón en la pantorrilla, con piel enrojecida o más oscura y caliente al tacto, se parece mucho a un coágulo de sangre en la pierna (trombosis venosa profunda). Solo un médico puede distinguirlos.",
-      "Puede desaparecer por sí solo o encogerse una vez que se trata el problema de la rodilla; la recuperación completa puede tardar meses o años"
+      "Puede desaparecer por sí solo o encogerse una vez que se trata el problema de la rodilla; la recuperación completa puede tardar meses o años.",
+      "Si tiene artritis, el equipo de atención primaria también puede derivarle a Reumatología."
     ],
     "redFlags": [
       "Dolor e hinchazón en una pierna, junto con dificultad para respirar o dolor en el pecho. Es posible que un coágulo haya llegado a los pulmones (embolia pulmonar), lo que puede poner en peligro la vida."
@@ -3980,12 +4568,20 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "orthopedics",
+          "access": "referral"
+        },
+        {
+          "department": "rehabilitation",
+          "access": "referral"
+        },
+        {
           "department": "rheumatology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -4003,10 +4599,10 @@
       "leg-swelling": "Hinchazón y hematomas en la parte posterior del muslo a las pocas horas."
     },
     "signs": [
-      "Dolor repentino y agudo en la parte posterior del muslo durante el ejercicio o el deporte; con una lesión grave, es posible que sienta un chasquido o escuche un pop",
+      "Dolor repentino y agudo en la parte posterior del muslo durante el ejercicio o el deporte; con una lesión grave, es posible que sienta un chasquido o escuche un pop.",
       "La parte posterior del muslo está sensible y aparecen hinchazón y hematomas a las pocas horas.",
       "Es difícil pararse o caminar con la pierna lesionada.",
-      "Las lesiones leves mejoran en unos pocos días; los malos tardan semanas o meses, y varios meses después de la cirugía",
+      "Las lesiones leves mejoran en unos pocos días; los malos tardan semanas o meses, y varios meses después de la cirugía.",
       "La lesión es más probable si no está en forma, tiene los músculos cansados o se salta el calentamiento."
     ],
     "redFlags": [],
@@ -4035,12 +4631,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "orthopedics",
+          "access": "referral"
+        },
+        {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -4058,7 +4658,7 @@
       "Dolor en la parte delantera de la parte inferior de la pierna (la espinilla), que es sensible al tacto.",
       "Por lo general, sigue a ejercicios como correr o saltar, cuando se ejerce demasiada presión sobre la pierna.",
       "Más probable cuando empieza a hacer ejercicio después de un descanso, corre o salta en terreno duro, o corre con mala técnica.",
-      "Por lo general, mejora en unas pocas semanas; cambie a ejercicios suaves como natación o yoga mientras se cura, luego vuelva a aumentar lentamente"
+      "Por lo general, mejora en unas pocas semanas; cambie a ejercicios suaves como natación o yoga mientras se cura, luego vuelva a aumentar lentamente."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -4083,12 +4683,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "orthopedics",
+          "access": "referral"
+        },
+        {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -4106,7 +4710,7 @@
       "Hormigueo en esa misma zona, que puede resultar muy molesto.",
       "No hay otros síntomas en las piernas.",
       "Se comprime un nervio que transporta la sensibilidad desde la piel de la parte externa del muslo (el nervio cutáneo lateral del muslo), generalmente en la ingle; El aumento de peso reciente y el embarazo son las causas más comunes.",
-      "Es inofensivo y la mayoría de las personas no necesitan tratamiento; puede durar un tiempo y un médico puede sugerirle tabletas si el dolor es molesto"
+      "Es inofensivo y la mayoría de las personas no necesitan tratamiento; puede durar un tiempo y un médico puede sugerirle tabletas si el dolor es molesto."
     ],
     "redFlags": [],
     "seeDoctorSoon": [],
@@ -4123,12 +4727,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "neurology",
+          "access": "referral"
+        },
+        {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -4145,16 +4753,28 @@
       "weakness": "Debilidad"
     },
     "signs": [
-      "Dolor después de mover una parte del cuerpo de la misma manera una y otra vez; común en los hombros, codos, antebrazos, muñecas, manos y dedos",
+      "Dolor después de mover una parte del cuerpo de la misma manera una y otra vez; común en los hombros, codos, antebrazos, muñecas, manos y dedos.",
       "Generalmente comienza gradualmente; el dolor puede arder, doler o palpitar, y puede haber rigidez, debilidad, hormigueo, entumecimiento, calambres o hinchazón.",
-      "Vinculados al trabajo y al deporte como peluquería, decoración, mecanografía, trabajos en cadenas de montaje, deportes de raqueta o golf, malas posturas en el trabajo y herramientas eléctricas de mano; El trabajo repetitivo no siempre lo causa, y la edad y otras cosas influyen.",
-      "La mayoría de las personas mejoran sin tratamiento; No deje descansar la parte dolorosa durante más de unos pocos días, ya que puede volverse más rígida y más débil, y pregúntele a su empleador si puede cambiar cómo o cuánto tiempo trabaja."
+      "Puede aparecer en actividades repetitivas como la peluquería, el trabajo en fábricas, carnicerías o pescaderías, la albañilería o los deportes de raqueta. También influyen la postura y el uso de herramientas.",
+      "Mantenga la parte dolorida en movimiento suave a medida que lo tolere para evitar la rigidez. Si cree que está relacionado con el trabajo, consulte al servicio de prevención de riesgos laborales sobre cambios en las tareas y la vigilancia de su salud. La mutua colaboradora con la Seguridad Social puede intervenir si el origen es laboral."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Los síntomas no desaparecen o empeoran."
     ],
     "sources": [
+      {
+        "title": "Trabajos repetitivos",
+        "url": "https://www.insst.es/materias/riesgos/riesgos-ergonomicos/carga-fisica/trabajos-repetitivos"
+      },
+      {
+        "title": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+      },
+      {
+        "title": "Real Decreto 1299/2006, de 10 de noviembre, por el que se aprueba el cuadro de enfermedades profesionales en el sistema de la Seguridad Social y se establecen criterios para su notificación y registro",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-22169"
+      },
       {
         "title": "NHS: Repetitive strain injury (RSI)",
         "url": "https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/"
@@ -4167,16 +4787,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         },
         {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "rehabilitation",
+          "access": "referral"
         }
       ]
     },
@@ -4193,11 +4813,11 @@
     },
     "signs": [
       "Un parche de piel doloroso, caliente, hinchado y sensible; Por lo general, se ve rojo, lo cual es más difícil de ver en la piel morena o negra.",
-      "Más común en la parte inferior de las piernas; también en las manos, dedos o pies (cerca de los dedos, especialmente en el caso del pie de atleta); alrededor del ojo es raro pero muy grave",
+      "Más común en la parte inferior de las piernas; también en las manos, dedos o pies (cerca de los dedos, especialmente en el caso del pie de atleta); alrededor del ojo es raro pero muy grave.",
       "La piel puede ampollarse; Puede sentirse mal como si tuviera gripe, con fiebre o escalofríos y glándulas inflamadas y dolorosas.",
-      "Las bacterias penetran en la piel más profunda a través de una rotura, como una mordedura, un corte o piel seca agrietada, que puede ser demasiado pequeña para notarse; no se transmite a otras personas",
+      "Las bacterias penetran en la piel más profunda a través de una rotura, como una mordedura, un corte o piel seca agrietada, que puede ser demasiado pequeña para notarse; no se transmite a otras personas.",
       "Es más probable con mala circulación en brazos o piernas (por ejemplo, por sobrepeso), dificultad para moverse, un sistema inmunológico débil (por ejemplo, por quimioterapia o diabetes), linfedema, drogas inyectables, una herida quirúrgica o celulitis antes.",
-      "Necesita antibióticos; Los síntomas pueden empeorar en las primeras 48 horas de tratamiento y luego mejorar, y la mayoría de las personas se recuperan en 7 a 10 días. Si no se trata, la infección puede extenderse a la sangre, los músculos y los huesos."
+      "Necesita antibióticos recetados. Siga la pauta y contacte con su centro de salud si no mejora como le indicaron. La infección puede extenderse a la sangre, los músculos y los huesos."
     ],
     "redFlags": [
       "Temperatura muy alta, o sensación de calor, frío o escalofríos.",
@@ -4206,13 +4826,22 @@
       "Mareo o sensación de que se va a desmayar",
       "Confusión o no saber dónde está",
       "Piel fría, húmeda o pálida",
-      "No responder o desmayarse"
+      "No responder o desmayarse",
+      "El enrojecimiento se extiende rápidamente o aparece fiebre. Vaya a urgencias."
     ],
     "seeDoctorSoon": [
       "Un parche de piel doloroso, caliente e hinchado.",
-      "No mejora 2 a 3 días después de comenzar con los antibióticos"
+      "Si no empieza a mejorar con los antibióticos recetados en el plazo que le indicaron, pida valoración hoy."
     ],
     "sources": [
+      {
+        "title": "Celulitis",
+        "url": "https://www.aeped.es/enfamilia/salud-en-familia/celulitis"
+      },
+      {
+        "title": "Sobre la resistencia",
+        "url": "https://resistenciaantibioticos.es/es/sobre-la-resistencia"
+      },
       {
         "title": "NHS: Cellulitis",
         "url": "https://www.nhs.uk/conditions/cellulitis/"
@@ -4229,12 +4858,12 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "dermatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-surgery",
-          "access": "direct"
+          "department": "dermatology",
+          "access": "referral"
         }
       ]
     },

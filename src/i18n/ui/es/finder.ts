@@ -43,9 +43,9 @@ export const finder: Dict['finder'] = {
     heading: 'Posibles causas',
     order: 'Ordenadas según cuánto coinciden con sus respuestas · Información orientativa, sin fines de diagnóstico',
     alarm:
-      'Si el dolor es intenso o no cede, tiene sudor frío, se desmaya o le cuesta respirar, deje de leer y vaya a urgencias o llame a emergencias.',
+      'Si el dolor es intenso o no cede, tiene sudor frío, se desmaya o le cuesta respirar, llame al 112 o vaya de inmediato a urgencias si el traslado es seguro.',
     restartRegion: 'Volver al cuerpo para empezar',
-    departments: 'Departamento',
+    departments: 'A quién acudir',
     exams: 'Pruebas habituales',
     go: 'Consultar la ficha',
     goWhich: (name) => `: ${name}`,
@@ -87,7 +87,7 @@ export const finder: Dict['finder'] = {
     symptomNoteAt: '{name} · Marque los síntomas que también tiene.',
     matches: 'Coincide con {n} de sus respuestas',
     noMatch:
-      'Ninguna de las afecciones comunes que cubrimos coincide con esta combinación. Pruebe con menos opciones. Si el malestar persiste o empeora, consulte a un médico.',
+      'Ninguna de las afecciones comunes que cubrimos coincide con esta combinación. Pruebe con menos opciones. Si el malestar persiste o empeora, consulte en su centro de salud.',
     noPicks: 'Para acotar la búsqueda, elija una zona, un tipo de dolor u otro síntoma. Empiece por una zona del cuerpo.',
     modelMismatch: 'El modelo de cuerpo actual no admite estas opciones: {symptoms}. Puede cambiarlo en el primer paso.',
     changeModel: 'Cambiar modelo de cuerpo',
