@@ -4657,20 +4657,21 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] The pain may also be felt in the neck, jaw, shoulder or arm
 - [ ] Usually brought on by exercise, stress, strong emotion or cold, though sometimes there is no clear trigger
 - [ ] An attack usually lasts less than 10 minutes and stops after a few minutes of rest or after using your angina medicine (nitroglycerin)
-- [ ] During an attack you may feel sick, short of breath, dizzy or sweaty
+- [ ] During an attack you may feel nauseated, short of breath, dizzy or sweaty
 
 **Get help now (call emergency services or go to the emergency department)**
 
 - [ ] Call 911 right away for new or unexplained chest pain that is still happening, or chest pain that does not stop with rest or your usual medicine. Do not drive yourself.
 - [ ] For your usual angina, take your prescribed nitroglycerin as directed. Call 911 if the pain has not improved 5 minutes after the first dose, gets worse, or comes back. Follow a different dosing plan only if your provider gave you one.
-- [ ] Sudden chest pain or discomfort that does not go away and feels like squeezing, pressure, burning or indigestion
-- [ ] Chest pain that spreads to your left or right arm, neck, jaw, shoulder, upper belly or back
-- [ ] Chest pain with sweating, nausea, lightheadedness or shortness of breath
-- [ ] You have been diagnosed with angina, but attacks are worse, more frequent or longer than before, or come on while you are resting
+- [ ] Sudden chest pain or discomfort that does not go away and feels like squeezing, pressure, burning or indigestion. Call 911 now. Do not drive yourself.
+- [ ] Chest pain that spreads to your left or right arm, neck, jaw, shoulder, upper belly or back. Call 911 now. Do not drive yourself.
+- [ ] Chest pain with sweating, nausea, lightheadedness or shortness of breath. Call 911 now. Do not drive yourself.
+- [ ] You have been diagnosed with angina, but attacks are worse, more frequent or longer than before, or come on while you are resting. Call 911 now. Do not drive yourself.
 
 **See a doctor soon**
 
 - [ ] You think you might have angina
+- [ ] If new chest pain or other possible angina symptoms come and go and have stopped, contact your provider today. If new chest pain is still happening or you have any emergency signs above, call 911.
 - [ ] For stable, unchanged angina, contact your primary care provider or cardiologist within a few days.
 
 **Sources**
@@ -4886,9 +4887,9 @@ The English pages show the text below, written from the Chinese above and the En
 
 **See a doctor soon**
 
-- [ ] A fever that lasts more than 4 days. Call promptly for a baby 3 months old or younger with a temperature of 100.4°F (38°C) or higher.
+- [ ] A fever that lasts more than 4 days. For a baby 3 months old or younger with a rectal temperature of 100.4°F (38°C) or higher, call their provider right away.
 - [ ] Symptoms get worse, or have not improved after 10 days
-- [ ] A very high temperature, or feeling hot and cold with shivering
+- [ ] A high fever, or feeling hot and cold with shivering
 - [ ] Shortness of breath or chest pain
 - [ ] A cough that persists, comes back after getting better, or worsens.
 - [ ] You have diabetes, a long-term heart, lung or kidney condition, or a weakened immune system (for example, during chemotherapy)
@@ -4899,6 +4900,7 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Common cold: https://www.nhs.uk/conditions/common-cold/
 - MSD Manual Consumer Version: Common Cold (Upper Respiratory Infection): https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold
 - Manage Common Cold: https://www.cdc.gov/common-cold/treatment/index.html
+- MedlinePlus: Fever: https://medlineplus.gov/ency/article/003090.htm
 
 ### Pneumonia (`pneumonia`)
 
@@ -5209,7 +5211,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] Sudden severe belly pain
 - [ ] Belly pain that spreads to your back, with vomiting
-- [ ] A very high temperature, or feeling hot and cold with shivering
+- [ ] A high fever, or feeling hot and cold with shivering
 - [ ] Yellowing of the skin or the whites of the eyes
 
 **See a doctor soon**
@@ -5289,7 +5291,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Sore throat: A hoarse voice
 - [ ] Bloating: Burping and bloating
 - [ ] Difficulty swallowing: Food feels stuck in the throat; see a doctor soon
-- [ ] Chest pain: Burning behind the breastbone, worse after eating, lying down or bending over; if it is new, or comes with breathlessness, sweating or pain in the arm or jaw, treat it as a heart problem and get emergency care
+- [ ] Chest pain: A burning feeling behind the breastbone can get worse after eating, lying down or bending over. If you have new chest pain, or if the pain comes with trouble breathing, sweating or pain in your arm or jaw, it could be a heart attack. Call 911 now. Do not drive yourself.
 
 **Signs**
 
@@ -5343,7 +5345,7 @@ The English pages show the text below, written from the Chinese above and the En
 **See a doctor soon**
 
 - [ ] Noticeable weight loss with no known cause
-- [ ] Bleeding from your bottom, or bloody diarrhea
+- [ ] Bleeding from the rectum or bloody diarrhea
 - [ ] A hard lump or swelling in your belly
 - [ ] Shortness of breath, a pounding heartbeat, and skin that is paler than usual
 
@@ -5536,7 +5538,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] New difficulty walking
 - [ ] Losing control of your bladder or bowels
 - [ ] Hands that suddenly become clumsy, such as being unable to do up buttons
-- [ ] Signs of a stroke: one side of the face drooping, being unable to lift both arms and keep them up, or slurred or unclear speech
+- [ ] Signs of a stroke: one side of the face drooping, being unable to lift both arms and keep them up, or slurred or unclear speech. Call 911 now. Do not drive yourself.
 
 **See a doctor soon**
 
@@ -5775,7 +5777,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] No feeling around the genitals or anus
 - [ ] Changes in peeing or bowel habits, such as difficulty peeing, or wetting or soiling yourself
 - [ ] Changed feeling in the penis or vagina during sex, or suddenly being unable to get an erection or reach orgasm
-- [ ] Back pain together with chest pain
+- [ ] Back pain together with chest pain. Call 911 now. Do not drive yourself.
 - [ ] Back pain that starts after a serious accident, such as a car crash
 
 **See a doctor soon**
@@ -5818,9 +5820,9 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] Chest pain that starts suddenly or spreads to the arm, neck or jaw, or a tight feeling in the chest: this could be a heart attack
-- [ ] Chest pain with difficulty breathing, a very fast heartbeat or coughing up blood: this could be a blood clot in the lung (pulmonary embolism)
-- [ ] Sudden severe pain in the chest or back that feels like something tearing inside, with shortness of breath or difficulty walking, seeing or speaking: this could be a tear in the body's main artery (aortic dissection)
+- [ ] Chest pain that starts suddenly or spreads to the arm, neck or jaw, or a tight feeling in the chest: this could be a heart attack. Call 911 now. Do not drive yourself.
+- [ ] Chest pain with difficulty breathing, a very fast heartbeat or coughing up blood: this could be a blood clot in the lung (pulmonary embolism). Call 911 now. Do not drive yourself.
+- [ ] Sudden severe pain in the chest or back that feels like something tearing inside, with shortness of breath or difficulty walking, seeing or speaking: this could be a tear in the body's main artery (aortic dissection). Call 911 now. Do not drive yourself.
 
 **See a doctor soon**
 
@@ -5859,13 +5861,13 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] A sudden, extremely severe headache
-- [ ] Difficulty speaking, or problems with memory
-- [ ] Loss of sight, blurred vision or double vision
+- [ ] A sudden, extremely severe headache. Call 911 now for a possible stroke. Do not drive yourself.
+- [ ] Difficulty speaking, or problems with memory. Call 911 now for a possible stroke. Do not drive yourself.
+- [ ] Loss of sight, blurred vision or double vision. Call 911 now for a possible stroke. Do not drive yourself.
 - [ ] Drowsiness or confusion
-- [ ] A seizure (fit)
+- [ ] A seizure
 - [ ] A high fever with signs of meningitis, such as a stiff neck or a rash that does not fade when you press a glass against it
-- [ ] Weakness or inability to move one arm or leg, or one side of the face
+- [ ] Weakness or inability to move one arm or leg, or one side of the face. Call 911 now for a possible stroke. Do not drive yourself.
 - [ ] A recent head injury
 
 **See a doctor soon**
@@ -5911,17 +5913,18 @@ The English pages show the text below, written from the Chinese above and the En
 **Get help now (call emergency services or go to the emergency department)**
 
 - [ ] A headache after a head injury
-- [ ] A sudden, extremely severe headache
-- [ ] Sudden difficulty speaking or problems with memory
-- [ ] Loss of sight
+- [ ] A sudden, extremely severe headache. Call 911 now for a possible stroke. Do not drive yourself.
+- [ ] Sudden difficulty speaking or problems with memory. Call 911 now for a possible stroke. Do not drive yourself.
+- [ ] Loss of sight. Call 911 now for a possible stroke. Do not drive yourself.
 - [ ] Drowsiness or confusion
 - [ ] A high fever with signs of meningitis, such as a stiff neck or a rash that does not fade when you press a glass against it
 - [ ] A headache with a red white of the eye
-- [ ] A severe headache with numbness or weakness in an arm or leg
+- [ ] A severe headache with numbness or weakness in an arm or leg. Call 911 now for a possible stroke. Do not drive yourself.
+- [ ] A headache with sudden loss of vision, sudden blurred vision or new double vision can be a sign of a stroke. Call 911 now. Do not drive yourself.
 
 **See a doctor soon**
 
-- [ ] A severe headache with jaw pain when eating, blurred or double vision, or a tender scalp
+- [ ] Contact your provider today for a severe headache with jaw pain when chewing, scalp tenderness or blurred vision that did not start suddenly.
 - [ ] Headaches several times a week, or severe headaches, that pain relievers and relaxing do not help
 - [ ] Throbbing pain on one side of the head or in the forehead, or headaches with nausea, vomiting, or sensitivity to light and sound: this may be migraine or another type of headache
 
@@ -5932,6 +5935,7 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Meningitis: https://www.nhs.uk/conditions/meningitis/
 - MSD Manual Consumer Version: Tension-Type Headaches: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches
 - CDC: Signs and symptoms of stroke: https://www.cdc.gov/stroke/signs-symptoms/index.html
+- MedlinePlus: Giant cell arteritis: https://medlineplus.gov/ency/article/000448.htm
 
 ### Stroke (`stroke`)
 
@@ -6044,7 +6048,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **See a doctor soon**
 
-- [ ] Contact a provider as soon as you suspect shingles. Antiviral medicine works best when started within 72 hours of the first symptoms.
+- [ ] Contact a provider as soon as you suspect shingles. Antiviral treatment works best when started as soon as the rash appears. The first 3 days (72 hours) after the rash starts are especially important. Get advice even if more time has passed.
 - [ ] Get medical care right away if you develop a rash near the eye or on the nose, or have a change in vision.
 - [ ] Call promptly if you are pregnant, breastfeeding with a rash on the breast, have a weakened immune system, or are caring for a child with suspected shingles.
 
@@ -6055,6 +6059,8 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Shingles: https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles
 - Clinical Overview of Shingles (Herpes Zoster): https://www.cdc.gov/shingles/hcp/clinical-overview/index.html
 - Shingles Vaccination: https://www.cdc.gov/shingles/vaccines/index.html
+- CDC: About Shingles: https://www.cdc.gov/shingles/about/index.html
+- DailyMed: Valtrex prescribing information: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f8e0d8f8-cb73-4206-a484-88f5c4fbd719
 
 ### Nerve pain after shingles (postherpetic neuralgia) (`postherpetic-neuralgia`)
 
@@ -6132,7 +6138,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Care**
 
 - [ ] Schedule a routine visit
-- [ ] Primary care provider (PCP) → Ear, nose and throat (ENT) (By referral) → Physical therapy (By referral)
+- [ ] Primary care provider (PCP) → Ear, nose and throat (ENT) (By referral) → Physical therapy (Direct access)
 
 **Tests in order**
 
@@ -6152,17 +6158,17 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] Vertigo with double vision or loss of sight
+- [ ] Vertigo with double vision or loss of sight. Call 911 now for a possible stroke. Do not drive yourself.
 - [ ] Vertigo with hearing loss
-- [ ] Vertigo with difficulty speaking
-- [ ] Vertigo with weakness, numbness or tingling in the arms or legs
-- [ ] The person cannot be woken up
+- [ ] Vertigo with difficulty speaking. Call 911 now for a possible stroke. Do not drive yourself.
+- [ ] Vertigo with weakness, numbness or tingling in the arms or legs. Call 911 now for a possible stroke. Do not drive yourself.
+- [ ] The person cannot be woken up. Call 911 now. Do not drive yourself.
 
 **See a doctor soon**
 
 - [ ] Vertigo with a severe headache
-- [ ] Vertigo with vomiting, or feeling very sick
-- [ ] Vertigo with a very high temperature, or feeling hot and shivery
+- [ ] Vertigo with vomiting or severe nausea
+- [ ] Vertigo with a high fever, or feeling hot and shivery
 
 **Sources**
 
@@ -6228,13 +6234,13 @@ The English pages show the text below, written from the Chinese above and the En
 **Symptom notes**
 
 - [ ] Frequent urination: Peeing more than usual
-- [ ] Itchy skin: Itching around the genitals, or thrush (yeast infections) that keeps coming back
+- [ ] Itchy skin: Itching around the genitals or recurring genital yeast infections
 
 **Signs**
 
 - [ ] Feeling tired all the time, peeing more than usual, and always feeling thirsty
 - [ ] Losing weight without trying
-- [ ] Blurred vision, cuts and wounds that heal slowly, itching around the penis or vagina, or thrush that keeps coming back
+- [ ] Blurred vision, cuts and wounds that heal slowly, itching around the penis or vagina, or recurring genital yeast infections
 - [ ] Not everyone has symptoms, and they can come on slowly; a blood sugar test is needed to find it
 - [ ] Risk is higher at age 45 or older, with overweight, a parent or sibling with type 2 diabetes, low physical activity, high blood pressure or a history of diabetes during pregnancy. Some racial and ethnic groups in the United States also have higher rates.
 - [ ] The USPSTF recommends screening adults ages 35–70 with overweight or obesity. Ask about earlier screening if you are at higher risk, or about screening at a BMI of 23 or higher if you are Asian American.
@@ -6262,6 +6268,8 @@ The English pages show the text below, written from the Chinese above and the En
 - Diabetes Risk Factors: https://www.cdc.gov/diabetes/risk-factors/index.html
 - Prediabetes and Type 2 Diabetes: Screening: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes
 - Ketones urine test: https://medlineplus.gov/ency/article/003585.htm
+- CDC: Managing Sick Days: https://www.cdc.gov/diabetes/living-with/managing-sick-days.html
+- American Diabetes Association: Sick Day Guide for People with Diabetes: https://professional.diabetes.org/sites/dpro/files/2026-05/Sick-Day-Guide-PA-ENG-2026.pdf
 
 ### Overactive thyroid (hyperthyroidism) (`hyperthyroidism`)
 
@@ -6533,7 +6541,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Pus-like discharge that sticks to the eyelashes, with itchy, watery eyes
 - [ ] Usually affects both eyes
 - [ ] Eye pain is not a usual sign of conjunctivitis; pain may mean a more serious eye problem
-- [ ] Wash your hands often and avoid sharing towels, pillowcases or eye drops. Ask your provider about going back to school or work, especially if you still have symptoms and will be in close contact with others.
+- [ ] Wash your hands often and avoid sharing towels, pillowcases or eye drops. If work or school involves close contact with others, stay home while you still have symptoms. Ask your provider when you can return.
 
 **See a doctor soon**
 
@@ -6655,7 +6663,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] No feeling around the genitals or anus
 - [ ] Changes in peeing or bowel habits, such as difficulty peeing, or wetting or soiling yourself
 - [ ] Changed feeling in the penis or vagina during sex, or suddenly being unable to get an erection or reach orgasm
-- [ ] Back pain together with chest pain
+- [ ] Back pain together with chest pain. Call 911 now. Do not drive yourself.
 - [ ] Back pain that starts after a serious accident, such as a car crash
 
 **See a doctor soon**
@@ -6795,7 +6803,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] Pain in the chest or upper back with sudden difficulty breathing, a very fast heartbeat, or fainting: this may be a blood clot in the lung (pulmonary embolism)
+- [ ] Pain in the chest or upper back with sudden difficulty breathing, a very fast heartbeat, or fainting: this may be a blood clot in the lung (pulmonary embolism). Call 911 now. Do not drive yourself.
 
 **See a doctor soon**
 
@@ -6876,7 +6884,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] No better after a few weeks of home care
 - [ ] The pain affects your daily life
-- [ ] A high temperature together with tailbone pain and pain somewhere else, such as the belly or lower back
+- [ ] A fever together with tailbone pain and pain somewhere else, such as the belly or lower back
 
 **Sources**
 
@@ -6915,10 +6923,10 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] Sudden difficulty breathing
-- [ ] Pain in the chest or upper back
-- [ ] A very fast heartbeat
-- [ ] Someone has passed out
+- [ ] Sudden difficulty breathing. Call 911 now. Do not drive yourself.
+- [ ] Pain in the chest or upper back. Call 911 now. Do not drive yourself.
+- [ ] A very fast heartbeat. Call 911 now. Do not drive yourself.
+- [ ] Someone has passed out. Call 911 now. Do not drive yourself.
 
 **See a doctor soon**
 
@@ -6947,7 +6955,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Symptom notes**
 
 - [ ] Breast pain: A red, swollen, hot and painful area on one breast, sometimes a wedge-shaped lump; the pain may burn
-- [ ] Fever: A high temperature, or feeling hot, cold and shivery
+- [ ] Fever: A fever, or feeling hot, cold and shivery
 - [ ] Body aches: Flu-like aches
 - [ ] Red, hot, swollen skin: A patch of skin on the breast is red, swollen and hot
 
@@ -6963,7 +6971,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] You feel very unwell
 - [ ] Symptoms get worse quickly
-- [ ] Symptoms persist despite home care. Contact a clinician promptly.
+- [ ] Contact a clinician if your symptoms have not started to improve after 12 to 24 hours of home care.
 - [ ] You are not improving on antibiotics or have a painful lump that could be an abscess.
 - [ ] You have mastitis and are not breastfeeding
 
@@ -6971,6 +6979,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - Breast infection: https://medlineplus.gov/ency/article/001490.htm
 - NHS: Mastitis: https://www.nhs.uk/conditions/mastitis/
+- Alaska Native Medical Center: Mastitis Treatment Guideline: https://anmc.org/files/Mastitis.pdf
 
 ### Breast pain (`breast-pain`)
 
@@ -6996,7 +7005,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **See a doctor soon**
 
-- [ ] Breast pain with a very high temperature, or feeling hot, cold and shivery
+- [ ] Breast pain with a high fever, or feeling hot, cold and shivery
 - [ ] Part of the breast is hot, swollen or has changed colour (red or darker)
 - [ ] A lump, swelling, a change in the nipple, or dimpled skin on the breast
 - [ ] The pain is not getting better, or pain relievers do not help
@@ -7042,11 +7051,11 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] A sudden, extremely painful headache that does not go away
-- [ ] One side of the face is weak or drooping, or the person cannot smile
-- [ ] Weakness or numbness in one arm or one side of the body, or cannot lift both arms and keep them up
-- [ ] Difficulty speaking, confusion, or trouble finding words
-- [ ] Blurred vision or loss of sight in one or both eyes
+- [ ] A sudden, extremely painful headache that does not go away. Call 911 now. Do not drive yourself.
+- [ ] One side of the face is weak or drooping, or the person cannot smile. Call 911 now. Do not drive yourself.
+- [ ] Weakness or numbness in one arm or one side of the body, or cannot lift both arms and keep them up. Call 911 now. Do not drive yourself.
+- [ ] Difficulty speaking, confusion, or trouble finding words. Call 911 now. Do not drive yourself.
+- [ ] Blurred vision or loss of sight in one or both eyes. Call 911 now. Do not drive yourself.
 
 **Sources**
 
@@ -7081,8 +7090,8 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Food poisoning usually starts a few hours to a few days after the food, occasionally a few weeks later
 - [ ] Diarrhea, nausea or vomiting, and sometimes belly pain, fever and feeling unwell.
 - [ ] How long it lasts depends on the cause. Norovirus symptoms usually improve in 1–3 days.
-- [ ] Drink plenty of fluids, in small sips if you feel sick; eat when you can and avoid fatty or spicy food at first
-- [ ] If you may have norovirus, stay home from work, school or daycare until at least 48 hours after symptoms stop. Wash hands with soap and water for at least 20 seconds. Food workers should also follow workplace and local health rules.
+- [ ] Drink plenty of fluids. Take small sips if you feel nauseated. Eat when you can and avoid fatty or spicy food at first.
+- [ ] Stomach bugs spread easily. Stay home from work, school or daycare until at least 48 hours after diarrhea and vomiting stop. Wash your hands with soap and water for at least 20 seconds. Food workers should also follow workplace and local health department rules.
 
 **Get help now (call emergency services or go to the emergency department)**
 
@@ -7116,6 +7125,7 @@ The English pages show the text below, written from the Chinese above and the En
 - About Norovirus: https://www.cdc.gov/norovirus/about/index.html
 - How to Prevent Norovirus: https://www.cdc.gov/norovirus/prevention/index.html
 - Symptoms & Causes of Viral Gastroenteritis (“Stomach Flu”): https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/symptoms-causes
+- FDA: Food Code 2022: https://www.fda.gov/food/fda-food-code/food-code-2022
 
 ### Constipation (`constipation`)
 
@@ -7135,7 +7145,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Constipation: Fewer than 3 bowel movements in a week; stool that is dry, hard or lumpy and needs straining
 - [ ] Bloating: Bloated belly
 - [ ] Lower abdominal pain: Belly ache
-- [ ] Nausea and vomiting: Feeling sick
+- [ ] Nausea and vomiting: Nausea
 - [ ] Sudden confusion: Older people or people with dementia may not say they are in pain; confusion or a change in behaviour may be the only sign
 - [ ] Lower left abdominal pain: Can come with belly pain or bloating, sometimes in the lower left
 
@@ -7144,10 +7154,10 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Fewer than 3 bowel movements in the last week, or having bowel movements less often than usual
 - [ ] Stool that is unusually large or small, and dry, hard or lumpy
 - [ ] Straining or pain when having bowel movements, and feeling you have not fully emptied your bowels
-- [ ] Belly ache, bloating and feeling sick
+- [ ] Belly ache, bloating and nausea
 - [ ] Common causes: too little fiber, too little to drink, sitting or lying down a lot, ignoring the urge to stool, changes to diet or routine, some medicines, stress, anxiety or depression
 - [ ] More common during and after pregnancy and over 65; rarely caused by a condition such as diverticular disease or colorectal cancer
-- [ ] Long-term constipation can make stool build up in the back passage; a common sign is runny stool leaking around it
+- [ ] Long-term constipation can make stool build up in the rectum; a common sign is runny stool leaking around it
 
 **See a doctor soon**
 
@@ -7183,16 +7193,16 @@ The English pages show the text below, written from the Chinese above and the En
 **Symptom notes**
 
 - [ ] Lower abdominal pain: Usually in the lower left belly, severe and constant; a few people feel it on the right
-- [ ] Fever: A high temperature, or feeling hot and cold with shivering
-- [ ] Vomiting blood or black stools: Bleeding from the bottom, or blood or mucus in your stool
+- [ ] Fever: A fever, or feeling hot and cold with shivering
+- [ ] Vomiting blood or black stools: Bleeding from the rectum, or blood or mucus in your stool
 - [ ] Lower left abdominal pain: In Western countries usually in the lower left; when inflamed the pain is severe and constant, often with fever
 - [ ] Lower right abdominal pain: In people of Asian descent it is often in the lower right; when inflamed the pain is severe and constant, often with fever
 
 **Signs**
 
 - [ ] Small pouches called diverticula form in the wall of the large intestine as many people age; most never cause symptoms
-- [ ] When they cause symptoms it is called diverticular disease: usually pain in the lower left belly that gets worse after eating and better after having bowel movements or passing wind
-- [ ] When the pouches become inflamed or infected it is diverticulitis: the pain is more severe and constant, often with a high temperature
+- [ ] When they cause symptoms it is called diverticular disease: usually pain in the lower left belly that gets worse after eating and better after having bowel movements or passing gas
+- [ ] When the pouches become inflamed or infected it is diverticulitis: the pain is more severe and constant, often with a fever
 - [ ] Constipation, diarrhea, bloating, and blood or mucus in your stool
 - [ ] The symptoms can be similar to irritable bowel syndrome (IBS)
 - [ ] Rarely it leads to an abscess, a blocked bowel or a hole in the bowel
@@ -7200,14 +7210,14 @@ The English pages show the text below, written from the Chinese above and the En
 **Get help now (call emergency services or go to the emergency department)**
 
 - [ ] Severe belly pain with vomiting, a swollen belly, or being unable to stool or pass wind
-- [ ] Heavy bleeding from the bottom
+- [ ] Heavy bleeding from the rectum
 - [ ] Confusion, pale or blotchy skin, a very high or low temperature, or fast breathing (possible sepsis)
 
 **See a doctor soon**
 
 - [ ] Blood or mucus in your stool
 - [ ] Belly pain that is getting worse or not going away
-- [ ] A high temperature, or feeling hot and cold with shivering
+- [ ] A fever, or feeling hot and cold with shivering
 - [ ] Repeated vomiting and you cannot keep fluids down
 - [ ] Ongoing diarrhea or vomiting. Contact your provider promptly, especially if you cannot keep fluids down.
 - [ ] If you cannot get a same-day exam and any tests you need, go to an emergency room.
@@ -7239,7 +7249,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Heart palpitations: A fast heartbeat
 - [ ] Fainting: Feeling faint
 - [ ] Sudden confusion: Confusion, restlessness or anxiety
-- [ ] Nausea and vomiting: Feeling sick
+- [ ] Nausea and vomiting: Nausea
 
 **Signs**
 
@@ -7281,12 +7291,12 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] Stomach ache (upper abdominal pain): Pain, burning or discomfort in the upper belly, usually after eating or drinking
 - [ ] Bloating: Feeling full after a few bites, or uncomfortably full after a small meal; bloating and burping
-- [ ] Nausea and vomiting: Feeling sick
+- [ ] Nausea and vomiting: Nausea
 - [ ] Heartburn and acid reflux: Heartburn can come with it, but heartburn and indigestion are two different problems
 
 **Signs**
 
-- [ ] Pain, burning or discomfort in the upper belly; feeling full too soon or uncomfortably full after eating; bloating, feeling sick and burping
+- [ ] Pain, burning or discomfort in the upper belly; feeling full too soon or uncomfortably full after eating; bloating, nausea and burping
 - [ ] Symptoms usually come on after eating or drinking, and keep coming back
 - [ ] It is called functional when tests such as an endoscopy find no ulcer, inflammation or other cause; it is a problem with how the gut and brain work together
 - [ ] How it differs from gastritis and stomach ulcers: those show an inflamed stomach lining or an ulcer on endoscopy, often caused by H. pylori or by pain relievers such as ibuprofen; in functional dyspepsia these tests find nothing
@@ -7295,8 +7305,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] Pain in the chest, jaw, neck or arm
-- [ ] Shortness of breath
+- [ ] Pain in the chest, jaw, neck or arm. Call 911 now. Do not drive yourself.
+- [ ] Shortness of breath. Call 911 now. Do not drive yourself.
 - [ ] Vomiting blood
 - [ ] Black, tarry stool
 - [ ] Severe, constant belly pain
@@ -7343,7 +7353,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Signs**
 
-- [ ] At first it can feel like flu: a high temperature, tiredness, headache and aching muscles
+- [ ] At first it can feel like flu: a fever, tiredness, headache and aching muscles
 - [ ] Nausea or vomiting, pain in the upper belly, diarrhea or constipation
 - [ ] Yellow skin and whites of the eyes, dark urine, pale yellow or gray stool, and itchy skin
 - [ ] Many people, especially children, have mild symptoms or none
@@ -7401,7 +7411,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] The hernia suddenly becomes very painful or tender, the bulge suddenly gets bigger or turns red, or it no longer goes back in when it used to (the hernia may be stuck)
 - [ ] A hernia with a bloated belly, nausea or vomiting, or being unable to stool
-- [ ] A hernia with a high temperature, or feeling hot and cold with shivering
+- [ ] A hernia with a fever, or feeling hot and cold with shivering
 - [ ] Vomiting blood, or vomit that looks like coffee grounds
 - [ ] Sudden confusion
 
@@ -7438,7 +7448,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] The testicle twists, causing sudden, severe pain in one testicle
 - [ ] Nausea, vomiting or belly pain can happen along with testicle pain.
 - [ ] Sudden testicle pain can be torsion even if the pain eases or goes away.
-- [ ] Go to an emergency room right away. Surgery may be needed within hours to save the testicle.
+- [ ] Go straight to the emergency room. Surgery may be needed within hours to save the testicle, so skip urgent care.
 
 **Get help now (call emergency services or go to the emergency department)**
 
@@ -7478,7 +7488,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Itchy, dry or watery eyes: A watering eye on the side of the pain
 - [ ] Blocked or runny nose: A blocked or runny nose on the same side
 - [ ] Excessive sweating: A sweaty face
-- [ ] Nausea and vomiting: Feeling sick
+- [ ] Nausea and vomiting: Nausea
 
 **Signs**
 
@@ -7495,12 +7505,11 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] A drooping eyelid on one side for the first time
 - [ ] The pupil of one eye smaller than the other for the first time
 - [ ] A severe headache with numbness or weakness in the arms or legs
+- [ ] A headache with sudden loss of vision, sudden blurred vision or new double vision can be a sign of a stroke. Call 911 now. Do not drive yourself.
 
 **See a doctor soon**
 
-- [ ] A severe headache with jaw pain when eating
-- [ ] A severe headache with blurred or double vision
-- [ ] A severe headache with a sore scalp
+- [ ] Contact your provider today for a severe headache with jaw pain when chewing, scalp tenderness or blurred vision that did not start suddenly.
 - [ ] Headaches that keep coming back and pain relievers do not help
 - [ ] You have been diagnosed but the headaches are getting worse, lasting longer, or your usual treatment is not working
 
@@ -7511,6 +7520,7 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Cluster Headaches: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches
 - CDC: Signs and symptoms of stroke: https://www.cdc.gov/stroke/signs-symptoms/index.html
 - IMITREX- sumatriptan injection: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fee7d073-0b99-48f2-7985-0d8cf970894b
+- MedlinePlus: Giant cell arteritis: https://medlineplus.gov/ency/article/000448.htm
 
 ### Giant cell arteritis (temporal arteritis) (`giant-cell-arteritis`)
 
@@ -7593,7 +7603,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Severe hip pain after a fall or injury
 - [ ] You cannot walk or put weight on your leg
 - [ ] Tingling or loss of feeling in your hip or leg after an injury
-- [ ] Hip pain with a high temperature, feeling hot and shivery, or feeling generally unwell
+- [ ] Hip pain with a fever, feeling hot and shivery, or feeling generally unwell
 
 **See a doctor soon**
 
@@ -7642,7 +7652,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Severe hip pain after a fall or injury
 - [ ] You cannot walk or put weight on your leg
 - [ ] Tingling or loss of feeling in your hip or leg after an injury
-- [ ] Hip pain with a high temperature, or feeling hot, cold or shivery
+- [ ] Hip pain with a fever, or feeling hot, cold or shivery
 
 **See a doctor soon**
 
@@ -7787,7 +7797,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] It hurts to stand or walk on the injured leg
 - [ ] Your leg feels very stiff or is hard to move
 - [ ] It is not getting better after treating it yourself
-- [ ] A very high temperature, or feeling hot and shivery
+- [ ] A high fever, or feeling hot and shivery
 
 **Sources**
 
@@ -7849,7 +7859,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] A painful patch of numbness on the outer thigh, with clear edges you can outline with a finger
 - [ ] Pins and needles in the same patch, which can be very uncomfortable
 - [ ] No other symptoms in the legs
-- [ ] A nerve that carries feeling from the skin of the outer thigh (the lateral cutaneous nerve of the thigh) is squeezed, usually in the groin; recent weight gain and pregnancy are the most common causes
+- [ ] The nerve that supplies feeling to the skin of the outer thigh (the lateral femoral cutaneous nerve) gets pinched, often in the groin. Weight gain, pregnancy and tight clothing are common causes.
 - [ ] It is harmless and most people need no treatment; it can last a while, and a doctor can suggest tablets if the pain is troublesome
 
 **Sources**
@@ -7906,7 +7916,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Symptom notes**
 
 - [ ] Red, hot, swollen skin: A patch of skin that is painful, hot, swollen and tender, usually on the lower leg
-- [ ] Fever: A high temperature or chills
+- [ ] Fever: A fever or chills
 - [ ] Rash and blisters: The swollen skin may blister
 
 **Signs**
@@ -7920,7 +7930,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] A very high temperature, or feeling hot, cold or shivery
+- [ ] A high fever, or feeling hot, cold or shivery
 - [ ] A fast heartbeat or fast breathing
 - [ ] Purple patches on the skin (harder to see on brown or black skin)
 - [ ] Feeling dizzy or faint
@@ -8004,7 +8014,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] Everyday words: Like a needle jab; card: Sharp little jabs / again and again
 - [ ] Definition: Pain like being jabbed with a needle. It covers a small area, comes and goes quickly, and can repeat jab after jab.
-- [ ] Mechanism: Sudden pain near the surface of the body is carried to the brain mainly by fast nerve fibers, so the spot is clear and the pain comes and goes quickly. When the pleura (the thin lining around the lungs) is inflamed, every breath in and every cough brings a sharp jab of pain. Call for an ambulance for sudden chest pain that does not go away, spreads to your arm or jaw, or comes with trouble breathing.
+- [ ] Mechanism: Sudden pain near the surface of the body is carried to the brain mainly by fast nerve fibers, so the spot is clear and the pain comes and goes quickly. When the pleura (the thin lining around the lungs) is inflamed, every breath in and every cough brings a sharp jab of pain. Call 911 for sudden chest pain that does not go away, spreads to your arm or jaw, or comes with trouble breathing. Do not drive yourself.
 - [ ] Examples: Pleurisy (chest pain when breathing in or coughing); Viral pleurisy; Shingles (prickling skin before the rash appears)
 
 #### Burning pain (`burning-pain`)
@@ -8025,14 +8035,14 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] Everyday words: Like a knife cut; card: Sharp and intense / you can point to it
 - [ ] Definition: Pain that is sharp, intense and clearly bounded, also described as cutting, like a knife. People can usually point to where it hurts.
-- [ ] Mechanism: Skin, the lining of the bones and the lining of the inner abdominal wall (the peritoneum) have many pain nerve endings. Sudden, intense pain is carried to the brain mainly by fast nerve fibers, so its location is clear. Abdominal pain that starts suddenly and is severe from the start should raise the possibility of a hole (perforation) in the stomach or bowel. Stomach acid or bowel contents leak into the abdomen and directly irritate the peritoneum, and the pain quickly spreads across the whole abdomen. For severe abdominal pain, call for an ambulance or go to the emergency department.
+- [ ] Mechanism: Skin, the lining of the bones and the lining of the inner abdominal wall (the peritoneum) have many pain nerve endings. Sudden, intense pain is carried to the brain mainly by fast nerve fibers, so its location is clear. Abdominal pain that starts suddenly and is severe from the start should raise the possibility of a hole (perforation) in the stomach or bowel. Stomach acid or bowel contents leak into the abdomen and directly irritate the peritoneum, and the pain quickly spreads across the whole abdomen. Call 911 for sudden, severe abdominal pain. Do not drive yourself. Other severe abdominal pain also needs emergency care right away.
 - [ ] Examples: Perforated stomach or duodenal ulcer (sudden severe pain in the upper abdomen that quickly spreads across the whole abdomen); A cut to the skin; Collapsed lung, or pneumothorax (pain on one side of the chest, worse when breathing in)
 
 #### Tearing pain (`tearing-pain`)
 
 - [ ] Everyday words: Like being torn open; card: Sudden and ripping / extremely severe
 - [ ] Definition: Sudden, severe pain that feels like something inside the body is being torn apart. It is usually in the front of the chest or in the back between the shoulder blades. The classic cause is aortic dissection, a tear in the wall of the body's main artery.
-- [ ] Mechanism: A tear opens in the inner lining of the aorta. Blood rushes into the layers of the artery wall and splits the wall apart along the length of the vessel. As the split extends, the pain often moves with it from where it started to other places. Aortic dissection is an emergency. If you have this kind of pain, call for an ambulance right away.
+- [ ] Mechanism: A tear opens in the inner lining of the aorta. Blood rushes into the layers of the artery wall and splits the wall apart along the length of the vessel. As the split extends, the pain often moves with it from where it started to other places. Aortic dissection is an emergency. If you have this kind of pain, call 911 right away. Do not drive yourself.
 - [ ] Examples: Aortic dissection (sudden severe pain in the front of the chest or between the shoulder blades, which can move as the tear extends)
 
 #### Throbbing pain (`throbbing-pain`)
@@ -8053,14 +8063,14 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] Everyday words: Squeezing pressure; card: A weight on the chest / tight, hard to breathe
 - [ ] Definition: A heavy, tight pain in the chest, as if a heavy weight were pressing on it or a band were squeezing it. Some people would not call it pain at all and only feel pressure, tightness or heaviness.
-- [ ] Mechanism: When the coronary arteries that supply the heart become narrow, the blood and oxygen the heart needs for its work can exceed what the arteries can deliver. Heart muscle that is short of blood (ischemia) hurts in this way. Pain nerves from the heart overlap with nerves from the arm, jaw and other areas in the nerve ganglia beside the spinal cord, so the pain often spreads to the left shoulder, the inner arm, the jaw or the back. Stable angina is usually brought on by activity, lasts a few minutes and eases with rest. Call for an ambulance right away for possible heart attack symptoms, such as new squeezing chest pain or pressure. Get help even if the pain comes and goes.
+- [ ] Mechanism: When the coronary arteries that supply the heart become narrow, the blood and oxygen the heart needs for its work can exceed what the arteries can deliver. Heart muscle that is short of blood (ischemia) hurts in this way. Pain nerves from the heart overlap with nerves from the arm, jaw and other areas in the nerve ganglia beside the spinal cord, so the pain often spreads to the left shoulder, the inner arm, the jaw or the back. Stable angina is usually brought on by activity, lasts a few minutes and eases with rest. Call 911 right away for possible heart attack symptoms, such as new squeezing chest pain or pressure. Get help even if the pain comes and goes. Do not drive yourself.
 - [ ] Examples: Stable angina (brought on by activity, lasts a few minutes, eases with rest); Heart attack, or acute myocardial infarction (worse and longer, does not ease with rest)
 
 #### Vague pain (`vague-pain`)
 
 - [ ] Everyday words: Mild, low-level ache; card: Faint and nagging / bearable, on and off
 - [ ] Definition: A mild, bearable, faint pain. It can come and go, or be there for a long time.
-- [ ] Mechanism: This kind of pain mostly comes from internal organs or deep tissues and is carried to the brain by slow, thin nerve fibers. It feels slow, dull and steady, and its location is hard to pin down. Mild pain does not mean a mild illness. See a doctor promptly if a faint ache comes with fever, weight loss, pain that wakes you at night, vomiting blood or blood in your stool, or yellowing of the skin and the whites of the eyes.
+- [ ] Mechanism: This kind of pain mostly comes from internal organs or deep tissues and is carried to the brain by slow, thin nerve fibers. It feels slow, dull and steady, and its location is hard to pin down. Mild pain does not mean a mild illness. See a doctor promptly if a faint ache comes with fever, weight loss, pain that wakes you at night, or yellowing of the skin and the whites of the eyes. Get emergency care right away if you vomit blood or have black or bloody stools.
 - [ ] Examples: Stomach or duodenal ulcer, or peptic ulcer (faint ache in the upper abdomen that may ease after eating or taking antacids); Irritable bowel syndrome, or IBS (repeated belly pain, often with changes in bowel habits)
 
 #### Aching pain (`aching-pain`)
@@ -8134,17 +8144,17 @@ Unit: mmHg. Standard: The 2025 AHA/ACC guideline gives these categories for nonp
 
 **Bands**
 
-- [ ] Possible low blood pressure: Readings below 90/60 may suggest low blood pressure. Feels like: Dizziness, Nausea, Feeling weak or tired, Fainting, Headache, Blurred vision, A racing or pounding heart (palpitations), Aching neck or back, Confusion
-- [ ] Normal: Top below 120 and bottom below 80. Feels like: Usually nothing you can feel
+- [ ] Possible low blood pressure: Top below 90 or bottom below 60 may suggest low blood pressure when the reading is otherwise in the normal category. Feels like: Dizziness, Nausea, Feeling weak or tired, Fainting, Headache, Blurred vision, A racing or pounding heart (palpitations), Aching neck or back, Confusion
+- [ ] Normal: Top 90–119 and bottom 60–79. Feels like: Usually nothing you can feel
 - [ ] Elevated: Top 120–129 and bottom below 80. Feels like: Usually nothing you can feel
 - [ ] Stage 1 hypertension: Top 130–139 or bottom 80–89, with neither in a higher category. Feels like: Usually nothing you can feel
-- [ ] Stage 2 hypertension: Top 140 or higher or bottom 90 or higher, with neither above 180/120. Feels like: Usually nothing you can feel
-- [ ] Severe hypertension: Top above 180 or bottom above 120, without emergency symptoms. Feels like: You may feel nothing
-- [ ] Hypertensive emergency: Top above 180 or bottom above 120, with emergency symptoms. Call 911.. Feels like: Headache, Chest pain, Back pain, Shortness of breath, Numbness or weakness, Changes in vision, Difficulty speaking, Nausea and vomiting, Confusion or seizures
+- [ ] Stage 2 hypertension: Top 140 or higher or bottom 90 or higher, with the top at most 180 and the bottom at most 120. Feels like: Usually nothing you can feel
+- [ ] Severe hypertension. Call 911 for emergency symptoms: Top above 180 or bottom above 120. If you have emergency symptoms, call 911 now. If you feel well, wait at least 1 minute and check again. If it stays this high, contact your provider as soon as possible.. Feels like: You may feel nothing
+- [ ] Hypertensive emergency: Top above 180 or bottom above 120, with emergency symptoms. Call 911.. Feels like: An unusually severe headache, Chest pain, Back pain, Shortness of breath, Numbness or weakness, Changes in vision, Difficulty speaking, Nausea and vomiting, Confusion or seizures
 
 **BP rule**
 
-- [ ] {"defaultBand":"normal","thresholds":[{"band":"severe","match":"any","systolic":{"min":181},"diastolic":{"min":121},"showSplit":true},{"band":"stage-2","match":"any","systolic":{"min":140},"diastolic":{"min":90},"showSplit":true},{"band":"stage-1","match":"any","systolic":{"min":130},"diastolic":{"min":80},"showSplit":true},{"band":"elevated","match":"all","systolic":{"min":120,"below":130},"diastolic":{"below":80}},{"band":"possible-low","match":"all","systolic":{"below":90},"diastolic":{"below":60}}]}
+- [ ] {"defaultBand":"normal","thresholds":[{"band":"severe","match":"any","systolic":{"min":181},"diastolic":{"min":121},"showSplit":true},{"band":"stage-2","match":"any","systolic":{"min":140},"diastolic":{"min":90},"showSplit":true},{"band":"stage-1","match":"any","systolic":{"min":130},"diastolic":{"min":80},"showSplit":true},{"band":"elevated","match":"all","systolic":{"min":120,"below":130},"diastolic":{"below":80}},{"band":"possible-low","match":"any","systolic":{"below":90},"diastolic":{"below":60}}]}
 
 **Sources**
 
@@ -8159,6 +8169,9 @@ Unit: mmHg. Standard: The 2025 AHA/ACC guideline gives these categories for nonp
 - Hypertension Notification Feature (HTNF): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250507
 - Hypertension notifications on your Apple Watch: https://support.apple.com/en-us/117296
 - watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
+- MSD Manual: High Blood Pressure: https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure
+- NHLBI: Heart Attack Symptoms: https://www.nhlbi.nih.gov/health/heart-attack/symptoms
+- CDC: Signs and Symptoms of Stroke: https://www.cdc.gov/stroke/signs-symptoms/index.html
 
 **Notes**
 
@@ -8166,7 +8179,7 @@ Unit: mmHg. Standard: The 2025 AHA/ACC guideline gives these categories for nonp
 - [ ] An office reading of 130/80 corresponds to 130/80 at home and 125/75 on a 24-hour monitor. An office reading of 140/90 corresponds to 135/85 at home and 130/80 on a 24-hour monitor.
 - [ ] For a home check, use a validated upper-arm cuff that fits your arm. Avoid smoking, caffeine and exercise for 30 minutes and empty your bladder. Sit quietly for at least 5 minutes with your feet flat and your bare arm supported at heart level. Take 2 readings 1 minute apart and write them down.
 - [ ] Follow the cuff maker’s size chart. Typical upper-arm sizes are small 8.7–10.2 in (22–26 cm), adult 10.6–13.4 in (27–34 cm), large 13.8–17.3 in (35–44 cm) and extra large 17.7–20.5 in (45–52 cm).
-- [ ] Call 911 now if you have chest or back pain, trouble breathing, numbness, weakness, a change in vision, difficulty speaking or other emergency symptoms and your top number is above 180 or your bottom number is above 120. If you feel well, wait at least 1 minute and check again. If it stays that high, contact your provider as soon as possible.
+- [ ] Call 911 now for chest pain or signs of a stroke, whatever your blood pressure reading. Do not drive yourself. If your top number is above 180 or your bottom number is above 120 and you have any of the emergency symptoms listed above, call 911 now. If you feel well, wait at least 1 minute and check again. If it stays this high, contact your provider as soon as possible.
 - [ ] Ask your provider about unusually low readings, especially if you feel dizzy or faint. Call 911 for signs of shock such as cold, clammy skin, rapid breathing or a weak, fast pulse.
 - [ ] If you get dizzy when you stand, your provider can check for a blood pressure drop after 5 minutes lying down and again within 3 minutes of standing. A drop of at least 20 mmHg in the top number or 10 mmHg in the bottom number can signal orthostatic hypotension.
 - [ ] The guideline’s usual treatment goal is below 130/80 mmHg. Ask your provider what target is right for you.
@@ -8182,10 +8195,10 @@ Unit: bpm. Standard: Bands follow the adult resting heart rate range from Medlin
 
 **Bands**
 
-- [ ] Slow resting heart rate (non-athletes): Under 60 at rest. Feels like: Feeling weak or tired, Dizziness, Confusion, Fainting or nearly fainting, Shortness of breath, Getting tired easily during exercise, Chest pain
+- [ ] Slow resting heart rate (non-athletes): Under 60 at rest. Call 911 for chest pain or pressure, fainting or severe trouble breathing.. Feels like: Feeling weak or tired, Dizziness, Confusion, Fainting or nearly fainting, Shortness of breath, Getting tired easily during exercise, Chest pain
 - [ ] Well-trained athletes: 40–60 at rest. Feels like: Usually nothing you can feel
 - [ ] Normal resting heart rate (adults): 60–100 at rest. Feels like: Usually nothing you can feel
-- [ ] Fast resting heart rate: Over 100 at rest. Feels like: A very fast heartbeat, which may come in bursts, A fluttering or pounding feeling in the chest, A strong pulse you can notice in the neck, Feeling weak or tired, Chest discomfort, Difficulty breathing, Dizziness, Sweating, Fainting or nearly fainting, Nausea
+- [ ] Fast resting heart rate: Over 100 at rest. Call 911 for chest pain or pressure, fainting or severe trouble breathing.. Feels like: A very fast heartbeat, which may come in bursts, A fluttering or pounding feeling in the chest, A strong pulse you can notice in the neck, Feeling weak or tired, Chest discomfort, Difficulty breathing, Dizziness, Sweating, Fainting or nearly fainting, Nausea
 
 **Sources**
 
@@ -8195,6 +8208,7 @@ Unit: bpm. Standard: Bands follow the adult resting heart rate range from Medlin
 - Apple Support: Heart health notifications on your Apple Watch: https://support.apple.com/en-us/120276
 - MedlinePlus: Pulse Oximetry: https://medlineplus.gov/lab-tests/pulse-oximetry/
 - All About Heart Rate: https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse
+- MedlinePlus: When to use the emergency room: https://medlineplus.gov/ency/patientinstructions/000593.htm
 
 **Notes**
 
@@ -8203,7 +8217,7 @@ Unit: bpm. Standard: Bands follow the adult resting heart rate range from Medlin
 - [ ] Sit or lie down before you feel the pulse in your neck, and press on only one side at a time. Pressing both sides at once reduces blood flow to the head.
 - [ ] Your heart rate can drop below 60 while you sleep. Athletes and people who exercise regularly may also have a resting heart rate below 60.
 - [ ] See a doctor if your resting heart rate stays too fast or too slow, or your pulse is irregular.
-- [ ] Call 911 if your heart rate suddenly becomes very fast or very slow for you, or if you have chest pain, tightness or pressure. Get help right away even if your device has not sent an alert.
+- [ ] Call 911 if your heart rate suddenly becomes very fast or very slow for you, or if you faint, have severe trouble breathing or have chest pain, tightness or pressure. Get help right away even if your device has not sent an alert.
 - [ ] Children may have different resting rates depending on their age.
 
 **Devices**
@@ -8234,6 +8248,7 @@ Unit: Rhythm result (sinus rhythm / AFib / inconclusive). Standard: The Apple Wa
 - Atrial Fibrillation Symptoms: https://www.nhlbi.nih.gov/health/atrial-fibrillation/symptoms
 - Signs and Symptoms of Stroke: https://www.cdc.gov/stroke/signs-symptoms/index.html
 - Warning Signs of a Heart Attack: https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack
+- NHLBI: Heart Attack Symptoms: https://www.nhlbi.nih.gov/health/heart-attack/symptoms
 
 **Notes**
 
@@ -8256,8 +8271,8 @@ Unit: %. Standard: Bands follow the MedlinePlus pulse oximetry page (US National
 
 **Bands**
 
-- [ ] Get medical help now: ≤ 88%. Feels like: Blue or purple lips, nails or face, Difficulty breathing or shortness of breath, Chest pain or tightness, Fast heartbeat
-- [ ] Low, contact a doctor: 89%–92%. Feels like: Blue or purple lips, nails or face, Difficulty breathing or shortness of breath, Chest pain or tightness, Fast heartbeat
+- [ ] Get medical help now: 88% or lower. Get medical help right away. Call 911 for blue or gray lips, severe trouble breathing, chest pain or tightness, or other emergency symptoms.. Feels like: Blue or purple lips, nails or face, Difficulty breathing or shortness of breath, Chest pain or tightness, Fast heartbeat
+- [ ] Low, contact a doctor: 89%–92%. Feels like: Shortness of breath with activity, Fast heartbeat
 - [ ] Below the normal range: 93%–94%. Feels like: nothing
 - [ ] Normal: 95%–100%. Feels like: Usually nothing you can feel
 
@@ -8268,13 +8283,14 @@ Unit: %. Standard: Bands follow the MedlinePlus pulse oximetry page (US National
 - Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
 - Pulse Oximeters: https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters
 - When to use the emergency room - adult: https://medlineplus.gov/ency/patientinstructions/000593.htm
+- FDA: Pulse Oximeter Basics: https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics
 
 **Notes**
 
 - [ ] Your usual level may be lower if you have a chronic lung condition such as COPD or live at high altitude. Follow the target your provider gives you.
 - [ ] An oximeter reading can be 2%–4% higher or lower than the true value. When an exact value is needed, the hospital takes blood from an artery for a blood gas test.
 - [ ] Dark nail polish, artificial nails, darker skin, poor circulation, cold skin and smoking can all affect the reading.
-- [ ] Contact your provider at 92% or lower. At 88% or lower, get medical help right away. Call 911 for severe trouble breathing, blue or gray lips or other emergency symptoms, whatever the reading says.
+- [ ] Contact your provider at 92% or lower. At 88% or lower, get medical help right away. Call 911 for severe trouble breathing, blue or gray lips, chest pain or tightness, or other emergency symptoms, whatever the reading says.
 - [ ] Pay attention to how you feel. Symptoms that are serious or getting worse need care even with a reassuring reading.
 
 **Devices**
@@ -8290,8 +8306,8 @@ Unit: °F / °C. Standard: MedlinePlus gives the normal temperature range and hy
 
 - [ ] Low body temperature (hypothermia): Below 95°F (35°C). Call 911 for suspected hypothermia.. Feels like: Shivering, Pale, cold, dry skin, Blue or gray lips or skin, Tiredness, In severe cases, slurred speech, slow breathing and confusion
 - [ ] Normal (oral): About 97–99°F (36.1–37.2°C), with 98.6°F (37°C) an average oral temperature. Feels like: Usually nothing you can feel
-- [ ] Slightly raised oral temperature: Above 99–99.5°F (37.2–37.5°C), depending on the time of day, and below 100.4°F (38°C). Feels like: Feeling hot or cold, Shivering
-- [ ] Fever: 100.4°F (38°C) or higher. Feels like: Your chest or back feels hotter than usual to touch, Feeling hot and cold, or shivering, Sweating, Hot, flushed skin
+- [ ] Slightly raised oral temperature in adults: Adults, by mouth: above 99–99.5°F (37.2–37.5°C), depending on the time of day, and below 100.4°F (38°C). Feels like: Feeling hot or cold, Shivering
+- [ ] Fever: Usually 100.4°F (38°C) or higher. In children, 99.5°F (37.5°C) or higher by mouth or 99°F (37.2°C) or higher in the armpit can also count as a fever.. Feels like: Your chest or back feels hotter than usual to touch, Feeling hot and cold, or shivering, Sweating, Hot, flushed skin
 - [ ] High fever: Children: repeatedly above 104°F (40°C). Adults: 105°F (40.6°C) or higher. Contact a provider right away.. Feels like: Your chest or back feels hotter than usual to touch, Feeling hot and cold, or shivering, Sweating, Hot, flushed skin
 - [ ] Fever with emergency symptoms: Fever with danger signs at any temperature. Call 911.. Feels like: Hard to wake, Confusion, Difficulty breathing, Blue lips, tongue or nails, Very severe headache, Stiff neck, Seizure
 
@@ -8317,7 +8333,7 @@ Unit: °F / °C. Standard: MedlinePlus gives the normal temperature range and hy
 
 **Devices**
 
-- [ ] Digital thermometer: Measures temperature by mouth, rectum, armpit, forehead or ear, depending on the device. A rectal reading is most accurate for babies under 3 months. Use a forehead thermometer at any age, an ear thermometer from 6 months or an oral thermometer from age 4. Armpit readings are mainly for screening. Avoid mercury thermometers.
+- [ ] Digital thermometer: Measures temperature by mouth, rectum, armpit, forehead or ear, depending on the device. A rectal reading is most accurate for babies under 3 months. A temporal artery (forehead) thermometer can be used at any age. Follow the device instructions for swiping or aiming the sensor. Use an ear thermometer from 6 months or an oral thermometer from age 4. Armpit readings are mainly for screening. Avoid mercury thermometers.
 - [ ] Apple Watch: Wrist temperature. Measures wrist temperature while you sleep. It needs about 5 nights to set your personal baseline, and after that shows only changes from the baseline, not a temperature reading. It is not a thermometer, cannot take a reading whenever you want, and is not a medical device. Needs Series 8 or later, any Ultra or SE 3, and age 14 or older.
 - [ ] Apple Watch: Vitals app. Apple Vitals compares overnight readings with your typical range after 7 nights. It can flag several values outside that range. On U.S. watches with part numbers ending in LW/A or LS/A purchased on or after January 18, 2024, blood oxygen appears in the iPhone Health app. Vitals is for wellness use.
 
@@ -8330,10 +8346,10 @@ Unit: mg/dL / mmol/L. Standard: The American Diabetes Association’s 2026 Stand
 - [ ] Level 3 low blood sugar: Severe low blood sugar that needs another person’s help, at any reading. Feels like: Changes in consciousness, Seizures, Coma
 - [ ] Level 2 low blood sugar: Below 54 mg/dL (3.0 mmol/L). Feels like: A pounding or racing heart (palpitations), Sweating, Shaky hands, Dizziness, Changes in consciousness, Slower thinking and judgment
 - [ ] Level 1 low blood sugar: 54 to below 70 mg/dL (3.0 to below 3.9 mmol/L). Feels like: A pounding or racing heart (palpitations), Anxiety, Sweating, Dizziness, Shaky hands, Hunger
-- [ ] Normal fasting blood sugar: Fasting below 100 mg/dL (5.6 mmol/L) · 2-hour glucose test below 140 mg/dL (7.8 mmol/L) · A1C below 5.7%. Feels like: Usually nothing you can feel
+- [ ] Normal (lab tests): A blood sugar reading below 70 mg/dL (3.9 mmol/L) is low. For lab results above that low range, the usual cutoffs are: fasting below 100 mg/dL (5.6 mmol/L) · 2-hour glucose test below 140 mg/dL (7.8 mmol/L) · A1C below 5.7%.. Feels like: Usually nothing you can feel
 - [ ] Prediabetes: Fasting 100–125 mg/dL (5.6–6.9 mmol/L) · 2-hour glucose test 140–199 mg/dL (7.8–11.0 mmol/L) · A1C 5.7–6.4% (39–47 mmol/mol). Feels like: nothing
 - [ ] Diabetes: Fasting 126 mg/dL (7.0 mmol/L) or higher · 2-hour glucose test 200 mg/dL (11.1 mmol/L) or higher · A1C 6.5% (48 mmol/mol) or higher. Feels like: Very thirsty, drinking a lot, Peeing a lot, Eating a lot, Losing weight for no clear reason, Blurred vision
-- [ ] High blood sugar crisis (diabetic ketoacidosis, hyperosmolar state): Blood sugar stays at 300 mg/dL (16.7 mmol/L) or higher, or you have signs of a blood sugar emergency. Feels like: Poor appetite, Nausea and vomiting, Belly pain, Headache, Restlessness or irritability, Drowsiness, Deep, heavy breathing, with breath that smells fruity, In severe cases, peeing less, dry skin and reduced consciousness
+- [ ] High blood sugar crisis (diabetic ketoacidosis or hyperosmolar hyperglycemic state): Blood sugar stays at 300 mg/dL (16.7 mmol/L) or higher, or you have signs of a blood sugar emergency. Feels like: Poor appetite, Nausea and vomiting, Belly pain, Headache, Restlessness or irritability, Drowsiness, Deep, heavy breathing, with breath that smells fruity, In severe cases, peeing less, dry skin and reduced consciousness
 
 **Sources**
 
@@ -8349,6 +8365,8 @@ Unit: mg/dL / mmol/L. Standard: The American Diabetes Association’s 2026 Stand
 - Blood Glucose Monitoring Devices: https://www.fda.gov/medical-devices/in-vitro-diagnostics/blood-glucose-monitoring-devices
 - FDA Clears First Over-the-Counter Continuous Glucose Monitor: https://www.fda.gov/news-events/press-announcements/fda-clears-first-over-counter-continuous-glucose-monitor
 - Do Not Use Smartwatches or Smart Rings to Measure Blood Glucose Levels: FDA Safety Communication: https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication
+- CDC: Managing Sick Days: https://www.cdc.gov/diabetes/living-with/managing-sick-days.html
+- American Diabetes Association: Sick Day Guide for People with Diabetes: https://professional.diabetes.org/sites/dpro/files/2026-05/Sick-Day-Guide-PA-ENG-2026.pdf
 
 **Notes**
 
@@ -8357,7 +8375,7 @@ Unit: mg/dL / mmol/L. Standard: The American Diabetes Association’s 2026 Stand
 - [ ] For many adults with diabetes, usual targets are A1C below 7%, 80–130 mg/dL (4.4–7.2 mmol/L) before meals and below 180 mg/dL (10.0 mmol/L) 1–2 hours after a meal starts. Your diabetes care team can set individual targets.
 - [ ] Follow your diabetes plan for a low. If you can swallow and your blood sugar is 70 mg/dL (3.9 mmol/L) or lower, most adults take 15 g of fast-acting carbs and check again after 15 minutes. Repeat if it is still low.
 - [ ] If someone with severe low blood sugar cannot safely swallow, passes out or has a seizure, give glucagon if available and call 911 right away, including if you have no glucagon. Keep food and drink out of their mouth.
-- [ ] If you have diabetes and are sick or your blood sugar reaches 250 mg/dL (13.9 mmol/L), the CDC advises checking glucose every 4–6 hours and checking for ketones. Get emergency care for high ketones, a blood sugar level that stays at 300 mg/dL (16.7 mmol/L) or higher, fruity breath, trouble breathing, vomiting that prevents drinking, or several signs of ketoacidosis. Ketoacidosis can happen at a lower glucose level.
+- [ ] If you have diabetes and are sick or your blood sugar reaches 250 mg/dL (13.9 mmol/L), the CDC advises checking glucose every 4–6 hours and checking for ketones. Go to the emergency room or call 911 for high ketones (including moderate or large urine ketones), a blood sugar level that stays at 300 mg/dL (16.7 mmol/L) or higher, fruity breath, trouble breathing, vomiting that prevents drinking, or several signs of ketoacidosis. Ketoacidosis can happen at a lower glucose level.
 - [ ] Ask your primary care provider for lab testing if your home readings are often high. Follow the instructions for your meter, sensor and medicines.
 
 **Devices**
@@ -8386,6 +8404,8 @@ Unit: breaths per minute. Standard: MedlinePlus’s Rapid shallow breathing guid
 - watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
 - Track your sleep with Apple Watch: https://support.apple.com/guide/watch/track-your-sleep-apd830528336/26/watchos/26
 - Poison Help: https://poisonhelp.hrsa.gov/
+- MedlinePlus: Opioid Overdose: https://medlineplus.gov/opioidoverdose.html
+- MedlinePlus: Head injury first aid: https://medlineplus.gov/ency/article/000028.htm
 
 **Notes**
 
@@ -8530,10 +8550,10 @@ Unit: lb and in / kg and cm. Standard: BMI categories follow the CDC’s guidanc
 - [ ] Chest pain: also searched as chest hurts, pain in chest, heart pain, chest ache, pain in middle of chest, front of chest hurts, chest pressure, crushing chest pain, chest discomfort, chest pain with sweating
 - [ ] Stomach ache (upper abdominal pain): also searched as stomach pain, stomach hurts, pain in pit of stomach, pain below breastbone, upper stomach pain, belly ache, stomachache, bellyache, upset stomach, abdominal pain
 - [ ] Upper right abdominal pain: also searched as pain under right rib cage, pain under right ribs, upper right stomach pain, liver pain, right side pain under ribs, stomach ache
-- [ ] Pain around the belly button: also searched as belly button pain, pain around navel, navel pain, middle stomach pain, tummy ache, stomach ache
-- [ ] Lower right abdominal pain: also searched as lower right stomach pain, pain in lower right side, right lower tummy pain, appendix pain, stomach ache
-- [ ] Lower left abdominal pain: also searched as lower left stomach pain, pain in lower left side, left lower tummy pain, left lower abdominal pain, stomach ache
-- [ ] Lower abdominal pain: also searched as lower stomach pain, lower tummy ache, pain below belly button, pelvic pain, stomach ache
+- [ ] Pain around the belly button: also searched as belly button pain, pain around navel, navel pain, middle stomach pain, stomach ache, bellyache
+- [ ] Lower right abdominal pain: also searched as lower right stomach pain, pain in lower right side, appendix pain, stomach ache
+- [ ] Lower left abdominal pain: also searched as lower left stomach pain, pain in lower left side, left lower abdominal pain, stomach ache
+- [ ] Lower abdominal pain: also searched as lower stomach pain, pain below belly button, pelvic pain, stomach ache, lower belly pain
 - [ ] Side pain (flank pain): also searched as kidney pain, pain in side of back, side hurts, pain between ribs and hip, pain spreading to groin
 - [ ] Lower back pain: also searched as back pain, lower back hurts, sore lower back, achy back, pulled my back, threw my back out, backache, lower back strain
 - [ ] Upper back pain: also searched as back hurts, upper back ache, pain between shoulder blades, middle back pain, back pain between shoulder blades
@@ -8675,7 +8695,7 @@ Unit: lb and in / kg and cm. Standard: BMI categories follow the CDC’s guidanc
 - [ ] Ferritin and serum iron: A blood test that shows whether your body has enough stored iron, to tell whether anemia is caused by iron deficiency.
 - [ ] Thyroid function tests: A blood test for thyroid hormones and thyroid-stimulating hormone (TSH), to see whether your thyroid is overactive or underactive.
 - [ ] Troponin: A blood test for a protein that leaks into the blood when heart muscle is damaged. It is used to tell whether you are having a heart attack, and is often repeated a few hours later.
-- [ ] D-dimer: A blood test that shows whether blood clots are forming and breaking down in your body. A normal result largely rules out a clot.
+- [ ] D-dimer: This blood test measures a substance released when blood clots break down. A normal result can help rule out a clot if your doctor thinks a clot is unlikely. If a clot is more likely, you may still need imaging.
 - [ ] Blood amylase and lipase: A blood test for digestive enzymes made by the pancreas. Levels rise sharply when the pancreas is inflamed.
 - [ ] Urinalysis (urine test): You give a small urine sample, which is checked for white blood cells, red blood cells, protein and sugar.
 - [ ] Urine culture: Bacteria from your urine are grown in the lab to find out which type they are and which antibiotics work against them.
@@ -8734,5 +8754,5 @@ Unit: lb and in / kg and cm. Standard: BMI categories follow the CDC’s guidanc
 - [ ] Hepatitis virus blood tests: A blood test for antigens or antibodies of hepatitis A, B, C, E and other viruses, to tell which hepatitis it is and whether the infection is new or old.
 - [ ] Scrotal ultrasound: An ultrasound scan of the testicles and scrotum to check blood flow and look for fluid or lumps.
 - [ ] Temporal artery ultrasound: An ultrasound scan of the arteries at the temples; an inflamed artery wall looks thicker.
-- [ ] Temporal artery biopsy: Under local anaesthetic, a small piece of the artery at the temple is removed and checked under a microscope for inflammation.
+- [ ] Temporal artery biopsy: After numbing the area with a local anesthetic, a small piece of the artery at the temple is removed and checked under a microscope for inflammation.
 - [ ] Joint MRI: An MRI scan of a joint that shows the cartilage, the ligaments, and any fluid or cyst around the joint. No radiation, but it takes longer than an X-ray.

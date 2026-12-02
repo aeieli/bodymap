@@ -1,6 +1,7 @@
 import { expect, it } from 'vitest';
 import { COLLECTIONS, overlayFiles, type Collection } from './content';
 import { CONTENT_SOURCE_LOCALE, ENABLED_LOCALES, type Locale } from './locales';
+import englishCare from '../content/i18n/en/care.json';
 import exceptions from './medical-number-allowlist.json';
 
 type Allowlist = Partial<Record<Locale, Record<string, Record<string, string>>>>;
@@ -26,10 +27,14 @@ function* textFields(value: unknown, path = ''): Generator<[string, string]> {
 const DECIMAL_COMMA: ReadonlySet<Locale> = new Set(['fr', 'es', 'de']);
 
 // Digits inside a word, as in HbA1c or SpO2, are part of a name, not a value.
+// The English edition's own phone numbers (911, the 988 crisis line); each edition names its country's numbers instead.
+const ENGLISH_PHONE_NUMBERS: ReadonlySet<string> = new Set([englishCare.emergencyNumber, '988']);
+
 function numbers(text: string, locale: Locale = referenceLocale): string[] {
   let withoutUrls = text.replace(/https?:\/\/[^\s<>"']+/gi, '');
   if (DECIMAL_COMMA.has(locale)) withoutUrls = withoutUrls.replace(/(\d),(\d)/g, '$1.$2');
-  return (withoutUrls.match(/(?<![A-Za-z0-9])[0-9]+(?:\.[0-9]+)?/g) ?? []).sort();
+  const found = withoutUrls.match(/(?<![A-Za-z0-9])[0-9]+(?:\.[0-9]+)?/g) ?? [];
+  return (locale === referenceLocale ? found.filter((n) => !ENGLISH_PHONE_NUMBERS.has(n)) : found).sort();
 }
 
 /** The items of `want` left after removing one match in `have` for each: the numbers a translation dropped. */

@@ -58,7 +58,7 @@ describe('English search', () => {
 
   it('finds symptoms by everyday words and links to the English finder', () => {
     expect(searchTarget(english, 'chest pain')).toBe('/find/?s=chest-pain');
-    expect(search(english, 'Tummy ache').some((e) => e.kind === 'symptom')).toBe(true);
+    expect(search(english, 'Stomach ache').some((e) => e.kind === 'symptom')).toBe(true);
   });
 
   it('finds a disease by its everyday name or the term in brackets', () => {
