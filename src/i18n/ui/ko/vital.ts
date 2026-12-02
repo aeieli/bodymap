@@ -7,7 +7,7 @@ export const vital: Dict['vital'] = {
   feelings: (items) => items.join(', '),
   shortUnit: (unit) => unit.split(';')[0]!.replace(/\s*\([^()]*\)$/, ''),
   measuresDirectly: (devices) => `직접 측정: ${devices}`,
-  hintOnly: (devices) => `알림·참고용: ${devices}`,
+  hintOnly: (devices) => `추정값·알림 등 참고용: ${devices}`,
   index: {
     title: '신체 수치: 혈압·심박수·산소포화도 정상 범위',
     description:
@@ -27,7 +27,7 @@ export const vital: Dict['vital'] = {
     reading: '측정 방식',
     caution: '주의할 점',
     direct: '직접 측정',
-    hint: '참고 알림',
+    hint: '추정값·알림 등 참고용',
     notes: '함께 알아두면 좋은 점',
     related: '관련 질환',
     viewerLabel: (name) => `3D 인체: ${iGa(name)} 선택한 구간일 때 증상이 느껴지는 부위`,
@@ -37,8 +37,8 @@ export const vital: Dict['vital'] = {
       heading: '진료실 기준으로 혈압 확인하기',
       top: '수축기 혈압 (높은 숫자)',
       bottom: '이완기 혈압 (낮은 숫자)',
-      result: '측정값 {reading} → {band}',
-      split: '수축기와 이완기의 진료실 구간이 다르면 더 높은 구간을 적용합니다.',
+      result: '혈압 {reading} · 진료실 기준 {band}',
+      split: '수축기와 이완기의 진료실 구간이 다르면 더 높은 구간을 표시합니다. 수축기 90 또는 이완기 60 mmHg 미만이면 표시된 구간과 별개로 저혈압 참고 범위에도 해당합니다.',
       invalid: '숫자를 확인해 주세요. 정수만 입력할 수 있으며, 수축기 60–300, 이완기 30–200, 수축기가 더 커야 합니다.',
     },
   },

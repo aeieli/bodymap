@@ -10,7 +10,7 @@ export const terms: Dict['terms'] = {
     'face-jaw': '볼과 턱',
     eye: '눈',
     ear: '귀',
-    throat: '목구멍',
+    throat: '앞목',
     neck: '뒷목',
     'shoulder-l': '왼쪽 어깨',
     'shoulder-r': '오른쪽 어깨',

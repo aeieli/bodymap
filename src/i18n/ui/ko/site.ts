@@ -17,7 +17,7 @@ export const site: Dict['site'] = {
     kinds: { symptom: '증상', disease: '질환', pain: '통증 사전' },
     empty: '"{text}"에 대한 검색 결과가 없습니다. 다른 말로 검색하거나 인체에서 아픈 부위를 눌러 보세요.',
     unavailable: '검색 기능을 일시적으로 사용할 수 없습니다. 잠시 후 다시 시도해 주세요.',
-    bloodPressure: '혈압 {reading} · {band}',
+    bloodPressure: '혈압 {reading} · 진료실 기준 {band}. 가정혈압 평균이 수축기 135 또는 이완기 85 mmHg 이상이면 진료받으세요.',
   },
   links: {
     symptoms: '흔한 증상',

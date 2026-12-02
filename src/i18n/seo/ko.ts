@@ -48,6 +48,12 @@ function diseaseTitle(disease: Disease, symptoms: ReadonlyMap<string, Symptom>):
 }
 
 function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symptom>, exams: ReadonlyMap<string, Exam>): string {
+  if (disease.id === 'angina') {
+    return '지금 가슴이 아프거나 조여 협심증이 의심되면 즉시 119에 신고하세요. 증상이 가라앉았어도 활동할 때 반복되면 오늘 심전도 검사가 가능한 의료기관에 연락하세요.';
+  }
+  if (disease.id === 'giant-cell-arteritis') {
+    return '거대세포동맥염이 의심되고 시야가 흐리거나 겹쳐 보이거나 잠시라도 안 보이면 즉시 안과 응급 진료를 받거나 응급실로 가세요. 새 관자놀이 두통이나 씹을 때 턱 통증이 있으면 오늘 진료받으세요.';
+  }
   const name = shortName(disease.name);
   const signs = disease.symptoms.slice(0, 3).map(({ symptom }) => {
     if (disease.id === 'acute-hepatitis' && symptom === 'urine-change') return '진한 갈색 소변';
@@ -159,6 +165,21 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
   if (symptom.id === 'chest-pain') {
     return `가슴이 갑자기 아프거나 통증이 이어지면 즉시 ${careProfile.emergencyNumber}에 신고하세요. 가슴 통증은 심근경색, 대동맥 박리, 폐색전증의 신호일 수 있어 주의가 필요합니다.`;
   }
+  if (symptom.id === 'chest-tightness') {
+    return '지금 새로 가슴이 조이거나 짓눌리고 원인을 알 수 없으면 즉시 119에 신고하세요. 증상이 가라앉았어도 활동할 때 반복되면 오늘 의료기관에 연락하세요.';
+  }
+  if (symptom.id === 'facial-droop') {
+    return '갑자기 얼굴 한쪽이 처지거나 웃기 어려우면 뇌졸중일 수 있습니다. 이 증상만 있거나 이미 사라졌어도 즉시 119에 신고하세요.';
+  }
+  if (symptom.id === 'weakness') {
+    return '갑자기 한쪽 팔을 들기 어렵거나 몸 한쪽에 힘이 빠지거나 감각이 둔해지면 뇌졸중일 수 있습니다. 증상이 사라졌어도 즉시 119에 신고하세요.';
+  }
+  if (symptom.id === 'blurred-vision') {
+    return '갑자기 시야가 흐려지거나 보이지 않거나 겹쳐 보이면 뇌졸중일 수 있으므로 즉시 119에 신고하세요. 새로 섬광이나 날파리 같은 점이 보이면 오늘 안과 진료를 받으세요.';
+  }
+  if (symptom.id === 'hearing-loss') {
+    return '한쪽이나 양쪽 귀의 청력이 갑자기 떨어지면 귀가 먹먹하기만 해도 오늘 이비인후과에 연락해 24시간 안에 평가받으세요. 바로 진료받기 어렵다면 응급실로 가세요.';
+  }
   const name = shortName(symptom.name);
   const causes = examples(diseases, 2);
   const leads = causes.map((cause) =>
@@ -242,7 +263,7 @@ function examTitle(exam: Exam): string {
 
 const EXAM_LEADS: Partial<Record<string, string>> = {
   'head-cta': '머리·목 혈관 CT 조영술은 조영제를 주사해 머리와 목 혈관의 동맥류나 협착을 확인하는 검사입니다.',
-  'hepatitis-serology': '간염 바이러스 혈액검사는 항원·항체를 확인해 간염 종류와 최근 감염 여부를 가려냅니다.',
+  'hepatitis-serology': '간염 종류에 따라 바이러스 항원이나 항체를 검사합니다. C형 간염의 현재 감염은 HCV RNA 검사로 확인합니다.',
   'office-bp': '의원이나 병원에서 재는 혈압과 집에서 여러 날 재어 평균 낸 혈압은 각각 다른 진단 기준을 적용합니다.',
   'exercise-ecg': '운동부하 심전도 검사는 러닝머신이나 자전거 운동 중 심전도를 기록해 심장 혈류 부족을 확인합니다.',
   gastroscopy: '위내시경 검사는 카메라가 달린 부드러운 관으로 식도, 위, 십이지장을 직접 관찰합니다.',

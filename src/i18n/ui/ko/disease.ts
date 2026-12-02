@@ -14,7 +14,7 @@ export const disease: Dict['disease'] = {
   signs: '함께 알아두면 좋은 점',
   devices: '스마트워치·가정용 기기로 확인할 수 있는 것',
   measuresDirectly: (devices) => `직접 측정: ${devices}`,
-  hintsOnly: (devices) => `참고 알림만 제공(진단 불가): ${devices}`,
+  hintsOnly: (devices) => `추정값·알림 등 참고용: ${devices}`,
   vitalBands: '수치 구간과 기준 보기 →',
   reading: '더 읽어보기',
   msdConsumer: 'MSD 매뉴얼 · 일반인용 (영어)',
@@ -26,6 +26,6 @@ export const disease: Dict['disease'] = {
   severePain: (department) => `통증이 심할 때 · ${department}`,
   exams: '보통 시행하는 검사',
   redFlags: `아래 중 하나라도 있으면 지금 바로 ${care.emergencyNumber}에 신고하거나 응급실로 가세요`,
-  seeDoctorSoon: '아래 중 하나라도 있으면 오늘 또는 내일 진료받으세요',
+  seeDoctorSoon: '진료가 필요한 경우와 방문 시점',
   related: '같은 부위의 다른 질환',
 };

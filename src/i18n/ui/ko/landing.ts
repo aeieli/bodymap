@@ -60,7 +60,7 @@ export const landing: Dict['landing'] = {
     painIntro: '항목을 열면 3D 애니메이션으로 어떤 느낌인지 비교해 볼 수 있습니다.',
     nearbyTitle: '자주 함께 나타나는 증상',
     nearbyIntro: (symptom: string) => `${shortName(symptom)} 외에 이 질환들에서 자주 동반되는 증상입니다. 흔한 순으로 정렬했습니다.`,
-    emergencyTitle: '지금 바로 응급 진료가 필요한 경우',
+    emergencyTitle: `아래 위험 신호가 있으면 즉시 ${care.emergencyNumber}에 신고하거나 응급실로 가세요`,
     emergencyEmpty: (_symptom: string) =>
       `이 사이트에 수록된 관련 질환 중에는 즉시 ${care.emergencyNumber} 신고가 필요한 별도 위험 신호가 적혀 있지 않습니다. 다만 갑자기 매우 심해지거나 평소와 다르게 이상하다고 느껴지면 바로 응급실로 가세요.`,
     departmentsTitle: '어느 진료과에 갈까요?',
@@ -68,7 +68,7 @@ export const landing: Dict['landing'] = {
     departmentsOne: (items: readonly string[]) => `${names(items)}에서 보통 방문하는 순서`,
     ctaTitle: '증상 확인 도구로 더 좁혀 보기',
     ctaNote: '통증 느낌과 동반 증상을 함께 선택해 어떤 질환과 가장 가까운지 확인해 보세요',
-    soonTitle: '오늘이나 내일 안에 진료가 필요한 경우',
+    soonTitle: '진료가 필요한 경우와 방문 시점',
     safetySources: '질환 이름이 적히지 않은 응급 신호는 이 사이트에 아직 수록되지 않은 원인을 다룹니다. 참고 출처: ',
   },
   department: {
