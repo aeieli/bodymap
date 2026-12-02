@@ -6,7 +6,10 @@
       "Kopf drückt",
       "Kopf pocht",
       "Schläfenschmerzen",
-      "Migräne"
+      "Migräne",
+      "Druck im Kopf",
+      "Kopfschmerzen an der Stirn",
+      "Kopfschmerzen am Hinterkopf"
     ],
     "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/overview-of-headache"
   },
@@ -18,7 +21,11 @@
       "Stechen in der Brust",
       "Schmerzen mittig in der Brust",
       "Herzschmerzen",
-      "Schmerzen im Brustbereich"
+      "Schmerzen im Brustbereich",
+      "Herzstechen",
+      "Druck auf der Brust",
+      "Engegefühl in der Brust",
+      "Stiche in der Brust"
     ],
     "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/chest-pain"
   },
@@ -28,7 +35,10 @@
       "Bauchweh",
       "Magen tut weh",
       "Schmerzen unter dem Brustbein",
-      "Druck im Oberbauch"
+      "Druck im Oberbauch",
+      "Oberbauchschmerzen",
+      "Magendrücken",
+      "Bauchschmerzen oben"
     ]
   },
   "ruq-pain": {
@@ -55,12 +65,13 @@
       "Bauchweh",
       "Bauchschmerzen unten rechts",
       "Ziehen rechts im Unterbauch",
-      "Blinddarmschmerzen"
+      "Blinddarmschmerzen",
+      "Unterbauchschmerzen rechts"
     ],
     "safety": {
       "redFlags": [
-        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn Sie sich unsicher sind, besonders bei Blutungen aus der Scheide, Schwindel oder Ohnmacht. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
-        "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Gehen Sie sofort in die Notaufnahme."
+        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn Sie sich unsicher sind, besonders bei Blutungen aus der Scheide oder Schwindel. Bei starken Schmerzen, Ohnmacht oder Kreislaufproblemen rufen Sie sofort 112 an. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
+        "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Gehen Sie sofort in die Notaufnahme. Bei sehr starken Beschwerden oder wenn Sie nicht sicher dorthin kommen, wählen Sie 112."
       ],
       "sources": [
         {
@@ -70,13 +81,15 @@
         {
           "title": "healthdirect: Ovarian torsion",
           "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        },
+        {
+          "title": "Eierstockzysten (Ovarialzysten)",
+          "url": "https://gesund.bund.de/eierstockzysten-ovarialzysten"
         }
       ],
       "review": [
-        "2026-12 安全修订：本站没有宫外孕和卵巢扭转这两种病，下腹痛的症状页只从已收录的肠道和泌尿病汇总急诊信号，漏掉了这两种急症，所以写在症状上。",
-        "第 1 条：NHS 异位妊娠页写一侧下腹痛、阴道出血、肩尖痛等，可能怀孕时联系全科医生或 111（即使验孕不是阳性）；突然剧痛伴头晕、晕倒、脸色苍白可能是输卵管破裂，打 999。healthdirect 写肚子痛又可能怀孕时去急诊。本站统一写“马上去急诊”，比 NHS 的 111 更急，是编辑判断，请医生确认。",
-        "第 2 条：healthdirect 卵巢扭转页写卵巢扭转是急症，突然剧烈下腹或盆腔痛、尤其伴恶心呕吐时打 000 或直接去急诊。",
-        "加在左下腹痛、右下腹痛、下腹痛和经期腹痛四个症状上：宫外孕的出血和痛容易被当成来月经。"
+        "Sicherheitsnetz für zwei Notfälle, die keine eigene Erkrankungsseite haben. Zeitfenster bei Verdacht auf eine Eileiterschwangerschaft und die Nennung des Notrufs bei Zeichen eines Kreislaufproblems ärztlich prüfen.",
+        "Bei Verdacht auf eine Eierstockverdrehung sofort in die Notaufnahme. Die Quelle von gesund.bund.de beschreibt die Stieldrehung bei Eierstockzysten. Die bestehende Notfalleinstufung zusätzlich anhand der verlinkten australischen Patienteninformation prüfen."
       ]
     }
   },
@@ -91,8 +104,8 @@
     ],
     "safety": {
       "redFlags": [
-        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn Sie sich unsicher sind, besonders bei Blutungen aus der Scheide, Schwindel oder Ohnmacht. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
-        "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Gehen Sie sofort in die Notaufnahme."
+        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn Sie sich unsicher sind, besonders bei Blutungen aus der Scheide oder Schwindel. Bei starken Schmerzen, Ohnmacht oder Kreislaufproblemen rufen Sie sofort 112 an. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
+        "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Gehen Sie sofort in die Notaufnahme. Bei sehr starken Beschwerden oder wenn Sie nicht sicher dorthin kommen, wählen Sie 112."
       ],
       "sources": [
         {
@@ -102,13 +115,15 @@
         {
           "title": "healthdirect: Ovarian torsion",
           "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        },
+        {
+          "title": "Eierstockzysten (Ovarialzysten)",
+          "url": "https://gesund.bund.de/eierstockzysten-ovarialzysten"
         }
       ],
       "review": [
-        "2026-12 安全修订：本站没有宫外孕和卵巢扭转这两种病，下腹痛的症状页只从已收录的肠道和泌尿病汇总急诊信号，漏掉了这两种急症，所以写在症状上。",
-        "第 1 条：NHS 异位妊娠页写一侧下腹痛、阴道出血、肩尖痛等，可能怀孕时联系全科医生或 111（即使验孕不是阳性）；突然剧痛伴头晕、晕倒、脸色苍白可能是输卵管破裂，打 999。healthdirect 写肚子痛又可能怀孕时去急诊。本站统一写“马上去急诊”，比 NHS 的 111 更急，是编辑判断，请医生确认。",
-        "第 2 条：healthdirect 卵巢扭转页写卵巢扭转是急症，突然剧烈下腹或盆腔痛、尤其伴恶心呕吐时打 000 或直接去急诊。",
-        "加在左下腹痛、右下腹痛、下腹痛和经期腹痛四个症状上：宫外孕的出血和痛容易被当成来月经。"
+        "Sicherheitsnetz für zwei Notfälle, die keine eigene Erkrankungsseite haben. Zeitfenster bei Verdacht auf eine Eileiterschwangerschaft und die Nennung des Notrufs bei Zeichen eines Kreislaufproblems ärztlich prüfen.",
+        "Bei Verdacht auf eine Eierstockverdrehung sofort in die Notaufnahme. Die Quelle von gesund.bund.de beschreibt die Stieldrehung bei Eierstockzysten. Die bestehende Notfalleinstufung zusätzlich anhand der verlinkten australischen Patienteninformation prüfen."
       ]
     }
   },
@@ -130,7 +145,10 @@
       "Hexenschuss",
       "Rücken verhoben",
       "Rueckenschmerzen",
-      "Schmerzen im Kreuz"
+      "Schmerzen im Kreuz",
+      "Rückenschmerzen",
+      "LWS-Schmerzen",
+      "Ischias"
     ],
     "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
   },
@@ -141,7 +159,9 @@
       "Schmerzen zwischen den Schulterblättern",
       "Schmerzen im mittleren Rücken",
       "Rückenweh",
-      "Rueckenschmerzen zwischen Schulterblättern"
+      "Rueckenschmerzen zwischen Schulterblättern",
+      "BWS-Schmerzen",
+      "Rücken verspannt"
     ]
   },
   "neck-pain": {
@@ -161,7 +181,9 @@
       "Schulter tut weh",
       "Schmerzen im Schultergelenk",
       "Schultersteife",
-      "steife Schulter"
+      "steife Schulter",
+      "Schulter tut weh beim Heben",
+      "Arm heben schmerzt"
     ]
   },
   "arm-hand-pain": {
@@ -171,7 +193,11 @@
       "Ellenbogenschmerzen",
       "Handgelenk tut weh",
       "Fingerschmerzen",
-      "Schmerzen im linken Arm"
+      "Schmerzen im linken Arm",
+      "Armschmerzen",
+      "Handschmerzen",
+      "Handgelenkschmerzen",
+      "linker Arm tut weh"
     ],
     "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
   },
@@ -181,10 +207,12 @@
       "Bein tut weh",
       "Wadenschmerzen",
       "Schmerzen hinten am Oberschenkel",
-      "Schmerzen im Gesäss",
+      "Schmerzen im Gesäß",
       "Ischiasschmerzen",
       "Schmerzen ziehen ins Bein",
-      "Oberschenkel aussen taub"
+      "Oberschenkel aussen taub",
+      "Schmerzen im Bein",
+      "schwere Beine"
     ],
     "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
   },
@@ -193,16 +221,17 @@
     "aliases": [
       "Gelenke tun weh",
       "Schmerzen in den Gelenken",
-      "grosser Zeh tut weh",
-      "schmerzende Gelenke"
+      "großer Zeh tut weh",
+      "schmerzende Gelenke",
+      "Gelenke geschwollen"
     ],
     "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/symptoms-of-musculoskeletal-disorders/joint-pain-single-joint"
   },
   "foot-pain": {
     "name": "Fußschmerzen",
     "aliases": [
-      "Fussschmerzen",
-      "Fuss tut weh",
+      "Fußschmerzen",
+      "Fuß tut weh",
       "Schmerzen an der Fußsohle",
       "Fußschmerzen beim Auftreten morgens"
     ]
@@ -213,7 +242,8 @@
       "Gesicht tut weh",
       "Wangenschmerzen",
       "Kieferschmerzen",
-      "Jochbein tut weh"
+      "Jochbein tut weh",
+      "Nervenschmerzen im Gesicht"
     ]
   },
   "skin-band-pain": {
@@ -237,8 +267,8 @@
     "msd": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-vaginal-bleeding/menstrual-cramps",
     "safety": {
       "redFlags": [
-        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn Sie sich unsicher sind, besonders bei Blutungen aus der Scheide, Schwindel oder Ohnmacht. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
-        "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Gehen Sie sofort in die Notaufnahme."
+        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn Sie sich unsicher sind, besonders bei Blutungen aus der Scheide oder Schwindel. Bei starken Schmerzen, Ohnmacht oder Kreislaufproblemen rufen Sie sofort 112 an. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
+        "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Gehen Sie sofort in die Notaufnahme. Bei sehr starken Beschwerden oder wenn Sie nicht sicher dorthin kommen, wählen Sie 112."
       ],
       "sources": [
         {
@@ -248,13 +278,15 @@
         {
           "title": "healthdirect: Ovarian torsion",
           "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        },
+        {
+          "title": "Eierstockzysten (Ovarialzysten)",
+          "url": "https://gesund.bund.de/eierstockzysten-ovarialzysten"
         }
       ],
       "review": [
-        "2026-12 安全修订：本站没有宫外孕和卵巢扭转这两种病，下腹痛的症状页只从已收录的肠道和泌尿病汇总急诊信号，漏掉了这两种急症，所以写在症状上。",
-        "第 1 条：NHS 异位妊娠页写一侧下腹痛、阴道出血、肩尖痛等，可能怀孕时联系全科医生或 111（即使验孕不是阳性）；突然剧痛伴头晕、晕倒、脸色苍白可能是输卵管破裂，打 999。healthdirect 写肚子痛又可能怀孕时去急诊。本站统一写“马上去急诊”，比 NHS 的 111 更急，是编辑判断，请医生确认。",
-        "第 2 条：healthdirect 卵巢扭转页写卵巢扭转是急症，突然剧烈下腹或盆腔痛、尤其伴恶心呕吐时打 000 或直接去急诊。",
-        "加在左下腹痛、右下腹痛、下腹痛和经期腹痛四个症状上：宫外孕的出血和痛容易被当成来月经。"
+        "Sicherheitsnetz für zwei Notfälle, die keine eigene Erkrankungsseite haben. Zeitfenster bei Verdacht auf eine Eileiterschwangerschaft und die Nennung des Notrufs bei Zeichen eines Kreislaufproblems ärztlich prüfen.",
+        "Bei Verdacht auf eine Eierstockverdrehung sofort in die Notaufnahme. Die Quelle von gesund.bund.de beschreibt die Stieldrehung bei Eierstockzysten. Die bestehende Notfalleinstufung zusätzlich anhand der verlinkten australischen Patienteninformation prüfen."
       ]
     }
   },
@@ -274,7 +306,10 @@
       "hohes Fieber",
       "leichtes Fieber",
       "Schüttelfrost",
-      "mir ist heiss"
+      "mir ist heiß",
+      "Temperatur haben",
+      "fiebrig",
+      "Fieber messen"
     ],
     "msd": "https://www.msdmanuals.com/home/infections/biology-of-infectious-disease/fever-in-adults"
   },
@@ -286,16 +321,20 @@
       "schlapp",
       "keine Energie",
       "schnell erschöpft",
-      "kraftlos"
+      "kraftlos",
+      "erschöpft",
+      "Erschöpfung",
+      "antriebslos",
+      "Abgeschlagenheit"
     ]
   },
   "sweating": {
     "name": "Starkes Schwitzen",
     "aliases": [
-      "Schweissausbruch",
+      "Schweißausbruch",
       "kalter Schweiß",
       "stark am Schwitzen",
-      "schweissgebadet",
+      "schweißgebadet",
       "Hitze schlecht vertragen"
     ]
   },
@@ -340,7 +379,10 @@
       "desorientiert",
       "redet wirr",
       "erkennt niemanden",
-      "lässt sich nicht wecken"
+      "lässt sich nicht wecken",
+      "verwirrt",
+      "durcheinander",
+      "wirres Reden"
     ]
   },
   "weight-loss": {
@@ -368,7 +410,10 @@
       "trockener Husten",
       "Husten mit Auswurf",
       "gelber Schleim",
-      "Husten geht nicht weg"
+      "Husten geht nicht weg",
+      "Hustenreiz",
+      "Husten mit Schleim",
+      "Husten nachts"
     ],
     "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/cough-in-adults"
   },
@@ -379,8 +424,11 @@
       "bekomme schlecht Luft",
       "keine Luft bekommen",
       "Kurzatmigkeit",
-      "ausser Atem",
-      "schwer atmen"
+      "außer Atem",
+      "schwer atmen",
+      "kriege keine Luft",
+      "kurzatmig",
+      "Atembeschwerden"
     ],
     "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/shortness-of-breath"
   },
@@ -410,7 +458,7 @@
       "Herzrasen",
       "Herzstolpern",
       "Herz flattert",
-      "unregelmässiger Puls",
+      "unregelmäßiger Puls",
       "Herz setzt aus",
       "schneller Herzschlag"
     ],
@@ -425,7 +473,11 @@
       "kotzen",
       "würgen",
       "speiben",
-      "Uebelkeit"
+      "Uebelkeit",
+      "mir ist schlecht",
+      "übergeben",
+      "Brechdurchfall",
+      "Magen-Darm"
     ],
     "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/nausea-and-vomiting-in-adults"
   },
@@ -447,7 +499,10 @@
       "Luft im Bauch",
       "Völlegefühl",
       "schnell satt",
-      "Aufstoßen"
+      "Aufstoßen",
+      "aufgebläht",
+      "Bauch aufgebläht",
+      "Pupsen"
     ],
     "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion"
   },
@@ -554,7 +609,11 @@
       "Lichtblitze",
       "Doppelbilder",
       "sehe doppelt",
-      "Sehverlust"
+      "Sehverlust",
+      "Sehstörungen",
+      "Augenflimmern",
+      "Schleier vor den Augen",
+      "verschwommen sehen"
     ],
     "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/vision-blurred"
   },
@@ -700,7 +759,7 @@
     "aliases": [
       "gelbe Augen",
       "Haut wird gelb",
-      "gelbes Augenweiss",
+      "gelbes Augenweiß",
       "Ikterus"
     ],
     "msd": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/manifestations-of-liver-disease/jaundice-in-adults"
@@ -718,7 +777,7 @@
     "name": "Geschwollene Beine",
     "aliases": [
       "dicke Knöchel",
-      "geschwollene Füsse",
+      "geschwollene Füße",
       "geschwollene Wade",
       "ein Bein geschwollen",
       "schwere Beine",
@@ -730,7 +789,7 @@
     "name": "Rote, geschwollene Gelenke",
     "aliases": [
       "Gelenk geschwollen",
-      "Gelenk rot und heiss",
+      "Gelenk rot und heiß",
       "Knie dick",
       "Zeh geschwollen",
       "warmes Gelenk"
@@ -743,17 +802,24 @@
       "Morgensteifigkeit",
       "kann Arm nicht heben",
       "kann Kopf nicht drehen",
-      "steifer Rücken"
+      "steifer Rücken",
+      "verspannt",
+      "Verspannung",
+      "Nacken verspannt",
+      "steifer Nacken"
     ]
   },
   "numbness": {
     "name": "Taubheit oder Kribbeln in Händen oder Füßen",
     "aliases": [
       "Hände taub",
-      "Füsse kribbeln",
+      "Füße kribbeln",
       "Ameisenlaufen",
       "Hände eingeschlafen",
-      "kein Gefühl in der Hand"
+      "kein Gefühl in der Hand",
+      "Taubheitsgefühl",
+      "Kribbeln in den Händen",
+      "eingeschlafene Hände"
     ],
     "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/numbness"
   },
@@ -796,7 +862,11 @@
       "kann nicht einschlafen",
       "wache nachts auf",
       "Durchschlafprobleme",
-      "Schmerzen wecken mich"
+      "Schmerzen wecken mich",
+      "Schlaflosigkeit",
+      "Durchschlafstörung",
+      "Einschlafstörung",
+      "kann nicht schlafen"
     ],
     "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
   },
@@ -869,7 +939,7 @@
   "red-swollen-skin": {
     "name": "Rote, heiße, geschwollene Haut",
     "aliases": [
-      "Haut rot und heiss",
+      "Haut rot und heiß",
       "schmerzende Hautschwellung",
       "roter Fleck am Bein",
       "Haut um Wunde gerötet"
@@ -885,8 +955,8 @@
     ],
     "safety": {
       "redFlags": [
-        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn Sie sich unsicher sind, besonders bei Blutungen aus der Scheide, Schwindel oder Ohnmacht. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
-        "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Gehen Sie sofort in die Notaufnahme."
+        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn Sie sich unsicher sind, besonders bei Blutungen aus der Scheide oder Schwindel. Bei starken Schmerzen, Ohnmacht oder Kreislaufproblemen rufen Sie sofort 112 an. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
+        "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Gehen Sie sofort in die Notaufnahme. Bei sehr starken Beschwerden oder wenn Sie nicht sicher dorthin kommen, wählen Sie 112."
       ],
       "sources": [
         {
@@ -896,13 +966,15 @@
         {
           "title": "healthdirect: Ovarian torsion",
           "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        },
+        {
+          "title": "Eierstockzysten (Ovarialzysten)",
+          "url": "https://gesund.bund.de/eierstockzysten-ovarialzysten"
         }
       ],
       "review": [
-        "2026-12 安全修订：本站没有宫外孕和卵巢扭转这两种病，下腹痛的症状页只从已收录的肠道和泌尿病汇总急诊信号，漏掉了这两种急症，所以写在症状上。",
-        "第 1 条：NHS 异位妊娠页写一侧下腹痛、阴道出血、肩尖痛等，可能怀孕时联系全科医生或 111（即使验孕不是阳性）；突然剧痛伴头晕、晕倒、脸色苍白可能是输卵管破裂，打 999。healthdirect 写肚子痛又可能怀孕时去急诊。本站统一写“马上去急诊”，比 NHS 的 111 更急，是编辑判断，请医生确认。",
-        "第 2 条：healthdirect 卵巢扭转页写卵巢扭转是急症，突然剧烈下腹或盆腔痛、尤其伴恶心呕吐时打 000 或直接去急诊。",
-        "加在左下腹痛、右下腹痛、下腹痛和经期腹痛四个症状上：宫外孕的出血和痛容易被当成来月经。"
+        "Sicherheitsnetz für zwei Notfälle, die keine eigene Erkrankungsseite haben. Zeitfenster bei Verdacht auf eine Eileiterschwangerschaft und die Nennung des Notrufs bei Zeichen eines Kreislaufproblems ärztlich prüfen.",
+        "Bei Verdacht auf eine Eierstockverdrehung sofort in die Notaufnahme. Die Quelle von gesund.bund.de beschreibt die Stieldrehung bei Eierstockzysten. Die bestehende Notfalleinstufung zusätzlich anhand der verlinkten australischen Patienteninformation prüfen."
       ]
     }
   },

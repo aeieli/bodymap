@@ -20,11 +20,11 @@ export const site: Dict['site'] = {
     kinds: { symptom: 'Symptom', disease: 'Erkrankung', pain: 'Schmerzlexikon' },
     empty: 'Keine Treffer für „{text}“. Versuchen Sie es mit anderen Wörtern oder tippen Sie auf die Stelle am Körper.',
     unavailable: 'Die Suche ist vorübergehend nicht verfügbar. Versuchen Sie es erneut.',
-    bloodPressure: 'Blutdruck {reading} · {band}',
+    bloodPressure: 'Blutdruck {reading} · {band} (Praxiswerte)',
   },
   links: {
     symptoms: 'Häufige Symptome',
-    departments: 'Medizinische Fachabteilungen',
+    departments: 'Anlaufstellen und Fachrichtungen',
     exams: 'Medizinische Untersuchungen',
     diseases: 'Häufige Erkrankungen',
     about: 'Über diese Website',
@@ -54,9 +54,9 @@ export const site: Dict['site'] = {
     date: (iso: string) => date.format(new Date(iso)),
   },
   sources: {
-    heading: 'Quellen (überwiegend auf Englisch)',
+    heading: 'Quellen',
     line: (shown: readonly string[], total: number) => `Quellen für diese Seite: ${list.format([...shown, ...(total > shown.length ? [`${total - shown.length} weitere`] : [])])}.`,
-    all: 'Alle Quellen zu dieser Seite (überwiegend auf Englisch)',
+    all: 'Alle Quellen zu dieser Seite',
   },
   language: { label: 'Sprache', switchTo: 'Sprache wechseln' },
   notFound: {

@@ -43,9 +43,9 @@ export const finder: Dict['finder'] = {
     heading: 'Das könnte mit Ihren Beschwerden zusammenhängen',
     order: 'Nach Übereinstimmung mit Ihrer Auswahl sortiert. Das Ergebnis ersetzt keine Diagnose',
     alarm:
-      `Wenn die Schmerzen stark sind oder nicht nachlassen, Ihnen kalter Schweiß ausbricht, Sie ohnmächtig werden oder schwer Luft bekommen, gehen Sie sofort in die Notaufnahme oder rufen Sie ${care.emergencyNumber} an. Lesen Sie hier nicht erst weiter.`,
+      `Holen Sie sofort Hilfe, wenn die Schmerzen stark sind oder nicht nachlassen, Ihnen kalter Schweiß ausbricht, Sie ohnmächtig werden oder schwer Luft bekommen. Bei Notfallzeichen wählen Sie ${care.emergencyNumber}.`,
     restartRegion: 'Wieder mit einer Körperstelle beginnen',
-    departments: 'Fachabteilung',
+    departments: 'Anlaufstellen',
     exams: 'Übliche Untersuchungen',
     go: 'Zur Erkrankung',
     goWhich: (name) => `: ${name}`,
@@ -87,7 +87,7 @@ export const finder: Dict['finder'] = {
     symptomNoteAt: '{name}: Diese Beschwerden kommen häufig dazu. Wählen Sie alles aus, was zutrifft.',
     matches: 'Passt zu {n} Ihrer Angaben',
     noMatch:
-      'Keine der häufigen Erkrankungen hier passt zu dieser Kombination. Wählen Sie weniger Angaben aus. Wenn die Beschwerden anhalten oder schlimmer werden, lassen Sie sie ärztlich abklären.',
+      'Keine der häufigen Erkrankungen hier passt zu dieser Kombination. Wählen Sie weniger Angaben aus. Wenn die Beschwerden anhalten oder schlimmer werden, wenden Sie sich an Ihre Hausarztpraxis. Bei dringenden Beschwerden außerhalb der Sprechzeiten hilft 116117. Bei Notfallzeichen wählen Sie 112.',
     noPicks: 'Wählen Sie zuerst eine Körperstelle aus. Mit einer Körperstelle, einer Schmerzart oder einem anderen Symptom lässt sich die Suche eingrenzen.',
     modelMismatch: 'Diese Auswahl passt nicht zum aktuellen Körpermodell: {symptoms}. Im ersten Schritt können Sie das Modell wechseln.',
     changeModel: 'Körpermodell wechseln',

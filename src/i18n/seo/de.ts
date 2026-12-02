@@ -27,7 +27,7 @@ const DISEASE_NAMES: Partial<Record<string, string>> = {
 };
 
 const diseaseName = (disease: Disease) => DISEASE_NAMES[disease.id] ?? nameOf(disease);
-const emergencyAction = 'Holen Sie sofort Notfallhilfe.';
+const emergencyAction = 'Bei Notfallzeichen sofort 112 wählen oder in die Notaufnahme gehen.';
 const summary = 'Hier finden Sie typische Anzeichen und Informationen zur ärztlichen Abklärung.';
 const symptomInSentence = (name: string) =>
   name.replace(/^(Gelbe|Geschwollene|Häufiges|Juckende|Plötzliche|Rote[rs]?|Seitliche|Schlechter|Starkes|Trüber|Ungewollter|Verstopfte|Verschwommenes|Pfeifende|Schwache|Verwaschene)\b/, (word) => word.toLowerCase());
@@ -36,8 +36,8 @@ function diseaseTitle(disease: Disease, symptoms: ReadonlyMap<string, Symptom>):
   const name = disease.id === 'copd' ? 'COPD' : disease.id === 'gerd' ? 'Refluxkrankheit' : diseaseName(disease);
   const sign = nameOf(symptoms.get(disease.symptoms[0]!.symptom)!);
   return title(
-    `${name}: Symptome, Fachrichtung und Untersuchungen`,
-    `${name}: Fachrichtung und Untersuchungen`,
+    `${name}: Symptome, Anlaufstellen und Untersuchungen`,
+    `${name}: Anlaufstellen und Untersuchungen`,
     `${name}: Symptome und Untersuchungen`,
     ...(!name.toLowerCase().includes(sign.toLowerCase()) ? [`${name}: ${sign}`] : []),
     `${name}: Symptome`,
@@ -135,7 +135,7 @@ function symptomTitle(symptom: Symptom): string {
 const SYMPTOM_DESCRIPTIONS: Partial<Record<string, string>> = {
   'urine-change': 'Nierensteine können Blut im Urin verursachen. Bei akuter Virushepatitis kann Urin dunkelbraun werden, bei einem Harnwegsinfekt trüb.',
   'gi-bleeding': 'Blut erbrechen oder schwarzer Stuhl: Ein Geschwür kann bluten. Holen Sie sofort Notfallhilfe. Bei Divertikulitis kann Blut im Stuhl auftreten.',
-  'chest-pain': 'Plötzliche oder anhaltende Brustschmerzen? Holen Sie sofort Notfallhilfe. Ursachen können Herzinfarkt, Aortendissektion oder Lungenembolie sein.',
+  'chest-pain': 'Plötzliche oder anhaltende Brustschmerzen? Wählen Sie sofort 112. Ursachen können Herzinfarkt, Aortendissektion oder Lungenembolie sein.',
 };
 
 function symptomDescription(symptom: Symptom, diseases: readonly Disease[], departmentIds: readonly DepartmentId[]): string {
@@ -149,7 +149,7 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
       `${name}: Was können die Beschwerden bedeuten?`];
   if (diseases[0]?.urgency === 'emergency') {
     const action = symptom.id === 'slurred-speech'
-      ? 'Holen Sie bei plötzlich verwaschener Sprache sofort Notfallhilfe.'
+      ? 'Wählen Sie bei plötzlich verwaschener Sprache sofort 112.'
       : diseases[1]?.urgency === 'emergency'
         ? `Bei Notfallzeichen sofort ${careProfile.emergencyNumber} wählen.`
         : `Holen Sie bei Verdacht auf ${names[0]} sofort Notfallhilfe.`;
@@ -183,7 +183,9 @@ const SPECIALISTS: Partial<Record<DepartmentId, string>> = {
 };
 
 function departmentHeading(id: DepartmentId): string {
-  return `${nameOfDepartment(id)}: Was wird dort behandelt?`;
+  const name = nameOfDepartment(id);
+  const unavailable: readonly string[] = careProfile.unavailableDepartments;
+  return unavailable.includes(id) ? `${name} in Deutschland` : `${name}: Was wird dort behandelt?`;
 }
 
 function departmentTitle(id: DepartmentId): string {
@@ -217,7 +219,7 @@ const EXAM_LEADS: Partial<Record<string, string>> = {
   'blood-routine': 'Im Blutbild geben rote und weiße Blutkörperchen sowie Blutplättchen Hinweise auf Infektionen oder Blutarmut.',
   'head-cta': 'Ein CT mit Kontrastmittel zeigt Aussackungen oder Engstellen der Blutgefäße in Kopf und Hals.',
   'hepatitis-serology': 'Bluttests auf Virusbestandteile oder Antikörper zeigen, welches Hepatitisvirus vorliegt und ob die Infektion frisch ist.',
-  'office-bp': 'Der Blutdruck wird in der Praxis und über mehrere Tage zu Hause gemessen. Der Mittelwert hilft, Bluthochdruck zu erkennen.',
+  'office-bp': 'Bei auffälligem Praxisblutdruck folgt möglichst eine Langzeitmessung. Auch Messungen zu Hause können zur Abklärung beitragen.',
   'exercise-ecg': 'Beim Belastungs-EKG wird die Herzaktivität aufgezeichnet, während Sie auf einem Fahrrad treten oder auf einem Laufband gehen.',
   gastroscopy: 'Bei der Magenspiegelung zeigt eine Kamera an einem biegsamen Schlauch Speiseröhre, Magen und Zwölffingerdarm.',
   'lumbar-puncture': 'Bei der Lumbalpunktion wird mit einer dünnen Nadel am unteren Rücken Flüssigkeit entnommen und auf Blut oder eine Infektion untersucht.',
@@ -231,7 +233,7 @@ function examDescription(exam: Exam, diseases: readonly Disease[], departmentIds
   return describe(
     [definition, `${nameOf(exam)}: Erfahren Sie, wie die Untersuchung abläuft und was dabei geprüft wird.`],
     fewer(names).map((name) => `Zur Abklärung: ${name}.`),
-    fewer(departmentIds.slice(0, 2).map(nameOfDepartment)).map((name) => `Mögliche Fachabteilungen: ${name}.`),
+    fewer(departmentIds.slice(0, 2).map(nameOfDepartment)).map((name) => `Beteiligte Fachrichtung: ${name}.`),
     [exam.radiation ? 'Dabei kommt ionisierende Strahlung zum Einsatz.' : 'Die Untersuchung kommt ohne ionisierende Strahlung aus.'],
     ['Erfahren Sie, wann die Untersuchung infrage kommt.'],
   );

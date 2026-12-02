@@ -1,4 +1,3 @@
-import care from '../../../content/i18n/de/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 const list = new Intl.ListFormat('de');
@@ -17,16 +16,16 @@ export const disease: Dict['disease'] = {
   measuresDirectly: (devices) => `Misst den Wert direkt: ${devices}`,
   hintsOnly: (devices) => `Gibt Hinweise, ersetzt keine Diagnose: ${devices}`,
   vitalBands: 'Messwerte und ihre Bereiche ansehen →',
-  reading: 'Zum Weiterlesen (auf Englisch)',
+  reading: 'Zum Weiterlesen',
   msdConsumer: 'MSD Manual · Ausgabe für alle (Englisch)',
   msdConsumerNote: 'Allgemeinverständlich erklärt',
   msdProfessional: 'MSD Manual · Fachausgabe (Englisch)',
   msdProfessionalNote: 'Diagnose, Abgrenzung von ähnlichen Erkrankungen und Behandlung',
-  hospital: 'Welche Fachrichtung ist zuständig?',
-  departments: 'Fachabteilungen',
+  hospital: 'An wen können Sie sich wenden?',
+  departments: 'Anlaufstellen',
   severePain: (department) => `Bei starken Schmerzen: ${department}`,
   exams: 'Übliche Untersuchungen',
-  redFlags: `Rufen Sie sofort ${care.emergencyNumber} an oder gehen Sie in die Notaufnahme, wenn Sie mindestens eines dieser Anzeichen bemerken`,
-  seeDoctorSoon: 'Lassen Sie sich heute oder morgen ärztlich untersuchen, wenn Sie mindestens eines dieser Anzeichen bemerken',
+  redFlags: 'Wann Sie sofort den Notruf 112 wählen oder in die Notaufnahme müssen',
+  seeDoctorSoon: 'Heute oder morgen ärztlich abklären. Wenn es außerhalb der Sprechzeiten nicht warten kann, wählen Sie 116117.',
   related: 'Andere Erkrankungen an dieser Körperstelle',
 };

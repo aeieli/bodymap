@@ -12,8 +12,8 @@ export const directory: Dict['directory'] = {
     hint: (shown: readonly string[], total: number) => list.format([...shown, ...(total > shown.length ? [`${total - shown.length} weitere`] : [])]),
   },
   departments: {
-    title: (n: number) => `${n} medizinische Fachabteilungen und was sie behandeln`,
-    description: (n: number) => `Welche Fachabteilung ist zuständig? ${n} Fachabteilungen mit typischen Erkrankungen, Symptomen und Untersuchungen sowie Hinweisen für die Notaufnahme.`,
+    title: (n: number) => `Anlaufstellen in Deutschland: ${n} Fachrichtungen`,
+    description: (n: number) => `Erste Anlaufstellen in Deutschland und ${n} Fachrichtungen im Überblick. Wann die Hausarztpraxis, 116117 oder der Notruf 112 hilft.`,
     lede: care.copy.directoryIntro,
     hint: (shown: readonly string[], total: number) => `${total === 1 ? '1 Erkrankung' : `${total} Erkrankungen`}: ${shown.join(', ')}${total > shown.length ? ' und weitere' : ''}`,
   },
@@ -35,9 +35,9 @@ export const directory: Dict['directory'] = {
     tabs: 'Sortieren nach',
     system: { label: 'Organsystem' },
     department: {
-      label: 'Fachabteilung',
-      hint: 'Wählen Sie zuerst eine Fachabteilung. Eine Erkrankung lässt sich häufig in mehreren Abteilungen behandeln. Bei starken Schmerzen oder Notfallzeichen gehen Sie in die Notaufnahme.',
-      emergencyNote: 'Gehen Sie zuerst in die Notaufnahme. Von dort werden Sie an die passende Fachabteilung weitergeleitet.',
+      label: 'Anlaufstelle oder Fachrichtung',
+      hint: 'Sortieren Sie nach Anlaufstelle oder Fachrichtung. Die Hausarztpraxis ist meist der erste Kontakt. Bei Notfallzeichen wählen Sie 112 oder gehen Sie sofort in die Notaufnahme.',
+      emergencyNote: 'Bei einem Notfall sorgt der Rettungsdienst oder die Notaufnahme für die weitere Versorgung.',
     },
     pain: {
       label: 'Schmerzart',
@@ -48,7 +48,7 @@ export const directory: Dict['directory'] = {
     urgency: {
       label: 'Dringlichkeit',
       hint: 'Dieselbe Erkrankung kann leicht oder schwer verlaufen. Je nach Verlauf ist eine andere Anlaufstelle zuständig. Achten Sie auf die Warnzeichen auf der jeweiligen Seite.',
-      emergencyNote: `Rufen Sie bei Notfallzeichen ${care.emergencyNumber} an oder gehen Sie direkt in die Notaufnahme.`,
+      emergencyNote: `Wählen Sie bei Notfallzeichen ${care.emergencyNumber} oder gehen Sie sofort in die Notaufnahme. Bei dringenden Beschwerden außerhalb der Sprechzeiten hilft ${care.adviceLine}.`,
     },
     device: {
       label: 'Messungen zu Hause',

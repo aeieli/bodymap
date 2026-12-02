@@ -10,15 +10,18 @@ export const vital: Dict['vital'] = {
   measuresDirectly: (devices) => `Misst den Wert direkt: ${devices}`,
   hintOnly: (devices) => `Gibt nur Hinweise: ${devices}`,
   index: {
-    title: 'Körpermesswerte: normale Werte für Blutdruck, Puls und SpO2',
-    description: 'Welche Werte für Blutdruck, Puls, Blutsauerstoff, Temperatur und Blutzucker normal sind, wie sich Abweichungen anfühlen und welche Geräte sie messen.',
+    title: 'Körpermesswerte in Deutschland einordnen',
+    description: 'Blutdruck, Puls, Blutsauerstoff, Temperatur und Blutzucker einordnen. Mit Hinweisen zu Messgeräten, deutschen Richtwerten und Warnzeichen.',
     lede: 'Spürt man hohen Blutdruck? Kann eine Smartwatch ihn erkennen?',
     bandCount: (count) => `${count} Wertebereiche`,
     bandTitle: (label, range) => `${label}: ${range}`,
     bandHidden: (label, severity) => `${label} (${severity.toLowerCase()})`,
   },
   page: {
-    unit: (unit) => `Einheit: ${unit}`,
+    unit: (unit) => {
+      const [primary, secondary] = unit.split(' / ', 2);
+      return secondary ? `Einheit: ${primary} (${secondary})` : `Einheit: ${primary}`;
+    },
     bands: 'Wertebereiche und mögliche Beschwerden',
     bandsLabel: 'Wählen Sie einen Wertebereich, um die Beschwerden am Körper zu sehen',
     devices: 'Welche Geräte messen den Wert?',
@@ -34,10 +37,10 @@ export const vital: Dict['vital'] = {
     feltIn: (where) => `Betroffene Körperstellen: ${where}`,
     nothingFelt: 'In diesem Bereich spüren Sie meist nichts',
     check: {
-      heading: 'Messwert einordnen',
+      heading: 'Blutdruck aus Praxis oder Klinik einordnen',
       top: 'Oberer Wert (systolisch)',
       bottom: 'Unterer Wert (diastolisch)',
-      result: '{reading} liegt im Bereich „{band}“',
+      result: 'Praxiswerte: {reading} · {band}. Bei niedrigen Werten oder Beschwerden beachten Sie die Hinweise weiter unten.',
       split: 'Die beiden Zahlen liegen in verschiedenen Bereichen. Es zählt der höhere Bereich.',
       invalid: 'Prüfen Sie die Eingabe. Verwenden Sie ganze Zahlen: oben 60–300, unten 30–200. Die obere Zahl muss größer sein.',
     },
