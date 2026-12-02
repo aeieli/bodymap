@@ -85,7 +85,7 @@
   },
   "ambulatory-bp": {
     "name": "Monitoreo ambulatorio de presión arterial de 24 horas",
-    "plain": "Llevas un brazalete que se infla solo durante todo un día. Registra tu presión arterial durante el día y la noche."
+    "plain": "Usted lleva un brazalete que se infla solo durante todo un día. Registra su presión arterial durante el día y la noche."
   },
   "leg-vein-ultrasound": {
     "name": "Ultrasonido de las venas de la pierna",
@@ -105,11 +105,11 @@
   },
   "spirometry": {
     "name": "Prueba de función pulmonar (espirometría)",
-    "plain": "Soplas con fuerza en una máquina que mide cuánto aire puedes exhalar y a qué velocidad. A menudo se realiza antes y después de inhalar un medicamento que abre las vías respiratorias."
+    "plain": "Usted sopla con fuerza en una máquina que mide cuánto aire puede exhalar y a qué velocidad. A menudo se realiza antes y después de inhalar un medicamento que abre las vías respiratorias."
   },
   "feno": {
     "name": "Prueba de FeNO (óxido nítrico exhalado)",
-    "plain": "Exhalas constantemente en una máquina, que mide cuánta inflamación alérgica hay en tus vías respiratorias."
+    "plain": "Usted exhala constantemente en una máquina, que mide cuánta inflamación alérgica hay en sus vías respiratorias."
   },
   "gastroscopy": {
     "name": "Gastroscopia (endoscopia digestiva alta)",
@@ -193,7 +193,7 @@
   },
   "sleep-study": {
     "name": "Estudio del sueño",
-    "plain": "Duermes una noche con sensores en tu cuerpo que registran tu respiración, oxígeno en sangre y sueño. El resultado muestra cuántas veces por hora se detiene la respiración."
+    "plain": "Usted duerme una noche con sensores en su cuerpo que registran su respiración, oxígeno en sangre y sueño. El resultado muestra cuántas veces por hora se detiene la respiración."
   },
   "eye-pressure": {
     "name": "Prueba de presión ocular (tonometría)",
@@ -237,7 +237,7 @@
   },
   "bone-density-scan": {
     "name": "Densitometría ósea (DEXA)",
-    "plain": "Usted permanece quieto mientras una máquina pasa por la parte inferior de la columna y la cadera. Mide la densidad de tus huesos en unos minutos para detectar osteoporosis. La dosis de radiación es muy baja."
+    "plain": "Usted permanece quieto mientras una máquina pasa por la parte inferior de la columna y la cadera. Mide la densidad de sus huesos en unos minutos para detectar osteoporosis. La dosis de radiación es muy baja."
   },
   "ctpa": {
     "name": "Angiotomografía pulmonar (angio-TC pulmonar)",
@@ -245,7 +245,7 @@
   },
   "lumbar-puncture": {
     "name": "Punción lumbar",
-    "plain": "Te acuestas de lado y te acurrucas. Se introduce una aguja delgada entre 2 huesos en la parte baja de la espalda para extraer una pequeña cantidad de líquido alrededor del cerebro y la médula espinal, que se analiza para detectar sangre o infección."
+    "plain": "Usted se acuesta de lado y se acurruca. Se introduce una aguja delgada entre 2 huesos en la parte baja de la espalda para extraer una pequeña cantidad de líquido alrededor del cerebro y la médula espinal, que se analiza para detectar sangre o infección."
   },
   "head-cta": {
     "name": "Angiotomografía de cabeza y cuello",

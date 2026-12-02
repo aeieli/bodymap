@@ -13,11 +13,11 @@ export const site: Dict['site'] = {
   search: {
     label: 'Buscar síntomas o afecciones',
     placeholder: 'Buscar síntomas',
-    menuPlaceholder: 'Escribe un síntoma, por ejemplo, dolor de panza abajo a la derecha',
+    menuPlaceholder: 'Escriba un síntoma, por ejemplo, dolor de panza abajo a la derecha',
     results: 'Resultados de la búsqueda',
     kinds: { symptom: 'Síntoma', disease: 'Afección', pain: 'Diccionario del dolor' },
-    empty: 'No encontramos resultados para «{text}». Prueba otras palabras o toca la zona del cuerpo.',
-    unavailable: 'La búsqueda no está disponible en este momento. Vuelve a intentarlo.',
+    empty: 'No encontramos resultados para «{text}». Pruebe otras palabras o toque la zona del cuerpo.',
+    unavailable: 'La búsqueda no está disponible en este momento. Vuelva a intentarlo.',
     bloodPressure: 'Presión arterial {reading} · {band}',
   },
   links: {
@@ -29,7 +29,7 @@ export const site: Dict['site'] = {
     credits: 'Fuentes',
   },
   footer: {
-    note: 'Información de salud, sin fines de diagnóstico. Si notas señales de alarma, llama de inmediato a emergencias (112 en España, 911 en México y gran parte de América Latina).',
+    note: 'Información de salud, sin fines de diagnóstico. Si nota señales de alarma, llame de inmediato a emergencias (112 en España, 911 en México y gran parte de América Latina).',
     nav: 'Navegación del pie de página',
   },
   tabs: { label: 'Navegación inferior', home: 'Inicio', symptom: 'Síntomas', disease: 'Afecciones', pain: 'Dolor', vital: 'Mediciones' },
@@ -40,7 +40,7 @@ export const site: Dict['site'] = {
     modelText:
       'Adaptado de Z-Anatomy, CC BY-SA 4.0; geometría original BodyParts3D © DBCLS, CC BY 4.0. Seleccionamos piezas, reducimos la malla y convertimos el formato.',
     textHeading: 'Texto',
-    textText: 'Escribimos con nuestras propias palabras. Puedes consultar las referencias de cada página en Fuentes.',
+    textText: 'Escribimos con nuestras propias palabras. Puede consultar las referencias de cada página en Fuentes.',
     license: 'Licencia completa',
     sources: 'Fuentes',
   },
@@ -67,8 +67,8 @@ export const site: Dict['site'] = {
   notFound: {
     title: 'Página no encontrada',
     description:
-      'No encontramos esta página. En el cuerpo en 3D de BodyMap puedes buscar síntomas, sus posibles causas, a qué médico acudir y qué pruebas suelen pedir.',
-    before: 'No hay ninguna página en esta dirección. Puedes',
+      'No encontramos esta página. En el cuerpo en 3D de BodyMap puede buscar síntomas, sus posibles causas, a qué médico acudir y qué pruebas suelen pedir.',
+    before: 'No hay ninguna página en esta dirección. Puede',
     home: 'ir al inicio',
     middle: ' o ',
     finder: 'buscar un síntoma',

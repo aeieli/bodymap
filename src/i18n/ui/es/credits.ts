@@ -5,7 +5,7 @@ export const credits: Dict['credits'] = {
   description:
     'Licencias y créditos del modelo del cuerpo en 3D de BodyMap, basado en Z-Anatomy y BodyParts3D, y las fuentes médicas de cada página.',
   intro:
-    'Escribimos con nuestras propias palabras a partir de las fuentes que figuran aquí, muchas en inglés. El contenido es informativo. Mientras esté pendiente de revisión médica, sigue las indicaciones de tu médico.',
+    'Escribimos con nuestras propias palabras a partir de las fuentes que figuran aquí, muchas en inglés. El contenido es informativo. Mientras esté pendiente de revisión médica, siga las indicaciones de su médico.',
   diseases: 'Afecciones',
   model: {
     before: 'El cuerpo 3D y los clips de animación están adaptados de ',

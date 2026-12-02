@@ -129,7 +129,7 @@
     "plain": {
       "short": "Duele al presionar",
       "card": [
-        "Presionas un punto",
+        "Usted presiona un punto",
         "y duele mucho"
       ]
     },
@@ -203,7 +203,7 @@
     "plain": {
       "short": "Duele con un golpecito",
       "card": [
-        "Das un golpecito",
+        "Usted da un golpecito",
         "y duele por dentro"
       ]
     },
@@ -342,7 +342,7 @@
       ]
     },
     "definition": "Un dolor caliente y punzante, como si le quemaran, escaldaran o lastimaran con ácido.",
-    "mechanism": "Hay 2 causas frecuentes. Una está en el aparato digestivo. Si el ácido del estómago vuelve al esófago (el tubo que lleva la comida al estómago), o si hay una úlcera en el estómago o en el duodeno, puedes notar ardor en la parte alta del abdomen o detrás del esternón. Comer o tomar antiácidos suele aliviarlo. La otra causa es una lesión en el propio nervio, que envía señales de dolor por su cuenta. Así, puedes notar ardor y a menudo hormigueo aunque nada te toque.",
+    "mechanism": "Hay 2 causas frecuentes. Una está en el aparato digestivo. Si el ácido del estómago vuelve al esófago (el tubo que lleva la comida al estómago), o si hay una úlcera en el estómago o en el duodeno, puede notar ardor en la parte alta del abdomen o detrás del esternón. Comer o tomar antiácidos suele aliviarlo. La otra causa es una lesión en el propio nervio, que envía señales de dolor por su cuenta. Así, puede notar ardor y a menudo hormigueo aunque nada lo toque.",
     "examples": [
       "Reflujo ácido o ERGE (ardor de estómago que sube desde la parte superior del abdomen hacia la garganta)",
       "Úlcera de estómago o duodenal, o úlcera péptica (dolor ardiente en la parte superior del abdomen)",
@@ -405,7 +405,7 @@
       "short": "Como un corte a cuchillo",
       "card": [
         "Intenso, como un corte",
-        "puedes señalar el punto"
+        "puede señalar el punto"
       ]
     },
     "definition": "Dolor agudo, intenso y claramente delimitado, también descrito como cortante, como un cuchillo. Por lo general, las personas pueden señalar dónde les duele.",
@@ -568,7 +568,7 @@
       ]
     },
     "definition": "Un dolor leve, soportable y débil. Puede aparecer y desaparecer o permanecer allí durante mucho tiempo.",
-    "mechanism": "Este dolor suele empezar en órganos internos o tejidos profundos y llegar al cerebro por fibras nerviosas finas y lentas. Es sordo y constante, aparece poco a poco y cuesta ubicarlo. Una molestia leve puede tener una causa grave. Consulta pronto a un médico si además tienes fiebre, pérdida de peso, dolor que te despierta de noche, vómitos con sangre, sangre en las heces, o la piel y el blanco de los ojos amarillentos.",
+    "mechanism": "Este dolor suele empezar en órganos internos o tejidos profundos y llegar al cerebro por fibras nerviosas finas y lentas. Es sordo y constante, aparece poco a poco y cuesta ubicarlo. Una molestia leve puede tener una causa grave. Consulte pronto a un médico si además tiene fiebre, pérdida de peso, dolor que lo despierta de noche, vómitos con sangre, sangre en las heces, o la piel y el blanco de los ojos amarillentos.",
     "examples": [
       "Úlcera de estómago o duodenal, o úlcera péptica (dolor leve en la parte superior del abdomen que puede aliviarse después de comer o tomar antiácidos)",
       "Síndrome del intestino irritable o SII (dolor abdominal repetido, a menudo con cambios en los hábitos intestinales)"
@@ -594,10 +594,10 @@
       "short": "Dolor con fatiga muscular",
       "card": [
         "Músculos adoloridos",
-        "empeora al moverte"
+        "empeora al moverse"
       ]
     },
-    "definition": "Dolor muscular con sensación de pesadez. Se nota más cuando mueves, estiras o presionas el músculo, y es más leve en reposo.",
+    "definition": "Dolor muscular con sensación de pesadez. Se nota más cuando mueve, estira o presiona el músculo, y es más leve en reposo.",
     "mechanism": "El ejercicio poco habitual o excesivo causa pequeñas lesiones en el músculo, especialmente al hacer fuerza mientras se alarga. La inflamación activa los nervios del dolor. La molestia aumenta poco a poco durante el primer día tras hacer ejercicio, es más fuerte entre 1 y 3 días después y suele ceder en aproximadamente 1 semana. Antes se atribuía a una acumulación de ácido láctico, pero esa explicación se ha descartado en gran parte. Infecciones como la gripe también pueden causar dolor muscular en todo el cuerpo, sobre todo en la espalda y las piernas.",
     "examples": [
       "Dolor muscular en los días posteriores al ejercicio, conocido como dolor muscular de aparición tardía (por ejemplo, en la parte posterior del muslo)",
