@@ -1,0 +1,912 @@
+{
+  "headache": {
+    "name": "Kopfschmerzen",
+    "aliases": [
+      "Kopfweh",
+      "Kopf drückt",
+      "Kopf pocht",
+      "Schläfenschmerzen",
+      "Migräne"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/overview-of-headache"
+  },
+  "chest-pain": {
+    "name": "Brustschmerzen",
+    "aliases": [
+      "Brust tut weh",
+      "Schmerzen im Brustkorb",
+      "Stechen in der Brust",
+      "Schmerzen mittig in der Brust",
+      "Herzschmerzen",
+      "Schmerzen im Brustbereich"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/chest-pain"
+  },
+  "epigastric-pain": {
+    "name": "Magenschmerzen (Schmerzen im Oberbauch)",
+    "aliases": [
+      "Bauchweh",
+      "Magen tut weh",
+      "Schmerzen unter dem Brustbein",
+      "Druck im Oberbauch"
+    ]
+  },
+  "ruq-pain": {
+    "name": "Schmerzen im rechten Oberbauch",
+    "aliases": [
+      "Bauchweh",
+      "Bauchschmerzen oben rechts",
+      "Schmerzen unter den rechten Rippen",
+      "Leberschmerzen"
+    ]
+  },
+  "periumbilical-pain": {
+    "name": "Schmerzen um den Bauchnabel",
+    "aliases": [
+      "Bauchweh",
+      "Bauchnabel tut weh",
+      "Bauchschmerzen in der Mitte",
+      "Schmerzen am Nabel"
+    ]
+  },
+  "rlq-pain": {
+    "name": "Schmerzen im rechten Unterbauch",
+    "aliases": [
+      "Bauchweh",
+      "Bauchschmerzen unten rechts",
+      "Ziehen rechts im Unterbauch",
+      "Blinddarmschmerzen"
+    ],
+    "safety": {
+      "redFlags": [
+        "Wenn du schwanger sein könntest und einseitige Unterbauchschmerzen hast, geh sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn du dir unsicher bist, besonders bei Blutungen aus der Scheide, Schwindel oder Ohnmacht. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
+        "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Geh sofort in die Notaufnahme."
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "lower-abdominal-pain": {
+    "name": "Unterbauchschmerzen",
+    "aliases": [
+      "Bauchweh",
+      "Ziehen im Unterleib",
+      "Bauchschmerzen unter dem Nabel",
+      "Unterleibsschmerzen",
+      "Schmerzen im Becken"
+    ],
+    "safety": {
+      "redFlags": [
+        "Wenn du schwanger sein könntest und einseitige Unterbauchschmerzen hast, geh sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn du dir unsicher bist, besonders bei Blutungen aus der Scheide, Schwindel oder Ohnmacht. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
+        "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Geh sofort in die Notaufnahme."
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "flank-pain": {
+    "name": "Seitliche Schmerzen (Flankenschmerzen)",
+    "aliases": [
+      "Nierenschmerzen",
+      "seitliche Rückenschmerzen",
+      "Schmerzen zwischen Rippen und Hüfte",
+      "Schmerzen ziehen in die Leiste"
+    ]
+  },
+  "low-back-pain": {
+    "name": "Schmerzen im unteren Rücken",
+    "aliases": [
+      "Kreuzschmerzen",
+      "Kreuzweh",
+      "Rückenschmerzen unten",
+      "Hexenschuss",
+      "Rücken verhoben",
+      "Rueckenschmerzen",
+      "Schmerzen im Kreuz"
+    ],
+    "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+  },
+  "upper-back-pain": {
+    "name": "Schmerzen im oberen Rücken",
+    "aliases": [
+      "Rückenschmerzen oben",
+      "Schmerzen zwischen den Schulterblättern",
+      "Schmerzen im mittleren Rücken",
+      "Rückenweh",
+      "Rueckenschmerzen zwischen Schulterblättern"
+    ]
+  },
+  "neck-pain": {
+    "name": "Nackenschmerzen",
+    "aliases": [
+      "steifer Nacken",
+      "Nacken tut weh",
+      "Nacken verspannt",
+      "Nacken verlegen",
+      "Nacken verrenkt"
+    ],
+    "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/neck-pain"
+  },
+  "shoulder-pain": {
+    "name": "Schulterschmerzen",
+    "aliases": [
+      "Schulter tut weh",
+      "Schmerzen im Schultergelenk",
+      "Schultersteife",
+      "steife Schulter"
+    ]
+  },
+  "arm-hand-pain": {
+    "name": "Schmerzen im Arm oder in der Hand",
+    "aliases": [
+      "Arm tut weh",
+      "Ellenbogenschmerzen",
+      "Handgelenk tut weh",
+      "Fingerschmerzen",
+      "Schmerzen im linken Arm"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
+  },
+  "leg-pain": {
+    "name": "Beinschmerzen",
+    "aliases": [
+      "Bein tut weh",
+      "Wadenschmerzen",
+      "Schmerzen hinten am Oberschenkel",
+      "Schmerzen im Gesäss",
+      "Ischiasschmerzen",
+      "Schmerzen ziehen ins Bein",
+      "Oberschenkel aussen taub"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
+  },
+  "joint-pain": {
+    "name": "Gelenkschmerzen",
+    "aliases": [
+      "Gelenke tun weh",
+      "Schmerzen in den Gelenken",
+      "grosser Zeh tut weh",
+      "schmerzende Gelenke"
+    ],
+    "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/symptoms-of-musculoskeletal-disorders/joint-pain-single-joint"
+  },
+  "foot-pain": {
+    "name": "Fußschmerzen",
+    "aliases": [
+      "Fussschmerzen",
+      "Fuss tut weh",
+      "Schmerzen an der Fußsohle",
+      "Fußschmerzen beim Auftreten morgens"
+    ]
+  },
+  "face-pain": {
+    "name": "Gesichtsschmerzen",
+    "aliases": [
+      "Gesicht tut weh",
+      "Wangenschmerzen",
+      "Kieferschmerzen",
+      "Jochbein tut weh"
+    ]
+  },
+  "skin-band-pain": {
+    "name": "Schmerzender Hautstreifen auf einer Seite",
+    "aliases": [
+      "Haut brennt einseitig",
+      "Haut kribbelt",
+      "Haut tut bei Berührung weh",
+      "Schmerzen bei Gürtelrose",
+      "gürtelförmiger Schmerz"
+    ]
+  },
+  "menstrual-pain": {
+    "name": "Regelschmerzen",
+    "aliases": [
+      "Periodenschmerzen",
+      "Menstruationsbeschwerden",
+      "Bauchweh bei der Regel",
+      "Unterleibskrämpfe während der Periode"
+    ],
+    "msd": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-vaginal-bleeding/menstrual-cramps",
+    "safety": {
+      "redFlags": [
+        "Wenn du schwanger sein könntest und einseitige Unterbauchschmerzen hast, geh sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn du dir unsicher bist, besonders bei Blutungen aus der Scheide, Schwindel oder Ohnmacht. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
+        "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Geh sofort in die Notaufnahme."
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "body-aches": {
+    "name": "Gliederschmerzen",
+    "aliases": [
+      "alles tut weh",
+      "Schmerzen am ganzen Körper",
+      "Muskelweh",
+      "Knochenschmerzen"
+    ]
+  },
+  "fever": {
+    "name": "Fieber",
+    "aliases": [
+      "erhöhte Temperatur",
+      "hohes Fieber",
+      "leichtes Fieber",
+      "Schüttelfrost",
+      "mir ist heiss"
+    ],
+    "msd": "https://www.msdmanuals.com/home/infections/biology-of-infectious-disease/fever-in-adults"
+  },
+  "fatigue": {
+    "name": "Müdigkeit (Fatigue)",
+    "aliases": [
+      "ständig müde",
+      "immer müde",
+      "schlapp",
+      "keine Energie",
+      "schnell erschöpft",
+      "kraftlos"
+    ]
+  },
+  "sweating": {
+    "name": "Starkes Schwitzen",
+    "aliases": [
+      "Schweissausbruch",
+      "kalter Schweiß",
+      "stark am Schwitzen",
+      "schweissgebadet",
+      "Hitze schlecht vertragen"
+    ]
+  },
+  "dizziness": {
+    "name": "Schwindel",
+    "aliases": [
+      "schwindlig",
+      "schwindelig",
+      "benommen",
+      "wackelig auf den Beinen",
+      "Schwindel und verschwommen sehen",
+      "schwindlig und wackelig"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/dizziness-and-vertigo"
+  },
+  "vertigo": {
+    "name": "Alles dreht sich (Drehschwindel)",
+    "aliases": [
+      "Schwindel beim Umdrehen im Bett",
+      "Schwindel beim Hinlegen",
+      "Zimmer dreht sich",
+      "Schwindel im Liegen"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/dizziness-and-vertigo"
+  },
+  "fainting": {
+    "name": "Ohnmacht",
+    "aliases": [
+      "ohnmächtig",
+      "bewusstlos",
+      "umgekippt",
+      "schwarz vor Augen",
+      "Kreislaufkollaps",
+      "Synkope"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/fainting"
+  },
+  "confusion": {
+    "name": "Plötzliche Verwirrtheit",
+    "aliases": [
+      "auf einmal verwirrt",
+      "desorientiert",
+      "redet wirr",
+      "erkennt niemanden",
+      "lässt sich nicht wecken"
+    ]
+  },
+  "weight-loss": {
+    "name": "Ungewollter Gewichtsverlust",
+    "aliases": [
+      "abnehmen ohne Grund",
+      "nehme ohne Diät ab",
+      "Gewicht geht runter",
+      "werde immer dünner"
+    ]
+  },
+  "thirst": {
+    "name": "Durst",
+    "aliases": [
+      "ständig Durst",
+      "starker Durst",
+      "trockener Mund",
+      "muss dauernd trinken"
+    ]
+  },
+  "cough": {
+    "name": "Husten",
+    "aliases": [
+      "Reizhusten",
+      "trockener Husten",
+      "Husten mit Auswurf",
+      "gelber Schleim",
+      "Husten geht nicht weg"
+    ],
+    "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/cough-in-adults"
+  },
+  "shortness-of-breath": {
+    "name": "Atemnot",
+    "aliases": [
+      "Luftnot",
+      "bekomme schlecht Luft",
+      "keine Luft bekommen",
+      "Kurzatmigkeit",
+      "ausser Atem",
+      "schwer atmen"
+    ],
+    "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/shortness-of-breath"
+  },
+  "wheezing": {
+    "name": "Pfeifende Atmung",
+    "aliases": [
+      "Pfeifen beim Atmen",
+      "Atemgeräusche",
+      "Brust pfeift",
+      "Keuchen",
+      "Giemen"
+    ],
+    "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/wheezing"
+  },
+  "chest-tightness": {
+    "name": "Engegefühl in der Brust",
+    "aliases": [
+      "Druck auf der Brust",
+      "Brustkorb eng",
+      "Beklemmung in der Brust",
+      "schwere Brust"
+    ]
+  },
+  "palpitations": {
+    "name": "Herzklopfen",
+    "aliases": [
+      "Herzrasen",
+      "Herzstolpern",
+      "Herz flattert",
+      "unregelmässiger Puls",
+      "Herz setzt aus",
+      "schneller Herzschlag"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/palpitations"
+  },
+  "nausea-vomiting": {
+    "name": "Übelkeit und Erbrechen",
+    "aliases": [
+      "mir ist übel",
+      "Brechreiz",
+      "muss mich übergeben",
+      "kotzen",
+      "würgen",
+      "speiben",
+      "Uebelkeit"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/nausea-and-vomiting-in-adults"
+  },
+  "heartburn": {
+    "name": "Sodbrennen und saures Aufstoßen",
+    "aliases": [
+      "Magensäure kommt hoch",
+      "sauer aufstossen",
+      "Brennen hinter dem Brustbein",
+      "Reflux",
+      "sauer im Mund"
+    ]
+  },
+  "bloating": {
+    "name": "Blähungen",
+    "aliases": [
+      "Blähbauch",
+      "aufgeblähter Bauch",
+      "Luft im Bauch",
+      "Völlegefühl",
+      "schnell satt",
+      "Aufstoßen"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion"
+  },
+  "appetite-loss": {
+    "name": "Appetitlosigkeit",
+    "aliases": [
+      "kein Appetit",
+      "kein Hunger",
+      "keine Lust auf Essen",
+      "kann nichts essen"
+    ]
+  },
+  "diarrhea": {
+    "name": "Durchfall",
+    "aliases": [
+      "wässriger Stuhlgang",
+      "dünner Stuhl",
+      "weicher Stuhl",
+      "Diarrhö",
+      "flüssiger Stuhl"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/diarrhea-in-adults"
+  },
+  "constipation": {
+    "name": "Verstopfung",
+    "aliases": [
+      "harter Stuhlgang",
+      "kann nicht aufs Klo",
+      "kein Stuhlgang",
+      "stark pressen beim Stuhlgang"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults"
+  },
+  "gi-bleeding": {
+    "name": "Blut erbrechen oder schwarzer Stuhl",
+    "aliases": [
+      "Blut im Stuhl",
+      "Teerstuhl",
+      "schwarzer Stuhlgang",
+      "kaffeesatzartiges Erbrechen",
+      "Blut spucken"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-bleeding/gastrointestinal-bleeding"
+  },
+  "difficulty-swallowing": {
+    "name": "Schluckbeschwerden",
+    "aliases": [
+      "Essen bleibt stecken",
+      "Kloß im Hals",
+      "kann nicht schlucken",
+      "Schlucken fällt schwer"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/difficulty-swallowing"
+  },
+  "painful-urination": {
+    "name": "Schmerzen beim Wasserlassen",
+    "aliases": [
+      "Brennen beim Pinkeln",
+      "Brennen beim Urinieren",
+      "Schmerzen beim Pipi machen",
+      "Harnröhre brennt"
+    ]
+  },
+  "frequent-urination": {
+    "name": "Häufiges Wasserlassen",
+    "aliases": [
+      "muss ständig pinkeln",
+      "dauernd aufs WC",
+      "nächtlicher Harndrang",
+      "viel Urin",
+      "starker Harndrang"
+    ],
+    "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/symptoms-of-kidney-and-urinary-tract-disorders/excessive-or-frequent-urination"
+  },
+  "urine-change": {
+    "name": "Trüber oder blutiger Urin",
+    "aliases": [
+      "Blut im Urin",
+      "roter Urin",
+      "rosa Urin",
+      "Urin trüb",
+      "dunkler Urin",
+      "brauner Harn"
+    ],
+    "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/symptoms-of-kidney-and-urinary-tract-disorders/blood-in-urine"
+  },
+  "bladder-bowel-control": {
+    "name": "Urin oder Stuhl nicht halten oder ausscheiden können",
+    "aliases": [
+      "kann Urin nicht halten",
+      "kann nicht pinkeln",
+      "Harnverhalt",
+      "Harninkontinenz",
+      "Stuhlinkontinenz",
+      "mache in die Hose"
+    ],
+    "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/disorders-of-urination/urinary-incontinence-in-adults"
+  },
+  "blurred-vision": {
+    "name": "Verschwommenes Sehen",
+    "aliases": [
+      "sehe unscharf",
+      "sehe plötzlich schlecht",
+      "Lichtblitze",
+      "Doppelbilder",
+      "sehe doppelt",
+      "Sehverlust"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/vision-blurred"
+  },
+  "red-eye": {
+    "name": "Rotes Auge",
+    "aliases": [
+      "rote Augen",
+      "blutunterlaufenes Auge",
+      "Auge gerötet",
+      "Augenweiß ist rot"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eye-redness"
+  },
+  "eye-pain": {
+    "name": "Augenschmerzen",
+    "aliases": [
+      "Auge tut weh",
+      "Augapfel schmerzt",
+      "Schmerzen um das Auge",
+      "Schmerzen in der Augenhöhle"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eye-pain"
+  },
+  "eye-irritation": {
+    "name": "Juckende, trockene oder tränende Augen",
+    "aliases": [
+      "Augen jucken",
+      "trockene Augen",
+      "Augen tränen",
+      "Sand im Auge",
+      "verklebte Augen",
+      "Fremdkörpergefühl"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eyes-watery"
+  },
+  "ear-pain": {
+    "name": "Ohrenschmerzen",
+    "aliases": [
+      "Ohr tut weh",
+      "Schmerzen hinter dem Ohr",
+      "Flüssigkeit aus dem Ohr",
+      "Eiter aus dem Ohr"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/earache"
+  },
+  "hearing-loss": {
+    "name": "Schlechtes Hören oder verstopftes Ohr",
+    "aliases": [
+      "Ohr zu",
+      "höre dumpf",
+      "Druck im Ohr",
+      "höre schlecht",
+      "Hörverlust",
+      "Watte im Ohr"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/hearing-loss-and-deafness/hearing-loss"
+  },
+  "sore-throat": {
+    "name": "Halsschmerzen",
+    "aliases": [
+      "Hals tut weh",
+      "Halsweh",
+      "Kratzen im Hals",
+      "Schmerzen beim Schlucken",
+      "Heiserkeit"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/sore-throat"
+  },
+  "nasal-congestion": {
+    "name": "Verstopfte oder laufende Nase",
+    "aliases": [
+      "Nase zu",
+      "Schnupfen",
+      "Nase rinnt",
+      "Nase läuft",
+      "gelber Schleim aus der Nase",
+      "Niesen"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/nasal-congestion-and-discharge"
+  },
+  "smell-taste-loss": {
+    "name": "Verlust von Geruch oder Geschmack",
+    "aliases": [
+      "kann nichts riechen",
+      "schmecke nichts",
+      "Geruchssinn weg",
+      "Geschmackssinn weg"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/loss-of-smell"
+  },
+  "facial-droop": {
+    "name": "Eine Gesichtshälfte hängt herab",
+    "aliases": [
+      "Mundwinkel hängt",
+      "Gesicht schief",
+      "Gesichtslähmung",
+      "Auge geht nicht zu",
+      "Speichel läuft aus dem Mund"
+    ]
+  },
+  "slurred-speech": {
+    "name": "Verwaschene Sprache",
+    "aliases": [
+      "plötzlich undeutlich sprechen",
+      "lallen",
+      "bringe keine Worte heraus",
+      "finde keine Worte",
+      "Zunge fühlt sich dick an"
+    ]
+  },
+  "neck-swelling": {
+    "name": "Schwellung oder Knoten am Hals",
+    "aliases": [
+      "Knubbel am Hals",
+      "Hals geschwollen",
+      "geschwollene Lymphknoten",
+      "Kropf",
+      "Schilddrüse geschwollen"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/neck-lump"
+  },
+  "rash-blisters": {
+    "name": "Hautausschlag und Bläschen",
+    "aliases": [
+      "Ausschlag mit Bläschen",
+      "rote Flecken auf der Haut",
+      "Hautausschlag",
+      "rote Pusteln"
+    ]
+  },
+  "itching": {
+    "name": "Juckende Haut",
+    "aliases": [
+      "Juckreiz",
+      "es juckt am ganzen Körper",
+      "Hautjucken",
+      "Jucken im Intimbereich"
+    ],
+    "msd": "https://www.msdmanuals.com/home/skin-disorders/itching-and-dermatitis/itching"
+  },
+  "jaundice": {
+    "name": "Gelbe Haut oder Augen (Gelbsucht)",
+    "aliases": [
+      "gelbe Augen",
+      "Haut wird gelb",
+      "gelbes Augenweiss",
+      "Ikterus"
+    ],
+    "msd": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/manifestations-of-liver-disease/jaundice-in-adults"
+  },
+  "pale-skin": {
+    "name": "Blasse Haut",
+    "aliases": [
+      "blasses Gesicht",
+      "blasse Lippen",
+      "sehe bleich aus",
+      "Blässe"
+    ]
+  },
+  "leg-swelling": {
+    "name": "Geschwollene Beine",
+    "aliases": [
+      "dicke Knöchel",
+      "geschwollene Füsse",
+      "geschwollene Wade",
+      "ein Bein geschwollen",
+      "schwere Beine",
+      "Wasser in den Beinen"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/swelling"
+  },
+  "joint-swelling": {
+    "name": "Rote, geschwollene Gelenke",
+    "aliases": [
+      "Gelenk geschwollen",
+      "Gelenk rot und heiss",
+      "Knie dick",
+      "Zeh geschwollen",
+      "warmes Gelenk"
+    ]
+  },
+  "stiffness": {
+    "name": "Steifheit und eingeschränkte Beweglichkeit",
+    "aliases": [
+      "steife Gelenke",
+      "Morgensteifigkeit",
+      "kann Arm nicht heben",
+      "kann Kopf nicht drehen",
+      "steifer Rücken"
+    ]
+  },
+  "numbness": {
+    "name": "Taubheit oder Kribbeln in Händen oder Füßen",
+    "aliases": [
+      "Hände taub",
+      "Füsse kribbeln",
+      "Ameisenlaufen",
+      "Hände eingeschlafen",
+      "kein Gefühl in der Hand"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/numbness"
+  },
+  "weakness": {
+    "name": "Schwäche in Armen oder Beinen",
+    "aliases": [
+      "keine Kraft in den Händen",
+      "Beine knicken weg",
+      "lasse Sachen fallen",
+      "einseitige Schwäche",
+      "schwacher Griff"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/weakness"
+  },
+  "snoring": {
+    "name": "Schnarchen und Atemaussetzer im Schlaf",
+    "aliases": [
+      "lautes Schnarchen",
+      "Atempausen nachts",
+      "wache nach Luft schnappend auf",
+      "höre im Schlaf auf zu atmen"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/snoring"
+  },
+  "daytime-sleepiness": {
+    "name": "Schläfrigkeit am Tag",
+    "aliases": [
+      "tagsüber müde",
+      "schlafe ständig ein",
+      "kann nicht wach bleiben",
+      "Sekundenschlaf",
+      "komme morgens nicht hoch"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+  },
+  "poor-sleep": {
+    "name": "Schlechter Schlaf",
+    "aliases": [
+      "Schlafstörungen",
+      "kann nicht einschlafen",
+      "wache nachts auf",
+      "Durchschlafprobleme",
+      "Schmerzen wecken mich"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+  },
+  "breast-pain": {
+    "name": "Schmerzen in der Brustdrüse",
+    "aliases": [
+      "Brustdrüse tut weh",
+      "Brust spannt",
+      "empfindliche Brüste",
+      "geschwollene Brust",
+      "Schmerzen in der Brustwarze"
+    ],
+    "msd": "https://www.msdmanuals.com/home/women-s-health-issues/breast-disorders/breast-pain"
+  },
+  "tailbone-pain": {
+    "name": "Steißbeinschmerzen",
+    "aliases": [
+      "Steissbeinschmerzen",
+      "Steißbein tut weh",
+      "Schmerzen beim Sitzen am Steissbein",
+      "Schmerzen ganz unten an der Wirbelsäule"
+    ]
+  },
+  "luq-pain": {
+    "name": "Schmerzen im linken Oberbauch",
+    "aliases": [
+      "Bauchweh",
+      "Schmerzen unter den linken Rippen",
+      "Bauchschmerzen oben links",
+      "Milzschmerzen"
+    ]
+  },
+  "groin-lump": {
+    "name": "Knoten in der Leiste",
+    "aliases": [
+      "Knubbel in der Leiste",
+      "Beule in der Leiste",
+      "Leistenschwellung",
+      "Leistenbruch"
+    ]
+  },
+  "testicle-pain": {
+    "name": "Hodenschmerzen",
+    "aliases": [
+      "Hoden tut weh",
+      "Ziehen im Hoden",
+      "Schmerzen im Hodensack",
+      "Eier tun weh"
+    ],
+    "msd": "https://www.msdmanuals.com/home/men-s-health-issues/men-s-health-symptoms/scrotal-pain"
+  },
+  "hip-pain": {
+    "name": "Hüftschmerzen",
+    "aliases": [
+      "Hüfte tut weh",
+      "Schmerzen seitlich an der Hüfte",
+      "Schmerzen im Hüftgelenk",
+      "Hüftschmerzen beim Liegen auf der Seite"
+    ]
+  },
+  "knee-back-lump": {
+    "name": "Knoten in der Kniekehle",
+    "aliases": [
+      "Schwellung in der Kniekehle",
+      "Beule hinter dem Knie",
+      "Knubbel in der Kniekehle",
+      "Bakerzyste"
+    ]
+  },
+  "red-swollen-skin": {
+    "name": "Rote, heiße, geschwollene Haut",
+    "aliases": [
+      "Haut rot und heiss",
+      "schmerzende Hautschwellung",
+      "roter Fleck am Bein",
+      "Haut um Wunde gerötet"
+    ]
+  },
+  "llq-pain": {
+    "name": "Schmerzen im linken Unterbauch",
+    "aliases": [
+      "Bauchweh",
+      "Bauchschmerzen unten links",
+      "Ziehen links im Unterbauch",
+      "Unterleibsschmerzen links"
+    ],
+    "safety": {
+      "redFlags": [
+        "Wenn du schwanger sein könntest und einseitige Unterbauchschmerzen hast, geh sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn du dir unsicher bist, besonders bei Blutungen aus der Scheide, Schwindel oder Ohnmacht. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
+        "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Geh sofort in die Notaufnahme."
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "knee-pain": {
+    "name": "Knieschmerzen",
+    "aliases": [
+      "Knie tut weh",
+      "Schmerzen im Kniegelenk",
+      "Knieschmerzen beim Treppensteigen",
+      "Schmerzen beim Hocken"
+    ]
+  },
+  "heel-pain": {
+    "name": "Fersenschmerzen",
+    "aliases": [
+      "Ferse tut weh",
+      "Schmerzen in der Ferse morgens",
+      "Schmerzen hinten an der Ferse",
+      "Achillessehne schmerzt"
+    ]
+  },
+  "groin-pain": {
+    "name": "Leistenschmerzen",
+    "aliases": [
+      "Leiste tut weh",
+      "Ziehen in der Leiste",
+      "Leistenschmerzen beim Gehen",
+      "Schmerzen am Beinansatz"
+    ]
+  }
+}

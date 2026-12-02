@@ -1,0 +1,25 @@
+import type { Dict } from '../types';
+
+export const doctor: Dict['doctor'] = {
+  emergencyTitle: 'Wann du sofort Notfallhilfe brauchst',
+  soonTitle: 'Diese Anzeichen heute oder morgen ärztlich abklären lassen',
+  emergencyEmpty: 'Für diese Erkrankungen sind hier keine Anzeichen aufgeführt, die einen sofortigen Notruf erfordern. Wenn es plötzlich viel schlimmer wird oder etwas nicht stimmt, kannst du trotzdem direkt in die Notaufnahme gehen.',
+  general: {
+    note: 'Wir stellen hier noch keine Erkrankung vor, bei der diese Schmerzart im Vordergrund steht. Diese Warnzeichen gelten bei allen Schmerzen.',
+    emergency: [
+      'Plötzliche, starke Schmerzen, die innerhalb von Minuten am stärksten werden',
+      'Schmerzen zusammen mit Druck oder Engegefühl in der Brust, Atemnot, kaltem Schweiß oder Ohnmacht',
+      'Schmerzen zusammen mit einer hängenden Gesichtshälfte, Schwäche in einem Arm oder Bein, verwaschener Sprache oder plötzlicher Verwirrtheit',
+      'Schmerzen zusammen mit plötzlicher Taubheit oder Schwäche in den Beinen',
+      'Schmerzen zusammen mit Taubheit im Genital- oder Gesäßbereich, neuen Schwierigkeiten, Wasser zu lassen, gar keinem Wasserlassen oder ungewolltem Verlust von Urin oder Stuhl',
+      'Schmerzen zusammen mit hohem Fieber und Schüttelfrost',
+      'Starke Schmerzen nach einem Sturz oder Schlag, wenn die Stelle verformt ist oder sich nicht mehr bewegen lässt',
+    ],
+    soon: [
+      'Schmerzen, die nach ein paar Tagen nicht nachlassen oder immer schlimmer werden',
+      'Schmerzen zusammen mit Fieber',
+      'Schmerzen, die dich nachts wecken',
+      'Wenn die Haut rot, heiß, geschwollen und schmerzhaft ist, lass sie noch heute ärztlich untersuchen. Wenn sich die Rötung ausbreitet oder Fieber dazukommt, hol dir sofort medizinische Hilfe.',
+    ],
+  },
+};

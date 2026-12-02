@@ -1,0 +1,850 @@
+{
+  "radiating-pain": {
+    "name": "Ausstrahlender Schmerz",
+    "plain": {
+      "short": "Zieht in Arm oder Bein",
+      "card": [
+        "Beginnt an einer Stelle",
+        "zieht dann weiter"
+      ]
+    },
+    "definition": "Der Schmerz beginnt an einer Stelle und zieht entlang eines Nervs weiter, wie auf einer Linie. Drückt ein Bandscheibenvorfall im unteren Rücken auf eine Nervenwurzel, kann der Schmerz vom unteren Rücken und vom Gesäß über die Rückseite des Oberschenkels und die Wade bis in den Fuß und die Zehen ziehen. Wird eine Nervenwurzel im Nacken eingeengt, kann der Schmerz von Nacken und Schulter bis in Arm und Hand ziehen.",
+    "mechanism": "Drückt eine vorgewölbte Bandscheibe auf eine Nervenwurzel oder reizen Entzündungsstoffe die Wurzel, können im gesamten Versorgungsgebiet des Nervs Beschwerden entstehen. Deshalb kann es weit weg von der gedrückten Stelle wehtun. Husten, Niesen, langes Sitzen und Vorbeugen verstärken den Schmerz oft. Beim ausstrahlenden Schmerz tut im Unterschied zum übertragenen Schmerz auch die Stelle weh, an der er beginnt. In einer Studie mit 169 Personen passte der Schmerz bei den meisten nicht genau zu den Hautgebieten, die Lehrbücher einzelnen Nervenwurzeln zuordnen (Dermatome). Am ehesten passte er zu einem Dermatom, wenn die Nervenwurzel S1 betroffen war.",
+    "examples": [
+      "Ischias (ein Bandscheibenvorfall im unteren Rücken, der auf eine Nervenwurzel drückt)",
+      "Bandscheibenvorfall im Nacken (der Schmerz zieht von Nacken und Schulter in den Arm)",
+      "Beinschmerzen durch einen verengten Spinalkanal (Spinalstenose)"
+    ],
+    "variants": [
+      "Eingeengte Nervenwurzel im unteren Rücken (Ischiasschmerzen)",
+      "Eingeengte Nervenwurzel im Nacken (Nacken- und Schulterschmerzen, die in den Arm ziehen)"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sciatica",
+        "url": "https://www.nhs.uk/conditions/sciatica/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Low Back Pain",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Lumbar Disc Herniation",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
+      },
+      {
+        "title": "MSD Manual Professional Version: Cervical Disc Herniation",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/cervical-disc-herniation"
+      },
+      {
+        "title": "Murphy DR et al. Pain patterns and descriptions in patients with radicular pain: Does the pain necessarily follow a specific dermatome? (2009)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2753622/"
+      },
+      {
+        "title": "Wikipedia: Referred pain",
+        "url": "https://en.wikipedia.org/wiki/Referred_pain"
+      }
+    ]
+  },
+  "referred-pain": {
+    "name": "Übertragener Schmerz",
+    "plain": {
+      "short": "Tut woanders weh",
+      "card": [
+        "Ursache liegt im Körper",
+        "es tut woanders weh"
+      ]
+    },
+    "definition": "Die Ursache liegt in einem inneren Organ. Der Schmerz ist aber an einer anderen Stelle an der Körperoberfläche zu spüren. Direkt über dem betroffenen Organ tut es womöglich kaum weh. Wenn das Herz zum Beispiel zu wenig Blut bekommt, können die linke Schulter, der linke Arm oder der Kiefer schmerzen.",
+    "mechanism": "Eine häufige Erklärung ist, dass empfindende Nerven aus einem inneren Organ und aus bestimmten Bereichen der Körperoberfläche im Rückenmark auf dieselben Nervenzellen treffen. Das Gehirn kann die Herkunft des Signals nicht unterscheiden und ordnet es oft der Körperoberfläche zu. Es gibt mehrere Erklärungen. Wie es genau dazu kommt, ist noch offen. Die Animation zeigt typische Organe und die Stellen, an denen man den Schmerz spürt. Schmerzen vom Herzen sind in der linken Schulter, an der Innenseite des linken Arms und im Kiefer zu spüren. Schmerzen von Gallenblase und Leber spürt man in der rechten Schulter und am rechten Schulterblatt. Schmerzen von Nieren und Harnleitern können im Unterbauch und in der Leiste zu spüren sein. Die Harnleiter führen von den Nieren zur Blase. Eine beginnende Blinddarmentzündung tut um den Bauchnabel weh. Schmerzen von Magen- oder Zwölffingerdarmgeschwüren oder von der Bauchspeicheldrüse können bis in den Rücken reichen.",
+    "examples": [
+      "Angina pectoris oder Herzinfarkt (Schmerzen in der linken Schulter, im linken Arm oder im Kiefer)",
+      "Gallenblasenerkrankung (Schmerz am rechten Schulterblatt)",
+      "Nieren- oder Harnleitersteine (Schmerzen im Unterbauch oder in der Leiste)",
+      "Beginnende Blinddarmentzündung (Schmerzen um den Bauchnabel)"
+    ],
+    "variants": [
+      "Herz (Angina pectoris, Herzinfarkt)",
+      "Gallenblase und Leber (entzündete Gallenblase, Gallensteine)",
+      "Nieren und Harnleiter (Steine)",
+      "Wurmfortsatz (beginnende Blinddarmentzündung)",
+      "Magen und Zwölffingerdarm (Geschwüre)",
+      "Bauchspeicheldrüse (Bauchspeicheldrüsenentzündung)"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Referred pain",
+        "url": "https://en.wikipedia.org/wiki/Referred_pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Unstable Angina)",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      },
+      {
+        "title": "MSD Manual Professional Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ]
+  },
+  "spreading-pain": {
+    "name": "Sich ausbreitender Schmerz",
+    "plain": {
+      "short": "Breitet sich aus",
+      "card": [
+        "Beginnt an einer Stelle",
+        "breitet sich langsam aus"
+      ]
+    },
+    "definition": "Der Schmerz breitet sich von einer Stelle in alle Richtungen aus. Der schmerzende Bereich wird größer, die Grenzen verschwimmen und die genaue Stelle lässt sich schwer bestimmen. Ist zum Beispiel das Zahnmark entzündet, können viele nicht genau sagen, welcher Zahn wehtut oder ob er oben oder unten liegt.",
+    "mechanism": "Wenn ein Nerv lange stark gereizt wird, reagieren die Nervenzellen im Rückenmark und Gehirn, die Schmerz verarbeiten, leichter auf Reize. Das heißt zentrale Sensibilisierung. Der Schmerz kann sich dann auf einen größeren Bereich um die ursprünglich betroffene Stelle ausdehnen. Ausstrahlender Schmerz zieht wie eine Linie weit an einem Nerv entlang. Sich ausbreitender Schmerz fächert sich von einer Stelle in die Umgebung auf.",
+    "examples": [
+      "Entzündung des Zahnmarks (Pulpitis). Welcher Zahn wehtut, ist schwer zu sagen.",
+      "Schmerzen, die nach einer Nervenschädigung einen immer größeren Bereich erfassen"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Pulpitis",
+        "url": "https://www.msdmanuals.com/professional/dental-disorders/common-dental-disorders/pulpitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      }
+    ]
+  },
+  "tenderness": {
+    "name": "Druckschmerz",
+    "plain": {
+      "short": "Tut beim Drücken weh",
+      "card": [
+        "Drück auf eine Stelle",
+        "dann tut es richtig weh"
+      ]
+    },
+    "definition": "Druckschmerz entsteht, wenn bei der ärztlichen Untersuchung mit der Hand auf eine Stelle gedrückt wird. Die druckempfindliche Stelle liegt meist direkt über dem betroffenen Organ.",
+    "mechanism": "In entzündetem, geschwollenem oder verletztem Gewebe machen Entzündungsstoffe die Nervenenden für Schmerz empfindlicher. Sie senden dann leichter Schmerzsignale. Beim Drücken auf das Gewebe wird der Schmerz spürbar. Weil die empfindliche Stelle meist direkt über dem betroffenen Organ liegt, hilft sie bei der ärztlichen Untersuchung, den Ursprung der Beschwerden einzugrenzen. Ein Beispiel ist der Druckschmerz am McBurney-Punkt im rechten Unterbauch bei akuter Blinddarmentzündung.",
+    "examples": [
+      "Akute Blinddarmentzündung (Druckschmerz am McBurney-Punkt im rechten Unterbauch)",
+      "Akute Virushepatitis (Druckschmerz über der Leber)",
+      "Beschwerden an der Brustwand wie eine Rippenknorpelentzündung (eine Stelle tut beim Drücken weh)",
+      "Nierensteine (Druckschmerz seitlich am unteren Rücken)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Urinary Calculi",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+      }
+    ]
+  },
+  "rebound-tenderness": {
+    "name": "Loslassschmerz",
+    "plain": {
+      "short": "Loslassen tut mehr weh",
+      "card": [
+        "Drücken tut weh",
+        "Loslassen tut mehr weh"
+      ]
+    },
+    "definition": "Bei der ärztlichen Untersuchung wird langsam auf den Bauch gedrückt und dann plötzlich losgelassen. Tut es beim Loslassen stärker weh als beim Drücken, heißt das Loslassschmerz. Schmerzen beim Drücken allein heißen Druckschmerz.",
+    "mechanism": "An der Innenseite der Bauchwand liegt eine dünne Schicht des Bauchfells (parietales Peritoneum). Ist sie entzündet, reagiert sie sehr empfindlich auf Dehnung und Bewegung. Beim plötzlichen Loslassen federt die Bauchwand zurück und bewegt das entzündete Bauchfell mit. Der Schmerz ist dann genau beim Loslassen am stärksten. Loslassschmerz weist auf ein gereiztes Bauchfell hin und ist zum Beispiel bei akuter Blinddarmentzündung häufig. Auch ohne Loslassschmerz ist eine Blinddarmentzündung möglich.",
+    "examples": [
+      "Akute Blinddarmentzündung (am McBurney-Punkt im rechten Unterbauch)",
+      "Bauchfellentzündung (Peritonitis) durch ein Loch im Magen oder Darm"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Blumberg's sign",
+        "url": "https://en.wikipedia.org/wiki/Blumberg%27s_sign"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+      }
+    ]
+  },
+  "percussion-tenderness": {
+    "name": "Klopfschmerz",
+    "plain": {
+      "short": "Tut beim Klopfen weh",
+      "card": [
+        "Leichtes Klopfen",
+        "löst tiefen Schmerz aus"
+      ]
+    },
+    "definition": "Bei der Untersuchung wird eine Hand flach aufgelegt und mit der anderen Faust vorsichtig auf ihren Handrücken geklopft. Dabei kann tief innen ein Schmerz entstehen. Am häufigsten wird am Rücken zwischen unterster Rippe und Wirbelsäule geklopft (Rippen-Wirbel-Winkel). Das heißt auch Klopfschmerz im Nierenlager.",
+    "mechanism": "Die Niere liegt direkt unter dem Rippen-Wirbel-Winkel. Ist sie entzündet oder durch einen Harnstau geschwollen, reicht die Erschütterung beim Klopfen bis zur Niere und löst Schmerzen aus. Bei der Untersuchung wird meist zuerst leicht mit den Fingern gedrückt. Geklopft wird erst, wenn das nicht wehtut. Auch andere Ursachen kommen infrage, etwa ein entzündeter Wurmfortsatz, der hinter dem Anfang des Dickdarms liegt. Klopfschmerz ist deshalb nur ein Hinweis.",
+    "examples": [
+      "Akute Nierenbeckenentzündung (Pyelonephritis)",
+      "Nieren- oder Harnleitersteine"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Costovertebral angle tenderness",
+        "url": "https://en.wikipedia.org/wiki/Costovertebral_angle_tenderness"
+      },
+      {
+        "title": "Wikipedia: Costovertebral angle",
+        "url": "https://en.wikipedia.org/wiki/Costovertebral_angle"
+      },
+      {
+        "title": "MSD Manual Professional Version: Urinary Calculi",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+      }
+    ]
+  },
+  "colic": {
+    "name": "Kolikartiger Schmerz",
+    "plain": {
+      "short": "Kommt in Wellen",
+      "card": [
+        "Kommt Welle um Welle",
+        "zieht an, lässt nach"
+      ]
+    },
+    "definition": "Kolikartige Schmerzen sind starke Schmerzen, die in Wellen kommen. Sie beginnen leicht, werden sehr stark und lassen langsam nach. Nach einer kurzen Pause beginnt es von vorn. Ein typisches Beispiel ist die Nierenkolik, wenn ein Nierenstein im Harnleiter feststeckt. Der Harnleiter führt von der Niere zur Blase.",
+    "mechanism": "Steckt ein Stein im Harnleiter fest, kann der Urin nicht abfließen. Der Harnleiter oberhalb des Steins und die Niere werden gedehnt. Bei inneren Organen entstehen Schmerzen vor allem durch Dehnung und Muskelanspannung. Jedes Mal, wenn sich die Wand des Harnleiters stark zusammenzieht, erreicht der Schmerz seinen Höhepunkt. Dazwischen lässt er nach. Ähnlich ist es bei einem Darmverschluss. Nahrung, Flüssigkeit und Gase dehnen den Darm oberhalb des Verschlusses. Der Schmerz nimmt in Wellen zu und ab. Schließlich kann er dauerhaft werden.",
+    "examples": [
+      "Steine in der Niere oder im Harnleiter (Nierenkolik). Der Schmerz zieht seitlich vom unteren Rücken in den Unterbauch und die Leiste.",
+      "Darmverschluss (wellenartig stärkere und schwächere Bauchschmerzen mit Blähungen)",
+      "Schmerzanfall durch Gallensteine (Gallenkolik)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Urinary Calculi",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+      },
+      {
+        "title": "NHS: Kidney stones, symptoms",
+        "url": "https://www.nhs.uk/conditions/kidney-stones/symptoms/"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Intestinal Obstruction",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/intestinal-obstruction"
+      }
+    ]
+  },
+  "distending-pain": {
+    "name": "Spannungsschmerz",
+    "plain": {
+      "short": "Gefühl wie aufgebläht",
+      "card": [
+        "Prall und aufgebläht",
+        "als ob es sich dehnt"
+      ]
+    },
+    "definition": "Ein schwerer Schmerz, der von innen nach außen drückt, oft zusammen mit einem Völlegefühl. Es ist schwer zu sagen, welche Stelle am stärksten wehtut.",
+    "mechanism": "Ein Hohlorgan wie der Darm füllt sich mit Gas, Flüssigkeit oder Nahrung. Auch ein Organ wie die Leber kann anschwellen. In beiden Fällen wird das Organ gedehnt. Innere Organe reagieren schmerzempfindlich auf Dehnung. Dieser Schmerz ist meist tief, dumpf und schwer zu orten. Häufig kommt Übelkeit dazu.",
+    "examples": [
+      "Akute Virushepatitis (Schmerzen über der Leber im rechten Oberbauch, manchmal mit vergrößerter Leber)",
+      "Darmverschluss (aufgeblähter, schmerzender Bauch)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Intestinal Obstruction",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/intestinal-obstruction"
+      }
+    ]
+  },
+  "stabbing-pain": {
+    "name": "Stechender Schmerz",
+    "plain": {
+      "short": "Wie ein Nadelstich",
+      "card": [
+        "Kleine, scharfe Stiche",
+        "immer wieder"
+      ]
+    },
+    "definition": "Der Schmerz fühlt sich an wie ein Stich mit einer Nadel. Er betrifft eine kleine Stelle, kommt und geht schnell und kann sich Stich für Stich wiederholen.",
+    "mechanism": "Plötzliche Schmerzen nahe der Körperoberfläche erreichen das Gehirn vor allem über schnelle Nervenfasern. Deshalb lässt sich die Stelle gut bestimmen und der Schmerz kommt und geht rasch. Bei einer Entzündung des Lungenfells (der dünnen Haut um die Lunge) kann jedes Einatmen und jeder Husten einen scharfen Stich auslösen. Stechende Brustschmerzen, die nur ein paar Sekunden dauern und wieder weggehen, haben selten eine ernste Ursache. Ruf 112 an oder geh in die Notaufnahme, wenn Brustschmerzen plötzlich beginnen und länger als 15 Minuten anhalten, in den Arm oder Kiefer ausstrahlen oder Atembeschwerden dazukommen.",
+    "examples": [
+      "Brustfellentzündung (Pleuritis, Brustschmerzen beim Einatmen oder Husten)",
+      "Brustfellentzündung durch Viren",
+      "Gürtelrose (Kribbeln oder Stechen in der Haut, bevor der Ausschlag sichtbar wird)"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pleurisy",
+        "url": "https://www.nhs.uk/conditions/pleurisy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Viral Pleuritis",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pleural-and-mediastinal-disorders/viral-pleuritis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shingles",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      }
+    ]
+  },
+  "burning-pain": {
+    "name": "Brennender Schmerz",
+    "plain": {
+      "short": "Brennt wie Feuer",
+      "card": [
+        "Wie verbrannt",
+        "heiß und brennend"
+      ]
+    },
+    "definition": "Ein heißer, brennender und stechender Schmerz, wie bei einer Verbrennung, Verbrühung oder Verätzung.",
+    "mechanism": "Brennender Schmerz hat häufig 2 Ursachen. Die erste liegt im Verdauungstrakt. Fließt Magensäure in die Speiseröhre zurück oder besteht ein Geschwür im Magen oder Zwölffingerdarm, kann es im Oberbauch oder hinter dem Brustbein brennen. Essen oder säurebindende Mittel lindern das Brennen oft. Die zweite Ursache ist ein geschädigter Nerv. Er sendet von sich aus Schmerzsignale. Daher kann es auch ohne Berührung brennen und oft zusätzlich kribbeln.",
+    "examples": [
+      "Saures Aufstoßen oder Refluxkrankheit (das Brennen zieht vom Oberbauch in Richtung Hals)",
+      "Magen- oder Zwölffingerdarmgeschwür (peptisches Ulkus, mit brennenden Schmerzen im Oberbauch)",
+      "Diabetische Nervenschädigung (diabetische periphere Neuropathie)",
+      "Nervenschmerzen nach Gürtelrose (postherpetische Neuralgie)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      },
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      }
+    ]
+  },
+  "dull-pain": {
+    "name": "Dumpfer Schmerz",
+    "plain": {
+      "short": "Schwer und dumpf",
+      "card": [
+        "Schwer und dumpf",
+        "schwer zu orten"
+      ]
+    },
+    "definition": "Der Schmerz fühlt sich schwer und dumpf an. Er betrifft einen größeren Bereich und lässt sich schwer genau orten.",
+    "mechanism": "Dumpfer Schmerz kommt meist aus tieferen Muskeln, der Knochenhaut oder inneren Organen. Vor allem langsame, dünne Nervenfasern leiten ihn weiter. Er baut sich langsam auf, hält lange an und ist schwer zu orten. Bei Schmerzen aus inneren Organen kommt oft Übelkeit dazu. Manchmal sitzt dumpfer Schmerz tief im unteren Rücken und lässt sich dort nicht genau eingrenzen.",
+    "examples": [
+      "Gezerrte oder überlastete Muskeln im unteren Rücken",
+      "Anhaltender Schmerz tief im unteren Rücken durch Nierensteine oder eine Bauchspeicheldrüsenentzündung",
+      "Beginnende Blinddarmentzündung (schwer zu ortende Schmerzen um den Bauchnabel)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Low Back Pain",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+      }
+    ]
+  },
+  "sharp-pain": {
+    "name": "Scharfer Schmerz",
+    "plain": {
+      "short": "Wie ein Messerschnitt",
+      "card": [
+        "Scharf und stark",
+        "genau zu orten"
+      ]
+    },
+    "definition": "Der Schmerz ist scharf, stark und klar begrenzt. Er wird auch als schneidend beschrieben, wie bei einem Messerschnitt. Meist kannst du genau auf die Stelle zeigen.",
+    "mechanism": "In Haut, Knochenhaut und Bauchfell an der Innenseite der Bauchwand liegen viele Nervenenden für Schmerz. Plötzliche starke Schmerzen erreichen das Gehirn vor allem über schnelle Nervenfasern. Ihre Stelle ist daher gut zu erkennen. Bei plötzlich einsetzenden, von Beginn an starken Bauchschmerzen kommt ein Loch im Magen oder Darm (Perforation) infrage. Magensäure oder Darminhalt gelangen in die Bauchhöhle und reizen das Bauchfell direkt. Der Schmerz breitet sich schnell über den ganzen Bauch aus. Ruf bei starken Bauchschmerzen 112 an oder geh in die Notaufnahme.",
+    "examples": [
+      "Durchgebrochenes Magen- oder Zwölffingerdarmgeschwür (plötzliche starke Schmerzen im Oberbauch, die sich rasch über den ganzen Bauch ausbreiten)",
+      "Ein Schnitt auf der Haut",
+      "Kollabierte Lunge (Pneumothorax, einseitiger Brustschmerz, der beim Einatmen stärker wird)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ]
+  },
+  "tearing-pain": {
+    "name": "Reißender Schmerz",
+    "plain": {
+      "short": "Wie aufgerissen",
+      "card": [
+        "Plötzlich und reißend",
+        "extrem stark"
+      ]
+    },
+    "definition": "Plötzliche starke Schmerzen, als ob im Körper etwas auseinanderreißt. Sie sitzen meist vorne im Brustkorb oder hinten zwischen den Schulterblättern. Eine typische Ursache ist ein Einriss in der Wand der Hauptschlagader (Aortendissektion).",
+    "mechanism": "Die innere Schicht der Hauptschlagader reißt ein. Blut dringt zwischen die Schichten der Arterienwand und spaltet sie der Länge nach. Wenn sich der Riss ausdehnt, wandert der Schmerz oft mit. Eine Aortendissektion ist ein Notfall. Ruf bei solchen Schmerzen sofort 112 an.",
+    "examples": [
+      "Einriss der Hauptschlagader (Aortendissektion). Plötzlich starke Schmerzen vorne am Brustkorb oder zwischen den Schulterblättern, die wandern können, wenn sich der Riss ausdehnt."
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Aortic Dissection",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      }
+    ]
+  },
+  "throbbing-pain": {
+    "name": "Pochender Schmerz",
+    "plain": {
+      "short": "Pocht wie der Puls",
+      "card": [
+        "Pocht immer wieder",
+        "wie ein Herzschlag"
+      ]
+    },
+    "definition": "Der Schmerz pocht oder hämmert. Viele spüren ihn im Takt ihres Pulses. Migräne ist ein typisches Beispiel.",
+    "mechanism": "Lange wurde das Pochen damit erklärt, dass die Blutgefäße im Kopf mit jedem Herzschlag pulsieren. Bei einem Migräneanfall wird das Nervensystem rund um den Trigeminusnerv aktiv. Es setzt Stoffe frei, die eine schmerzhafte Entzündung der Blutgefäße im Schädel und der Hirnhäute auslösen. In einer kleinen Studie war das gefühlte Pochen aber langsamer als der Herzschlag und passte nicht zu seinem Takt. Der Rhythmus könnte im Gehirn selbst entstehen. Die genaue Ursache ist noch unbekannt.",
+    "examples": [
+      "Migräne (oft an Stirn oder Schläfen, stärker bei alltäglicher Bewegung)",
+      "Phantomschmerzen (manche beschreiben sie als pochend)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Migraine",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/migraine"
+      },
+      {
+        "title": "Mo J, Maizels M, Ding M, Ahn AH. Does throbbing pain have a brain signature? Pain (2013)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679361"
+      },
+      {
+        "title": "MSD Manual Professional Version: Pain Following Amputation",
+        "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/pain-following-amputation"
+      }
+    ]
+  },
+  "lancinating-pain": {
+    "name": "Einschießender Schmerz",
+    "plain": {
+      "short": "Wie ein Stromschlag",
+      "card": [
+        "Ein plötzlicher Schlag",
+        "sofort wieder weg"
+      ]
+    },
+    "definition": "Starker Schmerz schießt wie ein Stromschlag ein und geht schnell wieder weg. Typisch ist das bei Trigeminusneuralgie. Kauen, Zähneputzen oder Lächeln können ihn auslösen. Ein Anfall dauert wenige Sekunden bis 2 Minuten.",
+    "mechanism": "Wird ein Nerv eingeengt oder geschädigt, wird er überempfindlich. Die Zahl seiner Ionenkanäle nimmt ungewöhnlich stark zu. Schon ein leichter Reiz löst dann viele starke Signale auf einmal aus. Häufig drückt bei Trigeminusneuralgie ein Blutgefäß im Schädel auf die Wurzel des Trigeminusnervs. Möglicherweise schädigt der dauerhafte Druck die isolierende Schicht des Nervs (Myelinscheide). Wie es genau dazu kommt, ist noch offen.",
+    "examples": [
+      "Trigeminusneuralgie (Gesichtsschmerzen, am häufigsten um den Oberkiefer)",
+      "Andere Arten von Nervenschmerzen (neuropathische Schmerzen)",
+      "Einschießende Phantomschmerzen"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Trigeminal Neuralgia",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/trigeminal-neuralgia"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      },
+      {
+        "title": "Wikipedia: Phantom pain",
+        "url": "https://en.wikipedia.org/wiki/Phantom_pain"
+      }
+    ]
+  },
+  "crushing-pain": {
+    "name": "Drückender Schmerz",
+    "plain": {
+      "short": "Drückt und schnürt ein",
+      "card": [
+        "Gewicht auf der Brust",
+        "eng, schwer zu atmen"
+      ]
+    },
+    "definition": "Ein schwerer, beengender Schmerz im Brustkorb, als würde ein Gewicht darauf drücken oder ein Band ihn zusammenschnüren. Manche spüren vor allem Druck, Enge oder Schwere und würden das kaum als Schmerz bezeichnen.",
+    "mechanism": "Sind die Herzkranzgefäße verengt, bekommt das Herz möglicherweise weniger Blut und Sauerstoff, als es für seine Arbeit braucht. Diese Minderdurchblutung (Ischämie) kann solche Schmerzen verursachen. Die Schmerzsignale des Herzens und die Signale aus Arm, Kiefer und anderen Bereichen überschneiden sich in Nervenknoten neben dem Rückenmark. Deshalb kann der Schmerz in die linke Schulter, die Innenseite des Arms, den Kiefer oder den Rücken ausstrahlen. Stabile Angina pectoris tritt meist bei Belastung auf, dauert ein paar Minuten und lässt in Ruhe nach. Bei einem Herzinfarkt ist der Schmerz stärker und hält länger an. Er lässt weder in Ruhe noch durch Nitroglycerin unter der Zunge nach. Ruf sofort 112 an.",
+    "examples": [
+      "Stabile Angina pectoris (beginnt bei Belastung, dauert ein paar Minuten und lässt in Ruhe nach)",
+      "Herzinfarkt (akuter Myokardinfarkt). Die Schmerzen sind stärker, dauern länger und lassen in Ruhe nicht nach."
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Stable Angina",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Unstable Angina)",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      }
+    ]
+  },
+  "vague-pain": {
+    "name": "Unbestimmter Schmerz",
+    "plain": {
+      "short": "Leicht und nagend",
+      "card": [
+        "Leicht und nagend",
+        "erträglich, mal da"
+      ]
+    },
+    "definition": "Ein leichter, erträglicher Schmerz. Er kann kommen und gehen oder lange anhalten.",
+    "mechanism": "Der Schmerz geht meist von inneren Organen oder tiefem Gewebe aus. Langsame, dünne Nervenfasern leiten ihn zum Gehirn weiter. Er baut sich langsam auf, ist dumpf und hält an. Er lässt sich schwer genau orten. Auch leichte Schmerzen können eine ernstere Ursache haben. Lass sie zeitnah ärztlich abklären, wenn Fieber, Gewichtsverlust, Schmerzen, die dich nachts wecken, Blut im Erbrochenen oder Stuhl oder eine Gelbfärbung der Haut und des Augenweißes dazukommen.",
+    "examples": [
+      "Magen- oder Zwölffingerdarmgeschwür (peptisches Ulkus). Leichte Schmerzen im Oberbauch, die nach dem Essen oder säurebindenden Mitteln nachlassen können.",
+      "Reizdarmsyndrom (wiederkehrende Bauchschmerzen, oft zusammen mit Veränderungen beim Stuhlgang)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Chronic Abdominal Pain and Recurring Abdominal Pain",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/chronic-abdominal-pain-and-recurring-abdominal-pain"
+      }
+    ]
+  },
+  "aching-pain": {
+    "name": "Muskelkaterartiger Schmerz",
+    "plain": {
+      "short": "Wund und schwer",
+      "card": [
+        "Wunde, schwere Muskeln",
+        "bei Bewegung stärker"
+      ]
+    },
+    "definition": "Die Muskeln fühlen sich wund und schwer an. Bewegen, Dehnen und Druck auf den Muskel verstärken den Schmerz. In Ruhe ist er schwächer.",
+    "mechanism": "Ungewohnte oder übermäßige Belastung verursacht winzige Verletzungen im Muskel, besonders wenn er Kraft ausübt und dabei länger wird. Das Gewebe entzündet sich und reizt die Nervenenden für Schmerz. Muskelkater baut sich am ersten Tag nach der Belastung langsam auf. Nach 1 bis 3 Tagen ist er am stärksten und klingt innerhalb von etwa 1 Woche ab. Früher hielt man angesammelte Milchsäure für die Ursache. Das ist weitgehend widerlegt. Auch Infektionen wie Grippe können Muskelschmerzen am ganzen Körper verursachen, am deutlichsten im Rücken und in den Beinen.",
+    "examples": [
+      "Muskelkater, der in den Tagen nach dem Training auftritt, etwa an der Rückseite des Oberschenkels",
+      "Muskelschmerzen bei Grippe"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Delayed onset muscle soreness",
+        "url": "https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Influenza (Flu)",
+        "url": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/influenza-flu"
+      }
+    ]
+  },
+  "migratory-shifting-pain": {
+    "name": "Sich verlagernder Schmerz",
+    "plain": {
+      "short": "Verlagert sich",
+      "card": [
+        "Beginnt woanders",
+        "zieht weiter und bleibt"
+      ]
+    },
+    "definition": "Der Schmerz beginnt an einer Stelle. Nach ein paar Stunden wechselt er an eine andere Stelle und bleibt dort. Typisch ist das bei akuter Blinddarmentzündung. Der Schmerz beginnt rund um den Bauchnabel oder im Oberbauch und zieht dann in den rechten Unterbauch.",
+    "mechanism": "Zu Beginn der Blinddarmentzündung ist der Wurmfortsatz blockiert und dehnt sich von innen. Der Schmerz aus dem inneren Organ ist schwer zu orten und rund um den Bauchnabel zu spüren. Wenn die Entzündung stärker wird, reizt sie im rechten Unterbauch das Bauchfell an der Innenseite der Bauchwand. Dort wird der Schmerz scharf, gut zu orten und bei Husten oder Bewegung stärker. Mehr als die Hälfte der Betroffenen hat dieses typische Muster nicht. Auch wenn der Schmerz seine Stelle nicht wechselt, kann eine Blinddarmentzündung vorliegen.",
+    "examples": [
+      "Akute Blinddarmentzündung (der Schmerz zieht vom Bauchnabel oder vom Oberbauch in den rechten Unterbauch)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ]
+  },
+  "wandering-pain": {
+    "name": "Wandernder Schmerz",
+    "plain": {
+      "short": "Wandert weiter",
+      "card": [
+        "Hier lässt es nach",
+        "dann tut es woanders weh"
+      ]
+    },
+    "definition": "Der Schmerz wandert zwischen mehreren Gelenken oder Körperstellen. Lässt er an einer Stelle nach, fängt er an einer anderen an. Er bleibt an keiner Stelle dauerhaft.",
+    "mechanism": "Das kommt vor allem bei Entzündungen oder Infektionen vor, die über das Immunsystem den ganzen Körper betreffen. Ein Beispiel ist rheumatisches Fieber. 2 bis 3 Wochen nach einem Streptokokkeninfekt im Rachen greift die körpereigene Abwehr versehentlich die Gelenkinnenhaut an. Ein Gelenk nach dem anderen entzündet sich. Wenn sich die Entzündung in einem Gelenk beruhigt, beginnt sie in einem anderen. Beim sich verlagernden Schmerz wechselt die schmerzende Stelle dagegen nur einmal.",
+    "examples": [
+      "Rheumatisches Fieber (größere Gelenke wie Sprunggelenke, Knie, Ellenbogen und Handgelenke tun nacheinander weh)",
+      "Tripper, der sich im Körper ausgebreitet hat (disseminierte Gonokokkeninfektion)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Rheumatic Fever",
+        "url": "https://www.msdmanuals.com/professional/pediatrics/miscellaneous-bacterial-infections-in-infants-and-children/rheumatic-fever"
+      },
+      {
+        "title": "MSD Manual Professional Version: Pain in Multiple Joints",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/pain-in-and-around-joints/pain-in-multiple-joints"
+      }
+    ]
+  },
+  "traction-pain": {
+    "name": "Dehnungsschmerz",
+    "plain": {
+      "short": "Dehnen tut weh",
+      "card": [
+        "Ziehen oder Dehnen",
+        "dann tut es weh"
+      ]
+    },
+    "definition": "Schmerz, der beginnt oder stärker wird, wenn ein Nerv oder anderes Gewebe gedehnt wird oder unter Zug gerät.",
+    "mechanism": "Wenn eine eingeengte oder gereizte Nervenwurzel gedehnt wird, kann das wehtun. Bei der Untersuchung wird der Schmerz deshalb gezielt durch Dehnen ausgelöst. Du liegst auf dem Rücken und das gestreckte Bein wird langsam angehoben. Zieht der Schmerz an der Rückseite des Oberschenkels bis unter das Knie, kann eine Nervenwurzel im unteren Rücken gereizt sein. Das heißt Lasègue-Test (Anheben des gestreckten Beins). Auch das Strecken des Knies im Sitzen kann ähnliche Schmerzen auslösen.",
+    "examples": [
+      "Bandscheibenvorfall im unteren Rückenbereich (Rücken- und Beinschmerzen werden schlimmer, wenn das gerade Bein angehoben wird)",
+      "Bandscheibenvorfall im oberen Teil des unteren Rückens (Schmerzen vorne im Oberschenkel beim Dehntest für den Oberschenkelnerv)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Lumbar Disc Herniation",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
+      }
+    ]
+  },
+  "cramping-pain": {
+    "name": "Krampfartiger Schmerz",
+    "plain": {
+      "short": "Wie ein Muskelkrampf",
+      "card": [
+        "Zieht sich fest zusammen",
+        "ganz plötzlich"
+      ]
+    },
+    "definition": "Ein Muskel zieht sich plötzlich von selbst zusammen und tut stark weh. Das nennt man einen Krampf. Er dauert nicht lange und klingt ab, wenn sich der Muskel entspannt.",
+    "mechanism": "Muskeln wie die Wadenmuskeln können sich durch Sport, Flüssigkeitsmangel oder einen niedrigen Kalzium-, Kalium- oder Magnesiumspiegel im Blut plötzlich zusammenziehen. Das passiert meist während oder nach Sport oder nachts im Schlaf. Auch glatte Muskulatur, etwa die der Gebärmutter, kann sich verkrampfen. Bei Regelschmerzen sorgen Botenstoffe aus der Gebärmutterschleimhaut (Prostaglandine) dafür, dass sich die Gebärmutter stark zusammenzieht und schlechter durchblutet wird. So entstehen Krämpfe im Unterbauch, die bis in den unteren Rücken und die Oberschenkel ziehen können.",
+    "examples": [
+      "Wadenkrämpfe in der Nacht",
+      "Krämpfe während oder nach dem Training",
+      "Gewöhnliche Regelschmerzen (primäre Dysmenorrhö) mit Krämpfen im Unterbauch"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Muscle Cramps",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/symptoms-of-neurologic-disorders/muscle-cramps"
+      },
+      {
+        "title": "MSD Manual Professional Version: Dysmenorrhea",
+        "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea"
+      }
+    ]
+  },
+  "neuropathic-pain": {
+    "name": "Nervenschmerz (neuropathischer Schmerz)",
+    "plain": {
+      "short": "Brennt und kribbelt",
+      "card": [
+        "Brennt und kribbelt",
+        "teils wie ein Stromstoß"
+      ]
+    },
+    "definition": "Nervenschmerzen entstehen, wenn Nerven selbst geschädigt oder erkrankt sind. Sie können sich anfühlen wie Brennen, Stromschläge oder Kribbeln. Betroffen sein können die Nerven im Körper (periphere Nerven) oder Rückenmark und Gehirn.",
+    "mechanism": "Nach einer Schädigung steigt die Zahl der Ionenkanäle am Nerv ungewöhnlich stark an. Der Nerv sendet von selbst Schmerzsignale. Wenn das anhält, werden die Schmerzbahnen in Rückenmark und Gehirn überempfindlich. Dann kann wehtun, was sonst keinen Schmerz auslöst, und der schmerzende Bereich kann größer werden. Oft hält der Schmerz an, obwohl die ursprüngliche Erkrankung abgeheilt ist.",
+    "examples": [
+      "Durch Diabetes geschädigte Nerven (diabetische periphere Neuropathie), etwa mit brennenden Füßen",
+      "Nervenschmerzen nach Gürtelrose (postherpetische Neuralgie)",
+      "Zentrale Schmerzen nach einem Schlaganfall",
+      "Phantomschmerzen"
+    ],
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      }
+    ]
+  },
+  "allodynia": {
+    "name": "Berührungsschmerz (Allodynie)",
+    "plain": {
+      "short": "Leichte Berührung tut weh",
+      "card": [
+        "Schon leichtes Berühren",
+        "tut weh"
+      ]
+    },
+    "definition": "Eine leichte Berührung, scheuernde Kleidung oder etwas leicht Warmes oder Kühles tut weh, obwohl es normalerweise keinen Schmerz auslöst. Man spricht auch von Berührungsschmerz.",
+    "mechanism": "Wenn das Nervensystem empfindlicher geworden ist, reagieren die für Empfindungen zuständigen Nervenzellen in Rückenmark und Gehirn zu stark. Ein sonst harmloses Signal wird als Schmerz verarbeitet. Es ändert sich die Art der Empfindung: Eine Berührung wird als Schmerz wahrgenommen. Bei Hyperalgesie wird stattdessen ein Reiz stärker empfunden, der auch sonst wehtut.",
+    "examples": [
+      "Gürtelrose (schon eine leichte Berührung des Ausschlags tut stark weh)",
+      "Migräne",
+      "Muskelschmerzen (Myalgie)",
+      "Komplexes regionales Schmerzsyndrom"
+    ],
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "Wikipedia: Allodynia",
+        "url": "https://en.wikipedia.org/wiki/Allodynia"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shingles",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      }
+    ]
+  },
+  "hyperalgesia": {
+    "name": "Verstärkter Schmerz (Hyperalgesie)",
+    "plain": {
+      "short": "Übermäßig starker Schmerz",
+      "card": [
+        "Tat sonst leicht weh",
+        "tut jetzt sehr weh"
+      ]
+    },
+    "definition": "Etwas, das auch sonst wehtut, verursacht mehr Schmerz als gewöhnlich. Die Art der Empfindung bleibt gleich, der Schmerz ist stärker.",
+    "mechanism": "Ist Gewebe verletzt oder entzündet, sorgen Entzündungsstoffe wie Prostaglandine dafür, dass Nervenenden schon bei schwächeren Reizen Schmerzsignale senden. Anhaltende Schmerzsignale verstärken auch die Weiterleitung im Rückenmark. Wird die verletzte Stelle selbst empfindlicher, heißt das primäre Hyperalgesie. Wird auch das unverletzte Gewebe in der Umgebung empfindlicher, heißt das sekundäre Hyperalgesie. Auch die langfristige Einnahme von Opioiden gegen Schmerzen kann Hyperalgesie auslösen.",
+    "examples": [
+      "Haut nach einer Verbrennung oder einer anderen Verletzung",
+      "Entzündetes Gewebe",
+      "Erhöhte Schmerzempfindlichkeit nach langfristigem Opioidgebrauch (opioidinduzierte Hyperalgesie)"
+    ],
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "Wikipedia: Hyperalgesia",
+        "url": "https://en.wikipedia.org/wiki/Hyperalgesia"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      }
+    ]
+  },
+  "phantom-limb-pain": {
+    "name": "Phantomschmerz",
+    "plain": {
+      "short": "Schmerz in fehlendem Glied",
+      "card": [
+        "Arm oder Bein fehlt",
+        "tut aber noch weh"
+      ]
+    },
+    "definition": "Nach einer Amputation kann der Teil eines Arms oder Beins wehtun, der nicht mehr da ist. Der Schmerz ist real. „Phantom“ bezeichnet nur die Stelle, an der er zu spüren ist.",
+    "mechanism": "Wie Phantomschmerz entsteht, ist noch nicht ganz geklärt. Nerven im Körper, das Gehirn und das Rückenmark können daran beteiligt sein. An durchtrennten Nervenenden können kleine Knoten aus Nervengewebe (Neurome) wachsen, die von sich aus Signale senden. Benachbarte Hirnbereiche können den Bereich übernehmen, der bisher für das fehlende Körperteil zuständig war. Je stärker dieser Umbau ausgeprägt ist, desto stärker sind meist die Schmerzen. Sie treten oft in Schüben auf und fühlen sich stechend, einschießend, pochend, brennend oder einschnürend an.",
+    "examples": [
+      "Nach einer Beinamputation Schmerzen in einem Fuß, der nicht mehr da ist",
+      "Nach einer Armamputation, das Gefühl, dass eine Hand, die nicht mehr da ist, gedrückt wird"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Pain Following Amputation",
+        "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/pain-following-amputation"
+      },
+      {
+        "title": "Wikipedia: Phantom pain",
+        "url": "https://en.wikipedia.org/wiki/Phantom_pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      }
+    ]
+  }
+}

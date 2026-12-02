@@ -1,0 +1,45 @@
+import type { Dict } from '../types';
+
+const list = new Intl.ListFormat('de');
+
+export const vital: Dict['vital'] = {
+  list: (items) => list.format(items),
+  phrases: (items) => list.format(items),
+  feelings: (items) => items.join(' · '),
+  shortUnit: (unit) => unit.split(';')[0]!.replace(/\s*\([^()]*\)$/, ''),
+  measuresDirectly: (devices) => `Misst den Wert direkt: ${devices}`,
+  hintOnly: (devices) => `Gibt nur Hinweise: ${devices}`,
+  index: {
+    title: 'Körpermesswerte: normale Werte für Blutdruck, Puls und SpO2',
+    description: 'Welche Werte für Blutdruck, Puls, Blutsauerstoff, Temperatur und Blutzucker normal sind, wie sich Abweichungen anfühlen und welche Geräte sie messen.',
+    lede: 'Spürt man hohen Blutdruck? Kann eine Smartwatch ihn erkennen?',
+    bandCount: (count) => `${count} Wertebereiche`,
+    bandTitle: (label, range) => `${label}: ${range}`,
+    bandHidden: (label, severity) => `${label} (${severity.toLowerCase()})`,
+  },
+  page: {
+    unit: (unit) => `Einheit: ${unit}`,
+    bands: 'Wertebereiche und mögliche Beschwerden',
+    bandsLabel: 'Wähle einen Wertebereich, um die Beschwerden am Körper zu sehen',
+    devices: 'Welche Geräte messen den Wert?',
+    device: 'Gerät',
+    feature: 'Funktion',
+    reading: 'Messwert',
+    caution: 'Worauf du achten solltest',
+    direct: 'Misst direkt',
+    hint: 'Nur ein Hinweis',
+    notes: 'Was du außerdem wissen solltest',
+    related: 'Erkrankungen, die damit zusammenhängen können',
+    viewerLabel: (name) => `3D-Körper: mögliche Beschwerden im gewählten Wertebereich (${name})`,
+    feltIn: (where) => `Betroffene Körperstellen: ${where}`,
+    nothingFelt: 'In diesem Bereich spürst du meist nichts',
+    check: {
+      heading: 'Messwert einordnen',
+      top: 'Oberer Wert (systolisch)',
+      bottom: 'Unterer Wert (diastolisch)',
+      result: '{reading} liegt im Bereich „{band}“',
+      split: 'Die beiden Zahlen liegen in verschiedenen Bereichen. Es zählt der höhere Bereich.',
+      invalid: 'Prüfe die Eingabe. Verwende ganze Zahlen: oben 60–300, unten 30–200. Die obere Zahl muss größer sein.',
+    },
+  },
+};

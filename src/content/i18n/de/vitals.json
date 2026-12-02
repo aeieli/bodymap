@@ -1,0 +1,925 @@
+{
+  "blood-pressure": {
+    "name": "Blutdruck",
+    "unit": "mmHg",
+    "standard": "Die Einteilung folgt den Praxiswerten der chinesischen Leitlinie zur Vorbeugung und Behandlung von Bluthochdruck (Fassung 2024). Beim niedrigen Blutdruck gilt der übliche Grenzwert der American Heart Association. Beim Bluthochdruck-Notfall stimmen beide überein.",
+    "bands": [
+      {
+        "label": "Niedriger Blutdruck",
+        "range": "Systolisch < 90 oder diastolisch < 60",
+        "feelings": [
+          "Schwindel",
+          "Übelkeit",
+          "Schwäche oder Müdigkeit",
+          "Ohnmacht",
+          "Kopfschmerzen",
+          "Verschwommenes Sehen",
+          "Herzrasen oder starkes Herzklopfen (Palpitationen)",
+          "Nacken- oder Rückenschmerzen",
+          "Verwirrtheit"
+        ]
+      },
+      {
+        "label": "Normaler Blutdruck",
+        "range": "Systolisch < 120 und diastolisch < 80",
+        "feelings": [
+          "Meist keine spürbaren Beschwerden"
+        ]
+      },
+      {
+        "label": "Hochnormal",
+        "range": "Systolisch 120–139 und/oder diastolisch 80–89",
+        "feelings": [
+          "Meist keine spürbaren Beschwerden"
+        ]
+      },
+      {
+        "label": "Bluthochdruck Grad 1 (leicht)",
+        "range": "Systolisch 140–159 und/oder diastolisch 90–99",
+        "feelings": [
+          "Meist keine spürbaren Beschwerden",
+          "Manche haben Kopfschmerzen, sehen verschwommen oder haben Brustschmerzen"
+        ]
+      },
+      {
+        "label": "Bluthochdruck Grad 2 (mittelschwer)",
+        "range": "Systolisch 160–179 und/oder diastolisch 100–109",
+        "feelings": [
+          "Meist keine spürbaren Beschwerden",
+          "Manche haben Kopfschmerzen, sehen verschwommen oder haben Brustschmerzen"
+        ]
+      },
+      {
+        "label": "Bluthochdruck Grad 3 (schwer)",
+        "range": "Systolisch ≥ 180 und/oder diastolisch ≥ 110",
+        "feelings": [
+          "Vielleicht spürst du gar nichts",
+          "Kopfschmerzen",
+          "Engegefühl im Brustkorb",
+          "Nasenbluten",
+          "Unruhe oder starke Erregung"
+        ]
+      },
+      {
+        "label": "Hypertensiver Notfall",
+        "range": "Ein plötzlicher, ausgeprägter Blutdruckanstieg (normalerweise systolisch > 180 und/oder diastolisch > 120) zusammen mit den folgenden Symptomen",
+        "feelings": [
+          "Kopfschmerzen",
+          "Brustschmerzen",
+          "Rückenschmerzen",
+          "Atemnot",
+          "Taubheit oder Schwäche",
+          "Veränderungen im Sehvermögen",
+          "Schwierigkeiten beim Sprechen",
+          "Übelkeit und Erbrechen",
+          "Verwirrung oder Krampfanfälle"
+        ]
+      }
+    ],
+    "notes": [
+      "Nach der chinesischen Leitlinie liegt Bluthochdruck ohne blutdrucksenkende Medikamente vor, wenn in der Praxis an 3 verschiedenen Tagen Werte von 140/90 oder höher gemessen werden. Alternativ gilt ein Durchschnitt von 135/85 oder höher bei Messungen zu Hause an 5–7 aufeinanderfolgenden Tagen. Bei einer 24-Stunden-Messung gilt ein Durchschnitt von 130/80 oder höher (tagsüber 135/85 oder höher, nachts 120/70 oder höher). Jede der 3 Methoden kann Grundlage für die Diagnose sein.",
+      "Wenn der obere (systolische) und der untere (diastolische) Wert unterschiedlichen Graden entsprechen, zählt der höhere Grad.",
+      "Wer bereits eine Bluthochdruckdiagnose hat und Medikamente dagegen nimmt, hat weiterhin Bluthochdruck, auch wenn die Werte unter den genannten Grenzen liegen.",
+      "Setz dich vor dem Messen mindestens 5 Minuten ruhig hin. Miss am Oberarm und halte den Arm auf Herzhöhe. Verwende ein elektronisches Oberarmgerät mit geprüfter Messgenauigkeit. Die Leitlinie empfiehlt keine Geräte mit Quecksilber.",
+      "Miss 2-mal im Abstand von 30–60 Sekunden und bilde den Durchschnitt. Weichen die Werte um mehr als 10 mmHg voneinander ab, miss ein drittes Mal und bilde den Durchschnitt aller 3 Werte. Miss beim ersten Mal an beiden Armen. Miss danach an dem Arm, an dem der höhere Wert gemessen wurde.",
+      "Hat dein Oberarm einen Umfang von mehr als 32 cm, verwende eine große Manschette. Bei weniger als 24 cm verwende eine kleine Manschette.",
+      "Ältere Menschen, Menschen mit Diabetes und Menschen, denen beim Aufstehen oft schwindlig wird, sollten den Blutdruck auch im Stehen messen, und zwar 1 Minute und 3 Minuten nach dem Aufstehen.",
+      "Niedriger Blutdruck beim Aufstehen (orthostatische Hypotonie): Innerhalb von 3 Minuten nach dem Aufstehen aus dem Liegen oder Sitzen sinkt der obere Wert um mehr als 20 mmHg oder der untere um mehr als 10 mmHg. Dir wird schwindlig, du siehst schwarz oder verschwommen. Im Liegen lassen die Beschwerden nach.",
+      "Wenn ein Wert über 180/120 liegt, warte 1 Minute und miss erneut. Ist er weiterhin so hoch und hast du Brustschmerzen, Atemnot, Rückenschmerzen, Taubheit oder Schwäche, Sehstörungen oder Schwierigkeiten beim Sprechen, ruf sofort 112 an. Wenn du keines dieser Symptome hast, lass den Blutdruck so schnell wie möglich ärztlich abklären.",
+      "Ein gelegentlich niedriger Wert ohne Beschwerden ist meist kein Grund zur Sorge. Wenn du Beschwerden wie Schwindel oder Übelkeit hast, lass sie ärztlich abklären und schreibe auf, wann sie auftreten.",
+      "Die American Heart Association (ACC/AHA) verwendet andere Kategorien mit niedrigeren Grenzwerten als die chinesische Leitlinie: normal < 120/80, erhöht 120–129/< 80, Stufe 1 bei 130–139 oder 80–89, Stufe 2 bei ≥ 140 oder ≥ 90. Auf dieser Seite gelten die chinesischen Wertebereiche.",
+      "Laut chinesischer Leitlinie liegt das Behandlungsziel bei den meisten Betroffenen bei einem Praxiswert unter 140/90. Wenn sie es vertragen, soll er weiter auf unter 130/80 gesenkt werden."
+    ],
+    "devices": [
+      {
+        "name": "Elektronisches Blutdruckmessgerät für den Oberarm",
+        "feature": "Misst systolischen Druck, diastolischen Druck und Pulsfrequenz",
+        "notes": "Die chinesische Leitlinie empfiehlt für Messungen in der Praxis und zu Hause ein elektronisches Oberarmgerät mit geprüfter Messgenauigkeit."
+      },
+      {
+        "name": "HUAWEI WATCH D2",
+        "feature": "Ein Luftpolster im Armband misst den Blutdruck am Handgelenk. Es kann einzeln oder zu festgelegten Zeiten über 24 Stunden messen.",
+        "notes": "In China als Medizinprodukt der Klasse II registriert (Registrierungsnummer in Guangdong 20242071034), für Messungen in Ruhe ab 18 Jahren. Nimm die vorgeschriebene Haltung ein und halte während der Messung still. Ein Handgelenksumfang außerhalb von 13,0–21,0 cm kann die Genauigkeit beeinträchtigen. Frag vor der Anwendung ärztlich nach, wenn du Herzrhythmusstörungen, verhärtete Arterien (Arteriosklerose), Diabetes, eine Nierenerkrankung oder ähnliche Erkrankungen hast."
+      },
+      {
+        "name": "Samsung Galaxy Watch (Blutdruckfunktion von Samsung Health Monitor)",
+        "feature": "Misst den Blutdruck am Handgelenk. Die Werte hängen vom Abgleich mit einem Manschettengerät ab.",
+        "notes": "Kalibriere die Uhr bei der ersten Benutzung und danach alle 28 Tage mit einer Oberarmmanschette. Miss dazu innerhalb von 30 Minuten 3-mal und gib die Werte in der App ein. Du brauchst ein Smartphone mit Android 12 oder neuer. Laut Samsung dient die Funktion nicht zur Diagnose von Erkrankungen."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Bluthochdruckmitteilungen",
+        "notes": "Die Uhr misst keinen Blutdruck. Sie wertet die Daten des optischen Herzsensors in Zeiträumen von 30 Tagen auf Anzeichen für länger bestehenden Bluthochdruck aus und meldet solche Anzeichen. Nach einer Mitteilung schlägt sie vor, 7 Tage lang mit einem Manschettengerät eines Drittanbieters zu messen, die Werte aufzuschreiben und danach ärztlich zu besprechen. Erforderlich sind eine Apple Watch Series 9, Ultra 2 oder ein neueres Modell (SE wird nicht unterstützt), ein Alter von mindestens 22 Jahren, keine Bluthochdruckdiagnose und keine Schwangerschaft. Nicht alle Menschen mit Bluthochdruck bekommen eine Mitteilung. Auf dem chinesischen Festland ist die Funktion nicht verfügbar. Das Festland fehlt in Apples Verfügbarkeitsliste und die Funktion fehlt im dortigen Modellvergleich (Stand Dezember 2026)."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Guidelines for the Prevention and Treatment of Hypertension in China (2024 Revision) (Chinese Journal of Hypertension 2024;32(7), slide version of the guideline)",
+        "url": "https://umed.oss-cn-hangzhou.aliyuncs.com/other/guideline_2024.pdf"
+      },
+      {
+        "title": "Xinhua: Guidelines for the Prevention and Treatment of Hypertension in China (2024 Revision) officially released",
+        "url": "https://www.news.cn/health/20240812/32ac2d4a596d4efa91f468040022103d/c.html"
+      },
+      {
+        "title": "American Heart Association: Understanding Blood Pressure Readings",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings"
+      },
+      {
+        "title": "American Heart Association: Low Blood Pressure - When Blood Pressure Is Too Low",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/low-blood-pressure-when-blood-pressure-is-too-low"
+      },
+      {
+        "title": "MSD Manual Professional Edition: Orthostatic Hypotension",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/orthostatic-hypotension"
+      },
+      {
+        "title": "MSD Manual Consumer Version: High Blood Pressure",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure"
+      },
+      {
+        "title": "NHS: High blood pressure (hypertension)",
+        "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
+      },
+      {
+        "title": "Apple Support: Hypertension notifications on Apple Watch",
+        "url": "https://support.apple.com/117296"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      },
+      {
+        "title": "Huawei: HUAWEI WATCH D2 wrist blood pressure monitor",
+        "url": "https://consumer.huawei.com/cn/wearables/watch-d2/"
+      },
+      {
+        "title": "Samsung US Support: Galaxy Watch blood pressure measurement",
+        "url": "https://www.samsung.com/us/support/answer/ANS10010530/"
+      }
+    ]
+  },
+  "heart-rate": {
+    "name": "Puls (Herzfrequenz)",
+    "unit": "bpm",
+    "standard": "Die Ruhepulswerte für Erwachsene stammen von MedlinePlus (US National Library of Medicine): 60–100 Schläge pro Minute und 40–60 bei gut trainierten Sportlerinnen und Sportlern. Die Grenzen für einen zu schnellen oder zu langsamen Puls entsprechen denen der American Heart Association.",
+    "bands": [
+      {
+        "label": "Langsamer Ruhepuls (bei Menschen ohne Sporttraining)",
+        "range": "Unter 60 in Ruhe",
+        "feelings": [
+          "Schwäche oder Müdigkeit",
+          "Schwindel",
+          "Verwirrtheit",
+          "Ohnmacht oder das Gefühl, gleich ohnmächtig zu werden",
+          "Atemnot",
+          "Schnelle Ermüdung bei Belastung",
+          "Brustschmerzen"
+        ]
+      },
+      {
+        "label": "Gut trainierte Sportlerinnen und Sportler",
+        "range": "40–60 in Ruhe",
+        "feelings": [
+          "Meist keine spürbaren Beschwerden"
+        ]
+      },
+      {
+        "label": "Normaler Ruhepuls (Erwachsene)",
+        "range": "60–100 in Ruhe",
+        "feelings": [
+          "Meist keine spürbaren Beschwerden"
+        ]
+      },
+      {
+        "label": "Schneller Ruhepuls",
+        "range": "Über 100 in Ruhe",
+        "feelings": [
+          "Sehr schneller Herzschlag, manchmal anfallsartig",
+          "Ein flatterndes oder pochendes Gefühl in der Brust",
+          "Kräftiger Puls, den du am Hals spüren kannst",
+          "Schwäche oder Müdigkeit",
+          "Beschwerden im Brustkorb",
+          "Atembeschwerden",
+          "Schwindel",
+          "Schwitzen",
+          "Ohnmacht oder das Gefühl, gleich ohnmächtig zu werden",
+          "Übelkeit"
+        ]
+      }
+    ],
+    "notes": [
+      "Ruhe dich mindestens 10 Minuten aus, bevor du deinen Ruhepuls misst.",
+      "Du kannst den Puls an der Innenseite des Handgelenks knapp unterhalb des Daumenansatzes oder in der weichen Mulde neben dem Adamsapfel fühlen. Drücke mit flach aufgelegtem Zeige- und Mittelfinger. Zähle 1 ganze Minute lang oder zähle 30 Sekunden und nimm das Ergebnis mal 2.",
+      "Setz oder leg dich hin, bevor du den Puls am Hals tastest. Drücke jeweils nur auf einer Seite. Druck auf beide Seiten gleichzeitig verringert die Durchblutung des Kopfs.",
+      "Im Schlaf kann der Puls unter 60 sinken. Auch bei Sportlerinnen und Sportlern und Menschen, die sich regelmäßig bewegen, kann der Ruhepuls unter 60 liegen.",
+      "Lass deinen Puls ärztlich abklären, wenn er in Ruhe dauerhaft zu schnell, zu langsam oder unregelmäßig ist.",
+      "Bei Brustschmerzen, Engegefühl oder Druck im Brustkorb ruf sofort 112 an. Warte nicht auf eine Mitteilung der Uhr."
+    ],
+    "devices": [
+      {
+        "name": "Puls mit den Fingern tasten",
+        "feature": "Puls an der Daumenseite des Handgelenks oder seitlich am Hals zählen",
+        "notes": "Setz dich zuerst 10 Minuten ruhig hin. Zähle 1 ganze Minute lang oder zähle 30 Sekunden und nimm das Ergebnis mal 2. Wenn du am Hals misst, drücke jeweils nur auf eine Seite."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Herzfrequenz-App und Mitteilungen bei hoher oder niedriger Herzfrequenz",
+        "notes": "Du kannst Grenzwerte für eine zu hohe oder zu niedrige Herzfrequenz einstellen. Die Uhr meldet, wenn dein Puls länger darüber oder darunter liegt. Erforderlich sind eine Apple Watch Series 1 oder neuer und ein Alter von mindestens 13 Jahren. Im Stromsparmodus erhältst du diese Mitteilungen nicht. Die Apple Watch kann keinen Herzinfarkt erkennen."
+      },
+      {
+        "name": "Finger-Pulsoximeter",
+        "feature": "Zeigt gleichzeitig Puls und Blutsauerstoff an",
+        "notes": "Der angezeigte Pulswert gibt die Zahl der Pulsschläge an."
+      }
+    ],
+    "sources": [
+      {
+        "title": "MedlinePlus: Pulse",
+        "url": "https://medlineplus.gov/ency/article/003399.htm"
+      },
+      {
+        "title": "American Heart Association: Tachycardia - Fast Heart Rate",
+        "url": "https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate"
+      },
+      {
+        "title": "American Heart Association: Bradycardia - Slow Heart Rate",
+        "url": "https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/bradycardia--slow-heart-rate"
+      },
+      {
+        "title": "Apple Support: Mitteilungen zur Herzgesundheit auf deiner Apple Watch",
+        "url": "https://support.apple.com/de-de/120276"
+      },
+      {
+        "title": "MedlinePlus: Pulse Oximetry",
+        "url": "https://medlineplus.gov/lab-tests/pulse-oximetry/"
+      }
+    ]
+  },
+  "heart-rhythm": {
+    "name": "Herzrhythmus (Vorhofflimmern)",
+    "unit": "Rhythmusergebnis (Sinusrhythmus / Vorhofflimmern / uneindeutig)",
+    "standard": "Die Einteilung beruht auf den Ergebnissen der EKG-App der Apple Watch (Sinusrhythmus und Vorhofflimmern) sowie den Symptomen und Notfallhinweisen des NHS zu Vorhofflimmern.",
+    "bands": [
+      {
+        "label": "Sinusrhythmus (normaler Rhythmus)",
+        "range": "Regelmäßiger Herzschlag, Herzfrequenz 50–100 bpm",
+        "feelings": [
+          "Meist keine spürbaren Beschwerden"
+        ]
+      },
+      {
+        "label": "Vorhofflimmern",
+        "range": "Unregelmäßiger Herzschlag. Die EKG-App meldet Vorhofflimmern.",
+        "feelings": [
+          "Manche spüren gar nichts",
+          "Ein unregelmäßiger Puls",
+          "Plötzliches Herzklopfen: Das Herz rast, flattert oder stolpert für ein paar Sekunden bis ein paar Minuten.",
+          "Herzfrequenz über 100 bpm",
+          "Müdigkeit und geringere Belastbarkeit",
+          "Schmerzen oder Engegefühl in der Brust",
+          "Atemnot",
+          "Schwindel oder das Gefühl, gleich ohnmächtig zu werden"
+        ]
+      },
+      {
+        "label": "Vorhofflimmern mit Notfallzeichen",
+        "range": "Ein schneller oder unregelmäßiger Herzschlag zusammen mit einem der folgenden Symptome",
+        "feelings": [
+          "Brustschmerzen",
+          "Atemnot",
+          "Schwitzen",
+          "Übelkeit oder Erbrechen",
+          "Ohnmacht oder Schwindel",
+          "Starke Kopfschmerzen",
+          "Einseitige Schwäche oder Taubheit",
+          "Verschwommenes Sehen oder Sehverlust",
+          "Verwirrung oder Schwierigkeiten beim Sprechen"
+        ]
+      }
+    ],
+    "notes": [
+      "Vorhofflimmern ist eine Herzrhythmusstörung, bei der das Herz unregelmäßig schlägt. Manche haben keine Beschwerden und erfahren erst bei einer Vorsorge- oder anderen Untersuchung davon.",
+      "Wenn dein Herz schnell oder unregelmäßig schlägt und eines der oben genannten Notfallzeichen dazukommt, ruf sofort 112 an. Fahr nicht selbst in die Notaufnahme.",
+      "Wenn du Vorhofflimmern vermutest oder dein Herzklopfen wiederkommt oder stärker wird, lass es zeitnah ärztlich abklären.",
+      "Bei Vorhofflimmern kommen oft Blutverdünner (Gerinnungshemmer) zum Einsatz, um das Risiko für Blutgerinnsel und Schlaganfälle zu senken. Nimm sie wie verordnet ein und ändere die Einnahme nicht selbst.",
+      "Die EKG- und Vorhofflimmern-Funktionen der Apple Watch können keinen Herzinfarkt, keine Blutgerinnsel und keinen Schlaganfall erkennen."
+    ],
+    "devices": [
+      {
+        "name": "Apple Watch",
+        "feature": "EKG-App (Einleiter-EKG)",
+        "notes": "Leg deinen Arm auf einen Tisch und berühre die Digital Crown mit einem Finger der anderen Hand, während die Uhr 30 Sekunden aufzeichnet. Mögliche Ergebnisse sind Sinusrhythmus, Vorhofflimmern, niedrige oder hohe Herzfrequenz oder ein uneindeutiges Ergebnis. Version 2 kann auch „Schlechte Aufzeichnung“ anzeigen. Sie sucht bei 50–150 bpm nach Vorhofflimmern. Erforderlich sind eine Apple Watch Series 4 oder neuer oder eine Ultra (SE wird nicht unterstützt) und ein Alter von mindestens 22 Jahren. Die App kann weder Herzinfarkt, Blutgerinnsel, Schlaganfall, Bluthochdruck, Herzschwäche noch andere Herzrhythmusstörungen erkennen. Auf dem chinesischen Festland ist sie verfügbar. Apple beschreibt sie dort als mobile EKG-Software für Hinweise auf Vorhofflimmern."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Mitteilungen bei unregelmäßigem Herzrhythmus",
+        "notes": "Der optische Sensor prüft gelegentlich deinen Herzrhythmus, wenn du dich nicht bewegst. Erst wenn die Uhr mehrmals einen unregelmäßigen Rhythmus erkennt, weist sie auf mögliches Vorhofflimmern hin. Sie misst nicht durchgehend. Auch bei Vorhofflimmern kann eine Mitteilung ausbleiben. Die Funktion ist nicht für Personen unter 22 Jahren oder mit bekanntem Vorhofflimmern bestimmt. Sie ist auf dem chinesischen Festland verfügbar."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Vorhofflimmern-Protokoll",
+        "notes": "Für Personen ab 22 Jahren mit bekanntem Vorhofflimmern. Jeden Montag siehst du, bei welchem Anteil der letzten Woche dein Herzrhythmus Anzeichen für Vorhofflimmern zeigte. Der niedrigste angezeigte Wert ist „2 % oder weniger“. Für eine wöchentliche Schätzung trägst du die Uhr an 5 Tagen pro Woche mindestens 12 Stunden pro Tag. Während eines Anfalls warnt die Uhr dich nicht. Die Funktion ist auf dem chinesischen Festland verfügbar."
+      }
+    ],
+    "sources": [
+      {
+        "title": "NHS: Atrial fibrillation",
+        "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
+      },
+      {
+        "title": "Apple Support: Mit der EKG-App auf der Apple Watch ein EKG aufzeichnen",
+        "url": "https://support.apple.com/de-de/120278"
+      },
+      {
+        "title": "Apple Support: Mitteilungen zur Herzgesundheit auf deiner Apple Watch",
+        "url": "https://support.apple.com/de-de/120276"
+      },
+      {
+        "title": "Apple Support: Vorhofflimmern-Protokoll mit der Apple Watch nachverfolgen",
+        "url": "https://support.apple.com/de-de/108375"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      }
+    ]
+  },
+  "spo2": {
+    "name": "Blutsauerstoff (SpO2)",
+    "unit": "%",
+    "standard": "Die Einteilung folgt den Angaben zur Pulsoximetrie von MedlinePlus (US National Library of Medicine). 95 % bis 100 % sind normal. Lass Werte von 92 % oder weniger ärztlich abklären. Hol bei 88 % oder weniger sofort medizinische Hilfe.",
+    "bands": [
+      {
+        "label": "Sofort medizinische Hilfe holen",
+        "range": "≤ 88 %",
+        "feelings": [
+          "Blaue oder lila Lippen, Nägel oder Gesicht",
+          "Atembeschwerden oder Kurzatmigkeit",
+          "Schmerzen oder Engegefühl in der Brust",
+          "Schneller Herzschlag"
+        ]
+      },
+      {
+        "label": "Niedrig, ärztlich abklären lassen",
+        "range": "89 %–92 %",
+        "feelings": [
+          "Blaue oder lila Lippen, Nägel oder Gesicht",
+          "Atembeschwerden oder Kurzatmigkeit",
+          "Schmerzen oder Engegefühl in der Brust",
+          "Schneller Herzschlag"
+        ]
+      },
+      {
+        "label": "Unter dem Normalbereich",
+        "range": "93 %–94 %",
+        "feelings": []
+      },
+      {
+        "label": "Normal",
+        "range": "95 %–100 %",
+        "feelings": [
+          "Meist keine spürbaren Beschwerden"
+        ]
+      }
+    ],
+    "notes": [
+      "Bei einer Lungenerkrankung wie COPD oder Lungenentzündung oder beim Wohnen in großer Höhe kann ein Wert etwas unter 95 % in Ordnung sein. Halte dich an den ärztlich genannten Zielwert.",
+      "Ein Pulsoximeter kann einen Wert anzeigen, der um 2 % bis 4 % über oder unter dem tatsächlichen Wert liegt. Ist ein genauer Wert nötig, wird im Krankenhaus Blut aus einer Arterie für eine Blutgasanalyse abgenommen.",
+      "Dunkler Nagellack, künstliche Nägel, dunklere Haut, schlechte Durchblutung, kalte Haut und Rauchen können den Messwert beeinflussen."
+    ],
+    "devices": [
+      {
+        "name": "Finger-Pulsoximeter",
+        "feature": "Misst den Blutsauerstoff und zeigt gleichzeitig den Puls an",
+        "notes": "Die Messwerte können um 2 % bis 4 % abweichen. Nagellack, künstliche Nägel, dunklere Haut, kalte Hände und schlechte Durchblutung beeinflussen den Wert."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Blutsauerstoff-App",
+        "notes": "Erforderlich sind eine Apple Watch Series 6 oder neuer oder eine Ultra (SE wird nicht unterstützt) und ein Alter von mindestens 18 Jahren. Lege zum Messen das Handgelenk mit dem Display nach oben flach ab und halte etwa 15 Sekunden still. Die Uhr misst auch im Hintergrund, wenn du dich nicht bewegst. Bei schlechter Hautdurchblutung, etwa bei Kälte, bei manchen Tätowierungen, bei Bewegung oder einem Ruhepuls über 150 bpm kann die Messung fehlschlagen. Laut Apple dient die App nur dem allgemeinen Wohlbefinden. Sie ist weder zur medizinischen Nutzung noch zur Selbstdiagnose bestimmt. Bei Uhren, die nach dem 18. Januar 2024 in den USA gekauft wurden und deren Teilenummer auf LW/A oder LS/A endet, berechnet das iPhone den Wert. Er wird nur in der Health-App auf dem iPhone angezeigt. Die Funktion ist auf dem chinesischen Festland verfügbar."
+      }
+    ],
+    "sources": [
+      {
+        "title": "MedlinePlus: Pulse Oximetry",
+        "url": "https://medlineplus.gov/lab-tests/pulse-oximetry/"
+      },
+      {
+        "title": "Apple Support: Die Blutsauerstoff-App auf der Apple Watch verwenden",
+        "url": "https://support.apple.com/de-de/120358"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      }
+    ]
+  },
+  "body-temperature": {
+    "name": "Körpertemperatur",
+    "unit": "°C",
+    "standard": "Die Fiebergrade für Messungen im Mund stammen aus dem chinesischen medizinischen Lehrbuch Diagnostics. Für Unterkühlung gilt der Grenzwert des NHS: eine Körpertemperatur unter 35 °C.",
+    "bands": [
+      {
+        "label": "Unterkühlung (Hypothermie)",
+        "range": "Körpertemperatur < 35,0",
+        "feelings": [
+          "Zittern",
+          "Blasse, kalte, trockene Haut",
+          "Blaue oder graue Lippen oder Haut",
+          "Müdigkeit",
+          "In schweren Fällen verwaschene Sprache, langsame Atmung und Verwirrung"
+        ]
+      },
+      {
+        "label": "Normal (im Mund gemessen)",
+        "range": "36,3–37,2",
+        "feelings": [
+          "Meist keine spürbaren Beschwerden"
+        ]
+      },
+      {
+        "label": "Leichtes Fieber",
+        "range": "Im Mund gemessen: 37,3–38,0",
+        "feelings": [
+          "Hitzegefühl oder Frieren",
+          "Zittern"
+        ]
+      },
+      {
+        "label": "Mäßiges Fieber",
+        "range": "Im Mund gemessen: 38,1–39,0",
+        "feelings": [
+          "Brustkorb oder Rücken fühlen sich bei Berührung heißer an als sonst",
+          "Hitzegefühl und Frieren oder Zittern",
+          "Schwitzen",
+          "Heiße, gerötete Haut"
+        ]
+      },
+      {
+        "label": "Hohes Fieber",
+        "range": "Im Mund gemessen: 39,1–41,0",
+        "feelings": [
+          "Brustkorb oder Rücken fühlen sich bei Berührung heißer an als sonst",
+          "Hitzegefühl und Frieren oder Zittern",
+          "Schwitzen",
+          "Heiße, gerötete Haut"
+        ]
+      },
+      {
+        "label": "Sehr hohes Fieber (Hyperpyrexie)",
+        "range": "Im Mund gemessen: > 41,0",
+        "feelings": [
+          "Brustkorb oder Rücken fühlen sich bei Berührung heißer an als sonst",
+          "Heiße, gerötete Haut"
+        ]
+      }
+    ],
+    "notes": [
+      "Die normale Temperatur hängt von der Messstelle ab: im Mund 36,3–37,2 °C, im Enddarm 36,5–37,7 °C und unter dem Arm 36–37 °C. Schreib beim Messwert auch dazu, wo du gemessen hast.",
+      "Morgens zwischen 2 und 6 Uhr ist die Körpertemperatur am niedrigsten, nachmittags zwischen 1 und 6 Uhr am höchsten. Der Unterschied beträgt meist höchstens 1 °C. Nach Bewegung oder einer Mahlzeit, vor der Regel und während der Schwangerschaft ist die Temperatur etwas höher. Bei älteren Menschen ist sie tendenziell niedriger.",
+      "Der NHS spricht ab 38 °C von Fieber. Auch unter 38 °C kannst du Fieber haben, wenn dir heiß oder kalt ist oder du zitterst.",
+      "Wenn das Fieber trotz Behandlung zu Hause nicht besser wird oder steigt, lass es zeitnah ärztlich abklären.",
+      "Wenn du eine Unterkühlung vermutest, ruf sofort 112 an oder geh direkt in die Notaufnahme. Fahr nicht selbst."
+    ],
+    "devices": [
+      {
+        "name": "Thermometer",
+        "feature": "Misst Temperatur im Mund, unter dem Arm oder im Rektum",
+        "notes": "Die Normalwerte hängen von der Messstelle ab. Vergleiche deinen Wert mit dem passenden Bereich."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Temperatur am Handgelenk",
+        "notes": "Die Uhr misst nachts die Temperatur am Handgelenk. Nach etwa 5 Nächten bestimmt sie deinen persönlichen Ausgangswert. Danach zeigt sie nur Abweichungen davon an, keinen einzelnen Temperaturwert. Sie ist weder ein Thermometer noch ein Medizinprodukt. Einzelmessungen auf Wunsch sind nicht möglich. Erforderlich sind eine Apple Watch Series 8 oder neuer, eine Ultra oder SE 3 und ein Alter von mindestens 14 Jahren."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "App „Vitalzeichen“",
+        "notes": "Die App zeigt nächtlichen Puls, Atemfrequenz, Blutsauerstoff, Temperatur am Handgelenk und Schlafdauer. Wenn du die Uhr 7 Tage beim Schlafen getragen hast, kennt sie deinen üblichen Bereich. Liegen mehrere Werte außerhalb, bekommst du am nächsten Morgen eine Mitteilung. Series 12 und Ultra 4 zeigen zusätzlich Ruhepuls und Herzfrequenzvariabilität am Tag. Laut Apple dient die App nicht zur medizinischen Nutzung. Apple führt die Funktion weltweit als verfügbar."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Diagnostics (ed. Zhan Huakui): Fever (Zhangyue e-book)",
+        "url": "https://s.zhangyue.com/read?bid=13013882&cid=36"
+      },
+      {
+        "title": "NHS: Hypothermia",
+        "url": "https://www.nhs.uk/conditions/hypothermia/"
+      },
+      {
+        "title": "NHS: High temperature (fever) in adults",
+        "url": "https://www.nhs.uk/symptoms/fever-in-adults/"
+      },
+      {
+        "title": "Apple Support: Mit der Apple Watch deine nächtlichen Temperaturänderungen am Handgelenk verfolgen",
+        "url": "https://support.apple.com/de-de/102674"
+      },
+      {
+        "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
+        "url": "https://support.apple.com/120142"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      }
+    ]
+  },
+  "blood-glucose": {
+    "name": "Blutzucker (Blutglukose)",
+    "unit": "mmol/L",
+    "standard": "Die Einteilung folgt der Leitlinie des chinesischen Ärzteverbands zur Vorbeugung und Behandlung von Diabetes in China (Ausgabe 2024). Sie übernimmt die WHO-Kriterien von 1999 zur Einstufung des Blutzuckers und legt fest, wann Diabetes vorliegt und wie schwer eine Unterzuckerung ist. Die Werte beziehen sich auf Glukose im Blutplasma aus einer Vene.",
+    "bands": [
+      {
+        "label": "Unterzuckerung Stufe 3 (schwer)",
+        "range": "Kein Zahlenwert. Bewusstsein oder Verhalten verändern sich und die betroffene Person braucht Hilfe bei der Behandlung.",
+        "feelings": [
+          "Veränderungen im Bewusstsein",
+          "Krampfanfälle",
+          "Koma"
+        ]
+      },
+      {
+        "label": "Unterzuckerung Stufe 2",
+        "range": "< 3,0",
+        "feelings": [
+          "Starkes Herzklopfen oder Herzrasen (Palpitationen)",
+          "Schwitzen",
+          "Zitternde Hände",
+          "Schwindel",
+          "Veränderungen im Bewusstsein",
+          "Langsameres Denken und Beurteilen"
+        ]
+      },
+      {
+        "label": "Unterzuckerung Stufe 1 (bei Diabetes mit blutzuckersenkenden Medikamenten)",
+        "range": "3,0 bis unter 3,9",
+        "feelings": [
+          "Starkes Herzklopfen oder Herzrasen (Palpitationen)",
+          "Angst",
+          "Schwitzen",
+          "Schwindel",
+          "Zitternde Hände",
+          "Hunger"
+        ]
+      },
+      {
+        "label": "Normaler Nüchternblutzucker",
+        "range": "Nüchtern 3,9 bis unter 6,1 und 2 Stunden nach einer Zuckerlösung unter 7,8",
+        "feelings": [
+          "Meist keine spürbaren Beschwerden"
+        ]
+      },
+      {
+        "label": "Gestörter Nüchternblutzucker (Prädiabetes)",
+        "range": "Nüchtern 6,1 bis unter 7,0 und 2 Stunden nach einer Zuckerlösung unter 7,8",
+        "feelings": []
+      },
+      {
+        "label": "Diabetes",
+        "range": "Nüchtern ≥ 7,0 oder 2 Stunden nach einer Zuckerlösung ≥ 11,1 oder Gelegenheitswert ≥ 11,1 mit typischen Beschwerden",
+        "feelings": [
+          "Starker Durst und viel Trinken",
+          "Viel Wasserlassen",
+          "Viel essen",
+          "Abnehmen ohne klaren Grund",
+          "Verschwommenes Sehen"
+        ]
+      },
+      {
+        "label": "Entgleisung durch hohen Blutzucker (diabetische Ketoazidose oder hyperosmolarer Zustand)",
+        "range": "Deutlich erhöhter Blutzucker (≥ 33,3 beim hyperosmolaren Zustand). Bei einer Ketoazidose ist der Blutzucker oft ≥ 11,1 und die Ketone sind erhöht.",
+        "feelings": [
+          "Wenig Appetit",
+          "Übelkeit und Erbrechen",
+          "Bauchschmerzen",
+          "Kopfschmerzen",
+          "Unruhe oder Reizbarkeit",
+          "Schläfrigkeit",
+          "Tiefe, schwere Atmung und Atem, der nach faulen Äpfeln riecht",
+          "In schweren Fällen weniger Urin, trockene Haut und eingeschränktes Bewusstsein"
+        ]
+      }
+    ],
+    "notes": [
+      "Wer Diabetes hat und blutzuckersenkende Medikamente nimmt, gilt bei einem Wert unter 3,9 als unterzuckert. Je tiefer und schneller der Wert fällt, desto stärker sind die Beschwerden.",
+      "Bei älteren Menschen zeigt sich eine Unterzuckerung oft durch ungewohntes Sprechen oder Verhalten oder durch andere untypische Beschwerden.",
+      "Wird 2 Stunden nach einer Zuckerlösung ein Wert von 7,8 bis unter 11,1 gemessen und liegt der Nüchternwert unter 7,0, spricht man von gestörter Glukosetoleranz. Sie zählt ebenfalls als Prädiabetes.",
+      "Auch ein HbA1c-Wert (verzuckerter roter Blutfarbstoff) von 6,5 % oder höher kann zur Diabetesdiagnose dienen.",
+      "Ohne typische Diabetesbeschwerden ist zur Bestätigung eine zweite Messung an einem anderen Tag nötig. Ein Ergebnis allein reicht für die Diagnose nicht aus.",
+      "Ein Gelegenheitsblutzucker ist ein Messwert zu beliebiger Tageszeit, unabhängig vom letzten Essen. Damit lassen sich weder ein gestörter Nüchternblutzucker noch eine gestörte Glukosetoleranz erkennen. Nüchtern bedeutet, mindestens 8 Stunden nichts gegessen zu haben.",
+      "Belastungen wie eine akute Infektion oder eine Verletzung können den Blutzucker vorübergehend erhöhen. Miss erneut, wenn die Belastung vorüber ist."
+    ],
+    "devices": [
+      {
+        "name": "Blutzuckermessgerät mit Fingerstich",
+        "feature": "Misst den Blutzucker in einem Tropfen Kapillarblut zur Selbstkontrolle",
+        "notes": "Die chinesische Leitlinie empfiehlt allen Menschen mit Diabetes, ihren Blutzucker selbst zu messen."
+      },
+      {
+        "name": "Glukosesensor zur kontinuierlichen Messung (CGM)",
+        "feature": "Ein Sensor misst fortlaufend Glukose in der Gewebeflüssigkeit unter der Haut",
+        "notes": "Die Messung zeigt, wie sich der Blutzucker im Zeitverlauf verändert. Der HbA1c-Wert allein zeigt solche Schwankungen nicht."
+      },
+      {
+        "name": "Apple Watch, andere Smartwatches und smarte Ringe",
+        "feature": "Kann den Blutzucker nicht messen",
+        "notes": "Am 21. Februar 2024 warnte die US-Behörde FDA, dass sie keine Uhr und keinen Ring zugelassen hat, die vorgeben, den Blutzucker ohne Einstich zu messen oder zu schätzen. Sie rät davon ab, solche Geräte zu kaufen oder zu nutzen. Davon ausgenommen sind Uhren, die lediglich Daten eines zugelassenen Geräts wie eines Glukosesensors (CGM) anzeigen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chinese Diabetes Society, Chinese Medical Association: Guideline for the Prevention and Treatment of Diabetes in China (2024 Edition) (Chinese Journal of Diabetes Mellitus 2025;17(1):16-139)",
+        "url": "https://files.sciconf.cn/master/50/33230/202501/20250120111901_47273.pdf"
+      },
+      {
+        "title": "FDA: Do Not Use Smartwatches or Smart Rings to Measure Blood Glucose Levels (Safety Communication, 2024-02-21)",
+        "url": "https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication"
+      }
+    ]
+  },
+  "respiratory-rate": {
+    "name": "Atemzüge pro Minute (Atemfrequenz)",
+    "unit": "Atemzüge pro Minute",
+    "standard": "Laut MedlinePlus (US National Library of Medicine) atmen Erwachsene in Ruhe 12–20 Mal pro Minute.",
+    "bands": [
+      {
+        "label": "Zu langsam atmen",
+        "range": "Unter 12 in Ruhe",
+        "feelings": [
+          "Schwindel",
+          "Extreme Müdigkeit",
+          "Schnell müde werden, wenn man aktiv ist",
+          "Atemnot",
+          "Schwäche",
+          "Brustschmerzen",
+          "Verwirrtheit"
+        ]
+      },
+      {
+        "label": "Normal",
+        "range": "12–20 in Ruhe",
+        "feelings": [
+          "Meist keine spürbaren Beschwerden"
+        ]
+      },
+      {
+        "label": "Zu schnell atmen",
+        "range": "Über 20 in Ruhe",
+        "feelings": [
+          "Schnelle, flache Atmung"
+        ]
+      },
+      {
+        "label": "Schnelles Atmen mit Gefahrenzeichen",
+        "range": "Schnelle Atmung zusammen mit mindestens einem der folgenden Anzeichen",
+        "feelings": [
+          "Blaue oder graue Haut, Nägel, Zahnfleisch, Lippen oder Haut um die Augen",
+          "Brustschmerzen",
+          "Der Brustkorb zieht sich bei jedem Atemzug nach innen",
+          "Fieber",
+          "Atmen ist anstrengend",
+          "Du hast noch nie so schnell geatmet",
+          "Die Beschwerden werden stärker"
+        ]
+      }
+    ],
+    "notes": [
+      "Schnelle, flache Atmung kommt oft bei Asthma, Lungenentzündung, COPD, Herzschwäche, einem Blutgerinnsel in der Lunge (Lungenembolie) sowie bei Angst oder Panik vor. Bei einer diabetischen Ketoazidose ist die Atmung schnell und tief.",
+      "Langsame Atmung kann mit Opioiden, Alkohol, einer Schilddrüsenunterfunktion (Hypothyreose), einer Kopfverletzung oder einer Vergiftung wie einer Kohlenmonoxidvergiftung zusammenhängen. Lass die Ursache ärztlich abklären.",
+      "Ruf nach einer Kopfverletzung, bei Atembeschwerden oder bei blauer oder grauer Haut oder Lippen sofort 112 an.",
+      "Normalwerte laut Cleveland Clinic: 12–20 Atemzüge pro Minute für Menschen von 18 bis 50 Jahren und 13–20 für Menschen über 50."
+    ],
+    "devices": [
+      {
+        "name": "Apple Watch",
+        "feature": "Atemfrequenz im Schlaf",
+        "notes": "Die Uhr erfasst die Atemfrequenz, wenn du sie beim Schlafen trägst. Den nächtlichen Wertebereich findest du auf dem iPhone in der Health-App unter „Atemwege“. Laut Apple dient die Funktion nicht zur medizinischen Nutzung."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "App „Vitalzeichen“",
+        "notes": "Die App vergleicht die nächtliche Atemfrequenz und andere Werte wie Herzfrequenz, Blutsauerstoff und Temperatur am Handgelenk mit deinem üblichen Bereich. Liegen mehrere Werte außerhalb, bekommst du am nächsten Morgen eine Mitteilung. Laut Apple dient die Funktion nicht zur medizinischen Nutzung."
+      }
+    ],
+    "sources": [
+      {
+        "title": "MedlinePlus: Rapid shallow breathing",
+        "url": "https://medlineplus.gov/ency/article/007198.htm"
+      },
+      {
+        "title": "Cleveland Clinic: Bradypnea",
+        "url": "https://my.clevelandclinic.org/health/symptoms/24832-bradypnea"
+      },
+      {
+        "title": "Apple Support: Track your sleep with Apple Watch",
+        "url": "https://support.apple.com/guide/watch/track-your-sleep-apd830528336/26/watchos/26"
+      },
+      {
+        "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
+        "url": "https://support.apple.com/120142"
+      }
+    ]
+  },
+  "hrv": {
+    "name": "Herzfrequenzvariabilität (HRV)",
+    "unit": "Millisekunden (ms)",
+    "standard": "Es gibt keine allgemeinen Grenzwerte. Die Herzfrequenzvariabilität unterscheidet sich von Mensch zu Mensch und sinkt mit dem Alter. Vergleiche nach Empfehlung der Cleveland Clinic nur mit deinen eigenen früheren Werten.",
+    "bands": [
+      {
+        "label": "Mit eigenen früheren Werten vergleichen",
+        "range": "Es gibt keinen einheitlichen Normalwert. Achte darauf, wie sich deine Werte mit der Zeit entwickeln.",
+        "feelings": [
+          "Du kannst die Herzfrequenzvariabilität nicht selbst spüren."
+        ]
+      }
+    ],
+    "notes": [
+      "Die Herzfrequenzvariabilität beschreibt, wie stark sich der Abstand von einem Herzschlag zum nächsten verändert. Dabei geht es meist um Bruchteile einer Sekunde.",
+      "Die Herzfrequenzvariabilität nimmt mit dem Alter ab. Was bei einer Person normal ist, kann bei einer anderen abweichen.",
+      "Zu wenig oder schlechter Schlaf, starker Stress, Angst, Depressionen, ein hoher Body-Mass-Index (BMI) und ein hoher Ruhepuls hängen mit einer niedrigeren Herzfrequenzvariabilität zusammen.",
+      "Ein EKG im Krankenhaus misst genauer. Geräte am Handgelenk sind in der Regel weniger empfindlich. Ihre Werte eignen sich vor allem dazu, Veränderungen im Zeitverlauf zu beobachten.",
+      "Lass ärztlich einordnen, was ein bestimmter Wert oder eine Veränderung bedeutet."
+    ],
+    "devices": [
+      {
+        "name": "Apple Watch",
+        "feature": "Herzfrequenzvariabilität in der App „Vitalzeichen“",
+        "notes": "Auf der Series 12 und Ultra 4 zeigt die App „Vitalzeichen“ die Herzfrequenzvariabilität bei Tag und bei Nacht und vergleicht sie mit deinem üblichen Bereich. Laut Apple dient die App nicht zur medizinischen Nutzung."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cleveland Clinic: Heart Rate Variability (HRV)",
+        "url": "https://my.clevelandclinic.org/health/symptoms/21773-heart-rate-variability-hrv"
+      },
+      {
+        "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
+        "url": "https://support.apple.com/120142"
+      }
+    ]
+  },
+  "sleep-breathing": {
+    "name": "Schlafapnoe",
+    "unit": "AHI, Ereignisse pro Stunde (wie oft pro Stunde Schlaf die Atmung aussetzt oder sehr flach wird)",
+    "standard": "Die Einteilung nach AHI folgt den Schweregraden für obstruktive Schlafapnoe in der Fachausgabe des MSD Manual.",
+    "bands": [
+      {
+        "label": "Unterhalb der Grenze für eine Diagnose",
+        "range": "AHI < 5",
+        "feelings": [
+          "Meist keine spürbaren Beschwerden"
+        ]
+      },
+      {
+        "label": "Leicht",
+        "range": "AHI 5 bis unter 15",
+        "feelings": [
+          "Schnarchen",
+          "Nach dem Aufwachen nicht erholt",
+          "Müde und schläfrig am Tag"
+        ]
+      },
+      {
+        "label": "Mittelschwer",
+        "range": "AHI 15–30",
+        "feelings": [
+          "Lautes Schnarchen",
+          "Aufwachen mit Erstickungsgefühl oder Luftschnappen oder jemand im selben Bett bemerkt Atemaussetzer",
+          "Durchschlafprobleme",
+          "Schläfrigkeit am Tag und Konzentrationsprobleme",
+          "Halsschmerzen, trockener Mund oder Kopfschmerzen am Morgen"
+        ]
+      },
+      {
+        "label": "Schwer",
+        "range": "AHI > 30",
+        "feelings": [
+          "Lautes Schnarchen",
+          "Aufwachen mit Erstickungsgefühl oder Luftschnappen oder jemand im selben Bett bemerkt Atemaussetzer",
+          "Durchschlafprobleme",
+          "Schläfrigkeit am Tag und Konzentrationsprobleme",
+          "Halsschmerzen, trockener Mund oder Kopfschmerzen am Morgen"
+        ]
+      }
+    ],
+    "notes": [
+      "Bei Beschwerden reicht für die Diagnose ein AHI von 5 oder mehr. Ohne Beschwerden muss der AHI bei 15 oder mehr liegen.",
+      "Zu den Beschwerden zählen: Aufwachen ohne Erholung, Schläfrigkeit oder Müdigkeit am Tag, unbeabsichtigtes Einschlafen, Durchschlafprobleme, Aufwachen mit Erstickungsgefühl oder Luftschnappen oder lautes Schnarchen oder Atempausen, die jemand im selben Bett bemerkt.",
+      "Für die Diagnose ist eine Schlafuntersuchung nötig. Am besten ist eine Untersuchung über Nacht im Krankenhaus (Polysomnografie). Ein tragbares Gerät für zu Hause ist praktisch und günstiger, misst aber den Schlaf selbst nicht. Wenn das Ergebnis unauffällig ist und du weiterhin Beschwerden hast, brauchst du eine Polysomnografie."
+    ],
+    "devices": [
+      {
+        "name": "Nacht im Schlaflabor (Polysomnografie, PSG)",
+        "feature": "Eine Nacht im Schlaflabor bestätigt die Diagnose und zeigt, wie schwer die Schlafapnoe ist",
+        "notes": "Die umfassendste Untersuchung, aber aufwendiger und teurer."
+      },
+      {
+        "name": "Schlafapnoe-Test für zu Hause",
+        "feature": "Ein tragbares Gerät zeichnet Puls, Blutsauerstoff, Atemanstrengung, Körperlage und Luftstrom durch die Nase auf",
+        "notes": "Der Test ist praktisch und günstig, misst aber den Schlaf selbst nicht. Wenn du Beschwerden hast und der Test unauffällig ist, brauchst du zusätzlich eine Polysomnografie."
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "Mitteilungen über Schlafapnoe",
+        "notes": "Ein Beschleunigungssensor erfasst Atemstörungen im Schlaf. Die Uhr stuft jede Nacht als „Erhöht“ oder „Nicht erhöht“ ein. Alle 30 Tage wertet sie die Daten aus. Treten Auffälligkeiten wiederholt auf, weist sie auf eine mögliche mittelschwere bis schwere Schlafapnoe hin. Du musst die Uhr in jedem Zeitraum von 30 Tagen an mindestens 10 Nächten tragen. Sie berechnet keinen AHI und stellt keine Diagnose. Erforderlich sind eine Apple Watch Series 9, Ultra 2 oder ein neueres Modell oder eine SE 3. Die Funktion ist für Personen ab 18 Jahren ohne Schlafapnoe-Diagnose bestimmt. Auch wenn du keine Mitteilung bekommst, kannst du Schlafapnoe haben. Die Funktion ist auf dem chinesischen Festland verfügbar. Apple beschreibt sie dort als Hinweise auf Schlafapnoe."
+      }
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Obstructive Sleep Apnea",
+        "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea"
+      },
+      {
+        "title": "Apple Support: Sleep apnoea notifications on Apple Watch",
+        "url": "https://support.apple.com/en-gb/120031"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      }
+    ]
+  },
+  "body-weight": {
+    "name": "Körpergewicht und BMI",
+    "unit": "kg; BMI = Gewicht (kg) ÷ Quadrat der Körpergröße (m)",
+    "standard": "Die BMI-Bereiche folgen der chinesischen Gesundheitsnorm für das Körpergewicht von Erwachsenen (WS/T 428-2013, Criteria of Weight for Adults).",
+    "bands": [
+      {
+        "label": "Untergewicht",
+        "range": "BMI < 18,5",
+        "feelings": []
+      },
+      {
+        "label": "Normalgewicht",
+        "range": "18,5 ≤ BMI < 24,0",
+        "feelings": [
+          "Meist keine spürbaren Beschwerden"
+        ]
+      },
+      {
+        "label": "Übergewicht",
+        "range": "24,0 ≤ BMI < 28,0",
+        "feelings": []
+      },
+      {
+        "label": "Starkes Übergewicht (Adipositas)",
+        "range": "BMI ≥ 28,0",
+        "feelings": [
+          "Atemnot",
+          "Schwierigkeiten, sich zu bewegen",
+          "Starke Müdigkeit",
+          "Gelenk- und Rückenschmerzen",
+          "Schnarchen",
+          "Gedrückte Stimmung"
+        ]
+      }
+    ],
+    "notes": [
+      "Schon der Taillenumfang kann auf zu viel Bauchfett (zentrale Adipositas) hinweisen: bei Männern ab 90 cm, bei Frauen ab 85 cm. 85–90 cm bei Männern und 80–85 cm bei Frauen gelten als Vorstufe.",
+      "Suche seitlich am Körper auf einer senkrechten Linie unter der Mitte der Achsel den Punkt zwischen dem unteren Rand der untersten Rippe und dem oberen Rand des Beckenknochens. Lege das Maßband auf halber Höhe zwischen diesen beiden Punkten waagerecht um den Körper.",
+      "Für Menschen ab 80 Jahren gilt ein BMI von 22,0–26,9 als angemessen (WS/T 868-2025).",
+      "Für Kinder, Jugendliche und Schwangere gelten eigene Richtwerte. Verwende dafür nicht die BMI-Bereiche für Erwachsene.",
+      "Für Menschen chinesischer und anderer asiatischer Herkunft gelten beim britischen NHS folgende Grenzen: Ein BMI von 23–27,4 gilt als Übergewicht, ein BMI ab 27,5 als Adipositas. Auf dieser Seite gelten die Bereiche der chinesischen Norm."
+    ],
+    "devices": [
+      {
+        "name": "Waage",
+        "feature": "Misst das Körpergewicht",
+        "notes": "Für den BMI teilst du das Gewicht in kg durch das Quadrat der Körpergröße in m."
+      },
+      {
+        "name": "Maßband",
+        "feature": "Misst Taillenumfang",
+        "notes": "Lege das Maßband an der oben beschriebenen Stelle waagerecht um die Taille."
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Health Commission health standards site: standards on healthy weight management (including WS/T 428-2013 Criteria of Weight for Adults)",
+        "url": "https://wsbz.nhc.gov.cn/wsbzw/upload/news/0c786e8e45394fdb9e471f02bf48cbcc.pdf"
+      },
+      {
+        "title": "NHS: Obesity",
+        "url": "https://www.nhs.uk/conditions/obesity/"
+      }
+    ]
+  }
+}
