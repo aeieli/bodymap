@@ -1,0 +1,925 @@
+{
+  "blood-pressure": {
+    "name": "血圧",
+    "unit": "mmHg",
+    "standard": "区分は中国の2024年高血圧ガイドライン（『中国高血圧防治指南（2024年改訂版）』）の診察室血圧分類に基づいています。低血圧の区分は米国心臓協会（AHA）で広く使われる基準を用い、高血圧緊急症の区分は中国ガイドラインと米国心臓協会の双方の記載に従っています。",
+    "bands": [
+      {
+        "label": "低血圧",
+        "range": "収縮期血圧 < 90 または 拡張期血圧 < 60",
+        "feelings": [
+          "めまい",
+          "吐き気",
+          "だるさ・力が入らない",
+          "失神",
+          "頭痛",
+          "目のかすみ",
+          "動悸（脈が速い・強く打つ）",
+          "首や背中の痛み",
+          "意識の混乱"
+        ]
+      },
+      {
+        "label": "正常血圧",
+        "range": "収縮期血圧 < 120 かつ 拡張期血圧 < 80",
+        "feelings": [
+          "通常、自覚症状はありません"
+        ]
+      },
+      {
+        "label": "正常高値",
+        "range": "収縮期血圧 120–139 および／または 拡張期血圧 80–89",
+        "feelings": [
+          "通常、自覚症状はありません"
+        ]
+      },
+      {
+        "label": "1度高血圧（軽度）",
+        "range": "収縮期血圧 140–159 および／または 拡張期血圧 90–99",
+        "feelings": [
+          "通常、自覚症状はありません",
+          "まれに頭痛、目のかすみ、胸の痛みが出ることがあります"
+        ]
+      },
+      {
+        "label": "2度高血圧（中等度）",
+        "range": "収縮期血圧 160–179 および／または 拡張期血圧 100–109",
+        "feelings": [
+          "通常、自覚症状はありません",
+          "まれに頭痛、目のかすみ、胸の痛みが出ることがあります"
+        ]
+      },
+      {
+        "label": "3度高血圧（重度）",
+        "range": "収縮期血圧 ≥ 180 および／または 拡張期血圧 ≥ 110",
+        "feelings": [
+          "自覚症状がないこともあります",
+          "頭痛",
+          "胸の圧迫感・苦しさ",
+          "鼻血",
+          "落ち着かない・強い不安感"
+        ]
+      },
+      {
+        "label": "高血圧緊急症",
+        "range": "血圧の急激かつ著しい上昇（通常、収縮期血圧 > 180 および／または 拡張期血圧 > 120）に加え、以下の症状を伴う場合",
+        "feelings": [
+          "頭痛",
+          "胸の痛み",
+          "背中の痛み",
+          "息切れ・息苦しさ",
+          "しびれや脱力",
+          "見え方の変化",
+          "話しにくさ",
+          "吐き気・嘔吐",
+          "意識の混乱やけいれん"
+        ]
+      }
+    ],
+    "notes": [
+      "中国ガイドラインにおける高血圧の診断基準：降圧薬を服用していない状態で、異なる3日間の診察室血圧がいずれも140/90以上、または5〜7日間連続の家庭血圧の平均が135/85以上、または24時間自由行動下血圧の平均が130/80以上（日中135/85以上、夜間120/70以上）。これら3つのいずれでも診断の根拠となります。",
+      "収縮期血圧（上）と拡張期血圧（下）が異なる区分に入る場合は、高い方の区分で判定します。",
+      "すでに高血圧と診断され降圧薬を服用している人は、測定値が上の基準を下回っていても高血圧に該当します。",
+      "正しい測り方：静かに5分以上座って安静にしてから、上腕を心臓の高さに合わせて測ります。精度が検証された上腕式の電子血圧計を使い、水銀血圧計はガイドライン上推奨されていません。",
+      "30〜60秒の間隔を空けて2回測定し、その平均値をとります。2回の差が10 mmHgを超える場合は3回目を測り、3回の平均を使います。初回は両腕で測り、以降は高い値が出た側の腕で測ります。",
+      "上腕周囲が32 cmを超える場合は大きいサイズのカフを、24 cm未満の場合は小さいサイズのカフを使用してください。",
+      "高齢者、糖尿病のある人、立ち上がったときにめまいが起きやすい人は、起立後1分と3分の立位血圧もあわせて測ることが勧められます。",
+      "起立性低血圧：横になったり座ったりした状態から立ち上がって3分以内に、収縮期血圧が20 mmHg超、または拡張期血圧が10 mmHg超低下する状態です。立ち上がったあとにめまいや目の前が暗くなる・かすむ症状が出て、横になると和らぎます。",
+      "測定値が180/120を超えた場合は1分待ってからもう一度測ってください。それでも同等に高く、胸の痛み、息切れ、背中の痛み、しびれ・脱力、見え方の変化、話しにくさのいずれかがある場合は、すぐに119番（救急車）に連絡してください。こうした症状がない場合も、できるだけ早く受診してください。",
+      "症状を伴わない一時的な低めの数値は、通常心配いりません。めまいや吐き気などの症状がある場合は、症状が起きた時間帯や状況をメモして受診してください。",
+      "米国心臓協会（ACC/AHA）では中国とは異なる区分を用いており、基準値が低めです：正常 < 120/80、高値 120–129/< 80、ステージ1 130–139 または 80–89、ステージ2 ≥ 140 または ≥ 90。このページの区分ではこの分類は採用していません。",
+      "中国ガイドラインの治療目標：多くの患者では診察室血圧を140/90未満に下げ、問題なく耐えられる場合はさらに130/80未満を目指します。"
+    ],
+    "devices": [
+      {
+        "name": "上腕式電子血圧計",
+        "feature": "収縮期血圧・拡張期血圧・脈拍数を測定",
+        "notes": "中国ガイドラインでは、医療機関および家庭での測定に、精度検証済みの上腕式電子血圧計の使用を推奨しています。"
+      },
+      {
+        "name": "HUAWEI WATCH D2",
+        "feature": "ベルト内蔵のエアバッグで手首の血圧を測定（単回測定または24時間定時測定）",
+        "notes": "中国で第II類医療機器として登録（粤械注准 20242071034）。18歳以上の安静時測定を対象としています。測定中は規定の姿勢を保ち静止する必要があります。手首周囲が13.0〜21.0 cmの範囲外だと精度に影響することがあります。不整脈・動脈硬化・糖尿病・腎臓病などがある人は使用前に医師へ相談してください。"
+      },
+      {
+        "name": "Samsung Galaxy Watch（Samsung Health Monitor 血圧測定機能）",
+        "feature": "ウォッチで血圧を測定（カフ式血圧計での較正が必要）",
+        "notes": "初回使用時およびその後28日ごとに、上腕式カフ血圧計で30分以内に3回測定した値をアプリに入力して較正する必要があります。Android 12以降のスマートフォンが必要です。Samsungは病気の診断を目的としたものではないと明記しています。"
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "高血圧パターンの通知",
+        "notes": "血圧の数値そのものは測れません。光学式心拍センサーのデータから30日間単位で慢性的な高血圧の兆候を調べ、兆候が見られた場合に通知します。通知後は、他社製のカフ式血圧計で7日間記録し医師へ相談するよう案内されます。Series 9・Ultra 2以降（SEは非対応）が必要で、対象は22歳以上かつ高血圧未診断・非妊娠の方です。高血圧のある人全員に通知が届くわけではありません。この機能は中国本土では利用できません（Appleの機能提供状況ページに中国本土の記載がなく、中国本土のモデル比較ページにも掲載なし。2026年12月確認）。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Guidelines for the Prevention and Treatment of Hypertension in China (2024 Revision) (Chinese Journal of Hypertension 2024;32(7), slide version of the guideline)",
+        "url": "https://umed.oss-cn-hangzhou.aliyuncs.com/other/guideline_2024.pdf"
+      },
+      {
+        "title": "Xinhua: Guidelines for the Prevention and Treatment of Hypertension in China (2024 Revision) officially released",
+        "url": "https://www.news.cn/health/20240812/32ac2d4a596d4efa91f468040022103d/c.html"
+      },
+      {
+        "title": "American Heart Association: Understanding Blood Pressure Readings",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings"
+      },
+      {
+        "title": "American Heart Association: Low Blood Pressure - When Blood Pressure Is Too Low",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/low-blood-pressure-when-blood-pressure-is-too-low"
+      },
+      {
+        "title": "MSD Manual Professional Edition: Orthostatic Hypotension",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/orthostatic-hypotension"
+      },
+      {
+        "title": "MSD Manual Consumer Version: High Blood Pressure",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure"
+      },
+      {
+        "title": "NHS: High blood pressure (hypertension)",
+        "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
+      },
+      {
+        "title": "Apple Support: Hypertension notifications on Apple Watch",
+        "url": "https://support.apple.com/117296"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      },
+      {
+        "title": "Huawei: HUAWEI WATCH D2 wrist blood pressure monitor",
+        "url": "https://consumer.huawei.com/cn/wearables/watch-d2/"
+      },
+      {
+        "title": "Samsung US Support: Galaxy Watch blood pressure measurement",
+        "url": "https://www.samsung.com/us/support/answer/ANS10010530/"
+      }
+    ]
+  },
+  "heart-rate": {
+    "name": "心拍数",
+    "unit": "回/分（bpm）",
+    "standard": "区分はMedlinePlus（米国国立医学図書館）の成人安静時心拍数の目安（毎分60〜100回、十分に鍛えたアスリートは40〜60回）に基づいています。頻脈・徐脈の区切りは米国心臓協会（AHA）と一致しています。",
+    "bands": [
+      {
+        "label": "安静時心拍数が遅い（アスリート以外）",
+        "range": "安静時 60未満",
+        "feelings": [
+          "だるさ・力が入らない",
+          "めまい",
+          "意識の混乱",
+          "失神または気を失いそうになる",
+          "息切れ",
+          "運動時にすぐ疲れる",
+          "胸の痛み"
+        ]
+      },
+      {
+        "label": "十分に鍛えたアスリート",
+        "range": "安静時 40–60",
+        "feelings": [
+          "通常、自覚症状はありません"
+        ]
+      },
+      {
+        "label": "正常な安静時心拍数（成人）",
+        "range": "安静時 60–100",
+        "feelings": [
+          "通常、自覚症状はありません"
+        ]
+      },
+      {
+        "label": "安静時心拍数が速い",
+        "range": "安静時 100超",
+        "feelings": [
+          "非常に速い鼓動（発作的に起きることもある）",
+          "胸がドキドキ・バクバクする感じ",
+          "首筋に強い脈動を感じる",
+          "だるさ・力が入らない",
+          "胸の不快感",
+          "息苦しさ",
+          "めまい",
+          "発汗",
+          "失神または気を失いそうになる",
+          "吐き気"
+        ]
+      }
+    ],
+    "notes": [
+      "安静時心拍数を測る前は、少なくとも10分間は静かに休んでください。",
+      "脈の触れ方：手首の手のひら側の親指の付け根すぐ下、またはのど仏の横のくぼみに、人差し指と中指の腹を軽く当てます。1分間数えるか、30秒間数えて2倍します。",
+      "首で脈を測るときは座るか横になり、必ず片側ずつ押さえてください。両側を同時に押さえると頭への血流が減ってしまいます。",
+      "睡眠中は心拍数が60を下回ることがあります。アスリートや日常的に運動している人も、安静時心拍数が60未満になることがあります。",
+      "安静時心拍数が速すぎる・遅すぎる状態が続く場合や、脈が乱れている場合は受診してください。",
+      "胸の痛み、胸の締め付け感、圧迫感がある場合は、ウォッチの通知を待たずに今すぐ119番（救急車）へ連絡してください。"
+    ],
+    "devices": [
+      {
+        "name": "指で脈を測る",
+        "feature": "手首の親指側または首の横で脈拍を数える",
+        "notes": "まず10分間静かに座ってから、1分間数えるか30秒数えて2倍にします。首で測る場合は片側ずつ軽く触れてください。"
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "心拍数アプリ、高心拍数と低心拍数の通知",
+        "notes": "自分で上限・下限の基準値を設定でき、心拍数がそれを超えた・下回った状態が続くと通知します。Series 1以降、13歳以上が対象です。低電力モード中は通知が届きません。Apple Watchは心筋梗塞を検出できません。"
+      },
+      {
+        "name": "指先パルスオキシメーター",
+        "feature": "血中酸素の測定と同時に脈拍数を表示",
+        "notes": "表示される数値は脈拍の回数です。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "MedlinePlus: Pulse",
+        "url": "https://medlineplus.gov/ency/article/003399.htm"
+      },
+      {
+        "title": "American Heart Association: Tachycardia - Fast Heart Rate",
+        "url": "https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate"
+      },
+      {
+        "title": "American Heart Association: Bradycardia - Slow Heart Rate",
+        "url": "https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/bradycardia--slow-heart-rate"
+      },
+      {
+        "title": "Apple Support: Heart health notifications on your Apple Watch",
+        "url": "https://support.apple.com/en-us/120276"
+      },
+      {
+        "title": "MedlinePlus: Pulse Oximetry",
+        "url": "https://medlineplus.gov/lab-tests/pulse-oximetry/"
+      }
+    ]
+  },
+  "heart-rhythm": {
+    "name": "心拍リズム（心房細動）",
+    "unit": "判定結果（洞調律 / 心房細動 / 判定不能）",
+    "standard": "区分はApple Watchの心電図アプリの判定分類（洞調律、心房細動）および英国NHSの心房細動ページに記載された症状・救急受診の目安に基づいています。",
+    "bands": [
+      {
+        "label": "洞調律（正常なリズム）",
+        "range": "規則的な拍動、心拍数 50–100 bpm",
+        "feelings": [
+          "通常、自覚症状はありません"
+        ]
+      },
+      {
+        "label": "心房細動（AFib）",
+        "range": "不規則な拍動。心電図アプリで心房細動と表示",
+        "feelings": [
+          "まったく症状を感じない人もいる",
+          "脈がバラバラに乱れる",
+          "突然の動悸：速く打つ・バタバタする・脈が飛ぶ感覚が数秒から数分続く",
+          "心拍数が100 bpmを超える",
+          "だるさ、運動がつらく感じる",
+          "胸の痛みや締め付け感",
+          "息切れ・息苦しさ",
+          "めまいや気を失いそうな感じ"
+        ]
+      },
+      {
+        "label": "緊急症状を伴う心房細動",
+        "range": "速いまたは不規則な拍動に加え、以下の症状のいずれかを伴う場合",
+        "feelings": [
+          "胸の痛み",
+          "息切れ・息苦しさ",
+          "発汗",
+          "吐き気・嘔吐",
+          "失神やめまい",
+          "激しい頭痛",
+          "体の片側の脱力やしびれ",
+          "目のかすみや視力低下",
+          "意識の混乱や話しにくさ"
+        ]
+      }
+    ],
+    "notes": [
+      "心房細動は心臓のリズムが乱れて拍動が不規則になる不整脈です。自覚症状がなく、健康診断や別の検査で初めて見つかる人もいます。",
+      "脈が速い・乱れていることに加え、上の緊急症状のいずれかがある場合は、今すぐ119番（救急車）に連絡してください。自分で運転して救急外来へ行かないでください。",
+      "心房細動かもしれないと感じる場合や、動悸を繰り返す・悪化する場合は早めに受診してください。",
+      "心房細動の治療では、血栓や脳卒中のリスクを下げるために血液をさらさらにする薬（抗凝固薬）がよく使われます。医師の指示どおりに服用し、自己判断で変更・中止しないでください。",
+      "Apple Watchの心電図アプリや心房細動関連機能は、心筋梗塞・血栓・脳卒中を検出することはできません。"
+    ],
+    "devices": [
+      {
+        "name": "Apple Watch",
+        "feature": "心電図アプリ（第I誘導心電図）",
+        "notes": "腕を机などに置き、反対の手の指をDigital Crownに30秒間当てて記録します。結果は洞調律、心房細動、低心拍数・高心拍数、判定不能のいずれかで表示され、バージョン2では「記録不良」が追加されています。バージョン2は心拍数50〜150 bpmの範囲で心房細動を判定します。Series 4以降またはUltra各モデル（SEは非対応）、22歳以上が対象です。心筋梗塞、血栓、脳卒中、高血圧、心不全、その他の不整脈は検出できません。中国本土でも利用でき、Appleの中国語ページでは「移動心電図房顫提示軟件」と表記されています。"
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "不規則な心拍の通知",
+        "notes": "安静時に光学式センサーでときどき心拍リズムを確認し、不規則なリズムが複数回検出された場合のみ心房細動の可能性を通知します。常時監視ではないため、心房細動があっても通知が出ないことがあります。22歳未満およびすでに心房細動と診断されている方は対象外です。中国本土でも利用できます。"
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "心房細動履歴",
+        "notes": "心房細動と診断された22歳以上の方が対象です。毎週月曜日に過去1週間で心房細動の兆候が見られた時間の割合を表示します（最小表示は「2%以下」）。毎週推定値を得るには、1日12時間以上・週5日以上装着する必要があります。発作が起きている瞬間に通知する機能ではありません。中国本土でも利用できます。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "NHS: Atrial fibrillation",
+        "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
+      },
+      {
+        "title": "Apple Support: Take an ECG with the ECG app on Apple Watch",
+        "url": "https://support.apple.com/ja-jp/120278"
+      },
+      {
+        "title": "Apple Support: Heart health notifications on your Apple Watch",
+        "url": "https://support.apple.com/en-us/120276"
+      },
+      {
+        "title": "Apple Support: Track your AFib History with Apple Watch",
+        "url": "https://support.apple.com/en-us/108375"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      }
+    ]
+  },
+  "spo2": {
+    "name": "血中酸素飽和度（SpO2）",
+    "unit": "%",
+    "standard": "区分はMedlinePlus（米国国立医学図書館）のパルスオキシメトリー解説に基づいています：正常は95%〜100%、92%以下で医師へ相談、88%以下ではただちに医療機関の受診が必要です。",
+    "bands": [
+      {
+        "label": "今すぐ受診が必要",
+        "range": "≤ 88%",
+        "feelings": [
+          "唇・爪・顔が青紫色になる",
+          "息苦しさ・息切れ",
+          "胸の痛みや締め付け感",
+          "脈が速くなる"
+        ]
+      },
+      {
+        "label": "低下、医師へ相談",
+        "range": "89%–92%",
+        "feelings": [
+          "唇・爪・顔が青紫色になる",
+          "息苦しさ・息切れ",
+          "胸の痛みや締め付け感",
+          "脈が速くなる"
+        ]
+      },
+      {
+        "label": "正常範囲よりやや低め",
+        "range": "93%–94%",
+        "feelings": []
+      },
+      {
+        "label": "正常",
+        "range": "95%–100%",
+        "feelings": [
+          "通常、自覚症状はありません"
+        ]
+      }
+    ],
+    "notes": [
+      "COPDや肺炎などの肺の病気がある人や高地に住んでいる人では、95%をわずかに下回る値が許容されることもあります。主治医から示された目標値を優先してください。",
+      "パルスオキシメーターの数値は実際の値より2%〜4%高くまたは低く出ることがあります。正確な数値が必要な場合、病院では動脈から採血する血液ガス検査を行います。",
+      "濃い色のマニキュア、つけ爪、濃い肌色、血行不良、手先の冷え、喫煙はいずれも測定値に影響します。"
+    ],
+    "devices": [
+      {
+        "name": "指先パルスオキシメーター",
+        "feature": "血中酸素飽和度を測定し、同時に脈拍数も表示",
+        "notes": "2%〜4%の誤差が出ることがあります。マニキュア、つけ爪、濃い肌色、手の冷え、血行不良は結果に影響します。"
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "血中酸素ウェルネスアプリ",
+        "notes": "Series 6以降またはUltra各モデル（SEは非対応）、18歳以上が対象です。画面を上に向けて手首を平らに置き、約15秒間静止して測ります。安静時にはバックグラウンドでも測定されます。寒さなどで皮膚の血流が少ない場合、一部のタトゥーがある場合、動いた場合、安静時心拍数が150 bpmを超える場合は測定できないことがあります。Appleは一般的なフィットネスとウェルネス目的であり、医療用や自己診断用ではないと明記しています。2024年1月18日以降に米国で購入されたモデル番号末尾LW/AまたはLS/Aの機種では、iPhone側で計算されiPhoneの「ヘルスケア」アプリのみに表示されます。中国本土でも利用できます。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "MedlinePlus: Pulse Oximetry",
+        "url": "https://medlineplus.gov/lab-tests/pulse-oximetry/"
+      },
+      {
+        "title": "Apple Support: How to use the Blood Oxygen app on Apple Watch",
+        "url": "https://support.apple.com/ja-jp/120358"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      }
+    ]
+  },
+  "body-temperature": {
+    "name": "体温",
+    "unit": "°C",
+    "standard": "区分は中国の医学教科書『診断学』における口内（口腔）体温の発熱分類に基づいています。低体温の区分は英国NHSの基準（体温35°C未満）を用いています。",
+    "bands": [
+      {
+        "label": "低体温（低体温症）",
+        "range": "体温 < 35.0",
+        "feelings": [
+          "震え",
+          "青白く冷たく乾いた皮膚",
+          "唇や皮膚が青色・灰色になる",
+          "強いだるさ・眠気",
+          "重症ではろれつが回らない、呼吸がゆっくりになる、意識が混乱する"
+        ]
+      },
+      {
+        "label": "平熱（口内）",
+        "range": "36.3–37.2",
+        "feelings": [
+          "通常、自覚症状はありません"
+        ]
+      },
+      {
+        "label": "微熱",
+        "range": "口内 37.3–38.0",
+        "feelings": [
+          "熱っぽさや寒気",
+          "震え"
+        ]
+      },
+      {
+        "label": "中等度発熱",
+        "range": "口内 38.1–39.0",
+        "feelings": [
+          "胸や背中を触ると普段より熱い",
+          "熱っぽさと寒気、または震え",
+          "発汗",
+          "皮膚が赤く熱い"
+        ]
+      },
+      {
+        "label": "高熱",
+        "range": "口内 39.1–41.0",
+        "feelings": [
+          "胸や背中を触ると普段より熱い",
+          "熱っぽさと寒気、または震え",
+          "発汗",
+          "皮膚が赤く熱い"
+        ]
+      },
+      {
+        "label": "超高熱",
+        "range": "口内 > 41.0",
+        "feelings": [
+          "胸や背中を触ると普段より熱い",
+          "皮膚が赤く熱い"
+        ]
+      }
+    ],
+    "notes": [
+      "平熱の範囲は測る部位によって異なります：口内 36.3–37.2°C、直腸 36.5–37.7°C、わきの下 36–37°C。体温を記録するときは測った場所も書き留めてください。",
+      "体温は午前2時〜6時に最も低く、午後1時〜6時に最も高くなり、1日の差は通常1°C以内です。運動後・食後・生理前・妊娠中はやや高めになり、高齢者は低めの傾向があります。",
+      "英国NHSでは38°C以上を発熱としています。体温計が38°C未満でも、熱っぽさや寒気・震えがある場合は発熱していることがあります。",
+      "自宅で対処しても熱が下がらない、または悪化する場合は早めに受診してください。",
+      "低体温症が疑われる場合は、今すぐ119番（救急車）に連絡するか救急外来を受診してください。自分で運転して行かないでください。"
+    ],
+    "devices": [
+      {
+        "name": "体温計",
+        "feature": "口内・わきの下・直腸で体温を測定",
+        "notes": "部位ごとに平熱の基準が異なるため、測った場所に合わせて結果を判断してください。"
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "手首皮膚温",
+        "notes": "睡眠中の手首皮膚温を測定します。個人の基準値を設定するのに約5晩かかり、その後は体温の数値そのものではなく基準値からの変化のみを表示します。体温計の代わりにはならず、好きなタイミングで測ることもできず、医療機器でもありません。Series 8以降、Ultra各モデル、SE 3で14歳以上が対象です。"
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "バイタルアプリ",
+        "notes": "夜間の心拍数・呼吸数・血中酸素・手首皮膚温・睡眠時間をまとめて確認できます。7日間装着して睡眠すると通常の範囲が設定され、複数の項目が範囲外になった翌朝に通知します。Series 12とUltra 4では日中の安静時心拍数とHRVも加わります。Appleは医療目的ではないと明記しています。Appleの機能提供状況ページでは世界中で利用可能とされています。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Diagnostics (ed. Zhan Huakui): Fever (Zhangyue e-book)",
+        "url": "https://s.zhangyue.com/read?bid=13013882&cid=36"
+      },
+      {
+        "title": "NHS: Hypothermia",
+        "url": "https://www.nhs.uk/conditions/hypothermia/"
+      },
+      {
+        "title": "NHS: High temperature (fever) in adults",
+        "url": "https://www.nhs.uk/symptoms/fever-in-adults/"
+      },
+      {
+        "title": "Apple Support: Track your nightly wrist temperature changes with Apple Watch",
+        "url": "https://support.apple.com/ja-jp/102674"
+      },
+      {
+        "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
+        "url": "https://support.apple.com/120142"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      }
+    ]
+  },
+  "blood-glucose": {
+    "name": "血糖値",
+    "unit": "mmol/L",
+    "standard": "区分は中華医学会糖尿病学分会の『中国糖尿病防治指南（2024年版）』における糖代謝状態の分類（WHO 1999年基準を採用）、糖尿病の診断基準、および低血糖の重症度分類に基づいています。数値は静脈血漿グルコース値です。",
+    "bands": [
+      {
+        "label": "レベル3低血糖（重症）",
+        "range": "数値による定義なし：意識や行動の変化があり、回復のために他者の介助が必要な状態",
+        "feelings": [
+          "意識の変化",
+          "けいれん",
+          "昏睡"
+        ]
+      },
+      {
+        "label": "レベル2低血糖",
+        "range": "< 3.0",
+        "feelings": [
+          "動悸（脈が速い・強く打つ）",
+          "発汗",
+          "手の震え",
+          "めまい",
+          "意識の変化",
+          "思考力や判断力の低下"
+        ]
+      },
+      {
+        "label": "レベル1低血糖（血糖降下薬を使用中の糖尿病患者）",
+        "range": "3.0以上 3.9未満",
+        "feelings": [
+          "動悸（脈が速い・強く打つ）",
+          "不安感",
+          "発汗",
+          "めまい",
+          "手の震え",
+          "空腹感"
+        ]
+      },
+      {
+        "label": "正常な空腹時血糖",
+        "range": "空腹時 3.9以上 6.1未満、かつブドウ糖負荷2時間後 7.8未満",
+        "feelings": [
+          "通常、自覚症状はありません"
+        ]
+      },
+      {
+        "label": "空腹時血糖異常（糖尿病予備群）",
+        "range": "空腹時 6.1以上 7.0未満、かつブドウ糖負荷2時間後 7.8未満",
+        "feelings": []
+      },
+      {
+        "label": "糖尿病",
+        "range": "空腹時 ≥ 7.0、またはブドウ糖負荷2時間後 ≥ 11.1、または典型的な症状を伴う随時血糖 ≥ 11.1",
+        "feelings": [
+          "強い喉の渇き、多飲",
+          "尿の量・回数が増える",
+          "たくさん食べる",
+          "原因不明の体重減少",
+          "目のかすみ"
+        ]
+      },
+      {
+        "label": "高血糖緊急症（糖尿病性ケトアシドーシス・高浸透圧高血糖状態）",
+        "range": "著しい高血糖（高浸透圧高血糖状態では ≥ 33.3、ケトアシドーシスでは多くの場合 ≥ 11.1 かつケトン体上昇）",
+        "feelings": [
+          "食欲不振",
+          "吐き気・嘔吐",
+          "腹痛",
+          "頭痛",
+          "落ち着かない・イライラ感",
+          "強い眠気・傾眠",
+          "深く大きな呼吸、腐ったリンゴのような口臭",
+          "重症では尿量減少、皮膚の乾燥、意識低下"
+        ]
+      }
+    ],
+    "notes": [
+      "血糖降下薬を使用している糖尿病患者では、血糖値3.9未満が低血糖とされます。数値が低いほど、また下がり方が急なほど症状は強くなります。",
+      "高齢者の低血糖は、言動の異常など非典型的な症状として現れることがよくあります。",
+      "空腹時血糖が7.0未満で、ブドウ糖負荷2時間後が7.8以上11.1未満の場合は耐糖能異常と呼ばれ、こちらも糖尿病予備群に含まれます。",
+      "HbA1c（ヘモグロビンA1c）が6.5%以上であることも、糖尿病の診断基準として用いられます。",
+      "糖尿病の典型的な症状がない人は、別の日に再検査して確認する必要があります。1回の結果だけでは診断できません。",
+      "随時血糖は最後の食事からの時間に関係なくいつでも測った血糖値で、空腹時血糖異常や耐糖能異常の判定には使えません。空腹時とは8時間以上食事をしていない状態を指します。",
+      "急性感染症やけがなどのストレスによって一時的に血糖値が上がることがあるため、ストレスが落ち着いたあとに再検査してください。"
+    ],
+    "devices": [
+      {
+        "name": "指先穿刺の血糖測定器",
+        "feature": "少量の毛細血管血から血糖値を測る自己測定器",
+        "notes": "中国ガイドラインでは、すべての糖尿病患者に血糖自己測定を推奨しています。"
+      },
+      {
+        "name": "持続グルコース測定器（CGM）",
+        "feature": "皮下の間質液中のグルコース濃度をセンサーで連続測定",
+        "notes": "HbA1cではわからない血糖の変動幅を補い、1日の推移をより詳しく把握できます。"
+      },
+      {
+        "name": "Apple Watchなどのスマートウォッチ・スマートリング",
+        "feature": "血糖値は測定できません",
+        "notes": "2024年2月21日、米国FDAは皮膚に針を刺さずに血糖値を測定・推定できるとうたうウォッチやリングは一切承認していないと警告し、購入・使用しないよう呼びかけました。承認済みのCGMなどからデータを表示する連携機能とは別の話です。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chinese Diabetes Society, Chinese Medical Association: Guideline for the Prevention and Treatment of Diabetes in China (2024 Edition) (Chinese Journal of Diabetes Mellitus 2025;17(1):16-139)",
+        "url": "https://files.sciconf.cn/master/50/33230/202501/20250120111901_47273.pdf"
+      },
+      {
+        "title": "FDA: Do Not Use Smartwatches or Smart Rings to Measure Blood Glucose Levels (Safety Communication, 2024-02-21)",
+        "url": "https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication"
+      }
+    ]
+  },
+  "respiratory-rate": {
+    "name": "呼吸数",
+    "unit": "回/分",
+    "standard": "区分はMedlinePlus（米国国立医学図書館）の成人安静時呼吸数の目安（毎分12〜20回）に基づいています。",
+    "bands": [
+      {
+        "label": "呼吸が遅すぎる",
+        "range": "安静時 12未満",
+        "feelings": [
+          "めまい",
+          "極度の疲労感",
+          "動くとすぐ疲れる",
+          "息切れ",
+          "脱力感",
+          "胸の痛み",
+          "意識の混乱"
+        ]
+      },
+      {
+        "label": "正常",
+        "range": "安静時 12–20",
+        "feelings": [
+          "通常、自覚症状はありません"
+        ]
+      },
+      {
+        "label": "呼吸が速すぎる",
+        "range": "安静時 20超",
+        "feelings": [
+          "速く浅い呼吸"
+        ]
+      },
+      {
+        "label": "危険サインを伴う速い呼吸",
+        "range": "速い呼吸に加え、以下のいずれかを伴う場合",
+        "feelings": [
+          "皮膚・爪・歯ぐき・唇・目の周りが青色または灰色になる",
+          "胸の痛み",
+          "息を吸うたびに胸がへこむ（陥没呼吸）",
+          "発熱",
+          "呼吸に強い努力が要る",
+          "これまでに経験のない速い呼吸",
+          "症状がどんどん悪化している"
+        ]
+      }
+    ],
+    "notes": [
+      "速く浅い呼吸は、ぜんそく、肺炎、COPD、心不全、肺塞栓症、不安やパニック発作などでよくみられます。糖尿病性ケトアシドーシスでは速く深い呼吸になります。",
+      "遅い呼吸は、オピオイド鎮痛薬、アルコール、甲状腺機能低下症、頭部外傷、一酸化炭素中毒などの中毒と関係することがあります。原因を調べるため受診してください。",
+      "頭部外傷のあと、あるいは息苦しさや皮膚・唇が青色・灰色になっている場合は、今すぐ119番（救急車）に連絡してください。",
+      "Cleveland Clinicによる正常範囲の目安は、18〜50歳で毎分12〜20回、50歳超で毎分13〜20回です。"
+    ],
+    "devices": [
+      {
+        "name": "Apple Watch",
+        "feature": "睡眠中の呼吸数",
+        "notes": "ウォッチを着けて眠ると睡眠中の呼吸数を記録します。iPhoneの「ヘルスケア」アプリの「呼吸」から範囲を確認できます。Appleは医療目的ではないと明記しています。"
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "バイタルアプリ",
+        "notes": "夜間の呼吸数を心拍数・血中酸素・手首皮膚温などとあわせて通常の範囲と比較し、複数項目が範囲外になった翌朝に通知します。Appleは医療目的ではないと明記しています。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "MedlinePlus: Rapid shallow breathing",
+        "url": "https://medlineplus.gov/ency/article/007198.htm"
+      },
+      {
+        "title": "Cleveland Clinic: Bradypnea",
+        "url": "https://my.clevelandclinic.org/health/symptoms/24832-bradypnea"
+      },
+      {
+        "title": "Apple Support: Track your sleep with Apple Watch",
+        "url": "https://support.apple.com/guide/watch/track-your-sleep-apd830528336/26/watchos/26"
+      },
+      {
+        "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
+        "url": "https://support.apple.com/120142"
+      }
+    ]
+  },
+  "hrv": {
+    "name": "心拍変動（HRV）",
+    "unit": "ミリ秒（ms）",
+    "standard": "集団共通の基準値はありません。HRVは個人差が大きく加齢とともに低下するため、Cleveland Clinicの解説に従い、自分自身の過去の値と比較してください。",
+    "bands": [
+      {
+        "label": "自分の普段の値と比較する",
+        "range": "単一の正常値はありません。自分の経時変化を確認してください",
+        "feelings": [
+          "HRVそのものは自覚できません"
+        ]
+      }
+    ],
+    "notes": [
+      "心拍変動とは、1回の拍動と次の拍動の間隔に生じるごくわずかなゆらぎ（通常は1秒の何分の一か）のことです。",
+      "HRVは年齢とともに低下します。ある人にとって正常な数値が、別の人にも当てはまるとは限りません。",
+      "睡眠不足や睡眠の質の低下、強いストレス、不安や抑うつ、高いBMI、高い安静時心拍数はいずれもHRVの低下と関連しています。",
+      "病院の心電図検査の方が正確に測定できます。手首に着ける機器は感度が十分でないことが多いため、主に推移の目安として使います。",
+      "数値や変化の意味については、医師の評価に従ってください。"
+    ],
+    "devices": [
+      {
+        "name": "Apple Watch",
+        "feature": "バイタルアプリのHRV",
+        "notes": "Series 12とUltra 4では、バイタルアプリに夜間および日中のHRVが表示され、自分の通常の範囲と比較できます。Appleは医療目的ではないと明記しています。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cleveland Clinic: Heart Rate Variability (HRV)",
+        "url": "https://my.clevelandclinic.org/health/symptoms/21773-heart-rate-variability-hrv"
+      },
+      {
+        "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
+        "url": "https://support.apple.com/120142"
+      }
+    ]
+  },
+  "sleep-breathing": {
+    "name": "睡眠時無呼吸",
+    "unit": "AHI、回/時間（睡眠1時間あたりに呼吸が止まる・極端に浅くなる回数）",
+    "standard": "区分はMSDマニュアル・プロフェッショナル版におけるAHI（無呼吸低呼吸指数）による閉塞性睡眠時無呼吸の重症度分類に基づいています。",
+    "bands": [
+      {
+        "label": "診断基準未満",
+        "range": "AHI < 5",
+        "feelings": [
+          "通常、自覚症状はありません"
+        ]
+      },
+      {
+        "label": "軽症",
+        "range": "AHI 5以上 15未満",
+        "feelings": [
+          "いびき",
+          "起きても熟睡感がない",
+          "日中のだるさ・眠気"
+        ]
+      },
+      {
+        "label": "中等症",
+        "range": "AHI 15–30",
+        "feelings": [
+          "大きないびき",
+          "息苦しさや窒息感で目が覚める、または同室者に呼吸停止を指摘される",
+          "眠りを維持しにくい",
+          "日中の眠気、集中力の低下",
+          "起床時ののどの痛み、口の渇き、頭痛"
+        ]
+      },
+      {
+        "label": "重症",
+        "range": "AHI > 30",
+        "feelings": [
+          "大きないびき",
+          "息苦しさや窒息感で目が覚める、または同室者に呼吸停止を指摘される",
+          "眠りを維持しにくい",
+          "日中の眠気、集中力の低下",
+          "起床時ののどの痛み、口の渇き、頭痛"
+        ]
+      }
+    ],
+    "notes": [
+      "症状がある人ではAHIが5以上で診断に十分です。症状がない人ではAHIが15以上である必要があります。",
+      "ここでいう症状とは、起床時の熟睡感のなさ、日中の眠気やだるさ、意図しない居眠り、中途覚醒、息苦しさや窒息感での覚醒、同室者が気づく大きないびきや呼吸停止などを指します。",
+      "診断には睡眠検査が必要です。医療機関で一晩行う終夜睡眠ポリグラフ検査（ポリソムノグラフィ）が最も正確です。自宅で行う簡易検査は手軽で安価ですが実際の睡眠を測れないため、陰性でも症状が続く場合はポリソムノグラフィが必要です。"
+    ],
+    "devices": [
+      {
+        "name": "終夜睡眠ポリグラフ検査（ポリソムノグラフィ：PSG）",
+        "feature": "睡眠センター等で一晩モニタリングし、確定診断と重症度判定を行う",
+        "notes": "最も詳しい検査ですが、負担が大きく費用も高めです。"
+      },
+      {
+        "name": "自宅で行う簡易睡眠時無呼吸検査",
+        "feature": "携帯機器で心拍数・血中酸素・呼吸努力・体位・鼻の気流を記録",
+        "notes": "手軽で費用も抑えられますが、実際の睡眠状態は測れません。症状があるのに陰性だった場合はPSG検査の追加が必要です。"
+      },
+      {
+        "name": "Apple Watch",
+        "feature": "睡眠時無呼吸の通知",
+        "notes": "加速度センサーで睡眠中の呼吸の乱れを検知し、毎晩「上昇」または「上昇なし」と分類します。30日ごとに解析し、上昇した夜が続く場合に中等症〜重症の睡眠時無呼吸の可能性を通知します。30日間で最低10晩の装着が必要です。AHIは算出せず診断もできません。Series 9・Ultra 2以降またはSE 3が必要で、未診断の18歳以上が対象です。通知が来なくても睡眠時無呼吸を否定できません。中国本土でも利用でき、Appleの中国語ページでは「睡眠呼吸暫停通知」と表記されています。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Obstructive Sleep Apnea",
+        "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea"
+      },
+      {
+        "title": "Apple Support: Sleep apnoea notifications on Apple Watch",
+        "url": "https://support.apple.com/en-gb/120031"
+      },
+      {
+        "title": "Apple: watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Apple (mainland China): Compare Apple Watch models",
+        "url": "https://www.apple.com.cn/watch/compare/"
+      }
+    ]
+  },
+  "body-weight": {
+    "name": "体重とBMI",
+    "unit": "kg；BMI = 体重（kg）÷ 身長（m）²",
+    "standard": "区分は中国の国家衛生基準 WS/T 428-2013『成人体重判定』のBMI分類に基づいています。",
+    "bands": [
+      {
+        "label": "低体重",
+        "range": "BMI < 18.5",
+        "feelings": []
+      },
+      {
+        "label": "標準体重",
+        "range": "18.5 ≤ BMI < 24.0",
+        "feelings": [
+          "通常、自覚症状はありません"
+        ]
+      },
+      {
+        "label": "過体重",
+        "range": "24.0 ≤ BMI < 28.0",
+        "feelings": []
+      },
+      {
+        "label": "肥満",
+        "range": "BMI ≥ 28.0",
+        "feelings": [
+          "息切れ",
+          "体を動かしにくい",
+          "強い疲れやすさ",
+          "関節や腰の痛み",
+          "いびき",
+          "気分の落ち込み"
+        ]
+      }
+    ],
+    "notes": [
+      "腹囲だけでも中心性肥満（お腹周りの脂肪過多）を判定できます：男性90 cm以上、女性85 cm以上。男性85〜90 cm、女性80〜85 cmは中心性肥満の前段階です。",
+      "腹囲の測り方：体の側面でわきの下の中央から真っすぐ下ろした線上で、一番下の肋骨の下端と骨盤の上端の中間点を探し、その高さで水平に一周測ります。",
+      "80歳以上の方の適切なBMI範囲は22.0〜26.9とされています（WS/T 868-2025）。",
+      "子ども・思春期の若年者・妊婦には別の基準があるため、成人のBMI区分は当てはめません。",
+      "英国NHSでは中国人を含むアジア系についてBMI 23〜27.4を過体重、27.5以上を肥満としています。このページの区分は中国の基準を採用しています。"
+    ],
+    "devices": [
+      {
+        "name": "体重計",
+        "feature": "体重を測定",
+        "notes": "体重（kg）を身長（m）の2乗で割るとBMIが求められます。"
+      },
+      {
+        "name": "メジャー",
+        "feature": "腹囲を測定",
+        "notes": "上の手順の位置で水平に一周測ります。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Health Commission health standards site: standards on healthy weight management (including WS/T 428-2013 Criteria of Weight for Adults)",
+        "url": "https://wsbz.nhc.gov.cn/wsbzw/upload/news/0c786e8e45394fdb9e471f02bf48cbcc.pdf"
+      },
+      {
+        "title": "NHS: Obesity",
+        "url": "https://www.nhs.uk/conditions/obesity/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,3021 @@
+{
+  "hypertension": {
+    "name": "高血圧",
+    "symptomNotes": {
+      "headache": "一部の人に頭痛が出ることがあるが、ほとんどは自覚症状がなく、血圧を測って初めてわかる",
+      "blurred-vision": "一部の人に視界がかすむ症状が出ることがある"
+    },
+    "signs": [
+      "ほとんどの人は自覚症状がなく、血圧を測って初めてわかります。",
+      "一部の人に頭痛や視界のかすみが出ることがあり、まれに胸の痛みが現れることもあります。",
+      "クリニック・病院・薬局などで医療従事者が測った血圧が140/90 mmHg以上、または自宅で測った血圧が135/85以上の場合、高血圧と判断されます。",
+      "40歳以上で、5年以上血圧を測っていない場合は、一度測っておきましょう。"
+    ],
+    "redFlags": [
+      "血圧が180/120 mmHgを超え、胸の痛み、息切れ、背中の痛みのいずれかを伴う",
+      "血圧が180/120を超え、手足のしびれや脱力、急な見え方の変化、話しにくさのいずれかを伴う",
+      "血圧が180/120を超え、これまでにない激しい頭痛、吐き気・嘔吐、落ち着きのなさ、意識の混乱、けいれんのいずれかを伴う"
+    ],
+    "seeDoctorSoon": [
+      "血圧が180/120を超えているが自覚症状はない：少なくとも1分以上安静にしてから測り直し、それでも同じように高ければ、薬の調整についてできるだけ早く医師に連絡する",
+      "頭痛や視界のかすみが頻繁にある",
+      "胸の痛みを繰り返す"
+    ],
+    "sources": [
+      {
+        "title": "NHS: High blood pressure (hypertension)",
+        "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: High Blood Pressure",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure"
+      },
+      {
+        "title": "American Heart Association: Hypertensive crisis, when you should call 911 for high blood pressure",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/hypertensive-crisis-when-you-should-call-911-for-high-blood-pressure"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/hypertension/hypertension"
+    }
+  },
+  "angina": {
+    "name": "狭心症（冠動脈疾患）",
+    "symptomNotes": {
+      "chest-pain": "胸が締めつけられる・押しつぶされる感じや鈍い痛み。通常は体を動かしたとき、強い感情の起伏、寒さなどで起き、数分休むと治まる",
+      "shoulder-pain": "痛みが肩に広がることがある",
+      "arm-hand-pain": "痛みが腕（多くは左腕）に広がることがある",
+      "face-pain": "あごや首が痛むこともある"
+    },
+    "signs": [
+      "胸が急に締めつけられる、押しつぶされる・圧迫されるような感じ、または鈍い痛みが出ます。",
+      "痛みは首、あご、肩、腕にも感じられることがあります。",
+      "通常は運動、ストレス、強い感情の起伏、寒さなどがきっかけで起きますが、はっきりした誘因がないこともあります。",
+      "発作は通常10分未満で、数分休むか狭心症の薬（ニトログリセリン）を使うと治まります。",
+      "発作中は吐き気、息切れ、めまい、発汗を伴うことがあります。"
+    ],
+    "redFlags": [
+      "狭心症と診断されており、休んでも薬を使っても胸の痛みが治まらない（自分で車を運転して病院へ行かないこと）",
+      "ニトログリセリンを1回使っても効かず、5分後に2回目を使っても、さらに5分たって症状が残っている",
+      "突然の胸の痛みや不快感が治まらず、締めつけ感・圧迫感・焼けるような感じ・胃もたれのように感じる",
+      "胸の痛みが左右どちらかの腕、首、あご、肩、みぞおち（上腹部）、背中に広がる",
+      "胸の痛みに加えて、発汗、吐き気、ふらつき、息切れがある",
+      "狭心症と診断されているが、以前より発作が強い・回数が増えた・長く続く、または安静時に起きるようになった"
+    ],
+    "seeDoctorSoon": [
+      "狭心症かもしれないと感じる",
+      "胸の痛みなど、狭心症が疑われる症状を繰り返す"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Angina",
+        "url": "https://www.nhs.uk/conditions/angina/"
+      },
+      {
+        "title": "NHS: Angina treatment",
+        "url": "https://www.nhs.uk/conditions/angina/treatment/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Angina in Coronary Artery Disease",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina"
+      },
+      {
+        "title": "American Heart Association: Angina (chest pain)",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/angina-chest-pain"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/stable-angina"
+    }
+  },
+  "myocardial-infarction": {
+    "name": "心筋梗塞",
+    "symptomNotes": {
+      "chest-pain": "胸の真ん中を重いもので押さえつけられるような痛み。狭心症より強く長く続き、休んでもニトログリセリンを使っても治まらない",
+      "arm-hand-pain": "多くは左腕、ときに右腕に広がる",
+      "face-pain": "首やあごに広がることがある",
+      "upper-back-pain": "背中に広がることがある",
+      "heartburn": "胃もたれや消化不良のように、胸の焼ける感じや張りとして感じる人もいる"
+    },
+    "signs": [
+      "胸の真ん中を重いもので押さえつけられたり、締めつけられたりするような感覚があります。",
+      "痛みは腕（多くは左腕、ときに右腕）、首、あご、背中に広がることがあり、胸は痛まずこれらの場所だけが痛むこともあります。",
+      "狭心症より痛みが強く長く続き、休んでもニトログリセリンを使っても治まりません。",
+      "息切れ、発汗、吐き気や嘔吐を伴うことが多く、消化不良のように胸の焼ける感じや張りを感じる人もいます。",
+      "約3分の1の人には胸の痛みがありません。高齢者では息切れが主な症状になることがあり、女性では典型的でない症状が出やすい傾向があります。"
+    ],
+    "redFlags": [
+      "締めつけられる・押しつぶされるような胸の痛みがある（すぐに119番（救急車）に連絡し、自分で車を運転して病院へ行かないこと）",
+      "胸の痛みが腕、首、あごに広がる",
+      "強い呼吸困難：あえぐ、息が詰まる、話せない",
+      "唇や皮膚が青白い、青紫、または灰色っぽい",
+      "倒れた、呼びかけても起きない、反応が普段と違う。普段どおりの呼吸がなければ、すぐに心肺蘇生（胸骨圧迫など）を始める",
+      "普段より急に息切れが強くなった",
+      "胸の痛みに加えて吐き気や嘔吐がある",
+      "胸の痛みに加えて、脈が非常に速い・非常に遅い・飛ぶ・バタバタするなど動悸がある"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Heart attack symptoms",
+        "url": "https://www.nhs.uk/conditions/heart-attack/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Myocardial Infarction; Unstable Angina)",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      },
+      {
+        "title": "American Heart Association: Warning signs of a heart attack",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/acute-myocardial-infarction-mi"
+    }
+  },
+  "atrial-fibrillation": {
+    "name": "心房細動",
+    "symptomNotes": {
+      "palpitations": "脈が不規則になり、1分間に100回を超えることが多い",
+      "dizziness": "めまいや、気が遠くなる感じがある",
+      "chest-tightness": "胸の痛みや胸の圧迫感が出る人もいる"
+    },
+    "signs": [
+      "脈が不規則になり、手首などで脈を触れるとリズムがバラバラに感じられます。",
+      "動悸があり、心臓がドクドク強く打つ・速く打つ・バタバタする・脈が飛ぶ感じが数秒から数分続きます。",
+      "心拍数が1分間に100回を超えることがあります。",
+      "だるさ、運動のしにくさ、息切れ、めまい、気が遠くなる感じが出ることがあります。",
+      "胸の痛みや圧迫感が出る人もいますが、まったく自覚症状がない人もいます。"
+    ],
+    "redFlags": [
+      "脈が速いまたは不規則で、胸の痛み、息切れ、発汗、吐き気・嘔吐のいずれかを伴う",
+      "脈が速いまたは不規則で、失神、めまい、転倒を伴う",
+      "脈が速いまたは不規則で、激しい頭痛、顔や体の片側の脱力・しびれ、視界のかすみや見えなくなる症状、意識の混乱、話しにくさのいずれかを伴う（脳卒中の可能性）"
+    ],
+    "seeDoctorSoon": [
+      "心房細動かもしれないと感じる",
+      "動悸を繰り返す、または悪化している",
+      "心房細動と診断されているが、治療しても症状が改善しない"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Atrial fibrillation",
+        "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Atrial Fibrillation",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-fibrillation"
+    }
+  },
+  "aortic-dissection": {
+    "name": "大動脈解離",
+    "symptomNotes": {
+      "chest-pain": "突然の引き裂かれるような激痛で、多くは胸骨（胸の真ん中の骨）の奥に起きる",
+      "upper-back-pain": "左右の肩甲骨の間に激しい痛みが出る",
+      "low-back-pain": "血管の裂けが広がるにつれて、痛みがお腹や腰へ移動する"
+    },
+    "signs": [
+      "引き裂かれるような、または裂けるような突然の激痛が起きます。",
+      "痛みは通常、胸骨の奥に起き、背中の肩甲骨の間に出ることもあります。",
+      "裂けが広がるにつれて痛みが移動し、首、腕、お腹、腰に及ぶことがあります。",
+      "失神、めまい、息切れ、脳卒中に似た症状が出ることがあり、医師の診察では左右の腕で血圧に差がみられることがあります。",
+      "高血圧のある人（患者の3分の2以上を占める）、40〜70歳、男性、マルファン症候群などの結合組織疾患がある人に多くみられます。"
+    ],
+    "redFlags": [
+      "胸や背中に突然の引き裂かれるような激痛、またはナイフで切り裂かれるような激痛がある",
+      "胸や背中の痛みに加えて、失神、息切れ、または手足に急に力が入らない・動かせないなど脳卒中に似た症状がある"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "MSD Manual Consumer Version: Aortic Dissection",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+      },
+      {
+        "title": "MedlinePlus: Aortic dissection",
+        "url": "https://medlineplus.gov/ency/article/000181.htm"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+    }
+  },
+  "deep-vein-thrombosis": {
+    "name": "深部静脈血栓症（脚の血栓）",
+    "symptomNotes": {
+      "leg-pain": "片側の脚（多くはふくらはぎ）にズキズキとした痛みが出る",
+      "leg-swelling": "同じ側の脚が腫れ、痛む部分の皮膚が赤くなったり黒ずんだりする",
+      "red-swollen-skin": "痛む部分の皮膚が赤くなったり黒ずんだりして熱をもち、同じ側の脚が腫れる"
+    },
+    "signs": [
+      "片側の脚（まれに両側）、多くはふくらはぎや太ももにズキズキとした痛みが出ます。",
+      "同じ側の脚に腫れがみられます。",
+      "痛む部分の周囲の皮膚が赤色や青紫色、または濃い色に変わり（肌の色が濃い場合は見分けにくいことがあります）、静脈が浮き出て腫れます。",
+      "60歳以上、太りすぎ（過体重）、喫煙、入院中または最近の入院・手術、3日以上の安静臥床（寝たきり）、飛行機・電車・車での4時間以上の移動、妊娠中または出産後6週間以内、エストロゲンを含む経口避妊薬（ピル）やホルモン補充療法の使用がある場合に起こりやすくなります。"
+    ],
+    "redFlags": [
+      "脚の痛みや腫れに加えて息切れや胸の痛みがある：血栓が肺に飛んだ（肺塞栓症）可能性があり、命に関わることがある"
+    ],
+    "seeDoctorSoon": [
+      "脚に血栓ができているかもしれないと感じる"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Deep vein thrombosis (DVT)",
+        "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Deep Vein Thrombosis in the Legs",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt"
+    }
+  },
+  "common-cold": {
+    "name": "風邪（急性上気道炎）",
+    "symptomNotes": {
+      "sore-throat": "のどの痛みがあり、声がかすれることもある",
+      "fever": "熱が出ることがある",
+      "smell-taste-loss": "味覚や嗅覚が鈍くなったり失われたりすることがある"
+    },
+    "signs": [
+      "鼻づまり、鼻水、くしゃみ、のどの痛み、声のかすれ、咳が出ます。",
+      "症状は2〜3日かけて徐々に現れ、主に鼻とのどに出ます。",
+      "発熱、筋肉の痛み、味覚・嗅覚の低下、耳や顔面の圧迫感を伴うことがあります。",
+      "通常は1〜2週間で治ります。一方、インフルエンザは数時間のうちに急激に発症し、普段どおりに過ごせないほど強いだるさが出ます。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "発熱が3日以上続く",
+      "症状が悪化している、または10日たっても良くならない",
+      "非常に高い熱がある、または熱感と寒気・震えを繰り返す",
+      "息切れや胸の痛みがある",
+      "咳が3週間以上続く",
+      "糖尿病、心臓・肺・腎臓の持病がある、または抗がん剤治療中などで免疫力が低下している"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Common cold",
+        "url": "https://www.nhs.uk/conditions/common-cold/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Common Cold (Upper Respiratory Infection)",
+        "url": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/respiratory-viruses/common-cold"
+    }
+  },
+  "pneumonia": {
+    "name": "肺炎",
+    "symptomNotes": {
+      "cough": "黄色や緑色の痰を伴うことが多い",
+      "wheezing": "呼吸のときにゼーゼー・ヒューヒューと音がすることがある",
+      "chest-pain": "息を吸ったり咳をしたりするときに胸が痛む",
+      "confusion": "高齢者では急に意識が混乱することがよくある"
+    },
+    "signs": [
+      "咳が出て、黄色や緑色の痰を伴うことがよくあります。",
+      "発熱や息切れがあり、呼吸のときにゼーゼー・ヒューヒューと音がすることがあります。",
+      "胸の痛みが断続的に出たり、息を吸ったり咳をしたりしたときに痛んだりします。",
+      "全身の痛み、強い倦怠感、食欲不振がみられます。",
+      "高齢者では急に意識が混乱することがよくあります。赤ちゃんではうなるような呼吸音を立てたり、呼吸が速くなる、急に母乳やミルクを飲まなくなるといった変化だけが現れたりすることがあります。"
+    ],
+    "redFlags": [
+      "強い呼吸困難：息が詰まる、あえぐ、話せない",
+      "皮膚、唇、舌が青白い、青紫、またはまだら模様になっている",
+      "血を吐く（喀血・血痰）",
+      "今どこにいるかわからないなど、急な意識の混乱がある",
+      "赤ちゃんが起きない、またはぐったりしている"
+    ],
+    "seeDoctorSoon": [
+      "黄色や緑色の痰が出る",
+      "胸の痛みを繰り返す、または呼吸や咳のたびに胸が痛む",
+      "息切れがある",
+      "自宅で抗菌薬（抗生物質）を2〜3日飲んでも良くならない"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pneumonia",
+        "url": "https://www.nhs.uk/conditions/pneumonia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Pneumonia",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pneumonia/overview-of-pneumonia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pneumonia/overview-of-pneumonia",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/overview-of-pneumonia"
+    }
+  },
+  "asthma": {
+    "name": "喘息（気管支喘息）",
+    "symptomNotes": {
+      "wheezing": "出たり治まったりを繰り返し、夜間や早朝に悪化しやすい"
+    },
+    "signs": [
+      "喘鳴（呼吸のときにヒューヒュー・ゼーゼー鳴る音）、咳、息切れ、胸の締めつけ感が出ます。",
+      "症状は出たり治まったりを繰り返し、夜間や早朝に悪化しやすいのが特徴です。",
+      "運動、ひどい大気汚染、冷たい空気、花粉・ほこり・カビ・動物などのアレルゲンが引き金になります。感染症や煙も発作の原因になります。",
+      "通常は子どものころに始まりますが、どの年齢でも発症することがあります。"
+    ],
+    "redFlags": [
+      "喘息発作中に、どのタイミングであれ症状が悪化していると感じる",
+      "発作止めの吸入薬を発作時の上限回数まで使っても改善しない（青色の発作止め吸入薬の場合は30〜60秒ごとに1回吸入し最大10回まで、または主治医から示された喘息アクションプランに従う）",
+      "喘息発作が起きているのに、手元に吸入薬がない"
+    ],
+    "seeDoctorSoon": [
+      "喘息発作を起こしたあとは、症状が落ち着いても2日以内に受診する",
+      "喘息の症状がある、または治療が効かず吸入薬を使う回数がどんどん増えている",
+      "症状で日常生活に支障が出ている、または夜間に目が覚める"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Asthma",
+        "url": "https://www.nhs.uk/conditions/asthma/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Asthma",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma"
+    }
+  },
+  "copd": {
+    "name": "COPD（慢性閉塞性肺疾患）",
+    "symptomNotes": {
+      "shortness-of-breath": "体を動かしている最中や動かしたあとに息切れし、何年もかけてゆっくり悪化する",
+      "cough": "痰のからむ咳がなかなか治まらない"
+    },
+    "signs": [
+      "坂道を歩くなど体を動かしている最中や動かしたあとに息切れし、以前は楽にできた動作でも息が切れるようになります。",
+      "痰のからむ咳がなかなか治まらず、胸の感染症を繰り返します。",
+      "症状はゆっくり現れ、何年もかけて徐々に悪化していきます。",
+      "現在たばこを吸っている人や過去に吸っていた人、仕事で長年ほこり・煙・化学物質を吸い込んできた人に最も多くみられます。",
+      "胸の感染症、煙の吸入、洗剤や香水などの強いにおい、極端な寒さ・暑さ、風の強い天気などがきっかけで急に悪化することがあります。"
+    ],
+    "redFlags": [
+      "強い呼吸困難：あえぐ、息が詰まる、話せない",
+      "唇や皮膚が非常に青白い、青紫、または灰色っぽい",
+      "今どこにいるかわからないなど、急な意識の混乱がある"
+    ],
+    "seeDoctorSoon": [
+      "普段より息切れが強い",
+      "血を吐く（喀血・血痰）",
+      "咳が3週間以上続く、または胸の感染症を繰り返す"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Chronic obstructive pulmonary disease (COPD)",
+        "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Chronic Obstructive Pulmonary Disease",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd"
+    }
+  },
+  "gastritis": {
+    "name": "胃炎",
+    "symptomNotes": {
+      "epigastric-pain": "みぞおち（上腹部）の痛みや不快感",
+      "bloating": "お腹の張りや満腹感があり、胃もたれ（消化不良）を伴うことが多い"
+    },
+    "signs": [
+      "みぞおち（上腹部）に痛みや不快感があり、胃もたれ（消化不良）を伴うことがよくあります。",
+      "お腹の張り、満腹感、食欲の低下がみられます。",
+      "吐き気があり、ときに嘔吐することもあります。",
+      "まったく症状が出ない人も多くいます。",
+      "主な原因は、ピロリ菌の感染、イブプロフェンやアスピリンなどの痛み止め（解熱鎮痛薬）の頻繁な服用、飲みすぎです。"
+    ],
+    "redFlags": [
+      "鮮やかな赤い血を吐く、またはコーヒーの残りかすのような黒っぽいものを吐く",
+      "黒くて粘り気があり、強い悪臭のする便（タール便）が出る",
+      "お腹や胸に突然の激しい痛みがある"
+    ],
+    "seeDoctorSoon": [
+      "食欲がない、または少し食べただけで満腹になる",
+      "ダイエットなどをしていないのに体重が減っている",
+      "お腹にしこりを触れる",
+      "飲み込むときに痛む、または飲み込みにくい",
+      "何度も嘔吐を繰り返す"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Gastritis",
+        "url": "https://www.nhs.uk/conditions/gastritis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gastritis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/gastritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/gastritis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/overview-of-gastritis"
+    }
+  },
+  "peptic-ulcer": {
+    "name": "胃潰瘍・十二指腸潰瘍（消化性潰瘍）",
+    "symptomNotes": {
+      "epigastric-pain": "焼けるような痛み、鈍い痛み、シクシクえぐられるような痛み。十二指腸潰瘍では空腹時に痛むことが多く、食事や制酸薬（胃薬）で和らぐ",
+      "poor-sleep": "痛みで夜間に目が覚めることがある",
+      "gi-bleeding": "吐血や黒い便が出た場合は、すぐに受診が必要"
+    },
+    "signs": [
+      "胸骨のすぐ下のみぞおち（上腹部）に、焼けるような痛み、鈍い痛み、シクシクえぐられるような痛みが出て、空腹感のように感じることもあります。",
+      "十二指腸潰瘍では午前10時ごろから痛み始めることが多く、夜間に痛みで目が覚めることもあります。牛乳、食事、制酸薬（胃薬）で和らぎますが、2〜3時間後にまた痛み出します。",
+      "胃もたれ（消化不良）、胸やけ、お腹の張り、吐き気や嘔吐を伴うこともあります。",
+      "主な原因は、ピロリ菌の感染と、イブプロフェンなどの痛み止め（解熱鎮痛薬）の頻繁な服用です。喫煙や高齢もリスクを高めます。"
+    ],
+    "redFlags": [
+      "鮮やかな赤い血を吐く、またはコーヒーの残りかすのような黒っぽいものを吐く",
+      "便に血が混じる、または黒くて粘り気があり強い悪臭のする便（タール便）が出る",
+      "激しい腹痛がある",
+      "お腹に触れるだけで強く痛む",
+      "突然の胸の痛みがある"
+    ],
+    "seeDoctorSoon": [
+      "腹痛がどんどん悪化する、または治まらない",
+      "食欲がない、または少し食べただけで満腹になる",
+      "ダイエットなどをしていないのに体重が減っている",
+      "お腹にしこりを触れる",
+      "飲み込むときに痛む、または飲み込みにくい",
+      "何度も嘔吐を繰り返す",
+      "いつもだるく疲れやすい"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Stomach ulcer",
+        "url": "https://www.nhs.uk/conditions/stomach-ulcer/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+    }
+  },
+  "appendicitis": {
+    "name": "急性虫垂炎（盲腸）",
+    "symptomNotes": {
+      "periumbilical-pain": "痛みはおへその周りから始まることが多い",
+      "rlq-pain": "数時間後に右下腹部へ移って強くなり、押した手を離したときに痛みがさらに増す",
+      "diarrhea": "下痢を伴うこともある",
+      "constipation": "便秘を伴うこともある",
+      "confusion": "高齢者では急に意識が混乱することがある"
+    },
+    "signs": [
+      "痛みは通常おへその周りから始まり、数時間後に右下腹部へ移動して強くなります。",
+      "歩く、咳をする、右下腹部を押すと痛みが強くなり、両ひざを胸に引き寄せると少し和らぎます。",
+      "医師が右下腹部を押したあと急に手を離すと、痛みがぐっと強くなります（反跳痛）。",
+      "吐き気、嘔吐、食欲不振、発熱があり、便秘や下痢を伴うこともあります。",
+      "妊娠中の女性、子ども、高齢者では、痛みが軽かったり、ゆっくり現れたり、普段とは違う場所が痛んだりすることがあります。高齢者では急に意識が混乱することもあります。"
+    ],
+    "redFlags": [
+      "激しい腹痛がある。いったん痛みが和らいだあとにお腹全体に広がり、少し動いただけでも痛む場合も含む（虫垂が破裂した可能性）",
+      "意識の混乱、または皮膚がまだら模様になる・普段より青白い（敗血症の可能性）",
+      "呼吸が苦しい",
+      "腹痛が徐々に悪化する、または治まらない",
+      "腹痛が右下腹部へ移動した"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+    }
+  },
+  "gallstones-cholecystitis": {
+    "name": "胆石・急性胆のう炎",
+    "symptomNotes": {
+      "ruq-pain": "右の肋骨の下に30分〜数時間続く激しい痛みがあり、深く息を吸うと悪化する",
+      "epigastric-pain": "みぞおち（上腹部の真ん中）に出ることもある",
+      "shoulder-pain": "痛みが右肩のほうへ広がる",
+      "fever": "胆のうに炎症が起きる（胆のう炎）と発熱を伴うことが多い",
+      "jaundice": "皮膚や白目が黄色くなる（黄疸）ことがある"
+    },
+    "signs": [
+      "胆石発作では、みぞおち（上腹部の真ん中）や右の肋骨の下に激しい持続的な痛みが30分以上、長ければ数時間続き、吐き気や嘔吐を伴うことがよくあります。",
+      "急性胆のう炎（胆のうの炎症）では、右上腹部に突然の鋭い痛みが起きて右肩のほうへ広がり、数時間たっても治まりません。",
+      "深く息を吸うと痛みが強くなり、右上腹部に触れるだけで強く痛みます。",
+      "胆のう炎では発熱、発汗、食欲不振を伴うことが多く、ときに皮膚や白目が黄色くなる（黄疸）こともあります。"
+    ],
+    "redFlags": [
+      "突然の激しい腹痛がある",
+      "背中に広がる腹痛があり、嘔吐を伴う",
+      "非常に高い熱がある、または熱感と寒気・震えを繰り返す",
+      "皮膚や白目が黄色くなっている"
+    ],
+    "seeDoctorSoon": [
+      "腹痛が30分以上続く"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Gallstones",
+        "url": "https://www.nhs.uk/conditions/gallstones/"
+      },
+      {
+        "title": "NHS: Acute cholecystitis",
+        "url": "https://www.nhs.uk/conditions/acute-cholecystitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gallstones and Acute Cholecystitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones",
+      "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/cholelithiasis"
+    }
+  },
+  "acute-pancreatitis": {
+    "name": "急性膵炎",
+    "symptomNotes": {
+      "epigastric-pain": "突然のナイフで切られるような激痛が治まらない。前かがみになるか膝を抱えると和らぐ",
+      "flank-pain": "痛みが左右のわき腹に広がることがある",
+      "upper-back-pain": "痛みが背中に広がることがある",
+      "luq-pain": "上腹部の片側に突然の激痛が起き、治まらないことがある"
+    },
+    "signs": [
+      "ナイフで切られるような突然の激しい腹痛が治まりません。痛みはみぞおち（上腹部の真ん中）、片側、またはお腹全体に出ることがあります。",
+      "痛みは左右のわき腹や背中に広がることがあります。",
+      "食事をしたり、体を動かしたり、あおむけに寝たりすると悪化し、前かがみになるか膝を抱えると和らぎます。",
+      "発熱、吐き気、嘔吐を伴います。",
+      "最も多い原因は胆石と多量の飲酒です。"
+    ],
+    "redFlags": [
+      "背中に広がる突然の激しい腹痛がある",
+      "治まらない、または繰り返すお腹の張りを伴う突然の激しい腹痛がある",
+      "脈が非常に速い、または呼吸困難を伴う突然の激しい腹痛がある",
+      "おへその周り、わき腹、または太ももの外側上部に青黒いあざのような変色を伴う突然の激しい腹痛がある",
+      "治まらない、または繰り返す突然の激しい腹痛がある",
+      "発熱、または熱感と寒気・震えを伴う突然の激しい腹痛がある"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Acute pancreatitis",
+        "url": "https://www.nhs.uk/conditions/acute-pancreatitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Pancreatitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis"
+      },
+      {
+        "title": "MedlinePlus: Acute pancreatitis",
+        "url": "https://medlineplus.gov/ency/article/000287.htm"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/pancreatitis/acute-pancreatitis"
+    }
+  },
+  "gerd": {
+    "name": "胃食道逆流症（逆流性食道炎）",
+    "symptomNotes": {
+      "heartburn": "胸骨の奥の焼けるような感じと口の中の酸っぱい味。食後、横になったとき、前かがみになったときに悪化しやすい",
+      "cough": "咳を何度も繰り返す",
+      "sore-throat": "声がかすれる",
+      "bloating": "げっぷやお腹の張りがある",
+      "difficulty-swallowing": "食べ物がのどにつかえる感じがある。早めに受診が必要",
+      "chest-pain": "胸骨の奥の焼けるような痛みで、食後・横になったとき・前かがみになったときに悪化しやすい。初めて起きた場合や、息切れ・発汗・腕やあごの痛みを伴う場合は、心臓の病気とみなしてすぐに救急外来を受診するか119番（救急車）に連絡する"
+    },
+    "signs": [
+      "胸の真ん中、胸骨の奥に焼けるような感じ（胸やけ）があります。",
+      "胃酸がこみ上げて、口の中が酸っぱく感じられます。",
+      "食後、横になったとき、前かがみになったときに悪化しやすいのが特徴です。",
+      "繰り返す咳やしゃっくり、声のかすれ、口臭、お腹の張り、吐き気を伴うこともあります。",
+      "コーヒー、トマト、アルコール、チョコレート、脂っこい食事や辛い食事のほか、太りすぎ（過体重）、喫煙、妊娠、ストレス、一部の薬が引き金になったり悪化させたりします。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "症状がどんどん悪化している",
+      "飲み込むときに食べ物がのどにつかえる感じがする",
+      "頻繁に嘔吐する",
+      "はっきりした理由がないのに体重が減っている"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Heartburn and acid reflux",
+        "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gastroesophageal Reflux Disease (GERD)",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd"
+    }
+  },
+  "ibs": {
+    "name": "過敏性腸症候群（IBS）",
+    "symptomNotes": {
+      "lower-abdominal-pain": "多くは下腹部に起き、食後に悪化して排便すると和らぐ",
+      "llq-pain": "腹痛や差し込むような痛みで、左下腹部に出ることがあり、排便すると和らぐ",
+      "rlq-pain": "腹痛や差し込むような痛みで、右下腹部に出ることがあり、排便すると和らぐ"
+    },
+    "signs": [
+      "腹痛や差し込むような痛みが主に下腹部に出て、食後に悪化し、排便すると和らぎます。",
+      "お腹が膨らんで苦しいほどの張り感（腹部膨満感）があります。",
+      "下痢（水っぽい便や急な便意）または便秘（いきむ必要がある、出しきれていない感じが残る）があり、症状は良くなったり悪くなったりを繰り返します。",
+      "おならが増える、便に粘液が混じる、だるさ、吐き気、腰や背中の痛みを伴うこともあります。",
+      "アルコール、カフェイン、辛い食事や脂っこい食事、ストレス、不安が症状の悪化を引き起こすことがあります。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "原因不明の明らかな体重減少がある",
+      "肛門からの出血、または血の混じった下痢（血便）がある",
+      "お腹に硬いしこりや腫れがある",
+      "息切れ、動悸（心臓がドキドキする）、皮膚が普段より青白い"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Irritable bowel syndrome (IBS) symptoms",
+        "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Irritable Bowel Syndrome",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs"
+    }
+  },
+  "kidney-stone": {
+    "name": "腎結石（腎疝痛）",
+    "symptomNotes": {
+      "flank-pain": "片側のわき腹や腰に波のある激しい痛みが出て、足の付け根（鼠径部）へ下がるように広がることがある",
+      "frequent-urination": "トイレ（排尿）の回数が増える",
+      "urine-change": "尿が濁る、濃い色になる、血が混じる",
+      "llq-pain": "片側の肋骨の下の背中から、同じ側の下腹部や足の付け根（鼠径部）へ波のように痛みが広がる",
+      "rlq-pain": "片側の肋骨の下の背中から、同じ側の下腹部や足の付け根（鼠径部）へ波のように痛みが広がる",
+      "groin-pain": "わき腹から足の付け根（鼠径部）の内側へ痛みが広がる",
+      "testicle-pain": "精巣（睾丸）の周辺まで痛みが広がることがある",
+      "painful-urination": "結石が膀胱の近くにあると排尿時の痛みや強い尿意が出る。発熱や寒気（悪寒）を伴う場合は、今すぐ救急外来を受診する"
+    },
+    "signs": [
+      "痛みは通常、片側の肋骨と腰骨の間にあるわき腹や腰から始まります。",
+      "痛みは足の付け根（鼠径部）の内側や、精巣（睾丸）の周辺、腟の入り口付近まで下に向かって広がることがあります。",
+      "痛みは波のように強弱を繰り返し、ピーク時には耐えがたいほど激しくなることがあります。",
+      "排尿回数が増え、尿が濁ったり濃い色になったり血が混じったりします。",
+      "吐き気や嘔吐を伴います。"
+    ],
+    "redFlags": [
+      "耐えがたいほど激しい痛みがある",
+      "発熱、または熱感と寒気・震えがある：尿の流れが詰まった腎臓に感染が重なると、直ちに治療が必要"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Kidney stones",
+        "url": "https://www.nhs.uk/conditions/kidney-stones/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Quick Facts: Stones in the Urinary Tract (Kidney Stones)",
+        "url": "https://www.msdmanuals.com/home/quick-facts-kidney-and-urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract-kidney-stones"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Kidney Stones (Renal Colic)",
+        "url": "https://www.msdmanuals.com/home/urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract"
+      },
+      {
+        "title": "European Association of Urology: Urolithiasis guidelines",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract",
+      "professional": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+    }
+  },
+  "uti": {
+    "name": "尿路感染症（膀胱炎・腎盂腎炎）",
+    "symptomNotes": {
+      "painful-urination": "排尿時に痛みや焼けるような感じがある",
+      "frequent-urination": "排尿回数が増え、急に強い尿意が起き、夜間にトイレに起きる回数も普段より増える",
+      "lower-abdominal-pain": "下腹部に痛みがある",
+      "flank-pain": "肋骨の下のわき腹が痛み、発熱を伴う場合は腎臓の感染（腎盂腎炎）の可能性がある",
+      "confusion": "高齢者や体力が低下している人では、意識が混乱したり落ち着きがなくなったりすることがある"
+    },
+    "signs": [
+      "排尿時に痛みや焼けるような感じがあります。",
+      "排尿の回数が増えて急にトイレに行きたくなり、夜間に排尿で起きる回数も普段より増えます。",
+      "尿が濁ったり血が混じったりし、下腹部の痛み、だるさや脱力感が出ることがあります。",
+      "肋骨の下の背中やわき腹の痛みに加えて、発熱・悪寒・震えがある場合は、感染が腎臓に及んでいる（腎盂腎炎）可能性があります。",
+      "高齢者や体力が低下している人では、意識の混乱や落ち着きのなさ、以前より尿漏れが増えるといった症状が出ることがあります。子どもでは発熱、機嫌の悪さ、飲食量の低下、おねしょ、嘔吐がみられることがあります。"
+    ],
+    "redFlags": [
+      "本人や子どもに意識の混乱、強い眠気（反応が鈍い）、話しにくさがある"
+    ],
+    "seeDoctorSoon": [
+      "尿に血が混じる、または背中やわき腹に痛みがある",
+      "症状が急に悪化する、48時間たっても良くならない、または何度も繰り返す",
+      "非常に高い熱または極端に低い体温、あるいは震えがある",
+      "65歳以上、15歳以下、男性、妊娠中、糖尿病がある、尿道カテーテルが入っている、または免疫力が低下している人に尿路感染症の症状が出た"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Urinary tract infections (UTIs)",
+        "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bladder Infection",
+        "url": "https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/bladder-infection"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/overview-of-urinary-tract-infections-utis",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/urinary-tract-infections/introduction-to-urinary-tract-infections"
+    }
+  },
+  "lumbar-disc-herniation": {
+    "name": "腰椎椎間板ヘルニア（坐骨神経痛）",
+    "symptomNotes": {
+      "leg-pain": "お尻から片側の脚の裏側にかけて走る鋭い痛みや焼けるような痛み。足にまで届くことも多い",
+      "numbness": "脚や足のしびれ、チクチク・ピリピリとした感覚",
+      "weakness": "脚に力が入りにくい",
+      "bladder-bowel-control": "尿や便をコントロールできない、または出せない場合は緊急事態"
+    },
+    "signs": [
+      "通常はお尻から片側の脚の裏側にかけて痛みがあり、足や足指にまで届くことがよくあります。",
+      "脚の裏側を下に向かって走る痛みは、鋭い痛みや焼けるような痛みであることが多いです。",
+      "脚や足がしびれたり、チクチク・ピリピリと感じたり、力が入りにくくなったりすることがあります。",
+      "体を動かしたり、くしゃみや咳をしたりすると痛みが強くなることがあります。",
+      "腰痛を伴うことが多く、通常は腰の背骨にある椎間板が飛び出して坐骨神経を圧迫したり刺激したりすることで起こります。"
+    ],
+    "redFlags": [
+      "両脚に出る坐骨神経痛",
+      "両脚の強い脱力やしびれ、悪化している脱力・しびれ、または片脚・両脚の感覚がなくなる",
+      "性器や肛門の周りのしびれ",
+      "普段にはない排尿しにくさ、尿が出ない、または尿をコントロールできない状態",
+      "普段にはない、便意を感じない状態や便をコントロールできない状態",
+      "交通事故などの大きな事故のあとに起きた腰痛"
+    ],
+    "seeDoctorSoon": [
+      "自宅で数週間ケアしても改善しない、悪化している、または日常生活に支障が出ている",
+      "高熱や、熱っぽさと寒気・震えを伴う腰痛",
+      "原因不明の体重減少や、背中のしこりを伴う腰痛",
+      "夜間に悪化する腰痛"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sciatica",
+        "url": "https://www.nhs.uk/conditions/sciatica/"
+      },
+      {
+        "title": "NHS: Slipped disc",
+        "url": "https://www.nhs.uk/conditions/slipped-disc/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Herniated Disc in the Lower Back (Sciatica)",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
+    }
+  },
+  "cervical-spondylosis": {
+    "name": "頸椎症",
+    "symptomNotes": {
+      "neck-pain": "良くなったり悪くなったりを繰り返す首や肩の痛み・こわばり",
+      "headache": "首の後ろから始まることが多い頭痛",
+      "arm-hand-pain": "片側の腕の痛み",
+      "numbness": "片側の腕のチクチク・ピリピリ感。この症状がある場合は早めに受診してください",
+      "upper-back-pain": "肩甲骨の間の痛み"
+    },
+    "signs": [
+      "首や肩の痛み・こわばりが、良くなったり悪くなったりを繰り返します。",
+      "首の後ろから始まる頭痛が起こることがよくあります。",
+      "加齢に伴う首の背骨（頸椎）の自然なすり減りによるもので、40歳以降に多く見られますが、まったく症状が出ない人も多くいます。",
+      "人によっては片側の腕にチクチク・ピリピリとしたしびれが出たり、肩甲骨の間が痛んだりすることがあります。こうした症状がある場合は早めに受診してください。"
+    ],
+    "redFlags": [
+      "新たに歩きにくさが出てきた",
+      "尿や便をコントロールできなくなった",
+      "ボタンが留められないなど、急に手先が不器用になった",
+      "脳卒中のサイン：顔の片側が下がる、両腕を上げてそのまま保てない、ろれつが回らない・言葉がはっきりしない"
+    ],
+    "seeDoctorSoon": [
+      "突然の激しい首の痛み、または急速に悪化している痛み",
+      "腕や脚が重だるい、または力が入りにくい",
+      "片側の腕のチクチク・ピリピリ感を伴う首や腕の痛み",
+      "肩甲骨の間の痛み",
+      "数週間たっても改善しない、または動かすと悪化する首の痛みやこわばり"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cervical spondylosis",
+        "url": "https://www.nhs.uk/conditions/cervical-spondylosis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cervical Spondylosis",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/cervical-spondylosis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/cervical-spondylosis",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/cervical-spondylosis-and-spondylotic-cervical-myelopathy"
+    }
+  },
+  "frozen-shoulder": {
+    "name": "五十肩（肩関節周囲炎）",
+    "symptomNotes": {
+      "shoulder-pain": "夜間に悪化することがある",
+      "stiffness": "肩がこわばって上げにくい",
+      "poor-sleep": "肩の痛みで眠りが妨げられる"
+    },
+    "signs": [
+      "肩に痛みがあり、夜間に悪化して眠りが妨げられることがあります。",
+      "肩がこわばって動かしにくくなります。",
+      "はっきりした原因がないことが多いですが、肩のけがや手術で腕を普段通りに動かせなくなったあとや、糖尿病のある人に起こりやすいです。",
+      "回復には数か月から数年かかることもありますが、痛みとこわばりは通常、最終的には治まります。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "肩の痛みとこわばりがなかなか治らない",
+      "痛みのため腕や肩を動かしにくい"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Frozen shoulder",
+        "url": "https://www.nhs.uk/conditions/frozen-shoulder/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "knee-osteoarthritis": {
+    "name": "変形性膝関節症",
+    "symptomNotes": {
+      "joint-pain": "膝の痛み。歩行時や階段・坂道の上り下りで目立つ",
+      "stiffness": "しばらく休んだあとにこわばる。朝のこわばりは30分以内",
+      "joint-swelling": "膝が腫れることがある",
+      "knee-pain": "膝の痛み。歩行時や階段・坂道の上り下りで目立つ"
+    },
+    "signs": [
+      "膝の痛みやこわばり、動かしにくさがあり、歩くとき、特に坂道や階段の上り下りで最も強く痛みます。",
+      "関節を押すと痛みがあり、腫れることもあります。動かしたときにゴリゴリ・ミシミシと音が鳴ったり擦れる感覚があったりし、ときに膝が急にガクッと抜けることがあります。",
+      "しばらく動かさないでいたあとに痛みやこわばりが出ます。朝のこわばりはないか、あっても30分以内で、それより長く続く場合は関節リウマチの可能性が考えられます。",
+      "症状は活動量や天候によって良くなったり悪くなったりすることがあります。",
+      "年齢とともに増え、女性、肥満のある人、関節をけがしたことがある人、家族に同じ病気がある人は発症リスクが高いです。"
+    ],
+    "redFlags": [
+      "1つの関節に突然の激しい痛みがあり、周囲の腫れ・皮膚の色の変化・動かしにくさを伴う、または発熱や熱っぽさと寒気・震えを伴う関節痛：関節の感染症（化膿性関節炎）の可能性がある"
+    ],
+    "seeDoctorSoon": [
+      "変形性関節症の症状がなかなか治らない"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "title": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Osteoarthritis of the Knee",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa"
+    }
+  },
+  "gout": {
+    "name": "痛風",
+    "symptomNotes": {
+      "joint-pain": "突然の激しい関節痛。夜間に始まることが多い",
+      "foot-pain": "足の親指の付け根に最も多い",
+      "joint-swelling": "関節が赤く腫れて熱を持ち、触れると非常に痛む",
+      "knee-pain": "膝が突然赤く腫れて激しく痛むこともある",
+      "red-swollen-skin": "関節の上の皮膚が赤く腫れて熱を持つ"
+    },
+    "signs": [
+      "突然の激しい関節痛が起こります。最も多いのは足の親指の付け根ですが、足、足首、膝、手、手首、肘に起こることもあります。",
+      "夜間に始まることが多く、痛みはどんどん強くなります。",
+      "関節が赤く腫れて熱を持ち、動かしたり何かが触れたりするとさらに強く痛みます。",
+      "治療しない場合、発作は通常1〜2週間続きます。",
+      "発熱を伴う病気、飲酒のしすぎ、食べすぎ、脱水、関節のけが、一部の薬などが発作の引き金になることがあります。"
+    ],
+    "redFlags": [
+      "悪化している関節の痛みと腫れに、高熱・熱っぽさと寒気や震え、あるいは吐き気や食事がとれない状態を伴う：関節内部の感染症の可能性がある",
+      "38.3°Cを超える発熱、悪寒（寒気）、または脱力・嘔吐・発疹・息切れなどの重い症状がある"
+    ],
+    "seeDoctorSoon": [
+      "痛風の症状が初めて出た"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gout",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/crystal-induced-arthritides/gout"
+    }
+  },
+  "plantar-fasciitis": {
+    "name": "足底筋膜炎（足底腱膜炎）",
+    "symptomNotes": {
+      "foot-pain": "かかとと土踏まずの痛み。朝起きて最初の一歩や、休んだあとの歩き始めに最も痛む",
+      "heel-pain": "かかとと土踏まずの痛み。朝起きて最初の一歩や、休んだあとの歩き始めに最も痛む"
+    },
+    "signs": [
+      "足の裏のかかとから土踏まずにかけて痛みが出ます。",
+      "朝起きた直後や休んだあとの歩き始めに最も強く痛み、動いているうちに和らいできます。",
+      "長時間立ったり歩いたり走ったりしたあとや、足の裏を伸ばしたときに痛みが悪化します。",
+      "40〜60歳の人、体重が重い人、硬い地面での運動を始めたばかりの人、クッション性やサポート力が乏しい靴を履いている人に起こりやすいです。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "自分でケアしても2週間たっても良くならない",
+      "足のチクチク・ピリピリ感や感覚の消失がある",
+      "糖尿病があり、足に痛みがある"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Plantar fasciitis",
+        "url": "https://www.nhs.uk/conditions/plantar-fasciitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Plantar Fasciitis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/plantar-fasciitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/plantar-fasciitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/plantar-fasciitis"
+    }
+  },
+  "tennis-elbow": {
+    "name": "テニス肘（上腕骨外側上顆炎）",
+    "symptomNotes": {
+      "arm-hand-pain": "肘の外側の痛み。物を持ち上げる、握る、手首をひねるときに悪化する",
+      "poor-sleep": "重症では眠りが妨げられることがある"
+    },
+    "signs": [
+      "肘の外側に痛みがあり、前腕まで痛むこともあります。",
+      "軽症では腕を使ったときだけ違和感や痛みが出ますが、重症では持続的な痛みで眠りが妨げられることもあります。",
+      "物を持ち上げる、腕を曲げる、握る、手首をひねる動作で痛みが強くなります。",
+      "肘に触れると痛んだり、わずかに腫れたりすることがあります。",
+      "タイピング、マウス操作、裁縫、ドライバーを使う作業、テニス、楽器演奏など、手首や前腕を繰り返し握ったりひねったりする動作が原因で起こることが多いです。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "安静とセルフケアを少なくとも2週間続けても肘の痛みが残っている"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tennis elbow",
+        "url": "https://www.nhs.uk/conditions/tennis-elbow/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Tennis Elbow (Lateral Epicondylitis)",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/lateral-epicondylitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/lateral-epicondylitis",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/lateral-epicondylitis"
+    }
+  },
+  "low-back-strain": {
+    "name": "腰痛症（筋・筋膜性腰痛・非特異的腰痛）",
+    "symptomNotes": {
+      "low-back-pain": "主に腰の下のほうに起こり、通常は数週間以内に良くなる"
+    },
+    "signs": [
+      "背中や腰の痛みは非常に多く、特に腰の下のほうによく起こります。",
+      "よくある原因の1つは、筋肉の肉離れや筋違えなどのけがです。",
+      "通常は数週間以内に良くなりますが、長引いたり繰り返したりすることもあります。"
+    ],
+    "redFlags": [
+      "両脚の痛み、チクチク・ピリピリ感、脱力、またはしびれを伴う腰痛",
+      "性器や肛門の周りの感覚がない",
+      "排尿しにくい、尿や便を漏らしてしまうなど、排尿・排便の変化がある",
+      "性交時の陰茎や腟の感覚の変化、または突然の勃起不全やオルガズムに達せない状態",
+      "胸の痛みを伴う腰痛",
+      "交通事故などの大きな事故のあとに始まった腰痛"
+    ],
+    "seeDoctorSoon": [
+      "発熱、熱っぽさと寒気・震え、または全身の体調不良を伴う腰痛",
+      "突然の激しい腰痛、または急速に悪化している腰痛",
+      "原因不明の体重減少、背中のしこり、または背中の形の変化",
+      "休んでも和らがず夜間に悪化する痛み、あるいはくしゃみ・咳・排便時に悪化する痛み",
+      "自宅で数週間ケアしても良くならない、または腰ではなく肩の間の背中上部に痛みがある"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Low Back Strain and Non-specific Low Back Pain",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/overview-of-neck-and-back-pain"
+    }
+  },
+  "costochondritis": {
+    "name": "肋軟骨炎",
+    "symptomNotes": {
+      "chest-pain": "胸の前面や側面の鋭い痛み。胸骨のわきや肋骨を押すと痛み、深呼吸や上半身の動きで悪化する"
+    },
+    "signs": [
+      "胸の前面や側面に鋭い痛みが出ます。",
+      "上半身を動かしたり、横になったり、深呼吸をしたりすると痛みが強くなります。",
+      "胸の中央や肋骨を押すと痛みます。",
+      "症状は数週間から数か月続くことがあります。"
+    ],
+    "redFlags": [
+      "突然始まった胸の痛み、腕・首・あごに広がる痛み、または胸の締め付け感：心筋梗塞の可能性がある",
+      "息苦しさ、非常に速い脈、または血を伴う咳（喀血）を伴う胸の痛み：肺の血管に血栓が詰まる肺塞栓症の可能性がある",
+      "胸や背中の中で何かが裂けるような突然の激しい痛みに、息切れや、歩きにくさ・見えにくさ・話しにくさを伴う：体で最も太い動脈が裂ける大動脈解離の可能性がある"
+    ],
+    "seeDoctorSoon": [
+      "肋軟骨炎だと思っても、まずより重い胸の痛みの原因を除外するため早めに受診してください"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Costochondritis",
+        "url": "https://www.nhs.uk/conditions/costochondritis/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "migraine": {
+    "name": "片頭痛",
+    "symptomNotes": {
+      "headache": "頭の片側がズキズキ脈打つように痛み、動くと悪化することが多い。4時間〜3日間続き、光や音がつらく感じる",
+      "blurred-vision": "発作の前に前兆（オーラ）が出ることがあり、ギザギザした線やチカチカする光が見える",
+      "numbness": "前兆としてしびれやチクチク・ピリピリ感が出ることもある",
+      "vertigo": "片頭痛に関連してグルグル回るめまい発作が起こる人もいる（前庭性片頭痛）。通常は前兆ではなく、回転性めまいが前兆の一部となるのはよりまれなタイプの片頭痛に限られる"
+    },
+    "signs": [
+      "ズキズキと脈打つような頭痛が起こり、強く痛むこともあります。頭の片側に出ることが多く、動くと悪化します。",
+      "1回の発作は通常4時間〜3日間続きます。",
+      "吐き気や嘔吐を伴い、光や音に非常に敏感になります。",
+      "発作の前に前兆（オーラ）が出る人もいます。ギザギザした線やチカチカする光が見える、しびれやチクチク・ピリピリ感、めまい、話しにくさなどが起こり、前兆は通常1時間以内に治まります。"
+    ],
+    "redFlags": [
+      "突然の極めて激しい頭痛",
+      "話しにくさ、または記憶の障害",
+      "視力の喪失、かすみ目、または物が二重に見える（複視）",
+      "強い眠気（傾眠）または意識の混乱",
+      "けいれん発作",
+      "高熱に加えて、首のこわばりや、ガラスのコップを押し当てても消えない発疹など、髄膜炎のサインがある",
+      "片側の腕や脚、または顔の片側の脱力や動かせない状態",
+      "最近の頭部のけが"
+    ],
+    "seeDoctorSoon": [
+      "1回の発作が72時間を超えて続く",
+      "前兆が1時間を超えて続く",
+      "妊娠中または出産直後に片頭痛が出た",
+      "発作が重い、悪化している、いつもより長く続く、または週に1回を超える頻度で起こっている"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Migraine",
+        "url": "https://www.nhs.uk/conditions/migraine/"
+      },
+      {
+        "title": "NHS: Meningitis",
+        "url": "https://www.nhs.uk/conditions/meningitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Migraine",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/migraines"
+      },
+      {
+        "title": "International Headache Society: ICHD-3 A1.6.6 Vestibular migraine",
+        "url": "https://ichd-3.org/appendix/a1-migraine/a1-6-episodic-syndromes-that-may-be-associated-with-migraine/a1-6-6-vestibular-migraine/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/migraines",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/migraine"
+    }
+  },
+  "tension-headache": {
+    "name": "緊張型頭痛",
+    "symptomNotes": {
+      "headache": "頭の両側が鉢巻きで締め付けられるように痛む。頭皮に触れると悪化する",
+      "neck-pain": "首も痛むことがある",
+      "face-pain": "顔も痛むことがある"
+    },
+    "signs": [
+      "頭の両側や顔、首に痛みが出ます。",
+      "頭が圧迫されるような感じや、きついバンドで締め付けられるような痛みがあります。",
+      "痛む部分を押すと痛むことがあり、頭皮に触れると痛みが強くなります。",
+      "1回の頭痛は少なくとも30分続き、数日間続くこともあります。",
+      "ストレス、睡眠不足、カフェインと関係することが多いです。また、鎮痛薬を頻繁に、あるいは長期間飲みすぎることも頭痛の原因になります。"
+    ],
+    "redFlags": [
+      "頭をけがしたあとの頭痛",
+      "突然の極めて激しい頭痛",
+      "突然の話しにくさや記憶の障害",
+      "視力の喪失",
+      "強い眠気（傾眠）または意識の混乱",
+      "高熱に加えて、首のこわばりや、ガラスのコップを押し当てても消えない発疹など、髄膜炎のサインがある",
+      "白目が赤くなっているのを伴う頭痛",
+      "腕や脚のしびれ・脱力を伴う激しい頭痛"
+    ],
+    "seeDoctorSoon": [
+      "食事中のあごの痛み、かすみ目や物が二重に見える、または頭皮を押すと痛む状態を伴う激しい頭痛",
+      "週に数回の頭痛や激しい頭痛があり、鎮痛薬やリラックスでも改善しない",
+      "頭の片側や額がズキズキ脈打つように痛む、または吐き気・嘔吐・光や音への過敏さを伴う頭痛：片頭痛や別のタイプの頭痛の可能性がある"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tension headaches",
+        "url": "https://www.nhs.uk/conditions/tension-headaches/"
+      },
+      {
+        "title": "NHS: Meningitis",
+        "url": "https://www.nhs.uk/conditions/meningitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Tension-Type Headaches",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches"
+      },
+      {
+        "title": "CDC: Signs and symptoms of stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/tension-type-headache"
+    }
+  },
+  "stroke": {
+    "name": "脳卒中",
+    "symptomNotes": {
+      "facial-droop": "顔の片側が下がり、笑顔が作れないことがある",
+      "weakness": "片腕や体の片側に力が入りにくく、両腕を同時に上げられない",
+      "numbness": "体の片側のしびれ",
+      "slurred-speech": "ろれつが回らない、または言葉が出てこない",
+      "blurred-vision": "片目または両目のかすみ目、あるいは視力の喪失",
+      "dizziness": "めまいや転倒",
+      "headache": "激しい頭痛",
+      "vertigo": "突然の回転性めまい、バランスを崩す、または転倒する",
+      "difficulty-swallowing": "飲み込みにくくなり、食べ物や飲み物が気管に入りやすくなる"
+    },
+    "signs": [
+      "顔：顔の片側が下がり、笑顔が作れないことがあります。",
+      "腕：両腕をしっかり上げて、そのまま保つことができません。",
+      "言葉：ろれつが回らない、または言葉が聞き取りにくく不明瞭になります。",
+      "その他のサイン：体の片側の脱力やしびれ、片目または両目のかすみ目や視力喪失、言葉が出てこないことがあります。",
+      "その他のサイン：意識の混乱、記憶障害、めまいや転倒、激しい頭痛、吐き気や嘔吐が起こることがあります。"
+    ],
+    "redFlags": [
+      "顔の片側が下がり、笑顔が作れない",
+      "両腕を上げてそのまま保つことができない",
+      "ろれつが回らない、または言葉が不明瞭",
+      "過去24時間以内に脳卒中のサインが一度でもあった：症状がすでに消えていても119番（救急車）に連絡してください",
+      "突然バランスを崩す、またはしっかり立ったり歩いたりできない"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Stroke symptoms",
+        "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Stroke",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke"
+      },
+      {
+        "title": "CDC: Signs and symptoms of stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke"
+    }
+  },
+  "trigeminal-neuralgia": {
+    "name": "三叉神経痛",
+    "symptomNotes": {
+      "face-pain": "顔の片側の下半分に、電気が走るような突然の激しい痛みが数秒〜2分間起こる。洗顔・食事・歯磨きや風で引き起こされることがある"
+    },
+    "signs": [
+      "通常は顔の片側のみ、特に下半分に起こり、あご・歯・歯ぐきに突然の鋭く突き刺すような痛みや、電気が走るような痛みが生じます。",
+      "1回の発作は数秒から約2分間続き、突然始まって突然止まります。",
+      "洗顔、食事、歯磨きなど顔に軽く触れる動作が引き金になることが多く、わずかな風やエアコンの風で起こることもあります。きっかけなく起こる場合もあります。",
+      "男性より女性に多く、通常は50〜60歳で発症し、40歳未満の成人ではまれです。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "顔が頻繁に、あるいはずっと痛む場合は受診してください。一般的な鎮痛薬が効かないことがあり、まず歯科を受診して歯の病気を除外するのがよいでしょう"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Trigeminal neuralgia",
+        "url": "https://www.nhs.uk/conditions/trigeminal-neuralgia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Trigeminal Neuralgia",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/trigeminal-neuralgia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/trigeminal-neuralgia",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/trigeminal-neuralgia"
+    }
+  },
+  "herpes-zoster": {
+    "name": "帯状疱疹",
+    "symptomNotes": {
+      "skin-band-pain": "発疹が出る2〜3日前から、体の片側の一部の皮膚がピリピリしたり、痛んだり、かゆくなったりする",
+      "rash-blisters": "その後、同じ場所の皮膚（片側のみ）に赤い発疹と水ぶくれが現れる"
+    },
+    "signs": [
+      "最初のサインは皮膚の一部がピリピリする、痛む、またはかゆくなることで、頭痛や全身の体調不良を伴うこともあります。発疹が出る2〜3日前から始まることがあります。",
+      "その後、同じ部分の皮膚に赤い発疹と水ぶくれが現れます。",
+      "発疹は体の片側のみに出るのが特徴で、胸やお腹に最も多いですが、顔や目の周り、性器に出ることもあります。体の左右両方に出る発疹は、通常は帯状疱疹ではありません。",
+      "まれに、発疹が出ず痛みだけが起こる人もいます。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "帯状疱疹が疑われる場合は早めに受診してください。抗ウイルス薬は発疹が出てから3日以内に開始するのが最も効果的で、3日を過ぎると効かないことがあります",
+      "発疹が目や鼻に出ている、または見え方に変化がある",
+      "妊娠中、授乳中で乳房に発疹がある、抗がん剤治療などで免疫力が著しく低下している、または17歳以下である"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Shingles",
+        "url": "https://www.nhs.uk/conditions/shingles/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shingles",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/herpes-zoster"
+    }
+  },
+  "postherpetic-neuralgia": {
+    "name": "帯状疱疹後神経痛",
+    "symptomNotes": {
+      "skin-band-pain": "発疹があった場所にうずくような痛み、焼けるような痛み、または鋭い痛みが残り、軽く触れただけでも痛む",
+      "itching": "皮膚がかゆくなったり、感覚が鈍く（しびれて）感じられたりすることもある"
+    },
+    "signs": [
+      "帯状疱疹の発疹があった場所に痛みが出ます。発疹がある間や治った直後に始まることが多いですが、まれに数週間から数か月たってから始まる人もいます。",
+      "うずくような痛み、焼けるような痛み、または鋭い痛みがあり、ずっと続くことも、良くなったり悪くなったりを繰り返すこともあります。",
+      "皮膚が痛みに対して非常に敏感になり、軽く触れることや圧迫、暑さ・寒さでも痛みます。かゆみや感覚の鈍さ（しびれ）が出ることもあります。",
+      "通常は数か月から1年以上かけてゆっくり改善していきます。",
+      "帯状疱疹が重症だった場合や発疹が広範囲に及んだ場合、また高齢者や糖尿病のある人、免疫力が低下している人に起こりやすいです。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "帯状疱疹のあと、発疹があった場所の痛みが続いて改善しない"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Post-herpetic neuralgia",
+        "url": "https://www.nhs.uk/conditions/post-herpetic-neuralgia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Postherpetic Neuralgia",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/postherpetic-neuralgia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/postherpetic-neuralgia",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/herpes-zoster"
+    }
+  },
+  "carpal-tunnel-syndrome": {
+    "name": "手根管症候群",
+    "symptomNotes": {
+      "numbness": "親指・人差し指・中指のしびれやピリピリ感。夜間に悪化し、手を振ると和らぐ",
+      "arm-hand-pain": "指・手・腕のうずくような痛み",
+      "weakness": "親指に力が入りにくく、物をつかみにくい",
+      "poor-sleep": "しびれで夜中に目が覚める"
+    },
+    "signs": [
+      "主に親指、人差し指、中指、および薬指の親指側半分にしびれやチクチク・ピリピリ感が出ます。指や手、腕がうずくように痛むこともあります。",
+      "夜間に悪化しやすく、焼けるような痛みやしびれで目が覚めることがあり、手を振ると感覚が戻ります。",
+      "親指に力が入りにくくなり、物をつかみにくくなります。時間がたつと、親指の付け根の筋肉が弱くなり痩せてくることがあります。",
+      "体重が重い、妊娠している、仕事や趣味で手首を繰り返し曲げたり強く握ったりする（振動工具の使用など）、関節炎や糖尿病がある、親やきょうだいに同じ病気がある、手首をけがしたことがある場合に起こりやすいです。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "症状が悪化している・治らない、または自宅での対処で改善しない"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Carpal tunnel syndrome",
+        "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Carpal Tunnel Syndrome",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/carpal-tunnel-syndrome"
+    }
+  },
+  "bppv": {
+    "name": "良性発作性頭位めまい症",
+    "symptomNotes": {
+      "vertigo": "寝返りを打つ、頭を動かす、かがむ、上を向くときに突然グルグル回るめまいが起こり、1回につき数秒〜数分間続く"
+    },
+    "signs": [
+      "自分や周囲がグルグル回っているような感覚が突然起こり、強い場合はしっかり立っていられなくなります。",
+      "朝起きたときに枕の上で頭を動かす、ベッドで寝返りを打つ、かがむ、高い場所の物を取ろうと頭を後ろに傾けるなど、頭の位置を変えたときに引き起こされます。",
+      "1回の発作は数秒から数分間しか続きません。",
+      "吐き気や嘔吐を伴うことがありますが、難聴や耳鳴りは起こりません。",
+      "病気そのものは通常危険ではありませんが、発作中に転倒するおそれがあり、運転中の発作は危険です。"
+    ],
+    "redFlags": [
+      "物が二重に見える（複視）または視力の喪失を伴う回転性めまい",
+      "難聴（聞こえにくさ）を伴う回転性めまい",
+      "話しにくさを伴う回転性めまい",
+      "腕や脚の脱力、しびれ、またはチクチク・ピリピリ感を伴う回転性めまい",
+      "呼びかけても目が覚めない"
+    ],
+    "seeDoctorSoon": [
+      "激しい頭痛を伴う回転性めまい",
+      "嘔吐または強い吐き気を伴う回転性めまい",
+      "非常に高い熱、または熱っぽさと寒気・震えを伴う回転性めまい"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Vertigo",
+        "url": "https://www.nhs.uk/conditions/vertigo/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Benign Paroxysmal Positional Vertigo",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo"
+    }
+  },
+  "bells-palsy": {
+    "name": "顔面神経麻痺（ベル麻痺）",
+    "symptomNotes": {
+      "facial-droop": "数日のうちに顔の片側に力が入りにくくなる、または動かせなくなり、目が閉じにくくなる",
+      "ear-pain": "顔の脱力が始まる数時間から1〜2日前に、耳の後ろが痛むことが多い",
+      "eye-irritation": "目が乾く、または涙が出る",
+      "smell-taste-loss": "味覚が失われる"
+    },
+    "signs": [
+      "通常は数日のうちに、顔の片側に力が入りにくくなったり、まったく動かなくなったりします。",
+      "まぶたや口角が下がり、その側の目が閉じにくくなります。",
+      "よだれが出る、口が乾く、味覚が失われる、目が乾くまたは涙が出るといった症状が現れます。",
+      "顔の脱力が始まる数時間から1〜2日前に、耳の後ろの痛みが先に起こることがよくあります。",
+      "ほとんどの人は6か月以内に回復しますが、さらに時間がかかる場合もあります。"
+    ],
+    "redFlags": [
+      "顔の片側が下がる、両腕を上げてそのまま保てない、またはろれつが回らない：脳卒中のサインの可能性がある"
+    ],
+    "seeDoctorSoon": [
+      "このような顔の脱力が現れたら早めに受診してください。発症から72時間以内に治療を始めるとより効果的です",
+      "3週間たっても症状が改善しない場合は再受診してください"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Bell's palsy",
+        "url": "https://www.nhs.uk/conditions/bells-palsy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bell Palsy",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy"
+    }
+  },
+  "type-2-diabetes": {
+    "name": "2型糖尿病",
+    "symptomNotes": {
+      "frequent-urination": "普段より尿の回数や量が多い",
+      "itching": "性器周辺のかゆみ、またはカンジダ症（真菌感染）を繰り返す"
+    },
+    "signs": [
+      "いつも疲れを感じる、普段より尿が多い、常にのどが渇くといった症状があります。",
+      "ダイエットをしていないのに体重が減ることがあります。",
+      "目がかすむ、切り傷などの傷が治りにくい、陰茎や腟の周辺がかゆい、カンジダ症を繰り返すといった症状が出ることがあります。",
+      "すべての人に症状が出るわけではなく、ゆっくり現れることもあるため、発見には血糖検査が必要です。",
+      "発症リスクが高いのは、25歳以上の中国系・南アジア系・アフリカ系の人、40歳以上の白人の人、親やきょうだいに2型糖尿病がある人、体重が重く運動不足の人、高血圧がある人です。"
+    ],
+    "redFlags": [
+      "のどの渇きや多尿に加えて、意識の混乱、強い眠気、または呼びかけても起きない状態がある（2型糖尿病に多い高浸透圧高血糖状態の可能性がある）",
+      "のどの渇きや多尿に加えて、腹痛、吐き気・嘔吐、普段より深く速い呼吸、または果物のような甘酸っぱい臭いや除光液のような口臭がある（糖尿病ケトアシドーシスの可能性がある）",
+      "インスリンを使用している場合：血中ケトン体が3 mmol/Lを超える、または尿ケトン体が2+以上"
+    ],
+    "seeDoctorSoon": [
+      "自分や子どもが2型糖尿病かもしれないと思う、または高リスクに当てはまる",
+      "インスリンを使用している場合：血糖値が高くインスリンを使っても下がらない、血中ケトン体が0.6〜1.5 mmol/Lで体調が悪い、または体調が悪くなくても血中ケトン体が1.6〜3 mmol/Lである"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Type 2 diabetes symptoms",
+        "url": "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/"
+      },
+      {
+        "title": "NHS: Diabetic ketoacidosis",
+        "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Complications of Diabetes",
+        "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/acute-complications-of-diabetes-mellitus"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Type 2 Diabetes",
+        "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus",
+      "professional": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/type-2-diabetes-mellitus"
+    }
+  },
+  "hyperthyroidism": {
+    "name": "甲状腺機能亢進症（バセドウ病など）",
+    "symptomNotes": {
+      "palpitations": "脈が速い、または不規則になる。手の震えを伴うことも多い",
+      "sweating": "暑がりになり、大量の汗をかく",
+      "weight-loss": "食べる量が増えているのに体重が減る",
+      "fatigue": "常にだるく、筋力が低下する",
+      "poor-sleep": "神経質でイライラし、よく眠れない",
+      "neck-swelling": "首の前側が腫れる",
+      "eye-irritation": "目の充血や乾燥、または眼球が突出する"
+    },
+    "signs": [
+      "動悸や脈が速い・不規則になる症状があり、手の震えがみられます。",
+      "暑さを強く感じ、大量の汗をかきやすく、肌が温かくなります。",
+      "食欲が増えているのに体重が減ります。高齢の方では、体重減少・脱力感・口数の減少・元気がないといった症状しか出ないことも少なくありません。",
+      "神経質でイライラして落ち着かず、不眠や気分の変動がある一方で、常に強い疲労感と筋力の低下を感じます。",
+      "首の前側が腫れること（甲状腺腫）があり、目の充血や乾燥、見えにくさ、眼球の突出がみられることもあります。"
+    ],
+    "redFlags": [
+      "発熱、強い脱力感や落ち着きのなさに加え、脈が非常に速いまたは不規則になる（甲状腺クリーゼの可能性があります）",
+      "甲状腺機能亢進症がある人に混乱、意識状態の変化、昏睡がみられる"
+    ],
+    "seeDoctorSoon": [
+      "上記のような甲状腺機能亢進症の症状やサインのいずれかがある（症状をメモにまとめて診察時に見せるのが役立ちます）"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Overactive thyroid (hyperthyroidism) symptoms",
+        "url": "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Hyperthyroidism",
+        "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism",
+      "professional": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hyperthyroidism"
+    }
+  },
+  "iron-deficiency-anaemia": {
+    "name": "鉄欠乏性貧血",
+    "symptomNotes": {},
+    "signs": [
+      "強いだるさや気力の低下、息切れ、動悸がみられます。",
+      "顔や肌が青白くなり、頭痛が起こることがあります。",
+      "まれな症状として、耳鳴り、味覚の変化、皮膚のかゆみ、舌の痛み、抜け毛、飲み込みにくさ、口角のただれ、スプーンのように反った爪、氷や紙など食べ物以外のものを無性に食べたくなる症状がみられることがあります。",
+      "主な原因は、経血量の多い生理、妊娠、胃や腸からの出血です。胃や腸の出血は、イブプロフェンやアスピリンなどの鎮痛薬、胃潰瘍、腸や食道の炎症、痔、胃や腸の腫瘍などによって起こります。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "鉄欠乏性貧血かもしれないと感じる"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Iron deficiency anaemia",
+        "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Iron Deficiency Anemia",
+        "url": "https://www.msdmanuals.com/home/blood-disorders/anemia/iron-deficiency-anemia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/blood-disorders/anemia/iron-deficiency-anemia",
+      "professional": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia"
+    }
+  },
+  "acute-otitis-media": {
+    "name": "急性中耳炎",
+    "symptomNotes": {
+      "ear-pain": "耳の奥の痛みや詰まった感じがあり、耳だれが出ることもある。乳幼児は耳をこすったり引っ張ったりする",
+      "hearing-loss": "聞こえにくくなる"
+    },
+    "signs": [
+      "耳の奥が痛み、圧迫感や詰まった感じがあります。",
+      "発熱や聞こえにくさがみられます。",
+      "耳から液体（耳だれ）が出ることがあります。",
+      "赤ちゃんや小さなお子さんは、耳をこすったり引っ張ったりする、音に反応しにくくなる、機嫌が悪くなる、授乳や食事を嫌がる、歩くときにバランスを崩しやすいといった様子がみられます。",
+      "風邪に伴って起こることが多く、子どもに最もよくみられます。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "全身の体調が悪い",
+      "非常に高い熱がある、または熱っぽくて寒気・震えがある",
+      "耳の周りが腫れている",
+      "耳から液体（耳だれ）が出ている",
+      "聞こえ方が変わった、または新たに聞こえにくくなった",
+      "吐き気・嘔吐・めまいがある、またはのどが非常に痛む",
+      "1歳未満の子どもで両耳が痛む",
+      "糖尿病、心臓・肺・腎臓・神経系の持病がある、または免疫力が低下している"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Ear infections",
+        "url": "https://www.nhs.uk/conditions/ear-infections/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Earache",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/earache"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Otitis Media",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/middle-ear-and-tympanic-membrane-disorders/otitis-media-acute"
+    }
+  },
+  "tonsillitis": {
+    "name": "急性扁桃炎（扁桃腺炎）",
+    "symptomNotes": {
+      "sore-throat": "扁桃が赤く腫れ、膿の点や白い斑点がつくことがある",
+      "neck-swelling": "首のリンパ節が腫れて痛む"
+    },
+    "signs": [
+      "のどが痛み、飲み込みにくくなります。",
+      "扁桃が赤く腫れ、膿の点や白い斑点がつくことがあります。",
+      "発熱、頭痛、咳、耳の痛み、吐き気や嘔吐、だるさを伴うことがあります。",
+      "首のリンパ節が腫れて痛んだり、口臭が強くなったりすることがあります。",
+      "通常は3〜4日で良くなりますが、それより長引くこともあります。"
+    ],
+    "redFlags": [
+      "のどの強い痛みが急速に悪化している",
+      "口の中やのどが腫れている",
+      "話しにくい、口が開けられない、または飲み込めない",
+      "息が苦しい"
+    ],
+    "seeDoctorSoon": [
+      "扁桃に膿の点がついている",
+      "のどがひどく痛み、飲食が難しい"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tonsillitis",
+        "url": "https://www.nhs.uk/conditions/tonsillitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Tonsillitis",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/tonsillopharyngitis"
+    }
+  },
+  "sinusitis": {
+    "name": "副鼻腔炎（蓄膿症）",
+    "symptomNotes": {
+      "face-pain": "頬や目の周り、額に押すと痛む痛みがあり、横になる・前かがみになると悪化する",
+      "nasal-congestion": "黄色や緑色の鼻水が出る",
+      "hearing-loss": "耳が詰まった感じがする"
+    },
+    "signs": [
+      "頬や目の周り、額に痛みや腫れがあり、押すと痛みます。",
+      "鼻づまりや黄色・緑色の鼻水が出て、においを感じにくくなります。",
+      "発熱、頭痛、歯の痛み、口臭、咳、耳の詰まった感じを伴うことがあります。",
+      "横になったり前かがみになったりすると、頭痛や顔の痛みが強くなることがあります。",
+      "通常は4週間以内に自然に良くなります。"
+    ],
+    "redFlags": [
+      "目の周りが明らかに赤く腫れている、または見え方に変化がある",
+      "激しい頭痛に加え、意識の混乱がある"
+    ],
+    "seeDoctorSoon": [
+      "体調が非常に悪い",
+      "鎮痛薬が効かない、または症状が悪化している",
+      "抗がん剤治療中など、免疫力が低下している"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sinusitis (sinus infection)",
+        "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Sinusitis",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/sinusitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/sinusitis",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/nose-and-paranasal-sinus-disorders/sinusitis"
+    }
+  },
+  "acute-angle-closure-glaucoma": {
+    "name": "急性閉塞隅角緑内障（緑内障発作）",
+    "symptomNotes": {
+      "eye-pain": "突然の激しい目の痛みがあり、目の周りを押すと痛む",
+      "blurred-vision": "光の周りに虹のような輪が見え、視力が急に低下することがある"
+    },
+    "signs": [
+      "突然の激しい目の痛みと充血が起こり、目の周りを押すと痛みます。",
+      "視界がかすみ、明るい光の周りに虹色の輪が見え、視力が急激に低下することがあります。",
+      "頭痛、吐き気、嘔吐を伴うことがあります。",
+      "急性発作は速やかに治療しないと、2〜3時間以内に完全に失明するおそれがあります。",
+      "慢性緑内障はほとんど自覚症状がなく、定期的な眼科検診で見つかることが大半です。"
+    ],
+    "redFlags": [
+      "突然の目の痛み、充血、かすみ目、光の周りに虹の輪が見える、頭痛、吐き気・嘔吐がある。自分で運転して病院へ行かないでください"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Glaucoma",
+        "url": "https://www.nhs.uk/conditions/glaucoma/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Glaucoma",
+        "url": "https://www.msdmanuals.com/home/eye-disorders/glaucoma/glaucoma"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/eye-disorders/glaucoma/glaucoma",
+      "professional": "https://www.msdmanuals.com/professional/eye-disorders/glaucoma/angle-closure-glaucoma"
+    }
+  },
+  "conjunctivitis": {
+    "name": "結膜炎",
+    "symptomNotes": {
+      "eye-irritation": "目がかゆく涙が出てゴロゴロし、目やにがまつ毛にくっつく"
+    },
+    "signs": [
+      "目が充血し、焼けるような感じやゴロゴロした異物感があります。",
+      "膿のような目やにがまつ毛にくっつき、目のかゆみや涙が出ます。",
+      "通常は両目に症状が出ます。",
+      "目の痛みは結膜炎の一般的な症状ではないため、痛みがある場合はより重い目の病気が隠れている可能性があります。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "目の痛みがある",
+      "光をまぶしく感じる",
+      "線がゆがんで見える、光がちらつくなど、見え方に変化がある",
+      "片目または両目が非常に赤く充血している",
+      "生後30日未満の赤ちゃんで、目が赤くネバネバした目やにが出ている"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Conjunctivitis",
+        "url": "https://www.nhs.uk/conditions/conjunctivitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Conjunctivitis (Pink Eye)",
+        "url": "https://www.msdmanuals.com/home/eye-disorders/conjunctival-and-scleral-disorders/infectious-conjunctivitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/eye-disorders/conjunctival-and-scleral-disorders/infectious-conjunctivitis",
+      "professional": "https://www.msdmanuals.com/professional/eye-disorders/conjunctival-and-scleral-disorders/overview-of-conjunctivitis"
+    }
+  },
+  "dysmenorrhea": {
+    "name": "生理痛（月経困難症）",
+    "symptomNotes": {
+      "menstrual-pain": "生理前後に下腹部が波打つようにキリキリ痛む。鋭い痛みや鈍痛があり、通常は3日以内で治まる",
+      "low-back-pain": "腰や太ももに痛みが広がることがある"
+    },
+    "signs": [
+      "生理が始まる直前や開始時に下腹部が痛みます。",
+      "下腹部が締め付けられるように波打って痛み、腰や太ももへ広がることがあります。",
+      "鋭い痛みのこともあれば、重だるい鈍痛のこともあります。",
+      "通常は3日以内で治まりますが、日常生活に支障が出ることもあります。",
+      "子宮内膜症、子宮腺筋症、子宮筋腫、骨盤内炎症性疾患のほか、子宮内避妊具（IUD）、特に装着後3〜6か月間も生理痛の原因になることがあります。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "骨盤の痛みや生理痛が非常に強い・いつもよりひどく、鎮痛薬が効かない",
+      "生理痛が以前より強くなった、経血量が増えた、または生理が不規則になった",
+      "生理以外の時期に出血（不正出血）がある",
+      "お腹の張り、食欲不振、または原因不明の体重減少がある",
+      "性交時、排尿時、または排便時に痛みがある"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Period pain",
+        "url": "https://www.nhs.uk/conditions/period-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Period Pain",
+        "url": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-uterine-bleeding/menstrual-cramps"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-uterine-bleeding/menstrual-cramps",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea"
+    }
+  },
+  "obstructive-sleep-apnoea": {
+    "name": "閉塞性睡眠時無呼吸症候群",
+    "symptomNotes": {
+      "snoring": "非常に大きないびきをかき、睡眠中に呼吸が止まったり再開したりする。あえぎや息苦しさで目が覚めることもある",
+      "poor-sleep": "夜間に何度も目が覚めるが、本人は気づかないことが多い",
+      "headache": "朝起きたときに頭痛がある"
+    },
+    "signs": [
+      "睡眠中に呼吸が止まったり再開したりし、あえぐ音や鼻を鳴らすような音が出たり、息苦しさで目が覚めたりします。",
+      "非常に大きないびきをかき、夜間に何度も目が覚めます。",
+      "日中の強い眠気、集中力の低下、気分の変動、起床時の頭痛がみられます。",
+      "夜間に何度も目覚めていることに本人は気づかないことが多く、同居する家族などが気づくのが一般的です。",
+      "肥満、首が太い、高齢、家族歴がある、飲酒や喫煙の習慣がある、扁桃やアデノイドが大きい、あお向けで寝る人に多くみられます。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "睡眠中に呼吸が止まったり再開したりする、またはあえぐ・むせるような音がする（寝ている様子を見た人に診察へ同伴してもらうと役立ちます）",
+      "日中いつも強い眠気がある"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sleep apnoea",
+        "url": "https://www.nhs.uk/conditions/sleep-apnoea/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Sleep Apnea",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea-osa"
+    }
+  },
+  "back-muscle-strain": {
+    "name": "背中の筋肉の痛み・筋違い（上背部・背中の中央）",
+    "symptomNotes": {
+      "upper-back-pain": "肩甲骨の間や背中の真ん中の痛みで、こわばりを伴うことが多い",
+      "stiffness": "背中がこわばり、筋肉が硬く張ったりけいれんしたりする"
+    },
+    "signs": [
+      "背中の痛みは非常にありふれた症状で、よくある原因のひとつが筋違いや肉離れなどの筋肉の傷めです。",
+      "背中のこわばりや筋肉のけいれん、腫れがみられることがあります。",
+      "はっきりした原因が特定できないことも多く、通常は数週間以内に自然に良くなりますが、長引いたり繰り返したりすることもあります。"
+    ],
+    "redFlags": [
+      "背中の痛みに加え、両足に痛み・ピリピリ感・脱力感・しびれがある",
+      "性器や肛門の周りの感覚がない",
+      "排尿や排便の変化がある（尿が出にくい、尿漏れや便失禁があるなど）",
+      "性交時に陰茎や腟の感覚が変わった、または突然勃起できない・オーガズムに達せなくなった",
+      "背中の痛みと同時に胸の痛みがある",
+      "交通事故などの大きな事故のあとに背中の痛みが始まった"
+    ],
+    "seeDoctorSoon": [
+      "背中の痛みに加え、発熱・熱っぽさと寒気や震え・全身の体調不良がある",
+      "背中の痛みが突然強く出た、または急速に悪化している",
+      "肩の間など背中の上部に痛みがある。この場所の痛みは筋肉以外の原因がないか医師に診てもらう必要があります",
+      "原因不明の体重減少、背中のしこり、または背中の形の変化がある",
+      "休んでも痛みが和らがない、または夜間に悪化する。くしゃみ・咳・排便のときに痛みが強くなる",
+      "数週間セルフケアを続けても良くならない、または痛みで日常生活に支障が出ている"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "ankylosing-spondylitis": {
+    "name": "強直性脊椎炎（体軸性脊椎関節炎）",
+    "symptomNotes": {
+      "low-back-pain": "朝や夜間に悪化して目が覚めることがある。安静では和らがず、運動すると軽くなる",
+      "stiffness": "背中や腰がこわばり、朝が最も強い",
+      "leg-pain": "お尻の周囲が痛む",
+      "foot-pain": "かかとの裏やかかとの後ろ（アキレス腱）が痛む",
+      "joint-pain": "股関節や膝などの関節に痛み・腫れ・熱感があり、動かすと痛む",
+      "chest-pain": "肋骨と胸骨のつなぎ目が痛み、深呼吸がしにくいことがある",
+      "fatigue": "強い倦怠感がある",
+      "red-eye": "目の前側が赤く腫れる（虹彩炎）",
+      "knee-pain": "膝に痛み・腫れ・熱感が出ることがある",
+      "heel-pain": "かかとの裏やかかとの後ろ（アキレス腱）が痛む"
+    },
+    "signs": [
+      "通常は18〜40歳の間に発症します。",
+      "症状は数か月から数年かけてゆっくり進行し、良くなったり悪くなったりを繰り返すことがあります。時間とともに軽くなる人もいれば、悪化する人もいます。",
+      "腰や背中の痛み・こわばりが主な症状ですが、股関節や膝などの関節、かかとや胸の前側など腱が骨に付着する部分にも症状が出ることがあります。",
+      "虹彩炎、乾癬、炎症性腸疾患を合併することがよくあります。",
+      "原因はわかっていませんが、HLA-B27という遺伝子型との関連が知られています。",
+      "重症化すると背骨どうしが癒合して硬くなり、骨粗しょう症や背骨の骨折につながることがあります。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "腰や背中の痛み・こわばりが治らない、または繰り返す（特に朝に悪化し、運動すると楽になる場合）"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Ankylosing spondylitis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
+      },
+      {
+        "title": "NHS: Ankylosing spondylitis – Symptoms",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/"
+      },
+      {
+        "title": "NHS: Ankylosing spondylitis – Diagnosis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/diagnosis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/ankylosing-spondylitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/ankylosing-spondylitis"
+    }
+  },
+  "osteoporotic-vertebral-fracture": {
+    "name": "骨粗しょう症による背骨の骨折（脊椎圧迫骨折）",
+    "symptomNotes": {
+      "upper-back-pain": "数週間たっても良くならない背中の中央の痛み",
+      "low-back-pain": "数週間たっても良くならない腰や背中の痛み"
+    },
+    "signs": [
+      "骨粗しょう症では骨がもろくなるため、軽い転倒やけがでも骨折してしまいます。骨折が骨粗しょう症の最初のサインになることも少なくありません。",
+      "背骨の小さな骨折によって、背中や腰の痛み、背中が丸くなる・曲がる、身長が縮むといった症状が起こります。",
+      "骨粗しょう症があっても、自覚症状がまったくない人も多くいます。",
+      "高齢者、閉経後の女性、親に骨粗しょう症がある人、ステロイド内服薬を長期間使用している人、喫煙者、多量に飲酒する人、やせ型の人、カルシウムやビタミンDが不足している人に起こりやすくなります。"
+    ],
+    "redFlags": [
+      "転倒やけがのあとに強い痛みがある",
+      "背中や腰の痛みに加え、両足の痛み・ピリピリ感・脱力感・しびれ、または排尿・排便の変化がある"
+    ],
+    "seeDoctorSoon": [
+      "最近転倒やけがをして、痛みが良くならない",
+      "背中や腰の痛みが数週間たっても良くならない",
+      "背骨が曲がってきた、姿勢が前かがみになった、または身長が縮んだ"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Osteoporosis",
+        "url": "https://www.nhs.uk/conditions/osteoporosis/"
+      },
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/fractures/compression-fractures-of-the-spine",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/vertebral-compression-fractures"
+    }
+  },
+  "intercostal-neuralgia": {
+    "name": "肋間神経痛",
+    "symptomNotes": {
+      "skin-band-pain": "肋骨に沿って胸やお腹を取り巻くような帯状の痛み",
+      "chest-pain": "片側の胸壁の痛みで、咳・くしゃみ・呼吸で悪化する",
+      "upper-back-pain": "背中や肩甲骨のあたりに痛みを感じることがある",
+      "numbness": "痛む部分の皮膚にしびれやピリピリ感がある"
+    },
+    "signs": [
+      "肋骨の間を走る神経が傷ついたり刺激されたりして起こる痛みで、胸やお腹の周りに帯状に現れることがよくあります。",
+      "痛みは鋭い痛み、うずく痛み、焼けるような痛み、刺すような痛み、肋骨に沿って広がる痛みなどさまざまで、ずっと続くこともあれば出たり引いたりすることもあります。",
+      "咳やくしゃみ、ジャンプ、呼吸によって痛みが強くなります。",
+      "主な原因は、胸部の手術、帯状疱疹、外傷、胸腔ドレーンの留置、乳房の手術などです。妊娠、神経の圧迫、感染症、炎症が原因になることもあります。",
+      "元の原因が治ったあとも、痛みが長く続くことがあります。"
+    ],
+    "redFlags": [
+      "胸や上背部の痛みに加え、突然の息苦しさ、非常に速い心拍、または失神がある。肺の血管に血栓が詰まる肺塞栓症の可能性があります"
+    ],
+    "seeDoctorSoon": [
+      "初めて胸の痛みが出た場合。まず心臓や肺の病気でないかを医師に確認してもらう必要があります",
+      "痛む側に発疹や水ぶくれが出ている。帯状疱疹の可能性があり、早めに受診するほど効果的です"
+    ],
+    "sources": [
+      {
+        "title": "WebMD: What to Know About Intercostal Neuralgia",
+        "url": "https://www.webmd.com/pain-management/what-to-know-intercostal-neuralgia"
+      },
+      {
+        "title": "NHS: Pulmonary embolism",
+        "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "torticollis": {
+    "name": "寝違え（急性斜頸）",
+    "symptomNotes": {
+      "neck-pain": "首が痛み、頭を回しにくい",
+      "stiffness": "首がこわばり、頭が片側に傾くことがある",
+      "headache": "頭痛を伴うことがある"
+    },
+    "signs": [
+      "首の筋肉がけいれん・つるように収縮して痛みやこわばりが起こり、頭が片側に引っ張られて傾くことがあります。",
+      "主な原因は、睡眠中に無理な姿勢で首が固定されること、飛行機内などで長時間不自然な姿勢で座り続けること、首の筋肉の軽い傷めなどです。",
+      "若い人に多くみられ、通常は過去の首のけがとは関係ありません。",
+      "通常は7〜10日以内に良くなります。"
+    ],
+    "redFlags": [
+      "発熱がある、またはのどの痛み・飲み込みにくさ・いつもより多いよだれを伴う",
+      "息が苦しい"
+    ],
+    "seeDoctorSoon": [
+      "見え方に変化がある",
+      "手足の感覚や動きに変化がある（しびれ、ピリピリ感、腕の冷感、脱力感など）",
+      "痛みが悪化している、または7〜10日たっても良くならない",
+      "鎮痛薬が効かない"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Neck pain",
+        "url": "https://www.nhs.uk/conditions/neck-pain/"
+      },
+      {
+        "title": "healthdirect (Australia): Torticollis",
+        "url": "https://www.healthdirect.gov.au/torticollis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/neck-pain",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/overview-of-neck-and-back-pain"
+    }
+  },
+  "coccydynia": {
+    "name": "尾てい骨の痛み（尾骨痛）",
+    "symptomNotes": {
+      "tailbone-pain": "お尻のすぐ上、背骨の一番下の痛みや押したときの痛み。座っているとき、座ったり立ち上がったりするとき、前かがみになるとき、排便時に悪化する"
+    },
+    "signs": [
+      "通常は鈍くうずくような痛みで、ときおり鋭い痛みが走ることがあります。",
+      "座っているとき、座ったり立ち上がったりするとき、前かがみになるとき、排便時に悪化し、睡眠や日常生活に支障が出ることがあります。",
+      "主な原因は、妊娠・出産、尻もちなどの転倒による尾てい骨の強打、長時間の運転やサイクリング、姿勢の悪さ、肥満や痩せすぎ、関節が緩すぎる・硬すぎる状態などです。原因が見つからないこともあります。",
+      "数週間で良くなることもありますが、それより長く続くこともあります。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "数週間セルフケアを続けても良くならない",
+      "痛みで日常生活に支障が出ている",
+      "尾てい骨の痛みに加え、高熱があり、お腹や腰など別の場所にも痛みがある"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tailbone (coccyx) pain",
+        "url": "https://www.nhs.uk/conditions/tailbone-coccyx-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/coccyx-disorders/coccygeal-area-pain"
+    }
+  },
+  "pulmonary-embolism": {
+    "name": "肺塞栓症（エコノミークラス症候群）",
+    "symptomNotes": {
+      "shortness-of-breath": "突然の息苦しさ",
+      "chest-pain": "息を吸い込むと痛みが強くなる",
+      "upper-back-pain": "背中の上部の痛み",
+      "cough": "血痰（咳と一緒に血が出る）",
+      "palpitations": "脈が非常に速くなる",
+      "leg-swelling": "片脚（多くはふくらはぎ）の痛みと腫れがあり、皮膚が赤色・青色・いつもより濃い色になる（脚の血栓のサイン）"
+    },
+    "signs": [
+      "通常は、脚の静脈にできた血栓（深部静脈血栓症）がはがれて肺の血管に詰まることで起こります。",
+      "別の病気で入院している人や、飛行機・電車・車などで4時間以上じっと座り続ける移動をする人は、脚に血栓ができやすくなります。",
+      "早期に見つけて治療すれば多くは完全に回復します。治療には血栓を防ぐ抗凝固薬を少なくとも3か月間使用します。"
+    ],
+    "redFlags": [
+      "突然息が苦しくなった",
+      "胸や背中の上部に痛みがある",
+      "脈が非常に速い",
+      "意識を失って倒れた"
+    ],
+    "seeDoctorSoon": [
+      "咳と一緒に血が出る（血痰・喀血）"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pulmonary embolism",
+        "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pulmonary-embolism/pulmonary-embolism-pe",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/pulmonary-embolism/pulmonary-embolism-pe"
+    }
+  },
+  "mastitis": {
+    "name": "乳腺炎",
+    "symptomNotes": {
+      "breast-pain": "片方の乳房の一部が赤く腫れて熱を持ち痛む。くさび形のしこりを触れることがあり、焼けるように痛む場合もある",
+      "fever": "高熱が出る、または熱っぽさと寒気・震えがある",
+      "body-aches": "インフルエンザのような全身の節々の痛み",
+      "red-swollen-skin": "乳房の皮膚の一部が赤く腫れて熱を持つ"
+    },
+    "signs": [
+      "授乳中の女性に最も多く、通常は母乳がたまることで起こります。授乳中でない女性や男性にも起こることがあります。",
+      "通常は片方の乳房に起こり、症状は急速に現れることが多くあります。",
+      "肌の色が濃い場合、赤みが見分けにくいことがあります。",
+      "乳頭から白い液体や血が混じった分泌物が出ることがあります。",
+      "喫煙、乳頭の傷（ピアスや湿疹など）、豊胸インプラント、糖尿病などによる免疫力の低下、乳頭の周りの毛を剃る・抜く行為は発症リスクを高めます。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "体調が非常に悪い",
+      "症状が急速に悪化している",
+      "自宅でケアをしてから12〜24時間たっても良くなり始めない",
+      "抗菌薬（抗生物質）を飲み始めて48時間たっても良くなり始めない",
+      "授乳中ではないのに乳腺炎の症状がある"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Mastitis",
+        "url": "https://www.nhs.uk/conditions/mastitis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/postpartum-care/mastitis",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/mastitis"
+    }
+  },
+  "breast-pain": {
+    "name": "乳房の痛み（乳房痛）",
+    "symptomNotes": {
+      "breast-pain": "片方または両方の乳房に重だるい痛みやうずく痛みがあり、わきの下に広がることがある"
+    },
+    "signs": [
+      "生理周期に伴う乳房の痛みは、生理の最大2週間前から始まって徐々に強くなり、生理が終わると治まります。両方の乳房に起こることが多く、わきの下まで広がることがあります。",
+      "そのほかの原因として、首・肩・背中のねんざや筋違いの痛みが乳房の痛みとして感じられること、経口避妊薬（ピル）・ホルモン補充療法・一部の抗うつ薬、乳腺炎や乳腺膿瘍、妊娠、更年期のホルモン変化、サイズの合わないブラジャーなどが挙げられます。",
+      "乳房の痛みだけであれば、乳がんのサインである可能性は低いです。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "乳房の痛みに加え、非常に高い熱がある、または熱っぽさと寒気・震えがある",
+      "乳房の一部が熱い、腫れている、または色が変化している（赤くなる・濃くなる）",
+      "しこり、腫れ、乳頭の変化、または乳房の皮膚のへこみ・えくぼがある",
+      "痛みが良くならない、または鎮痛薬が効かない",
+      "家族に乳がんの既往がある",
+      "痛みが初めてのもの、またはこれまでと違う"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Breast pain",
+        "url": "https://www.nhs.uk/conditions/breast-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/breast-disorders/breast-pain",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/breast-disorders/mastalgia-breast-pain"
+    }
+  },
+  "subarachnoid-haemorrhage": {
+    "name": "くも膜下出血",
+    "symptomNotes": {
+      "headache": "突然起こり治まらない非常に激しい頭痛（雷鳴頭痛）",
+      "neck-pain": "首の痛み",
+      "stiffness": "首のこわばり",
+      "confusion": "意識の混乱や強い眠気",
+      "facial-droop": "顔の片側に力が入らない、または垂れ下がって笑顔が作れない",
+      "slurred-speech": "話しにくい、または言葉が出てこない",
+      "weakness": "片方の腕や体の片側に力が入らない",
+      "blurred-vision": "片目または両目がかすむ、または見えなくなる"
+    },
+    "signs": [
+      "脳卒中のまれなタイプのひとつで、脳の表面の血管が破れて脳の周囲のすき間に出血する、命に関わる病気です。",
+      "最も多い原因は脳動脈瘤（血管の壁にできたこぶ）の破裂ですが、重い頭部外傷や脳血管の形成異常によって起こることもあります。脳動脈瘤の家族歴があると発症しやすくなります。",
+      "いつ起こるかわかりませんが、咳をしたとき、トイレでいきんだとき、重いものを持ち上げたとき、性交中などに起こりやすくなります。",
+      "光をまぶしく感じたり、けいれん発作や止められない体の震えが起こったりすることもあります。",
+      "回復には数か月から数年かかることがあり、身体や心の後遺症が残る人もいます。"
+    ],
+    "redFlags": [
+      "突然起こり、治まらない非常に激しい頭痛",
+      "顔の片側に力が入らない・垂れ下がっている、または笑顔が作れない",
+      "片方の腕や体の片側の脱力・しびれ、または両腕を上げて保てない",
+      "話しにくい、意識が混乱している、または言葉が出てこない",
+      "片目または両目のかすみ、または視力の喪失"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Subarachnoid haemorrhage",
+        "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/subarachnoid-hemorrhage",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage"
+    }
+  },
+  "gastroenteritis": {
+    "name": "急性胃腸炎",
+    "symptomNotes": {
+      "diarrhea": "水っぽい便や下痢が続き、通常は5〜7日以内に治まる",
+      "nausea-vomiting": "嘔吐は通常1〜2日以内に治まる",
+      "periumbilical-pain": "腹痛",
+      "epigastric-pain": "腹痛",
+      "thirst": "下痢や嘔吐による脱水のサインとして、のどの渇きや尿量の減少がみられる"
+    },
+    "signs": [
+      "多くはウイルスなどによる感染性胃腸炎、または傷んだ食べ物などによる食中毒が原因です。",
+      "食中毒は原因となる食品を食べてから数時間〜数日後に発症することが多いですが、まれに数週間後に現れることもあります。",
+      "下痢、吐き気や嘔吐がみられ、腹痛、発熱、全身のだるさを伴うこともあります。",
+      "下痢は通常5〜7日以内、嘔吐は1〜2日以内に治まります。",
+      "水分をしっかりとってください。吐き気があるときは少しずつこまめに飲み、食べられるようになったら食事を再開し、最初は脂っこいものや辛いものを避けましょう。",
+      "人にうつりやすいため、石けんと流水でこまめに手を洗い、下痢や嘔吐が止まってから2日間は仕事や学校を休んでください。"
+    ],
+    "redFlags": [
+      "吐血する、またはコーヒーのかすのような色のものを吐く",
+      "緑色のものを吐く",
+      "有毒なものを誤って飲み込んだ可能性がある",
+      "首が硬く動かしにくく、明るい光を見ると目が痛む",
+      "突然の激しい頭痛",
+      "突然の激しい腹痛",
+      "皮膚・唇・舌が青っぽい、灰色っぽい、青白い、またはまだらになっている",
+      "強い息苦しさ、または速く浅い呼吸",
+      "意識がもうろうとしている、または普段通りの反応がない"
+    ],
+    "seeDoctorSoon": [
+      "嘔吐が続き、水分をとどめておけない",
+      "血便が出る、または肛門（お尻）から出血がある",
+      "下痢が7日以上、または嘔吐が2日以上続いている",
+      "経口補水液を使っても脱水の症状が続いている",
+      "5歳未満の子どもに脱水のサイン（濡れたおむつの回数が減るなど）がある",
+      "生後12か月未満の赤ちゃんで心配な様子がある、または体調不良の間に母乳やミルクを飲まなくなった"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diarrhoea and vomiting",
+        "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
+      },
+      {
+        "title": "NHS: Food poisoning",
+        "url": "https://www.nhs.uk/conditions/food-poisoning/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Gastroenteritis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis",
+      "professional": null
+    }
+  },
+  "constipation": {
+    "name": "便秘",
+    "symptomNotes": {
+      "constipation": "1週間の排便が3回未満で、便が乾燥して硬い・コロコロしており、強くいきむ必要がある",
+      "bloating": "お腹の張り",
+      "lower-abdominal-pain": "腹痛",
+      "nausea-vomiting": "吐き気",
+      "confusion": "高齢者や認知症のある人では痛みを言葉で訴えられず、混乱や行動の変化だけがサインになることがある",
+      "llq-pain": "腹痛やお腹の張りを伴うことがあり、左下腹部に痛みが出る場合もある"
+    },
+    "signs": [
+      "直近1週間の排便が3回未満、または普段より排便の回数が少なくなっています。",
+      "便が普段より極端に大きいまたは小さく、乾燥して硬かったりコロコロしていたりします。",
+      "排便時にいきみや痛みがあり、出し切った感じが残らない（残便感がある）ことがあります。",
+      "腹痛、お腹の張り、吐き気を伴うことがあります。",
+      "主な原因は、食物繊維や水分の不足、座ったり横になったりしている時間が長いこと、便意を我慢すること、食事や生活リズムの変化、一部の薬、ストレス・不安・抑うつなどです。",
+      "妊娠中・産後や65歳以上で起こりやすく、まれに大腸憩室症や大腸がんなどの病気が原因のこともあります。",
+      "慢性の便秘では直腸に硬い便がたまり、その隙間から水っぽい便が漏れ出ることがよくあります。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "対処しても改善しない、または便秘を繰り返している",
+      "お腹の張りが頻繁に続く",
+      "便に血が混じる",
+      "ダイエットなどをしていないのに体重が減っている",
+      "便秘とともに強いだるさ・疲れやすさがずっと続く",
+      "オピオイド系鎮痛薬など、服用中の薬が原因と考えられる",
+      "排便習慣が急に変わった",
+      "腹痛がある"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Constipation",
+        "url": "https://www.nhs.uk/conditions/constipation/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Constipation in Adults",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/constipation"
+    }
+  },
+  "diverticulitis": {
+    "name": "大腸憩室炎",
+    "symptomNotes": {
+      "lower-abdominal-pain": "多くは左下腹部に強く持続的な痛みが出るが、右側が痛む人もいる",
+      "fever": "発熱、または寒気や震えを伴うほてり",
+      "gi-bleeding": "肛門（お尻）からの出血、または便に血や粘液が混じる",
+      "llq-pain": "欧米では左下腹部に起こることが多く、炎症が起きると強く持続的な痛みと発熱を伴いやすい",
+      "rlq-pain": "アジア系の人では右下腹部に起こることが多く、炎症が起きると強く持続的な痛みと発熱を伴いやすい"
+    },
+    "signs": [
+      "加齢とともに大腸の壁に「憩室」と呼ばれる小さなくぼみができやすくなりますが、多くは症状を起こしません。",
+      "憩室によって症状が出る状態を大腸憩室症といい、通常は左下腹部の痛みが食後に悪化し、排便やおならの後に軽くなります。",
+      "憩室に炎症や感染が起きると大腸憩室炎となり、痛みがより強く持続的になり、発熱を伴うことが多くなります。",
+      "便秘、下痢、お腹の張り、便に血や粘液が混じるなどの症状がみられます。",
+      "過敏性腸症候群（IBS）と症状が似ていることがあります。",
+      "まれに膿瘍（うみのたまり）、腸閉塞、腸に穴が開く穿孔（せんこう）を引き起こすことがあります。"
+    ],
+    "redFlags": [
+      "激しい腹痛に加え、嘔吐、お腹の強い張り、または便やおならが出ない状態",
+      "肛門（お尻）からの大量の出血",
+      "意識の混乱、皮膚が青白いまたはまだら、非常に高い熱や低体温、速い呼吸（敗血症の可能性）"
+    ],
+    "seeDoctorSoon": [
+      "便に血や粘液が混じる",
+      "腹痛が悪化している、または治まらない",
+      "発熱、または寒気や震えを伴うほてり",
+      "嘔吐を繰り返し、水分をとどめておけない",
+      "下痢が7日以上、または嘔吐が2日以上続いている"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diverticular disease and diverticulitis",
+        "url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Diverticulitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/diverticular-disease/colonic-diverticulitis"
+    }
+  },
+  "ruptured-spleen": {
+    "name": "脾臓破裂",
+    "symptomNotes": {
+      "luq-pain": "左の肋骨の裏側に痛みがあり、押すと強く痛む",
+      "shoulder-pain": "痛みが左肩の先端や左胸に広がることがあり、息を吸い込むと悪化する",
+      "dizziness": "内出血と血圧低下によるめまい",
+      "palpitations": "脈が速くなる",
+      "fainting": "気が遠くなる・失神しそうになる",
+      "confusion": "意識の混乱、落ち着きのなさ、不安感",
+      "nausea-vomiting": "吐き気"
+    },
+    "signs": [
+      "脾臓は左上腹部の左肋骨の裏側にあります。破裂の最も多い原因は、交通事故、スポーツ中の衝突、殴打、肋骨骨折などの外傷です。",
+      "脾臓はけがをした直後に破裂することもあれば、数日後さらには数週間後に破裂することもあります。",
+      "伝染性単核球症、マラリア、悪性リンパ腫などで脾臓が腫れている場合は破裂しやすく、まれに外傷がなくても破裂することがあります。",
+      "左の肋骨の裏側に押すと強まる痛みがあり、左肩の先端や左胸に広がったり、息を吸い込むと痛みが強まったりします。",
+      "内出血によって、めまい、脈が速くなる、皮膚が青白くなる、落ち着きのなさや意識の混乱、吐き気、視界のかすみなどが起こることがあります。",
+      "肋骨骨折など同じ事故による別のけががあると、痛みの原因が分かりにくくなることがあります。",
+      "命に関わる内出血を起こすおそれがあるため緊急の治療が必要です。手術をせずに経過をみたり血管を塞いで止血したりできる場合もありますが、出血が止まらないときは脾臓を摘出します。"
+    ],
+    "redFlags": [
+      "お腹を打つなどのけがの後に生じた左上腹部または左肋骨の裏側の激しい痛み（けがが数日〜数週間前であっても）",
+      "左上腹部の痛みや最近のお腹のけがに伴う、左肩の先端や左胸の痛み",
+      "お腹のけがの後に生じた、めまい、速い脈、皮膚の蒼白、気が遠くなる感じ、または意識の混乱",
+      "伝染性単核球症などで脾臓が腫れている人に突然生じた左上腹部の痛み"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Spleen problems and spleen removal",
+        "url": "https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/"
+      },
+      {
+        "title": "Cleveland Clinic: Ruptured Spleen",
+        "url": "https://my.clevelandclinic.org/health/diseases/17953-ruptured-spleen"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Spleen Injury",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/abdominal-trauma/splenic-injury"
+    }
+  },
+  "functional-dyspepsia": {
+    "name": "機能性ディスペプシア（消化不良）",
+    "symptomNotes": {
+      "epigastric-pain": "上腹部（みぞおち）の痛み、焼けるような感じ、不快感があり、通常は飲食後に起こる",
+      "bloating": "数口食べただけでお腹がいっぱいになる、少量の食事でも不快なほど満腹になる、お腹の張りやげっぷ",
+      "nausea-vomiting": "吐き気",
+      "heartburn": "胸やけを伴うこともあるが、胸やけと消化不良は別の症状"
+    },
+    "signs": [
+      "上腹部（みぞおち）の痛み・焼けるような感じ・不快感、食べ始めてすぐの満腹感や食後のつらい胃もたれ、お腹の張り、吐き気、げっぷなどがみられます。",
+      "症状は通常、飲食後に現れ、繰り返し起こります。",
+      "胃カメラ（内視鏡検査）などの検査で潰瘍や炎症などの明らかな異常が見つからない場合に「機能性」と呼ばれ、胃腸と脳の連携の乱れが関係しています。",
+      "胃炎や胃潰瘍との違いとして、胃炎や胃潰瘍では内視鏡検査で胃粘膜の炎症や潰瘍が確認され、ピロリ菌感染やイブプロフェンなどの鎮痛薬が原因となることが多いのに対し、機能性ディスペプシアでは検査で異常は見つかりません。",
+      "症状の引き金になりやすいのは、コーヒー、アルコール、チョコレート、脂っこい食事や辛い食事、不安や抑うつ、イブプロフェンやアスピリンなどの鎮痛薬です。",
+      "肥満、喫煙、妊娠中は消化不良が起こりやすくなります。"
+    ],
+    "redFlags": [
+      "胸、あご、首、または腕の痛み",
+      "息切れ・息苦しさ",
+      "吐血",
+      "黒くタール状の便",
+      "強く持続的な腹痛"
+    ],
+    "seeDoctorSoon": [
+      "消化不良を繰り返す、または痛みが強い",
+      "飲み込みにくさ、または飲み込むときの痛み",
+      "嘔吐を繰り返す",
+      "ダイエットなどをしていないのに体重が減っている、または食欲が落ちている",
+      "長く続くお腹の張り、またはお腹の膨らみ",
+      "皮膚や白目が黄色い",
+      "鉄欠乏性貧血がある",
+      "お腹にしこりがある感じ"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Indigestion",
+        "url": "https://www.nhs.uk/conditions/indigestion/"
+      },
+      {
+        "title": "NIDDK: Symptoms & Causes of Indigestion",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Indigestion",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/dyspepsia"
+    }
+  },
+  "acute-hepatitis": {
+    "name": "急性ウイルス性肝炎",
+    "symptomNotes": {
+      "jaundice": "皮膚や白目が黄色くなる（黄疸）",
+      "urine-change": "濃い茶色の尿",
+      "body-aches": "インフルエンザのような筋肉の痛み",
+      "ruq-pain": "上腹部の痛み",
+      "itching": "皮膚のかゆみ（盛り上がった発疹であるじんましんを伴うこともある）",
+      "diarrhea": "下痢、または便秘"
+    },
+    "signs": [
+      "初期には発熱、だるさ、頭痛、筋肉痛など、インフルエンザに似た症状が出ることがあります。",
+      "吐き気や嘔吐、上腹部の痛み、下痢または便秘がみられます。",
+      "皮膚や白目が黄色くなり（黄疸）、尿が濃くなったり、便が薄い黄色や灰色っぽくなったり、皮膚にかゆみが出たりします。",
+      "特に子どもでは、症状が軽いか、まったく出ない人も少なくありません。",
+      "A型肝炎は便を介して感染し、不衛生な水やそれで洗った・育てた食品、感染者が扱った食品、濃厚接触などからうつります。通常は3〜6か月以内に自然に治ります。",
+      "B型肝炎は血液や体液を介して感染し、コンドームを使わない性交渉、注射針の共用、滅菌されていない器具でのタトゥー・ピアス・医療処置、出産時の母子感染などが原因になります。成人での新たな感染は通常1〜3か月以内に治りますが、6か月以上続く場合は慢性肝炎と呼ばれます。",
+      "症状がある間は飲酒を控え、鎮痛薬を飲む前に必ず医師や薬剤師に相談してください。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "妊娠中に肝炎の症状がある",
+      "60歳以上で肝炎の症状がある",
+      "すでに肝臓の病気がある",
+      "A型肝炎が多い地域に最近渡航した、または感染者と濃厚接触した",
+      "コンドームを使わない性交渉や注射針の共用などで、B型肝炎に感染した可能性がある"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hepatitis A",
+        "url": "https://www.nhs.uk/conditions/hepatitis-a/"
+      },
+      {
+        "title": "NHS: Hepatitis B",
+        "url": "https://www.nhs.uk/conditions/hepatitis-b/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis",
+      "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+    }
+  },
+  "inguinal-hernia": {
+    "name": "鼠径ヘルニア（脱腸）",
+    "symptomNotes": {
+      "groin-lump": "足の付け根（鼠径部）に膨らみがあり、咳・くしゃみ・いきみで大きくなり、横になると小さくなる",
+      "groin-pain": "足の付け根の膨らみに痛みや重く引っ張られるような感じがあり、いきむと悪化する",
+      "testicle-pain": "ヘルニアが陰嚢（いんのう）まで下がると、精巣のあたりに痛みや重だるさが出ることがある"
+    },
+    "signs": [
+      "お腹の中の腸や組織の一部が、足の付け根（鼠径部）の弱くなった部分から押し出される病気です。",
+      "足の付け根に膨らみが現れ、咳・くしゃみをしたり泣いたりすると大きくなり、横になると小さくなったり消えたりします。",
+      "膨らみを覆う皮膚が張って引き伸ばされたように見えることがあります。",
+      "脚に重く引っ張られるような感覚が出ることがあります。",
+      "小さいヘルニアほど痛みが出やすく、ヘルニアの痛みは腸などが挟まって締め付けられている（嵌頓：かんとん）サインの場合があります。",
+      "大きいヘルニアは見た目が不快に見えても、痛みがないことがあります。",
+      "一般的な治療は修復手術ですが、症状がない場合はまず経過観察となることもあります。"
+    ],
+    "redFlags": [
+      "ヘルニアが急に強く痛む・押すと痛む、膨らみが急に大きくなる・赤くなる、または以前は戻っていたのに戻らなくなった（嵌頓の可能性）",
+      "ヘルニアに加えて、お腹の張り、吐き気や嘔吐、排便できない状態がある",
+      "ヘルニアに加えて、発熱や寒気・震えを伴うほてりがある",
+      "吐血する、またはコーヒーのかすのような色のものを吐く",
+      "突然の意識の混乱"
+    ],
+    "seeDoctorSoon": [
+      "ヘルニアの部分やその周辺に痛みがある（突然の激しい痛みではなく、膨らみはまだ元に戻る場合）"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hernia",
+        "url": "https://www.nhs.uk/conditions/hernia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Inguinal Hernia",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia"
+      },
+      {
+        "title": "NIDDK: Inguinal hernia",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/inguinal-hernia"
+    }
+  },
+  "testicular-torsion": {
+    "name": "精巣捻転",
+    "symptomNotes": {
+      "testicle-pain": "片側の精巣（睾丸）に突然起こる激しい痛み",
+      "lower-abdominal-pain": "腹痛を伴うことがある",
+      "groin-pain": "片側の精巣に突然起こる激しい痛み（足の付け根やお腹の痛みと感じる人もいる）"
+    },
+    "signs": [
+      "精巣（睾丸）がねじれることで、片側の精巣に突然激しい痛みが起こります。",
+      "吐き気や嘔吐、腹痛を伴うことがあります。",
+      "精巣の痛みが1時間以上続く、または安静にしても治まらない場合は、精巣捻転の可能性を考えて対応する必要があります。",
+      "早急に治療しないと精巣が壊死して失われるおそれがあるため、できるだけ早く病院（救急外来）を受診してください。"
+    ],
+    "redFlags": [
+      "精巣に突然起こる激しい痛み",
+      "吐き気や嘔吐、または腹痛を伴う精巣の痛み",
+      "1時間以上続く、または安静にしても治まらない精巣の痛み"
+    ],
+    "seeDoctorSoon": [
+      "気になる精巣の痛みや違和感がある",
+      "精巣の腫れ、しこり、または形や硬さの変化がある",
+      "片側の精巣がもう一方より大きい"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Testicle pain",
+        "url": "https://www.nhs.uk/conditions/testicle-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Testicular Torsion",
+        "url": "https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion",
+      "professional": "https://www.msdmanuals.com/professional/genitourinary-disorders/penile-and-scrotal-disorders/testicular-torsion"
+    }
+  },
+  "cluster-headache": {
+    "name": "群発頭痛",
+    "symptomNotes": {
+      "headache": "片目の周囲に15分〜3時間続く激しい痛みが、1日に何度も起こる",
+      "eye-pain": "片目の周囲の痛み",
+      "red-eye": "痛みのある側の目の充血",
+      "eye-irritation": "痛みのある側の涙目",
+      "nasal-congestion": "痛みのある側の鼻づまりや鼻水",
+      "sweating": "顔の発汗",
+      "nausea-vomiting": "吐き気"
+    },
+    "signs": [
+      "頭の片側、特に目の周囲に、突き刺すような、あるいは焼けるような激しい痛みが起こります。",
+      "発作は前触れなく急に始まり急に治まり、1回あたり約15分〜3時間続きます。",
+      "あまりの痛みにじっとしていられず、歩き回りたくなるなど落ち着きがなくなります。",
+      "痛みのある側と同じ側に、目の充血や涙、まぶたの垂れ下がりと腫れ、瞳孔が小さくなる、顔の発汗、鼻づまりや鼻水といった症状が出ます。",
+      "発作は数週間〜数か月にわたって1日に何度も起こり、同じ季節や同じ時間帯に集中しやすい傾向があります。発作期の間には数週間〜数年の間隔があくこともあれば、間隔がないこともあります。",
+      "30代〜40代の男性や、近親者に群発頭痛の人がいる場合に多くみられます。喫煙、飲酒、香水・塗料・ガソリンなどの強いにおい、運動が発作の引き金になることがあります。",
+      "アセトアミノフェンやイブプロフェンなどの鎮痛薬は効かず、発作の治療には酸素吸入やトリプタン系の注射・点鼻薬が使われます。"
+    ],
+    "redFlags": [
+      "片側のまぶたが初めて垂れ下がった",
+      "片側の瞳孔がもう一方より初めて小さくなった",
+      "手足のしびれや脱力を伴う激しい頭痛"
+    ],
+    "seeDoctorSoon": [
+      "食事中のあごの痛みを伴う激しい頭痛",
+      "視界のかすみや物が二重に見える症状を伴う激しい頭痛",
+      "頭皮の痛みを伴う激しい頭痛",
+      "頭痛を繰り返し、鎮痛薬が効かない",
+      "すでに診断を受けているが、頭痛が悪化している、持続時間が長くなっている、またはいつもの治療が効かない"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cluster Headaches",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches"
+      },
+      {
+        "title": "CDC: Signs and symptoms of stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/cluster-headache"
+    }
+  },
+  "giant-cell-arteritis": {
+    "name": "巨細胞性動脈炎（側頭動脈炎）",
+    "symptomNotes": {
+      "headache": "頻繁に起こる激しい頭痛で、こめかみや頭皮を押すと痛む",
+      "face-pain": "食事中や会話中のあごの痛み",
+      "blurred-vision": "物が二重に見える、または片目・両目の視力低下や失明",
+      "body-aches": "インフルエンザのような全身のだるさ・体調不良",
+      "stiffness": "肩・首・股関節の周囲に痛みやこわばりが出る人もいる"
+    },
+    "signs": [
+      "動脈、特にこめかみにある側頭動脈に炎症が起こる病気です。",
+      "頻繁に起こる激しい頭痛がみられます。",
+      "こめかみや頭皮に痛みや、触れると痛む圧痛があります。",
+      "食事をしたり話したりするときにあごが痛みます。",
+      "物が二重に見える、あるいは片目または両目の視力が失われることがあります。",
+      "インフルエンザのような症状、強いだるさ、意図しない体重減少、気分の落ち込みがみられます。",
+      "肩・首・股関節の周囲に痛みやこわばりを伴う人もいます（リウマチ性多発筋痛症）。",
+      "早急に治療しないと失明や脳卒中につながるおそれがあるため、視力を守る目的で診断が確定する前からステロイド治療を始めることが多くあります。"
+    ],
+    "redFlags": [
+      "突然、物が二重に見えるようになった、または片目・両目が見えなくなった"
+    ],
+    "seeDoctorSoon": [
+      "側頭動脈炎が疑われる症状（新しい頭痛に加え、こめかみや頭皮の痛み、または食事中のあごの痛み）がある"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Temporal arteritis",
+        "url": "https://www.nhs.uk/conditions/giant-cell-arteritis/"
+      },
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Giant Cell Arteritis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/giant-cell-arteritis"
+    }
+  },
+  "hip-osteoarthritis": {
+    "name": "変形性股関節症",
+    "symptomNotes": {
+      "hip-pain": "足の付け根（鼠径部）や股関節の外側の痛みで、歩いたり動かしたりすると悪化する",
+      "stiffness": "座った後や起床時に股関節がこわばり、靴や靴下を履く・車に乗り降りする動作がつらくなる",
+      "joint-pain": "原因は股関節にあっても、膝に痛みが出ることがある",
+      "knee-pain": "原因は股関節にあっても、膝に痛みが出ることがある",
+      "groin-pain": "足の付け根（鼠径部）の痛みで、歩いたり動かしたりすると悪化する"
+    },
+    "signs": [
+      "痛みは通常、足の付け根（鼠径部）や股関節の外側に起こり、太もも・お尻・膝へと広がることがあります。",
+      "多くはゆっくり始まり時間とともに悪化します。歩いたり動かしたりするときに強く痛み、進行すると安静時や夜間にも痛むようになります。",
+      "しばらく座った後や起床時に股関節がこわばり、靴や靴下を履くことや車の乗り降りが難しくなります。",
+      "動かすとゴリゴリとした感触や引っかかりが出ることがあり、以前より動く範囲が狭くなり、足を引きずって歩くこともあります。",
+      "症状には波があり、活動量や天候によって変化することがあります。",
+      "50歳以上に最も多く、肥満、過去の股関節のけが、家族歴、生まれつき股関節の形が不十分な状態（股関節形成不全）などがあると起こりやすくなります。"
+    ],
+    "redFlags": [
+      "転倒やけがの後の激しい股関節の痛み",
+      "歩くことや脚に体重をかけることができない",
+      "けがの後に股関節や脚にしびれ・感覚の低下がある",
+      "股関節の痛みに加え、発熱、ほてりや寒気・震え、または全身の強い体調不良がある"
+    ],
+    "seeDoctorSoon": [
+      "転倒やけがをしていないのに突然始まった激しい股関節の痛み",
+      "股関節が腫れている、熱感がある、または周囲の皮膚の色が変わっている",
+      "普段の生活や睡眠に支障が出る、悪化や再発を繰り返す、または2週間セルフケアをしても改善しない股関節の痛み",
+      "起床後に30分以上続く股関節のこわばり"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      },
+      {
+        "title": "AAOS OrthoInfo: Osteoarthritis of the Hip",
+        "url": "https://www.orthoinfo.org/en/diseases--conditions/osteoarthritis-of-the-hip/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Osteoarthritis (OA)",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa"
+    }
+  },
+  "greater-trochanteric-pain": {
+    "name": "大転子部疼痛症候群（股関節の外側の痛み）",
+    "symptomNotes": {
+      "hip-pain": "股関節の外側の痛みで、痛い側を下にして横になる、階段を上る、長時間立ったり座ったりした後に悪化する",
+      "poor-sleep": "痛い側を下にして寝ると痛みが出て睡眠が妨げられる"
+    },
+    "signs": [
+      "股関節の外側に痛みがあり、太ももの外側やお尻にも痛みを感じることがあります。",
+      "痛い側を下にして横になる、歩く、階段を上る、片脚で長く立つ、長時間座る、椅子から立ち上がる、脚を組むといった動作で痛みが引き起こされます。",
+      "痛む部分を押すと痛み、通常は鈍い痛みです。",
+      "かつては「大転子滑液包炎」と呼ばれていましたが、現在では主に股関節外側の骨に付くお尻の腱への繰り返しの負担（臀筋腱症）が原因と考えられています。",
+      "改善はゆっくりで、通常6〜9か月、場合によってはそれ以上かかります。経過中に痛みがぶり返しても、通常は約6週間で落ち着きます。",
+      "40〜60歳に最も多く、女性は男性の約4倍起こりやすいとされています。腰痛、変形性股関節症や変形性膝関節症、肥満、急な運動量の増加、低い椅子に座る習慣があると起こりやすくなります。"
+    ],
+    "redFlags": [
+      "転倒やけがの後の激しい股関節の痛み",
+      "歩くことや脚に体重をかけることができない",
+      "けがの後に股関節や脚にしびれ・感覚の低下がある",
+      "股関節の痛みに加え、発熱、またはほてり・寒気・震えがある"
+    ],
+    "seeDoctorSoon": [
+      "股関節が腫れている、熱感がある、または周囲の皮膚の色が変わっている",
+      "関節を動かせない、または非常に強い痛み・鋭い痛み・電気が走るような痛みがある",
+      "1〜2週間セルフケアをしても改善しない、または悪化している"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Bursitis",
+        "url": "https://www.nhs.uk/conditions/bursitis/"
+      },
+      {
+        "title": "NHS Lanarkshire: Greater Trochanteric Pain Syndrome (GTPS)",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/greater-trochanteric-pain-syndrome/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bursitis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/bursa-muscle-and-tendon-disorders/bursitis"
+    }
+  },
+  "achilles-tendinopathy": {
+    "name": "アキレス腱炎・腱症",
+    "symptomNotes": {
+      "foot-pain": "かかとの後ろ側の痛みで、朝起きて最初の数歩や座った後に最も強く痛む",
+      "stiffness": "朝や安静後にアキレス腱がこわばる",
+      "leg-pain": "痛みが足首やふくらはぎまで広がることがある",
+      "heel-pain": "かかとの後ろ側の痛みで、朝起きて最初の数歩や座った後に最も強く痛む"
+    },
+    "signs": [
+      "足首の後ろにある太い腱（アキレス腱）の痛みで、通常はかかとの2〜6cm上、または腱がかかとの骨に付く部分に起こります。",
+      "多くは徐々に始まり、朝起きてすぐや安静後に歩き出す最初の数歩でかかとの後ろに痛みとこわばりが出ます。",
+      "腱に熱感や押したときの痛みがあり、腫れたり太くなったりして見えることがあります。足首を動かすとコリッと音がすることもあります。",
+      "運動中に痛む人もいれば、運動後や歩行時・重い物を運ぶときに痛む人もいます。",
+      "30〜50歳に最も多く、男性に多い傾向があります。急な運動量の増加のほか、肥満、糖尿病、関節リウマチなどの炎症性関節炎、長期のステロイド内服薬、一部のニューキノロン系（フルオロキノロン系）抗菌薬、喫煙、底が非常に平らで硬い靴などが原因になりやすくなります。",
+      "適切なケアや指導に従えば多くは6か月以内に改善しますが、最長で1年ほどかかる人もいます。"
+    ],
+    "redFlags": [
+      "けがをした際に「ブチッ」「バチン」という音や感覚があり、かかとの後ろやふくらはぎに突然激しい痛みが出た（アキレス腱断裂の可能性）",
+      "歩くこと、つま先立ちをすること、階段を上ることができない"
+    ],
+    "seeDoctorSoon": [
+      "ふくらはぎや足首に腫れやあざ（内出血）がある",
+      "痛みで気が遠くなる、めまいがする、または吐き気がする",
+      "2週間セルフケアをしても改善しない、または悪化している",
+      "足にしびれやチクチク感がある、または糖尿病がありかかとに痛みがある"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Heel pain",
+        "url": "https://www.nhs.uk/conditions/heel-pain/"
+      },
+      {
+        "title": "NHS Lanarkshire: Achilles Tendinopathy",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/achilles-tendinopathy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Achilles Tendinopathy",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/achilles-tendinopathy"
+    }
+  },
+  "bakers-cyst": {
+    "name": "ベーカー嚢腫（膝窩嚢腫）",
+    "symptomNotes": {
+      "knee-back-lump": "膝の裏側にある軟らかいしこりで、立つと分かりやすい",
+      "joint-pain": "膝や脚の痛み・突っ張り感があり、歩いた後に悪化する",
+      "stiffness": "膝がこわばって曲げにくい",
+      "leg-swelling": "嚢腫が破裂すると、ふくらはぎの痛みや腫れが急に強まることがある",
+      "knee-pain": "膝の裏側の軟らかいしこりを伴う膝の痛みや突っ張り感"
+    },
+    "signs": [
+      "膝の裏側に液体がたまってできる軟らかいしこりで、立っているときのほうが見つけやすくなります。",
+      "膝や脚の痛み、突っ張り感、こわばり、鈍痛があり、膝が曲げにくく音が鳴ることもあります。歩いた後に悪化しやすいのが特徴です。",
+      "成人では膝のけが、変形性膝関節症、関節リウマチ、痛風など別の膝のトラブルに伴って起こることが多く、35〜70歳に最も多くみられます。",
+      "嚢腫が破裂すると、数週間にわたり脚の痛みや腫れが普段より強くなります。ふくらはぎの痛みや腫れが急に悪化し、皮膚が赤くなったり暗くなったりして熱感がある場合は、脚の血栓（深部静脈血栓症）と症状が非常に似ており、見分けられるのは医師だけです。",
+      "自然に消えることもあれば、原因となる膝の病気を治療すると小さくなることもあります。完全に治るまでには数か月から数年かかることがあります。"
+    ],
+    "redFlags": [
+      "脚の痛みや腫れに加えて息切れや胸の痛みがある（血栓が肺に飛んだ肺塞栓症の可能性があり、命に関わるおそれがある）"
+    ],
+    "seeDoctorSoon": [
+      "脚の痛みや腫れが急に悪化した",
+      "脚に腫れ、あざ（内出血）、皮膚の熱感がある",
+      "脚の皮膚が赤くなったり暗くなったりしている（褐色や黒色の肌では分かりにくいことがある）",
+      "脚の腫れが硬くなったり軟らかくなったり変化している",
+      "体のどこかに原因の分からないしこりがある"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Baker's cyst",
+        "url": "https://www.nhs.uk/conditions/bakers-cyst/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Baker Cysts",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/baker-cysts"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/baker-cysts",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/bursa-muscle-and-tendon-disorders/popliteal-cysts"
+    }
+  },
+  "hamstring-injury": {
+    "name": "ハムストリングの肉離れ（太もも裏の損傷）",
+    "symptomNotes": {
+      "leg-pain": "運動中に突然起こる太もも裏の鋭い痛み",
+      "leg-swelling": "数時間以内に太もも裏に現れる腫れやあざ（内出血）"
+    },
+    "signs": [
+      "運動やスポーツ中に突然、太ももの裏側に鋭い痛みが起こります。重症の場合は「ブチッ」「バチン」という感覚や音がすることがあります。",
+      "太ももの裏側を押すと痛み、数時間以内に腫れやあざ（内出血）が現れます。",
+      "けがをした脚で立ったり歩いたりするのが難しくなります。",
+      "軽症なら数日で回復しますが、重症の場合は数週間から数か月、手術を受けた場合は術後数か月かかります。",
+      "体力不足、筋肉の疲労、ウォーミングアップ不足があると起こりやすくなります。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "痛みが非常に強い、または悪化している",
+      "腫れやあざ（内出血）が大きい、または悪化している",
+      "けがをした脚で立ったり歩いたりすると痛む",
+      "脚が非常にこわばる、または動かしにくい",
+      "セルフケアをしても改善しない",
+      "高熱がある、またはほてりや寒気・震えがある"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hamstring injury",
+        "url": "https://www.nhs.uk/conditions/hamstring-injury/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Hamstring Injury",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/hamstring-injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/hamstring-injury",
+      "professional": null
+    }
+  },
+  "shin-splints": {
+    "name": "シンスプリント（脛骨過労性骨膜炎）",
+    "symptomNotes": {
+      "leg-pain": "すねの前面に沿って押すと痛む痛みがあり、通常はランニングなどの運動後に起こる"
+    },
+    "signs": [
+      "すねの前面（脛骨）に沿って痛みがあり、触れたり押したりすると痛みます。",
+      "通常、ランニングやジャンプなどの運動によって脚に過度な負担がかかった後に起こります。",
+      "しばらく休んだ後に運動を再開したとき、硬い地面で走ったり跳んだりしたとき、正しくないフォームで走ったときなどに起こりやすくなります。",
+      "通常は数週間以内に改善します。回復するまでは水泳やヨガなど負担の少ない運動に切り替え、その後ゆっくり運動量を戻しましょう。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "痛みが強い",
+      "すねをけがした",
+      "セルフケアを試しても痛みが悪化している、または改善しない"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Shin splints",
+        "url": "https://www.nhs.uk/conditions/shin-splints/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shin Splints",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/shin-splints"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/shin-splints",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/shin-splints"
+    }
+  },
+  "meralgia-paraesthetica": {
+    "name": "外側大腿皮神経痛（太ももの神経圧迫）",
+    "symptomNotes": {
+      "leg-pain": "太ももの外側の皮膚の一部にしびれ・チクチク感・痛みがあり、その境目を指でなぞれるほどはっきりしている"
+    },
+    "signs": [
+      "太ももの外側に痛みを伴うしびれの範囲があり、境目がはっきりしていて指で輪郭をたどれます。",
+      "同じ範囲にチクチク・ピリピリしたしびれ感があり、強い不快感を伴うことがあります。",
+      "脚にこれ以外の症状はありません。",
+      "太もも外側の皮膚の感覚を伝える神経（外側大腿皮神経）が主に足の付け根（鼠径部）で圧迫されて起こります。最近の体重増加や妊娠が最も多い原因です。",
+      "命や健康に悪影響を及ぼす病気ではなく、多くの人は治療を必要としません。症状がしばらく続くこともありますが、痛みが気になるときは医師から内服薬を提案してもらえます。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS Borders Right Decisions: Meralgia paraesthetica",
+        "url": "https://rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/neurology/nerve-entrapment-syndromes/meralgia-paraesthetica"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "repetitive-strain-injury": {
+    "name": "反復運動過多損傷（RSI・使いすぎによる痛み）",
+    "symptomNotes": {
+      "arm-hand-pain": "肩・肘・前腕・手首・指の痛み（焼けるような痛み、鈍痛、ズキズキする痛みなど）",
+      "stiffness": "こわばり",
+      "numbness": "チクチク・ピリピリ感、またはしびれ",
+      "weakness": "力の入りにくさ（脱力感）"
+    },
+    "signs": [
+      "体の同じ部位を繰り返し同じように動かすことで起こる痛みで、肩、肘、前腕、手首、手、指によくみられます。",
+      "多くは徐々に始まり、焼けるような痛み、鈍痛、ズキズキする痛みのほか、こわばり、力の入りにくさ、チクチク感、しびれ、けいれん（つり）、腫れなどを伴うことがあります。",
+      "理美容、塗装・内装作業、パソコン入力、工場のライン作業、ラケットスポーツやゴルフ、仕事中の悪い姿勢、手持ちの電動工具などの仕事やスポーツと関連します。ただし反復作業が必ず原因になるわけではなく、加齢やその他の要因も関係します。",
+      "多くの人は治療を受けなくても改善します。痛む部位を数日以上休ませ続けるとさらに硬く弱くなるため避け、作業方法や作業時間の調整について職場に相談してください。"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "症状が治まらない、または悪化している"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Repetitive strain injury (RSI)",
+        "url": "https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "cellulitis": {
+    "name": "蜂窩織炎",
+    "symptomNotes": {
+      "red-swollen-skin": "皮膚の一部が痛く、熱感や腫れ、押したときの痛みがあり、多くはすね（下腿）に起こる",
+      "fever": "発熱または寒気",
+      "rash-blisters": "腫れた皮膚に水ぶくれができることがある"
+    },
+    "signs": [
+      "皮膚の一部が痛く、熱感や腫れ、押したときの痛みがあります。通常は赤く見えますが、褐色や黒色の肌では分かりにくいことがあります。",
+      "最も多い部位はすね（下腿）で、手・指・足（特に水虫がある場合の足指の近く）にも起こります。目の周りに起こることはまれですが、非常に重症になりやすいです。",
+      "皮膚に水ぶくれができることがあり、発熱や寒気、リンパ節の腫れや痛みなど、インフルエンザにかかったような体調不良を伴うこともあります。",
+      "虫刺され、切り傷、乾燥によるひび割れなど、気づかないほど小さな皮膚の傷から細菌が皮膚の深い層に入り込んで起こります。人から人へはうつりません。",
+      "肥満などによる手足の血行不良、体を動かしにくい状態、抗がん剤治療や糖尿病などによる免疫力の低下、リンパ浮腫、薬物の注射、手術の傷、過去に蜂窩織炎を起こしたことがある場合などに発症しやすくなります。",
+      "抗菌薬（抗生物質）による治療が必要です。治療開始後最初の48時間は症状がいったん悪化してから改善することがあり、多くは7〜10日で回復します。治療せずに放置すると、感染が血液や筋肉、骨に広がることがあります。"
+    ],
+    "redFlags": [
+      "高熱がある、またはほてり・寒気・震えがある",
+      "脈が速い、または呼吸が速い",
+      "皮膚に紫色の斑点がある（褐色や黒色の肌では分かりにくいことがある）",
+      "めまいがする、または気が遠くなる",
+      "意識が混乱している、または今いる場所が分からない",
+      "皮膚が冷たく汗ばんでいる、または青白い",
+      "反応がない、または意識を失う"
+    ],
+    "seeDoctorSoon": [
+      "皮膚の一部が痛く、熱感や腫れがある",
+      "抗菌薬（抗生物質）を飲み始めて2〜3日たっても改善しない"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cellulitis",
+        "url": "https://www.nhs.uk/conditions/cellulitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cellulitis",
+        "url": "https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/bacterial-skin-infections/cellulitis"
+    }
+  }
+}

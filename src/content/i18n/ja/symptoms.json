@@ -1,0 +1,978 @@
+{
+  "headache": {
+    "name": "頭痛",
+    "aliases": [
+      "頭が痛い",
+      "ずきずき頭が痛い",
+      "片頭痛",
+      "偏頭痛",
+      "こめかみが痛い",
+      "頭が重い",
+      "後頭部が痛い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/overview-of-headache"
+  },
+  "chest-pain": {
+    "name": "胸の痛み（胸痛）",
+    "aliases": [
+      "胸が痛い",
+      "胸痛",
+      "心臓が痛い",
+      "胸の真ん中が痛い",
+      "左胸が痛い",
+      "胸がチクチクする"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/chest-pain"
+  },
+  "epigastric-pain": {
+    "name": "みぞおちの痛み（上腹部痛）",
+    "aliases": [
+      "胃が痛い",
+      "胃痛",
+      "みぞおちが痛い",
+      "お腹の上のほうが痛い",
+      "腹痛",
+      "おなかが痛い"
+    ]
+  },
+  "ruq-pain": {
+    "name": "右上腹部の痛み",
+    "aliases": [
+      "お腹の右上が痛い",
+      "右の肋骨の下が痛い",
+      "右あばらの下が痛い",
+      "肝臓のあたりが痛い",
+      "腹痛",
+      "おなかが痛い"
+    ]
+  },
+  "periumbilical-pain": {
+    "name": "おへその周りの痛み",
+    "aliases": [
+      "へその周りが痛い",
+      "おへそが痛い",
+      "お腹の真ん中が痛い",
+      "腹痛",
+      "おなかが痛い"
+    ]
+  },
+  "rlq-pain": {
+    "name": "右下腹部の痛み",
+    "aliases": [
+      "お腹の右下が痛い",
+      "右下腹が痛い",
+      "盲腸のあたりが痛い",
+      "右の下腹が痛い",
+      "腹痛",
+      "おなかが痛い"
+    ],
+    "safety": {
+      "redFlags": [
+        "妊娠の可能性がある場合（検査前や確信がない場合も含む）に下腹部の片側が痛むとき、特に性器出血・めまい・失神を伴うときは、今すぐ救急外来を受診してください。子宮以外の場所に妊娠する異所性妊娠（子宮外妊娠）の可能性があります",
+        "下腹部の片側に突然の激しい痛みがあり嘔吐を伴うときは、卵巣がねじれる卵巣茎捻転の可能性があり緊急事態です。今すぐ救急外来を受診してください"
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "lower-abdominal-pain": {
+    "name": "下腹部の痛み",
+    "aliases": [
+      "下腹が痛い",
+      "下腹部痛",
+      "おへその下が痛い",
+      "お腹の下のほうが痛い",
+      "骨盤のあたりが痛い",
+      "腹痛",
+      "おなかが痛い"
+    ],
+    "safety": {
+      "redFlags": [
+        "妊娠の可能性がある場合（検査前や確信がない場合も含む）に下腹部の片側が痛むとき、特に性器出血・めまい・失神を伴うときは、今すぐ救急外来を受診してください。子宮以外の場所に妊娠する異所性妊娠（子宮外妊娠）の可能性があります",
+        "下腹部の片側に突然の激しい痛みがあり嘔吐を伴うときは、卵巣がねじれる卵巣茎捻転の可能性があり緊急事態です。今すぐ救急外来を受診してください"
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "flank-pain": {
+    "name": "わき腹の痛み（側腹部痛）",
+    "aliases": [
+      "わき腹が痛い",
+      "脇腹が痛い",
+      "横腹が痛い",
+      "腎臓のあたりが痛い",
+      "腰の横が痛い",
+      "背中から下腹にかけて痛い"
+    ]
+  },
+  "low-back-pain": {
+    "name": "腰痛",
+    "aliases": [
+      "腰が痛い",
+      "ぎっくり腰",
+      "腰が重い",
+      "腰がだるい",
+      "背中の下のほうが痛い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+  },
+  "upper-back-pain": {
+    "name": "背中の痛み",
+    "aliases": [
+      "背中が痛い",
+      "肩甲骨の間が痛い",
+      "背中の真ん中が痛い",
+      "背部痛",
+      "肩甲骨の下が痛い"
+    ]
+  },
+  "neck-pain": {
+    "name": "首の痛み",
+    "aliases": [
+      "首が痛い",
+      "寝違え",
+      "首こり",
+      "首の後ろが痛い",
+      "首が回らない",
+      "首筋が痛い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/neck-pain"
+  },
+  "shoulder-pain": {
+    "name": "肩の痛み",
+    "aliases": [
+      "肩が痛い",
+      "五十肩",
+      "四十肩",
+      "肩が上がらない",
+      "肩こり",
+      "肩関節が痛い"
+    ]
+  },
+  "arm-hand-pain": {
+    "name": "腕・手の痛み",
+    "aliases": [
+      "腕が痛い",
+      "手が痛い",
+      "ひじが痛い",
+      "手首が痛い",
+      "指が痛い",
+      "左腕が痛い",
+      "二の腕が痛い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
+  },
+  "leg-pain": {
+    "name": "脚の痛み",
+    "aliases": [
+      "足が痛い",
+      "太ももの裏が痛い",
+      "ふくらはぎが痛い",
+      "お尻から足にかけて痛い",
+      "坐骨神経痛",
+      "太ももの外側がしびれる",
+      "すねが痛い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
+  },
+  "joint-pain": {
+    "name": "関節の痛み",
+    "aliases": [
+      "関節が痛い",
+      "関節痛",
+      "節々が痛い",
+      "足の親指の付け根が痛い",
+      "指の関節が痛い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/symptoms-of-musculoskeletal-disorders/joint-pain-single-joint"
+  },
+  "foot-pain": {
+    "name": "足の痛み",
+    "aliases": [
+      "足が痛い",
+      "足の裏が痛い",
+      "足底が痛い",
+      "朝一歩目が痛い",
+      "足の甲が痛い"
+    ]
+  },
+  "face-pain": {
+    "name": "顔の痛み",
+    "aliases": [
+      "顔が痛い",
+      "顔面痛",
+      "頬が痛い",
+      "ほっぺたが痛い",
+      "あごが痛い",
+      "頬骨が痛い"
+    ]
+  },
+  "skin-band-pain": {
+    "name": "体の片側の皮膚の帯状の痛み",
+    "aliases": [
+      "皮膚がピリピリ痛い",
+      "肌がヒリヒリする",
+      "服が擦れると痛い",
+      "帯状疱疹の痛み",
+      "体の片側だけ痛い",
+      "わき腹の皮膚が痛い"
+    ]
+  },
+  "menstrual-pain": {
+    "name": "生理痛（月経痛）",
+    "aliases": [
+      "生理痛がひどい",
+      "月経痛",
+      "生理でお腹が痛い",
+      "生理中の下腹部痛",
+      "生理が重い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-vaginal-bleeding/menstrual-cramps",
+    "safety": {
+      "redFlags": [
+        "妊娠の可能性がある場合（検査前や確信がない場合も含む）に下腹部の片側が痛むとき、特に性器出血・めまい・失神を伴うときは、今すぐ救急外来を受診してください。子宮以外の場所に妊娠する異所性妊娠（子宮外妊娠）の可能性があります",
+        "下腹部の片側に突然の激しい痛みがあり嘔吐を伴うときは、卵巣がねじれる卵巣茎捻転の可能性があり緊急事態です。今すぐ救急外来を受診してください"
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "body-aches": {
+    "name": "全身の痛み・筋肉痛",
+    "aliases": [
+      "体中が痛い",
+      "節々が痛い",
+      "筋肉痛",
+      "体がだるくて痛い",
+      "全身がうずく"
+    ]
+  },
+  "fever": {
+    "name": "発熱",
+    "aliases": [
+      "熱がある",
+      "熱が出た",
+      "高熱",
+      "微熱",
+      "寒気",
+      "悪寒",
+      "体が熱い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/infections/biology-of-infectious-disease/fever-in-adults"
+  },
+  "fatigue": {
+    "name": "だるさ（倦怠感）",
+    "aliases": [
+      "体がだるい",
+      "疲れやすい",
+      "疲れが取れない",
+      "倦怠感",
+      "しんどい",
+      "力が出ない",
+      "ぐったりする"
+    ]
+  },
+  "sweating": {
+    "name": "多汗・冷や汗",
+    "aliases": [
+      "汗をかきやすい",
+      "冷や汗",
+      "寝汗",
+      "汗が止まらない",
+      "暑がり",
+      "ほてり"
+    ]
+  },
+  "dizziness": {
+    "name": "めまい・ふらつき",
+    "aliases": [
+      "めまい",
+      "ふらつく",
+      "立ちくらみ",
+      "頭がくらくらする",
+      "ふわふわする",
+      "頭が重い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/dizziness-and-vertigo"
+  },
+  "vertigo": {
+    "name": "回転性のめまい",
+    "aliases": [
+      "ぐるぐる回るめまい",
+      "天井が回る",
+      "寝返りでめまい",
+      "起き上がると回る",
+      "良性発作性頭位めまい症"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/dizziness-and-vertigo"
+  },
+  "fainting": {
+    "name": "失神・気を失う",
+    "aliases": [
+      "気を失った",
+      "倒れた",
+      "目の前が真っ暗になった",
+      "意識を失った",
+      "脳貧血",
+      "失神"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/fainting"
+  },
+  "confusion": {
+    "name": "急な意識の混乱",
+    "aliases": [
+      "意識がもうろうとする",
+      "つじつまが合わない",
+      "意味不明なことを言う",
+      "呼びかけても反応しない",
+      "せん妄",
+      "見当識障害"
+    ]
+  },
+  "weight-loss": {
+    "name": "意図しない体重減少",
+    "aliases": [
+      "原因不明の体重減少",
+      "急に痩せた",
+      "体重が減る",
+      "食べてないのに痩せる",
+      "ダイエットしていないのに痩せた",
+      "体重減少"
+    ]
+  },
+  "thirst": {
+    "name": "強い喉の渇き",
+    "aliases": [
+      "喉が渇く",
+      "口が渇く",
+      "水をたくさん飲む",
+      "口渇",
+      "異常に喉が渇く"
+    ]
+  },
+  "cough": {
+    "name": "咳",
+    "aliases": [
+      "せき",
+      "痰が絡む",
+      "空咳",
+      "咳が止まらない",
+      "黄色い痰",
+      "ゴホゴホする"
+    ],
+    "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/cough-in-adults"
+  },
+  "shortness-of-breath": {
+    "name": "息切れ・息苦しさ",
+    "aliases": [
+      "息苦しい",
+      "息切れ",
+      "息が吸えない",
+      "呼吸が苦しい",
+      "ゼーゼーする",
+      "階段で息が切れる"
+    ],
+    "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/shortness-of-breath"
+  },
+  "wheezing": {
+    "name": "喘鳴（ゼーゼー・ヒューヒュー）",
+    "aliases": [
+      "ゼーゼーする",
+      "ヒューヒュー音がする",
+      "息を吐くと音がする",
+      "喘鳴",
+      "のどが鳴る"
+    ],
+    "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/wheezing"
+  },
+  "chest-tightness": {
+    "name": "胸の圧迫感・苦しさ",
+    "aliases": [
+      "胸が苦しい",
+      "胸が締め付けられる",
+      "胸が重い",
+      "胸がつまる感じ",
+      "胸の違和感"
+    ]
+  },
+  "palpitations": {
+    "name": "動悸",
+    "aliases": [
+      "どうき",
+      "心臓がドキドキする",
+      "脈が速い",
+      "脈が飛ぶ",
+      "脈が乱れる",
+      "心臓がバクバクする"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/palpitations"
+  },
+  "nausea-vomiting": {
+    "name": "吐き気・嘔吐",
+    "aliases": [
+      "吐き気",
+      "気持ち悪い",
+      "吐いた",
+      "嘔吐",
+      "むかむかする",
+      "えずく"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/nausea-and-vomiting-in-adults"
+  },
+  "heartburn": {
+    "name": "胸やけ・呑酸（酸っぱい液が上がる）",
+    "aliases": [
+      "胸やけ",
+      "胸焼け",
+      "胃酸がこみ上げる",
+      "酸っぱい液が上がる",
+      "胃もたれ",
+      "呑酸"
+    ]
+  },
+  "bloating": {
+    "name": "お腹の張り（膨満感）",
+    "aliases": [
+      "お腹が張る",
+      "ガスがたまる",
+      "胃もたれ",
+      "少し食べただけで満腹",
+      "げっぷが多い",
+      "腹部膨満感"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion"
+  },
+  "appetite-loss": {
+    "name": "食欲不振",
+    "aliases": [
+      "食欲がない",
+      "食べられない",
+      "お腹がすかない",
+      "ご飯が食べたくない",
+      "食欲低下"
+    ]
+  },
+  "diarrhea": {
+    "name": "下痢",
+    "aliases": [
+      "げり",
+      "軟便",
+      "水っぽい便",
+      "お腹を下す",
+      "お腹を壊した",
+      "ゆるい便"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/diarrhea-in-adults"
+  },
+  "constipation": {
+    "name": "便秘",
+    "aliases": [
+      "べんぴ",
+      "うんちが出ない",
+      "便が硬い",
+      "排便しにくい",
+      "お通じがない"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults"
+  },
+  "gi-bleeding": {
+    "name": "吐血・黒い便（タール便）",
+    "aliases": [
+      "血を吐いた",
+      "黒い便",
+      "タール便",
+      "血便",
+      "便に血が混じる",
+      "コーヒーの残りかすのような嘔吐"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-bleeding/gastrointestinal-bleeding"
+  },
+  "difficulty-swallowing": {
+    "name": "飲み込みにくさ（嚥下困難）",
+    "aliases": [
+      "飲み込みにくい",
+      "食べ物が引っかかる",
+      "のどにつかえる",
+      "飲み込めない",
+      "嚥下障害"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/difficulty-swallowing"
+  },
+  "painful-urination": {
+    "name": "排尿痛",
+    "aliases": [
+      "おしっこが痛い",
+      "尿をするときしみる",
+      "排尿時にヒリヒリする",
+      "尿道が痛い",
+      "残尿感"
+    ]
+  },
+  "frequent-urination": {
+    "name": "頻尿",
+    "aliases": [
+      "トイレが近い",
+      "おしっこが近い",
+      "夜間頻尿",
+      "何度もトイレに行く",
+      "尿意切迫",
+      "尿の量が多い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/symptoms-of-kidney-and-urinary-tract-disorders/excessive-or-frequent-urination"
+  },
+  "urine-change": {
+    "name": "尿の濁り・血尿",
+    "aliases": [
+      "血尿",
+      "おしっこに血が混じる",
+      "尿が赤い",
+      "ピンク色の尿",
+      "尿が濁る",
+      "尿の色が濃い",
+      "茶色い尿"
+    ],
+    "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/symptoms-of-kidney-and-urinary-tract-disorders/blood-in-urine"
+  },
+  "bladder-bowel-control": {
+    "name": "尿や便が出ない・漏れてしまう",
+    "aliases": [
+      "尿漏れ",
+      "失禁",
+      "おしっこが出ない",
+      "尿閉",
+      "便漏れ",
+      "尿を我慢できない",
+      "排尿障害"
+    ],
+    "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/disorders-of-urination/urinary-incontinence-in-adults"
+  },
+  "blurred-vision": {
+    "name": "目のかすみ・視界の異常",
+    "aliases": [
+      "目がかすむ",
+      "視界がぼやける",
+      "急に見えなくなった",
+      "光がチカチカする",
+      "物が二重に見える",
+      "複視"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/vision-blurred"
+  },
+  "red-eye": {
+    "name": "目の充血",
+    "aliases": [
+      "目が赤い",
+      "充血",
+      "白目が赤い",
+      "結膜炎"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eye-redness"
+  },
+  "eye-pain": {
+    "name": "目の痛み",
+    "aliases": [
+      "目が痛い",
+      "目の奥が痛い",
+      "目の周りが痛い",
+      "眼球が痛い",
+      "眼痛"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eye-pain"
+  },
+  "eye-irritation": {
+    "name": "目のかゆみ・乾き・涙目",
+    "aliases": [
+      "目がかゆい",
+      "目が乾く",
+      "ドライアイ",
+      "涙が止まらない",
+      "目がゴロゴロする",
+      "目やに"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eyes-watery"
+  },
+  "ear-pain": {
+    "name": "耳の痛み",
+    "aliases": [
+      "耳が痛い",
+      "耳の奥が痛い",
+      "耳の後ろが痛い",
+      "耳だれ",
+      "耳から膿が出る"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/earache"
+  },
+  "hearing-loss": {
+    "name": "聞こえにくさ・耳の詰まり感",
+    "aliases": [
+      "耳が聞こえにくい",
+      "難聴",
+      "音がこもる",
+      "耳が詰まった感じ",
+      "耳閉感",
+      "耳がぼーっとする"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/hearing-loss-and-deafness/hearing-loss"
+  },
+  "sore-throat": {
+    "name": "のどの痛み",
+    "aliases": [
+      "のどが痛い",
+      "喉が痛い",
+      "咽頭痛",
+      "飲み込むとのどが痛い",
+      "のどがイガイガする",
+      "声がかすれる"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/sore-throat"
+  },
+  "nasal-congestion": {
+    "name": "鼻づまり・鼻水",
+    "aliases": [
+      "鼻水",
+      "鼻づまり",
+      "くしゃみ",
+      "黄色い鼻水",
+      "鼻が通らない",
+      "鼻閉"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/nasal-congestion-and-discharge"
+  },
+  "smell-taste-loss": {
+    "name": "嗅覚・味覚の低下",
+    "aliases": [
+      "においがわからない",
+      "味がしない",
+      "味覚障害",
+      "嗅覚障害",
+      "食べ物の味が薄い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/loss-of-smell"
+  },
+  "facial-droop": {
+    "name": "顔の片側が動かない・下がる",
+    "aliases": [
+      "口角が下がる",
+      "顔がゆがむ",
+      "顔面麻痺",
+      "顔の片側が麻痺",
+      "片目が閉じられない",
+      "よだれが垂れる"
+    ]
+  },
+  "slurred-speech": {
+    "name": "ろれつが回らない",
+    "aliases": [
+      "話しにくい",
+      "言葉が出ない",
+      "舌がもつれる",
+      "構音障害",
+      "失語",
+      "うまくしゃべれない"
+    ]
+  },
+  "neck-swelling": {
+    "name": "首の腫れ・しこり",
+    "aliases": [
+      "首にしこり",
+      "首が腫れている",
+      "リンパが腫れた",
+      "のど元が腫れる",
+      "甲状腺の腫れ"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/neck-lump"
+  },
+  "rash-blisters": {
+    "name": "発疹・水ぶくれ",
+    "aliases": [
+      "ぶつぶつ",
+      "赤い発疹",
+      "水ぶくれ",
+      "水疱",
+      "湿疹",
+      "皮膚に赤い斑点"
+    ]
+  },
+  "itching": {
+    "name": "皮膚のかゆみ",
+    "aliases": [
+      "肌がかゆい",
+      "体中がかゆい",
+      "かゆみ",
+      "デリケートゾーンのかゆみ",
+      "陰部のかゆみ"
+    ],
+    "msd": "https://www.msdmanuals.com/home/skin-disorders/itching-and-dermatitis/itching"
+  },
+  "jaundice": {
+    "name": "皮膚や白目が黄色い（黄疸）",
+    "aliases": [
+      "黄疸",
+      "白目が黄色い",
+      "肌が黄色い",
+      "顔が黄色っぽい",
+      "目が黄色い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/manifestations-of-liver-disease/jaundice-in-adults"
+  },
+  "pale-skin": {
+    "name": "顔色が悪い・青白い",
+    "aliases": [
+      "顔色が悪い",
+      "青白い",
+      "唇が白い",
+      "顔面蒼白",
+      "血色がない"
+    ]
+  },
+  "leg-swelling": {
+    "name": "脚のむくみ・腫れ",
+    "aliases": [
+      "足がむくむ",
+      "むくみ",
+      "足首が腫れる",
+      "ふくらはぎが腫れる",
+      "片足だけ腫れる",
+      "足がパンパン",
+      "浮腫"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/swelling"
+  },
+  "joint-swelling": {
+    "name": "関節の赤み・腫れ",
+    "aliases": [
+      "関節が腫れている",
+      "関節が赤くて熱い",
+      "ひざが腫れた",
+      "足の親指が腫れて痛い",
+      "関節に水がたまる"
+    ]
+  },
+  "stiffness": {
+    "name": "こわばり・動かしにくさ",
+    "aliases": [
+      "関節のこわばり",
+      "朝のこわばり",
+      "腕が上がらない",
+      "首が回らない",
+      "腰が固まる",
+      "動かしにくい"
+    ]
+  },
+  "numbness": {
+    "name": "手足のしびれ・ピリピリ感",
+    "aliases": [
+      "手がしびれる",
+      "足がしびれる",
+      "しびれ",
+      "ピリピリする",
+      "ジンジンする",
+      "感覚が鈍い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/numbness"
+  },
+  "weakness": {
+    "name": "手足の力の入りにくさ（脱力）",
+    "aliases": [
+      "力が入らない",
+      "握力が落ちた",
+      "足に力が入らない",
+      "物を落とす",
+      "片側の手足が動かない",
+      "脱力感"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/weakness"
+  },
+  "snoring": {
+    "name": "いびき・睡眠中の呼吸停止",
+    "aliases": [
+      "いびきが大きい",
+      "いびき",
+      "寝ている間に息が止まる",
+      "息苦しくて目が覚める",
+      "無呼吸"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/snoring"
+  },
+  "daytime-sleepiness": {
+    "name": "日中の強い眠気",
+    "aliases": [
+      "昼間すごく眠い",
+      "居眠りしてしまう",
+      "眠気が取れない",
+      "いつも眠い",
+      "日中眠い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+  },
+  "poor-sleep": {
+    "name": "眠れない・睡眠の質の低下",
+    "aliases": [
+      "不眠",
+      "寝つきが悪い",
+      "夜中に目が覚める",
+      "痛みで目が覚める",
+      "熟睡できない",
+      "中途覚醒"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+  },
+  "breast-pain": {
+    "name": "乳房の痛み",
+    "aliases": [
+      "おっぱいが痛い",
+      "胸が張って痛い",
+      "乳首が痛い",
+      "乳房の腫れ",
+      "授乳中に胸が痛い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/women-s-health-issues/breast-disorders/breast-pain"
+  },
+  "tailbone-pain": {
+    "name": "尾てい骨の痛み",
+    "aliases": [
+      "尾骨が痛い",
+      "尾てい骨が痛い",
+      "座るとお尻の骨が痛い",
+      "お尻の割れ目の上が痛い"
+    ]
+  },
+  "luq-pain": {
+    "name": "左上腹部の痛み",
+    "aliases": [
+      "お腹の左上が痛い",
+      "左の肋骨の下が痛い",
+      "左あばらの下が痛い",
+      "脾臓のあたりが痛い",
+      "腹痛",
+      "おなかが痛い"
+    ]
+  },
+  "groin-lump": {
+    "name": "足の付け根のふくらみ・しこり",
+    "aliases": [
+      "そけい部のしこり",
+      "足の付け根が膨らむ",
+      "脱腸",
+      "鼠径ヘルニア",
+      "コマネチのあたりが腫れる"
+    ]
+  },
+  "testicle-pain": {
+    "name": "精巣（睾丸）の痛み",
+    "aliases": [
+      "睾丸が痛い",
+      "たまが痛い",
+      "金玉が痛い",
+      "陰嚢が痛い",
+      "精巣が腫れて痛い"
+    ],
+    "msd": "https://www.msdmanuals.com/home/men-s-health-issues/men-s-health-symptoms/scrotal-pain"
+  },
+  "hip-pain": {
+    "name": "股関節の痛み",
+    "aliases": [
+      "股関節が痛い",
+      "腰の外側が痛い",
+      "横向きに寝ると股関節が痛い",
+      "太ももの付け根の外側が痛い"
+    ]
+  },
+  "knee-back-lump": {
+    "name": "ひざの裏のふくらみ・しこり",
+    "aliases": [
+      "膝の裏が腫れている",
+      "ひざ裏にしこり",
+      "膝裏の膨らみ",
+      "ベーカー嚢腫"
+    ]
+  },
+  "red-swollen-skin": {
+    "name": "皮膚の赤み・熱感・腫れ",
+    "aliases": [
+      "皮膚が赤く腫れて熱い",
+      "足が赤く腫れて痛い",
+      "傷の周りが赤く腫れる",
+      "蜂窩織炎"
+    ]
+  },
+  "llq-pain": {
+    "name": "左下腹部の痛み",
+    "aliases": [
+      "お腹の左下が痛い",
+      "左下腹が痛い",
+      "左の下腹が痛い",
+      "腹痛",
+      "おなかが痛い"
+    ],
+    "safety": {
+      "redFlags": [
+        "妊娠の可能性がある場合（検査前や確信がない場合も含む）に下腹部の片側が痛むとき、特に性器出血・めまい・失神を伴うときは、今すぐ救急外来を受診してください。子宮以外の場所に妊娠する異所性妊娠（子宮外妊娠）の可能性があります",
+        "下腹部の片側に突然の激しい痛みがあり嘔吐を伴うときは、卵巣がねじれる卵巣茎捻転の可能性があり緊急事態です。今すぐ救急外来を受診してください"
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "knee-pain": {
+    "name": "ひざの痛み",
+    "aliases": [
+      "膝が痛い",
+      "ひざが痛い",
+      "ひざ関節痛",
+      "階段でひざが痛い",
+      "しゃがむとひざが痛い"
+    ]
+  },
+  "heel-pain": {
+    "name": "かかとの痛み",
+    "aliases": [
+      "かかとが痛い",
+      "朝起きてかかとが痛い",
+      "かかとの後ろが痛い",
+      "アキレス腱が痛い"
+    ]
+  },
+  "groin-pain": {
+    "name": "足の付け根（そけい部）の痛み",
+    "aliases": [
+      "足の付け根が痛い",
+      "そけい部が痛い",
+      "鼠径部痛",
+      "歩くと足の付け根が痛い"
+    ]
+  }
+}

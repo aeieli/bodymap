@@ -94,7 +94,7 @@ export const LOCALES: Readonly<Record<Locale, LocaleInfo>> = {
   },
   ja: {
     code: 'ja',
-    enabled: false,
+    enabled: true,
     tag: 'ja',
     ogLocale: 'ja_JP',
     native: '日本語',
