@@ -1,0 +1,278 @@
+{
+  "physical-exam": {
+    "name": "Examen clinique",
+    "plain": "Le médecin vous pose des questions sur vos symptômes. Il observe la zone touchée, l’écoute, appuie dessus et la fait bouger. Il peut ainsi évaluer de nombreux problèmes, parfois sans examen avec un appareil."
+  },
+  "blood-routine": {
+    "name": "Numération formule sanguine (NFS, FSC)",
+    "plain": "On prélève un tube de sang pour compter vos globules rouges, vos globules blancs et vos plaquettes et rechercher une infection ou une anémie."
+  },
+  "blood-biochemistry": {
+    "name": "Bilan sanguin (biochimie sanguine)",
+    "plain": "On prélève un tube de sang pour vérifier le fonctionnement du foie et des reins, les graisses dans le sang (lipides), les électrolytes et d’autres marqueurs."
+  },
+  "blood-glucose": {
+    "name": "Glycémie et HbA1c",
+    "plain": "On mesure le sucre dans le sang à partir d’une prise de sang faite à jeun ou après une boisson sucrée. L’HbA1c indique la glycémie moyenne des 2 à 3 derniers mois."
+  },
+  "uric-acid": {
+    "name": "Dosage de l’acide urique",
+    "plain": "Une prise de sang mesure l’acide urique. Un taux qui reste élevé longtemps est à l’origine de la goutte."
+  },
+  "iron-studies": {
+    "name": "Ferritine et fer dans le sang",
+    "plain": "Une prise de sang permet de voir si les réserves de fer sont suffisantes et si une anémie est due à un manque de fer."
+  },
+  "thyroid-function": {
+    "name": "Bilan de la thyroïde (TSH)",
+    "plain": "Une prise de sang mesure les hormones thyroïdiennes et la thyréostimuline (TSH) pour voir si votre thyroïde fonctionne trop ou pas assez."
+  },
+  "troponin": {
+    "name": "Dosage de la troponine",
+    "plain": "La prise de sang recherche une protéine libérée dans le sang quand le muscle du cœur est abîmé. Elle aide à savoir si vous faites un infarctus. On la répète souvent quelques heures plus tard."
+  },
+  "d-dimer": {
+    "name": "Dosage des D-dimères",
+    "plain": "Cette prise de sang indique si des caillots se forment et se défont dans le corps. Un résultat normal rend la présence d’un caillot très peu probable."
+  },
+  "amylase-lipase": {
+    "name": "Dosage de l’amylase et de la lipase",
+    "plain": "Une prise de sang mesure des enzymes digestives fabriquées par le pancréas. Leur taux augmente fortement quand le pancréas est enflammé."
+  },
+  "urine-routine": {
+    "name": "Analyse d’urine",
+    "plain": "Vous donnez un petit échantillon d’urine dans lequel on recherche des globules blancs, des globules rouges, des protéines et du sucre."
+  },
+  "urine-culture": {
+    "name": "Culture d’urine (ECBU)",
+    "plain": "Le laboratoire fait pousser les bactéries présentes dans vos urines pour savoir de quel type elles sont et quels antibiotiques agissent contre elles."
+  },
+  "stool-test": {
+    "name": "Analyse de selles et recherche de sang caché",
+    "plain": "Vous donnez un petit échantillon de selles. On y recherche du sang en quantité trop faible pour être visible et des signes d’infection."
+  },
+  "throat-swab": {
+    "name": "Prélèvement de gorge",
+    "plain": "On frotte doucement un écouvillon au fond de votre gorge. L’échantillon sert à rechercher des streptocoques, des virus de la grippe ou d’autres microbes."
+  },
+  "ecg": {
+    "name": "Électrocardiogramme (ECG)",
+    "plain": "On colle des électrodes sur votre poitrine, vos bras et vos jambes. L’appareil enregistre l’activité électrique du cœur pendant quelques minutes pour vérifier son rythme et voir si le muscle cardiaque manque de sang."
+  },
+  "holter": {
+    "name": "Holter cardiaque (ECG sur 24 h)",
+    "plain": "Vous portez un petit enregistreur pendant 1 ou plusieurs jours pour repérer des troubles du rythme cardiaque qui surviennent par moments."
+  },
+  "exercise-ecg": {
+    "name": "Épreuve d’effort (ECG d’effort)",
+    "plain": "Vous marchez sur un tapis roulant ou pédalez sur un vélo fixe pendant que l’effort augmente progressivement. Un ECG sert à voir si le muscle du cœur manque de sang à l’effort."
+  },
+  "echocardiography": {
+    "name": "Échographie du cœur (échocardiographie)",
+    "plain": "L’échographie montre la taille du cœur, ses valves et la force avec laquelle il pompe le sang."
+  },
+  "coronary-cta": {
+    "name": "Scanner des coronaires (coroscanner)",
+    "plain": "On injecte un produit de contraste dans une veine avant de faire un scanner. Le médecin regarde si les artères qui apportent le sang au cœur (coronaires) sont rétrécies."
+  },
+  "coronary-angiography": {
+    "name": "Coronarographie",
+    "plain": "On fait remonter un tube fin (cathéter) depuis une artère du poignet ou de l’aine jusqu’au cœur. On injecte un produit de contraste et on prend des images aux rayons X. Si besoin, on peut poser un stent pendant le même examen."
+  },
+  "office-bp": {
+    "name": "Mesure de la tension au cabinet et à domicile",
+    "plain": "On mesure votre tension plusieurs fois sur plusieurs jours, au cabinet et à la maison. La moyenne aide à savoir si vous faites de l’hypertension."
+  },
+  "ambulatory-bp": {
+    "name": "Mesure de la tension sur 24 h (MAPA)",
+    "plain": "Vous portez toute une journée un brassard qui se gonfle tout seul. Il enregistre votre tension de jour comme de nuit."
+  },
+  "leg-vein-ultrasound": {
+    "name": "Échographie des veines des jambes",
+    "plain": "Cette échographie recherche des caillots de sang dans les veines profondes des jambes."
+  },
+  "aortic-cta": {
+    "name": "Angioscanner de l’aorte",
+    "plain": "On injecte un produit de contraste dans une veine avant de faire un scanner pour voir si la paroi de l’aorte s’est déchirée et jusqu’où."
+  },
+  "chest-xray": {
+    "name": "Radiographie du thorax (radio des poumons)",
+    "plain": "On prend une image de la poitrine aux rayons X pour rechercher une inflammation ou du liquide dans les poumons et voir si le cœur est plus gros que la normale."
+  },
+  "chest-ct": {
+    "name": "Scanner du thorax (scanner thoracique)",
+    "plain": "Le scanner prend des images en coupes fines de la poitrine. Il montre plus de détails qu’une radiographie du thorax."
+  },
+  "spirometry": {
+    "name": "Test du souffle (spirométrie)",
+    "plain": "Vous soufflez fort dans un appareil qui mesure la quantité d’air que vous pouvez expirer et à quelle vitesse. On le fait souvent avant et après avoir inhalé un médicament qui ouvre les voies respiratoires."
+  },
+  "feno": {
+    "name": "Test FeNO (monoxyde d’azote expiré)",
+    "plain": "Vous soufflez de façon régulière dans un appareil qui mesure l’importance de l’inflammation allergique dans vos voies respiratoires."
+  },
+  "gastroscopy": {
+    "name": "Gastroscopie (endoscopie digestive haute)",
+    "plain": "On passe un tube souple muni d’une caméra par la bouche pour voir l’œsophage, l’estomac et le duodénum, la première partie de l’intestin grêle. On peut prélever un petit morceau de tissu pour l’analyser."
+  },
+  "colonoscopy": {
+    "name": "Coloscopie",
+    "plain": "On introduit un tube souple muni d’une caméra par l’anus pour examiner tout le gros intestin. On peut en même temps prélever du tissu ou retirer des polypes."
+  },
+  "h-pylori-breath-test": {
+    "name": "Test respiratoire pour Helicobacter pylori",
+    "plain": "Vous buvez ou avalez une petite dose d’une substance de test, attendez un peu, puis soufflez dans un sac. L’examen indique si la bactérie H. pylori est présente dans l’estomac."
+  },
+  "ph-monitoring": {
+    "name": "Mesure du reflux sur 24 h (pH-métrie)",
+    "plain": "On passe un tube fin par le nez jusque dans l’œsophage et on l’y laisse une journée. Il enregistre la fréquence et la durée des remontées acides."
+  },
+  "abdominal-ultrasound": {
+    "name": "Échographie abdominale",
+    "plain": "Elle permet d’examiner le foie, la vésicule biliaire, le pancréas, la rate et d’autres organes du ventre. C’est le premier examen pour rechercher des calculs biliaires."
+  },
+  "abdominal-ct": {
+    "name": "Scanner abdominal",
+    "plain": "Le scanner prend des images du ventre en coupes fines, souvent après l’injection d’un produit de contraste dans une veine. Il montre nettement l’appendice, le pancréas et les tissus qui les entourent."
+  },
+  "urinary-ultrasound": {
+    "name": "Échographie des reins et de la vessie",
+    "plain": "Elle montre les reins, les uretères et la vessie. Elle permet de repérer des calculs ou un rein dilaté par de l’urine qui ne s’écoule pas (hydronéphrose)."
+  },
+  "urinary-ct": {
+    "name": "Scanner des voies urinaires sans injection",
+    "plain": "Ce scanner se fait sans produit de contraste. C’est l’examen le plus précis pour repérer des calculs dans les voies urinaires."
+  },
+  "head-ct": {
+    "name": "Scanner de la tête (scanner cérébral)",
+    "plain": "Le scanner de la tête dure quelques minutes et montre rapidement s’il y a un saignement dans le cerveau."
+  },
+  "head-mri": {
+    "name": "IRM du cerveau (IRM cérébrale)",
+    "plain": "Un champ magnétique produit des images du cerveau. L’IRM montre plus clairement que le scanner un début d’AVC dû à une artère bouchée (infarctus cérébral) et une compression des nerfs. Elle est plus longue et bruyante et n’utilise aucun rayonnement ionisant."
+  },
+  "cervical-mri": {
+    "name": "IRM du cou (IRM cervicale)",
+    "plain": "Un champ magnétique permet de vérifier si les disques, la moelle épinière ou les racines des nerfs sont comprimés au niveau du cou."
+  },
+  "lumbar-mri": {
+    "name": "IRM du bas du dos (IRM lombaire)",
+    "plain": "Un champ magnétique permet de voir si un disque ressort au bas du dos (hernie discale) et si un nerf est comprimé."
+  },
+  "spine-xray": {
+    "name": "Radiographie du cou ou du bas du dos",
+    "plain": "Une radiographie de la colonne vertébrale montre les excroissances osseuses, un éventuel rétrécissement des espaces entre les vertèbres et leur alignement."
+  },
+  "joint-xray": {
+    "name": "Radiographie des articulations",
+    "plain": "On prend une radiographie du genou, de l’épaule, du pied ou d’une autre zone pour examiner l’espace dans l’articulation et les changements dans les os."
+  },
+  "msk-ultrasound": {
+    "name": "Échographie musculosquelettique",
+    "plain": "On examine les tendons, le tissu qui entoure les muscles (fascia) et l’espace dans les articulations pour rechercher un épaississement, du liquide ou des cristaux."
+  },
+  "joint-aspiration": {
+    "name": "Prélèvement de liquide articulaire (ponction)",
+    "plain": "On prend un peu de liquide dans l’articulation gonflée et douloureuse avec une aiguille. On recherche au microscope des cristaux d’acide urique (urate) ou des bactéries."
+  },
+  "emg": {
+    "name": "Électromyogramme et conduction nerveuse (EMG)",
+    "plain": "Des électrodes et de fines aiguilles mesurent la vitesse du signal dans les nerfs et l’activité électrique des muscles. Cela aide à localiser un nerf comprimé ou abîmé."
+  },
+  "positional-test": {
+    "name": "Test de position (manœuvre de Dix-Hallpike)",
+    "plain": "Le médecin vous aide à vous allonger rapidement, la tête tournée d’un côté. Il regarde si cela déclenche un vertige et des mouvements saccadés caractéristiques des yeux."
+  },
+  "thyroid-ultrasound": {
+    "name": "Échographie de la thyroïde",
+    "plain": "Cette échographie montre la taille de la thyroïde, la circulation du sang et la présence éventuelle de petites masses (nodules)."
+  },
+  "thyroid-uptake": {
+    "name": "Scintigraphie de la thyroïde (captation de l’iode)",
+    "plain": "Vous avalez une petite quantité de traceur radioactif ou on vous l’injecte. On voit combien d’iode la thyroïde absorbe et dans quelle partie de la glande il se fixe."
+  },
+  "sleep-study": {
+    "name": "Enregistrement du sommeil",
+    "plain": "Vous dormez 1 nuit avec des capteurs qui enregistrent votre respiration, le taux d’oxygène dans votre sang et votre sommeil. Le résultat indique le nombre d’arrêts respiratoires par heure."
+  },
+  "eye-pressure": {
+    "name": "Mesure de la pression de l’œil (tonométrie)",
+    "plain": "Un appareil mesure la pression à l’intérieur de l’œil. Elle augmente fortement pendant une crise soudaine (aiguë) de glaucome."
+  },
+  "slit-lamp": {
+    "name": "Examen à la lampe à fente",
+    "plain": "Avec une lumière fine et un microscope, le médecin observe l’avant de l’œil, dont la conjonctive, la cornée, l’espace rempli de liquide derrière la cornée (chambre antérieure) et le cristallin."
+  },
+  "gonioscopy": {
+    "name": "Gonioscopie",
+    "plain": "On pose délicatement une lentille spéciale sur l’œil pour voir si le passage par lequel le liquide s’évacue s’est fermé."
+  },
+  "otoscopy": {
+    "name": "Examen de l’oreille (otoscopie)",
+    "plain": "Le médecin utilise un petit instrument lumineux pour regarder le conduit auditif et le tympan. En cas d’infection de l’oreille moyenne, le tympan est rouge et bombé vers l’extérieur."
+  },
+  "nasal-endoscopy": {
+    "name": "Endoscopie nasale",
+    "plain": "On passe un instrument fin par le nez pour voir si les ouvertures des sinus contiennent du pus ou sont bouchées."
+  },
+  "sinus-ct": {
+    "name": "Scanner des sinus",
+    "plain": "Le scanner montre si les sinus sont encombrés de liquide ou bouchés. Il sert surtout après un traitement longtemps inefficace ou avant une opération prévue."
+  },
+  "pelvic-ultrasound": {
+    "name": "Échographie du bassin (échographie pelvienne)",
+    "plain": "On fait l’échographie par le ventre ou par le vagin pour examiner l’utérus et les ovaires et rechercher des fibromes, des kystes ou de l’endométriose."
+  },
+  "esr-crp": {
+    "name": "Vitesse de sédimentation et CRP (VS et CRP)",
+    "plain": "Une prise de sang indique s’il y a une inflammation dans le corps. Des valeurs élevées signalent une inflammation sans en préciser le lieu ni la cause."
+  },
+  "hla-b27": {
+    "name": "Recherche du HLA-B27",
+    "plain": "Cette prise de sang recherche un gène lié à la spondylarthrite ankylosante. La plupart des personnes atteintes le portent. Sa présence ne suffit pas à prouver la maladie et son absence ne suffit pas à l’écarter."
+  },
+  "sacroiliac-mri": {
+    "name": "IRM des articulations sacro-iliaques",
+    "plain": "L’IRM recherche une inflammation là où l’arrière du bassin rejoint la colonne vertébrale. Elle montre des changements plus tôt qu’une radiographie."
+  },
+  "bone-density-scan": {
+    "name": "Ostéodensitométrie (DEXA)",
+    "plain": "Vous restez allongé sans bouger pendant qu’un appareil passe au-dessus du bas du dos et de la hanche. En quelques minutes, il mesure la densité des os pour rechercher une ostéoporose. La dose de rayonnement est très faible."
+  },
+  "ctpa": {
+    "name": "Angioscanner des artères pulmonaires",
+    "plain": "Après l’injection d’un produit de contraste dans une veine, un scanner montre si un caillot bouche une artère dans les poumons."
+  },
+  "lumbar-puncture": {
+    "name": "Ponction lombaire",
+    "plain": "Vous vous allongez sur le côté et vous recroquevillez. Une aiguille fine passe entre 2 vertèbres du bas du dos pour prélever un peu du liquide qui entoure le cerveau et la moelle épinière. On y recherche du sang ou une infection."
+  },
+  "head-cta": {
+    "name": "Angioscanner de la tête et du cou",
+    "plain": "Après l’injection d’un produit de contraste dans une veine, le scanner montre si des vaisseaux du cerveau ou du cou sont anormaux, rétrécis ou dilatés (anévrisme)."
+  },
+  "breast-ultrasound": {
+    "name": "Échographie du sein (échographie mammaire)",
+    "plain": "Elle recherche une boule, du liquide ou un abcès dans le sein. Elle n’utilise pas de rayonnement ionisant."
+  },
+  "hepatitis-serology": {
+    "name": "Prise de sang pour les hépatites (sérologie)",
+    "plain": "On recherche dans le sang des antigènes ou des anticorps des virus de l’hépatite A, B, C, E et d’autres virus pour savoir de quelle hépatite il s’agit et si l’infection est récente ou ancienne."
+  },
+  "scrotal-ultrasound": {
+    "name": "Échographie des testicules (échographie scrotale)",
+    "plain": "Elle montre la circulation du sang dans les testicules et le scrotum et permet de rechercher du liquide ou des boules."
+  },
+  "temporal-artery-ultrasound": {
+    "name": "Échographie de l’artère temporale",
+    "plain": "Elle montre les artères au niveau des tempes. La paroi d’une artère enflammée paraît plus épaisse."
+  },
+  "temporal-artery-biopsy": {
+    "name": "Biopsie de l’artère temporale",
+    "plain": "Sous anesthésie locale, on prélève un petit morceau d’artère au niveau de la tempe. On l’observe au microscope pour rechercher une inflammation."
+  },
+  "joint-mri": {
+    "name": "IRM d’une articulation",
+    "plain": "L’IRM montre le cartilage, les ligaments et la présence éventuelle de liquide ou de kystes autour de l’articulation. Elle prend plus de temps qu’une radio et n’utilise pas de rayonnement ionisant."
+  }
+}

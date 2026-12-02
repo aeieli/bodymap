@@ -55,7 +55,7 @@ export const LOCALES: Readonly<Record<Locale, LocaleInfo>> = {
   },
   fr: {
     code: 'fr',
-    enabled: false,
+    enabled: true,
     tag: 'fr',
     ogLocale: 'fr_FR',
     native: 'Français',

@@ -1,0 +1,877 @@
+{
+  "headache": {
+    "name": "Mal de tête",
+    "aliases": [
+      "maux de tête",
+      "mal à la tête",
+      "céphalée",
+      "mal aux tempes",
+      "tête qui tape"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/overview-of-headache"
+  },
+  "chest-pain": {
+    "name": "Douleur à la poitrine",
+    "aliases": [
+      "douleur thoracique",
+      "mal à la poitrine",
+      "point dans la poitrine",
+      "douleur au milieu du thorax"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/chest-pain"
+  },
+  "epigastric-pain": {
+    "name": "Mal en haut du ventre (douleur épigastrique)",
+    "aliases": [
+      "mal à l’estomac",
+      "douleur au creux de l’estomac",
+      "mal en haut du ventre",
+      "douleur sous le sternum",
+      "mal au ventre"
+    ]
+  },
+  "ruq-pain": {
+    "name": "Douleur en haut du ventre à droite",
+    "aliases": [
+      "mal au ventre en haut à droite",
+      "douleur sous les côtes à droite",
+      "point sous les côtes droites",
+      "mal au foie",
+      "mal au ventre"
+    ]
+  },
+  "periumbilical-pain": {
+    "name": "Douleur autour du nombril",
+    "aliases": [
+      "mal au nombril",
+      "mal au ventre autour du nombril",
+      "douleur au milieu du ventre",
+      "mal au ventre"
+    ]
+  },
+  "rlq-pain": {
+    "name": "Douleur en bas du ventre à droite",
+    "aliases": [
+      "mal au ventre en bas à droite",
+      "douleur en bas à droite",
+      "douleur côté droit du bas-ventre",
+      "mal à l’appendice",
+      "mal au ventre"
+    ],
+    "safety": {
+      "redFlags": [
+        "Il est possible que vous soyez enceinte, même sans test ou si vous avez un doute. Si vous avez mal d’un côté du bas du ventre, allez immédiatement aux urgences, surtout si vous avez un saignement vaginal, des étourdissements ou un évanouissement. Il peut s’agir d’une grossesse hors de l’utérus (grossesse extra-utérine)",
+        "Une douleur soudaine et intense d’un côté du bas du ventre, avec des vomissements, peut venir d’un ovaire qui s’est tordu (torsion de l’ovaire). C’est aussi une urgence. Allez aux urgences maintenant."
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "lower-abdominal-pain": {
+    "name": "Douleur dans le bas du ventre",
+    "aliases": [
+      "mal au bas-ventre",
+      "douleur sous le nombril",
+      "douleur pelvienne",
+      "mal au ventre"
+    ],
+    "safety": {
+      "redFlags": [
+        "Il est possible que vous soyez enceinte, même sans test ou si vous avez un doute. Si vous avez mal d’un côté du bas du ventre, allez immédiatement aux urgences, surtout si vous avez un saignement vaginal, des étourdissements ou un évanouissement. Il peut s’agir d’une grossesse hors de l’utérus (grossesse extra-utérine)",
+        "Une douleur soudaine et intense d’un côté du bas du ventre, avec des vomissements, peut venir d’un ovaire qui s’est tordu (torsion de l’ovaire). C’est aussi une urgence. Allez aux urgences maintenant."
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "flank-pain": {
+    "name": "Douleur sur le côté (douleur au flanc)",
+    "aliases": [
+      "mal au côté",
+      "douleur sur le côté du dos",
+      "mal aux reins",
+      "douleur entre les côtes et la hanche",
+      "douleur au flanc gauche",
+      "douleur au flanc droit"
+    ]
+  },
+  "low-back-pain": {
+    "name": "Douleur dans le bas du dos",
+    "aliases": [
+      "mal au bas du dos",
+      "mal de dos",
+      "lombalgie",
+      "lumbago",
+      "tour de reins",
+      "dos barré"
+    ],
+    "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+  },
+  "upper-back-pain": {
+    "name": "Douleur dans le haut du dos",
+    "aliases": [
+      "mal en haut du dos",
+      "douleur entre les omoplates",
+      "douleur au milieu du dos",
+      "mal entre les épaules"
+    ]
+  },
+  "neck-pain": {
+    "name": "Douleur au cou",
+    "aliases": [
+      "mal au cou",
+      "mal à la nuque",
+      "cou raide",
+      "nuque raide",
+      "cervicalgie",
+      "torticolis"
+    ],
+    "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/neck-pain"
+  },
+  "shoulder-pain": {
+    "name": "Douleur à l’épaule",
+    "aliases": [
+      "mal à l’épaule",
+      "épaule douloureuse",
+      "douleur quand je lève le bras"
+    ]
+  },
+  "arm-hand-pain": {
+    "name": "Douleur au bras ou à la main",
+    "aliases": [
+      "mal au bras",
+      "douleur bras gauche",
+      "douleur bras droit",
+      "mal à la main",
+      "mal au poignet"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
+  },
+  "leg-pain": {
+    "name": "Douleur à la jambe",
+    "aliases": [
+      "mal à la jambe",
+      "mal au mollet",
+      "mal à la cuisse",
+      "douleur qui descend dans la jambe"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
+  },
+  "joint-pain": {
+    "name": "Douleur aux articulations",
+    "aliases": [
+      "mal aux articulations",
+      "articulations douloureuses",
+      "douleurs articulaires",
+      "arthralgie"
+    ],
+    "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/symptoms-of-musculoskeletal-disorders/joint-pain-single-joint"
+  },
+  "foot-pain": {
+    "name": "Douleur au pied",
+    "aliases": [
+      "mal au pied",
+      "douleur sous le pied",
+      "mal à la plante du pied",
+      "douleur quand je marche"
+    ]
+  },
+  "face-pain": {
+    "name": "Douleur au visage",
+    "aliases": [
+      "mal au visage",
+      "douleur à la joue",
+      "mal à la mâchoire",
+      "décharge dans le visage"
+    ]
+  },
+  "skin-band-pain": {
+    "name": "Bande de peau douloureuse d’un côté",
+    "aliases": [
+      "peau qui brûle d’un seul côté",
+      "douleur en bande",
+      "peau qui fait mal au toucher d’un côté",
+      "douleur de zona"
+    ]
+  },
+  "menstrual-pain": {
+    "name": "Douleurs pendant les règles",
+    "aliases": [
+      "règles douloureuses",
+      "mal de ventre pendant les règles",
+      "crampes menstruelles",
+      "crampes de règles",
+      "dysménorrhée"
+    ],
+    "msd": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-vaginal-bleeding/menstrual-cramps",
+    "safety": {
+      "redFlags": [
+        "Il est possible que vous soyez enceinte, même sans test ou si vous avez un doute. Si vous avez mal d’un côté du bas du ventre, allez immédiatement aux urgences, surtout si vous avez un saignement vaginal, des étourdissements ou un évanouissement. Il peut s’agir d’une grossesse hors de l’utérus (grossesse extra-utérine)",
+        "Une douleur soudaine et intense d’un côté du bas du ventre, avec des vomissements, peut venir d’un ovaire qui s’est tordu (torsion de l’ovaire). C’est aussi une urgence. Allez aux urgences maintenant."
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "body-aches": {
+    "name": "Courbatures",
+    "aliases": [
+      "mal partout",
+      "douleur dans tout le corps",
+      "mal aux muscles",
+      "douleurs musculaires"
+    ]
+  },
+  "fever": {
+    "name": "Fièvre",
+    "aliases": [
+      "j’ai de la fièvre",
+      "faire de la température",
+      "température élevée",
+      "fièvre et frissons"
+    ],
+    "msd": "https://www.msdmanuals.com/home/infections/biology-of-infectious-disease/fever-in-adults"
+  },
+  "fatigue": {
+    "name": "Fatigue",
+    "aliases": [
+      "je suis toujours fatigué",
+      "épuisement",
+      "manque d’énergie",
+      "grosse fatigue",
+      "asthénie"
+    ]
+  },
+  "sweating": {
+    "name": "Transpiration excessive",
+    "aliases": [
+      "je transpire beaucoup",
+      "je sue beaucoup",
+      "sueurs froides",
+      "sueurs nocturnes",
+      "hyperhidrose"
+    ]
+  },
+  "dizziness": {
+    "name": "Étourdissements",
+    "aliases": [
+      "tête qui tourne",
+      "tête légère",
+      "vertiges",
+      "sensation de malaise",
+      "étourdi en me levant"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/dizziness-and-vertigo"
+  },
+  "vertigo": {
+    "name": "Sensation que tout tourne (vertige)",
+    "aliases": [
+      "tout tourne autour de moi",
+      "pièce qui tourne",
+      "vertige quand je me couche",
+      "vertige quand je tourne la tête",
+      "vertige rotatoire"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/dizziness-and-vertigo"
+  },
+  "fainting": {
+    "name": "Évanouissement",
+    "aliases": [
+      "tomber dans les pommes",
+      "perte de connaissance",
+      "perte de conscience",
+      "malaise avec évanouissement",
+      "syncope"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/fainting"
+  },
+  "confusion": {
+    "name": "Confusion soudaine",
+    "aliases": [
+      "désorientation soudaine",
+      "ne sait plus où il est",
+      "propos incohérents soudainement"
+    ]
+  },
+  "weight-loss": {
+    "name": "Perte de poids involontaire",
+    "aliases": [
+      "je maigris sans raison",
+      "je perds du poids sans régime",
+      "amaigrissement inexpliqué",
+      "perte de poids sans le vouloir"
+    ]
+  },
+  "thirst": {
+    "name": "Soif",
+    "aliases": [
+      "toujours soif",
+      "soif intense",
+      "soif excessive",
+      "je bois beaucoup",
+      "polydipsie"
+    ]
+  },
+  "cough": {
+    "name": "Toux",
+    "aliases": [
+      "je tousse",
+      "toux sèche",
+      "toux grasse",
+      "toux qui dure",
+      "quintes de toux"
+    ],
+    "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/cough-in-adults"
+  },
+  "shortness-of-breath": {
+    "name": "Essoufflement",
+    "aliases": [
+      "du mal à respirer",
+      "souffle court",
+      "manque d’air",
+      "à bout de souffle",
+      "dyspnée"
+    ],
+    "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/shortness-of-breath"
+  },
+  "wheezing": {
+    "name": "Respiration sifflante",
+    "aliases": [
+      "sifflement en respirant",
+      "poitrine qui siffle",
+      "souffle sifflant",
+      "respiration qui siffle"
+    ],
+    "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/wheezing"
+  },
+  "chest-tightness": {
+    "name": "Serrement dans la poitrine",
+    "aliases": [
+      "poitrine serrée",
+      "oppression thoracique",
+      "poids sur la poitrine",
+      "poitrine comprimée"
+    ]
+  },
+  "palpitations": {
+    "name": "Palpitations",
+    "aliases": [
+      "cœur qui bat vite",
+      "cœur qui bat fort",
+      "cœur qui s’emballe",
+      "cœur qui saute un battement",
+      "battements irréguliers"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/palpitations"
+  },
+  "nausea-vomiting": {
+    "name": "Nausées et vomissements",
+    "aliases": [
+      "envie de vomir",
+      "mal au cœur",
+      "je vomis",
+      "haut-le-cœur",
+      "avoir la nausée"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/nausea-and-vomiting-in-adults"
+  },
+  "heartburn": {
+    "name": "Brûlures d’estomac et remontées acides",
+    "aliases": [
+      "remontées acides",
+      "brûlements d’estomac",
+      "acidité dans la gorge",
+      "reflux gastrique",
+      "pyrosis"
+    ]
+  },
+  "bloating": {
+    "name": "Ballonnements",
+    "aliases": [
+      "ventre gonflé",
+      "ventre ballonné",
+      "ventre plein de gaz",
+      "gonflement du ventre"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion"
+  },
+  "appetite-loss": {
+    "name": "Perte d’appétit",
+    "aliases": [
+      "pas faim",
+      "plus envie de manger",
+      "manque d’appétit",
+      "je n’ai plus faim"
+    ]
+  },
+  "diarrhea": {
+    "name": "Diarrhée",
+    "aliases": [
+      "selles liquides",
+      "selles molles",
+      "j’ai la diarrhée",
+      "courante",
+      "aller souvent à la selle"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/diarrhea-in-adults"
+  },
+  "constipation": {
+    "name": "Constipation",
+    "aliases": [
+      "je n’arrive pas à aller à la selle",
+      "selles dures",
+      "difficulté à faire caca",
+      "transit lent"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults"
+  },
+  "gi-bleeding": {
+    "name": "Vomissements de sang ou selles noires",
+    "aliases": [
+      "je vomis du sang",
+      "selles noires",
+      "sang dans les selles",
+      "selles comme du goudron",
+      "méléna",
+      "hématémèse"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-bleeding/gastrointestinal-bleeding"
+  },
+  "difficulty-swallowing": {
+    "name": "Difficulté à avaler",
+    "aliases": [
+      "du mal à avaler",
+      "aliments coincés dans la gorge",
+      "ça bloque quand j’avale",
+      "dysphagie"
+    ],
+    "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/difficulty-swallowing"
+  },
+  "painful-urination": {
+    "name": "Douleur en urinant",
+    "aliases": [
+      "ça brûle quand je fais pipi",
+      "brûlure en urinant",
+      "mal quand je fais pipi",
+      "brûlures urinaires",
+      "dysurie"
+    ]
+  },
+  "frequent-urination": {
+    "name": "Envie fréquente d’uriner",
+    "aliases": [
+      "je fais souvent pipi",
+      "envie de faire pipi tout le temps",
+      "uriner souvent la nuit",
+      "pollakiurie"
+    ],
+    "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/symptoms-of-kidney-and-urinary-tract-disorders/excessive-or-frequent-urination"
+  },
+  "urine-change": {
+    "name": "Urines troubles ou sang dans les urines",
+    "aliases": [
+      "pipi trouble",
+      "sang dans le pipi",
+      "urines rouges",
+      "urines foncées",
+      "urine brune",
+      "hématurie"
+    ],
+    "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/symptoms-of-kidney-and-urinary-tract-disorders/blood-in-urine"
+  },
+  "bladder-bowel-control": {
+    "name": "Difficulté à retenir ou évacuer les urines ou les selles",
+    "aliases": [
+      "fuites urinaires",
+      "je n’arrive plus à uriner",
+      "je ne retiens plus mes selles",
+      "perte de contrôle des urines",
+      "rétention urinaire",
+      "incontinence fécale"
+    ],
+    "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/disorders-of-urination/urinary-incontinence-in-adults"
+  },
+  "blurred-vision": {
+    "name": "Vue trouble",
+    "aliases": [
+      "vision floue",
+      "je vois flou",
+      "vue brouillée",
+      "vision brouillée"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/vision-blurred"
+  },
+  "red-eye": {
+    "name": "Œil rouge",
+    "aliases": [
+      "yeux rouges",
+      "œil injecté de sang",
+      "rougeur de l’œil"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eye-redness"
+  },
+  "eye-pain": {
+    "name": "Douleur à l’œil",
+    "aliases": [
+      "mal à l’œil",
+      "mal aux yeux",
+      "douleur derrière l’œil",
+      "œil douloureux"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eye-pain"
+  },
+  "eye-irritation": {
+    "name": "Yeux qui piquent, secs ou qui pleurent",
+    "aliases": [
+      "yeux qui grattent",
+      "yeux secs",
+      "œil qui pleure",
+      "yeux qui coulent",
+      "sable dans les yeux"
+    ],
+    "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eyes-watery"
+  },
+  "ear-pain": {
+    "name": "Mal à l’oreille",
+    "aliases": [
+      "douleur à l’oreille",
+      "oreille douloureuse",
+      "mal dans l’oreille",
+      "otalgie"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/earache"
+  },
+  "hearing-loss": {
+    "name": "Baisse d’audition ou oreille bouchée",
+    "aliases": [
+      "j’entends moins bien",
+      "oreille bouchée",
+      "perte auditive",
+      "oreille pleine",
+      "surdité soudaine"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/hearing-loss-and-deafness/hearing-loss"
+  },
+  "sore-throat": {
+    "name": "Mal de gorge",
+    "aliases": [
+      "gorge qui pique",
+      "gorge irritée",
+      "douleur en avalant",
+      "gorge en feu"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/sore-throat"
+  },
+  "nasal-congestion": {
+    "name": "Nez bouché ou qui coule",
+    "aliases": [
+      "nez pris",
+      "nez qui coule",
+      "congestion nasale",
+      "écoulement nasal",
+      "nez plein"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/nasal-congestion-and-discharge"
+  },
+  "smell-taste-loss": {
+    "name": "Perte de l’odorat ou du goût",
+    "aliases": [
+      "je ne sens plus les odeurs",
+      "je ne goûte plus rien",
+      "perte du goût",
+      "anosmie",
+      "agueusie"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/loss-of-smell"
+  },
+  "facial-droop": {
+    "name": "Un côté du visage qui tombe",
+    "aliases": [
+      "bouche de travers",
+      "visage affaissé",
+      "visage paralysé d’un côté",
+      "paralysie faciale"
+    ]
+  },
+  "slurred-speech": {
+    "name": "Difficulté à articuler",
+    "aliases": [
+      "parole pâteuse",
+      "je n’arrive plus à articuler",
+      "parole brouillée",
+      "dysarthrie"
+    ]
+  },
+  "neck-swelling": {
+    "name": "Cou gonflé ou boule dans le cou",
+    "aliases": [
+      "grosseur dans le cou",
+      "bosse dans le cou",
+      "ganglion dans le cou",
+      "cou enflé"
+    ],
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/neck-lump"
+  },
+  "rash-blisters": {
+    "name": "Éruption avec des cloques",
+    "aliases": [
+      "cloques sur la peau",
+      "boutons avec du liquide",
+      "éruption cutanée",
+      "vésicules sur la peau"
+    ]
+  },
+  "itching": {
+    "name": "Démangeaisons",
+    "aliases": [
+      "peau qui gratte",
+      "ça me pique partout",
+      "envie de se gratter",
+      "prurit"
+    ],
+    "msd": "https://www.msdmanuals.com/home/skin-disorders/itching-and-dermatitis/itching"
+  },
+  "jaundice": {
+    "name": "Peau ou yeux jaunes (jaunisse)",
+    "aliases": [
+      "blanc des yeux jaune",
+      "peau jaune",
+      "jaunisse",
+      "ictère"
+    ],
+    "msd": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/manifestations-of-liver-disease/jaundice-in-adults"
+  },
+  "pale-skin": {
+    "name": "Peau pâle",
+    "aliases": [
+      "teint pâle",
+      "visage tout blanc",
+      "pâleur"
+    ]
+  },
+  "leg-swelling": {
+    "name": "Jambes gonflées",
+    "aliases": [
+      "pieds et chevilles enflés",
+      "jambe gonflée",
+      "mollet enflé",
+      "œdème des jambes"
+    ],
+    "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/swelling"
+  },
+  "joint-swelling": {
+    "name": "Articulations rouges et gonflées",
+    "aliases": [
+      "articulation enflée",
+      "jointures rouges",
+      "articulation chaude et gonflée"
+    ]
+  },
+  "stiffness": {
+    "name": "Raideur et difficulté à bouger",
+    "aliases": [
+      "raideur au réveil",
+      "articulation raide",
+      "difficulté à plier",
+      "moins de mobilité"
+    ]
+  },
+  "numbness": {
+    "name": "Engourdissements ou fourmillements des mains ou des pieds",
+    "aliases": [
+      "fourmis dans les mains",
+      "pieds engourdis",
+      "picotements aux doigts",
+      "fourmillements aux pieds",
+      "paresthésies"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/numbness"
+  },
+  "weakness": {
+    "name": "Faiblesse des bras ou des jambes",
+    "aliases": [
+      "bras sans force",
+      "jambe qui lâche",
+      "perte de force dans la main",
+      "faiblesse d’un côté"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/weakness"
+  },
+  "snoring": {
+    "name": "Ronflements et pauses respiratoires pendant le sommeil",
+    "aliases": [
+      "je ronfle",
+      "arrêt de respiration la nuit",
+      "ronflement avec pauses",
+      "je m’étouffe en dormant"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/snoring"
+  },
+  "daytime-sleepiness": {
+    "name": "Somnolence en journée",
+    "aliases": [
+      "je m’endors dans la journée",
+      "envie de dormir toute la journée",
+      "somnolence diurne",
+      "je cogne des clous"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+  },
+  "poor-sleep": {
+    "name": "Mauvais sommeil",
+    "aliases": [
+      "je dors mal",
+      "réveils nocturnes",
+      "sommeil non réparateur",
+      "insomnie"
+    ],
+    "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
+  },
+  "breast-pain": {
+    "name": "Douleur au sein",
+    "aliases": [
+      "mal aux seins",
+      "seins douloureux",
+      "sein sensible",
+      "mastodynie"
+    ],
+    "msd": "https://www.msdmanuals.com/home/women-s-health-issues/breast-disorders/breast-pain"
+  },
+  "tailbone-pain": {
+    "name": "Douleur au coccyx",
+    "aliases": [
+      "mal au coccyx",
+      "douleur en bas de la colonne",
+      "mal au coccyx assis",
+      "coccygodynie"
+    ]
+  },
+  "luq-pain": {
+    "name": "Douleur en haut du ventre à gauche",
+    "aliases": [
+      "mal au ventre en haut à gauche",
+      "douleur sous les côtes à gauche",
+      "point sous les côtes gauches"
+    ]
+  },
+  "groin-lump": {
+    "name": "Boule dans l’aine",
+    "aliases": [
+      "grosseur à l’aine",
+      "bosse au pli de l’aine",
+      "masse dans l’aine",
+      "boule en haut de la cuisse"
+    ]
+  },
+  "testicle-pain": {
+    "name": "Douleur au testicule",
+    "aliases": [
+      "mal aux testicules",
+      "testicule douloureux",
+      "mal aux bourses",
+      "douleur dans le scrotum"
+    ],
+    "msd": "https://www.msdmanuals.com/home/men-s-health-issues/men-s-health-symptoms/scrotal-pain"
+  },
+  "hip-pain": {
+    "name": "Douleur à la hanche",
+    "aliases": [
+      "mal à la hanche",
+      "douleur sur le côté de la hanche",
+      "douleur hanche en marchant",
+      "hanche douloureuse"
+    ]
+  },
+  "knee-back-lump": {
+    "name": "Boule derrière le genou",
+    "aliases": [
+      "bosse derrière le genou",
+      "grosseur derrière le genou",
+      "creux du genou gonflé"
+    ]
+  },
+  "red-swollen-skin": {
+    "name": "Peau rouge, chaude et gonflée",
+    "aliases": [
+      "peau rouge et enflée",
+      "rougeur chaude au toucher",
+      "plaque rouge qui gonfle",
+      "peau chaude et douloureuse"
+    ]
+  },
+  "llq-pain": {
+    "name": "Douleur en bas du ventre à gauche",
+    "aliases": [
+      "mal au ventre en bas à gauche",
+      "douleur en bas à gauche",
+      "douleur côté gauche du bas-ventre"
+    ],
+    "safety": {
+      "redFlags": [
+        "Il est possible que vous soyez enceinte, même sans test ou si vous avez un doute. Si vous avez mal d’un côté du bas du ventre, allez immédiatement aux urgences, surtout si vous avez un saignement vaginal, des étourdissements ou un évanouissement. Il peut s’agir d’une grossesse hors de l’utérus (grossesse extra-utérine)",
+        "Une douleur soudaine et intense d’un côté du bas du ventre, avec des vomissements, peut venir d’un ovaire qui s’est tordu (torsion de l’ovaire). C’est aussi une urgence. Allez aux urgences maintenant."
+      ],
+      "sources": [
+        {
+          "title": "NHS: Ectopic pregnancy",
+          "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+        },
+        {
+          "title": "healthdirect: Ovarian torsion",
+          "url": "https://www.healthdirect.gov.au/ovarian-torsion"
+        }
+      ]
+    }
+  },
+  "knee-pain": {
+    "name": "Douleur au genou",
+    "aliases": [
+      "mal au genou",
+      "genou douloureux",
+      "douleur au genou en pliant",
+      "douleur à la rotule"
+    ]
+  },
+  "heel-pain": {
+    "name": "Douleur au talon",
+    "aliases": [
+      "mal au talon",
+      "talon douloureux au réveil",
+      "douleur sous le talon",
+      "mal au talon en marchant"
+    ]
+  },
+  "groin-pain": {
+    "name": "Douleur à l’aine",
+    "aliases": [
+      "mal à l’aine",
+      "douleur au pli de l’aine",
+      "douleur entre cuisse et ventre",
+      "douleur à l’intérieur du haut de la cuisse"
+    ]
+  }
+}
