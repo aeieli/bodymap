@@ -96,7 +96,7 @@ const BASE_LOCALES: Readonly<Record<Locale, Omit<LocaleInfo, keyof LocalePresent
   },
   de: {
     code: 'de',
-    enabled: false,
+    enabled: true,
     tag: 'de',
     ogLocale: 'de_DE',
     native: 'Deutsch',

@@ -1,0 +1,31 @@
+import type { Dict } from '../types';
+
+const list = new Intl.ListFormat('de');
+
+export const disease: Dict['disease'] = {
+  places: (names) => list.format(names),
+  alsoCalled: (alias) => `Auch bekannt als ${alias}`,
+  viewerPain: (name, card, where) => `3D-Körper: ${name}. So fühlt es sich an: ${card}. Körperstellen: ${where}`,
+  viewerRegions: (name, where) => `3D-Körper: ${name}. Häufig betroffene Körperstellen: ${where}`,
+  switchPains: 'Zwischen den Schmerzarten dieser Erkrankung wechseln',
+  regionsTag: 'Häufig betroffene Körperstellen',
+  regionsLine: (where) => `${where}. Schmerzen sind bei dieser Erkrankung meist kein Hauptsymptom.`,
+  symptoms: 'Häufige Symptome',
+  signs: 'Was du außerdem wissen solltest',
+  devices: 'Was Smartwatches und Geräte für zu Hause anzeigen können',
+  measuresDirectly: (devices) => `Misst den Wert direkt: ${devices}`,
+  hintsOnly: (devices) => `Gibt Hinweise, ersetzt keine Diagnose: ${devices}`,
+  vitalBands: 'Messwerte und ihre Bereiche ansehen →',
+  reading: 'Zum Weiterlesen (auf Englisch)',
+  msdConsumer: 'MSD Manual · Ausgabe für alle (Englisch)',
+  msdConsumerNote: 'Allgemeinverständlich erklärt',
+  msdProfessional: 'MSD Manual · Fachausgabe (Englisch)',
+  msdProfessionalNote: 'Diagnose, Abgrenzung von ähnlichen Erkrankungen und Behandlung',
+  hospital: 'Welche Fachrichtung ist zuständig?',
+  departments: 'Fachabteilungen',
+  severePain: (department) => `Bei starken Schmerzen: ${department}`,
+  exams: 'Übliche Untersuchungen',
+  redFlags: 'Ruf bei diesen Anzeichen sofort 112 an oder geh in die Notaufnahme',
+  seeDoctorSoon: 'Lass diese Anzeichen heute oder morgen ärztlich abklären',
+  related: 'Andere Erkrankungen an dieser Körperstelle',
+};

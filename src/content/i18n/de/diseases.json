@@ -1,0 +1,3021 @@
+{
+  "hypertension": {
+    "name": "Bluthochdruck (Hypertonie)",
+    "symptomNotes": {
+      "headache": "Manche bekommen Kopfschmerzen. Die meisten spüren nichts, und nur eine Blutdruckmessung zeigt den hohen Wert.",
+      "blurred-vision": "Manche sehen verschwommen."
+    },
+    "signs": [
+      "Die meisten spüren gar nichts. Nur eine Blutdruckmessung zeigt, ob der Blutdruck erhöht ist.",
+      "Manche haben Kopfschmerzen oder sehen verschwommen. Gelegentlich treten Brustschmerzen auf.",
+      "Dein Blutdruck gilt als erhöht, wenn medizinisches Personal in einer Praxis, einem Krankenhaus oder einer Apotheke 140/90 mmHg oder mehr misst oder wenn du zu Hause 135/85 oder mehr misst.",
+      "Wenn du über 40 bist und dein Blutdruck seit mehr als 5 Jahren nicht gemessen wurde, lass ihn überprüfen."
+    ],
+    "redFlags": [
+      "Blutdruck über 180/120 mmHg zusammen mit Brustschmerzen, Atemnot oder Rückenschmerzen",
+      "Blutdruck über 180/120 zusammen mit Taubheit oder Schwäche in Händen oder Füßen, einer plötzlichen Sehstörung oder Schwierigkeiten beim Sprechen",
+      "Blutdruck über 180/120 zusammen mit ungewöhnlich starken Kopfschmerzen, Übelkeit und Erbrechen, Unruhe, Verwirrtheit oder Krampfanfällen"
+    ],
+    "seeDoctorSoon": [
+      "Dein Blutdruck liegt über 180/120 und du fühlst dich gut. Ruhe dich mindestens 1 Minute aus und miss erneut. Ist der Wert immer noch so hoch, lass deine Medikamente so schnell wie möglich in deiner Arztpraxis anpassen.",
+      "Häufige Kopfschmerzen oder verschwommenes Sehen",
+      "Brustschmerzen, die kommen und gehen"
+    ],
+    "sources": [
+      {
+        "title": "NHS: High blood pressure (hypertension)",
+        "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: High Blood Pressure",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure"
+      },
+      {
+        "title": "American Heart Association: Hypertensive crisis, when you should call 911 for high blood pressure",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/hypertensive-crisis-when-you-should-call-911-for-high-blood-pressure"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/hypertension/hypertension"
+    }
+  },
+  "angina": {
+    "name": "Brustenge bei koronarer Herzkrankheit (Angina pectoris)",
+    "symptomNotes": {
+      "chest-pain": "Engegefühl im Brustkorb, ein Gefühl wie Zusammenschnüren oder ein dumpfer Schmerz. Meist beginnt es bei Bewegung, starken Gefühlen oder Kälte und verschwindet nach ein paar Minuten Ruhe.",
+      "shoulder-pain": "Der Schmerz kann in die Schulter ausstrahlen.",
+      "arm-hand-pain": "Der Schmerz kann in den Arm ausstrahlen, meist links.",
+      "face-pain": "Auch Kiefer oder Hals können wehtun."
+    },
+    "signs": [
+      "Plötzliche Enge im Brustkorb, ein Gefühl wie Zusammenschnüren oder Druck oder ein dumpfer Schmerz",
+      "Der Schmerz kann auch im Hals, Kiefer, in der Schulter oder im Arm zu spüren sein.",
+      "Typische Auslöser sind Bewegung, Stress, starke Gefühle oder Kälte. Manchmal ist kein Auslöser erkennbar.",
+      "Ein Anfall dauert meist weniger als 10 Minuten. Er hört nach ein paar Minuten Ruhe oder nach Anwendung des Angina-Medikaments (Nitroglycerin) auf.",
+      "Bei einem Anfall können Übelkeit, Atemnot, Schwindel und Schwitzen auftreten."
+    ],
+    "redFlags": [
+      "Bei dir ist eine Angina pectoris bekannt und die Brustschmerzen hören trotz Ruhe oder Medikament nicht auf. Fahr nicht selbst ins Krankenhaus.",
+      "Die erste Dosis Nitroglycerin wirkt nicht. Du nimmst 5 Minuten später eine zweite Dosis und hast 5 Minuten danach immer noch Beschwerden.",
+      "Plötzliche, anhaltende Schmerzen oder Beschwerden im Brustkorb, die sich wie ein Zusammenschnüren, Druck, Brennen oder Verdauungsbeschwerden anfühlen",
+      "Brustschmerzen, die in den linken oder rechten Arm, den Hals, den Kiefer, die Schulter, den Oberbauch oder den Rücken ausstrahlen",
+      "Brustschmerzen mit Schwitzen, Übelkeit, Benommenheit oder Atemnot",
+      "Bei dir ist eine Angina pectoris bekannt und die Anfälle sind stärker, häufiger oder länger als zuvor oder treten in Ruhe auf."
+    ],
+    "seeDoctorSoon": [
+      "Du vermutest, dass du Angina pectoris hast.",
+      "Brustschmerzen oder andere Anzeichen einer Angina pectoris, die kommen und gehen"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Angina",
+        "url": "https://www.nhs.uk/conditions/angina/"
+      },
+      {
+        "title": "NHS: Angina treatment",
+        "url": "https://www.nhs.uk/conditions/angina/treatment/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Angina in Coronary Artery Disease",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina"
+      },
+      {
+        "title": "American Heart Association: Angina (chest pain)",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/angina-chest-pain"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/stable-angina"
+    }
+  },
+  "myocardial-infarction": {
+    "name": "Herzinfarkt (akuter Myokardinfarkt)",
+    "symptomNotes": {
+      "chest-pain": "Es fühlt sich an, als drücke ein schweres Gewicht auf die Brustmitte. Der Schmerz ist stärker als bei Angina pectoris und hält länger an. Ruhe und Nitroglycerin lindern ihn nicht.",
+      "arm-hand-pain": "Der Schmerz zieht meist in den linken Arm, manchmal in den rechten.",
+      "face-pain": "Der Schmerz kann in Hals und Kiefer ausstrahlen.",
+      "upper-back-pain": "Der Schmerz kann in den Rücken ausstrahlen.",
+      "heartburn": "Für manche fühlt es sich wie Verdauungsbeschwerden an, mit Brennen oder Völlegefühl im Brustkorb."
+    },
+    "signs": [
+      "Es fühlt sich an, als würde etwas Schweres auf die Brustmitte drücken oder sie zusammenschnüren.",
+      "Der Schmerz kann in die Arme (meist links, manchmal rechts), in Hals, Kiefer oder Rücken ausstrahlen. Manchmal schmerzen nur diese Stellen und die Brust bleibt schmerzfrei.",
+      "Die Schmerzen sind stärker als bei Angina pectoris und halten länger an. Ruhe und Nitroglycerin lindern sie nicht.",
+      "Oft kommen Atemnot, Schwitzen, Übelkeit und Erbrechen dazu. Bei manchen fühlt es sich wie Verdauungsbeschwerden an, mit Brennen oder Völlegefühl im Brustkorb.",
+      "Etwa 1 von 3 Betroffenen hat keine Brustschmerzen. Bei älteren Menschen steht oft Atemnot im Vordergrund. Frauen haben häufig weniger typische Beschwerden."
+    ],
+    "redFlags": [
+      "Brustschmerzen mit Engegefühl oder starkem Druck. Ruf sofort 112 an und fahr nicht selbst ins Krankenhaus.",
+      "Brustschmerzen, die in die Arme, den Hals oder den Kiefer ausstrahlen",
+      "Schwere Atemnot, etwa wenn die Person nach Luft ringt, zu ersticken droht oder nicht sprechen kann",
+      "Blasse, blaue oder graue Lippen oder Haut",
+      "Die Person bricht zusammen, lässt sich nicht wecken oder reagiert nicht wie sonst. Wenn sie nicht normal atmet, beginne sofort mit der Wiederbelebung.",
+      "Plötzlich stärkere Atemnot als sonst",
+      "Brustschmerzen mit Übelkeit oder Erbrechen",
+      "Brustschmerzen zusammen mit sehr schnellem oder sehr langsamem Herzschlag, Herzstolpern oder Herzflattern"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Heart attack symptoms",
+        "url": "https://www.nhs.uk/conditions/heart-attack/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Myocardial Infarction; Unstable Angina)",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      },
+      {
+        "title": "American Heart Association: Warning signs of a heart attack",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/acute-myocardial-infarction-mi"
+    }
+  },
+  "atrial-fibrillation": {
+    "name": "Vorhofflimmern",
+    "symptomNotes": {
+      "palpitations": "Ein unregelmäßiger Herzschlag, oft mehr als 100 Schläge pro Minute",
+      "dizziness": "Schwindel oder Ohnmacht",
+      "chest-tightness": "Manche haben Brustschmerzen oder ein Engegefühl im Brustkorb."
+    },
+    "signs": [
+      "Der Herzschlag ist unregelmäßig. Das fällt auf, wenn du deinen Puls tastest.",
+      "Dein Herz klopft, rast, flattert oder stolpert. Das dauert ein paar Sekunden bis ein paar Minuten.",
+      "Das Herz kann mehr als 100-mal pro Minute schlagen.",
+      "Müdigkeit, weniger Belastbarkeit, Atemnot, Schwindel oder Ohnmacht",
+      "Manche haben Brustschmerzen oder ein Engegefühl im Brustkorb. Andere merken gar nichts."
+    ],
+    "redFlags": [
+      "Schneller oder unregelmäßiger Herzschlag zusammen mit Brustschmerzen, Atemnot, Schwitzen, Übelkeit oder Erbrechen",
+      "Schneller oder unregelmäßiger Herzschlag zusammen mit Ohnmacht, Schwindel oder einem Sturz",
+      "Schneller oder unregelmäßiger Herzschlag zusammen mit starken Kopfschmerzen, einseitiger Schwäche oder Taubheit im Gesicht oder Körper, verschwommenem Sehen oder Sehverlust, Verwirrtheit oder Schwierigkeiten beim Sprechen (möglicher Schlaganfall)"
+    ],
+    "seeDoctorSoon": [
+      "Du vermutest, dass du Vorhofflimmern hast.",
+      "Herzklopfen, das immer wiederkommt oder stärker wird",
+      "Bei dir ist Vorhofflimmern bekannt, aber die Beschwerden bessern sich trotz Behandlung nicht."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Atrial fibrillation",
+        "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Atrial Fibrillation",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-fibrillation"
+    }
+  },
+  "aortic-dissection": {
+    "name": "Einriss der Hauptschlagader (Aortendissektion)",
+    "symptomNotes": {
+      "chest-pain": "Plötzliche starke, reißende Schmerzen, meist hinter dem Brustbein",
+      "upper-back-pain": "Starke Schmerzen zwischen den Schulterblättern",
+      "low-back-pain": "Wenn sich der Riss ausdehnt, wandert der Schmerz in den Bauch und den unteren Rücken."
+    },
+    "signs": [
+      "Plötzliche starke Schmerzen, die sich oft anfühlen, als würde etwas ein- oder auseinanderreißen",
+      "Der Schmerz sitzt meist hinter dem Brustbein. Er kann auch zwischen den Schulterblättern zu spüren sein.",
+      "Wenn sich der Riss ausdehnt, wandert der Schmerz mit und kann in den Hals, in die Arme, den Bauch oder den unteren Rücken ziehen.",
+      "Ohnmacht, Schwindel, Atemnot oder Beschwerden wie bei einem Schlaganfall sind möglich. Ärztlich kann auffallen, dass der Blutdruck rechts und links verschieden ist.",
+      "Häufiger bei Menschen mit Bluthochdruck (mehr als 2 von 3 Betroffenen haben ihn), Menschen von 40 bis 70 Jahren, Männern und Menschen mit Bindegewebserkrankungen wie dem Marfan-Syndrom."
+    ],
+    "redFlags": [
+      "Plötzliche starke, reißende oder messerstichartige Schmerzen im Brustkorb oder Rücken",
+      "Brust- oder Rückenschmerzen zusammen mit Ohnmacht, Atemnot oder Anzeichen wie bei einem Schlaganfall, etwa plötzlicher Schwäche oder einem Arm oder Bein, das sich nicht mehr bewegen lässt"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "MSD Manual Consumer Version: Aortic Dissection",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+      },
+      {
+        "title": "MedlinePlus: Aortic dissection",
+        "url": "https://medlineplus.gov/ency/article/000181.htm"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+    }
+  },
+  "deep-vein-thrombosis": {
+    "name": "Blutgerinnsel im Bein (tiefe Venenthrombose)",
+    "symptomNotes": {
+      "leg-pain": "Pochende Schmerzen in einem Bein, meist in der Wade",
+      "leg-swelling": "Das betroffene Bein schwillt an und die Haut über der schmerzenden Stelle wird rot oder dunkler.",
+      "red-swollen-skin": "Die Haut über der schmerzenden Stelle ist rot oder dunkler und warm. Dasselbe Bein schwillt an."
+    },
+    "signs": [
+      "Pochende Schmerzen in einem Bein, selten in beiden, meist in der Wade oder im Oberschenkel",
+      "Schwellung im selben Bein",
+      "Die Haut an der schmerzenden Stelle wird rot, bläulich oder dunkler. Auf dunkler Haut fällt das weniger auf. Die Venen schwellen an.",
+      "Das Risiko ist erhöht, wenn du über 60 bist, Übergewicht hast, rauchst, im Krankenhaus bist oder vor Kurzem im Krankenhaus warst oder operiert wurdest. Es steigt auch bei mehr als 3 Tagen Bettruhe, Reisen von mehr als 4 Stunden im Flugzeug, Zug oder Auto, in der Schwangerschaft oder bis 6 Wochen nach einer Geburt sowie bei östrogenhaltiger Pille oder Hormonersatztherapie."
+    ],
+    "redFlags": [
+      "Atemnot oder Brustschmerzen zusammen mit Schmerzen und Schwellung im Bein. Das Gerinnsel kann in die Lunge gelangt sein (Lungenembolie). Das kann lebensbedrohlich sein."
+    ],
+    "seeDoctorSoon": [
+      "Du vermutest ein Blutgerinnsel im Bein."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Deep vein thrombosis (DVT)",
+        "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Deep Vein Thrombosis in the Legs",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt"
+    }
+  },
+  "common-cold": {
+    "name": "Erkältung (Infekt der oberen Atemwege)",
+    "symptomNotes": {
+      "sore-throat": "Halsschmerzen und möglicherweise Heiserkeit",
+      "fever": "Auch Fieber ist möglich.",
+      "smell-taste-loss": "Geruchs- oder Geschmackssinn können ausfallen."
+    },
+    "signs": [
+      "Verstopfte oder laufende Nase, Niesen, Halsschmerzen, Heiserkeit und Husten",
+      "Die Beschwerden entwickeln sich über 2 bis 3 Tage und betreffen vor allem Nase und Hals.",
+      "Auch Fieber, Muskelschmerzen, der Verlust von Geschmack oder Geruch und Druck in den Ohren oder im Gesicht sind möglich.",
+      "Meist geht es dir nach 1 bis 2 Wochen besser. Eine Grippe beginnt rasch, innerhalb von Stunden, und macht so krank, dass du deinen Alltag nicht wie gewohnt bewältigst."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Fieber, das länger als 3 Tage anhält",
+      "Die Beschwerden verschlimmern sich oder sind nach 10 Tagen noch nicht besser.",
+      "Sehr hohes Fieber oder abwechselnd Hitze und Frieren mit Zittern",
+      "Atemnot oder Brustschmerzen",
+      "Ein Husten, der länger als 3 Wochen dauert",
+      "Du hast Diabetes, eine chronische Herz-, Lungen- oder Nierenerkrankung oder ein geschwächtes Immunsystem, etwa während einer Chemotherapie."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Common cold",
+        "url": "https://www.nhs.uk/conditions/common-cold/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Common Cold (Upper Respiratory Infection)",
+        "url": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/respiratory-viruses/common-cold"
+    }
+  },
+  "pneumonia": {
+    "name": "Lungenentzündung",
+    "symptomNotes": {
+      "cough": "Oft mit gelbem oder grünem Auswurf",
+      "wheezing": "Beim Atmen kann ein Pfeifen zu hören sein.",
+      "chest-pain": "Brustschmerzen beim Einatmen oder Husten",
+      "confusion": "Ältere Menschen werden oft plötzlich verwirrt"
+    },
+    "signs": [
+      "Husten, oft mit gelbem oder grünem Auswurf",
+      "Fieber und Atemnot. Beim Atmen kann ein Pfeifen zu hören sein.",
+      "Brustschmerzen, die kommen und gehen oder beim Einatmen oder Husten auftreten",
+      "Schmerzen am ganzen Körper, starke Müdigkeit und Appetitlosigkeit",
+      "Ältere Menschen werden oft plötzlich verwirrt. Babys können stöhnende Geräusche machen. Manchmal atmen sie nur schneller oder wollen plötzlich nicht mehr trinken."
+    ],
+    "redFlags": [
+      "Schwere Atemnot, etwa wenn die Person zu ersticken droht, nach Luft ringt oder nicht sprechen kann",
+      "Blasse, blaue oder fleckige Haut, Lippen oder Zunge",
+      "Blut abhusten",
+      "Plötzliche Verwirrtheit, etwa wenn du nicht weißt, wo du bist",
+      "Ein Baby lässt sich nicht wecken oder ist ganz schlaff"
+    ],
+    "seeDoctorSoon": [
+      "Husten mit gelbem oder grünem Auswurf",
+      "Brustschmerzen, die kommen und gehen oder beim Atmen oder Husten auftreten",
+      "Atemnot",
+      "Keine Besserung, nachdem du zu Hause 2 bis 3 Tage lang Antibiotika genommen hast"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pneumonia",
+        "url": "https://www.nhs.uk/conditions/pneumonia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Pneumonia",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pneumonia/overview-of-pneumonia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pneumonia/overview-of-pneumonia",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/overview-of-pneumonia"
+    }
+  },
+  "asthma": {
+    "name": "Asthma",
+    "symptomNotes": {
+      "wheezing": "Das Pfeifen kommt und geht. Nachts und früh am Morgen kann es stärker sein."
+    },
+    "signs": [
+      "Pfeifen beim Atmen, Husten, Atemnot und Engegefühl im Brustkorb",
+      "Die Beschwerden kommen und gehen. Nachts und früh am Morgen können sie stärker sein.",
+      "Auslöser sind Bewegung, starke Luftverschmutzung, kalte Luft und Allergene wie Pollen, Staub, Schimmel und Tiere. Auch Infekte und Rauch können Beschwerden auslösen.",
+      "Asthma beginnt meist in der Kindheit, kann aber in jedem Alter auftreten."
+    ],
+    "redFlags": [
+      "Deine Beschwerden verschlimmern sich zu irgendeinem Zeitpunkt während eines Asthmaanfalls",
+      "Dein Notfallspray bringt auch nach der höchstens vorgesehenen Zahl an Sprühstößen keine Besserung (beim blauen Notfallspray 1 Sprühstoß alle 30 bis 60 Sekunden, höchstens 10 Sprühstöße, oder halte dich an deinen ärztlichen Asthma-Notfallplan)",
+      "Du hast einen Asthmaanfall und dein Inhalator ist nicht griffbereit"
+    ],
+    "seeDoctorSoon": [
+      "Lass dich innerhalb von 2 Tagen nach einem Asthmaanfall ärztlich untersuchen, auch wenn du dich besser fühlst.",
+      "Du hast Asthmabeschwerden oder die Behandlung hilft nicht und du brauchst den Inhalator immer öfter.",
+      "Die Beschwerden schränken dich im Alltag ein oder wecken dich nachts."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Asthma",
+        "url": "https://www.nhs.uk/conditions/asthma/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Asthma",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma"
+    }
+  },
+  "copd": {
+    "name": "Chronisch obstruktive Lungenerkrankung (COPD)",
+    "symptomNotes": {
+      "shortness-of-breath": "Atemnot bei oder nach Belastung, die über die Jahre langsam zunimmt",
+      "cough": "Anhaltender Husten mit Auswurf"
+    },
+    "signs": [
+      "Atemnot bei oder nach Belastung, etwa beim Bergaufgehen. Tätigkeiten, die früher leichtfielen, machen dich jetzt kurzatmig.",
+      "Anhaltender Husten mit Auswurf und wiederkehrende Infektionen der Atemwege",
+      "Die Beschwerden beginnen langsam und nehmen über viele Jahre zu.",
+      "Am häufigsten betroffen sind Menschen, die rauchen oder früher geraucht haben, und Menschen, die bei der Arbeit jahrelang Staub, Dämpfe oder Chemikalien eingeatmet haben.",
+      "Atemwegsinfekte, das Einatmen von Rauch, starke Gerüche wie Reinigungsmittel oder Parfüm sowie starke Kälte, Hitze oder Wind können die Beschwerden plötzlich verschlimmern."
+    ],
+    "redFlags": [
+      "Schwere Atemnot, etwa wenn die Person nach Luft ringt, zu ersticken droht oder nicht sprechen kann",
+      "Sehr blasse, blaue oder graue Lippen oder Haut",
+      "Plötzliche Verwirrtheit, etwa wenn du nicht weißt, wo du bist"
+    ],
+    "seeDoctorSoon": [
+      "Stärkere Atemnot als sonst",
+      "Blut abhusten",
+      "Husten seit 3 Wochen oder länger oder wiederkehrende Infekte der Atemwege"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Chronic obstructive pulmonary disease (COPD)",
+        "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Chronic Obstructive Pulmonary Disease",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd"
+    }
+  },
+  "gastritis": {
+    "name": "Magenschleimhautentzündung (Gastritis)",
+    "symptomNotes": {
+      "epigastric-pain": "Schmerzen oder Beschwerden im Oberbauch",
+      "bloating": "Blähungen und Völlegefühl, oft mit Verdauungsbeschwerden"
+    },
+    "signs": [
+      "Schmerzen oder Beschwerden im Oberbauch, oft mit Verdauungsstörungen",
+      "Blähungen, Völlegefühl und weniger Appetit",
+      "Übelkeit und manchmal Erbrechen",
+      "Viele Menschen haben überhaupt keine Symptome",
+      "Häufige Ursachen sind eine Infektion mit H. pylori, die häufige Einnahme von Schmerzmitteln wie Ibuprofen oder Aspirin sowie zu viel Alkohol."
+    ],
+    "redFlags": [
+      "Hellrotes Blut erbrechen oder Erbrochenes, das wie Kaffeesatz aussieht",
+      "Schwarzer, klebriger, sehr übel riechender Stuhl",
+      "Plötzliche starke Schmerzen im Bauch oder Brustkorb"
+    ],
+    "seeDoctorSoon": [
+      "Kein Appetit oder schon nach sehr wenig Essen satt",
+      "Ungewollter Gewichtsverlust",
+      "Ein tastbarer Knoten im Bauch",
+      "Schmerzen beim Schlucken oder Schwierigkeiten beim Schlucken",
+      "Immer wieder Erbrechen"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Gastritis",
+        "url": "https://www.nhs.uk/conditions/gastritis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gastritis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/gastritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/gastritis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/overview-of-gastritis"
+    }
+  },
+  "peptic-ulcer": {
+    "name": "Magen- oder Zwölffingerdarmgeschwür (peptisches Ulkus)",
+    "symptomNotes": {
+      "epigastric-pain": "Brennender, dumpfer oder nagender Schmerz. Bei einem Zwölffingerdarmgeschwür tut es oft auf nüchternen Magen weh. Essen oder säurebindende Mittel lindern den Schmerz.",
+      "poor-sleep": "Der Schmerz kann dich nachts wecken",
+      "gi-bleeding": "Hol sofort medizinische Hilfe, wenn du Blut erbrichst oder schwarzen Stuhl bemerkst."
+    },
+    "signs": [
+      "Schmerzen im Oberbauch direkt unter dem Brustbein. Sie können brennen, dumpf sein, nagen oder sich wie Hunger anfühlen.",
+      "Ein Zwölffingerdarmgeschwür fängt oft gegen 10 Uhr morgens an wehzutun und kann dich nachts wecken. Milch, Essen oder säurebindende Mittel lindern den Schmerz. Nach 2 bis 3 Stunden kommt er wieder.",
+      "Es kann auch Verdauungsstörungen, Sodbrennen, Blähungen, Übelkeit oder Erbrechen geben",
+      "Häufige Ursachen sind eine Infektion mit H. pylori und die häufige Einnahme von Schmerzmitteln wie Ibuprofen. Rauchen und höheres Alter erhöhen das Risiko."
+    ],
+    "redFlags": [
+      "Hellrotes Blut erbrechen oder Erbrochenes, das wie Kaffeesatz aussieht",
+      "Blut im Stuhl oder schwarzer, klebriger, sehr übel riechender Stuhl",
+      "Starke Bauchschmerzen",
+      "Der Bauch tut bei Berührung sehr weh",
+      "Plötzlich einsetzende Brustschmerzen"
+    ],
+    "seeDoctorSoon": [
+      "Bauchschmerzen, die immer schlimmer werden oder nicht verschwinden",
+      "Kein Appetit oder schon nach sehr wenig Essen satt",
+      "Ungewollter Gewichtsverlust",
+      "Ein tastbarer Knoten im Bauch",
+      "Schmerzen beim Schlucken oder Schwierigkeiten beim Schlucken",
+      "Immer wieder Erbrechen",
+      "Ständige Müdigkeit"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Stomach ulcer",
+        "url": "https://www.nhs.uk/conditions/stomach-ulcer/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+    }
+  },
+  "appendicitis": {
+    "name": "Akute Blinddarmentzündung (Appendizitis)",
+    "symptomNotes": {
+      "periumbilical-pain": "Der Schmerz beginnt oft um den Bauchnabel",
+      "rlq-pain": "Nach einigen Stunden wandert der Schmerz in den rechten Unterbauch und wird stärker. Er nimmt zu, wenn der Druck auf die Stelle nachlässt.",
+      "diarrhea": "Auch Durchfall ist möglich.",
+      "constipation": "Auch Verstopfung ist möglich.",
+      "confusion": "Ältere Menschen können plötzlich verwirrt werden"
+    },
+    "signs": [
+      "Der Schmerz beginnt meist um den Bauchnabel, wandert nach ein paar Stunden in den rechten Unterbauch und wird stärker.",
+      "Gehen, Husten oder Druck auf den rechten Unterbauch verstärken den Schmerz. Ziehst du die Knie zur Brust, kann er etwas nachlassen.",
+      "Wenn bei der Untersuchung auf den rechten Unterbauch gedrückt und dann losgelassen wird, kann der Schmerz plötzlich viel stärker werden (Loslassschmerz).",
+      "Übelkeit, Erbrechen, Appetitlosigkeit, Fieber und möglicherweise Verstopfung oder Durchfall",
+      "Bei Schwangeren, Kindern und älteren Menschen können die Schmerzen leichter sein, langsamer beginnen oder an einer anderen Stelle sitzen. Ältere Menschen können plötzlich verwirrt sein."
+    ],
+    "redFlags": [
+      "Starke Bauchschmerzen, auch wenn sie kurz nachlassen und sich dann über den ganzen Bauch ausbreiten und bei jeder Bewegung wehtun (der Wurmfortsatz kann geplatzt sein)",
+      "Verwirrtheit oder fleckige oder blassere Haut als sonst (mögliche Blutvergiftung, Sepsis)",
+      "Atembeschwerden",
+      "Bauchschmerzen, die langsam stärker werden oder nicht weggehen",
+      "Bauchschmerzen, die in den rechten Unterbauch wandern"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+    }
+  },
+  "gallstones-cholecystitis": {
+    "name": "Gallensteine und akute Gallenblasenentzündung",
+    "symptomNotes": {
+      "ruq-pain": "Starke Schmerzen rechts unter den Rippen, die 30 Minuten bis mehrere Stunden dauern und beim tiefen Einatmen stärker werden",
+      "epigastric-pain": "Auch Schmerzen in der Mitte des Oberbauchs sind möglich.",
+      "shoulder-pain": "Der Schmerz zieht in die rechte Schulter.",
+      "fever": "Eine entzündete Gallenblase (Cholezystitis) verursacht oft Fieber",
+      "jaundice": "Manchmal werden die Haut und das Weiß der Augen gelb"
+    },
+    "signs": [
+      "Bei einer Gallenkolik treten starke, anhaltende Schmerzen in der Mitte des Oberbauchs oder rechts unter den Rippen auf. Sie dauern länger als 30 Minuten bis mehrere Stunden. Oft kommen Übelkeit und Erbrechen dazu.",
+      "Eine akute Gallenblasenentzündung (Cholezystitis) verursacht plötzlich starke, scharfe Schmerzen im rechten Oberbauch. Sie können in die rechte Schulter ziehen und lassen nach mehreren Stunden nicht nach.",
+      "Beim tiefen Einatmen wird der Schmerz stärker. Die Berührung des rechten Oberbauchs ist sehr schmerzhaft.",
+      "Fieber, Schwitzen und Appetitlosigkeit sind bei einer Gallenblasenentzündung häufig. Manchmal werden Haut und Augenweiß gelb."
+    ],
+    "redFlags": [
+      "Plötzliche starke Bauchschmerzen",
+      "Bauchschmerzen, die in den Rücken ausstrahlen, zusammen mit Erbrechen",
+      "Sehr hohes Fieber oder abwechselnd Hitze und Frieren mit Zittern",
+      "Gelbfärbung der Haut oder des Weißen in den Augen"
+    ],
+    "seeDoctorSoon": [
+      "Bauchschmerzen, die länger als 30 Minuten anhalten"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Gallstones",
+        "url": "https://www.nhs.uk/conditions/gallstones/"
+      },
+      {
+        "title": "NHS: Acute cholecystitis",
+        "url": "https://www.nhs.uk/conditions/acute-cholecystitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gallstones and Acute Cholecystitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones",
+      "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/cholelithiasis"
+    }
+  },
+  "acute-pancreatitis": {
+    "name": "Akute Bauchspeicheldrüsenentzündung (Pankreatitis)",
+    "symptomNotes": {
+      "epigastric-pain": "Plötzlicher starker Schmerz wie ein Messerschnitt, der nicht nachlässt. Vorbeugen oder Anziehen der Knie lindert ihn.",
+      "flank-pain": "Der Schmerz kann zu beiden Körperseiten ziehen.",
+      "upper-back-pain": "Der Schmerz kann in den Rücken ziehen.",
+      "luq-pain": "Plötzlicher starker Schmerz, der auf einer Seite des Oberbauchs sitzen kann und nicht nachlässt"
+    },
+    "signs": [
+      "Plötzliche starke Bauchschmerzen wie ein Messerschnitt, die nicht nachlassen. Sie können in der Oberbauchmitte, auf einer Seite oder im ganzen Bauch sitzen.",
+      "Der Schmerz kann zu beiden Seiten des Körpers und in den Rücken ziehen.",
+      "Essen, Bewegung und flaches Liegen verstärken den Schmerz. Beim Vorbeugen oder mit angezogenen Knien lässt er nach.",
+      "Fieber, Übelkeit, Erbrechen",
+      "Die häufigsten Ursachen sind Gallensteine und hoher Alkoholkonsum."
+    ],
+    "redFlags": [
+      "Plötzliche starke Bauchschmerzen, die in den Rücken ausstrahlen",
+      "Plötzliche starke Bauchschmerzen mit einem Blähbauch, der nicht weggeht oder immer wiederkommt",
+      "Plötzliche starke Bauchschmerzen mit sehr schnellem Herzschlag oder Atembeschwerden",
+      "Plötzliche starke Bauchschmerzen mit bläulichen Flecken wie bei einem Bluterguss um den Bauchnabel, an den Körperseiten oder oben außen an den Oberschenkeln",
+      "Plötzliche starke Bauchschmerzen, die nicht weggehen oder immer wiederkommen",
+      "Plötzliche starke Bauchschmerzen mit Fieber oder abwechselnd Hitze und Frieren mit Zittern"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Acute pancreatitis",
+        "url": "https://www.nhs.uk/conditions/acute-pancreatitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Pancreatitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis"
+      },
+      {
+        "title": "MedlinePlus: Acute pancreatitis",
+        "url": "https://medlineplus.gov/ency/article/000287.htm"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/pancreatitis/acute-pancreatitis"
+    }
+  },
+  "gerd": {
+    "name": "Gastroösophageale Refluxkrankheit (Sodbrennen, saures Aufstoßen)",
+    "symptomNotes": {
+      "heartburn": "Brennen hinter dem Brustbein und saurer Geschmack im Mund, stärker nach dem Essen, im Liegen oder beim Vorbeugen",
+      "cough": "Ein Husten, der immer wieder kommt",
+      "sore-throat": "Eine heisere Stimme",
+      "bloating": "Aufstoßen und Blähungen",
+      "difficulty-swallowing": "Es fühlt sich an, als bliebe Essen im Hals stecken. Lass das zeitnah ärztlich abklären.",
+      "chest-pain": "Brennen hinter dem Brustbein, stärker nach dem Essen, im Liegen oder beim Vorbeugen. Ist es neu oder kommt Atemnot, Schwitzen oder Schmerz im Arm oder Kiefer dazu, geh von einem möglichen Herzproblem aus und hol sofort Notfallhilfe."
+    },
+    "signs": [
+      "Ein brennendes Gefühl in der Mitte der Brust, hinter dem Brustbein (Sodbrennen)",
+      "Ein saurer Geschmack im Mund, verursacht durch Magensäure, die wieder hochkommt",
+      "Oft stärker nach dem Essen, im Liegen oder beim Vorbeugen",
+      "Auch wiederkehrender Husten oder Schluckauf, Heiserkeit, Mundgeruch, Blähungen oder Übelkeit sind möglich.",
+      "Kaffee, Tomaten, Alkohol, Schokolade, fettiges oder scharfes Essen, Übergewicht, Rauchen, Schwangerschaft, Stress und manche Medikamente können die Beschwerden auslösen oder verstärken."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Symptome werden immer schlimmer",
+      "Es fühlt sich an, als würde dir Essen beim Schlucken im Hals stecken bleiben.",
+      "Häufiges Erbrechen",
+      "Gewichtsverlust ohne erkennbaren Grund"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Heartburn and acid reflux",
+        "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gastroesophageal Reflux Disease (GERD)",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd"
+    }
+  },
+  "ibs": {
+    "name": "Reizdarmsyndrom",
+    "symptomNotes": {
+      "lower-abdominal-pain": "Meist im Unterbauch, stärker nach dem Essen und schwächer nach dem Stuhlgang",
+      "llq-pain": "Bauchschmerzen oder Krämpfe, manchmal links unten. Nach dem Stuhlgang lassen sie nach.",
+      "rlq-pain": "Bauchschmerzen oder Krämpfe, manchmal rechts unten. Nach dem Stuhlgang lassen sie nach."
+    },
+    "signs": [
+      "Bauchschmerzen oder Krämpfe, meist im Unterbauch, schlimmer nach dem Essen und besser nach dem Stuhlgang",
+      "Blähbauch. Der Bauch fühlt sich aufgebläht und unangenehm voll an.",
+      "Durchfall mit wässrigem Stuhl und plötzlichem Stuhldrang oder Verstopfung, bei der du pressen musst und das Gefühl hast, der Darm sei noch nicht leer. Die Beschwerden kommen und gehen.",
+      "Auch viele Darmgase, Schleim im Stuhl, Müdigkeit, Übelkeit oder Rückenschmerzen sind möglich.",
+      "Alkohol, Koffein, scharfes oder fettiges Essen, Stress und Angst können einen Schub auslösen."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Spürbarer Gewichtsverlust ohne bekannte Ursache",
+      "Blutungen aus dem After oder blutiger Durchfall",
+      "Ein harter Knoten oder eine Schwellung im Bauch",
+      "Atemnot, Herzklopfen und blassere Haut als sonst"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Irritable bowel syndrome (IBS) symptoms",
+        "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Irritable Bowel Syndrome",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs"
+    }
+  },
+  "kidney-stone": {
+    "name": "Nierensteine (Nierenkolik)",
+    "symptomNotes": {
+      "flank-pain": "Starke, wellenartige Schmerzen auf einer Seite im Bauch oder im unteren Rücken, die bis zur Leiste ziehen können",
+      "frequent-urination": "Häufiger Harndrang",
+      "urine-change": "Trüber, dunkler oder blutiger Urin",
+      "llq-pain": "Der Schmerz sitzt auf einer Seite des Rückens unter den Rippen und zieht in Wellen in den seitlichen Unterbauch und die Leiste.",
+      "rlq-pain": "Der Schmerz sitzt auf einer Seite des Rückens unter den Rippen und zieht in Wellen in den seitlichen Unterbauch und die Leiste.",
+      "groin-pain": "Der Schmerz zieht von der Seite nach innen in die Leiste.",
+      "testicle-pain": "Der Schmerz kann bis in die Gegend um die Hoden ziehen.",
+      "painful-urination": "Ein Stein nahe der Blase kann Schmerzen beim Wasserlassen und starken Harndrang auslösen. Geh bei Fieber oder Schüttelfrost sofort in die Notaufnahme."
+    },
+    "signs": [
+      "Der Schmerz beginnt meist seitlich am Bauch oder auf einer Seite des unteren Rückens, zwischen Rippen und Hüfte.",
+      "Der Schmerz kann nach innen in die Leiste und bis zu den Hoden oder zum Scheideneingang ziehen.",
+      "Der Schmerz kommt in Wellen und kann im schlimmsten Fall extrem stark sein",
+      "Häufiger Harndrang sowie trüber, dunkler oder blutiger Urin",
+      "Übelkeit, Erbrechen"
+    ],
+    "redFlags": [
+      "Extrem starke Schmerzen",
+      "Fieber oder abwechselnd Hitze und Frieren mit Zittern. Wenn der Urinabfluss aus der Niere blockiert ist und eine Infektion hinzukommt, ist sofortige Behandlung nötig."
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Kidney stones",
+        "url": "https://www.nhs.uk/conditions/kidney-stones/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Quick Facts: Stones in the Urinary Tract (Kidney Stones)",
+        "url": "https://www.msdmanuals.com/home/quick-facts-kidney-and-urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract-kidney-stones"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Kidney Stones (Renal Colic)",
+        "url": "https://www.msdmanuals.com/home/urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract"
+      },
+      {
+        "title": "European Association of Urology: Urolithiasis guidelines",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract",
+      "professional": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+    }
+  },
+  "uti": {
+    "name": "Harnwegsinfekt (Harnwegsinfektion, Blasenentzündung, Nierenbeckenentzündung)",
+    "symptomNotes": {
+      "painful-urination": "Schmerzen oder Brennen beim Wasserlassen",
+      "frequent-urination": "Du musst oft und dringend Wasser lassen und nachts häufiger als sonst dafür aufstehen.",
+      "lower-abdominal-pain": "Unterbauchschmerzen",
+      "flank-pain": "Seitliche Schmerzen unter den Rippen zusammen mit Fieber können auf eine Niereninfektion hinweisen.",
+      "confusion": "Ältere oder gebrechliche Menschen können verwirrt oder unruhig werden."
+    },
+    "signs": [
+      "Schmerzen oder Brennen beim Wasserlassen",
+      "Du musst oft und dringend Wasser lassen und nachts häufiger als sonst dafür aufstehen.",
+      "Trüber oder blutiger Urin, Unterbauchschmerzen, Müdigkeit oder Schwäche",
+      "Schmerzen im Rücken oder seitlich unter den Rippen zusammen mit Fieber, Schüttelfrost oder Zittern können darauf hinweisen, dass die Infektion eine Niere erreicht hat.",
+      "Ältere oder gebrechliche Menschen können verwirrt oder unruhig werden oder öfter ungewollt Urin verlieren. Kinder können Fieber haben, gereizt sein, weniger essen und trinken, ins Bett machen oder erbrechen."
+    ],
+    "redFlags": [
+      "Du oder dein Kind seid verwirrt, sehr schläfrig oder habt Schwierigkeiten beim Sprechen"
+    ],
+    "seeDoctorSoon": [
+      "Blut im Urin oder Schmerzen im Rücken oder an der Seite",
+      "Die Beschwerden werden rasch stärker, sind nach 48 Stunden noch nicht besser oder kehren immer wieder zurück.",
+      "Sehr hohe oder sehr niedrige Körpertemperatur oder Zittern",
+      "Anzeichen eines Harnwegsinfekts bei Personen ab 65 Jahren, bis einschließlich 15 Jahren, bei männlichen Personen, Schwangeren oder Menschen mit Diabetes, Harnkatheter oder geschwächtem Immunsystem"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Urinary tract infections (UTIs)",
+        "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bladder Infection",
+        "url": "https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/bladder-infection"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/overview-of-urinary-tract-infections-utis",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/urinary-tract-infections/introduction-to-urinary-tract-infections"
+    }
+  },
+  "lumbar-disc-herniation": {
+    "name": "Bandscheibenvorfall im unteren Rücken (Ischias)",
+    "symptomNotes": {
+      "leg-pain": "Scharfer oder brennender Schmerz im Gesäß und an der Rückseite eines Beins, oft bis zum Fuß",
+      "numbness": "Taubheit oder Kribbeln im Bein oder Fuß",
+      "weakness": "Schwäche im Bein",
+      "bladder-bowel-control": "Es ist ein Notfall, wenn du Urin oder Stuhl nicht mehr halten oder nicht mehr ausscheiden kannst."
+    },
+    "signs": [
+      "Der Schmerz zieht meist vom Gesäß an der Rückseite eines Beins entlang, oft bis in den Fuß und die Zehen.",
+      "Der Schmerz entlang der Beinrückseite ist oft scharf oder brennend.",
+      "Das Bein oder der Fuß kann sich taub oder schwach anfühlen oder kribbeln.",
+      "Bewegung, Niesen oder Husten können den Schmerz verstärken.",
+      "Oft schmerzt auch der untere Rücken. Die Ursache ist meist eine Bandscheibe im unteren Rücken, die sich vorwölbt und auf den Ischiasnerv drückt oder ihn reizt."
+    ],
+    "redFlags": [
+      "Ischiasschmerzen in beiden Beinen",
+      "Starke oder zunehmende Schwäche oder Taubheit in beiden Beinen oder Gefühlsverlust in einem oder beiden Beinen",
+      "Taubheit im Genitalbereich oder rund um den After",
+      "Neue Schwierigkeiten beim Wasserlassen, kein Wasserlassen möglich oder ungewollter Urinverlust",
+      "Du spürst neu nicht mehr, wann du Stuhlgang hast, oder kannst den Stuhl nicht mehr halten",
+      "Rückenschmerzen nach einem schweren Unfall, etwa einem Autounfall"
+    ],
+    "seeDoctorSoon": [
+      "Keine Besserung nach ein paar Wochen Behandlung zu Hause, stärkere Beschwerden oder Einschränkungen im Alltag",
+      "Rückenschmerzen mit hohem Fieber oder abwechselnd Hitze und Frieren mit Zittern",
+      "Rückenschmerzen zusammen mit Gewichtsverlust ohne erkennbaren Grund oder einem Knoten am Rücken",
+      "Rückenschmerzen, die nachts schlimmer sind"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sciatica",
+        "url": "https://www.nhs.uk/conditions/sciatica/"
+      },
+      {
+        "title": "NHS: Slipped disc",
+        "url": "https://www.nhs.uk/conditions/slipped-disc/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Herniated Disc in the Lower Back (Sciatica)",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
+    }
+  },
+  "cervical-spondylosis": {
+    "name": "Zervikale Spondylose",
+    "symptomNotes": {
+      "neck-pain": "Nacken- und Schulterschmerzen oder Steifheit, die kommen und gehen",
+      "headache": "Kopfschmerzen, die oft im Nacken beginnen",
+      "arm-hand-pain": "Schmerzen in einem Arm",
+      "numbness": "Kribbeln in einem Arm. Lass es zeitnah ärztlich abklären, wenn es auftritt.",
+      "upper-back-pain": "Schmerzen zwischen den Schulterblättern"
+    },
+    "signs": [
+      "Nacken- und Schulterschmerzen oder Steifheit, die kommen und gehen",
+      "Kopfschmerzen, die oft im Nacken beginnen",
+      "Die Halswirbelsäule nutzt sich mit dem Alter ab. Das kommt vor allem nach dem 40. Lebensjahr vor. Viele haben gar keine Beschwerden.",
+      "Manche spüren Kribbeln in einem Arm oder Schmerzen zwischen den Schulterblättern. Lass das zeitnah ärztlich abklären, wenn es bei dir auftritt."
+    ],
+    "redFlags": [
+      "Neu aufgetretene Schwierigkeiten beim Gehen",
+      "Du kannst Urin oder Stuhl nicht mehr halten",
+      "Die Hände sind plötzlich ungeschickt, etwa wenn du keine Knöpfe mehr schließen kannst",
+      "Anzeichen eines Schlaganfalls: Eine Gesichtshälfte hängt herab, beide Arme lassen sich nicht gleichzeitig heben und oben halten oder die Sprache ist verwaschen oder undeutlich."
+    ],
+    "seeDoctorSoon": [
+      "Plötzliche starke Nackenschmerzen oder Schmerzen, die schnell schlimmer werden",
+      "Arme oder Beine, die sich schwer oder schwach anfühlen",
+      "Nacken- oder Armschmerzen zusammen mit Kribbeln in einem Arm",
+      "Schmerzen zwischen den Schulterblättern",
+      "Nackenschmerzen oder Steifheit, die nach ein paar Wochen nicht nachlassen oder bei Bewegung stärker werden"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cervical spondylosis",
+        "url": "https://www.nhs.uk/conditions/cervical-spondylosis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cervical Spondylosis",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/cervical-spondylosis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/cervical-spondylosis",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/cervical-spondylosis-and-spondylotic-cervical-myelopathy"
+    }
+  },
+  "frozen-shoulder": {
+    "name": "Schultersteife (Frozen Shoulder, adhäsive Kapsulitis)",
+    "symptomNotes": {
+      "shoulder-pain": "Kann nachts schlimmer sein",
+      "stiffness": "Die Schulter ist steif und schwer zu heben",
+      "poor-sleep": "Schulterschmerzen stören den Schlaf"
+    },
+    "signs": [
+      "Schulterschmerzen, die nachts stärker sein und den Schlaf stören können",
+      "Eine steife Schulter, die schwer zu bewegen ist",
+      "Oft ist die Ursache unklar. Eine Schultersteife kommt häufiger nach einer Verletzung oder Operation vor, die die Bewegung des Arms einschränkt, und bei Menschen mit Diabetes.",
+      "Bis es besser wird, können Monate bis Jahre vergehen. Schmerzen und Steifheit verschwinden aber meist irgendwann."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Schulterschmerzen und Steifheit, die nicht verschwinden",
+      "Schmerzen, die es schwer machen, Arm und Schulter zu bewegen"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Frozen shoulder",
+        "url": "https://www.nhs.uk/conditions/frozen-shoulder/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "knee-osteoarthritis": {
+    "name": "Kniearthrose",
+    "symptomNotes": {
+      "joint-pain": "Knieschmerzen beim Gehen, auf Treppen sowie bergauf oder bergab",
+      "stiffness": "Steifheit nach einer Ruhephase. Morgens hält sie höchstens 30 Minuten an.",
+      "joint-swelling": "Das Knie kann anschwellen",
+      "knee-pain": "Knieschmerzen beim Gehen, auf Treppen sowie bergauf oder bergab"
+    },
+    "signs": [
+      "Schmerzen und Steifheit im Knie und Probleme beim Bewegen. Am meisten schmerzt es beim Gehen, besonders an Steigungen, auf abschüssigen Wegen oder auf Treppen.",
+      "Das Gelenk ist druckempfindlich und kann anschwellen. Beim Bewegen kannst du ein Reiben hören oder spüren. Manchmal gibt das Knie plötzlich nach.",
+      "Schmerzen und Steifheit nach einer Ruhephase. Morgens ist das Gelenk entweder nicht steif oder die Steifheit dauert höchstens 30 Minuten. Hält sie länger an, kann das auf rheumatoide Arthritis hinweisen.",
+      "Wie oft die Beschwerden auftreten, kann davon abhängen, wie viel du dich bewegst, und sogar vom Wetter.",
+      "Die Erkrankung wird mit dem Alter häufiger. Frauen, Menschen mit starkem Übergewicht, früherer Gelenkverletzung oder Arthrose in der Familie haben ein höheres Risiko."
+    ],
+    "redFlags": [
+      "Plötzliche starke Schmerzen in einem Gelenk, dazu eine Schwellung, eine veränderte Hautfarbe und eingeschränkte Beweglichkeit, oder Gelenkschmerzen mit Fieber oder abwechselnd Hitze und Frieren mit Zittern. Dahinter kann eine Gelenkinfektion (septische Arthritis) stecken."
+    ],
+    "seeDoctorSoon": [
+      "Anhaltende Arthrosebeschwerden"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "title": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Osteoarthritis of the Knee",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa"
+    }
+  },
+  "gout": {
+    "name": "Gicht",
+    "symptomNotes": {
+      "joint-pain": "Plötzliche starke Gelenkschmerzen, oft beginnend in der Nacht",
+      "foot-pain": "Meist am Grundgelenk des großen Zehs",
+      "joint-swelling": "Das Gelenk ist rot, geschwollen und heiß und tut bei Berührung sehr weh.",
+      "knee-pain": "Das Knie kann auch plötzlich rot, geschwollen und sehr schmerzhaft werden",
+      "red-swollen-skin": "Die Haut über dem Gelenk ist rot, geschwollen und heiß"
+    },
+    "signs": [
+      "Plötzliche starke Gelenkschmerzen, meist am Grundgelenk des großen Zehs. Auch Fuß, Knöchel, Knie, Hand, Handgelenk oder Ellenbogen können betroffen sein.",
+      "Ein Anfall beginnt oft nachts und der Schmerz nimmt zu.",
+      "Das Gelenk ist rot, geschwollen und heiß. Bewegung und Berührung verstärken den Schmerz.",
+      "Ohne Behandlung dauert ein Anfall in der Regel 1 bis 2 Wochen",
+      "Eine fiebrige Erkrankung, zu viel Alkohol oder Essen, Flüssigkeitsmangel, eine Gelenkverletzung und manche Medikamente können einen Anfall auslösen."
+    ],
+    "redFlags": [
+      "Zunehmende Gelenkschmerzen und Schwellung zusammen mit hohem Fieber oder abwechselnd Hitze und Frieren mit Zittern oder mit Übelkeit, sodass du nichts essen kannst. Dahinter kann eine Gelenkinfektion stecken.",
+      "Temperatur über 38,3 °C, Schüttelfrost oder schwere Beschwerden wie Schwäche, Erbrechen, Hautausschlag oder Atemnot"
+    ],
+    "seeDoctorSoon": [
+      "Du hast zum ersten Mal Beschwerden wie bei Gicht."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gout",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/crystal-induced-arthritides/gout"
+    }
+  },
+  "plantar-fasciitis": {
+    "name": "Entzündung der Sehnenplatte an der Fußsohle (Plantarfasziitis)",
+    "symptomNotes": {
+      "foot-pain": "Schmerzen an Ferse und Fußgewölbe, am stärksten bei den ersten Schritten nach dem Aufstehen oder einer Ruhepause",
+      "heel-pain": "Schmerzen an Ferse und Fußgewölbe, am stärksten bei den ersten Schritten nach dem Aufstehen oder einer Ruhepause"
+    },
+    "signs": [
+      "Schmerzen an der Fußsohle, um die Ferse oder am Fußgewölbe",
+      "Die ersten Schritte nach dem Aufstehen oder einer Ruhepause sind am schlimmsten. Bei weiterer Bewegung lassen die Schmerzen nach.",
+      "Langes Stehen, Gehen und Laufen sowie Dehnen der Fußsohle verstärken die Schmerzen.",
+      "Häufiger im Alter von 40 bis 60 Jahren, bei Übergewicht, nach Beginn von Training auf hartem Untergrund oder bei Schuhen, die schlecht dämpfen oder stützen"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Keine Besserung nach 2 Wochen Behandlung zu Hause",
+      "Kribbeln oder Gefühlsverlust im Fuß",
+      "Fußschmerzen bei Diabetes"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Plantar fasciitis",
+        "url": "https://www.nhs.uk/conditions/plantar-fasciitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Plantar Fasciitis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/plantar-fasciitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/plantar-fasciitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/plantar-fasciitis"
+    }
+  },
+  "tennis-elbow": {
+    "name": "Tennisarm (laterale Epicondylitis)",
+    "symptomNotes": {
+      "arm-hand-pain": "Schmerzen außen am Ellenbogen, stärker beim Heben, Greifen oder Drehen des Handgelenks",
+      "poor-sleep": "Starke Schmerzen können den Schlaf stören."
+    },
+    "signs": [
+      "Schmerzen außen am Ellenbogen, manchmal auch im Unterarm",
+      "Leichte Beschwerden merkst du nur bei Belastung des Arms. Starke Schmerzen können dauerhaft sein und den Schlaf stören.",
+      "Heben, Beugen des Arms, Zugreifen und Drehen des Handgelenks verstärken den Schmerz.",
+      "Der Ellenbogen schmerzt bei Berührung oder ist leicht geschwollen.",
+      "Meist entsteht der Schmerz durch wiederholtes Greifen und Drehen von Handgelenk und Unterarm, etwa beim Tippen, bei der Arbeit mit einer Maus, beim Nähen und Schrauben, beim Tennis oder beim Spielen eines Instruments."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Ellenbogenschmerzen trotz mindestens 2 Wochen Schonung und Behandlung zu Hause"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tennis elbow",
+        "url": "https://www.nhs.uk/conditions/tennis-elbow/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Tennis Elbow (Lateral Epicondylitis)",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/lateral-epicondylitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/lateral-epicondylitis",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/lateral-epicondylitis"
+    }
+  },
+  "low-back-strain": {
+    "name": "Zerrung im unteren Rücken und unspezifische Kreuzschmerzen",
+    "symptomNotes": {
+      "low-back-pain": "Meist im unteren Rücken. Die Schmerzen lassen in der Regel innerhalb weniger Wochen nach."
+    },
+    "signs": [
+      "Rückenschmerzen sind sehr häufig, besonders im unteren Rückenbereich.",
+      "Eine häufige Ursache ist eine Verletzung wie eine Muskelzerrung.",
+      "Meist lassen die Beschwerden nach wenigen Wochen nach. Manchmal halten sie länger an oder kommen wieder."
+    ],
+    "redFlags": [
+      "Rückenschmerzen mit Schmerzen, Kribbeln, Schwäche oder Taubheit in beiden Beinen",
+      "Gefühlsverlust im Genitalbereich oder rund um den After",
+      "Veränderungen beim Wasserlassen oder Stuhlgang, etwa Schwierigkeiten beim Wasserlassen oder ungewollter Verlust von Urin oder Stuhl",
+      "Verändertes Gefühl in Penis oder Scheide beim Sex oder plötzlich keine Erektion oder keinen Orgasmus mehr bekommen",
+      "Rückenschmerzen zusammen mit Brustschmerzen",
+      "Rückenschmerzen nach einem schweren Unfall, etwa einem Autounfall"
+    ],
+    "seeDoctorSoon": [
+      "Rückenschmerzen mit Fieber, Hitzegefühl und Zittern oder allgemeinem Krankheitsgefühl",
+      "Rückenschmerzen, die plötzlich und stark sind oder sich schnell verschlimmern",
+      "Gewichtsverlust ohne erkennbaren Grund, ein Knoten am Rücken oder eine veränderte Rückenform",
+      "Schmerzen, die in Ruhe anhalten oder nachts stärker werden, oder Schmerzen, die beim Niesen, Husten oder Stuhlgang zunehmen",
+      "Keine Besserung nach ein paar Wochen Behandlung zu Hause oder Schmerzen im oberen Rücken zwischen den Schultern statt im unteren Rücken"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Low Back Strain and Non-specific Low Back Pain",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/overview-of-neck-and-back-pain"
+    }
+  },
+  "costochondritis": {
+    "name": "Entzündung am Rippenknorpel (Kostochondritis)",
+    "symptomNotes": {
+      "chest-pain": "Scharfer Schmerz vorne oder seitlich am Brustkorb. Druck neben dem Brustbein oder auf die Rippen tut weh. Tiefes Atmen und Bewegung des Oberkörpers verstärken den Schmerz."
+    },
+    "signs": [
+      "Scharfer Schmerz vorne oder seitlich am Brustkorb",
+      "Der Schmerz wird beim Bewegen des Oberkörpers, beim Hinlegen oder tiefen Atmen stärker.",
+      "Drücken auf die Mitte der Brust oder auf die Rippen schmerzt",
+      "Kann von einigen Wochen bis zu einigen Monaten dauern"
+    ],
+    "redFlags": [
+      "Plötzliche Brustschmerzen, Brustschmerzen, die in Arm, Hals oder Kiefer ausstrahlen, oder Engegefühl im Brustkorb. Dahinter kann ein Herzinfarkt stecken.",
+      "Brustschmerzen mit Atembeschwerden, sehr schnellem Herzschlag oder Blut beim Husten. Dahinter kann ein Blutgerinnsel in der Lunge (Lungenembolie) stecken.",
+      "Plötzliche starke Brust- oder Rückenschmerzen, als würde etwas im Inneren reißen, mit Atemnot oder Schwierigkeiten beim Gehen, Sehen oder Sprechen. Dahinter kann ein Einriss der Hauptschlagader (Aortendissektion) stecken."
+    ],
+    "seeDoctorSoon": [
+      "Lass die Brustschmerzen zeitnah ärztlich abklären, auch wenn du eine Rippenknorpelentzündung vermutest. Ernstere Ursachen müssen zuerst ausgeschlossen werden."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Costochondritis",
+        "url": "https://www.nhs.uk/conditions/costochondritis/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "migraine": {
+    "name": "Migräne",
+    "symptomNotes": {
+      "headache": "Oft pochende, einseitige Kopfschmerzen, stärker bei Bewegung. Sie dauern 4 Stunden bis 3 Tage. Licht und Geräusche sind schwer zu ertragen.",
+      "blurred-vision": "Ein Anfall kann mit einem Warnzeichen (Aura) beginnen, etwa Zickzacklinien oder Lichtblitzen.",
+      "numbness": "Zur Aura können auch Taubheit oder Kribbeln gehören.",
+      "vertigo": "Manche haben Drehschwindelanfälle im Zusammenhang mit Migräne (vestibuläre Migräne). Meist sind diese Anfälle keine Aura. Nur bei einer selteneren Migräneform ist Drehschwindel Teil der Aura."
+    },
+    "signs": [
+      "Pochende, manchmal starke Kopfschmerzen, oft auf einer Seite und stärker bei Bewegung",
+      "Ein Anfall dauert meist 4 Stunden bis 3 Tage.",
+      "Übelkeit oder Erbrechen und starke Empfindlichkeit gegen Licht und Geräusche",
+      "Manche haben vor einem Anfall Warnzeichen (Aura), etwa Zickzacklinien oder Lichtblitze, Taubheit oder Kribbeln, Schwindel oder Schwierigkeiten beim Sprechen. Die Aura dauert meist höchstens 1 Stunde."
+    ],
+    "redFlags": [
+      "Plötzliche, extrem starke Kopfschmerzen",
+      "Schwierigkeiten beim Sprechen oder Gedächtnisprobleme",
+      "Sehverlust, verschwommenes Sehen oder Doppelbilder",
+      "Schläfrigkeit oder Verwirrtheit",
+      "Krampfanfall",
+      "Hohes Fieber mit Anzeichen einer Hirnhautentzündung, etwa einem steifen Nacken oder einem Ausschlag, der sich auch beim Andrücken eines Glases nicht wegdrücken lässt",
+      "Schwäche oder Lähmung in einem Arm, einem Bein oder einer Gesichtshälfte",
+      "Eine kürzlich erlittene Kopfverletzung"
+    ],
+    "seeDoctorSoon": [
+      "Ein Anfall dauert länger als 72 Stunden.",
+      "Die Aura dauert mehr als 1 Stunde",
+      "Migräne während der Schwangerschaft oder kurz nach der Geburt",
+      "Die Anfälle sind stark, werden schlimmer, dauern länger als sonst oder treten öfter als 1-mal pro Woche auf."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Migraine",
+        "url": "https://www.nhs.uk/conditions/migraine/"
+      },
+      {
+        "title": "NHS: Meningitis",
+        "url": "https://www.nhs.uk/conditions/meningitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Migraine",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/migraines"
+      },
+      {
+        "title": "International Headache Society: ICHD-3 A1.6.6 Vestibular migraine",
+        "url": "https://ichd-3.org/appendix/a1-migraine/a1-6-episodic-syndromes-that-may-be-associated-with-migraine/a1-6-6-vestibular-migraine/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/migraines",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/migraine"
+    }
+  },
+  "tension-headache": {
+    "name": "Spannungskopfschmerzen",
+    "symptomNotes": {
+      "headache": "Schmerzen auf beiden Kopfseiten, wie ein enges Band um den Kopf. Berührung der Kopfhaut kann sie verstärken.",
+      "neck-pain": "Auch der Nacken kann wehtun.",
+      "face-pain": "Auch das Gesicht kann weh tun"
+    },
+    "signs": [
+      "Schmerzen auf beiden Seiten des Kopfes, im Gesicht oder im Nacken",
+      "Es fühlt sich an wie Druck am Kopf oder wie ein enges Band um den Kopf.",
+      "Die betroffene Stelle kann druckempfindlich sein. Berührungen der Kopfhaut können den Schmerz verstärken.",
+      "Jede Episode dauert mindestens 30 Minuten und kann mehrere Tage dauern.",
+      "Oft hängen die Kopfschmerzen mit Stress, schlechtem Schlaf oder Koffein zusammen. Auch zu häufig oder zu lange eingenommene Schmerzmittel können Kopfschmerzen verursachen."
+    ],
+    "redFlags": [
+      "Kopfschmerzen nach einer Kopfverletzung",
+      "Plötzliche, extrem starke Kopfschmerzen",
+      "Plötzliche Schwierigkeiten beim Sprechen oder Gedächtnisprobleme",
+      "Sehverlust",
+      "Schläfrigkeit oder Verwirrtheit",
+      "Hohes Fieber mit Anzeichen einer Hirnhautentzündung, etwa einem steifen Nacken oder einem Ausschlag, der sich auch beim Andrücken eines Glases nicht wegdrücken lässt",
+      "Kopfschmerzen zusammen mit einem Auge, dessen Weiß gerötet ist",
+      "Starke Kopfschmerzen mit Taubheit oder Schwäche in einem Arm oder Bein"
+    ],
+    "seeDoctorSoon": [
+      "Starke Kopfschmerzen mit Kieferschmerzen beim Essen, verschwommenem Sehen, Doppelbildern oder druckempfindlicher Kopfhaut",
+      "Mehrmals pro Woche Kopfschmerzen oder starke Kopfschmerzen, gegen die Schmerzmittel und Entspannung nicht helfen",
+      "Pochende Schmerzen auf einer Kopfseite oder an der Stirn oder Kopfschmerzen mit Übelkeit, Erbrechen, Licht- und Geräuschempfindlichkeit. Dahinter kann Migräne oder eine andere Art von Kopfschmerz stecken."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tension headaches",
+        "url": "https://www.nhs.uk/conditions/tension-headaches/"
+      },
+      {
+        "title": "NHS: Meningitis",
+        "url": "https://www.nhs.uk/conditions/meningitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Tension-Type Headaches",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches"
+      },
+      {
+        "title": "CDC: Signs and symptoms of stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/tension-type-headache"
+    }
+  },
+  "stroke": {
+    "name": "Schlaganfall",
+    "symptomNotes": {
+      "facial-droop": "Eine Gesichtshälfte hängt herab. Vielleicht kann die Person nicht lächeln.",
+      "weakness": "Ein Arm oder eine Körperseite ist schwach. Die Person kann nicht beide Arme gleichzeitig heben.",
+      "numbness": "Taubheit auf einer Seite des Körpers",
+      "slurred-speech": "Verwaschene Sprache oder Schwierigkeiten beim Finden von Wörtern",
+      "blurred-vision": "Verschwommenes Sehen oder Sehverlust auf einem oder beiden Augen",
+      "dizziness": "Schwindel oder Stürze",
+      "headache": "Starke Kopfschmerzen",
+      "vertigo": "Plötzlicher Drehschwindel, Verlust des Gleichgewichts oder Sturz",
+      "difficulty-swallowing": "Schlucken kann schwerfallen. Beim Essen oder Trinken kann sich die Person verschlucken."
+    },
+    "signs": [
+      "Gesicht: Eine Gesichtshälfte hängt herab und es fällt der Person möglicherweise schwer zu lächeln.",
+      "Arme: Die Person kann nicht beide Arme vollständig heben und oben halten.",
+      "Sprache: Die Person spricht verwaschen oder unverständlich.",
+      "Weitere Zeichen sind einseitige Schwäche oder Taubheit, verschwommenes Sehen oder Sehverlust auf einem oder beiden Augen und Schwierigkeiten, Wörter zu finden.",
+      "Auch Verwirrtheit, Gedächtnisverlust, Schwindel oder Stürze, starke Kopfschmerzen, Übelkeit oder Erbrechen sind möglich."
+    ],
+    "redFlags": [
+      "Eine Gesichtshälfte hängt herab und die Person kann nicht lächeln",
+      "Die Person kann nicht beide Arme heben und oben halten",
+      "Verwaschene oder unverständliche Sprache",
+      "Anzeichen eines Schlaganfalls irgendwann in den letzten 24 Stunden. Ruf auch dann sofort 112 an, wenn die Anzeichen schon wieder weg sind.",
+      "Plötzlicher Verlust des Gleichgewichts oder Schwierigkeiten, sicher zu stehen oder zu gehen"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Stroke symptoms",
+        "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Stroke",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke"
+      },
+      {
+        "title": "CDC: Signs and symptoms of stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke"
+    }
+  },
+  "trigeminal-neuralgia": {
+    "name": "Trigeminusneuralgie",
+    "symptomNotes": {
+      "face-pain": "Plötzlicher starker Schmerz wie ein Stromschlag in der unteren Hälfte einer Gesichtsseite. Er dauert wenige Sekunden bis 2 Minuten. Gesichtwaschen, Essen, Zähneputzen oder ein leichter Wind können ihn auslösen."
+    },
+    "signs": [
+      "Plötzliche scharfe Schmerzen im Kiefer, in den Zähnen oder am Zahnfleisch, manchmal wie ein Stromschlag. Meist ist nur eine Gesichtshälfte betroffen, oft im unteren Bereich.",
+      "Jeder Anfall dauert ein paar Sekunden bis etwa 2 Minuten und beginnt und endet plötzlich.",
+      "Oft genügt eine leichte Berührung im Gesicht, etwa beim Waschen, Essen oder Zähneputzen. Auch ein leichter Wind oder der Luftzug einer Klimaanlage kann einen Anfall auslösen. Manchmal fehlt ein erkennbarer Auslöser.",
+      "Frauen sind häufiger betroffen als Männer. Die Beschwerden beginnen meist zwischen 50 und 60 Jahren und sind bei Erwachsenen unter 40 selten."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Lass häufige oder anhaltende Gesichtsschmerzen ärztlich abklären. Übliche Schmerzmittel helfen womöglich nicht. Geh am besten zuerst in eine Zahnarztpraxis, um ein Zahnproblem auszuschließen."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Trigeminal neuralgia",
+        "url": "https://www.nhs.uk/conditions/trigeminal-neuralgia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Trigeminal Neuralgia",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/trigeminal-neuralgia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/trigeminal-neuralgia",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/trigeminal-neuralgia"
+    }
+  },
+  "herpes-zoster": {
+    "name": "Gürtelrose (Herpes zoster)",
+    "symptomNotes": {
+      "skin-band-pain": "2 bis 3 Tage vor dem Ausschlag kann eine Hautstelle auf einer Körperseite zu kribbeln, schmerzen oder jucken beginnen.",
+      "rash-blisters": "Dann entstehen an derselben Hautstelle rote Flecken und Bläschen, nur auf einer Körperseite."
+    },
+    "signs": [
+      "Zuerst kribbelt, schmerzt oder juckt eine Hautstelle. Manchmal kommen Kopfschmerzen oder allgemeines Krankheitsgefühl dazu. Das kann 2 bis 3 Tage vor dem Ausschlag beginnen.",
+      "An derselben Hautstelle entstehen dann rote Flecken und Bläschen.",
+      "Der Ausschlag betrifft nur eine Körperseite, meist an Brustkorb oder Bauch. Er kann aber auch im Gesicht, um die Augen oder im Genitalbereich auftreten. Ein Ausschlag auf beiden Körperseiten ist meist keine Gürtelrose.",
+      "Ein paar Leute haben die Schmerzen ohne Hautausschlag"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Lass den Verdacht auf Gürtelrose zeitnah ärztlich abklären. Medikamente gegen das Virus wirken am besten in den ersten 3 Tagen nach Beginn des Ausschlags. Nach 3 Tagen wirken sie womöglich nicht mehr.",
+      "Ausschlag am Auge oder an der Nase oder eine Sehstörung",
+      "Du bist schwanger, du stillst und hast Ausschlag an der Brust, deine Abwehr ist stark geschwächt (etwa durch Chemotherapie) oder du bist 17 Jahre alt oder jünger."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Shingles",
+        "url": "https://www.nhs.uk/conditions/shingles/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shingles",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/herpes-zoster"
+    }
+  },
+  "postherpetic-neuralgia": {
+    "name": "Nervenschmerzen nach Gürtelrose (postherpetische Neuralgie)",
+    "symptomNotes": {
+      "skin-band-pain": "Wunde, brennende oder scharfe Schmerzen, wo der Ausschlag war. Schon leichte Berührung tut weh.",
+      "itching": "Die Haut kann auch jucken oder sich taub anfühlen"
+    },
+    "signs": [
+      "Der Schmerz sitzt dort, wo der Ausschlag der Gürtelrose war. Er beginnt oft noch während des Ausschlags oder kurz nach dem Abheilen. Selten beginnt er erst Wochen oder Monate später.",
+      "Der Schmerz kann wund, brennend oder scharf sein. Er kann dauerhaft sein oder kommen und gehen.",
+      "Die Haut ist sehr schmerzempfindlich. Leichte Berührung, Druck, Wärme oder Kälte können wehtun. Sie kann auch jucken oder sich taub anfühlen.",
+      "Meist wird es langsam besser. Das kann einige Monate bis über 1 Jahr dauern.",
+      "Häufiger nach schwerer Gürtelrose oder großflächigem Ausschlag sowie bei älteren Menschen und Menschen mit Diabetes oder geschwächtem Immunsystem"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Die Stelle, an der der Gürtelrose-Ausschlag war, tut weiterhin weh und wird nicht besser."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Post-herpetic neuralgia",
+        "url": "https://www.nhs.uk/conditions/post-herpetic-neuralgia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Postherpetic Neuralgia",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/postherpetic-neuralgia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/postherpetic-neuralgia",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/herpes-zoster"
+    }
+  },
+  "carpal-tunnel-syndrome": {
+    "name": "Karpaltunnelsyndrom",
+    "symptomNotes": {
+      "numbness": "Taubheit oder Kribbeln in Daumen, Zeige- und Mittelfinger. Nachts ist es schlimmer. Ausschütteln der Hand lindert es.",
+      "arm-hand-pain": "Schmerzen in den Fingern, der Hand oder dem Arm",
+      "weakness": "Ein schwacher Daumen und Schwierigkeiten beim Greifen",
+      "poor-sleep": "Nachts durch Taubheit geweckt"
+    },
+    "signs": [
+      "Taubheit oder Kribbeln vor allem in Daumen, Zeige- und Mittelfinger und auf der Daumenseite des Ringfingers. Auch Finger, Hand oder Arm können schmerzen.",
+      "Nachts ist es oft schlimmer. Brennen oder Taubheit können dich wecken. Wenn du die Hand ausschüttelst, kommt das Gefühl zurück.",
+      "Der Daumen ist schwach und Zugreifen fällt schwer. Mit der Zeit können die Muskeln am Daumenballen schwächer werden und sich zurückbilden.",
+      "Das Risiko ist höher bei Übergewicht, Schwangerschaft, häufigem Abknicken des Handgelenks oder kräftigem Greifen bei Arbeit oder Hobbys (etwa mit vibrierendem Werkzeug), bei Arthritis, Diabetes, einer früheren Handgelenksverletzung oder wenn Eltern oder Geschwister betroffen sind."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Die Symptome werden schlimmer oder gehen nicht weg, oder die Behandlung zu Hause hat nicht geholfen"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Carpal tunnel syndrome",
+        "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Carpal Tunnel Syndrome",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/carpal-tunnel-syndrome"
+    }
+  },
+  "bppv": {
+    "name": "Gutartiger Lagerungsschwindel (benigner paroxysmaler Lagerungsschwindel, BPLS)",
+    "symptomNotes": {
+      "vertigo": "Plötzlicher Drehschwindel beim Umdrehen, Drehen des Kopfs, Bücken oder Hochschauen. Er dauert jeweils wenige Sekunden bis wenige Minuten."
+    },
+    "signs": [
+      "Plötzlich hast du das Gefühl, dass du dich drehst oder sich alles um dich dreht. Bei einem starken Anfall kannst du kaum sicher stehen.",
+      "Der Schwindel beginnt, wenn du den Kopf anders hältst, etwa beim Drehen des Kopfs auf dem Kissen nach dem Aufwachen, beim Umdrehen im Bett, beim Bücken oder wenn du nach oben greifst und den Kopf in den Nacken legst.",
+      "Jede Episode dauert nur wenige Sekunden bis wenige Minuten",
+      "Übelkeit oder Erbrechen können dazukommen. Der Schwindel verursacht keinen Hörverlust und keine Ohrgeräusche.",
+      "Der Schwindel selbst ist meist harmlos. Bei einem Anfall kannst du aber stürzen. Beim Fahren ist ein Anfall gefährlich."
+    ],
+    "redFlags": [
+      "Drehschwindel mit Doppelbildern oder Sehverlust",
+      "Drehschwindel mit Hörverlust",
+      "Drehschwindel mit Schwierigkeiten beim Sprechen",
+      "Drehschwindel mit Schwäche, Taubheit oder Kribbeln in den Armen oder Beinen",
+      "Die Person lässt sich nicht wecken"
+    ],
+    "seeDoctorSoon": [
+      "Drehschwindel mit starken Kopfschmerzen",
+      "Drehschwindel mit Erbrechen oder starker Übelkeit",
+      "Drehschwindel mit sehr hohem Fieber oder Hitzegefühl und Zittern"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Vertigo",
+        "url": "https://www.nhs.uk/conditions/vertigo/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Benign Paroxysmal Positional Vertigo",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo"
+    }
+  },
+  "bells-palsy": {
+    "name": "Gesichtslähmung (Bell-Lähmung, Fazialisneuritis)",
+    "symptomNotes": {
+      "facial-droop": "Eine Gesichtshälfte wird innerhalb weniger Tage schwach oder lässt sich nicht mehr bewegen. Das Auge ist schwer zu schließen.",
+      "ear-pain": "Schmerzen hinter dem Ohr beginnen oft wenige Stunden bis 1 oder 2 Tage, bevor die Gesichtshälfte schwächer wird.",
+      "eye-irritation": "Ein trockenes oder tränendes Auge",
+      "smell-taste-loss": "Verlust des Geschmacks"
+    },
+    "signs": [
+      "Eine Gesichtshälfte wird schwach oder lässt sich nicht mehr bewegen, meist im Verlauf weniger Tage.",
+      "Ein Augenlid oder Mundwinkel hängt herunter. Das Auge auf derselben Seite lässt sich schwer schließen.",
+      "Speichel läuft aus dem Mund. Auch ein trockener Mund, Geschmacksverlust und ein trockenes oder tränendes Auge sind möglich.",
+      "Oft beginnen die Schmerzen hinter dem Ohr ein paar Stunden oder 1 bis 2 Tage, bevor die Gesichtshälfte schwächer wird.",
+      "Bei den meisten bessert es sich innerhalb von 6 Monaten. Bei manchen dauert es länger."
+    ],
+    "redFlags": [
+      "Eine Gesichtshälfte hängt herab, beide Arme lassen sich nicht gleichzeitig heben und oben halten oder die Sprache ist verwaschen. Das können Anzeichen eines Schlaganfalls sein."
+    ],
+    "seeDoctorSoon": [
+      "Lass die Schwäche im Gesicht zeitnah ärztlich abklären. Die Behandlung wirkt besser, wenn sie innerhalb von 72 Stunden beginnt.",
+      "Lass dich erneut ärztlich untersuchen, wenn die Beschwerden nach 3 Wochen nicht besser sind."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Bell's palsy",
+        "url": "https://www.nhs.uk/conditions/bells-palsy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bell Palsy",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy"
+    }
+  },
+  "type-2-diabetes": {
+    "name": "Typ-2-Diabetes",
+    "symptomNotes": {
+      "frequent-urination": "Mehr Wasserlassen als sonst",
+      "itching": "Juckreiz im Genitalbereich oder wiederkehrende Pilzinfektionen (Soor)"
+    },
+    "signs": [
+      "Ständige Müdigkeit, mehr Wasserlassen als sonst und ständiger Durst",
+      "Ungewollter Gewichtsverlust",
+      "Verschwommenes Sehen, Schnitte oder Wunden, die langsam heilen, Juckreiz an Penis oder Scheide oder wiederkehrende Pilzinfektionen (Soor)",
+      "Manche haben keine Beschwerden. Bei anderen entwickeln sie sich langsam. Für die Diagnose braucht es einen Blutzuckertest.",
+      "Ein höheres Risiko haben Menschen chinesischer, südasiatischer oder afrikanischer Herkunft über 25, weiße Menschen über 40, Menschen mit Typ-2-Diabetes bei Eltern oder Geschwistern, Menschen mit Übergewicht und wenig Bewegung sowie Menschen mit Bluthochdruck."
+    ],
+    "redFlags": [
+      "Durst und viel Urin zusammen mit Verwirrtheit, Schläfrigkeit oder wenn die Person sich nicht wecken lässt. Dahinter kann eine schwere Entgleisung des Blutzuckers (hyperosmolarer hyperglykämischer Zustand) stecken, die bei Typ-2-Diabetes häufiger vorkommt.",
+      "Durst und viel Urin zusammen mit Bauchschmerzen, Übelkeit oder Erbrechen, tieferer und schnellerer Atmung als sonst oder einem Atem, der fruchtig oder nach Nagellackentferner riecht. Dahinter kann eine diabetische Ketoazidose stecken.",
+      "Wenn du Insulin verwendest: Ketone im Blut über 3 mmol/L oder Ketone im Urin bei 2+ oder höher"
+    ],
+    "seeDoctorSoon": [
+      "Du vermutest Typ-2-Diabetes bei dir oder deinem Kind oder hast ein hohes Risiko dafür.",
+      "Wenn du Insulin verwendest: Dein Blutzucker ist hoch und sinkt nach der Insulingabe nicht. Oder deine Ketone im Blut liegen bei 0,6 bis 1,5 mmol/L und dir geht es schlecht. Oder sie liegen bei 1,6 bis 3 mmol/L, auch wenn du dich gut fühlst."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Type 2 diabetes symptoms",
+        "url": "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/"
+      },
+      {
+        "title": "NHS: Diabetic ketoacidosis",
+        "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Complications of Diabetes",
+        "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/acute-complications-of-diabetes-mellitus"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Type 2 Diabetes",
+        "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus",
+      "professional": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/type-2-diabetes-mellitus"
+    }
+  },
+  "hyperthyroidism": {
+    "name": "Schilddrüsenüberfunktion (Hyperthyreose)",
+    "symptomNotes": {
+      "palpitations": "Schneller oder unregelmäßiger Herzschlag, oft mit zitternden Händen",
+      "sweating": "Dir ist schnell zu heiß und du schwitzt viel.",
+      "weight-loss": "Du nimmst ab, obwohl du mehr isst.",
+      "fatigue": "Ständige Müdigkeit und schwache Muskeln",
+      "poor-sleep": "Nervosität, Reizbarkeit und schlechter Schlaf",
+      "neck-swelling": "Schwellung an der Vorderseite des Halses",
+      "eye-irritation": "Rote, trockene oder hervortretende Augen"
+    },
+    "signs": [
+      "Herzklopfen, schneller oder unregelmäßiger Herzschlag und zitternde Hände",
+      "Dir ist schnell zu heiß, du schwitzt viel und deine Haut ist warm.",
+      "Du isst mehr und nimmst trotzdem ab. Bei älteren Menschen fällt oft nur auf, dass sie abnehmen, schwach wirken, weniger sprechen und wenig Energie haben.",
+      "Nervosität, Reizbarkeit und Unruhe, schlechter Schlaf und Stimmungsschwankungen. Trotzdem bist du müde und deine Muskeln fühlen sich schwach an.",
+      "Schwellung vorne am Hals (Kropf). Die Augen können rot oder trocken sein oder hervortreten. Auch Sehstörungen sind möglich."
+    ],
+    "redFlags": [
+      "Fieber, extreme Schwäche und Unruhe zusammen mit sehr schnellem Puls oder unregelmäßigem Herzschlag (möglicherweise eine thyreotoxische Krise)",
+      "Jemand mit einer Schilddrüsenüberfunktion wird verwirrt, zeigt Veränderungen des Bewusstseins oder Verhaltens oder fällt ins Koma"
+    ],
+    "seeDoctorSoon": [
+      "Du hast eines der oben genannten Anzeichen einer Schilddrüsenüberfunktion. Es kann helfen, deine Beschwerden für den Arzttermin aufzuschreiben."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Overactive thyroid (hyperthyroidism) symptoms",
+        "url": "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Hyperthyroidism",
+        "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism",
+      "professional": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hyperthyroidism"
+    }
+  },
+  "iron-deficiency-anaemia": {
+    "name": "Blutarmut durch Eisenmangel (Eisenmangelanämie)",
+    "symptomNotes": {},
+    "signs": [
+      "Müdigkeit, Energiemangel, Kurzatmigkeit und Herzklopfen",
+      "Blasse Haut und Kopfschmerzen",
+      "Weniger häufig: Klingeln in den Ohren, Veränderungen im Geschmack, juckende Haut, eine schmerzende Zunge, Haarausfall, Schluckbeschwerden, Wunden an den Mundwinkeln, löffelförmige Nägel und Verlangen nach Eis, Papier oder anderen Dingen, die keine Nahrung sind",
+      "Häufige Ursachen sind starke Regelblutungen, Schwangerschaft und Blutungen im Magen oder Darm. Solche Blutungen können durch Schmerzmittel wie Ibuprofen oder Aspirin, Magengeschwüre, Entzündungen im Darm oder in der Speiseröhre, Hämorrhoiden oder Tumore im Magen oder Darm entstehen."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Du vermutest eine Blutarmut durch Eisenmangel."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Iron deficiency anaemia",
+        "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Iron Deficiency Anemia",
+        "url": "https://www.msdmanuals.com/home/blood-disorders/anemia/iron-deficiency-anemia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/blood-disorders/anemia/iron-deficiency-anemia",
+      "professional": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia"
+    }
+  },
+  "acute-otitis-media": {
+    "name": "Akute Mittelohrentzündung (Otitis media)",
+    "symptomNotes": {
+      "ear-pain": "Schmerzen und ein Gefühl, dass das Ohr zu ist. Manchmal tritt Flüssigkeit aus. Babys und Kleinkinder reiben oder ziehen am Ohr.",
+      "hearing-loss": "Schwierigkeiten beim Hören"
+    },
+    "signs": [
+      "Ohrenschmerzen und ein Gefühl von Druck oder Verstopfung im Ohr",
+      "Fieber und Schwierigkeiten beim Hören",
+      "Flüssigkeit kommt aus dem Ohr",
+      "Babys und Kleinkinder reiben oder ziehen manchmal am Ohr, reagieren auf manche Geräusche nicht, sind gereizt, wollen nicht trinken oder essen oder verlieren beim Gehen das Gleichgewicht.",
+      "Eine Mittelohrentzündung tritt oft mit einer Erkältung auf und ist bei Kindern am häufigsten."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Allgemeines Krankheitsgefühl",
+      "Sehr hohes Fieber oder Hitzegefühl und Zittern",
+      "Schwellung um das Ohr",
+      "Flüssigkeit kommt aus dem Ohr",
+      "Das Gehör hat sich verändert oder ein Hörverlust ist neu aufgetreten.",
+      "Übelkeit, Erbrechen oder Schwindel oder sehr starke Halsschmerzen",
+      "Ein Kind unter 1 Jahr hat Schmerzen in beiden Ohren.",
+      "Du hast Diabetes, eine Erkrankung des Herzens, der Lunge, der Nieren oder des Nervensystems oder ein geschwächtes Immunsystem."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Ear infections",
+        "url": "https://www.nhs.uk/conditions/ear-infections/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Earache",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/earache"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Otitis Media",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/middle-ear-and-tympanic-membrane-disorders/otitis-media-acute"
+    }
+  },
+  "tonsillitis": {
+    "name": "Akute Mandelentzündung (Tonsillitis)",
+    "symptomNotes": {
+      "sore-throat": "Rote, geschwollene Mandeln, manchmal mit Eiterpunkten oder weißen Belägen",
+      "neck-swelling": "Geschwollene, schmerzhafte Lymphknoten am Hals"
+    },
+    "signs": [
+      "Halsschmerzen und Schwierigkeiten beim Schlucken",
+      "Rote, geschwollene Mandeln, manchmal mit Eiterpunkten oder weißen Belägen",
+      "Fieber, Kopfschmerzen, Husten, Ohrenschmerzen, Übelkeit und Müdigkeit",
+      "Geschwollene, schmerzhafte Lymphknoten am Hals und Mundgeruch",
+      "Meist wird es nach 3 bis 4 Tagen besser, manchmal dauert es länger."
+    ],
+    "redFlags": [
+      "Sehr starke Halsschmerzen, die rasch schlimmer werden",
+      "Schwellung im Mund und Rachen",
+      "Schwierigkeiten beim Sprechen, der Mund lässt sich nicht öffnen oder Schlucken ist nicht möglich",
+      "Atembeschwerden"
+    ],
+    "seeDoctorSoon": [
+      "Eiterpunkte auf den Mandeln",
+      "So starke Halsschmerzen, dass Essen oder Trinken schwerfällt"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tonsillitis",
+        "url": "https://www.nhs.uk/conditions/tonsillitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Tonsillitis",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/tonsillopharyngitis"
+    }
+  },
+  "sinusitis": {
+    "name": "Nasennebenhöhlenentzündung (Sinusitis)",
+    "symptomNotes": {
+      "face-pain": "Schmerzen an Wangen, Augen oder Stirn. Druck auf die Stelle, Hinlegen und Vorbeugen verstärken sie.",
+      "nasal-congestion": "Gelber oder grüner Schleim",
+      "hearing-loss": "Druckgefühl in den Ohren"
+    },
+    "signs": [
+      "Schmerzen und Schwellungen an den Wangen, um die Augen oder an der Stirn. Die Stellen sind druckempfindlich.",
+      "Verstopfte oder laufende Nase mit gelbem oder grünem Schleim und schlechterem Geruchssinn",
+      "Auch Fieber, Kopfschmerzen, Zahnschmerzen, Mundgeruch, Husten oder ein Druckgefühl in den Ohren sind möglich.",
+      "Kopf- und Gesichtsschmerzen können beim Hinlegen oder Vorbeugen stärker werden.",
+      "Meist klingt die Entzündung innerhalb von 4 Wochen von selbst ab."
+    ],
+    "redFlags": [
+      "Deutliche Rötung und Schwellung um die Augen oder Sehstörungen",
+      "Starke Kopfschmerzen mit Verwirrtheit"
+    ],
+    "seeDoctorSoon": [
+      "Starkes Krankheitsgefühl",
+      "Schmerzmittel helfen nicht, oder die Symptome werden schlimmer",
+      "Ein geschwächtes Immunsystem, zum Beispiel während der Chemotherapie"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sinusitis (sinus infection)",
+        "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Sinusitis",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/sinusitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/sinusitis",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/nose-and-paranasal-sinus-disorders/sinusitis"
+    }
+  },
+  "acute-angle-closure-glaucoma": {
+    "name": "Akuter Glaukomanfall (Winkelblockglaukom)",
+    "symptomNotes": {
+      "eye-pain": "Plötzliche starke Augenschmerzen. Druck um das Auge tut weh.",
+      "blurred-vision": "Bunte Ringe um Lichtquellen. Das Sehvermögen kann plötzlich nachlassen."
+    },
+    "signs": [
+      "Plötzliche starke Augenschmerzen und ein rotes Auge. Die Gegend um das Auge tut bei Druck weh.",
+      "Verschwommenes Sehen und bunte Ringe um helle Lichtquellen. Das Sehvermögen kann plötzlich nachlassen.",
+      "Kopfschmerzen, Übelkeit und Erbrechen",
+      "Ohne sofortige Behandlung kann ein akuter Anfall innerhalb von 2 bis 3 Stunden zum vollständigen Sehverlust führen.",
+      "Ein chronisches Glaukom macht meist keine Beschwerden und fällt häufig bei einer regulären Augenuntersuchung auf."
+    ],
+    "redFlags": [
+      "Plötzliche Augenschmerzen, ein rotes Auge, verschwommenes Sehen, bunte Ringe um Lichtquellen, Kopfschmerzen oder Übelkeit und Erbrechen. Fahr nicht selbst ins Krankenhaus."
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Glaucoma",
+        "url": "https://www.nhs.uk/conditions/glaucoma/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Glaucoma",
+        "url": "https://www.msdmanuals.com/home/eye-disorders/glaucoma/glaucoma"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/eye-disorders/glaucoma/glaucoma",
+      "professional": "https://www.msdmanuals.com/professional/eye-disorders/glaucoma/angle-closure-glaucoma"
+    }
+  },
+  "conjunctivitis": {
+    "name": "Bindehautentzündung (Konjunktivitis)",
+    "symptomNotes": {
+      "eye-irritation": "Die Augen jucken und tränen und fühlen sich an, als wäre Sand darin. Sekret klebt an den Wimpern."
+    },
+    "signs": [
+      "Rote Augen, die brennen oder sich anfühlen, als wäre Sand darin",
+      "Eitrig wirkendes Sekret, das an den Wimpern klebt, und juckende, tränende Augen",
+      "Betroffen sind meist beide Augen",
+      "Augenschmerzen sind bei Bindehautentzündung untypisch. Sie können auf ein ernsteres Augenproblem hinweisen."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Augenschmerzen",
+      "Lichtempfindlichkeit",
+      "Sehstörungen, etwa wellige Linien oder Lichtblitze",
+      "Ein oder beide Augen sind stark gerötet.",
+      "Ein Baby unter 30 Tagen hat ein rotes Auge mit klebrigem Ausfluss"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Conjunctivitis",
+        "url": "https://www.nhs.uk/conditions/conjunctivitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Conjunctivitis (Pink Eye)",
+        "url": "https://www.msdmanuals.com/home/eye-disorders/conjunctival-and-scleral-disorders/infectious-conjunctivitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/eye-disorders/conjunctival-and-scleral-disorders/infectious-conjunctivitis",
+      "professional": "https://www.msdmanuals.com/professional/eye-disorders/conjunctival-and-scleral-disorders/overview-of-conjunctivitis"
+    }
+  },
+  "dysmenorrhea": {
+    "name": "Regelschmerzen (Dysmenorrhö)",
+    "symptomNotes": {
+      "menstrual-pain": "Krampfartige Schmerzen im Unterbauch, die rund um die Regel in Wellen kommen. Sie können scharf oder dumpf sein und dauern meist höchstens 3 Tage.",
+      "low-back-pain": "Der Schmerz kann in den unteren Rücken und die Oberschenkel ziehen."
+    },
+    "signs": [
+      "Bauchschmerzen zu Beginn der Regel oder kurz davor",
+      "Krampfartige Schmerzen im Unterbauch, die in Wellen kommen und in den unteren Rücken oder in die Oberschenkel ziehen können",
+      "Der Schmerz kann scharf oder dumpf sein.",
+      "Die Beschwerden dauern meist höchstens 3 Tage und können dich im Alltag einschränken.",
+      "Auch Endometriose, Adenomyose, Myome, Entzündungen im Becken und eine Spirale (vor allem in den ersten 3 bis 6 Monaten nach dem Einsetzen) können Regelschmerzen verursachen."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Sehr starke oder stärkere Becken- oder Regelschmerzen als sonst, gegen die Schmerzmittel nicht helfen",
+      "Die Regel wird schmerzhafter, stärker oder unregelmäßig.",
+      "Zwischenblutungen",
+      "Ein geschwollener Bauch, Appetitlosigkeit oder unerklärlicher Gewichtsverlust",
+      "Schmerzen beim Sex, Wasserlassen oder Stuhlgang"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Period pain",
+        "url": "https://www.nhs.uk/conditions/period-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Period Pain",
+        "url": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-uterine-bleeding/menstrual-cramps"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-uterine-bleeding/menstrual-cramps",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea"
+    }
+  },
+  "obstructive-sleep-apnoea": {
+    "name": "Obstruktive Schlafapnoe",
+    "symptomNotes": {
+      "snoring": "Sehr lautes Schnarchen. Die Atmung setzt im Schlaf wiederholt aus, begleitet von Luftschnappen oder Erstickungsgeräuschen.",
+      "poor-sleep": "Häufiges Aufwachen in der Nacht, meist ohne dass du es merkst",
+      "headache": "Kopfschmerzen beim Aufwachen am Morgen"
+    },
+    "signs": [
+      "Die Atmung setzt im Schlaf wiederholt aus. Du wachst auf und ringst nach Luft, schnaubst oder hast das Gefühl zu ersticken.",
+      "Sehr lautes Schnarchen und häufiges Aufwachen in der Nacht",
+      "Starke Schläfrigkeit am Tag, Konzentrationsprobleme, Stimmungsschwankungen und morgendliche Kopfschmerzen",
+      "Viele merken nicht, dass sie nachts oft wach werden. Meist fällt es jemandem auf, der mit ihnen zusammenlebt.",
+      "Häufiger bei Übergewicht, großem Halsumfang, höherem Alter, Betroffenen in der Familie, Alkoholkonsum, Rauchen, großen Gaumen- oder Rachenmandeln oder beim Schlafen auf dem Rücken"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Deine Atmung setzt im Schlaf wiederholt aus oder du ringst nach Luft oder machst Erstickungsgeräusche. Wenn möglich, bring jemanden zum Termin mit, der dich schon schlafen gesehen hat.",
+      "Du bist tagsüber ständig sehr schläfrig."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sleep apnoea",
+        "url": "https://www.nhs.uk/conditions/sleep-apnoea/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Sleep Apnea",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea-osa"
+    }
+  },
+  "back-muscle-strain": {
+    "name": "Muskelzerrung im oberen und mittleren Rücken",
+    "symptomNotes": {
+      "upper-back-pain": "Schmerzen zwischen den Schulterblättern oder in der Mitte des Rückens, oft mit Steifigkeit",
+      "stiffness": "Steifer Rücken mit verspannten oder verkrampften Muskeln"
+    },
+    "signs": [
+      "Rückenschmerzen sind sehr häufig. Eine häufige Ursache ist eine Verletzung wie eine Muskelzerrung.",
+      "Es kann zu Steifheit, Muskelkrämpfen oder Schwellungen im Rücken kommen",
+      "Oft bleibt die Ursache unklar. Meist bessert es sich innerhalb weniger Wochen von selbst, kann aber länger dauern oder immer wiederkommen."
+    ],
+    "redFlags": [
+      "Rückenschmerzen mit Schmerzen, Kribbeln, Schwäche oder Taubheit in beiden Beinen",
+      "Gefühlsverlust im Genitalbereich oder rund um den After",
+      "Veränderungen beim Wasserlassen oder Stuhlgang, etwa Schwierigkeiten beim Wasserlassen oder ungewollter Verlust von Urin oder Stuhl",
+      "Verändertes Gefühl in Penis oder Scheide beim Sex oder plötzlich keine Erektion oder keinen Orgasmus mehr bekommen",
+      "Rückenschmerzen zusammen mit Brustschmerzen",
+      "Rückenschmerzen nach einem schweren Unfall, etwa einem Autounfall"
+    ],
+    "seeDoctorSoon": [
+      "Rückenschmerzen mit Fieber, Hitzegefühl und Zittern oder allgemeinem Krankheitsgefühl",
+      "Rückenschmerzen, die plötzlich und stark sind oder sich schnell verschlimmern",
+      "Schmerzen im oberen Rücken zwischen den Schultern. Lass ärztlich abklären, ob sie eine andere Ursache als die Muskeln haben.",
+      "Gewichtsverlust ohne erkennbaren Grund, ein Knoten am Rücken oder eine veränderte Rückenform",
+      "Schmerzen, die in Ruhe anhalten oder nachts stärker werden, oder Schmerzen, die beim Niesen, Husten oder Stuhlgang zunehmen",
+      "Keine Besserung nach ein paar Wochen Behandlung zu Hause oder Schmerzen, die dich im Alltag einschränken"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "ankylosing-spondylitis": {
+    "name": "Morbus Bechterew (ankylosierende Spondylitis, axiale Spondyloarthritis)",
+    "symptomNotes": {
+      "low-back-pain": "Morgens und nachts stärker. Der Schmerz kann dich wecken. Bewegung lindert ihn, Ruhe hilft dabei nicht.",
+      "stiffness": "Ein steifer Rücken, am schlimmsten am Morgen",
+      "leg-pain": "Schmerzen um das Gesäß",
+      "foot-pain": "Schmerzen unter der Ferse oder hinten an der Ferse an der Achillessehne",
+      "joint-pain": "Gelenke wie Hüfte und Knie können geschwollen und warm sein und bei Bewegung wehtun.",
+      "chest-pain": "Schmerzen am Übergang von Rippen zu Brustbein. Tiefes Einatmen kann schwerfallen.",
+      "fatigue": "Extreme Müdigkeit",
+      "red-eye": "Die Vorderseite des Auges ist rot und geschwollen (Iritis)",
+      "knee-pain": "Das Knie kann schmerzhaft, geschwollen und warm sein",
+      "heel-pain": "Schmerzen unter der Ferse oder hinten an der Ferse an der Achillessehne"
+    },
+    "signs": [
+      "Es beginnt in der Regel im Alter zwischen 18 und 40",
+      "Die Beschwerden entwickeln sich meist über Monate oder Jahre und können kommen und gehen. Bei manchen bessern sie sich, bei anderen werden sie stärker.",
+      "Vor allem treten Rückenschmerzen und Steifheit auf. Auch Gelenke wie Hüfte oder Knie und Sehnenansätze etwa an der Ferse oder vorne am Brustkorb können betroffen sein.",
+      "Oft treten auch Regenbogenhautentzündung (Iritis), Schuppenflechte oder entzündliche Darmerkrankungen auf.",
+      "Die Ursache ist unbekannt. Die Erkrankung hängt mit einem Erbmerkmal namens HLA-B27 zusammen.",
+      "Bei einem schweren Verlauf können Wirbel zusammenwachsen und die Wirbelsäule kann versteifen. Auch Osteoporose und Wirbelbrüche sind möglich."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Rückenschmerzen und Steifheit, die bleiben oder immer wiederkommen, besonders wenn sie morgens stärker sind und bei Bewegung nachlassen"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Ankylosing spondylitis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
+      },
+      {
+        "title": "NHS: Ankylosing spondylitis – Symptoms",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/"
+      },
+      {
+        "title": "NHS: Ankylosing spondylitis – Diagnosis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/diagnosis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/ankylosing-spondylitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/ankylosing-spondylitis"
+    }
+  },
+  "osteoporotic-vertebral-fracture": {
+    "name": "Wirbelbruch bei Osteoporose (Wirbelkompressionsfraktur)",
+    "symptomNotes": {
+      "upper-back-pain": "Schmerzen in der Mitte des Rückens, die sich nach einigen Wochen nicht bessern",
+      "low-back-pain": "Rückenschmerzen, die sich nach einigen Wochen nicht bessern"
+    },
+    "signs": [
+      "Osteoporose macht die Knochen brüchig. Schon ein kleiner Sturz oder eine leichte Verletzung kann einen Bruch verursachen. Oft fällt die Osteoporose dadurch zum ersten Mal auf.",
+      "Kleine Wirbelbrüche können Rückenschmerzen verursachen. Der Rücken kann sich krümmen und du kannst kleiner werden.",
+      "Viele Menschen mit Osteoporose haben keine Symptome",
+      "Häufiger bei älteren Menschen, Frauen nach den Wechseljahren, Osteoporose bei den Eltern, langfristiger Einnahme von Kortisontabletten, Rauchen, hohem Alkoholkonsum, Untergewicht oder einem Mangel an Kalzium oder Vitamin D"
+    ],
+    "redFlags": [
+      "Starke Schmerzen nach einem Sturz oder einer Verletzung",
+      "Rückenschmerzen zusammen mit Schmerzen, Kribbeln, Schwäche oder Taubheit in beiden Beinen oder Veränderungen beim Wasserlassen oder Stuhlgang"
+    ],
+    "seeDoctorSoon": [
+      "Schmerzen nach einem kürzlichen Sturz oder einer Verletzung, die nicht nachlassen",
+      "Rückenschmerzen, die nach ein paar Wochen nicht besser werden",
+      "Deine Wirbelsäule hat sich gekrümmt, deine Haltung ist gebeugter oder du bist kleiner geworden."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Osteoporosis",
+        "url": "https://www.nhs.uk/conditions/osteoporosis/"
+      },
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/fractures/compression-fractures-of-the-spine",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/vertebral-compression-fractures"
+    }
+  },
+  "intercostal-neuralgia": {
+    "name": "Nervenschmerzen zwischen den Rippen (Interkostalneuralgie)",
+    "symptomNotes": {
+      "skin-band-pain": "Ein schmerzendes Band entlang einer Rippe um den Brustkorb oder Bauch",
+      "chest-pain": "Einseitiger Schmerz in der Brustwand, stärker beim Husten, Niesen oder Atmen",
+      "upper-back-pain": "Auch der Rücken oder das Schulterblatt kann wehtun.",
+      "numbness": "Taubheit oder Kribbeln an der schmerzenden Hautstelle"
+    },
+    "signs": [
+      "Der Schmerz kommt von einem verletzten oder gereizten Nerv zwischen den Rippen. Er verläuft oft wie ein Band um Brustkorb oder Bauch.",
+      "Die Schmerzen können scharf, dumpf, brennend oder stechend sein oder entlang einer Rippe ziehen. Sie können anhalten oder kommen und gehen.",
+      "Husten, Niesen, Springen und Atmen machen es noch schlimmer",
+      "Häufige Ursachen sind Operationen am Brustkorb, Gürtelrose, Verletzungen, eine Thoraxdrainage oder Operationen an der Brust. Auch Schwangerschaft, ein eingeklemmter Nerv, Infektionen oder Entzündungen kommen infrage.",
+      "Der Schmerz kann lange dauern, nachdem die ursprüngliche Ursache verheilt ist"
+    ],
+    "redFlags": [
+      "Schmerzen im Brustkorb oder oberen Rücken zusammen mit plötzlichen Atembeschwerden, sehr schnellem Herzschlag oder Ohnmacht. Dahinter kann ein Blutgerinnsel in der Lunge (Lungenembolie) stecken."
+    ],
+    "seeDoctorSoon": [
+      "Brustschmerzen zum ersten Mal. Lass zuerst Erkrankungen von Herz und Lunge ärztlich ausschließen.",
+      "Ausschlag oder Bläschen auf der Seite, die wehtut. Es kann Gürtelrose sein. Lass es möglichst früh abklären."
+    ],
+    "sources": [
+      {
+        "title": "WebMD: What to Know About Intercostal Neuralgia",
+        "url": "https://www.webmd.com/pain-management/what-to-know-intercostal-neuralgia"
+      },
+      {
+        "title": "NHS: Pulmonary embolism",
+        "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "torticollis": {
+    "name": "Akuter steifer Nacken (akuter Schiefhals, Torticollis)",
+    "symptomNotes": {
+      "neck-pain": "Nackenschmerzen. Den Kopf zu drehen fällt schwer.",
+      "stiffness": "Steifer Nacken. Der Kopf kann zu einer Seite geneigt sein.",
+      "headache": "Manchmal mit Kopfschmerzen"
+    },
+    "signs": [
+      "Die Nackenmuskeln verkrampfen sich. Das führt zu Schmerzen und Steifheit. Der Kopf kann dabei zu einer Seite gezogen werden.",
+      "Häufige Ursachen sind eine ungünstige Kopfhaltung im Schlaf, langes Sitzen in unbequemer Haltung (etwa im Flugzeug) oder eine leichte Zerrung eines Nackenmuskels.",
+      "Ein akuter Schiefhals kommt bei jüngeren Menschen häufig vor und hängt meist nicht mit einer früheren Nackenverletzung zusammen.",
+      "Es wird in der Regel innerhalb von 7 bis 10 Tagen besser"
+    ],
+    "redFlags": [
+      "Fieber oder zusätzlich Halsschmerzen, Schluckbeschwerden oder mehr Speichelfluss als sonst",
+      "Atembeschwerden"
+    ],
+    "seeDoctorSoon": [
+      "Veränderungen im Sehvermögen",
+      "Verändertes Gefühl oder eingeschränkte Bewegung in Armen oder Beinen, etwa Taubheit, Kribbeln, ein kalter Arm oder Schwäche",
+      "Schmerzen, die schlimmer werden oder nach 7 bis 10 Tagen nicht besser sind",
+      "Schmerzmittel helfen nicht"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Neck pain",
+        "url": "https://www.nhs.uk/conditions/neck-pain/"
+      },
+      {
+        "title": "healthdirect (Australia): Torticollis",
+        "url": "https://www.healthdirect.gov.au/torticollis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/neck-pain",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/overview-of-neck-and-back-pain"
+    }
+  },
+  "coccydynia": {
+    "name": "Steißbeinschmerzen (Kokzygodynie)",
+    "symptomNotes": {
+      "tailbone-pain": "Schmerzen und Druckempfindlichkeit am unteren Ende der Wirbelsäule, direkt über dem Gesäß. Sitzen, Hinsetzen, Aufstehen, Vorbeugen und Stuhlgang verstärken sie."
+    },
+    "signs": [
+      "Der Schmerz ist meist dumpf und anhaltend und wird gelegentlich stark.",
+      "Sitzen, Hinsetzen oder Aufstehen, Vorbeugen und Stuhlgang verstärken den Schmerz. Das kann den Schlaf und den Alltag beeinträchtigen.",
+      "Häufige Ursachen sind Schwangerschaft und Geburt, ein Sturz aufs Steißbein, langes Auto- oder Radfahren, ungünstige Haltung, Über- oder Untergewicht und ein zu lockeres oder zu steifes Gelenk. Manchmal findet sich keine Ursache.",
+      "Es kann nach ein paar Wochen besser werden, aber manchmal dauert es länger"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Keine Besserung nach ein paar Wochen Behandlung zu Hause",
+      "Die Schmerzen schränken dich im Alltag ein.",
+      "Hohes Fieber zusammen mit Steißbeinschmerzen und Schmerzen an einer anderen Stelle, etwa im Bauch oder unteren Rücken"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tailbone (coccyx) pain",
+        "url": "https://www.nhs.uk/conditions/tailbone-coccyx-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/coccyx-disorders/coccygeal-area-pain"
+    }
+  },
+  "pulmonary-embolism": {
+    "name": "Lungenembolie",
+    "symptomNotes": {
+      "shortness-of-breath": "Plötzliche Atemnot",
+      "chest-pain": "Stärker beim Einatmen",
+      "upper-back-pain": "Schmerzen im oberen Rücken",
+      "cough": "Blut abhusten",
+      "palpitations": "Ein sehr schneller Herzschlag",
+      "leg-swelling": "Schmerzen und Schwellung in einem Bein, meist in der Wade. Rote, blaue oder dunklere Haut kann zusammen damit auf ein Gerinnsel im Bein hinweisen."
+    },
+    "signs": [
+      "Meist löst sich ein Blutgerinnsel aus einer tiefen Beinvene und verstopft ein Blutgefäß in der Lunge.",
+      "Ein Gerinnsel im Bein entsteht leichter, wenn du wegen einer anderen Erkrankung im Krankenhaus liegst oder bei einer Reise von 4 Stunden oder länger im Flugzeug, Zug oder Auto still sitzt.",
+      "Wird die Lungenembolie früh erkannt und behandelt, erholen sich die meisten vollständig. Die Behandlung mit Gerinnungshemmern dauert mindestens 3 Monate."
+    ],
+    "redFlags": [
+      "Plötzliche Atembeschwerden",
+      "Schmerzen im Brustkorb oder oberen Rücken",
+      "Sehr schneller Herzschlag",
+      "Die Person ist ohnmächtig geworden"
+    ],
+    "seeDoctorSoon": [
+      "Blut abhusten"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pulmonary embolism",
+        "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pulmonary-embolism/pulmonary-embolism-pe",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/pulmonary-embolism/pulmonary-embolism-pe"
+    }
+  },
+  "mastitis": {
+    "name": "Brustdrüsenentzündung (Mastitis)",
+    "symptomNotes": {
+      "breast-pain": "Eine rote, geschwollene, heiße und schmerzhafte Stelle an einer Brust, manchmal mit keilförmiger Verhärtung. Der Schmerz kann brennen.",
+      "fever": "Hohes Fieber oder Hitzegefühl, Frieren und Zittern",
+      "body-aches": "Grippeähnliche Schmerzen",
+      "red-swollen-skin": "Eine Hautstelle an der Brust ist rot, geschwollen und heiß."
+    },
+    "signs": [
+      "Eine Brustdrüsenentzündung tritt meist bei Stillenden durch einen Milchstau auf. Auch Frauen, die nicht stillen, und Männer können sie bekommen.",
+      "Es betrifft normalerweise eine Brust, und die Symptome treten oft schnell auf",
+      "Rötung kann auf schwarzer oder brauner Haut schwerer zu sehen sein",
+      "Aus der Brustwarze kann weiße oder blutige Flüssigkeit austreten.",
+      "Rauchen, eine verletzte Brustwarze (etwa durch ein Piercing oder Ekzem), Brustimplantate, eine geschwächte Abwehr etwa bei Diabetes und das Rasieren oder Zupfen von Haaren um die Brustwarze erhöhen das Risiko."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Starkes Krankheitsgefühl",
+      "Symptome verschlimmern sich schnell",
+      "Nach 12 bis 24 Stunden Behandlung zu Hause zeigt sich noch keine Besserung.",
+      "Keine Besserung 48 Stunden nach Beginn der Antibiotika",
+      "Du hast eine Brustdrüsenentzündung und stillst nicht."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Mastitis",
+        "url": "https://www.nhs.uk/conditions/mastitis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/postpartum-care/mastitis",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/mastitis"
+    }
+  },
+  "breast-pain": {
+    "name": "Schmerzen in der Brustdrüse",
+    "symptomNotes": {
+      "breast-pain": "Schwerer, dumpfer oder wunder Schmerz in einer oder beiden Brüsten, manchmal bis in die Achsel"
+    },
+    "signs": [
+      "Zyklusbedingte Brustschmerzen beginnen bis zu 2 Wochen vor der Regel, nehmen zu und verschwinden mit dem Ende der Blutung. Oft schmerzen beide Brüste. Die Schmerzen können bis in die Achsel ziehen.",
+      "Andere Ursachen sind eine Verstauchung oder Zerrung an Nacken, Schulter oder Rücken, deren Schmerz in der Brust zu spüren ist, die Pille, eine Hormonersatztherapie, manche Antidepressiva, eine Brustdrüsenentzündung oder ein Abszess, Schwangerschaft, Hormonveränderungen in den Wechseljahren und ein schlecht sitzender BH.",
+      "Brustschmerzen allein sind wahrscheinlich kein Zeichen von Brustkrebs"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Schmerzen in der Brustdrüse mit sehr hohem Fieber oder Hitzegefühl, Frieren und Zittern",
+      "Eine Stelle an der Brust ist heiß, geschwollen oder verfärbt (rot oder dunkler).",
+      "Knoten, Schwellung, eine veränderte Brustwarze oder Dellen in der Haut der Brust",
+      "Der Schmerz wird nicht besser, oder Schmerzmittel helfen nicht",
+      "Brustkrebs in der Familie",
+      "Der Schmerz ist neu oder anders als zuvor"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Breast pain",
+        "url": "https://www.nhs.uk/conditions/breast-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/breast-disorders/breast-pain",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/breast-disorders/mastalgia-breast-pain"
+    }
+  },
+  "subarachnoid-haemorrhage": {
+    "name": "Subarachnoidalblutung",
+    "symptomNotes": {
+      "headache": "Plötzlich einsetzender, extrem starker Kopfschmerz, der nicht nachlässt (Donnerschlagkopfschmerz)",
+      "neck-pain": "Nackenschmerzen",
+      "stiffness": "Steifer Nacken",
+      "confusion": "Verwirrung oder Schläfrigkeit",
+      "facial-droop": "Eine Gesichtshälfte ist schwach oder hängt herab. Die Person kann nicht lächeln.",
+      "slurred-speech": "Schwierigkeiten beim Sprechen oder Finden von Wörtern",
+      "weakness": "Schwäche in einem Arm oder einer Seite des Körpers",
+      "blurred-vision": "Verschwommenes Sehen oder Sehverlust auf einem oder beiden Augen"
+    },
+    "signs": [
+      "Eine seltene Form des Schlaganfalls. Ein Blutgefäß an der Hirnoberfläche blutet in den Raum um das Gehirn. Das kann lebensbedrohlich sein.",
+      "Häufigste Ursache ist eine geplatzte Aussackung eines Blutgefäßes im Gehirn (Aneurysma). Auch eine schwere Kopfverletzung oder eine Fehlbildung der Hirngefäße kommt infrage. Aneurysmen in der Familie erhöhen das Risiko.",
+      "Es kann jederzeit passieren, aber häufiger beim Husten, Pressen beim Stuhlgang, schweren Heben oder Sex.",
+      "Auch Lichtempfindlichkeit, ein Krampfanfall oder unkontrolliertes Zittern sind möglich.",
+      "Die Genesung kann Monate oder Jahre dauern, und einige Menschen haben dauerhafte körperliche oder geistige Probleme."
+    ],
+    "redFlags": [
+      "Plötzliche, extrem starke Kopfschmerzen, die nicht weggehen",
+      "Eine Gesichtshälfte ist schwach oder hängt herab oder die Person kann nicht lächeln",
+      "Schwäche oder Taubheit in einem Arm oder einer Körperhälfte oder beide Arme lassen sich nicht gleichzeitig heben und oben halten",
+      "Schwierigkeiten beim Sprechen, Verwirrtheit oder Probleme, die richtigen Wörter zu finden",
+      "Verschwommenes Sehen oder Sehverlust auf einem oder beiden Augen"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Subarachnoid haemorrhage",
+        "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/subarachnoid-hemorrhage",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage"
+    }
+  },
+  "gastroenteritis": {
+    "name": "Magen-Darm-Infekt (Gastroenteritis)",
+    "symptomNotes": {
+      "diarrhea": "Dünnflüssiger oder wässriger Stuhl, der sich meist innerhalb von 5 bis 7 Tagen normalisiert",
+      "nausea-vomiting": "Erbrechen klingt meist innerhalb von 1 bis 2 Tagen ab.",
+      "periumbilical-pain": "Bauchschmerzen",
+      "epigastric-pain": "Bauchschmerzen",
+      "thirst": "Durchfall und Erbrechen können zu Flüssigkeitsmangel führen. Du hast Durst und lässt weniger Wasser."
+    },
+    "signs": [
+      "Meist durch einen Magen-Darm-Infekt oder durch verunreinigtes Essen verursacht",
+      "Eine Lebensmittelvergiftung beginnt meist wenige Stunden bis einige Tage nach dem Essen, gelegentlich erst Wochen später.",
+      "Durchfall, Übelkeit oder Erbrechen, manchmal auch Bauchschmerzen, hohes Fieber und allgemeines Krankheitsgefühl",
+      "Durchfall klingt meist innerhalb von 5 bis 7 Tagen ab, Erbrechen innerhalb von 1 bis 2 Tagen.",
+      "Trink viel, bei Übelkeit in kleinen Schlucken. Iss, sobald es geht, und meide anfangs fettiges oder scharfes Essen.",
+      "Die Erkrankung ist leicht übertragbar. Wasch dir oft die Hände mit Wasser und Seife. Geh erst wieder zur Arbeit oder zur Schule, wenn du 2 Tage keinen Durchfall mehr hattest und nicht mehr erbrochen hast."
+    ],
+    "redFlags": [
+      "Blut erbrechen oder Erbrochenes, das wie Kaffeesatz aussieht",
+      "Grünes Erbrochenes",
+      "Du hast möglicherweise etwas Giftiges geschluckt",
+      "Steifer Nacken und Schmerzen beim Blick in helles Licht",
+      "Plötzliche starke Kopfschmerzen",
+      "Plötzliche starke Bauchschmerzen",
+      "Blaue, graue, blasse oder fleckige Haut, Lippen oder Zunge",
+      "Schwere Atembeschwerden oder schnelle, flache Atmung",
+      "Verwirrtheit oder die Person reagiert nicht wie sonst"
+    ],
+    "seeDoctorSoon": [
+      "Du erbrichst immer wieder und kannst keine Flüssigkeit bei dir behalten.",
+      "Blutiger Durchfall oder Blutung aus dem After",
+      "Durchfall länger als 7 Tage oder Erbrechen länger als 2 Tage",
+      "Anzeichen von Flüssigkeitsmangel, die trotz Trinken einer Elektrolytlösung aus Portionsbeuteln anhalten",
+      "Ein Kind unter 5 Jahren mit Anzeichen von Austrocknung, wie weniger nasse Windeln",
+      "Ein Baby unter 12 Monaten, um das du dir Sorgen machst, oder ein krankes Kind, das nicht mehr an der Brust oder aus der Flasche trinkt"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diarrhoea and vomiting",
+        "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
+      },
+      {
+        "title": "NHS: Food poisoning",
+        "url": "https://www.nhs.uk/conditions/food-poisoning/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Gastroenteritis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis",
+      "professional": null
+    }
+  },
+  "constipation": {
+    "name": "Verstopfung",
+    "symptomNotes": {
+      "constipation": "Weniger als 3-mal Stuhlgang in 1 Woche. Der Stuhl ist trocken, hart oder klumpig und du musst pressen.",
+      "bloating": "Aufgeblähter Bauch",
+      "lower-abdominal-pain": "Bauchschmerzen",
+      "nausea-vomiting": "Übelkeit",
+      "confusion": "Ältere Menschen oder Menschen mit Demenz können womöglich nicht sagen, dass sie Schmerzen haben. Verwirrtheit oder verändertes Verhalten kann das einzige Anzeichen sein.",
+      "llq-pain": "Bauchschmerzen oder Blähungen sind möglich, manchmal links unten."
+    },
+    "signs": [
+      "Weniger als 3-mal Stuhlgang in der letzten Woche oder seltener als sonst",
+      "Der Stuhl ist ungewöhnlich groß oder klein und trocken, hart oder klumpig.",
+      "Starkes Pressen oder Schmerzen beim Stuhlgang und das Gefühl, dass sich der Darm nicht vollständig entleert hat",
+      "Bauchschmerzen, Blähungen und Übelkeit",
+      "Häufige Ursachen sind zu wenig Ballaststoffe oder Flüssigkeit, viel Sitzen oder Liegen, das Unterdrücken von Stuhldrang, eine veränderte Ernährung oder Tagesroutine, manche Medikamente, Stress, Angst und Depressionen.",
+      "Verstopfung ist während und nach der Schwangerschaft und bei Menschen über 65 häufiger. Selten steckt eine Erkrankung wie Divertikelkrankheit oder Darmkrebs dahinter.",
+      "Bei länger bestehender Verstopfung kann sich Stuhl im Enddarm ansammeln. Häufig tritt dann flüssiger Stuhl aus, der an der Ansammlung vorbeiläuft."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Verstopfung trotz Behandlung oder wiederkehrende Verstopfung",
+      "Regelmäßig aufgebläht",
+      "Blut im Stuhl",
+      "Ungewollter Gewichtsverlust",
+      "Verstopfung und ständige Müdigkeit",
+      "Ein Medikament, das du nimmst, verursacht die Verstopfung, etwa ein Opioid gegen Schmerzen.",
+      "Dein Stuhlgang verändert sich plötzlich.",
+      "Bauchschmerzen"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Constipation",
+        "url": "https://www.nhs.uk/conditions/constipation/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Constipation in Adults",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/constipation"
+    }
+  },
+  "diverticulitis": {
+    "name": "Divertikulitis",
+    "symptomNotes": {
+      "lower-abdominal-pain": "Meist starke, anhaltende Schmerzen im linken Unterbauch. Manche spüren sie rechts.",
+      "fever": "Hohes Fieber oder abwechselnd Hitze und Frieren mit Zittern",
+      "gi-bleeding": "Blutung aus dem After oder Blut oder Schleim im Stuhl",
+      "llq-pain": "In westlichen Ländern meist links im Unterbauch. Bei einer Entzündung sind die Schmerzen stark und halten an, oft zusammen mit Fieber.",
+      "rlq-pain": "Bei Menschen asiatischer Herkunft oft rechts im Unterbauch. Bei einer Entzündung sind die Schmerzen stark und halten an, oft zusammen mit Fieber."
+    },
+    "signs": [
+      "Bei vielen entstehen mit dem Alter kleine Ausstülpungen in der Dickdarmwand (Divertikel). Meist verursachen sie keine Beschwerden.",
+      "Wenn Divertikel Beschwerden machen, spricht man von einer Divertikelkrankheit. Meist schmerzt der linke Unterbauch, stärker nach dem Essen und schwächer nach dem Stuhlgang oder wenn Winde abgehen.",
+      "Entzünden sich die Ausstülpungen oder kommt eine Infektion dazu, heißt das Divertikulitis. Der Schmerz ist dann stärker und hält an. Oft kommt hohes Fieber dazu.",
+      "Verstopfung, Durchfall, Blähungen und Blut oder Schleim im Stuhl",
+      "Die Symptome können dem Reizdarmsyndrom (IBS) ähneln",
+      "Selten kommt es zu einer Eiteransammlung (Abszess), einem Darmverschluss oder einem Loch im Darm."
+    ],
+    "redFlags": [
+      "Starke Bauchschmerzen mit Erbrechen, einem aufgeblähten Bauch oder wenn weder Stuhl noch Winde abgehen",
+      "Starke Blutung aus dem After",
+      "Verwirrtheit, blasse oder fleckige Haut, sehr hohe oder niedrige Körpertemperatur oder schnelle Atmung (mögliche Blutvergiftung, Sepsis)"
+    ],
+    "seeDoctorSoon": [
+      "Blut oder Schleim im Stuhl",
+      "Bauchschmerzen, die schlimmer werden oder nicht verschwinden",
+      "Hohes Fieber oder abwechselnd Hitze und Frieren mit Zittern",
+      "Du erbrichst immer wieder und kannst keine Flüssigkeit bei dir behalten.",
+      "Durchfall länger als 7 Tage oder Erbrechen länger als 2 Tage"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diverticular disease and diverticulitis",
+        "url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Diverticulitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/diverticular-disease/colonic-diverticulitis"
+    }
+  },
+  "ruptured-spleen": {
+    "name": "Milzriss (Milzruptur)",
+    "symptomNotes": {
+      "luq-pain": "Schmerzen hinter den linken Rippen, die bei Druck stärker werden",
+      "shoulder-pain": "Der Schmerz kann außen in die linke Schulter oder links in den Brustkorb ziehen. Er wird beim Einatmen stärker.",
+      "dizziness": "Schwindel durch innere Blutungen und niedrigen Blutdruck",
+      "palpitations": "Ein schneller Herzschlag",
+      "fainting": "Gefühl, gleich ohnmächtig zu werden",
+      "confusion": "Verwirrung, Unruhe oder Angst",
+      "nausea-vomiting": "Übelkeit"
+    },
+    "signs": [
+      "Die Milz liegt links im Oberbauch hinter den Rippen. Meist reißt sie durch eine Verletzung, etwa einen Autounfall, einen Stoß beim Sport, einen Schlag oder gebrochene Rippen.",
+      "Die Milz kann zum Zeitpunkt der Verletzung oder Tage oder sogar Wochen später reißen",
+      "Eine vergrößerte Milz reißt leichter, manchmal auch ohne Verletzung. Pfeiffersches Drüsenfieber (Mononukleose), Malaria oder ein Lymphom können die Milz vergrößern.",
+      "Schmerzen hinter den linken Rippen. Die Stelle tut bei Druck weh. Der Schmerz kann außen in die linke Schulter oder links in den Brustkorb ziehen und wird beim Einatmen stärker.",
+      "Innere Blutungen können Schwindel, einen schnellen Herzschlag, blasse Haut, Unruhe oder Verwirrung, Übelkeit und verschwommenes Sehen verursachen",
+      "Andere Verletzungen durch den gleichen Unfall, wie gebrochene Rippen, können es schwer machen zu sagen, woher der Schmerz kommt",
+      "Ein Milzriss kann lebensbedrohliche innere Blutungen verursachen und muss sofort behandelt werden. Bei manchen Rissen reicht eine Behandlung ohne Operation oder ein Eingriff, der das blutende Gefäß verschließt. Lässt sich die Blutung nicht stoppen, wird die Milz entfernt."
+    ],
+    "redFlags": [
+      "Starke Schmerzen im linken Oberbauch oder hinter den linken Rippen nach einer Bauchverletzung, auch wenn diese Tage oder Wochen zurückliegt",
+      "Schmerzen außen an der linken Schulter oder links im Brustkorb zusammen mit Schmerzen im linken Oberbauch oder nach einer kürzlich erlittenen Bauchverletzung",
+      "Schwindel, schneller Herzschlag, blasse Haut, das Gefühl, gleich ohnmächtig zu werden, oder Verwirrtheit nach einer Bauchverletzung",
+      "Plötzliche Schmerzen im linken Oberbauch bei vergrößerter Milz, etwa durch Pfeiffersches Drüsenfieber"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Spleen problems and spleen removal",
+        "url": "https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/"
+      },
+      {
+        "title": "Cleveland Clinic: Ruptured Spleen",
+        "url": "https://my.clevelandclinic.org/health/diseases/17953-ruptured-spleen"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Spleen Injury",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/abdominal-trauma/splenic-injury"
+    }
+  },
+  "functional-dyspepsia": {
+    "name": "Reizmagen (funktionelle Dyspepsie)",
+    "symptomNotes": {
+      "epigastric-pain": "Schmerzen, Brennen oder Beschwerden im Oberbauch, in der Regel nach dem Essen oder Trinken",
+      "bloating": "Schon nach ein paar Bissen satt oder nach einer kleinen Mahlzeit unangenehm voll. Dazu können Blähungen und Aufstoßen kommen.",
+      "nausea-vomiting": "Übelkeit",
+      "heartburn": "Sodbrennen kann dazukommen. Sodbrennen und Verdauungsbeschwerden sind unterschiedliche Probleme."
+    },
+    "signs": [
+      "Schmerzen, Brennen oder Unwohlsein im Oberbauch, sehr frühes oder unangenehmes Völlegefühl nach dem Essen, Blähungen, Übelkeit und Aufstoßen",
+      "Die Symptome treten normalerweise nach dem Essen oder Trinken auf und kommen immer wieder",
+      "Die Beschwerden heißen funktionell, wenn Untersuchungen wie eine Magenspiegelung kein Geschwür, keine Entzündung und keine andere Ursache finden. Das Zusammenspiel zwischen Darm und Gehirn ist gestört.",
+      "Bei einer Magenschleimhautentzündung oder einem Magengeschwür ist in der Magenspiegelung eine entzündete Schleimhaut oder ein Geschwür zu sehen. Häufige Ursachen sind H. pylori oder Schmerzmittel wie Ibuprofen. Bei einem Reizmagen bleiben diese Untersuchungen unauffällig.",
+      "Kaffee, Alkohol, Schokolade, fettiges oder scharfes Essen, Angst, Depressionen und Schmerzmittel wie Ibuprofen oder Aspirin können Beschwerden auslösen.",
+      "Verdauungsbeschwerden sind bei Übergewicht, Rauchen oder in der Schwangerschaft wahrscheinlicher."
+    ],
+    "redFlags": [
+      "Schmerzen im Brustkorb, Kiefer, Hals oder Arm",
+      "Atemnot",
+      "Blut erbrechen",
+      "Schwarzer, teeriger Stuhl",
+      "Starke, anhaltende Bauchschmerzen"
+    ],
+    "seeDoctorSoon": [
+      "Verdauungsstörungen, die immer wieder kommen, oder starke Schmerzen",
+      "Schwierigkeiten beim Schlucken oder Schmerzen beim Schlucken",
+      "Wiederholtes Erbrechen",
+      "Ungewollter Gewichtsverlust oder Appetitlosigkeit",
+      "Lang anhaltende Blähungen oder ein geschwollener Bauch",
+      "Gelbe Haut oder gelbes Augenweiß",
+      "Blutarmut durch Eisenmangel",
+      "Das Gefühl, einen Knoten im Bauch zu haben"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Indigestion",
+        "url": "https://www.nhs.uk/conditions/indigestion/"
+      },
+      {
+        "title": "NIDDK: Symptoms & Causes of Indigestion",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Indigestion",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/dyspepsia"
+    }
+  },
+  "acute-hepatitis": {
+    "name": "Akute Leberentzündung durch Viren (Virushepatitis)",
+    "symptomNotes": {
+      "jaundice": "Gelbe Haut und gelbes Augenweiß",
+      "urine-change": "Dunkelbrauner Urin",
+      "body-aches": "Muskelschmerzen wie bei einer Grippe",
+      "ruq-pain": "Schmerzen im Oberbauch",
+      "itching": "Juckende Haut, manchmal mit erhabenen Quaddeln (Nesselsucht)",
+      "diarrhea": "Durchfall oder Verstopfung"
+    },
+    "signs": [
+      "Zu Beginn kann es sich wie eine Grippe anfühlen, mit hohem Fieber, Müdigkeit, Kopf- und Muskelschmerzen.",
+      "Übelkeit, Schmerzen im Oberbauch, Durchfall oder Verstopfung",
+      "Gelbe Haut und gelbes Augenweiß, dunkler Urin, hellgelber oder grauer Stuhl und juckende Haut",
+      "Viele Menschen, vor allem Kinder, haben leichte Symptome oder keine",
+      "Hepatitis A wird über Stuhl übertragen, etwa durch verunreinigtes Wasser, damit gewaschene oder angebaute Lebensmittel, Lebensmittel, die eine infizierte Person angefasst hat, oder engen Kontakt. Sie heilt meist innerhalb von 3 bis 6 Monaten von selbst ab.",
+      "Hepatitis B wird über Blut und Körperflüssigkeiten übertragen, etwa durch Sex ohne Kondom, gemeinsam benutzte Nadeln, nicht sterile Geräte beim Tätowieren, Piercen oder bei medizinischen Eingriffen sowie bei der Geburt von der Mutter auf das Kind. Bei Erwachsenen klingt eine neue Infektion meist innerhalb von 1 bis 3 Monaten ab. Dauert sie länger als 6 Monate, gilt sie als chronisch.",
+      "Trink während der Erkrankung keinen Alkohol. Frag vor der Einnahme von Schmerzmitteln in einer Apotheke oder Arztpraxis nach."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Symptome einer Hepatitis während der Schwangerschaft",
+      "Anzeichen einer Leberentzündung bei Menschen über 60",
+      "Du hast bereits eine Lebererkrankung.",
+      "Du warst vor Kurzem in einem Land, in dem Hepatitis A häufig ist, oder hattest engen Kontakt zu jemandem mit Hepatitis A.",
+      "Du hattest möglicherweise Kontakt mit Hepatitis B, etwa beim Sex ohne Kondom oder durch gemeinsam benutzte Nadeln."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hepatitis A",
+        "url": "https://www.nhs.uk/conditions/hepatitis-a/"
+      },
+      {
+        "title": "NHS: Hepatitis B",
+        "url": "https://www.nhs.uk/conditions/hepatitis-b/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis",
+      "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+    }
+  },
+  "inguinal-hernia": {
+    "name": "Leistenbruch",
+    "symptomNotes": {
+      "groin-lump": "Eine Beule in der Leiste, die beim Husten, Niesen oder Pressen größer und im Liegen kleiner wird",
+      "groin-pain": "Schmerz oder schweres Ziehen an der Beule in der Leiste, stärker bei Anstrengung",
+      "testicle-pain": "Reicht die Vorwölbung bis in den Hodensack, kann sich die Hodengegend schmerzhaft oder schwer anfühlen."
+    },
+    "signs": [
+      "Ein Stück Darm oder anderes Gewebe aus dem Bauchraum drückt durch eine Schwachstelle in der Leiste.",
+      "Eine Beule in der Leiste, die beim Husten, Niesen oder Weinen größer wird und im Liegen kleiner wird oder verschwindet",
+      "Die Haut über der Beule kann gespannt aussehen.",
+      "Ein schweres, ziehendes Gefühl im Bein",
+      "Kleine Brüche tun eher weh. Schmerzen können darauf hinweisen, dass Gewebe im Bruch feststeckt und eingeklemmt ist.",
+      "Ein großer Bruch kann auffällig aussehen und trotzdem schmerzfrei sein.",
+      "Üblicherweise wird der Bruch operiert. Ein Bruch ohne Beschwerden wird manchmal zunächst beobachtet."
+    ],
+    "redFlags": [
+      "Der Bruch tut plötzlich sehr weh oder ist druckempfindlich, die Beule wird plötzlich größer oder rot oder sie geht nicht mehr zurück, obwohl das zuvor möglich war. Der Bruch kann eingeklemmt sein.",
+      "Leistenbruch mit Blähbauch, Übelkeit oder Erbrechen oder wenn kein Stuhlgang möglich ist",
+      "Leistenbruch mit hohem Fieber oder abwechselnd Hitze und Frieren mit Zittern",
+      "Blut erbrechen oder Erbrochenes, das wie Kaffeesatz aussieht",
+      "Plötzliche Verwirrtheit"
+    ],
+    "seeDoctorSoon": [
+      "Schmerzen am Leistenbruch oder in seiner Umgebung, die weder plötzlich eingesetzt haben noch stark sind, wenn die Beule noch zurückgeht"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hernia",
+        "url": "https://www.nhs.uk/conditions/hernia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Inguinal Hernia",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia"
+      },
+      {
+        "title": "NIDDK: Inguinal hernia",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/inguinal-hernia"
+    }
+  },
+  "testicular-torsion": {
+    "name": "Hodenverdrehung (Hodentorsion)",
+    "symptomNotes": {
+      "testicle-pain": "Plötzliche, starke Schmerzen in einem Hoden",
+      "lower-abdominal-pain": "Bauchschmerzen können damit einhergehen",
+      "groin-pain": "Plötzliche starke Schmerzen in einem Hoden, die manche Menschen als Leisten- oder Bauchschmerzen beschreiben"
+    },
+    "signs": [
+      "Ein Hoden verdreht sich. Das verursacht plötzlich starke Schmerzen in diesem Hoden.",
+      "Übelkeit, Erbrechen oder Bauchschmerzen können dazukommen.",
+      "Bei Hodenschmerzen, die länger als 1 Stunde dauern oder in Ruhe nicht nachlassen, muss eine Hodenverdrehung in Betracht gezogen und entsprechend behandelt werden.",
+      "Ohne schnelle Behandlung kann der Hoden verloren gehen. Geh so schnell wie möglich ins Krankenhaus."
+    ],
+    "redFlags": [
+      "Plötzliche starke Schmerzen in einem Hoden",
+      "Hodenschmerzen mit Übelkeit, Erbrechen oder Bauchschmerzen",
+      "Hodenschmerzen, die länger als 1 Stunde dauern oder in Ruhe anhalten"
+    ],
+    "seeDoctorSoon": [
+      "Schmerz oder ein unangenehmes Gefühl in einem Hoden, das dir Sorgen macht",
+      "Ein geschwollener Hoden, ein Knoten oder eine veränderte Form oder Beschaffenheit",
+      "Ein Hoden größer als der andere"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Testicle pain",
+        "url": "https://www.nhs.uk/conditions/testicle-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Testicular Torsion",
+        "url": "https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion",
+      "professional": "https://www.msdmanuals.com/professional/genitourinary-disorders/penile-and-scrotal-disorders/testicular-torsion"
+    }
+  },
+  "cluster-headache": {
+    "name": "Clusterkopfschmerz",
+    "symptomNotes": {
+      "headache": "Starke Schmerzen um ein Auge, die 15 Minuten bis 3 Stunden dauern, mehrmals täglich",
+      "eye-pain": "Schmerzen um ein Auge",
+      "red-eye": "Ein rotes Auge auf der Seite des Schmerzes",
+      "eye-irritation": "Ein tränendes Auge auf der schmerzenden Seite",
+      "nasal-congestion": "Eine verstopfte oder laufende Nase auf der gleichen Seite",
+      "sweating": "Ein verschwitztes Gesicht",
+      "nausea-vomiting": "Übelkeit"
+    },
+    "signs": [
+      "Starke, scharfe, brennende oder bohrende Schmerzen auf einer Kopfseite, rund um das Auge",
+      "Die Anfälle beginnen und enden rasch und ohne Vorwarnung und dauern etwa 15 Minuten bis 3 Stunden.",
+      "Der Schmerz macht dich unruhig, also möchtest du vielleicht herumlaufen",
+      "Auf der schmerzenden Seite kann das Auge rot sein und tränen. Das Augenlid kann hängen und anschwellen. Die Pupille kann kleiner sein. Auch Schwitzen im Gesicht und eine verstopfte oder laufende Nase sind möglich.",
+      "Anfälle können über Wochen oder Monate mehrmals täglich auftreten, oft zur gleichen Jahres- oder Tageszeit. Zwischen diesen Phasen können Wochen bis Jahre liegen. Manchmal gibt es keine Pause.",
+      "Häufiger bei Männern in ihren 30ern und 40ern und bei Menschen mit einem nahen betroffenen Familienmitglied. Rauchen, Alkohol, starke Gerüche wie Parfüm, Farbe oder Benzin und Bewegung können einen Anfall auslösen.",
+      "Paracetamol und Ibuprofen helfen nicht. Anfälle werden mit Sauerstoff oder einem Triptan als Spritze oder Nasenspray behandelt."
+    ],
+    "redFlags": [
+      "Zum ersten Mal hängt auf einer Seite ein Augenlid herab",
+      "Zum ersten Mal ist eine Pupille kleiner als die andere",
+      "Starke Kopfschmerzen mit Taubheit oder Schwäche in den Armen oder Beinen"
+    ],
+    "seeDoctorSoon": [
+      "Starke Kopfschmerzen mit Kieferschmerzen beim Essen",
+      "Starke Kopfschmerzen mit verschwommenem oder doppeltem Sehen",
+      "Starke Kopfschmerzen mit berührungsempfindlicher Kopfhaut",
+      "Kopfschmerzen, die immer wiederkommen und gegen die Schmerzmittel nicht helfen",
+      "Bei dir sind Clusterkopfschmerzen bekannt, aber sie werden stärker, dauern länger oder die übliche Behandlung hilft nicht."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cluster Headaches",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches"
+      },
+      {
+        "title": "CDC: Signs and symptoms of stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/cluster-headache"
+    }
+  },
+  "giant-cell-arteritis": {
+    "name": "Riesenzellarteriitis (Arteriitis temporalis)",
+    "symptomNotes": {
+      "headache": "Häufige starke Kopfschmerzen. Schläfen oder Kopfhaut tun bei Berührung weh.",
+      "face-pain": "Kieferschmerzen beim Essen oder Sprechen",
+      "blurred-vision": "Doppelbilder oder Sehverlust auf einem oder beiden Augen",
+      "body-aches": "Krankheitsgefühl wie bei einer Grippe",
+      "stiffness": "Manche haben Schmerzen und Steifheit an Schultern, Hals und Hüften."
+    },
+    "signs": [
+      "Entzündete Arterien, meistens die Arterien an den Schläfen",
+      "Häufige, starke Kopfschmerzen",
+      "Schmerzen oder Druckempfindlichkeit an den Schläfen oder auf der Kopfhaut",
+      "Kieferschmerzen beim Essen oder Sprechen",
+      "Doppelbilder oder Sehverlust auf einem oder beiden Augen",
+      "Grippeähnliche Beschwerden, Müdigkeit, ungewollter Gewichtsverlust und gedrückte Stimmung",
+      "Manche haben zusätzlich Schmerzen und Steifheit an Schultern, Hals und Hüften (Polymyalgia rheumatica).",
+      "Ohne schnelle Behandlung kann es zur Erblindung oder zu einem Schlaganfall kommen. Wegen der Gefahr für das Sehvermögen beginnt die Behandlung mit Kortison oft schon vor der endgültigen Diagnose."
+    ],
+    "redFlags": [
+      "Plötzlich auftretende Doppelbilder oder Sehverlust auf einem oder beiden Augen"
+    ],
+    "seeDoctorSoon": [
+      "Du vermutest eine Arteriitis temporalis. Neue Kopfschmerzen zusammen mit Schmerzen an den Schläfen oder der Kopfhaut oder Kieferschmerzen beim Essen können darauf hinweisen."
+    ],
+    "sources": [
+      {
+        "title": "NHS: Temporal arteritis",
+        "url": "https://www.nhs.uk/conditions/giant-cell-arteritis/"
+      },
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Giant Cell Arteritis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/giant-cell-arteritis"
+    }
+  },
+  "hip-osteoarthritis": {
+    "name": "Hüftarthrose",
+    "symptomNotes": {
+      "hip-pain": "Schmerzen in der Leiste oder außen an der Hüfte, stärker beim Gehen oder Bewegen",
+      "stiffness": "Die Hüfte ist nach dem Sitzen oder beim Aufwachen steif. Schuhe oder Socken anzuziehen oder aus dem Auto zu steigen fällt schwer.",
+      "joint-pain": "Manchmal schmerzt auch das Knie, obwohl das Problem in der Hüfte liegt",
+      "knee-pain": "Manchmal schmerzt auch das Knie, obwohl das Problem in der Hüfte liegt",
+      "groin-pain": "Schmerzen in der Leiste, schlimmer beim Gehen oder Bewegen"
+    },
+    "signs": [
+      "Der Schmerz sitzt meist in der Leiste oder außen an der Hüfte und kann in Oberschenkel, Gesäß oder Knie ziehen.",
+      "Der Schmerz beginnt meist langsam und nimmt mit der Zeit zu. Gehen oder Bewegen verstärken ihn. Später kann er auch in Ruhe und nachts auftreten.",
+      "Nach längerem Sitzen oder beim Aufwachen ist die Hüfte steif. Schuhe und Socken anzuziehen oder ins Auto einzusteigen und auszusteigen kann schwerfallen.",
+      "Die Hüfte kann bei Bewegung reiben oder haken. Sie lässt sich weniger weit bewegen. Vielleicht hinkst du.",
+      "Die Beschwerden kommen und gehen. Sie können sich je nach Bewegung und Wetter verändern.",
+      "Am häufigsten bei Menschen über 50. Das Risiko ist höher bei Übergewicht, einer früheren Hüftverletzung, Hüftarthrose in der Familie oder einem von Geburt an fehlgeformten Hüftgelenk (Hüftdysplasie)."
+    ],
+    "redFlags": [
+      "Starke Hüftschmerzen nach einem Sturz oder einer Verletzung",
+      "Du kannst nicht gehen oder das Bein nicht belasten",
+      "Kribbeln oder Gefühlsverlust in der Hüfte oder im Bein nach einer Verletzung",
+      "Hüftschmerzen mit hohem Fieber, Hitzegefühl und Zittern oder allgemeinem Krankheitsgefühl"
+    ],
+    "seeDoctorSoon": [
+      "Starke Hüftschmerzen, die plötzlich begannen, ohne Sturz oder Verletzung",
+      "Die Hüfte ist geschwollen oder heiß, oder die Haut dort hat ihre Farbe verändert.",
+      "Hüftschmerzen, die den Alltag oder Schlaf beeinträchtigen, immer stärker werden, wiederkehren oder nach 2 Wochen Behandlung zu Hause nicht besser sind",
+      "Hüftsteifigkeit, die mehr als 30 Minuten nach dem Aufwachen anhält"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      },
+      {
+        "title": "AAOS OrthoInfo: Osteoarthritis of the Hip",
+        "url": "https://www.orthoinfo.org/en/diseases--conditions/osteoarthritis-of-the-hip/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Osteoarthritis (OA)",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa"
+    }
+  },
+  "greater-trochanteric-pain": {
+    "name": "Schmerzen an der Hüftaußenseite (trochanteres Schmerzsyndrom)",
+    "symptomNotes": {
+      "hip-pain": "Schmerzen außen an der Hüfte, stärker beim Liegen auf dieser Seite, beim Treppensteigen oder bei langem Stehen oder Sitzen",
+      "poor-sleep": "Das Liegen auf der schmerzenden Seite tut weh und stört den Schlaf."
+    },
+    "signs": [
+      "Schmerzen an der Außenseite der Hüfte, die auch am äußeren Oberschenkel oder im Gesäß zu spüren sind",
+      "Liegen auf der schmerzenden Seite, Gehen, Treppensteigen, langes Stehen auf einem Bein, langes Sitzen, Aufstehen vom Stuhl oder Beineüberschlagen können Schmerzen auslösen.",
+      "Die Stelle tut bei Druck weh. Der Schmerz ist meistens dumpf.",
+      "Früher sprach man von einer Schleimbeutelentzündung an der Hüftaußenseite. Heute vermutet man vor allem eine wiederholte Belastung der Sehne, die die Gesäßmuskeln mit dem äußeren Hüftknochen verbindet (Glutealsehnen-Tendinopathie).",
+      "Meist bessert es sich langsam über 6 bis 9 Monate, manchmal dauert es länger. Schmerzschübe klingen meist nach etwa 6 Wochen ab.",
+      "Am häufigsten im Alter von 40 bis 60 Jahren und etwa 4-mal häufiger bei Frauen. Begünstigt durch Rückenschmerzen, Hüft- oder Kniearthrose, Übergewicht, eine plötzliche Steigerung der Belastung oder Sitzen auf niedrigen Stühlen."
+    ],
+    "redFlags": [
+      "Starke Hüftschmerzen nach einem Sturz oder einer Verletzung",
+      "Du kannst nicht gehen oder das Bein nicht belasten",
+      "Kribbeln oder Gefühlsverlust in der Hüfte oder im Bein nach einer Verletzung",
+      "Hüftschmerzen mit hohem Fieber, Hitzegefühl, Frieren oder Zittern"
+    ],
+    "seeDoctorSoon": [
+      "Die Hüfte ist geschwollen oder heiß, oder die Haut dort hat ihre Farbe verändert.",
+      "Du kannst das Gelenk nicht bewegen oder der Schmerz ist sehr stark, scharf oder einschießend.",
+      "Keine Besserung oder stärkere Schmerzen nach 1 bis 2 Wochen Behandlung zu Hause"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Bursitis",
+        "url": "https://www.nhs.uk/conditions/bursitis/"
+      },
+      {
+        "title": "NHS Lanarkshire: Greater Trochanteric Pain Syndrome (GTPS)",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/greater-trochanteric-pain-syndrome/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bursitis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/bursa-muscle-and-tendon-disorders/bursitis"
+    }
+  },
+  "achilles-tendinopathy": {
+    "name": "Achillessehnenbeschwerden (Achillessehnentendinopathie)",
+    "symptomNotes": {
+      "foot-pain": "Schmerzen an der Ferse, am schlimmsten bei den ersten Schritten aus dem Bett oder nach dem Sitzen",
+      "stiffness": "Die Sehne ist morgens oder nach der Ruhe steif",
+      "leg-pain": "Der Schmerz kann bis in den Knöchel und die Wade reichen",
+      "heel-pain": "Schmerzen an der Ferse, am schlimmsten bei den ersten Schritten aus dem Bett oder nach dem Sitzen"
+    },
+    "signs": [
+      "Schmerzen in der dicken Sehne hinten am Sprunggelenk (Achillessehne), meist 2 bis 6 cm über der Ferse oder dort, wo die Sehne am Fersenbein ansetzt",
+      "Die Beschwerden beginnen meist langsam. Bei den ersten Schritten nach dem Aufstehen oder einer Pause schmerzt die Ferse hinten und fühlt sich steif an.",
+      "Die Sehne kann warm, druckempfindlich, geschwollen oder verdickt sein. Bei Bewegung des Sprunggelenks kann es knacken.",
+      "Manche spüren den Schmerz beim Sport, andere danach oder beim Gehen und Belasten.",
+      "Am häufigsten im Alter von 30 bis 50 Jahren und bei Männern. Das Risiko ist höher bei plötzlich stärkerer Belastung, Übergewicht, Diabetes, entzündlichen Gelenkerkrankungen wie rheumatoider Arthritis, langer Einnahme von Kortisontabletten, manchen Fluorchinolon-Antibiotika, Rauchen oder sehr flachen, harten Schuhen.",
+      "Wer die Empfehlungen befolgt, merkt meist innerhalb von 6 Monaten eine Besserung. Manchmal dauert es bis zu 1 Jahr."
+    ],
+    "redFlags": [
+      "Bei der Verletzung hast du ein Knacken oder einen Knall gehört und plötzlich starke Schmerzen hinten an der Ferse oder in der Wade gespürt. Die Sehne kann gerissen sein.",
+      "Du kannst nicht gehen, auf den Zehen stehen oder Treppen steigen"
+    ],
+    "seeDoctorSoon": [
+      "Schwellung und Blutergüsse an Wade und Knöchel",
+      "Durch die Schmerzen wird dir schwindlig oder übel oder du hast das Gefühl, gleich ohnmächtig zu werden.",
+      "Keine Besserung nach 2 Wochen Behandlung zu Hause oder stärkere Beschwerden",
+      "Kribbeln oder Taubheit im Fuß oder Fersenschmerzen bei Diabetes"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Heel pain",
+        "url": "https://www.nhs.uk/conditions/heel-pain/"
+      },
+      {
+        "title": "NHS Lanarkshire: Achilles Tendinopathy",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/achilles-tendinopathy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Achilles Tendinopathy",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/achilles-tendinopathy"
+    }
+  },
+  "bakers-cyst": {
+    "name": "Baker-Zyste (Kniekehlenzyste)",
+    "symptomNotes": {
+      "knee-back-lump": "Weicher Knoten in der Kniekehle, im Stehen besser zu sehen",
+      "joint-pain": "Knie- oder Beinschmerzen und Engegefühl, schlimmer nach dem Gehen",
+      "stiffness": "Das Knie ist steif und lässt sich schwer beugen.",
+      "leg-swelling": "Wenn die Zyste platzt, kann die Wade plötzlich stärker wehtun und anschwellen.",
+      "knee-pain": "Knieschmerzen oder Engegefühl, mit einem weichen Knoten hinter dem Knie"
+    },
+    "signs": [
+      "Eine weiche, mit Flüssigkeit gefüllte Schwellung in der Kniekehle, die im Stehen besser zu sehen ist",
+      "Schmerzen im Knie oder Bein, Spannungsgefühl, Steifheit oder ein dumpfer Schmerz. Das Knie lässt sich schwer beugen und kann knacken. Nach dem Gehen ist es oft schlimmer.",
+      "Bei Erwachsenen steckt meist ein anderes Knieproblem dahinter, etwa eine Verletzung, Arthrose, rheumatoide Arthritis oder Gicht. Am häufigsten tritt die Zyste zwischen 35 und 70 Jahren auf.",
+      "Platzt die Zyste, können Beinschmerzen und Schwellung ein paar Wochen stärker sein als sonst. Plötzlich stärkere Wadenschmerzen und Schwellung mit roter oder dunkler, warmer Haut können wie ein Blutgerinnsel im Bein (tiefe Venenthrombose) aussehen. Das lässt sich nur ärztlich unterscheiden.",
+      "Die Zyste kann von selbst verschwinden oder kleiner werden, wenn das Knieproblem behandelt wird. Bis zur vollständigen Erholung können Monate bis Jahre vergehen."
+    ],
+    "redFlags": [
+      "Atemnot oder Brustschmerzen zusammen mit Schmerzen und Schwellung im Bein. Ein Blutgerinnsel kann in die Lunge gelangt sein (Lungenembolie). Das kann lebensbedrohlich sein."
+    ],
+    "seeDoctorSoon": [
+      "Schmerzen oder Schwellung im Bein nehmen plötzlich zu.",
+      "Schwellungen, Blutergüsse und warme Haut am Bein",
+      "Rote oder dunklere Haut am Bein. Auf brauner oder schwarzer Haut ist das schwerer zu sehen.",
+      "Schwellung im Bein, die härter oder weicher wird",
+      "Ein Knoten an irgendeiner Körperstelle, dessen Ursache du nicht kennst"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Baker's cyst",
+        "url": "https://www.nhs.uk/conditions/bakers-cyst/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Baker Cysts",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/baker-cysts"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/baker-cysts",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/bursa-muscle-and-tendon-disorders/popliteal-cysts"
+    }
+  },
+  "hamstring-injury": {
+    "name": "Verletzung der hinteren Oberschenkelmuskeln",
+    "symptomNotes": {
+      "leg-pain": "Plötzliche scharfe Schmerzen an der Rückseite des Oberschenkels während des Trainings",
+      "leg-swelling": "Schwellungen und Blutergüsse an der Rückseite des Oberschenkels innerhalb weniger Stunden"
+    },
+    "signs": [
+      "Plötzliche scharfe Schmerzen hinten am Oberschenkel beim Training oder Sport. Bei einer schweren Verletzung kannst du ein Reißen spüren oder ein Knallen hören.",
+      "Die Rückseite des Oberschenkels ist druckempfindlich. Innerhalb weniger Stunden entstehen eine Schwellung und Blutergüsse.",
+      "Es ist schwer, auf dem verletzten Bein zu stehen oder zu gehen",
+      "Leichte Verletzungen bessern sich in ein paar Tagen. Schwere brauchen Wochen oder Monate. Nach einer Operation kann es mehrere Monate dauern.",
+      "Wahrscheinlicher bei schlechter Kondition, ermüdeten Muskeln oder wenn du dich nicht aufwärmst"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Es ist sehr schmerzhaft, oder der Schmerz wird schlimmer",
+      "Starke oder zunehmende Schwellung oder Blutergüsse",
+      "Es tut weh, auf dem verletzten Bein zu stehen oder zu gehen",
+      "Dein Bein fühlt sich sehr steif an oder lässt sich schwer bewegen.",
+      "Keine Besserung nach Behandlung zu Hause",
+      "Sehr hohes Fieber oder Hitzegefühl und Zittern"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hamstring injury",
+        "url": "https://www.nhs.uk/conditions/hamstring-injury/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Hamstring Injury",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/hamstring-injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/hamstring-injury",
+      "professional": null
+    }
+  },
+  "shin-splints": {
+    "name": "Schienbeinkantensyndrom (mediales tibiales Stresssyndrom)",
+    "symptomNotes": {
+      "leg-pain": "Druckempfindliche Schmerzen vorne am Unterschenkel, meist nach Laufen oder ähnlicher Belastung"
+    },
+    "signs": [
+      "Schmerzen vorne am Unterschenkel entlang des Schienbeins. Die Stelle ist druckempfindlich.",
+      "Meist treten die Schmerzen nach Belastung durch Laufen oder Springen auf, wenn das Bein überlastet wurde.",
+      "Wahrscheinlicher beim Trainingsbeginn nach einer Pause, beim Laufen oder Springen auf hartem Boden oder bei ungünstiger Lauftechnik",
+      "Meist wird es innerhalb weniger Wochen besser. In der Zwischenzeit kannst du auf sanfte Bewegung wie Schwimmen oder Yoga ausweichen und die Belastung danach langsam wieder steigern."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Der Schmerz ist stark",
+      "Du hast dein Schienbein verletzt",
+      "Stärkere Schmerzen oder keine Besserung trotz eigener Maßnahmen"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Shin splints",
+        "url": "https://www.nhs.uk/conditions/shin-splints/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shin Splints",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/shin-splints"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/shin-splints",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/shin-splints"
+    }
+  },
+  "meralgia-paraesthetica": {
+    "name": "Meralgia paraesthetica (eingeklemmter Oberschenkelnerv)",
+    "symptomNotes": {
+      "leg-pain": "Eine taube, kribbelnde, schmerzende Hautstelle außen am Oberschenkel. Der Rand lässt sich mit einem Finger nachziehen."
+    },
+    "signs": [
+      "Eine klar begrenzte, schmerzende und taube Stelle außen am Oberschenkel, deren Rand du mit einem Finger nachzeichnen kannst",
+      "Kribbeln an derselben Stelle, das sehr unangenehm sein kann",
+      "Keine weiteren Symptome in den Beinen",
+      "Ein Hautnerv, der das Gefühl an der Außenseite des Oberschenkels vermittelt, wird eingeengt, meist in der Leiste. Häufigste Ursachen sind eine vor Kurzem erfolgte Gewichtszunahme und Schwangerschaft.",
+      "Die Erkrankung ist harmlos und braucht meist keine Behandlung. Die Beschwerden können eine Weile dauern. Bei störenden Schmerzen kann die Ärztin oder der Arzt Tabletten vorschlagen."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS Borders Right Decisions: Meralgia paraesthetica",
+        "url": "https://rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/neurology/nerve-entrapment-syndromes/meralgia-paraesthetica"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "repetitive-strain-injury": {
+    "name": "Beschwerden durch wiederholte Belastung (RSI-Syndrom)",
+    "symptomNotes": {
+      "arm-hand-pain": "Schmerzen in Schulter, Ellenbogen, Unterarm, Handgelenk oder Fingern, die brennen, dumpf sein oder pochen können",
+      "stiffness": "Steifheit",
+      "numbness": "Kribbeln, Ameisenlaufen oder Taubheit",
+      "weakness": "Schwäche"
+    },
+    "signs": [
+      "Schmerzen, nachdem ein Teil des Körpers immer wieder auf die gleiche Weise bewegt wurde; häufig in den Schultern, Ellbogen, Unterarmen, Handgelenken, Händen und Fingern",
+      "Die Beschwerden beginnen meist langsam. Der Schmerz kann brennen, dumpf sein oder pochen. Möglich sind auch Steifheit, Schwäche, Kribbeln, Taubheit, Krämpfe oder Schwellung.",
+      "Die Beschwerden können mit Tätigkeiten wie Haareschneiden, Malerarbeiten, Tippen, Fließbandarbeit, Schlägersport oder Golf, ungünstiger Haltung oder Handwerkzeugen zusammenhängen. Wiederholte Bewegungen führen nicht immer dazu. Auch Alter und andere Faktoren spielen eine Rolle.",
+      "Bei den meisten bessert es sich ohne Behandlung. Schone die betroffene Stelle höchstens ein paar Tage, sonst kann sie steifer und schwächer werden. Frag bei der Arbeit, ob sich Arbeitsweise oder Arbeitsdauer anpassen lassen."
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "Symptome verschwinden nicht oder werden schlimmer"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Repetitive strain injury (RSI)",
+        "url": "https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "cellulitis": {
+    "name": "Bakterielle Hautentzündung (Phlegmone)",
+    "symptomNotes": {
+      "red-swollen-skin": "Schmerzhafte, heiße, geschwollene und druckempfindliche Hautstelle, meist am Unterschenkel",
+      "fever": "Fieber oder Schüttelfrost",
+      "rash-blisters": "Die geschwollene Haut kann Blasen bilden"
+    },
+    "signs": [
+      "Eine schmerzhafte, heiße, geschwollene und druckempfindliche Hautstelle. Meist ist sie rot, was auf brauner oder schwarzer Haut schwerer zu sehen ist.",
+      "Am häufigsten an den Unterschenkeln, aber auch an Händen, Fingern oder Füßen, besonders in Zehennähe bei Fußpilz. Eine Entzündung rund um das Auge ist selten, aber sehr ernst.",
+      "Die Haut kann Blasen bilden. Du kannst dich wie bei einer Grippe krank fühlen, mit Fieber oder Schüttelfrost und geschwollenen, schmerzenden Lymphknoten.",
+      "Bakterien gelangen durch eine offene Hautstelle in tiefere Schichten, etwa durch einen Biss, Schnitt oder Risse in trockener Haut. Die Stelle kann so klein sein, dass sie nicht auffällt. Die Entzündung ist nicht auf andere Menschen übertragbar.",
+      "Häufiger bei schlechter Durchblutung in Armen oder Beinen (etwa durch Übergewicht), eingeschränkter Beweglichkeit, geschwächtem Immunsystem (etwa durch Chemotherapie oder Diabetes), Lymphödem, gespritzten Drogen, einer Operationswunde oder einer früheren solchen Hautentzündung.",
+      "Die Entzündung muss mit Antibiotika behandelt werden. In den ersten 48 Stunden der Behandlung können die Beschwerden stärker werden und sich danach bessern. Die meisten erholen sich nach 7 bis 10 Tagen. Ohne Behandlung kann sich die Infektion auf Blut, Muskeln und Knochen ausbreiten."
+    ],
+    "redFlags": [
+      "Sehr hohes Fieber, Hitzegefühl, Frieren oder Zittern",
+      "Schneller Herzschlag oder schnelle Atmung",
+      "Violette Flecken auf der Haut, die auf brauner oder schwarzer Haut schwerer zu sehen sind",
+      "Schwindel oder das Gefühl, gleich ohnmächtig zu werden",
+      "Verwirrtheit oder du weißt nicht, wo du bist",
+      "Kalte, feuchte oder blasse Haut",
+      "Die Person reagiert nicht oder wird ohnmächtig"
+    ],
+    "seeDoctorSoon": [
+      "Schmerzhafte, heiße und geschwollene Hautstelle",
+      "Keine Besserung 2 bis 3 Tage nach Beginn der Behandlung mit Antibiotika"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cellulitis",
+        "url": "https://www.nhs.uk/conditions/cellulitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cellulitis",
+        "url": "https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/bacterial-skin-infections/cellulitis"
+    }
+  }
+}

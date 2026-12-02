@@ -1,0 +1,278 @@
+{
+  "physical-exam": {
+    "name": "Körperliche Untersuchung",
+    "plain": "In der ärztlichen Untersuchung wirst du zuerst nach deinen Beschwerden gefragt. Danach wird die betroffene Stelle angeschaut, abgehört, abgetastet und bewegt. Viele Erkrankungen lassen sich so beurteilen, oft ohne weitere Untersuchungen mit Geräten."
+  },
+  "blood-routine": {
+    "name": "Blutbild",
+    "plain": "Ein Röhrchen Blut wird abgenommen. Die Zahl der roten und weißen Blutkörperchen und der Blutplättchen gibt Hinweise auf Infektionen oder Blutarmut."
+  },
+  "blood-biochemistry": {
+    "name": "Klinisch-chemische Blutuntersuchung",
+    "plain": "Ein Röhrchen Blut wird abgenommen, um Leber- und Nierenfunktion, Blutfette (Lipide), Elektrolyte und weitere Werte zu prüfen."
+  },
+  "blood-glucose": {
+    "name": "Blutzucker und HbA1c",
+    "plain": "Der Blutzucker wird im Blut gemessen, entweder nüchtern oder nachdem du ein zuckerhaltiges Getränk getrunken hast. Der HbA1c-Wert zeigt, wie hoch dein Blutzucker im Durchschnitt der letzten 2 bis 3 Monate war."
+  },
+  "uric-acid": {
+    "name": "Harnsäure im Blut",
+    "plain": "Bei dieser Blutuntersuchung wird die Harnsäure gemessen. Ein dauerhaft erhöhter Harnsäurespiegel ist die Voraussetzung für Gicht."
+  },
+  "iron-studies": {
+    "name": "Ferritin und Serumeisen",
+    "plain": "Ein Bluttest zeigt, ob dein Körper genug Eisen gespeichert hat und ob Eisenmangel die Ursache einer Blutarmut ist."
+  },
+  "thyroid-function": {
+    "name": "Schilddrüsenwerte im Blut",
+    "plain": "Im Blut werden die Schilddrüsenhormone und das schilddrüsenstimulierende Hormon (TSH) gemessen. Das zeigt, ob deine Schilddrüse zu viel oder zu wenig arbeitet."
+  },
+  "troponin": {
+    "name": "Troponin",
+    "plain": "Dieser Bluttest misst ein Eiweiß, das bei einer Schädigung des Herzmuskels ins Blut gelangt. So lässt sich ein Herzinfarkt erkennen. Der Test wird oft nach ein paar Stunden wiederholt."
+  },
+  "d-dimer": {
+    "name": "D-Dimere",
+    "plain": "Ein Bluttest zeigt, ob sich im Körper Blutgerinnsel bilden und wieder abbauen. Ein unauffälliges Ergebnis schließt ein Gerinnsel weitgehend aus."
+  },
+  "amylase-lipase": {
+    "name": "Amylase und Lipase im Blut",
+    "plain": "Dieser Bluttest misst Verdauungsenzyme, die die Bauchspeicheldrüse bildet. Bei einer Entzündung der Bauchspeicheldrüse steigen die Werte stark an."
+  },
+  "urine-routine": {
+    "name": "Urinuntersuchung (Urintest)",
+    "plain": "Du gibst eine kleine Urinprobe ab. Sie wird auf weiße und rote Blutkörperchen, Eiweiß und Zucker untersucht."
+  },
+  "urine-culture": {
+    "name": "Urinkultur",
+    "plain": "Bakterien aus deinem Urin werden im Labor angezüchtet. So lässt sich feststellen, um welche Bakterien es sich handelt und welche Antibiotika wirken."
+  },
+  "stool-test": {
+    "name": "Stuhluntersuchung und Test auf verborgenes Blut",
+    "plain": "Eine kleine Stuhlprobe wird auf mit bloßem Auge unsichtbare Blutspuren und Anzeichen einer Infektion untersucht."
+  },
+  "throat-swab": {
+    "name": "Rachenabstrich",
+    "plain": "Mit einem Tupfer wird vorsichtig eine Probe an der Rachenhinterwand genommen. Sie wird auf Streptokokken, Grippeviren und andere Erreger untersucht."
+  },
+  "ecg": {
+    "name": "EKG (Elektrokardiogramm)",
+    "plain": "Klebeelektroden am Brustkorb, an Armen und Beinen zeichnen ein paar Minuten lang die elektrische Aktivität des Herzens auf. Das zeigt den Herzrhythmus und ob der Herzmuskel zu wenig Blut bekommt."
+  },
+  "holter": {
+    "name": "Langzeit-EKG (24-Stunden-EKG)",
+    "plain": "Du trägst 1 bis mehrere Tage ein kleines Aufzeichnungsgerät. So lassen sich Herzrhythmusstörungen erfassen, die nur gelegentlich auftreten."
+  },
+  "exercise-ecg": {
+    "name": "Belastungs-EKG",
+    "plain": "Du gehst auf einem Laufband oder trittst auf einem Fahrradergometer. Die Belastung steigt langsam, während ein EKG aufgezeichnet wird. Das zeigt, ob der Herzmuskel bei Belastung zu wenig Blut bekommt."
+  },
+  "echocardiography": {
+    "name": "Herzultraschall (Echokardiografie)",
+    "plain": "Der Ultraschall zeigt, wie groß das Herz ist, wie seine Klappen aussehen und wie kräftig es pumpt."
+  },
+  "coronary-cta": {
+    "name": "CT der Herzkranzgefäße (Koronar-CT-Angiografie)",
+    "plain": "Ein Kontrastmittel wird in eine Vene gespritzt. Danach zeigt die CT, ob die Herzkranzgefäße verengt sind, die das Herz mit Blut versorgen."
+  },
+  "coronary-angiography": {
+    "name": "Herzkatheteruntersuchung (Koronarangiografie)",
+    "plain": "Ein dünner Schlauch (Katheter) wird von einer Arterie am Handgelenk oder in der Leiste bis zum Herzen vorgeschoben. Danach werden Kontrastmittel gespritzt und Röntgenbilder aufgenommen. Bei Bedarf kann gleich ein Stent eingesetzt werden."
+  },
+  "office-bp": {
+    "name": "Blutdruckmessung in der Praxis und zu Hause",
+    "plain": "Dein Blutdruck wird über mehrere Tage mehrmals in der Praxis und zu Hause gemessen. Der Durchschnitt der Messwerte zeigt, ob Bluthochdruck vorliegt."
+  },
+  "ambulatory-bp": {
+    "name": "24-Stunden-Blutdruckmessung",
+    "plain": "Du trägst 1 Tag lang eine Manschette, die sich von selbst aufpumpt. Das Gerät zeichnet deinen Blutdruck tagsüber und nachts auf."
+  },
+  "leg-vein-ultrasound": {
+    "name": "Ultraschall der Beinvenen",
+    "plain": "Mit Ultraschall werden die tiefen Beinvenen auf Blutgerinnsel untersucht."
+  },
+  "aortic-cta": {
+    "name": "CT der Hauptschlagader (Aorten-CT-Angiografie)",
+    "plain": "Ein Kontrastmittel wird in eine Vene gespritzt. Die CT zeigt, ob die Wand der Hauptschlagader eingerissen ist und wie weit der Riss reicht."
+  },
+  "chest-xray": {
+    "name": "Röntgen des Brustkorbs",
+    "plain": "Eine Röntgenaufnahme des Brustkorbs zeigt, ob die Lunge entzündet ist oder Flüssigkeit enthält und ob das Herz vergrößert ist."
+  },
+  "chest-ct": {
+    "name": "CT des Brustkorbs",
+    "plain": "Die CT zeigt den Brustkorb in dünnen Schichten und liefert mehr Details als eine Röntgenaufnahme."
+  },
+  "spirometry": {
+    "name": "Lungenfunktionstest (Spirometrie)",
+    "plain": "Du pustest kräftig in ein Gerät. Es misst, wie viel Luft du ausatmen kannst und wie schnell. Die Messung findet oft vor und nach dem Inhalieren eines Medikaments statt, das die Atemwege erweitert."
+  },
+  "feno": {
+    "name": "FeNO-Messung (Stickstoffmonoxid in der Ausatemluft)",
+    "plain": "Du atmest gleichmäßig in ein Gerät aus. Die Messung zeigt, wie stark die allergische Entzündung in den Atemwegen ist."
+  },
+  "gastroscopy": {
+    "name": "Magenspiegelung (Gastroskopie)",
+    "plain": "Ein biegsamer Schlauch mit einer Kamera wird durch den Mund eingeführt. So lassen sich Speiseröhre, Magen und Zwölffingerdarm (der erste Abschnitt des Dünndarms) direkt ansehen. Dabei kann auch eine kleine Gewebeprobe entnommen werden."
+  },
+  "colonoscopy": {
+    "name": "Darmspiegelung (Koloskopie)",
+    "plain": "Ein biegsamer Schlauch mit Kamera wird durch den After eingeführt. So lässt sich der ganze Dickdarm betrachten. Dabei können auch Gewebeproben entnommen oder Polypen entfernt werden."
+  },
+  "h-pylori-breath-test": {
+    "name": "Atemtest auf H. pylori",
+    "plain": "Du trinkst oder schluckst eine kleine Menge einer Testsubstanz, wartest kurz und pustest dann in einen Beutel. Der Test zeigt, ob sich H. pylori im Magen befindet."
+  },
+  "ph-monitoring": {
+    "name": "24-Stunden-Säuremessung in der Speiseröhre (pH-Metrie)",
+    "plain": "Ein dünner Schlauch wird durch die Nase in die Speiseröhre geschoben und bleibt dort 1 Tag. Er misst, wie oft und wie lange Magensäure hochkommt."
+  },
+  "abdominal-ultrasound": {
+    "name": "Ultraschall des Bauchs",
+    "plain": "Der Ultraschall zeigt Leber, Gallenblase, Bauchspeicheldrüse, Milz und andere Bauchorgane. Bei Verdacht auf Gallensteine ist er die erste Wahl."
+  },
+  "abdominal-ct": {
+    "name": "CT des Bauchs",
+    "plain": "Die CT zeigt den Bauch in dünnen Schichten. Oft wird vorher ein Kontrastmittel in eine Vene gespritzt. So sind der Wurmfortsatz am Blinddarm, die Bauchspeicheldrüse und das umliegende Gewebe gut zu sehen."
+  },
+  "urinary-ultrasound": {
+    "name": "Ultraschall von Nieren und Blase",
+    "plain": "Der Ultraschall zeigt Nieren, Harnleiter und Blase. Er kann Steine oder eine Niere sichtbar machen, die durch gestauten Urin angeschwollen ist (Hydronephrose)."
+  },
+  "urinary-ct": {
+    "name": "CT der Harnwege ohne Kontrastmittel",
+    "plain": "Eine CT ohne Kontrastmittel ist die genaueste Untersuchung, um Steine in den Harnwegen zu finden."
+  },
+  "head-ct": {
+    "name": "CT des Kopfs",
+    "plain": "Die CT des Kopfes dauert nur wenige Minuten und zeigt schnell, ob im Gehirn eine Blutung vorliegt."
+  },
+  "head-mri": {
+    "name": "MRT des Gehirns",
+    "plain": "Ein Magnetfeld erzeugt Bilder des Gehirns. Ein frischer Schlaganfall durch ein verstopftes Gefäß (Hirninfarkt) und Druck auf Nerven sind besser zu erkennen als in der CT. Die MRT kommt ohne ionisierende Strahlung aus, dauert aber länger und ist laut."
+  },
+  "cervical-mri": {
+    "name": "MRT der Halswirbelsäule",
+    "plain": "Die MRT arbeitet mit einem Magnetfeld. Sie zeigt, ob Druck auf Bandscheiben, Rückenmark oder Nervenwurzeln im Bereich der Halswirbelsäule ausgeübt wird."
+  },
+  "lumbar-mri": {
+    "name": "MRT der Lendenwirbelsäule",
+    "plain": "Die MRT arbeitet mit einem Magnetfeld. Sie zeigt, ob im unteren Rücken eine Bandscheibe vorgewölbt oder vorgefallen ist und ob sie auf einen Nerv drückt."
+  },
+  "spine-xray": {
+    "name": "Röntgen der Hals- oder Lendenwirbelsäule",
+    "plain": "Die Röntgenaufnahme zeigt knöcherne Auswüchse, verengte Abstände zwischen den Wirbeln und ob die Wirbel richtig ausgerichtet sind."
+  },
+  "joint-xray": {
+    "name": "Röntgen eines Gelenks",
+    "plain": "Eine Röntgenaufnahme etwa von Knie, Schulter oder Fuß zeigt den Gelenkspalt und Veränderungen am Knochen."
+  },
+  "msk-ultrasound": {
+    "name": "Ultraschall von Muskeln, Sehnen und Gelenken",
+    "plain": "Mit Ultraschall werden Sehnen, Faszien (das Gewebe um die Muskeln) und Gelenkräume auf Verdickungen, Flüssigkeit oder Kristalle untersucht."
+  },
+  "joint-aspiration": {
+    "name": "Gelenkpunktion (Entnahme von Gelenkflüssigkeit)",
+    "plain": "Mit einer Nadel wird etwas Flüssigkeit aus dem geschwollenen, schmerzhaften Gelenk entnommen. Unter dem Mikroskop wird sie auf Harnsäurekristalle (Uratkristalle) oder Bakterien untersucht."
+  },
+  "emg": {
+    "name": "EMG und Messung der Nervenleitgeschwindigkeit",
+    "plain": "Elektroden und feine Nadeln messen, wie schnell Nerven Signale leiten und wie elektrisch aktiv die Muskeln sind. So lässt sich feststellen, an welcher Stelle ein Nerv eingeengt oder geschädigt ist."
+  },
+  "positional-test": {
+    "name": "Lagerungsprüfung (Dix-Hallpike-Test)",
+    "plain": "Dein Kopf wird zu einer Seite gedreht und dir wird geholfen, dich rasch nach hinten hinzulegen. Dabei wird beobachtet, ob Drehschwindel und typische ruckartige Augenbewegungen auftreten."
+  },
+  "thyroid-ultrasound": {
+    "name": "Ultraschall der Schilddrüse",
+    "plain": "Der Ultraschall zeigt die Größe und Durchblutung der Schilddrüse und ob sie Knoten hat."
+  },
+  "thyroid-uptake": {
+    "name": "Radiojodtest oder Schilddrüsenszintigrafie",
+    "plain": "Du schluckst eine kleine Menge eines radioaktiven Markierstoffs oder bekommst ihn gespritzt. Die Untersuchung zeigt, wie viel Jod die Schilddrüse aufnimmt und an welchen Stellen es sich sammelt."
+  },
+  "sleep-study": {
+    "name": "Schlafuntersuchung",
+    "plain": "In 1 Nacht messen Sensoren am Körper deine Atmung, den Blutsauerstoff und den Schlaf. Das Ergebnis zeigt, wie oft die Atmung pro Stunde aussetzt."
+  },
+  "eye-pressure": {
+    "name": "Augeninnendruckmessung (Tonometrie)",
+    "plain": "Ein Gerät misst den Druck im Auge. Bei einem plötzlichen (akuten) Glaukomanfall steigt er stark an."
+  },
+  "slit-lamp": {
+    "name": "Spaltlampenuntersuchung",
+    "plain": "Mit einem schmalen Lichtstrahl und einem Mikroskop wird der vordere Teil des Auges untersucht. Dazu gehören Bindehaut, Hornhaut, der mit Flüssigkeit gefüllte Raum hinter der Hornhaut (Vorderkammer) und die Linse."
+  },
+  "gonioscopy": {
+    "name": "Untersuchung des Kammerwinkels (Gonioskopie)",
+    "plain": "Eine spezielle Linse wird vorsichtig auf die Oberfläche des Auges gesetzt. So lässt sich feststellen, ob der Abfluss für die Augenflüssigkeit verschlossen ist."
+  },
+  "otoscopy": {
+    "name": "Ohrspiegelung (Otoskopie)",
+    "plain": "Mit einer kleinen Ohrleuchte werden Gehörgang und Trommelfell betrachtet. Bei einer Mittelohrentzündung ist das Trommelfell rot und wölbt sich nach außen."
+  },
+  "nasal-endoscopy": {
+    "name": "Nasenspiegelung (Nasenendoskopie)",
+    "plain": "Ein dünnes Endoskop wird in die Nase eingeführt. Es zeigt, ob Eiter an den Öffnungen der Nasennebenhöhlen zu sehen ist oder ob diese verstopft sind."
+  },
+  "sinus-ct": {
+    "name": "CT der Nasennebenhöhlen",
+    "plain": "Die CT zeigt, ob sich Flüssigkeit in den Nasennebenhöhlen befindet oder sie verstopft sind. Sie kommt vor allem infrage, wenn die Behandlung lange nicht geholfen hat oder eine Operation geplant ist."
+  },
+  "pelvic-ultrasound": {
+    "name": "Ultraschall des Beckens",
+    "plain": "Gebärmutter und Eierstöcke werden per Ultraschall durch die Bauchdecke oder die Scheide untersucht. Gesucht wird nach Myomen, Zysten oder Endometriose."
+  },
+  "esr-crp": {
+    "name": "Blutsenkung und C-reaktives Protein (BSG und CRP)",
+    "plain": "Die Blutuntersuchung zeigt, ob im Körper eine Entzündung vorliegt. Erhöhte Werte zeigen weder den Ort noch die Ursache einer Entzündung."
+  },
+  "hla-b27": {
+    "name": "HLA-B27-Gentest",
+    "plain": "Der Bluttest sucht nach einem Erbmerkmal, das mit Morbus Bechterew zusammenhängt. Die meisten Betroffenen haben es. Ein positives Ergebnis allein beweist die Erkrankung nicht, und ein negatives schließt sie nicht ganz aus."
+  },
+  "sacroiliac-mri": {
+    "name": "MRT der Kreuz-Darmbein-Gelenke",
+    "plain": "Eine MRT untersucht die Gelenke zwischen dem hinteren Becken und der Wirbelsäule auf Entzündungen. Sie zeigt Veränderungen früher als Röntgenbilder."
+  },
+  "bone-density-scan": {
+    "name": "Knochendichtemessung (DEXA)",
+    "plain": "Du liegst still, während das Gerät über den unteren Rücken und die Hüfte fährt. Es misst in wenigen Minuten die Knochendichte, um Osteoporose zu erkennen. Die Strahlendosis ist sehr gering."
+  },
+  "ctpa": {
+    "name": "CT der Lungenarterien (CT-Angiografie)",
+    "plain": "Ein Kontrastmittel wird in eine Vene gespritzt. Danach zeigt die CT, ob ein Blutgerinnsel eine Lungenarterie verstopft."
+  },
+  "lumbar-puncture": {
+    "name": "Nervenwasserentnahme (Lumbalpunktion)",
+    "plain": "Du liegst auf der Seite und machst den Rücken rund. Mit einer dünnen Nadel wird zwischen 2 Wirbeln im unteren Rücken etwas Flüssigkeit entnommen, die Gehirn und Rückenmark umgibt. Sie wird auf Blut oder Anzeichen einer Infektion untersucht."
+  },
+  "head-cta": {
+    "name": "CT der Kopf- und Halsgefäße (CT-Angiografie)",
+    "plain": "Ein Kontrastmittel wird in eine Vene gespritzt. Danach zeigt die CT, ob die Blutgefäße in Gehirn und Hals Aussackungen (Aneurysmen), Engstellen oder andere Auffälligkeiten aufweisen."
+  },
+  "breast-ultrasound": {
+    "name": "Ultraschall der Brust",
+    "plain": "Der Ultraschall zeigt, ob sich in der Brust ein Knoten, Flüssigkeit oder ein Abszess befindet. Er kommt ohne Strahlung aus."
+  },
+  "hepatitis-serology": {
+    "name": "Blutuntersuchung auf Hepatitisviren",
+    "plain": "Das Blut wird auf Bestandteile der Hepatitisviren A, B, C und E und anderer Viren oder auf Antikörper gegen diese Viren untersucht. So lässt sich erkennen, um welche Hepatitis es sich handelt und ob die Infektion frisch oder älter ist."
+  },
+  "scrotal-ultrasound": {
+    "name": "Ultraschall des Hodensacks",
+    "plain": "Der Ultraschall von Hoden und Hodensack zeigt die Durchblutung und ob Flüssigkeit oder Knoten zu sehen sind."
+  },
+  "temporal-artery-ultrasound": {
+    "name": "Ultraschall der Schläfenarterie",
+    "plain": "Im Ultraschall der Schläfenarterien erscheint die Gefäßwand bei einer Entzündung verdickt."
+  },
+  "temporal-artery-biopsy": {
+    "name": "Gewebeprobe der Schläfenarterie (Biopsie)",
+    "plain": "Unter örtlicher Betäubung wird ein kleines Stück der Schläfenarterie entnommen und unter dem Mikroskop auf Entzündungen untersucht."
+  },
+  "joint-mri": {
+    "name": "MRT eines Gelenks",
+    "plain": "Die MRT zeigt Knorpel, Bänder sowie mögliche Flüssigkeit oder Zysten um das Gelenk. Sie kommt ohne ionisierende Strahlung aus, dauert aber länger als Röntgen."
+  }
+}
