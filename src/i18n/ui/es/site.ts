@@ -3,6 +3,7 @@ import type { Dict } from '../types';
 const MONTHS = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
 
 export const site: Dict['site'] = {
+  description: "BodyMap es el sitio de Safafish que explica síntomas, tipos de dolor y pruebas médicas comunes sobre un cuerpo humano en 3D.",
   home: 'Inicio',
   mainNav: 'Navegación principal',
   menuNav: 'Navegación principal (menú)',

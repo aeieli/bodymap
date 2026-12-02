@@ -15,9 +15,18 @@ export interface SearchEntry {
   terms: readonly string[];
 }
 
-// People type 疼 and 痛 interchangeably (肚子疼, 肚子痛) and add spaces or brackets; none of that should miss.
+// People type 疼 and 痛 interchangeably (肚子疼, 肚子痛), add spaces, brackets or hyphens, drop accents (rinon for
+// riñón), type ss for ß and use either apostrophe; none of that should miss. Only Latin accents are dropped: the
+// Japanese voicing marks (が) and Hangul recompose under NFC.
 export function normalise(text: string): string {
-  return text.normalize('NFKC').toLowerCase().replace(/疼/g, '痛').replace(/[\s()（）、,，。.·:：;；/]+/g, '');
+  return text
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .normalize('NFKC')
+    .toLowerCase()
+    .replace(/ß/g, 'ss')
+    .replace(/疼/g, '痛')
+    .replace(/[\s()（）、,，。.·:：;；/'’‘`\-]+/g, '');
 }
 
 const KIND_ORDER: Readonly<Record<SearchKind, number>> = { symptom: 0, disease: 1, pain: 2 };
@@ -57,7 +66,7 @@ export function buildSearchIndex(
       kind: 'pain',
       id: p.id,
       label: p.name,
-      hint: p.plain.card.join('，'),
+      hint: p.plain.card.join(' · '),
       href: localePath(locale, `/pain/${p.id}/`),
       terms: words([p.name, p.en]),
     })),

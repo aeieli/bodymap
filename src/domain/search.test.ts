@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { ui } from '../i18n/ui';
 import type { ChapterId } from './chapters';
 import { loadContent } from '../i18n/content';
-import { buildSearchIndex, search, searchTarget } from './search';
+import { buildSearchIndex, normalise, search, searchTarget } from './search';
 
 const content = loadContent('zh');
 const entries = buildSearchIndex(content, content.index, (id) => ui('zh').terms.chapters[id as ChapterId], 'zh');
@@ -71,5 +71,21 @@ describe('English search', () => {
     expect(searchTarget(english, 'what’s colic?')).toBe('/pain/colic/');
     expect(searchTarget(english, 'What does referred pain mean?')).toBe('/pain/referred-pain/');
     expect(search(english, 'what is the')).toEqual([]);
+  });
+});
+
+describe('normalise', () => {
+  it('ignores Latin accents, ß, hyphens and apostrophe styles', () => {
+    expect(normalise('piedras en el riñón')).toBe(normalise('piedras en el rinon'));
+    expect(normalise('mal à la tête')).toBe(normalise('mal a la tete'));
+    expect(normalise('Fußschmerzen')).toBe(normalise('fussschmerzen'));
+    expect(normalise('Typ-2-Diabetes')).toBe(normalise('typ 2 diabetes'));
+    expect(normalise('ça bloque quand j’avale')).toBe(normalise("ca bloque quand j'avale"));
+  });
+
+  it('keeps Japanese voicing marks and Hangul intact', () => {
+    expect(normalise('がん')).toBe('がん');
+    expect(normalise('がん')).not.toBe(normalise('かん'));
+    expect(normalise('두통')).toBe('두통');
   });
 });

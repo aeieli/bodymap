@@ -22,9 +22,14 @@ function* textFields(value: unknown, path = ''): Generator<[string, string]> {
   }
 }
 
-function numbers(text: string): string[] {
-  const withoutUrls = text.replace(/https?:\/\/[^\s<>"']+/gi, '');
-  return (withoutUrls.match(/[0-9]+(?:\.[0-9]+)?/g) ?? []).sort();
+// These languages write 38,3 for 38.3.
+const DECIMAL_COMMA: ReadonlySet<Locale> = new Set(['fr', 'es', 'de']);
+
+// Digits inside a word, as in HbA1c or SpO2, are part of a name, not a value.
+function numbers(text: string, locale: Locale = referenceLocale): string[] {
+  let withoutUrls = text.replace(/https?:\/\/[^\s<>"']+/gi, '');
+  if (DECIMAL_COMMA.has(locale)) withoutUrls = withoutUrls.replace(/(\d),(\d)/g, '$1.$2');
+  return (withoutUrls.match(/(?<![A-Za-z0-9])[0-9]+(?:\.[0-9]+)?/g) ?? []).sort();
 }
 
 /** The items of `want` left after removing one match in `have` for each: the numbers a translation dropped. */
@@ -53,7 +58,7 @@ it('preserves the English medical numbers in each translated field and list item
         const fields = new Set([...originalFields.keys(), ...translatedFields.keys()]);
         for (const field of fields) {
           const expected = numbers(originalFields.get(field) ?? '');
-          const found = numbers(translatedFields.get(field) ?? '');
+          const found = numbers(translatedFields.get(field) ?? '', locale);
           const missing = withoutAll(expected, found);
           const reason = allowlist[locale]?.[id]?.[`${collection}.${field}`];
           if (!missing.length || reason?.trim()) continue;

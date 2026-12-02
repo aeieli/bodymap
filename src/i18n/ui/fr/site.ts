@@ -3,6 +3,7 @@ import type { Dict } from '../types';
 const date = new Intl.DateTimeFormat('fr', { dateStyle: 'long', timeZone: 'UTC' });
 
 export const site: Dict['site'] = {
+  description: "BodyMap est le site de Safafish qui explique les symptômes, la douleur et les examens médicaux courants sur un corps humain en 3D.",
   home: 'Accueil',
   mainNav: 'Navigation principale',
   menuNav: 'Menu de navigation principale',

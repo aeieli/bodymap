@@ -1,6 +1,7 @@
 import type { Dict } from '../types';
 
 export const site: Dict['site'] = {
+  description: "BodyMapはSafafishの健康情報サイトです。3Dの人体で、症状や痛み、よく行われる検査をわかりやすく説明します。",
   home: 'ホーム',
   mainNav: 'メインナビゲーション',
   menuNav: 'メインナビゲーション（メニュー）',
