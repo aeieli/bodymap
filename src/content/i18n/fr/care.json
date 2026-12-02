@@ -39,13 +39,13 @@
     "hematology": "Hématologie",
     "rheumatology": "Rhumatologie",
     "general-surgery": "Chirurgie digestive",
-    "hepatobiliary-surgery": "Chirurgie hépato-biliaire",
+    "hepatobiliary-surgery": "Chirurgie viscérale et digestive, équipe hépato-biliaire",
     "vascular-surgery": "Chirurgie vasculaire",
     "urology": "Urologie",
     "orthopedics": "Chirurgie orthopédique",
-    "spine-surgery": "Chirurgie du rachis",
+    "spine-surgery": "Chirurgie du rachis, en orthopédie ou neurochirurgie",
     "pain-management": "Centre douleur chronique",
-    "rehabilitation": "Réadaptation (MPR)",
+    "rehabilitation": "Médecine physique et de réadaptation",
     "dermatology": "Dermatologie",
     "gynecology": "Gynécologie",
     "ophthalmology": "Ophtalmologie",
@@ -64,10 +64,10 @@
   "copy": {
     "footer": "Ces informations ne remplacent pas un avis médical. En cas d’urgence en France, appelez le {emergencyNumber} (SAMU) ou le 112. Si vous êtes sourd, malentendant, sourdaveugle ou aphasique, contactez le 114. Pour un problème non urgent, contactez votre médecin traitant. Si vous avez besoin d’un avis rapide et qu’il est injoignable, le 15 vous oriente. En dehors des horaires habituels, vous pouvez joindre un médecin de garde au 116 117 là où ce numéro est en service.",
     "urgentAction": "Appelez immédiatement le {emergencyNumber} (SAMU) ou le 112. Si vous êtes sourd, malentendant, sourdaveugle ou aphasique, contactez le 114 par SMS, sur urgence114.fr ou avec l’application Urgence 114. Ne prenez pas le volant vous-même.",
-    "directoryIntro": "Contactez votre médecin traitant. En cas d’urgence, appelez le 15 ou le 112.",
+    "directoryIntro": "En cas de signe d’urgence, appelez le 15 ou le 112, même si la douleur est faible ou absente. Pour les autres problèmes, contactez votre médecin traitant.",
     "organization": {
       "lead": "Les fiches suivent le parcours de soins en France. ",
-      "text": "Le médecin traitant assure les premiers soins et oriente vers les spécialistes. Une consultation hors de ce parcours peut être moins bien remboursée. Si vous avez déclaré un médecin traitant, certaines consultations chez le gynécologue, l’ophtalmologue ou le stomatologue sont en accès direct. Vous pouvez aussi consulter directement un psychiatre si vous avez entre 16 et 25 ans. Vous pouvez consulter directement un chirurgien-dentiste ou une sage-femme. La kinésithérapie est le plus souvent prescrite. Sans ordonnance, l’accès est possible dans certaines structures de soins coordonnées, avec au plus 8 séances sans diagnostic médical préalable. Une structure douleur chronique reçoit sur orientation médicale pour des douleurs qui durent plus de 3 mois. Si votre médecin traitant est absent, joignez son remplaçant, un autre cabinet ou un centre de santé. À défaut, le 15 peut vous orienter. En soirée, le week-end et les jours fériés, le 116 117 vous met en relation avec un médecin de garde là où le service fonctionne. La chirurgie hépato-biliaire fait partie de la chirurgie viscérale et digestive. La chirurgie du rachis relève de l’orthopédie ou de la neurochirurgie."
+      "text": "Le médecin traitant assure les premiers soins et oriente vers les spécialistes. Une consultation hors de ce parcours peut être moins bien remboursée. Si vous avez déclaré un médecin traitant, l’accès direct spécifique en gynécologie concerne notamment les examens périodiques et le dépistage, la contraception, le suivi de grossesse et l’IVG médicamenteuse. Certains actes en ophtalmologie et en stomatologie relèvent aussi de l’accès direct spécifique. Vous pouvez aussi consulter directement un psychiatre si vous avez entre 16 et 25 ans. Vous pouvez consulter directement un chirurgien-dentiste ou une sage-femme. La kinésithérapie est le plus souvent prescrite. Sans ordonnance, l’accès est possible dans certaines structures de soins coordonnées, avec au plus 8 séances sans diagnostic médical préalable. Une structure douleur chronique reçoit sur orientation médicale pour des douleurs qui durent plus de 3 mois. Si votre médecin traitant est absent, joignez son remplaçant, un autre cabinet ou un centre de santé. À défaut, le 15 peut vous orienter. En soirée, le week-end et les jours fériés, le 116 117 vous met en relation avec un médecin de garde là où le service fonctionne. La chirurgie hépato-biliaire fait partie de la chirurgie viscérale et digestive. La chirurgie du rachis relève de l’orthopédie ou de la neurochirurgie."
     },
     "routeHelp": "Chaque fiche indique aussi les signes d’alerte et les examens possibles."
   },

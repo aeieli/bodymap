@@ -1,6 +1,5 @@
 import type { Dict } from '../types';
 
-const and = new Intl.ListFormat('fr', { type: 'conjunction' });
 const or = new Intl.ListFormat('fr', { type: 'disjunction' });
 
 export const home: Dict['home'] = {
@@ -20,7 +19,7 @@ export const home: Dict['home'] = {
   allSymptoms: 'Tous les symptômes →',
   painCount: (n) => `Les ${n} types de douleur →`,
   vitalsLede: 'Peut-on sentir que sa tension est trop élevée ? Une montre peut-elle le détecter ?',
-  offReading: (label, feelings) => `${label} : ${and.format(feelings)}.`,
+  offReading: (label, feelings) => `${label}. Signes possibles : ${or.format(feelings)}.`,
   device: (name, direct) => `${name} : ${direct ? 'mesure directement' : 'alerte sans donner de valeur'}`,
   emergencyHeading: 'Appelez le 15 ou le 112 sans attendre si vous repérez un signe d’urgence',
 };

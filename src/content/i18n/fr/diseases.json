@@ -9,7 +9,8 @@
       "La plupart des gens ne ressentent rien du tout ; seul un contrôle de la tension artérielle le montrera",
       "Quelques personnes ont des maux de tête ou une vision floue, et parfois des douleurs thoraciques.",
       "Au cabinet, une tension qui reste à 140 mmHg ou plus pour le chiffre du haut ou à 90 mmHg ou plus pour celui du bas évoque une hypertension. Pour la confirmer à domicile, faites 3 mesures le matin et 3 le soir, 3 jours de suite. Le seuil est de 135 mmHg pour le chiffre du haut ou de 85 mmHg pour celui du bas, en moyenne.",
-      "Faites contrôler régulièrement votre tension, par exemple chez votre médecin traitant ou en pharmacie. L’Assurance Maladie conseille une mesure au moins une fois par an."
+      "Faites contrôler régulièrement votre tension. À partir de 40 ans, l’Assurance Maladie conseille de la faire mesurer au moins une fois par an, et plus souvent si votre situation le justifie.",
+      "Les seuils du cabinet et de l’automesure concernent l’adulte hors grossesse."
     ],
     "redFlags": [
       "Tension élevée avec douleur à la poitrine ou au dos, ou avec un essoufflement",
@@ -17,11 +18,20 @@
       "Tension élevée avec un mal de tête inhabituellement intense, des nausées et vomissements, une agitation, une confusion ou une crise épileptique, avec ou sans convulsions"
     ],
     "seeDoctorSoon": [
+      "Pendant la grossesse ou après l’accouchement, si le chiffre du haut atteint 160 mmHg ou celui du bas 110 mmHg, appelez immédiatement la maternité ou le 15. Pour un enfant, demandez un avis pédiatrique.",
       "Le chiffre du haut atteint 180 mmHg ou celui du bas 110 mmHg et vous vous sentez bien : demandez un avis médical le jour même. Si votre médecin traitant est injoignable, appelez le 15. En cas de signe d’urgence, appelez le 15 ou le 112 sans attendre ni reprendre la mesure.",
       "Maux de tête fréquents ou vision floue",
       "Douleur thoracique qui revient : en cas de doute sur sa gravité, appelez le 15."
     ],
     "sources": [
+      {
+        "title": "CNGOF et SFAR : prééclampsie sévère",
+        "url": "https://cngof.fr/app/pdf/RPC//RPC%20DU%20CNGOF/2020/RFE%20pre-eclampsie_2020.pdf"
+      },
+      {
+        "title": "Hypertension artérielle : connaître ses chiffres pour mieux protéger sa santé cardiovasculaire",
+        "url": "https://www.ameli.fr/puy-de-dome/assure/actualites/hypertension-arterielle-connaitre-ses-chiffres-pour-mieux-proteger-sa-sante-cardiovasculaire"
+      },
       {
         "title": "Définition et causes de l’hypertension artérielle",
         "url": "https://www.ameli.fr/assure/sante/themes/hypertension-arterielle-hta/definition-facteurs-favorisants"
@@ -83,7 +93,8 @@
       "Pendant une crise, vous pouvez avoir la nausée, être essoufflé, avoir des étourdissements ou transpirer"
     ],
     "redFlags": [
-      "La douleur thoracique persiste au repos ou malgré le traitement prescrit. Appelez le 15 ou le 112. Ne prenez pas le volant.",
+      "Oppression thoracique nouvelle ou inhabituelle, crises qui se rapprochent ou surviennent au repos, ou douleur brutale et intense dans la poitrine ou le dos : appelez le 15 ou le 112 sans attendre l’effet d’un médicament.",
+      "Douleur thoracique nouvelle ou inexpliquée qui est encore en cours, ou qui persiste au repos ou malgré le traitement prescrit. Appelez le 15 ou le 112. Ne prenez pas le volant.",
       "Si Natispray 0,15 mg/dose vous a été prescrit pour une crise habituelle, suivez votre ordonnance et la notice. Appelez le 15 si la douleur persiste au-delà de 5 minutes malgré deux pulvérisations espacées de 3 minutes, ou immédiatement si elle s’aggrave. En cas de douleur inhabituelle ou au repos, appelez sans attendre la deuxième pulvérisation.",
       "Douleur ou gêne soudaine dans la poitrine, qui ne passe pas et qui serre, appuie, brûle ou ressemble à une indigestion",
       "Douleur thoracique qui se propage au bras gauche ou droit, au cou, à la mâchoire, à l’épaule, au haut du ventre ou au dos",
@@ -91,8 +102,7 @@
       "Un médecin vous a diagnostiqué une angine de poitrine, mais les crises sont plus fortes, plus fréquentes ou plus longues qu’avant, ou surviennent au repos"
     ],
     "seeDoctorSoon": [
-      "Une nouvelle douleur qui se déclenche à l’effort puis disparaît au repos : contactez votre médecin traitant dans la journée. En cas de doute sur la gravité, appelez le 15.",
-      "Douleurs thoraciques ou autres symptômes d’angine de poitrine qui vont et viennent"
+      "Si une douleur déjà évaluée revient uniquement à l’effort et reste identique à vos crises habituelles, prenez avis auprès de votre médecin. En cas de doute, appelez le 15."
     ],
     "sources": [
       {
@@ -348,10 +358,11 @@
       "Douleur pulsatile dans une jambe (rarement les deux), en général au mollet ou à la cuisse",
       "Gonflement dans la même jambe.",
       "La peau autour de la zone douloureuse devient rouge, bleuâtre ou plus foncée (plus difficile à voir sur une peau foncée) et les veines gonflent.",
-      "Le risque augmente notamment après une opération, une hospitalisation ou une immobilisation prolongée, lors d’un voyage de plus de 4 heures, pendant la grossesse et après l’accouchement, ou avec certains traitements contenant des œstrogènes. L’âge, le surpoids et le tabac augmentent aussi le risque."
+      "Le risque augmente notamment après une opération, une hospitalisation ou une immobilisation prolongée, lors d’un voyage de plus de 4 heures, pendant la grossesse et après l’accouchement, ou avec certains traitements contenant des œstrogènes. L’âge, le surpoids et le tabac augmentent aussi le risque.",
+      "Le médecin évalue d’abord la probabilité d’un caillot. Si elle est forte, il demande une imagerie sans attendre un dosage des D-dimères. Si elle est faible ou intermédiaire, il peut commencer par ce dosage."
     ],
     "redFlags": [
-      "Essoufflement ou douleur thoracique, avec une jambe douloureuse et gonflée : le caillot a pu migrer jusqu’aux poumons (embolie pulmonaire), ce qui peut mettre la vie en danger"
+      "Essoufflement soudain inexpliqué, douleur thoracique brutale ou malaise avec suspicion d’embolie pulmonaire. Appelez le 15 ou le 112, même sans douleur ni gonflement de la jambe."
     ],
     "seeDoctorSoon": [
       "Vous pensez avoir une phlébite. Contactez votre médecin traitant dans la journée. Il peut vous orienter pour un écho-Doppler chez un médecin vasculaire."
@@ -387,7 +398,6 @@
       "timeframe": "Dans la journée"
     },
     "exams": [
-      "d-dimer",
       "leg-vein-ultrasound"
     ]
   },
@@ -405,9 +415,11 @@
       "Le rhume guérit généralement tout seul. La grippe commence souvent plus brusquement et peut vous empêcher de poursuivre vos activités habituelles.",
       "Demandez conseil en pharmacie si les symptômes vous gênent. Contactez votre médecin traitant si le rhume persiste ou s’aggrave."
     ],
-    "redFlags": [],
+    "redFlags": [
+      "À tout âge, si l’enfant est difficile à réveiller, respire mal ou présente des taches violacées qui ne s’effacent pas à la pression, appelez le 15 ou le 112."
+    ],
     "seeDoctorSoon": [
-      "Une fièvre qui dure plus de 48 heures sans amélioration",
+      "Avant 3 mois, une température rectale de 38 °C ou plus nécessite un avis médical urgent. Au-delà de cet âge, demandez un avis si la fièvre dure plus de 48 heures sans amélioration.",
       "Les symptômes s’aggravent, ou ne s’améliorent pas après 15 à 20 jours",
       "Une température supérieure à 38,5 °C ou des frissons importants",
       "Douleur thoracique ou essoufflement : appelez le 15 si le symptôme est soudain, marqué ou persiste.",
@@ -893,7 +905,8 @@
           "department": "general-surgery",
           "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Douleur intense en cours, fièvre ou jaunisse : appelez le 15. Après une crise terminée sans signe de complication, contactez votre médecin traitant"
     },
     "exams": [
       "abdominal-ultrasound",
@@ -915,7 +928,8 @@
       "La douleur peut se propager aux deux côtés du corps et au dos",
       "Manger, bouger ou s’allonger à plat l’aggrave ; se pencher en avant ou ramener les genoux contre la poitrine la soulage",
       "Fièvre, nausées, vomissements",
-      "Les causes les plus courantes sont les calculs biliaires et la consommation excessive d’alcool."
+      "Les causes les plus courantes sont les calculs biliaires et la consommation excessive d’alcool.",
+      "Lorsque la douleur est évocatrice, le premier dosage est celui de la lipase sanguine."
     ],
     "redFlags": [
       "Douleur abdominale soudaine et intense qui se propage au dos",
@@ -980,7 +994,7 @@
       "sore-throat": "Une voix rauque",
       "bloating": "Rots et ballonnements",
       "difficulty-swallowing": "La nourriture semble rester coincée dans la gorge ; consultez rapidement un médecin",
-      "chest-pain": "Brûlure derrière le sternum, pire après avoir mangé, en position allongée ou en se penchant ; si elle est nouvelle, ou si elle s’accompagne d’essoufflement, de sueurs ou d’une douleur au bras ou à la mâchoire, considérez-la comme un problème cardiaque et faites-vous soigner en urgence"
+      "chest-pain": "Le reflux peut donner une brûlure derrière le sternum. Oppression thoracique nouvelle ou inhabituelle, crises qui se rapprochent ou surviennent au repos, ou douleur brutale et intense dans la poitrine ou le dos : appelez le 15 ou le 112 sans attendre l’effet d’un médicament."
     },
     "signs": [
       "Une sensation de brûlure au milieu de la poitrine, derrière le sternum (brûlures d’estomac)",
@@ -989,7 +1003,9 @@
       "Vous pouvez également avoir une toux ou un hoquet qui revient sans cesse, une voix rauque, une mauvaise haleine, des ballonnements ou des nausées.",
       "Le café, les tomates, l’alcool, le chocolat, les aliments gras ou épicés, mais aussi le surpoids, le tabagisme, la grossesse, le stress et certains médicaments peuvent le déclencher ou l’aggraver."
     ],
-    "redFlags": [],
+    "redFlags": [
+      "Oppression thoracique nouvelle ou inhabituelle, crises qui se rapprochent ou surviennent au repos, ou douleur brutale et intense dans la poitrine ou le dos : appelez le 15 ou le 112 sans attendre l’effet d’un médicament."
+    ],
     "seeDoctorSoon": [
       "Les symptômes ne cessent de s’aggraver",
       "Vous avez l’impression que les aliments restent coincés dans la gorge quand vous avalez",
@@ -1094,7 +1110,7 @@
     "symptomNotes": {
       "flank-pain": "Vagues de douleur intense sur le côté ou dans le bas du dos d’un côté, pouvant se propager jusqu’à l’aine",
       "frequent-urination": "Besoin d’uriner souvent",
-      "urine-change": "Urine trouble, foncée ou sanglante",
+      "urine-change": "Besoin fréquent ou urgent d’uriner. Si vous voyez du sang dans les urines pendant une crise de colique néphrétique, appelez le 15 ou le 112.",
       "llq-pain": "La douleur, d’un côté du dos sous les côtes, descend par vagues vers le bas du ventre et l’aine du même côté",
       "rlq-pain": "La douleur, d’un côté du dos sous les côtes, descend par vagues vers le bas du ventre et l’aine du même côté",
       "groin-pain": "La douleur se propage du côté vers l’intérieur de l’aine",
@@ -1105,13 +1121,15 @@
       "La douleur commence généralement sur le côté du ventre ou dans le bas du dos d’un côté, entre les côtes et la hanche.",
       "La douleur peut se propager jusqu’à l’intérieur de l’aine et à la zone autour des testicules ou à l’ouverture du vagin.",
       "La douleur vient par vagues et peut devenir extrêmement intense au plus fort de la crise",
-      "Besoin d’uriner souvent ; urine trouble, foncée ou avec du sang",
-      "Nausées, vomissements"
+      "Besoin fréquent ou urgent d’uriner. Si vous voyez du sang dans les urines pendant une crise de colique néphrétique, appelez le 15 ou le 112.",
+      "Les nausées sont possibles. Si vous vomissez pendant la crise, appelez le 15 ou le 112."
     ],
     "redFlags": [
       "Douleur extrêmement intense",
       "Fièvre, ou une sensation de chaud et de froid avec des frissons : un rein bouché qui est aussi infecté doit être traité immédiatement",
-      "Une douleur de colique néphrétique pendant une grossesse ou si vous n’avez qu’un seul rein, ou si vous n’urinez plus"
+      "Une douleur de colique néphrétique pendant une grossesse ou si vous n’avez qu’un seul rein, ou si vous n’urinez plus",
+      "En cas de colique néphrétique, vomissements, sang dans les urines, malaise, douleur qui augmente, se diffuse ou qui persiste ou reprend malgré le premier traitement.",
+      "Colique néphrétique en cas de maladie rénale, de greffe de rein, d’antécédent de maladie des voies urinaires ou de traitement pour le VIH."
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -1174,7 +1192,7 @@
       "Urine trouble ou sanglante, douleur dans le bas du ventre, sensation de fatigue ou de faiblesse",
       "Une douleur dans le dos ou sur le côté, sous les côtes, avec de la fièvre, des frissons ou des tremblements, peut indiquer que l’infection a atteint un rein",
       "Les personnes âgées ou fragiles peuvent devenir confuses ou agitées, ou avoir plus de fuites urinaires qu’avant ; les enfants peuvent avoir de la fièvre, être irritables, manger et boire moins, faire pipi au lit ou vomir",
-      "En cas de brûlures en urinant ou d’envies fréquentes, sans fièvre ni douleur dans le dos, une femme de 16 à 65 ans peut consulter un pharmacien formé ou son médecin traitant. Après un test urinaire positif, le pharmacien peut délivrer un antibiotique sans ordonnance si les critères sont réunis. En cas de grossesse possible, consultez un médecin."
+      "En cas de brûlures en urinant ou d’envies fréquentes, sans fièvre ni douleur dans le dos, une femme de 16 à 65 ans peut consulter un pharmacien formé ou son médecin traitant. Après un test urinaire positif, le pharmacien peut délivrer un antibiotique sans ordonnance si les critères sont réunis. Si vous êtes enceinte, diabétique, atteint d’une maladie rénale chronique ou immunodéprimé, demandez un avis médical dans la journée. En cas de grossesse possible, adressez-vous à un médecin. Le pharmacien vérifie les conditions du parcours de cystite simple."
     ],
     "redFlags": [
       "Vous ou votre enfant êtes confus, très somnolent ou avez des difficultés à parler"
@@ -1183,9 +1201,13 @@
       "Sang dans les urines, fièvre ou douleur dans le dos ou sur le côté : contactez votre médecin traitant dans la journée.",
       "Les symptômes s’aggravent, persistent malgré le traitement ou reviennent souvent. Contactez votre médecin traitant.",
       "Une température très élevée ou très basse, ou des frissons",
-      "Symptômes chez un homme, un enfant ou une personne enceinte, de plus de 75 ans, de plus de 65 ans et fragile, ou avec une anomalie des voies urinaires, une sonde, une insuffisance rénale sévère ou des défenses immunitaires très affaiblies : contactez un médecin dans la journée."
+      "Symptômes chez un homme, un enfant, une personne de plus de 75 ans, de plus de 65 ans et fragile, ou une personne avec une anomalie des voies urinaires ou une sonde : contactez un médecin dans la journée. Si vous êtes enceinte, diabétique, atteint d’une maladie rénale chronique ou immunodéprimé, demandez un avis médical dans la journée."
     ],
     "sources": [
+      {
+        "title": "Cystite : que faire et quand consulter ?",
+        "url": "https://www.ameli.fr/assure/sante/themes/cystite/que-faire-cystite"
+      },
       {
         "title": "Infection urinaire (cystite)",
         "url": "https://www.sante.fr/infection-urinaire-cystite"
@@ -1240,7 +1262,7 @@
       "leg-pain": "Douleur aiguë ou brûlante dans la fesse et à l’arrière d’une jambe, atteignant souvent le pied",
       "numbness": "Engourdissement ou fourmillements dans la jambe ou le pied",
       "weakness": "Faiblesse dans la jambe",
-      "bladder-bowel-control": "Perdre le contrôle de sa vessie ou de ses selles, ou ne plus parvenir à vider sa vessie ou ses intestins, est une urgence"
+      "bladder-bowel-control": "Difficulté nouvelle à uriner, impossibilité d’uriner, perte du contrôle des urines ou des selles, ou disparition de la sensation du besoin d’aller à la selle. Avec un mal de dos ou une sciatique, appelez le 15 ou le 112."
     },
     "signs": [
       "La douleur se situe en général dans la fesse et descend à l’arrière d’une jambe, souvent jusqu’au pied et aux orteils",
@@ -1252,8 +1274,8 @@
     ],
     "redFlags": [
       "Sciatique dans les deux jambes",
-      "Faiblesse ou engourdissement des deux jambes, important ou qui s’aggrave, ou perte de sensibilité dans une jambe ou les deux",
-      "Engourdissement autour de vos organes génitaux ou autour de votre anus",
+      "Faiblesse ou engourdissement des deux jambes, important ou qui s’aggrave, ou perte de sensibilité dans une jambe ou les deux Une jambe devient nettement faible, se paralyse ou perd de la force progressivement.",
+      "Diminution ou perte de sensibilité entre les jambes, autour des organes génitaux ou de l’anus.",
       "Difficulté à uriner, impossibilité d’uriner ou perte du contrôle de la vessie, si ce n’est pas habituel chez vous",
       "Vous ne sentez plus le besoin d’aller à la selle, ou vous ne pouvez plus retenir vos selles, si ce n’est pas habituel chez vous",
       "Maux de dos après un accident grave, comme un accident de voiture"
@@ -1324,7 +1346,7 @@
       "Nouvelle difficulté à marcher",
       "Perte du contrôle de la vessie ou des selles",
       "Des mains qui deviennent soudain maladroites, par exemple vous n’arrivez plus à boutonner un vêtement",
-      "Signes d’un accident vasculaire cérébral : affaissement d’un côté du visage, incapacité de lever les deux bras et de les maintenir en l’air, ou élocution difficile ou peu claire."
+      "Signes possibles d’AVC : appelez le 15 ou le 112 dès qu’un seul de ces signes apparaît brutalement, même s’il disparaît : visage asymétrique, bras faible ou qui retombe, difficulté à parler ou à comprendre."
     ],
     "seeDoctorSoon": [
       "Douleur soudaine et intense au cou ou douleur qui s’aggrave rapidement",
@@ -1437,9 +1459,11 @@
       "Votre médecin traitant peut prescrire de la kinésithérapie ou demander l’avis d’un rhumatologue. Il peut vous orienter vers un chirurgien orthopédiste si une prothèse est envisagée."
     ],
     "redFlags": [
-      "Douleur soudaine et intense dans une articulation, avec un gonflement autour, un changement de couleur de la peau et une difficulté à la bouger, ou douleur articulaire avec de la fièvre ou une sensation de chaud et de froid avec des frissons : il peut s’agir d’une infection de l’articulation (arthrite septique)"
+      "Douleur articulaire intense et soudaine, surtout en cas de gonflement, de changement de couleur ou de difficulté à bouger.",
+      "Douleur articulaire avec fièvre ou frissons, signes possibles d’une infection de l’articulation."
     ],
     "seeDoctorSoon": [
+      "Une articulation qui devient brutalement très douloureuse, chaude ou gonflée doit être examinée dans la journée.",
       "Des symptômes d’arthrose qui ne disparaissent pas"
     ],
     "sources": [
@@ -1502,10 +1526,11 @@
       "Une maladie avec de la fièvre, trop d’alcool, un repas trop copieux, une déshydratation, une blessure à une articulation et certains médicaments peuvent déclencher une crise"
     ],
     "redFlags": [
-      "Douleur et gonflement d’une articulation qui s’aggravent, avec une forte fièvre ou une sensation de chaud et de froid avec des frissons, ou avec des nausées et l’impossibilité de manger : il peut s’agir d’une infection à l’intérieur de l’articulation",
-      "Fièvre ou frissons avec une articulation douloureuse, ou signes graves comme une faiblesse marquée, des vomissements, une éruption ou un essoufflement"
+      "Articulation douloureuse et gonflée dont l’état s’aggrave, avec fièvre, frissons, ou nausées avec impossibilité de manger.",
+      "Articulation douloureuse et gonflée avec fièvre, frissons, faiblesse marquée, vomissements, éruption ou essoufflement."
     ],
     "seeDoctorSoon": [
+      "Une articulation qui devient brutalement très douloureuse, chaude ou gonflée doit être examinée dans la journée.",
       "Vous présentez des symptômes de goutte pour la première fois"
     ],
     "sources": [
@@ -1669,8 +1694,9 @@
     ],
     "redFlags": [
       "Maux de dos avec douleur, picotements, faiblesse ou engourdissement dans les deux jambes",
-      "Aucune sensation autour des organes génitaux ou de l’anus",
-      "Changement dans la façon d’uriner ou d’aller à la selle, comme des difficultés à uriner ou des fuites d’urine ou de selles",
+      "Une jambe devient nettement faible, se paralyse ou perd de la force progressivement.",
+      "Diminution ou perte de sensibilité entre les jambes, autour des organes génitaux ou de l’anus.",
+      "Difficulté nouvelle à uriner, impossibilité d’uriner, perte du contrôle des urines ou des selles, ou disparition de la sensation du besoin d’aller à la selle.",
       "Sensation différente au niveau du pénis ou du vagin pendant les rapports sexuels, ou incapacité soudaine à avoir une érection ou un orgasme",
       "Maux de dos accompagnés de douleurs thoraciques",
       "Maux de dos qui surviennent après un accident grave, comme un accident de voiture"
@@ -1730,7 +1756,7 @@
     "redFlags": [
       "Douleur thoracique qui apparaît soudainement ou s’étend au bras, au cou ou à la mâchoire, ou sensation d’oppression dans la poitrine : il peut s’agir d’une crise cardiaque.",
       "Douleur thoracique avec difficulté à respirer, rythme cardiaque très rapide ou du sang que vous crachez en toussant : il peut s’agir d’un caillot de sang dans le poumon (embolie pulmonaire)",
-      "Douleur soudaine et intense dans la poitrine ou le dos, comme si quelque chose se déchirait à l’intérieur, avec un essoufflement ou une difficulté à marcher, à voir ou à parler : il peut s’agir d’une déchirure de la principale artère du corps (dissection aortique)"
+      "Douleur brutale et intense dans la poitrine ou le dos, parfois comme une déchirure, avec ou sans essoufflement, difficulté à marcher, à voir ou à parler. Il peut s’agir d’une dissection aortique."
     ],
     "seeDoctorSoon": [
       "Une douleur à la poitrine doit être évaluée rapidement. Au moindre doute sur sa gravité ou si elle ne passe pas, appelez le 15."
@@ -1856,6 +1882,7 @@
       "Souvent lié au stress, au manque de sommeil et à la caféine ; prendre des analgésiques trop souvent ou pendant trop longtemps peut également provoquer des maux de tête"
     ],
     "redFlags": [
+      "Mal de tête intense avec vision floue ou double, voile devant un œil ou baisse de la vue, même passagère.",
       "Un mal de tête après un traumatisme crânien",
       "Un mal de tête soudain et extrêmement intense",
       "Difficultés soudaines à parler ou problèmes de mémoire",
@@ -1866,7 +1893,7 @@
       "Un mal de tête intense avec un engourdissement ou une faiblesse dans un bras ou une jambe"
     ],
     "seeDoctorSoon": [
-      "Un mal de tête intense avec une douleur à la mâchoire en mangeant, une vision floue ou double, ou un cuir chevelu douloureux au toucher",
+      "Après 50 ans, un nouveau mal de tête avec douleur aux tempes, douleur du cuir chevelu ou douleur à la mâchoire en mâchant nécessite une consultation dans la journée.",
       "Des maux de tête plusieurs fois par semaine, ou des maux de tête intenses, que ni les antidouleurs ni la détente ne soulagent",
       "Douleur qui bat (pulsatile) d’un côté de la tête ou au front, ou maux de tête avec des nausées, des vomissements ou une sensibilité à la lumière et au bruit : il peut s’agir d’une migraine ou d’un autre type de mal de tête"
     ],
@@ -1915,8 +1942,8 @@
   "stroke": {
     "name": "Accident vasculaire cérébral (AVC)",
     "symptomNotes": {
-      "facial-droop": "Un côté du visage s’affaisse ; la personne n’arrive parfois plus à sourire",
-      "weakness": "Faiblesse dans un bras ou un côté du corps ; la personne ne peut pas lever les deux bras en même temps",
+      "facial-droop": "Un côté du visage s’affaisse, la bouche se dévie ou le sourire devient asymétrique",
+      "weakness": "Faiblesse soudaine d’un bras, d’une jambe ou d’un côté du corps. Un seul bras faible ou qui retombe suffit à alerter.",
       "numbness": "Engourdissement d’un côté du corps",
       "slurred-speech": "Troubles d’élocution ou difficulté à trouver les mots",
       "blurred-vision": "Vision floue ou perte de la vue d’un ou des deux yeux",
@@ -1926,22 +1953,30 @@
       "difficulty-swallowing": "Avaler peut devenir difficile, et les aliments ou les boissons peuvent passer de travers (fausse route)"
     },
     "signs": [
-      "Visage : un côté du visage s’est affaissé, et la personne n’arrive peut-être pas à sourire",
-      "Bras : la personne n’arrive pas à lever complètement les deux bras et à les garder levés",
-      "Parole : la personne articule mal ou ses paroles sont confuses",
-      "Autres signes : faiblesse ou engourdissement d’un côté du corps, vision floue ou perte de la vue d’un ou des deux yeux, difficulté à trouver les mots",
+      "Visage : un côté du visage s’affaisse, la bouche se dévie ou le sourire devient asymétrique.",
+      "Bras : un seul bras peut être faible ou retomber.",
+      "Difficulté à parler, à articuler, à trouver ses mots ou à comprendre.",
+      "Une jambe ou tout un côté du corps peut devenir faible ou engourdi. La vue peut se brouiller, se dédoubler ou baisser brutalement.",
       "Autres signes : confusion, perte de mémoire, étourdissements ou chutes, mal de tête intense, nausées ou vomissements",
-      "Un seul signe soudain suffit pour appeler le 15 ou le 112. Notez l’heure de début si vous la connaissez. Le SAMU vous orientera vers l’hôpital adapté."
+      "Un seul signe soudain suffit pour appeler le 15 ou le 112. Notez l’heure de début si vous la connaissez. Le SAMU vous orientera vers l’hôpital adapté.",
+      "Dès l’arrivée, l’équipe vérifie la glycémie au doigt, sans attendre que la personne soit à jeun. L’imagerie du cerveau est réalisée sans délai, de préférence par IRM si elle est immédiatement disponible, sinon par scanner."
     ],
     "redFlags": [
-      "Un côté du visage s’affaisse et la personne ne peut pas sourire",
-      "La personne n’arrive pas à lever les deux bras et à les garder levés",
-      "Paroles mal articulées ou incompréhensibles",
-      "Signes d’AVC, même s’ils ont disparu : appelez immédiatement le 15 ou le 112.",
-      "Perte d’équilibre soudaine ou incapacité à tenir debout ou à marcher sans chanceler"
+      "Signe soudain d’AVC : visage asymétrique, bras ou jambe faible ou engourdi d’un côté, difficulté à parler ou à comprendre, trouble de la vue ou perte d’équilibre. Un seul signe suffit, même s’il disparaît.",
+      "Un bras est faible, difficile à lever ou retombe",
+      "Difficulté à parler, à articuler, à trouver ses mots ou à comprendre",
+      "Faiblesse ou engourdissement soudain d’un côté, même limité à une jambe",
+      "Trouble visuel soudain, comme une perte de vision ou une vision double",
+      "Perte d’équilibre soudaine ou incapacité à tenir debout ou à marcher sans chanceler",
+      "Confusion soudaine ou mal de tête soudain et intense sans cause connue.",
+      "Appelez le 15 ou le 112 dès qu’un seul de ces signes apparaît brutalement, même s’il disparaît."
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "HAS : guide du parcours de santé après un AVC",
+        "url": "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"
+      },
       {
         "title": "Accident vasculaire cérébral (AVC)",
         "url": "https://www.sante.fr/accident-vasculaire-cerebral-avc-3"
@@ -1976,9 +2011,8 @@
       ]
     },
     "exams": [
-      "head-ct",
       "head-mri",
-      "blood-glucose",
+      "head-ct",
       "ecg"
     ]
   },
@@ -2042,11 +2076,14 @@
       "Couvrez les lésions et évitez les contacts avec les personnes immunodéprimées, les femmes enceintes qui ne sont pas immunisées contre la varicelle et les enfants de moins d’un an.",
       "La vaccination par Shingrix est recommandée à partir de 65 ans et dès 18 ans si vos défenses immunitaires sont affaiblies. Le schéma habituel comporte deux doses espacées habituellement de 2 mois. Demandez conseil à votre médecin ou à votre pharmacien."
     ],
-    "redFlags": [],
+    "redFlags": [
+      "Paralysie soudaine du visage, même en présence d’une éruption ou d’une douleur à l’oreille.",
+      "Perte brutale de la vue."
+    ],
     "seeDoctorSoon": [
-      "Contactez votre médecin traitant dès l’apparition de l’éruption. Si un antiviral est indiqué, il est préférable de le commencer dans les 72 heures.",
-      "L’éruption touche un œil ou le nez, ou votre vision change",
-      "Demandez vite un avis médical si vous êtes enceinte, si vous allaitez et que l’éruption touche un sein, si vos défenses immunitaires sont affaiblies ou si les symptômes concernent un enfant."
+      "Contactez votre médecin dès l’apparition de l’éruption. Si un traitement est indiqué, il doit être commencé dans les trois premiers jours. Les signes ci-dessous nécessitent une consultation immédiate.",
+      "Consultez immédiatement si l’éruption atteint l’œil, la paupière, le front ou le bout du nez, ou si votre vue change. Si l’œil est touché, consultez les urgences ophtalmologiques.",
+      "Consultez immédiatement si l’éruption s’étend, si la douleur devient insupportable, si vous avez du mal à uriner ou si les muscles de la zone atteinte deviennent faibles. Consultez aussi sans attendre si vous avez une forte fièvre et vous sentez très mal, si vous êtes enceinte, âgé, diabétique ou immunodéprimé, ou si vous allaitez et que l’éruption touche un sein. Demandez rapidement un avis médical si un enfant est atteint."
     ],
     "sources": [
       {
@@ -2089,15 +2126,15 @@
       },
       "specialties": [
         {
-          "department": "dermatology",
+          "department": "ophthalmology",
           "access": "referral"
         },
         {
-          "department": "ophthalmology",
+          "department": "dermatology",
           "access": "referral"
         }
       ],
-      "timeframe": "Dès l’apparition de l’éruption"
+      "timeframe": "Dès l’apparition de l’éruption. En cas d’atteinte de l’œil, consultez sans attendre les urgences ophtalmologiques"
     },
     "exams": [
       "physical-exam"
@@ -2225,17 +2262,18 @@
   "bppv": {
     "name": "Vertige positionnel (vertige positionnel paroxystique bénin, VPPB)",
     "symptomNotes": {
-      "vertigo": "Impression soudaine que tout tourne quand vous vous retournez dans le lit, tournez la tête, vous penchez ou levez la tête, pendant quelques secondes à quelques minutes chaque fois"
+      "vertigo": "Impression que tout tourne pendant moins d’une minute quand vous vous retournez dans le lit, tournez la tête, vous penchez ou levez la tête."
     },
     "signs": [
-      "Sensation soudaine que vous tournez ou que tout tourne autour de vous ; dans les cas sévères, vous n’arrivez pas à tenir debout de façon stable",
+      "Sensation soudaine que vous tournez ou que tout tourne autour de vous après un mouvement de la tête.",
       "Provoqué par un changement de position de la tête, comme tourner la tête sur l’oreiller au réveil, se retourner dans le lit, se pencher ou incliner la tête en arrière pour atteindre quelque chose de haut.",
-      "Chaque épisode ne dure que quelques secondes à quelques minutes",
+      "Chaque épisode typique dure moins d’une minute.",
       "Peut s’accompagner de nausées ou de vomissements ; il ne provoque pas de perte auditive ni de bourdonnement dans les oreilles",
       "Ce n’est en général pas dangereux en soi, mais vous pouvez tomber pendant une crise, et une crise au volant est dangereuse",
       "Votre médecin traitant peut vous orienter vers un kinésithérapeute formé aux vertiges ou un ORL."
     ],
     "redFlags": [
+      "Vertige avec un mal de tête intense, notamment s’il est brutal, ou impossibilité soudaine de tenir debout ou de marcher sans aide.",
       "Vertiges avec vision double ou perte de la vue",
       "Vertiges avec perte auditive",
       "Vertige avec difficulté à parler",
@@ -2243,7 +2281,6 @@
       "On n’arrive pas à réveiller la personne"
     ],
     "seeDoctorSoon": [
-      "Vertige avec un mal de tête intense",
       "Vertiges avec vomissements, ou nausées très fortes",
       "Vertiges avec une température très élevée, ou une sensation de chaleur avec des frissons"
     ],
@@ -2272,14 +2309,11 @@
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "referral"
-        },
-        {
           "department": "ent",
           "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Selon l’examen : orientation vers un kinésithérapeute formé aux vertiges ou un ORL"
     },
     "exams": [
       "positional-test"
@@ -2301,11 +2335,10 @@
       "La plupart des gens vont mieux dans les 6 mois ; certains prennent plus de temps"
     ],
     "redFlags": [
-      "Un côté du visage qui s’affaisse, une incapacité à lever les deux bras et à les garder levés, ou une parole mal articulée : ce peuvent être des signes d’accident vasculaire cérébral",
-      "Un côté du visage s’affaisse soudainement, notamment avec faiblesse d’un bras ou d’une jambe ou difficulté à parler. Un AVC doit être écarté immédiatement."
+      "Appelez le 15 ou le 112 dès qu’un seul de ces signes apparaît brutalement, même s’il disparaît : bouche déviée, bras ou jambe faible, difficulté à parler. Un changement soudain du visage suffit à lui seul."
     ],
     "seeDoctorSoon": [
-      "Si un côté du visage devient soudain difficile à bouger, demandez un avis sans attendre. Si vous suspectez un AVC, appelez le 15 ou le 112, même si le visage est le seul signe. Si un médecin diagnostique une paralysie de Bell, le traitement est plus efficace s’il commence dans les 72 heures.",
+      "Si un côté du visage devient soudain difficile à bouger, appelez le 15 ou le 112. Si un médecin diagnostique une paralysie de Bell, le traitement est plus efficace s’il commence dans les 72 heures.",
       "Consultez à nouveau un médecin si vos symptômes ne s’améliorent pas après 3 semaines"
     ],
     "sources": [
@@ -2359,18 +2392,27 @@
       "Perte de poids sans raison",
       "Vision floue, coupures et plaies qui cicatrisent lentement, démangeaisons autour du pénis ou du vagin, ou mycoses génitales qui reviennent sans cesse",
       "Le diabète peut évoluer sans donner de symptômes. Le dépistage repose sur une prise de sang à jeun.",
-      "La HAS recommande de discuter d’un dépistage à partir de 45 ans en présence d’au moins un facteur de risque. Il peut s’agir d’un IMC supérieur à 28, d’une hypertension, d’une anomalie des lipides, d’un diabète chez un parent proche, d’un diabète pendant la grossesse, de la naissance d’un bébé de plus de 4 kg, d’un ancien diabète provoqué par une maladie ou un traitement, ou de certains facteurs liés à l’origine ou au parcours migratoire. Si le résultat est normal, le dépistage est habituellement renouvelé tous les 3 ans."
+      "En France métropolitaine, la recommandation de dépistage ciblé de la HAS vise les personnes de plus de 45 ans avec au moins un facteur de risque, comme un diabète chez un parent, un frère, une sœur ou un enfant. Si la glycémie est normale, le délai habituel est de 3 ans, ou de 1 à 3 ans si plusieurs facteurs sont présents. En cas d’hyperglycémie modérée à jeun, le contrôle est annuel. Un dépistage est aussi proposé après 45 ans en situation de précarité."
     ],
     "redFlags": [
-      "Vous avez soif et urinez beaucoup, et vous présentez aussi de la confusion ou de la somnolence, ou il est impossible de vous réveiller (peut-être un état hyperosmolaire hyperglycémique, plus fréquent dans le diabète de type 2)",
-      "Vous avez soif et urinez beaucoup, avec un mal de ventre, des nausées ou des vomissements, une respiration plus profonde et plus rapide que d’habitude, ou une haleine qui sent le fruit ou le dissolvant pour vernis à ongles (peut-être une acidocétose diabétique)",
-      "Si vous prenez de l’insuline et que les cétones atteignent le seuil d’urgence fixé par votre équipe soignante, appelez le 15 ou le 112. Si le résultat est positif et que vous ne savez pas comment l’interpréter, appelez le 15 pour être orienté."
+      "Confusion ou somnolence inhabituelle chez une personne diabétique ou possiblement diabétique, ou perte de connaissance. Appelez immédiatement le 15 ou le 112 si la personne est inconsciente ou difficile à réveiller.",
+      "Vomissements, mal de ventre, respiration profonde ou rapide, haleine fruitée, somnolence inhabituelle ou confusion peuvent signaler une acidocétose. Appelez le 15 ou le 112 si vous la suspectez, même si la glycémie est peu élevée, notamment sous gliflozine.",
+      "Si les cétones atteignent le seuil d’urgence fixé par votre équipe soignante, appelez le 15 ou le 112. Si le résultat est positif et que vous ne savez pas comment l’interpréter, appelez le 15 pour être orienté."
     ],
     "seeDoctorSoon": [
-      "Vous pensez que vous ou votre enfant pourriez avoir un diabète de type 2, ou vous faites partie d’un groupe à risque élevé",
+      "Si un enfant boit et urine beaucoup, surtout s’il maigrit, consultez dans la journée pour vérifier sa glycémie, sans attendre qu’il soit à jeun. En cas de vomissements, de respiration profonde, de somnolence ou de confusion dans ce contexte, appelez le 15 ou le 112.",
+      "Si vous pensez avoir un diabète ou être à risque, parlez-en à votre médecin traitant.",
       "Si votre glycémie reste élevée malgré l’insuline ou si vous détectez des cétones, demandez rapidement un avis à votre équipe soignante. Suivez le plan qu’elle vous a donné. En cas de signes d’acidocétose, appelez le 15 ou le 112."
     ],
     "sources": [
+      {
+        "title": "ANSM : risque d’acidocétose sous dapagliflozine",
+        "url": "https://ansm.sante.fr/uploads/2021/04/07/20201127-dhpc-dapagliflozine.pdf"
+      },
+      {
+        "title": "Diabète de type 1 chez l’enfant : symptômes et diagnostic",
+        "url": "https://www.ameli.fr/assure/sante/themes/diabete-type-1-enfant-adolescent/symptomes-diagnostic-evolution"
+      },
       {
         "title": "Qu'est-ce que le diabète de type 2 ? Causes, complications, traitements",
         "url": "https://www.sante.fr/quest-ce-que-le-diabete-de-type-2-causes-complications-traitements"
@@ -2414,7 +2456,8 @@
           "department": "endocrinology",
           "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Dans la journée si un enfant boit et urine beaucoup"
     },
     "exams": [
       "blood-glucose"
@@ -2532,7 +2575,6 @@
     "exams": [
       "blood-routine",
       "iron-studies",
-      "stool-test",
       "gastroscopy",
       "colonoscopy"
     ]
@@ -2550,13 +2592,17 @@
       "Les bébés et les jeunes enfants peuvent se frotter l’oreille ou tirer dessus, ne pas réagir à certains sons, être grognons, refuser de téter ou de manger, ou perdre souvent l’équilibre en marchant",
       "S’accompagne souvent d’un rhume et touche surtout les enfants"
     ],
-    "redFlags": [],
+    "redFlags": [
+      "À tout âge, si l’enfant est difficile à réveiller, respire mal ou présente des taches violacées qui ne s’effacent pas à la pression, appelez le 15 ou le 112.",
+      "Baisse soudaine de l’audition après un traumatisme ou lors d’une infection grave, surtout si vous ne pouvez pas vous déplacer."
+    ],
     "seeDoctorSoon": [
+      "Avant 3 mois, une température rectale de 38 °C ou plus nécessite un avis médical urgent.",
       "Sensation de malaise général",
       "Une température très élevée ou une sensation de chaleur et de frissons",
       "Gonflement autour de l’oreille",
       "Écoulement de liquide par l’oreille",
-      "Modifications de l’audition ou nouvelle perte auditive",
+      "Baisse soudaine et marquée de l’audition d’une oreille ou des deux : consultez en urgence un ORL ou les urgences hospitalières, même si l’oreille semble seulement bouchée. Pour une baisse progressive, contactez votre médecin traitant.",
       "Nausées, vomissements ou étourdissements, ou un très fort mal de gorge",
       "Un enfant de moins de 1 an avec des douleurs aux deux oreilles",
       "Vous avez du diabète, une maladie du cœur, des poumons, des reins ou du système nerveux, ou des défenses immunitaires affaiblies"
@@ -2594,7 +2640,7 @@
           "access": "referral"
         }
       ],
-      "timeframe": "Aujourd’hui ou demain"
+      "timeframe": "Contactez un médecin aujourd’hui. En cas de baisse brutale de l’audition, consultez un ORL ou les urgences sans attendre"
     },
     "exams": [
       "otoscopy"
@@ -2615,6 +2661,7 @@
       "Dès 10 ans, un pharmacien formé peut réaliser un test rapide de l’angine si la situation s’y prête. Si le test indique une angine à streptocoque, il peut délivrer un antibiotique sans ordonnance si les critères sont réunis. Si le test est négatif, un antibiotique ne sert pas. Pour un enfant de moins de 10 ans ou en cas de grossesse ou d’immunodépression, adressez-vous à un médecin."
     ],
     "redFlags": [
+      "Difficulté à respirer ou impossibilité d’avaler.",
       "Mal de gorge très intense qui s’aggrave vite",
       "Gonflement à l’intérieur de la bouche et de la gorge",
       "Difficulté à parler, incapacité à ouvrir la bouche ou incapacité à avaler",
@@ -2649,18 +2696,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "service": "pharmacist"
+        "service": "family-doctor"
       },
       "specialties": [
-        {
-          "department": "general-practice",
-          "access": "direct"
-        },
         {
           "department": "ent",
           "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Dès 10 ans, un pharmacien formé peut aussi vérifier si un test est possible. Avant 10 ans, en cas de grossesse possible ou d’immunodépression, contactez un médecin"
     },
     "exams": [
       "physical-exam",
@@ -2682,8 +2726,8 @@
       "La plupart des sinusites aiguës guérissent spontanément. Consultez votre médecin traitant si vous vous sentez plus mal ou si la douleur persiste."
     ],
     "redFlags": [
-      "Rougeur et gonflement marqués autour des yeux ou modifications de la vision",
-      "Un mal de tête intense avec une confusion"
+      "Gonflement d’une paupière, douleur à l’œil, œil saillant ou trouble de la vue, notamment avec de la fièvre.",
+      "Mal de tête intense et inhabituel, notamment avec fièvre, nausées, gêne à la lumière ou confusion."
     ],
     "seeDoctorSoon": [
       "Vous vous sentez très mal",
@@ -2736,11 +2780,11 @@
       "Douleur à l’œil soudaine et intense, et œil rouge ; la zone autour de l’œil fait mal quand on appuie",
       "Vision floue et halos colorés, comme un arc-en-ciel, autour des lumières vives ; la vue peut baisser brutalement",
       "Maux de tête, nausées et vomissements",
-      "Une crise aiguë peut faire perdre la vue en quelques heures. En cas de douleur soudaine à l’œil avec baisse de la vue, appelez le 15 ou le 112.",
+      "Une crise aiguë peut faire perdre la vue en quelques heures. En cas de douleur oculaire brutale et intense ou de baisse soudaine de la vue, appelez le 15 ou le 112.",
       "Le glaucome chronique ne donne en général aucun symptôme et est surtout découvert lors d’un examen de la vue de routine"
     ],
     "redFlags": [
-      "Douleur soudaine à l’œil, œil rouge, vision trouble, halos colorés autour des lumières, mal de tête, ou nausées et vomissements ; ne prenez pas le volant vous-même pour aller à l’hôpital"
+      "Douleur oculaire brutale et intense ou baisse soudaine de la vue : appelez le 15 ou le 112. Un œil rouge, des halos autour des lumières, un mal de tête, des nausées ou des vomissements peuvent accompagner la crise."
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -2795,8 +2839,7 @@
       "Douleur soudaine et forte dans un œil ou baisse brutale de la vue"
     ],
     "seeDoctorSoon": [
-      "Un œil douloureux ou très sensible à la lumière : demandez un avis médical dans la journée.",
-      "Une forte gêne à la lumière, surtout si vous portez des lentilles",
+      "Œil rouge douloureux, forte gêne à la lumière ou baisse de la vue : consultez un ophtalmologue dans la journée ou rendez-vous aux urgences ophtalmologiques, surtout si vous portez des lentilles.",
       "Votre vision change, par exemple vous voyez des lignes ondulées ou des éclairs lumineux. Une perte soudaine de la vue est une urgence.",
       "Un œil ou les deux très rouges",
       "Un nourrisson de moins de 2 ans a un œil rouge avec du pus : consultez son médecin dans la journée."
@@ -2833,7 +2876,8 @@
           "department": "ophthalmology",
           "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Œil douloureux, forte gêne à la lumière ou baisse de la vue : ophtalmologue dans la journée"
     },
     "exams": [
       "physical-exam",
@@ -2852,9 +2896,12 @@
       "Cela peut être une douleur aiguë ou une douleur sourde",
       "Ne dure généralement pas plus de 3 jours et peut gêner les activités quotidiennes",
       "L’endométriose, l’adénomyose, les fibromes, l’infection génitale haute (maladie inflammatoire pelvienne) et le stérilet (DIU), surtout dans les 3 à 6 premiers mois après sa pose, peuvent aussi provoquer des règles douloureuses",
-      "Pour parler de règles douloureuses, vous pouvez consulter votre médecin traitant, une sage-femme ou votre gynécologue si vous avez déclaré un médecin traitant."
+      "Parlez de ce symptôme à votre médecin traitant, qui peut vous orienter vers un gynécologue. Selon la situation, vous pouvez aussi consulter une sage-femme."
     ],
-    "redFlags": [],
+    "redFlags": [
+      "Si une grossesse est possible et que vous avez mal d’un côté du bas-ventre, appelez le 15 ou le 112, même sans saignement ni test positif. Il peut s’agir d’une grossesse extra-utérine.",
+      "Une douleur brutale et intense d’un côté du bas-ventre peut signaler une torsion de l’ovaire, même sans vomissements. Appelez le 15 ou le 112."
+    ],
     "seeDoctorSoon": [
       "Douleurs pelviennes ou douleurs de règles très fortes ou plus fortes que d’habitude, que les antidouleurs ne soulagent pas",
       "Les règles deviennent plus douloureuses, plus abondantes ou irrégulières",
@@ -2888,7 +2935,7 @@
       "specialties": [
         {
           "department": "gynecology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2966,8 +3013,9 @@
     ],
     "redFlags": [
       "Maux de dos avec douleur, picotements, faiblesse ou engourdissement dans les deux jambes",
-      "Aucune sensation autour des organes génitaux ou de l’anus",
-      "Changement dans la façon d’uriner ou d’aller à la selle, comme des difficultés à uriner ou des fuites d’urine ou de selles",
+      "Une jambe devient nettement faible, se paralyse ou perd de la force progressivement.",
+      "Diminution ou perte de sensibilité entre les jambes, autour des organes génitaux ou de l’anus.",
+      "Difficulté nouvelle à uriner, impossibilité d’uriner, perte du contrôle des urines ou des selles, ou disparition de la sensation du besoin d’aller à la selle.",
       "Sensation différente au niveau du pénis ou du vagin pendant les rapports sexuels, ou incapacité soudaine à avoir une érection ou un orgasme",
       "Maux de dos accompagnés de douleurs thoraciques",
       "Maux de dos qui surviennent après un accident grave, comme un accident de voiture"
@@ -2981,10 +3029,6 @@
       "Pas d’amélioration après quelques semaines de soins à domicile, ou la douleur vous empêche de faire les choses du quotidien"
     ],
     "sources": [
-      {
-        "title": "Mal de dos (lombalgie)",
-        "url": "https://www.sante.fr/mal-de-dos-lombalgie"
-      },
       {
         "title": "NHS: Back pain",
         "url": "https://www.nhs.uk/conditions/back-pain/"
@@ -3020,7 +3064,7 @@
       "joint-pain": "Douleur, gonflement et chaleur dans des articulations comme les hanches et les genoux, qui font mal quand on les bouge",
       "chest-pain": "Douleur là où les côtes rejoignent le sternum ; respirer profondément peut être difficile",
       "fatigue": "Fatigue extrême",
-      "red-eye": "Le devant de l’œil est rouge et enflé (iritis)",
+      "red-eye": "Une inflammation à l’intérieur de l’œil (uvéite antérieure) peut provoquer douleur, rougeur, gêne à la lumière ou baisse de la vue. Consultez un ophtalmologue dans la journée.",
       "knee-pain": "Le genou peut être douloureux, enflé et chaud",
       "heel-pain": "Douleur sous le talon ou à l’arrière du talon (tendon d’Achille)"
     },
@@ -3032,8 +3076,11 @@
       "La cause n’est pas connue ; la maladie est liée à une variante d’un gène appelée HLA-B27",
       "Dans les cas graves, les vertèbres peuvent se souder et la colonne se raidir, et une ostéoporose et des fractures de la colonne vertébrale peuvent suivre"
     ],
-    "redFlags": [],
+    "redFlags": [
+      "Perte brutale de la vue."
+    ],
     "seeDoctorSoon": [
+      "Œil rouge douloureux, forte gêne à la lumière ou baisse de la vue : consultez un ophtalmologue dans la journée ou rendez-vous aux urgences ophtalmologiques, surtout si vous portez des lentilles.",
       "Maux de dos et raideurs qui ne disparaissent pas ou reviennent sans cesse, surtout s’ils sont plus forts le matin et diminuent avec l’exercice"
     ],
     "sources": [
@@ -3092,7 +3139,10 @@
     ],
     "redFlags": [
       "Douleur intense après une chute ou une blessure",
-      "Maux de dos accompagnés de douleurs, de picotements, de faiblesse ou d’engourdissement dans les deux jambes, ou de modifications des habitudes urinaires ou intestinales"
+      "Mal de dos avec douleur, picotements, faiblesse ou engourdissement dans les deux jambes.",
+      "Une jambe devient nettement faible, se paralyse ou perd de la force progressivement.",
+      "Diminution ou perte de sensibilité entre les jambes, autour des organes génitaux ou de l’anus.",
+      "Difficulté nouvelle à uriner, impossibilité d’uriner, perte du contrôle des urines ou des selles, ou disparition de la sensation du besoin d’aller à la selle."
     ],
     "seeDoctorSoon": [
       "Une chute ou une blessure récente et la douleur ne s’améliore pas",
@@ -3160,7 +3210,8 @@
       "Si les douleurs durent plus de 3 mois, votre médecin peut demander l’avis d’une structure spécialisée dans la douleur chronique."
     ],
     "redFlags": [
-      "Douleur dans la poitrine ou dans le haut du dos avec difficulté respiratoire soudaine, rythme cardiaque très rapide ou évanouissement : il peut s’agir d’un caillot de sang dans le poumon (embolie pulmonaire)"
+      "Essoufflement soudain inexpliqué, douleur thoracique brutale ou malaise avec suspicion d’embolie pulmonaire. Appelez le 15 ou le 112, même sans douleur ni gonflement de la jambe.",
+      "Douleur dans la poitrine ou le haut du dos avec difficulté respiratoire soudaine, cœur très rapide ou évanouissement."
     ],
     "seeDoctorSoon": [
       "Une première douleur thoracique doit être évaluée rapidement. Si elle est soudaine ou si vous avez un doute sur sa gravité, appelez le 15.",
@@ -3317,7 +3368,8 @@
     "signs": [
       "Cela se produit généralement lorsqu’un caillot sanguin provenant de la jambe (thrombose veineuse profonde) se détache et bloque un vaisseau sanguin dans les poumons.",
       "Les personnes hospitalisées pour d’autres pathologies et les personnes assises immobiles lors d’un voyage en avion, en train ou en voiture de 4 heures ou plus sont plus susceptibles d’avoir un caillot dans la jambe.",
-      "La plupart des gens guérissent complètement quand elle est détectée et traitée tôt ; le traitement repose sur un médicament anticoagulant pendant au moins 3 mois"
+      "La plupart des gens guérissent complètement quand elle est détectée et traitée tôt ; le traitement repose sur un médicament anticoagulant pendant au moins 3 mois",
+      "Le médecin évalue d’abord la probabilité d’un caillot. Si elle est forte, il demande une imagerie sans attendre un dosage des D-dimères. Si elle est faible ou intermédiaire, il peut commencer par ce dosage."
     ],
     "redFlags": [
       "Difficulté soudaine à respirer",
@@ -3358,7 +3410,6 @@
       ]
     },
     "exams": [
-      "d-dimer",
       "ctpa",
       "ecg",
       "chest-xray",
@@ -3391,10 +3442,6 @@
     ],
     "sources": [
       {
-        "title": "Les premiers mois de votre bébé : du lait uniquement",
-        "url": "https://www.ameli.fr/assure/sante/themes/alimentation/alimentation-0-3-ans/premiers-mois-lait-uniquement"
-      },
-      {
         "title": "NHS: Mastitis",
         "url": "https://www.nhs.uk/conditions/mastitis/"
       }
@@ -3411,7 +3458,7 @@
       "specialties": [
         {
           "department": "gynecology",
-          "access": "direct"
+          "access": "referral"
         },
         {
           "department": "general-surgery",
@@ -3434,8 +3481,8 @@
       "La douleur mammaire liée aux règles commence jusqu’à 2 semaines avant les règles, augmente, puis disparaît à la fin des règles ; elle touche souvent les deux seins et peut s’étendre jusqu’à l’aisselle",
       "Autres causes : une entorse ou une élongation au cou, à l’épaule ou au dos, ressentie comme une douleur au sein ; la pilule contraceptive, le traitement hormonal de la ménopause et certains antidépresseurs ; une mastite ou un abcès du sein ; une grossesse ; les changements hormonaux de la ménopause ; un soutien-gorge mal ajusté",
       "Il est peu probable que la douleur mammaire à elle seule soit un signe de cancer du sein",
-      "Pour une douleur au sein, parlez-en à votre médecin traitant, à une sage-femme ou à votre gynécologue si vous avez déclaré un médecin traitant. Si vous sentez une grosseur, consultez votre médecin traitant pour faire le point.",
-      "En France, le dépistage organisé du cancer du sein propose une mammographie tous les 2 ans de 50 à 74 ans, en l’absence de symptômes. Si vous remarquez une grosseur, une douleur nouvelle ou un autre changement, consultez sans attendre le prochain dépistage."
+      "Parlez de ce symptôme à votre médecin traitant, qui peut vous orienter vers un gynécologue. Selon la situation, vous pouvez aussi consulter une sage-femme. Si vous sentez une grosseur, contactez votre médecin traitant.",
+      "Le dépistage organisé du cancer du sein propose une mammographie tous les 2 ans aux femmes de 50 à 74 ans sans symptôme et à risque moyen. En cas de risque élevé, le suivi est personnalisé. Si vous remarquez une grosseur, une douleur nouvelle ou un autre changement, consultez sans attendre le prochain dépistage."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -3468,7 +3515,7 @@
       "specialties": [
         {
           "department": "gynecology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -3480,11 +3527,11 @@
   "subarachnoid-haemorrhage": {
     "name": "Hémorragie sous-arachnoïdienne (hémorragie méningée)",
     "symptomNotes": {
-      "headache": "Un mal de tête soudain, d’une violence extrême, qui ne se calme pas (céphalée en coup de tonnerre)",
+      "headache": "Mal de tête inhabituel et brutal, maximal d’emblée ou en moins d’une minute, même si la douleur diminue ou disparaît (céphalée en coup de tonnerre)",
       "neck-pain": "Douleur au cou",
       "stiffness": "Une raideur de la nuque",
       "confusion": "Confusion ou somnolence",
-      "facial-droop": "Un côté du visage manque de force ou tombe, et la personne ne peut pas sourire",
+      "facial-droop": "Un côté du visage s’affaisse, la bouche se dévie ou le sourire devient asymétrique",
       "slurred-speech": "Difficulté à parler ou à trouver des mots",
       "weakness": "Faiblesse dans un bras ou un côté du corps",
       "blurred-vision": "Vision floue ou perte de la vue d’un ou des deux yeux"
@@ -3498,9 +3545,9 @@
       "Le SAMU oriente vers une équipe hospitalière spécialisée qui peut faire intervenir la neurochirurgie ou la neuroradiologie interventionnelle."
     ],
     "redFlags": [
-      "Un mal de tête soudain et extrêmement douloureux qui ne disparaît pas",
-      "Un côté du visage est faible ou s’affaisse, ou la personne n’arrive pas à sourire",
-      "Faiblesse ou engourdissement d’un bras ou d’un côté du corps, ou incapacité de lever les deux bras et de les maintenir en l’air",
+      "Mal de tête inhabituel et brutal, maximal d’emblée ou en moins d’une minute, même si la douleur diminue ou disparaît",
+      "Un côté du visage s’affaisse, la bouche se dévie ou le sourire devient asymétrique",
+      "Faiblesse ou engourdissement soudain d’un bras, d’une jambe ou d’un côté du corps. Un bras qui retombe suffit à alerter.",
       "Difficulté à parler, confusion ou difficulté à trouver les mots",
       "Vision floue ou perte de la vue d’un ou des deux yeux"
     ],
@@ -3551,30 +3598,39 @@
       "L’intoxication alimentaire commence en général quelques heures à quelques jours après avoir mangé l’aliment en cause, parfois quelques semaines plus tard",
       "Diarrhée, nausées ou vomissements, et parfois mal au ventre, forte fièvre et sensation générale de malaise",
       "Chez l’adulte, les symptômes disparaissent le plus souvent en 2 à 3 jours.",
-      "Buvez souvent par petites gorgées si vous avez la nausée. Pour un jeune enfant, demandez au pharmacien ou à votre médecin comment utiliser un soluté de réhydratation orale (SRO).",
-      "Lavez-vous souvent les mains à l’eau et au savon. Évitez les activités en collectivité pendant la phase aiguë et renseignez-vous sur les consignes de l’établissement ou de la crèche. Si votre travail vous amène à manipuler des aliments, cessez de le faire tant que vous avez la diarrhée."
+      "Buvez souvent par petites gorgées si vous avez la nausée. En cas de diarrhée aiguë chez un enfant de moins de 2 ans, donnez rapidement un soluté de réhydratation orale (SRO) préparé selon sa notice et contactez le médecin ou le pédiatre.",
+      "Lavez-vous souvent les mains à l’eau et au savon. En cas de gastro-entérite habituelle, évitez la collectivité pendant la phase aiguë. Si une bactérie particulière est identifiée, suivez les consignes médicales de retour : certaines infections, comme la shigellose ou une infection à E. coli producteur de shigatoxines, exigent une éviction et des contrôles. Si vous manipulez des aliments au travail, signalez votre diarrhée et cessez cette activité.",
+      "Si la personne a avalé un produit potentiellement toxique et qu’elle est consciente, respire normalement et ne présente aucun signe de gravité, appelez immédiatement un centre antipoison, même sans symptôme. Si elle s’effondre, convulse, respire mal ou est difficile à réveiller, appelez le 15 ou le 112. Ne la faites pas vomir."
     ],
     "redFlags": [
       "Vomissements de sang ou vomissements qui ressemblent à du marc de café",
       "Vomissements verts",
-      "Vous avez peut-être avalé quelque chose de toxique",
+      "Ingestion possible d’un produit toxique suivie d’un effondrement, de convulsions, d’une respiration anormale ou d’une difficulté à réveiller la personne.",
       "Une raideur de la nuque et des douleurs en regardant des lumières vives",
       "Un mal de tête soudain et intense",
       "Un mal de ventre soudain et intense",
       "Peau, lèvres ou langue bleues, grises, pâles ou marbrées",
       "Grande difficulté à respirer, ou respiration rapide et superficielle",
       "Confusion, ou la personne ne réagit pas comme d’habitude",
-      "Signes de déshydratation, comme une grande soif avec la bouche sèche et très peu d’urine, ou une personne âgée qui ne boit plus et devient somnolente ou confuse"
+      "Déshydratation avec grande soif, bouche sèche et diminution des urines, incapacité à boire, somnolence inhabituelle, confusion ou urines devenues très rares."
     ],
     "seeDoctorSoon": [
       "Vous vomissez sans arrêt et vous ne gardez pas ce que vous buvez",
       "Diarrhée sanglante ou saignement par l’anus",
       "Chez l’adulte, diarrhée ou vomissements qui durent plus de 2 jours.",
       "Signes de déshydratation qui persistent malgré le soluté de réhydratation orale. En cas de soif avec bouche sèche et diminution des urines, appelez le 15.",
-      "Un enfant de moins de 5 ans présentant des signes de déshydratation, comme moins de couches mouillées",
-      "Un bébé de moins de 12 mois qui vous inquiète, ou un enfant qui arrête de s’alimenter au sein ou au biberon alors qu’il est malade"
+      "Diarrhée aiguë chez un enfant de moins de 2 ans : commencez le SRO et consultez dans la journée.",
+      "Un bébé de moins de 12 mois qui vous inquiète, un enfant qui arrête de boire au sein ou au biberon, ou un enfant qui mouille moins de couches doit être évalué rapidement. S’il ne peut plus boire, urine très peu ou est inhabituellement somnolent, appelez le 15 ou le 112."
     ],
     "sources": [
+      {
+        "title": "Gastro-entérite de l’enfant : que faire et quand consulter ?",
+        "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-enfant/que-faire-quand-consulter"
+      },
+      {
+        "title": "Intoxication par ingestion : que faire ?",
+        "url": "https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/intoxication-voie-orale-ingestion"
+      },
       {
         "title": "Symptômes, causes et évolution de la gastro-entérite chez un adulte",
         "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-adulte/reconnaitre-gastro-enterite"
@@ -3645,9 +3701,11 @@
       "Plus fréquente pendant et après la grossesse et après 65 ans ; rarement due à une maladie comme la maladie diverticulaire ou un cancer de l’intestin",
       "Quand la constipation dure, les selles peuvent s’accumuler dans le rectum. Il est fréquent que des selles liquides s’écoulent autour du bouchon",
       "Un pharmacien peut vous conseiller si la constipation est passagère. Si elle est nouvelle, revient souvent ou s’accompagne de sang dans les selles, parlez-en à votre médecin traitant.",
-      "Le dépistage organisé du cancer colorectal en France propose un test immunologique dans les selles tous les 2 ans, de 50 à 74 ans, aux personnes sans symptômes. Si votre transit change ou si vous voyez du sang, consultez votre médecin traitant sans attendre ce test."
+      "Le dépistage organisé du cancer colorectal concerne les personnes de 50 à 74 ans sans symptôme et à risque moyen. En cas de risque élevé, le suivi est personnalisé. Une modification récente du transit, un saignement ou une anémie ferriprive justifie un bilan médical, même après un test de dépistage négatif."
     ],
-    "redFlags": [],
+    "redFlags": [
+      "Douleur au ventre avec vomissements et impossibilité d’évacuer des gaz : il peut s’agir d’une occlusion intestinale."
+    ],
     "seeDoctorSoon": [
       "Pas d’amélioration avec le traitement, ou constipation fréquente",
       "Ballonnements fréquents",
@@ -3656,7 +3714,7 @@
       "Constipation et fatigue permanente",
       "Un médicament que vous prenez en est la cause, par exemple un antidouleur opioïde",
       "Un changement soudain de votre transit",
-      "Douleur au ventre"
+      "Douleur au ventre sans signe d’occlusion. En cas de douleur accompagnée de vomissements et d’un arrêt des gaz, appelez le 15 ou le 112."
     ],
     "sources": [
       {
@@ -3694,7 +3752,6 @@
     },
     "exams": [
       "physical-exam",
-      "stool-test",
       "colonoscopy"
     ]
   },
@@ -3717,7 +3774,7 @@
       "Un chirurgien viscéral et digestif peut intervenir en cas de complication."
     ],
     "redFlags": [
-      "Douleur intense au ventre avec vomissements, ventre gonflé ou impossibilité d’aller à la selle ou d’évacuer des gaz",
+      "Douleur abdominale brutale et intense, même isolée. Une douleur intense avec vomissements, ventre gonflé, arrêt des selles ou des gaz est aussi une urgence.",
       "Saignement abondant par l’anus",
       "Confusion, peau pâle ou marbrée, température très élevée ou température basse, ou respiration rapide (signe possible de sepsis, une réaction grave à une infection)",
       "Douleur au ventre avec fièvre et vomissements, ou saignement par l’anus avec douleur intense ou malaise"
@@ -3727,7 +3784,8 @@
       "Des douleurs au ventre qui s’aggravent ou ne disparaissent pas",
       "Une température élevée ou une sensation de chaud et de froid accompagnée de frissons",
       "Vous vomissez à répétition et vous ne gardez pas ce que vous buvez",
-      "Diarrhée ou vomissements qui persistent. Si vous suspectez une diverticulite, contactez votre médecin traitant dans la journée."
+      "Diarrhée ou vomissements qui persistent. Si vous suspectez une diverticulite, contactez votre médecin traitant dans la journée.",
+      "Le scanner est l’examen de référence pendant la crise. Une coloscopie ne se fait pas pendant la phase aiguë et peut être discutée à distance selon votre situation."
     ],
     "sources": [
       {
@@ -3761,10 +3819,9 @@
       "timeframe": "Dans la journée"
     },
     "exams": [
-      "blood-routine",
       "abdominal-ct",
-      "stool-test",
-      "colonoscopy"
+      "blood-routine",
+      "stool-test"
     ]
   },
   "ruptured-spleen": {
@@ -3918,7 +3975,7 @@
       "Nausées ou vomissements, douleur dans le haut du ventre, diarrhée ou constipation",
       "Peau et blanc des yeux jaunes, urines foncées, selles jaune pâle ou grises, et démangeaisons",
       "Beaucoup de personnes, surtout les enfants, n’ont que des symptômes légers, ou aucun",
-      "L’hépatite A se transmet par les selles : eau souillée, aliments lavés ou cultivés avec de l’eau souillée, aliments préparés par une personne infectée, ou contact rapproché ; elle guérit en général d’elle-même en 3 à 6 mois",
+      "L’hépatite A se transmet par les selles : eau souillée, aliments lavés ou cultivés avec de l’eau souillée, aliments préparés par une personne infectée, ou contact rapproché. Elle guérit le plus souvent spontanément en quelques semaines. La fatigue peut durer plus longtemps.",
       "L’hépatite B se transmet par le sang et les autres liquides du corps : rapports sexuels sans préservatif, partage d’aiguilles, matériel non stérilisé pour les tatouages, les piercings ou les soins médicaux, et de la mère au bébé à la naissance ; chez l’adulte, une infection récente guérit en général en 1 à 3 mois, et on parle d’hépatite chronique si elle dure plus de 6 mois",
       "Ne buvez pas d’alcool pendant la maladie, et demandez conseil à un pharmacien ou à un médecin avant de prendre des antidouleurs",
       "En cas d’hépatite A, les collectivités (école, crèche, etc.) prévoient une éviction de 10 jours à partir de la jaunisse ou des premiers signes en l’absence de jaunisse. L’hépatite B ne nécessite pas d’éviction. La vaccination contre l’hépatite B est obligatoire chez le nourrisson."
@@ -3930,10 +3987,22 @@
       "Symptômes d’hépatite pendant la grossesse",
       "Symptômes d’hépatite après 60 ans",
       "Vous souffrez déjà d’une maladie du foie",
-      "Vous avez récemment visité un pays où l’hépatite A est courante ou avez été en contact étroit avec une personne qui en est atteinte.",
-      "Vous avez peut-être été exposé à l’hépatite B, par exemple lors de rapports sexuels sans préservatif ou en partageant des aiguilles"
+      "Après un contact étroit avec une personne atteinte d’hépatite A, demandez rapidement un avis sur la vaccination post-exposition. Signalez aussi un séjour récent dans une zone où le virus circule si vous avez des symptômes.",
+      "Après une exposition récente au sang, un partage de matériel d’injection ou un rapport sexuel à risque, contactez immédiatement les urgences ou un centre habilité à la prise en charge post-exposition. N’attendez pas de symptômes."
     ],
     "sources": [
+      {
+        "title": "HAS : traitement préventif post-exposition au VIH",
+        "url": "https://www.has-sante.fr/upload/docs/application/pdf/2024-08/traitement_preventif_post-exposition_au_vih_-_recommandations.pdf"
+      },
+      {
+        "title": "Hépatite A : prévention et vaccination des contacts",
+        "url": "https://www.ameli.fr/assure/sante/themes/hepatite/prevention"
+      },
+      {
+        "title": "Hépatite A : symptômes, diagnostic et évolution",
+        "url": "https://www.ameli.fr/assure/sante/themes/hepatite/symptomes-diagnostic-evolution"
+      },
       {
         "title": "Hépatite B",
         "url": "https://www.sante.fr/hepatite-b"
@@ -3974,7 +4043,7 @@
           "access": "referral"
         }
       ],
-      "timeframe": "Dans les prochains jours"
+      "timeframe": "Dans les prochains jours pour des symptômes sans signe d’urgence. Après une exposition récente au sang ou un rapport à risque, contactez les urgences sans attendre"
     },
     "exams": [
       "blood-biochemistry",
@@ -3993,7 +4062,7 @@
       "Une partie de l’intestin ou d’autres tissus de l’intérieur du ventre passe à travers un point faible de l’aine.",
       "Une grosseur dans l’aine qui grossit quand vous toussez, éternuez ou pleurez, et qui diminue ou disparaît quand vous vous allongez",
       "La peau au-dessus de la grosseur peut paraître tendue et étirée",
-      "Sensation de lourdeur et de tiraillement dans la jambe",
+      "Pesanteur ou tiraillement dans l’aine, près de la grosseur.",
       "Les petites hernies font plus souvent mal ; une douleur dans la hernie peut vouloir dire qu’elle est coincée et comprimée",
       "Une grosse hernie peut gêner sans faire mal",
       "Le traitement habituel est une opération pour la réparer ; une hernie qui ne donne aucun symptôme est parfois d’abord simplement surveillée"
@@ -4057,15 +4126,16 @@
       "Le testicule se tord, provoquant une douleur soudaine et intense dans un testicule",
       "Elle peut s’accompagner de nausées, de vomissements ou d’un mal de ventre",
       "Une douleur soudaine d’un testicule, même si elle s’atténue ensuite, peut être une torsion.",
-      "Appelez le 15 ou le 112 immédiatement. L’intervention doit avoir lieu dans les 6 heures qui suivent la torsion pour limiter le risque de perdre le testicule."
+      "Appelez le 15 ou le 112 immédiatement. L’intervention doit avoir lieu dans les 6 heures qui suivent la torsion pour limiter le risque de perdre le testicule.",
+      "L’équipe peut parfois utiliser le Doppler pour examiner la circulation du sang. Si une torsion est suspectée, l’échographie ne doit pas retarder l’intervention."
     ],
     "redFlags": [
-      "Douleur soudaine et intense dans un testicule",
+      "Douleur brutale d’un testicule, même si elle s’est calmée ou a disparu. Appelez immédiatement le 15 ou le 112.",
       "Douleur au testicule avec des nausées, des vomissements ou un mal de ventre",
-      "Douleur au testicule qui persiste au repos ou revient après un début brutal. N’attendez pas qu’elle dure une heure."
+      "Douleur au testicule qui persiste au repos ou revient après un début brutal. N’attendez pas une nouvelle crise."
     ],
     "seeDoctorSoon": [
-      "Douleur ou inconfort dans un testicule qui vous inquiète",
+      "Inconfort progressif ou persistant dans un testicule. Si la douleur a commencé brutalement, appelez le 15 ou le 112.",
       "Un testicule gonflé, une grosseur, ou un changement de forme ou de consistance au toucher",
       "Un testicule plus gros que l’autre"
     ],
@@ -4100,8 +4170,7 @@
       ]
     },
     "exams": [
-      "physical-exam",
-      "scrotal-ultrasound"
+      "physical-exam"
     ]
   },
   "cluster-headache": {
@@ -4125,14 +4194,13 @@
       "Le paracétamol et l’ibuprofène ne soulagent généralement pas ces crises. Le médecin peut prescrire de l’oxygène médical ou une injection de sumatriptan (Imiject)."
     ],
     "redFlags": [
+      "Mal de tête intense avec vision floue ou double, voile devant un œil ou baisse de la vue, même passagère.",
       "Une paupière tombante d’un côté pour la première fois",
       "La pupille d’un œil plus petite que l’autre pour la première fois",
       "Un mal de tête intense avec un engourdissement ou une faiblesse dans les bras ou les jambes"
     ],
     "seeDoctorSoon": [
-      "Un mal de tête intense avec une douleur à la mâchoire en mangeant",
-      "Un mal de tête intense avec une vision floue ou double",
-      "Un mal de tête intense avec un cuir chevelu douloureux",
+      "Après 50 ans, un nouveau mal de tête avec douleur aux tempes, douleur du cuir chevelu ou douleur à la mâchoire en mâchant nécessite une consultation dans la journée.",
       "Des maux de tête qui reviennent sans cesse et que les antidouleurs ne soulagent pas",
       "Le diagnostic a été posé, mais les maux de tête s’aggravent, durent plus longtemps, ou votre traitement habituel ne fait plus effet"
     ],
@@ -4184,7 +4252,7 @@
     "symptomNotes": {
       "headache": "Maux de tête fréquents et intenses ; les tempes ou le cuir chevelu font mal au toucher",
       "face-pain": "Douleur à la mâchoire en mangeant ou en parlant",
-      "blurred-vision": "Vision double ou perte de la vue d’un ou des deux yeux",
+      "blurred-vision": "Vision qui se brouille, se dédouble, se voile ou baisse, même brièvement : appelez immédiatement le 15 ou le 112.",
       "body-aches": "Sensation de malaise général, comme lors d’une grippe",
       "stiffness": "Certaines personnes ressentent des douleurs et des raideurs au niveau des épaules, du cou et des hanches."
     },
@@ -4200,10 +4268,10 @@
       "Selon la situation, votre médecin traitant peut demander un avis en médecine interne, en rhumatologie ou en ophtalmologie."
     ],
     "redFlags": [
-      "Vision double soudaine ou perte de la vue d’un ou des deux yeux"
+      "Vision qui se brouille, se dédouble, se voile ou baisse, même brièvement : appelez immédiatement le 15 ou le 112."
     ],
     "seeDoctorSoon": [
-      "Vous pensez avoir une artérite temporale : un mal de tête nouveau avec des douleurs aux tempes ou au cuir chevelu, ou une douleur à la mâchoire en mangeant"
+      "Après 50 ans, un nouveau mal de tête avec douleur aux tempes, douleur du cuir chevelu ou douleur à la mâchoire en mâchant nécessite une consultation dans la journée."
     ],
     "sources": [
       {
@@ -4279,6 +4347,7 @@
       "Douleur à la hanche avec de la fièvre, une sensation de chaleur avec des frissons, ou une sensation de malaise général"
     ],
     "seeDoctorSoon": [
+      "Une articulation qui devient brutalement très douloureuse, chaude ou gonflée doit être examinée dans la journée.",
       "Douleur intense à la hanche qui a commencé soudainement, sans chute ni blessure",
       "La hanche est enflée ou chaude, ou la peau qui l’entoure a changé de couleur",
       "Douleur à la hanche qui empêche les activités habituelles ou gêne le sommeil, qui continue de s’aggraver ou revient, ou qui ne s’améliore pas après 2 semaines de soins à la maison",
@@ -4430,7 +4499,7 @@
       "La douleur vous donne l’impression que vous allez vous évanouir, des étourdissements ou la nausée",
       "Pas d’amélioration après 2 semaines de soins à la maison, ou aggravation",
       "Des picotements ou un engourdissement dans le pied ; ou une douleur au talon si vous êtes diabétique",
-      "Une douleur au tendon apparaît pendant ou après la prise d’un antibiotique de la famille des fluoroquinolones : contactez rapidement le prescripteur dès les premiers signes et suivez sa consigne. Signalez-lui toute prise de corticoïdes."
+      "Si un tendon devient douloureux ou gonfle pendant un traitement par fluoroquinolone, arrêtez cet antibiotique, mettez la zone au repos et contactez immédiatement le prescripteur. Si cela survient après le traitement, mettez aussi le tendon au repos et contactez le prescripteur sans attendre. Signalez toute prise de corticoïdes."
     ],
     "sources": [
       {
@@ -4493,7 +4562,7 @@
       "Votre médecin traitant peut prescrire de la kinésithérapie ou demander l’avis d’un rhumatologue, d’un médecin du sport ou d’un médecin de réadaptation. Selon la cause et l’évolution, il peut vous orienter vers un chirurgien orthopédiste."
     ],
     "redFlags": [
-      "Essoufflement ou douleur thoracique, avec une jambe douloureuse et gonflée : un caillot a pu migrer jusqu’aux poumons (embolie pulmonaire), ce qui peut mettre la vie en danger"
+      "Essoufflement soudain inexpliqué, douleur thoracique brutale ou malaise avec suspicion d’embolie pulmonaire. Appelez le 15 ou le 112, même sans douleur ni gonflement de la jambe."
     ],
     "seeDoctorSoon": [
       "Le mollet devient douloureux ou gonfle, ou les symptômes s’aggravent soudainement. Contactez votre médecin traitant dans la journée pour écarter une phlébite.",
@@ -4555,6 +4624,7 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
+      "Après une douleur brutale pendant l’effort avec gonflement ou hématome, cessez l’activité et consultez rapidement.",
       "C’est très douloureux, ou la douleur s’aggrave",
       "Il y a beaucoup de gonflement ou de bleus, ou cela s’aggrave",
       "Ça fait mal de se tenir debout ou de marcher sur la jambe blessée",
@@ -4564,8 +4634,8 @@
     ],
     "sources": [
       {
-        "title": "Douleurs musculaires : crampes et courbatures",
-        "url": "https://www.sante.fr/douleurs-musculaires-crampes-et-courbatures"
+        "title": "Déchirure musculaire : que faire et quel bilan médical ?",
+        "url": "https://www.ameli.fr/assure/sante/themes/dechirure-musculaire/bons-reflexes-consultation-medicale"
       },
       {
         "title": "NHS: Hamstring injury",
@@ -4616,10 +4686,6 @@
       "La douleur s’aggrave, ou ne s’améliore pas malgré ce que vous avez essayé par vous-même"
     ],
     "sources": [
-      {
-        "title": "Tendinopathies (tendinites)",
-        "url": "https://www.sante.fr/tendinopathies-tendinites"
-      },
       {
         "title": "NHS: Shin splints",
         "url": "https://www.nhs.uk/conditions/shin-splints/"

@@ -38,6 +38,12 @@ function diseaseTitle(disease: Disease): string {
 
 function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symptom>, exams: ReadonlyMap<string, Exam>): string {
   const name = shortName(disease.name);
+  if (disease.id === 'bells-palsy') {
+    return 'Paralysie de Bell : contactez un médecin aujourd’hui. Si un côté du visage se met soudain à tomber, appelez le 15 ou le 112.';
+  }
+  if (disease.id === 'giant-cell-arteritis') {
+    return 'Maladie de Horton suspectée : contactez un médecin aujourd’hui. Si votre vue se brouille, se voile ou se dédouble, appelez le 15 ou le 112.';
+  }
   const signs = disease.symptoms.slice(0, 3).map(({ symptom }) => {
     if (disease.id === 'acute-hepatitis' && symptom === 'urine-change') return 'urines brun foncé';
     if (disease.id === 'diverticulitis' && symptom === 'gi-bleeding') return 'sang dans les selles';
@@ -49,8 +55,12 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
     ...examples(signs).map((sign) => `${name} : signes possibles, dont ${sign}.`),
     `${name} : quels symptômes doivent vous alerter ?`,
   ];
+  const advice = disease.urgency === 'emergency' ? action
+    : disease.care.timeframe.startsWith('Dans la journée') || disease.care.timeframe.startsWith('Contactez un médecin aujourd’hui')
+      ? 'Contactez un médecin aujourd’hui.'
+      : '';
   return describe(
-    disease.urgency === 'emergency' ? leads.map((lead) => `${lead} ${action}`) : leads,
+    advice ? [...leads.map((lead) => `${lead} ${advice}`), `${name} : quels signes surveiller et quels examens sont possibles ? ${advice}`] : leads,
     ...(disease.urgency === 'emergency'
       ? [facts, examples(tests, 2).map((test) => `Examens possibles : ${test}.`)]
       : [examples(tests, 2).map((test) => `Examens possibles : ${test}.`), facts]),
@@ -113,6 +123,21 @@ const SYMPTOM_PHRASES: Partial<Record<string, string>> = {
   'weight-loss': 'Perte de poids sans le vouloir',
 };
 
+const SYMPTOM_WARNINGS: Partial<Record<string, string>> = {
+  'bladder-bowel-control': 'Mal de dos avec rétention ou fuites nouvelles, insensibilité entre les jambes ou faiblesse marquée d’une jambe ? Appelez le 15 ou le 112.',
+  'chest-tightness': 'Oppression thoracique nouvelle, inhabituelle ou au repos, même si elle diminue ? Appelez le 15 ou le 112 sans attendre l’effet d’un médicament.',
+  'facial-droop': 'Un côté du visage tombe ou le sourire devient soudain asymétrique ? Appelez le 15 ou le 112, même si ce signe est isolé ou disparaît.',
+  'hearing-loss': 'Baisse brutale et marquée de l’audition ? Consultez un ORL ou les urgences hospitalières sans attendre, même si l’oreille semble simplement bouchée.',
+  'urine-change': 'Sang dans les urines ? Demandez un avis médical. Si cela arrive avec une douleur de colique néphrétique, appelez le 15 ou le 112.',
+};
+
+const PELVIC_PAIN_LEADS: Partial<Record<string, string>> = {
+  'rlq-pain': 'Douleur en bas à droite',
+  'llq-pain': 'Douleur en bas à gauche',
+  'lower-abdominal-pain': 'Douleur du bas-ventre',
+  'menstrual-pain': 'Douleur prise pour les règles',
+};
+
 const symptomName = (symptom: Symptom) => SYMPTOM_PHRASES[symptom.id] ?? shortName(symptom.name);
 
 function symptomHeading(symptom: Symptom): string {
@@ -125,8 +150,11 @@ function symptomTitle(symptom: Symptom): string {
 }
 
 function symptomDescription(symptom: Symptom, diseases: readonly Disease[], departments: readonly DepartmentId[]): string {
-  if (symptom.id === 'urine-change') {
-    return 'Sang dans les urines : des calculs rénaux sont possibles. Une hépatite virale aiguë peut les rendre brun foncé. Une infection urinaire peut les rendre troubles.';
+  const warning = SYMPTOM_WARNINGS[symptom.id];
+  if (warning) return warning;
+  const pelvicPain = PELVIC_PAIN_LEADS[symptom.id];
+  if (pelvicPain && symptom.safety?.redFlags.length) {
+    return `${pelvicPain} : si elle est brutale et intense d’un côté, ou d’un côté avec une grossesse possible, appelez le 15 ou le 112.`;
   }
   if (symptom.id === 'gi-bleeding') {
     return 'Vomissements de sang ou selles noires : un ulcère peut saigner. Appelez le 15 ou le 112. Une diverticulite peut donner du sang dans les selles.';
@@ -173,12 +201,12 @@ const DOCTORS: Partial<Record<DepartmentId, string>> = {
   hematology: 'un hématologue',
   rheumatology: 'un rhumatologue',
   'general-surgery': 'un chirurgien digestif',
-  'hepatobiliary-surgery': 'un chirurgien hépatobiliaire',
+  'hepatobiliary-surgery': 'une équipe de chirurgie viscérale et digestive spécialisée en chirurgie hépato-biliaire',
   'vascular-surgery': 'un chirurgien vasculaire',
   urology: 'un urologue',
   orthopedics: 'un orthopédiste',
-  'spine-surgery': 'un chirurgien du rachis',
-  rehabilitation: 'un médecin de médecine physique et réadaptation',
+  'spine-surgery': 'un orthopédiste ou un neurochirurgien spécialisé dans le rachis',
+  rehabilitation: 'un spécialiste en médecine physique et de réadaptation',
   dermatology: 'un dermatologue',
   gynecology: 'un gynécologue',
   ophthalmology: 'un ophtalmologue',
@@ -228,7 +256,7 @@ function examTitle(exam: Exam): string {
 
 const EXAM_LEADS: Partial<Record<string, string>> = {
   'head-cta': 'Un angioscanner de la tête et du cou utilise un produit de contraste pour repérer un anévrisme ou un rétrécissement des vaisseaux.',
-  'hepatitis-serology': 'La prise de sang recherche des antigènes ou des anticorps pour savoir quel virus de l’hépatite est présent et si l’infection est récente.',
+  'hepatitis-serology': 'La prise de sang recherche des marqueurs selon l’hépatite suspectée. Pour l’hépatite C, seul un test de l’ARN viral confirme l’infection active.',
   'office-bp': 'Si votre tension est élevée au cabinet, votre médecin peut la vérifier à domicile par la règle des 3 ou avec une mesure sur 24 heures.',
   'exercise-ecg': 'Pendant une épreuve d’effort, un ECG enregistre l’activité de votre cœur pendant que vous pédalez ou marchez sur un tapis roulant.',
   gastroscopy: 'Pour une gastroscopie, le médecin examine l’œsophage, l’estomac et le duodénum à l’aide d’un tube souple muni d’une caméra.',

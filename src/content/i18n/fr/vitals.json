@@ -3,12 +3,12 @@
     "name": "Tension artérielle",
     "en": "Blood pressure",
     "unit": "mmHg",
-    "standard": "Au cabinet, la HAS et la Société française d’hypertension artérielle (2016) fixent les seuils de l’hypertension. En dessous, les catégories viennent des recommandations européennes de l’ESC (2024). Le formulaire et la recherche utilisent les seuils du cabinet. La moyenne à domicile s’interprète selon les seuils indiqués plus bas.",
+    "standard": "Repères du cabinet pour les adultes hors grossesse, selon la HAS et la Société française d’hypertension artérielle (2016) et, sous les seuils de l’hypertension, l’ESC (2024). La moyenne à domicile s’interprète selon les seuils indiqués plus bas. Pendant la grossesse ou après l’accouchement, si le chiffre du haut atteint 160 mmHg ou celui du bas 110 mmHg, appelez immédiatement la maternité ou le 15. Pour un enfant, demandez un avis pédiatrique.",
     "bands": [
       {
         "id": "symptomatic-low",
         "label": "Tension basse avec symptômes",
-        "range": "Étourdissements, malaise ou autres signes lors d’une baisse de tension",
+        "range": "Étourdissements, malaise ou autres signes lors d’une baisse de tension. Si la tension est bien plus basse que d’habitude ou s’accompagne d’un malaise, demandez un avis médical. En cas de confusion soudaine, de perte de connaissance persistante ou de signes de choc, appelez le 15 ou le 112.",
         "severity": "low",
         "feelings": [
           "Étourdissements ou vertiges",
@@ -33,11 +33,11 @@
       {
         "id": "non-elevated",
         "label": "Pression artérielle non élevée",
-        "range": "Systolique < 120 et diastolique < 70",
+        "range": "Systolique < 120 et diastolique < 70. Ces seuils concernent la tension élevée. Si la tension est bien plus basse que d’habitude ou s’accompagne d’un malaise, demandez un avis médical. En cas de confusion soudaine, de perte de connaissance persistante ou de signes de choc, appelez le 15 ou le 112.",
         "severity": "normal",
         "usual": true,
         "feelings": [
-          "En général, vous ne ressentez rien"
+          "Une mesure très basse peut provoquer un malaise"
         ],
         "regions": []
       },
@@ -54,7 +54,7 @@
       {
         "id": "hypertension",
         "label": "Hypertension artérielle (HTA)",
-        "range": "Systolique ≥ 140 ou diastolique ≥ 90, hors plage sévère. À partir de 180 en haut ou de 110 en bas, demandez un avis médical le jour même.",
+        "range": "Systolique ≥ 140 ou diastolique ≥ 90, hors plage sévère. À partir de 180 en haut ou de 110 en bas, demandez un avis médical le jour même. En cas de douleur thoracique, de difficulté respiratoire ou de signe neurologique soudain, appelez immédiatement le 15 ou le 112.",
         "severity": "high",
         "feelings": [
           "Le plus souvent, aucun symptôme"
@@ -64,7 +64,7 @@
       {
         "id": "severe-hypertension",
         "label": "Hypertension artérielle sévère",
-        "range": "Systolique > 180 ou diastolique > 110. Demandez un avis médical dans la journée, même si vous vous sentez bien.",
+        "range": "Systolique > 180 ou diastolique > 110. Demandez un avis médical dans la journée, même si vous vous sentez bien. En cas de douleur thoracique, de difficulté respiratoire ou de signe neurologique soudain, appelez immédiatement le 15 ou le 112.",
         "severity": "high",
         "feelings": [
           "Il se peut que vous ne ressentiez rien"
@@ -135,6 +135,7 @@
       ]
     },
     "notes": [
+      "Si la tension est bien plus basse que d’habitude ou s’accompagne d’un malaise, demandez un avis médical. En cas de confusion soudaine, de perte de connaissance persistante ou de signes de choc, appelez le 15 ou le 112.",
       "Au cabinet, une tension qui reste à 140 mmHg ou plus pour le chiffre du haut, ou à 90 mmHg ou plus pour celui du bas, évoque une hypertension. Le médecin la confirme par des mesures à domicile ou par un enregistrement sur 24 heures (MAPA), en général avant de commencer un traitement.",
       "À domicile, c’est la moyenne d’une série de mesures qui compte. Elle correspond à une hypertension à partir de 135 mmHg en systolique ou de 85 mmHg en diastolique. En dessous de ces seuils, l’ESC parle de pression élevée à partir de 120 en systolique ou de 70 en diastolique. Les deux chiffres doivent rester sous 120 et 70 pour une moyenne non élevée.",
       "Pour l’automesure, suivez la règle des 3. Faites 3 mesures le matin avant le petit déjeuner et vos médicaments, puis 3 le soir avant le coucher, pendant 3 jours de suite. Espacez-les de quelques minutes et transmettez la série à votre médecin traitant.",
@@ -167,16 +168,20 @@
         "name": "Samsung Galaxy Watch (Samsung Health Monitor)",
         "feature": "Estime la tension après étalonnage avec un tensiomètre au bras",
         "measuresDirectly": false,
-        "notes": "En France, cette fonction nécessite un téléphone Samsung Galaxy sous Android 12 ou plus récent et un étalonnage tous les 28 jours. Elle est réservée aux personnes de 22 ans ou plus. Vérifiez les contre-indications du fabricant, notamment si vous avez un trouble du rythme, une insuffisance cardiaque ou un diabète, ou si vous prenez un anticoagulant."
+        "notes": "En France, cette fonction nécessite un téléphone Samsung Galaxy sous Android 12 ou plus récent et un étalonnage tous les 28 jours. Elle est réservée aux personnes de 22 ans ou plus. N’utilisez pas cette fonction si votre situation figure parmi les contre-indications du fabricant, par exemple en cas d’arythmie, d’insuffisance cardiaque, de diabète ou de traitement anticoagulant."
       },
       {
         "name": "Apple Watch",
         "feature": "Notifications d’hypertension",
         "measuresDirectly": false,
-        "notes": "Disponible en France sur les modèles compatibles. La montre recherche des tendances sur environ 30 jours. Elle ne donne aucun chiffre de tension. En cas de notification, prenez votre tension avec un tensiomètre au bras et parlez-en à votre médecin traitant."
+        "notes": "Disponible en France sur les modèles compatibles, dès 22 ans, hors grossesse et sans hypertension déjà diagnostiquée. La montre recherche des tendances sur environ 30 jours et ne donne aucun chiffre de tension. En cas de notification, prenez votre tension avec un tensiomètre au bras et parlez-en à votre médecin traitant."
       }
     ],
     "sources": [
+      {
+        "title": "CNGOF et SFAR : prééclampsie sévère",
+        "url": "https://cngof.fr/app/pdf/RPC//RPC%20DU%20CNGOF/2020/RFE%20pre-eclampsie_2020.pdf"
+      },
       {
         "title": "La tension artérielle",
         "url": "https://www.fedecardio.org/je-m-informe/la-tension-arterielle/"
@@ -464,7 +469,7 @@
         "name": "Samsung Galaxy Watch (Samsung Health Monitor)",
         "feature": "Électrocardiogramme à une dérivation",
         "measuresDirectly": true,
-        "notes": "Fonction disponible en France sur les appareils compatibles. Demandez au médecin d’interpréter tout résultat qui vous inquiète."
+        "notes": "Fonction disponible en France sur les appareils compatibles, à partir de 22 ans. N’utilisez pas cet ECG si vous portez un stimulateur cardiaque, un défibrillateur ou un autre implant électronique, ou si vous avez une arythmie connue autre qu’une fibrillation auriculaire. Demandez au médecin d’interpréter tout résultat qui vous inquiète."
       },
       {
         "name": "Withings ScanWatch 2",
@@ -519,12 +524,12 @@
     "name": "Oxygène dans le sang (SpO2)",
     "en": "Oxygen saturation (SpO2)",
     "unit": "%",
-    "standard": "Les valeurs sont des repères pour une mesure au repos. Santé.fr indique qu’une saturation artérielle proche de 96 % est habituelle. Les consignes de la HAS à domicile en cas de Covid-19 figurent à part.",
+    "standard": "Santé.fr indique qu’une saturation artérielle proche de 96 % est habituelle. La mesure s’interprète selon vos symptômes et votre cible personnelle. En cas de Covid-19 suivi à domicile, appelez le 15 si la saturation est inférieure à 95 % ou a baissé de 3 points par rapport à votre valeur habituelle, sur deux mesures à quelques minutes d’intervalle.",
     "bands": [
       {
         "id": "emergency",
         "label": "Saturation très basse",
-        "range": "Moins de 90 %. Appelez le 15 ou le 112.",
+        "range": "Moins de 90 % ou signes d’urgence, comme une difficulté à respirer, une douleur thoracique ou des lèvres bleues : appelez le 15 ou le 112. En cas de Covid-19 suivi à domicile, appelez le 15 si la saturation est inférieure à 95 % ou a baissé de 3 points par rapport à votre valeur habituelle, sur deux mesures à quelques minutes d’intervalle.",
         "severity": "critical",
         "feelings": [
           "Lèvres, ongles ou visage bleus ou violets",
@@ -543,7 +548,7 @@
       {
         "id": "low",
         "label": "Saturation basse",
-        "range": "De 90 à 94 %. Si la valeur se confirme au repos, demandez un avis médical sans attendre.",
+        "range": "Saturation plus basse que d’habitude : hors Covid-19, suivez votre cible personnelle ou demandez rapidement un avis si la baisse se confirme au repos. En cas de Covid-19 suivi à domicile, appelez le 15 si la saturation est inférieure à 95 % ou a baissé de 3 points par rapport à votre valeur habituelle, sur deux mesures à quelques minutes d’intervalle.",
         "severity": "low",
         "feelings": [
           "Lèvres, ongles ou visage bleus ou violets",
@@ -573,7 +578,7 @@
     ],
     "notes": [
       "Appelez le 15 ou le 112 si vous avez du mal à respirer, une douleur ou une oppression dans la poitrine, des lèvres bleues ou un malaise, même si le chiffre affiché paraît normal.",
-      "Si vous utilisez un oxymètre à domicile pour surveiller un Covid-19, la HAS recommande d’appeler le 15 si la saturation est inférieure à 95 %, si elle a baissé de 3 points par rapport à la valeur habituelle (sur deux mesures), ou en cas d’essoufflement, de sueurs ou de malaise.",
+      "En cas de Covid-19 suivi à domicile, appelez le 15 si la saturation est inférieure à 95 % ou a baissé de 3 points par rapport à votre valeur habituelle, sur deux mesures à quelques minutes d’intervalle. En cas d’essoufflement, de sueurs ou de malaise pendant ce suivi, appelez aussi le 15 sans attendre.",
       "Si votre médecin vous a fixé une cible personnelle, par exemple à cause d’une maladie pulmonaire chronique, suivez ses consignes. L’altitude peut aussi modifier vos valeurs habituelles.",
       "L’oxymètre donne une estimation. Le vernis, les faux ongles, une peau foncée, une mauvaise circulation, le froid et le tabac peuvent fausser la lecture. À l’hôpital, une prise de sang artériel peut donner une valeur plus précise."
     ],
@@ -592,6 +597,10 @@
       }
     ],
     "sources": [
+      {
+        "title": "HAS : place de l’oxymètre de pouls dans le suivi du Covid-19 à domicile",
+        "url": "https://www.has-sante.fr/jcms/p_3260940/fr/suivi-des-patients-covid-19-en-ambulatoire-place-de-l-oxymetre-de-pouls-reponses-rapides-dans-le-cadre-de-la-covid-19"
+      },
       {
         "title": "Saturométrie",
         "url": "https://www.sante.fr/saturometrie"
@@ -630,7 +639,7 @@
       {
         "id": "hypothermia",
         "label": "Hypothermie possible",
-        "range": "Température très basse ou signes après une exposition au froid. Appelez le 15 ou le 112.",
+        "range": "Une température interne inférieure à 35 °C évoque une hypothermie. Appelez le 15 ou le 112 en cas de suspicion, notamment après une exposition au froid.",
         "severity": "critical",
         "feelings": [
           "Frissons",
@@ -648,7 +657,7 @@
       {
         "id": "normal",
         "label": "Température habituelle",
-        "range": "36,6 à 38 °C par voie rectale ou 35,5 à 37,5 °C par voie buccale",
+        "range": "36,6 à 38 °C par voie rectale ou 35,5 à 37,5 °C par voie buccale, selon le site de mesure. Avant 3 mois, une température rectale de 38 °C ou plus nécessite un avis médical urgent.",
         "severity": "normal",
         "usual": true,
         "feelings": [
@@ -659,7 +668,7 @@
       {
         "id": "fever",
         "label": "Fièvre",
-        "range": "Plus de 38 °C par voie rectale ou plus de 37,5 °C par voie buccale",
+        "range": "Plus de 38 °C par voie rectale ou plus de 37,5 °C par voie buccale Avant 3 mois, une température rectale de 38 °C ou plus nécessite un avis médical urgent. À tout âge, si l’enfant est difficile à réveiller, respire mal ou présente des taches violacées qui ne s’effacent pas à la pression, appelez le 15 ou le 112.",
         "severity": "elevated",
         "feelings": [
           "Votre poitrine ou votre dos sont plus chauds que d’habitude au toucher",
@@ -675,9 +684,10 @@
       }
     ],
     "notes": [
-      "Prenez la température au repos et notez où vous l’avez mesurée. Chez l’adulte et l’enfant à partir de 5 ans, la bouche est le premier choix. Chez le petit enfant de moins de 2 ans, la voie rectale donne la mesure de référence. La mesure sous l’aisselle est la moins fiable. Pour une mesure à l’oreille ou sous l’aisselle, suivez la notice et demandez conseil si le résultat vous surprend.",
+      "Prenez la température au repos et notez le site de mesure. Jusqu’à 2 ans, la voie rectale est la référence. De 2 à 5 ans, la voie rectale reste la plus précise et la mesure à l’oreille est une autre possibilité. Après 5 ans, privilégiez la voie buccale. La mesure sous l’aisselle est la moins fiable. Suivez la notice du thermomètre.",
+      "Avant 3 mois, une température rectale de 38 °C ou plus nécessite un avis médical urgent. À tout âge, si l’enfant est difficile à réveiller, respire mal ou présente des taches violacées qui ne s’effacent pas à la pression, appelez le 15 ou le 112.",
       "La température varie au cours de la journée. Un effort, un repas ou une boisson peuvent modifier une mesure. Chez une personne âgée, la température habituelle peut être plus basse.",
-      "Si la fièvre vous gêne, demandez conseil au pharmacien. Le paracétamol (par exemple Doliprane ou Dafalgan) est généralement privilégié. Chez l’adulte d’au moins 50 kg, espacez les prises d’au moins 4 heures et ne dépassez pas 3 g par jour sans avis médical. Suivez la notice et ne cumulez pas plusieurs médicaments qui en contiennent. Sans avis médical, limitez la prise à 3 jours pour la fièvre ou 5 jours pour la douleur.",
+      "Si la fièvre vous gêne, demandez conseil au pharmacien. Le paracétamol est généralement privilégié. Chez l’adulte d’au moins 50 kg, commencez par 500 mg si cela suffit. Espacez les prises d’au moins 4 heures et ne dépassez pas 1 g par prise ni 3 g en 24 heures sans avis médical. Comptez tous les médicaments contenant du paracétamol. Suivez la notice et, sans avis médical, limitez la prise à 3 jours pour la fièvre ou 5 jours pour la douleur.",
       "En cas d’infection, notamment de varicelle, évitez l’ibuprofène et les autres anti-inflammatoires non stéroïdiens (AINS) sans avis médical. Ils peuvent masquer ou aggraver une infection. Ils sont contre-indiqués à partir du début du 6e mois de grossesse.",
       "Chez l’adulte, contactez votre médecin traitant si la fièvre dure plus de 48 heures sans amélioration, ou plus tôt si votre état s’aggrave. Consultez sans attendre après un séjour dans une zone où circule le paludisme. Fièvre avec mal de tête intense, raideur de la nuque, douleur à la poitrine ou au ventre, vomissements, frissons violents ou changement du comportement : appelez le 15 pour être orienté.",
       "En cas de suspicion d’hypothermie, appelez le 15 ou le 112. Ne prenez pas le volant vous-même."
@@ -699,10 +709,14 @@
         "name": "Apple Watch",
         "feature": "App Signes vitaux",
         "measuresDirectly": false,
-        "notes": "Rassemble la fréquence cardiaque nocturne, la fréquence respiratoire, l’oxygène dans le sang, la température du poignet et la durée du sommeil. Une fois que vous avez dormi 7 jours avec la montre pour établir votre plage habituelle, elle vous prévient le lendemain matin si plusieurs mesures sortent de cette plage. Les Series 12 et Ultra 4 ajoutent la fréquence cardiaque au repos et la VFC pendant la journée. Apple précise que l’app n’est pas destinée à un usage médical. L’app est disponible en France."
+        "notes": "Pendant le sommeil, l’app affiche la fréquence cardiaque, la fréquence respiratoire, l’oxygène sanguin et la température du poignet selon le modèle. Elle affiche aussi la durée du sommeil, remplacée par la variabilité de la fréquence cardiaque (VFC) sur les Series 12 et Ultra 4. Ces deux modèles affichent également la fréquence cardiaque au repos et la VFC pendant la journée. Après 7 nuits pour établir votre plage habituelle, l’app vous prévient le lendemain matin si plusieurs mesures en sortent. Disponible en France, elle est destinée au suivi du bien-être."
       }
     ],
     "sources": [
+      {
+        "title": "Votre enfant a de la fièvre : que faire et quand consulter ?",
+        "url": "https://www.ameli.fr/assure/sante/themes/fievre-enfant/bons-reflexes-cas-faut-consulter"
+      },
       {
         "title": "Fièvre de l’adulte",
         "url": "https://www.sante.fr/fievre-de-ladulte"
@@ -748,7 +762,7 @@
     "name": "Taux de sucre dans le sang (glycémie)",
     "en": "Blood glucose",
     "unit": "g/L",
-    "standard": "Les repères de dépistage suivent Santé publique France et l’Assurance Maladie. Ils se rapportent à une prise de sang veineux. L’hypoglycémie concerne notamment les personnes traitées pour un diabète. Vérifiez l’unité de votre lecteur, qui peut afficher des mg/dL.",
+    "standard": "Les repères de dépistage de Santé publique France et de l’Assurance Maladie concernent l’adulte hors grossesse et se rapportent à une prise de sang veineux. Pendant la grossesse, les seuils sont différents. L’hypoglycémie concerne notamment les personnes traitées pour un diabète. Vérifiez l’unité de votre lecteur.",
     "bands": [
       {
         "id": "severe-low",
@@ -790,7 +804,7 @@
       {
         "id": "normal",
         "label": "Glycémie normale à jeun",
-        "range": "Moins de 1,10 g/L (6,1 mmol/L), hors hypoglycémie",
+        "range": "Chez l’adulte hors grossesse : moins de 1,10 g/L (6,1 mmol/L), hors hypoglycémie.",
         "severity": "normal",
         "usual": true,
         "feelings": [
@@ -801,7 +815,7 @@
       {
         "id": "impaired",
         "label": "Prédiabète (glycémie modérément élevée à jeun)",
-        "range": "De 1,10 g/L à moins de 1,26 g/L (de 6,1 à moins de 7,0 mmol/L)",
+        "range": "Chez l’adulte hors grossesse : de 1,10 g/L à moins de 1,26 g/L (de 6,1 à moins de 7,0 mmol/L).",
         "severity": "elevated",
         "feelings": [],
         "regions": []
@@ -809,7 +823,7 @@
       {
         "id": "diabetes",
         "label": "Seuil du diabète au laboratoire",
-        "range": "À jeun, au moins 1,26 g/L (7,0 mmol/L) à deux reprises, ou plus de 2 g/L (11,1 mmol/L) à tout moment avec des symptômes typiques",
+        "range": "Chez l’adulte hors grossesse : à jeun, au moins 1,26 g/L (7,0 mmol/L) à deux reprises, ou plus de 2 g/L (11,1 mmol/L) à tout moment avec des symptômes typiques.",
         "severity": "high",
         "feelings": [
           "Très soif, vous buvez beaucoup",
@@ -827,8 +841,8 @@
       },
       {
         "id": "crisis",
-        "label": "Hyperglycémie avec signes d’urgence",
-        "range": "Glycémie élevée avec signes d’acidocétose ou de déshydratation grave. Appelez le 15 ou le 112.",
+        "label": "Acidocétose ou déshydratation grave",
+        "range": "Signes d’acidocétose ou de déshydratation grave : appelez le 15 ou le 112, même si la glycémie paraît peu élevée.",
         "severity": "critical",
         "feelings": [
           "Manque d’appétit",
@@ -851,10 +865,10 @@
     ],
     "notes": [
       "Vérifiez bien l’unité à l’écran avant d’interpréter un résultat. 1 g/L correspond à 100 mg/dL et à environ 5,55 mmol/L.",
-      "Si vous êtes diabétique, que la mesure est sous 0,70 g/L (70 mg/dL ou 3,9 mmol/L) et que vous pouvez avaler, prenez 15 g de sucre, par exemple 3 morceaux de sucre ou un verre de jus de fruits. Reposez-vous 15 minutes, mesurez de nouveau et reprenez 15 g de sucre si la glycémie reste basse.",
+      "Chez un adulte diabétique conscient et capable d’avaler, si la glycémie est sous 0,70 g/L (70 mg/dL ou 3,9 mmol/L), prenez 15 g de sucre rapide. Attendez 15 minutes, mesurez de nouveau et reprenez 15 g si elle reste basse. Chez l’enfant, utilisez la quantité prévue dans son protocole.",
       "Si la personne ne peut pas avaler, convulse ou perd connaissance, appelez le 15 ou le 112 et ne lui donnez rien par la bouche. Chez une personne âgée, un comportement inhabituel peut être un signe d’hypoglycémie.",
       "Pour rechercher un diabète, le laboratoire mesure la glycémie après au moins 8 heures sans manger. Un lecteur au doigt ou un capteur sert au suivi. En France, l’HbA1c sert à suivre l’équilibre du diabète et n’est pas recommandée pour poser le diagnostic.",
-      "Si vous prenez de l’insuline, suivez le plan de votre équipe soignante pour contrôler les cétones et savoir quand demander de l’aide. Une glycémie qui reste élevée malgré le traitement mérite un avis rapide. Si vous avez des vomissements, mal au ventre, une respiration profonde ou rapide, une haleine fruitée inhabituelle, une grande somnolence ou de la confusion, appelez le 15 ou le 112.",
+      "Vomissements, mal de ventre, respiration profonde ou rapide, haleine fruitée, somnolence inhabituelle ou confusion peuvent signaler une acidocétose. Appelez le 15 ou le 112 si vous la suspectez, même si la glycémie est peu élevée, notamment sous gliflozine. Si votre équipe vous a donné un plan de contrôle des cétones, suivez-le. Demandez un avis rapidement si la glycémie reste élevée malgré le traitement.",
       "Une infection ou une blessure peut faire monter la glycémie. Suivez les consignes de votre équipe soignante sur la surveillance lorsque vous êtes malade."
     ],
     "devices": [
@@ -878,6 +892,18 @@
       }
     ],
     "sources": [
+      {
+        "title": "ANSM : risque d’acidocétose sous dapagliflozine",
+        "url": "https://ansm.sante.fr/uploads/2021/04/07/20201127-dhpc-dapagliflozine.pdf"
+      },
+      {
+        "title": "AJD : conduite à tenir en cas d’hypoglycémie chez l’enfant",
+        "url": "https://www.ajd-diabete.fr/vivre-avec-un-diabete-de-type-1/prise-en-charge-du-diabete-de-type-1/lhypoglycemie/"
+      },
+      {
+        "title": "Dépistage du diabète gestationnel",
+        "url": "https://www.ameli.fr/assure/sante/devenir-parent/grossesse/difficultes-et-maladies-pendant-la-grossesse/diabete-gestationnel/depistage"
+      },
       {
         "title": "Diabète : hypoglycémie, hyperglycémie et acidocétose",
         "url": "https://www.ameli.fr/assure/sante/themes/diabete-adulte/diabete-symptomes-evolution/acido-cetose-hypoglycemie-hyperglycemie"
@@ -925,7 +951,7 @@
       {
         "id": "slow",
         "label": "Respiration trop lente",
-        "range": "Moins de 12 au repos",
+        "range": "Moins de 12 au repos. Si la respiration ralentit après une prise d’opioïdes, d’alcool ou d’une autre substance, appelez le 15 ou le 112.",
         "severity": "low",
         "feelings": [
           "Étourdissements ou vertiges",
@@ -968,8 +994,8 @@
       },
       {
         "id": "danger-signs",
-        "label": "Respiration rapide avec signes de danger",
-        "range": "Respiration rapide accompagnée de l’un des signes suivants",
+        "label": "Respiration anormale avec signes de danger",
+        "range": "Appelez le 15 ou le 112 si la respiration est anormalement rapide avec un signe ci-dessous, ou si elle ralentit après une prise de substance ou avec une difficulté à réveiller la personne.",
         "severity": "critical",
         "feelings": [
           "Peau, ongles, gencives, lèvres ou contour des yeux bleus ou gris",
@@ -993,9 +1019,9 @@
     ],
     "notes": [
       "Une respiration rapide et superficielle est courante en cas d’asthme, de pneumonie, de BPCO, d’insuffisance cardiaque, de caillot de sang dans les poumons (embolie pulmonaire) et d’anxiété ou de panique. Dans l’acidocétose diabétique, la respiration est rapide et profonde.",
-      "Une respiration lente peut être liée aux médicaments opioïdes, à l’alcool, à une thyroïde qui fonctionne au ralenti (hypothyroïdie), à un traumatisme crânien ou à une intoxication, par exemple au monoxyde de carbone. Consultez un médecin pour en trouver la cause.",
+      "Après la prise d’un opioïde, d’alcool ou d’une autre substance, appelez immédiatement le 15 ou le 112 si la respiration ralentit ou si la personne est difficile à réveiller. Suspectez-vous du monoxyde de carbone ? Sortez à l’air libre et appelez les secours depuis l’extérieur.",
       "Après un traumatisme crânien, ou si vous avez du mal à respirer ou que votre peau ou vos lèvres deviennent bleues ou grises, appelez le 15 ou le 112.",
-      "Si le changement de rythme persiste au repos, contactez votre médecin traitant."
+      "Pour un changement de rythme qui persiste au repos sans signe d’urgence ni suspicion d’intoxication, contactez votre médecin traitant. Une thyroïde peu active peut notamment ralentir la respiration."
     ],
     "devices": [
       {
@@ -1012,6 +1038,14 @@
       }
     ],
     "sources": [
+      {
+        "title": "Intoxication au monoxyde de carbone",
+        "url": "https://www.ameli.fr/assure/sante/themes/froid-pathologies-sante/intoxication-accidents-effets-indirects-froid"
+      },
+      {
+        "title": "ANSM : reconnaître un surdosage d’opioïdes",
+        "url": "https://ansm.sante.fr/uploads/2021/10/27/20211027-marr-zoryon-guide-patients-02-2021-10.pdf"
+      },
       {
         "title": "MedlinePlus: Rapid shallow breathing",
         "url": "https://medlineplus.gov/ency/article/007198.htm"
@@ -1097,7 +1131,7 @@
     "name": "Apnée du sommeil",
     "en": "Sleep apnea (AHI)",
     "unit": "IAH, événements par heure",
-    "standard": "Les plages d’indice d’apnées-hypopnées (IAH) suivent les recommandations de la Société de pneumologie de langue française (SPLF, 2010). La HAS tient aussi compte de la somnolence pendant la journée pour apprécier la gravité.",
+    "standard": "Chez l’adulte, les recommandations de la Société de pneumologie de langue française (SPLF, 2010) évaluent la gravité d’après l’indice d’apnées-hypopnées (IAH) et la somnolence diurne. Le critère le plus sévère est retenu. Un IAH de 30 événements par heure ou plus relève de la plage sévère. Près du seuil de 15, faites interpréter votre résultat avec vos symptômes.",
     "bands": [
       {
         "id": "below-diagnosis",
@@ -1203,7 +1237,7 @@
       },
       {
         "title": "Évaluation clinique et économique des dispositifs médicaux et prestations associées pour prise en charge du syndrome d’apnées hypopnées obstructives du sommeil (SAHOS)",
-        "url": "https://www.has-sante.fr/jcms/c_1761818/fr/syndrome-d-apnees-hypopnees-obstructives-du-sommeil-sahos"
+        "url": "https://www.has-sante.fr/jcms/c_1761818/fr/evaluation-clinique-et-economique-des-dispositifs-medicaux-et-prestations-associees-pour-prise-en-charge-du-syndrome-dapnees-hypopnees-obstructives-du-sommeil-sahos"
       },
       {
         "title": "Guide du parcours de soins : surpoids et obésité de l’adulte",

@@ -13,7 +13,7 @@
   },
   "blood-glucose": {
     "name": "Glycémie et HbA1c",
-    "plain": "Une prise de sang à jeun mesure le glucose pour rechercher un diabète. Dans certaines situations, le médecin demande une mesure après une boisson au glucose. L’HbA1c indique la glycémie moyenne des 2 à 3 derniers mois et sert au suivi du diabète."
+    "plain": "En urgence, la glycémie se mesure immédiatement, par exemple au doigt, sans attendre d’être à jeun. Le dépistage du diabète chez l’adulte repose en général sur une prise de sang à jeun, parfois après une boisson au glucose. L’HbA1c reflète la glycémie moyenne des 2 à 3 derniers mois et sert au suivi."
   },
   "uric-acid": {
     "name": "Dosage de l’acide urique",
@@ -33,11 +33,11 @@
   },
   "d-dimer": {
     "name": "Dosage des D-dimères",
-    "plain": "Cette prise de sang indique si des caillots se forment et se défont dans le corps. Un résultat normal rend la présence d’un caillot très peu probable."
+    "plain": "Le médecin évalue d’abord la probabilité d’un caillot. Si elle est faible ou intermédiaire, un résultat négatif peut aider à l’écarter. Si elle est forte, l’imagerie est nécessaire sans attendre ce dosage."
   },
   "amylase-lipase": {
-    "name": "Dosage de l’amylase et de la lipase",
-    "plain": "Une prise de sang mesure des enzymes digestives fabriquées par le pancréas. Leur taux augmente fortement quand le pancréas est enflammé."
+    "name": "Dosage de la lipase sanguine",
+    "plain": "Une prise de sang mesure la lipase, une enzyme produite par le pancréas. Si la douleur est évocatrice, ce dosage aide à diagnostiquer une pancréatite aiguë."
   },
   "urine-routine": {
     "name": "Analyse d’urine",
@@ -49,7 +49,7 @@
   },
   "stool-test": {
     "name": "Analyse de selles et recherche de sang caché",
-    "plain": "Vous donnez un petit échantillon de selles. On y recherche du sang en quantité trop faible pour être visible et des signes d’infection."
+    "plain": "Selon le motif, le laboratoire recherche une infection ou du sang dans un échantillon de selles. En cas de sang visible, de changement récent du transit ou d’anémie ferriprive, consultez pour un bilan, même si un test de dépistage était négatif."
   },
   "throat-swab": {
     "name": "Prélèvement de gorge",
@@ -257,11 +257,11 @@
   },
   "hepatitis-serology": {
     "name": "Prise de sang pour les hépatites (sérologie)",
-    "plain": "On recherche dans le sang des antigènes ou des anticorps des virus de l’hépatite A, B, C, E et d’autres virus pour savoir de quelle hépatite il s’agit et si l’infection est récente ou ancienne."
+    "plain": "La prise de sang recherche des marqueurs adaptés au virus suspecté. Selon le résultat, il faut parfois rechercher le virus lui-même. Pour l’hépatite C, la recherche de l’ARN viral permet de savoir si l’infection est active."
   },
   "scrotal-ultrasound": {
     "name": "Échographie des testicules (échographie scrotale)",
-    "plain": "Elle montre la circulation du sang dans les testicules et le scrotum et permet de rechercher du liquide ou des boules."
+    "plain": "Elle montre la circulation du sang dans les testicules et le scrotum et permet de rechercher du liquide ou des boules. Si une torsion est suspectée, le Doppler ne doit pas retarder l’intervention."
   },
   "temporal-artery-ultrasound": {
     "name": "Échographie de l’artère temporale",

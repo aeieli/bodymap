@@ -33,14 +33,14 @@ export const vital: Dict['vital'] = {
     related: 'Maladies associées',
     viewerLabel: (name) => `Corps en 3D : où se manifestent les signes pour cette mesure (${name})`,
     feltIn: (where) => `Zone ressentie : ${where}`,
-    nothingFelt: 'Dans cette plage, on ne ressent généralement rien',
+    nothingFelt: 'Pas de zone particulière indiquée sur le corps',
     check: {
-      heading: 'Situez votre mesure selon les seuils du cabinet',
+      heading: 'Repères du cabinet pour l’adulte hors grossesse. Pendant la grossesse ou après l’accouchement, dès 160 mmHg en haut ou 110 mmHg en bas, appelez immédiatement la maternité ou le 15. Pour un enfant, demandez un avis pédiatrique.',
       top: 'Chiffre du haut (systolique)',
       bottom: 'Chiffre du bas (diastolique)',
-      result: '{reading} correspond à la plage « {band} »',
+      result: '{reading} correspond à la plage « {band} ». Dès 180 en haut ou 110 en bas, demandez un avis médical aujourd’hui. En cas de douleur thoracique, de difficulté à respirer ou de signe neurologique soudain, appelez le 15 ou le 112.',
       split: 'La catégorie la plus élevée des deux chiffres s’applique.',
-      invalid: 'Entrez des nombres entiers : de 60 à 300 en haut et de 30 à 200 en bas. Le chiffre du haut doit être le plus grand.',
+      invalid: 'Saisissez les deux valeurs entières affichées en mmHg, de 60 à 300 pour le chiffre du haut et de 30 à 200 pour celui du bas. Vérifiez leur ordre : le chiffre du haut doit être le plus grand.',
     },
   },
 };

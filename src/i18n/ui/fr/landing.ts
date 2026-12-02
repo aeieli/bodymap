@@ -52,7 +52,7 @@ export const landing: Dict['landing'] = {
     painIntro: 'Ouvrez une fiche pour voir une animation en 3D et trouver ce qui ressemble le plus à votre douleur.',
     nearbyTitle: 'Symptômes souvent associés',
     nearbyIntro: (symptom) => `En plus du symptôme « ${shortName(symptom)} », ces maladies provoquent souvent les signes suivants, du plus fréquent au moins fréquent.`,
-    emergencyTitle: 'Quand appeler immédiatement le 15 ou le 112 ?',
+    emergencyTitle: 'Signes d’urgence : appelez le 15 ou le 112 ou suivez l’orientation indiquée',
     emergencyEmpty: () => 'Si votre état s’aggrave brutalement ou si vous avez un doute sur la gravité, appelez le 15.',
     departmentsTitle: 'Qui contacter en France ?',
     departmentsMany: 'Commencez par votre médecin traitant pour les problèmes non urgents.',
@@ -89,12 +89,12 @@ export const landing: Dict['landing'] = {
       text: 'Un instrument entre dans le corps, par exemple un endoscope, un cathéter ou une aiguille. Votre médecin vous expliquera à l’avance comment vous préparer et quels sont les risques.',
     },
     noninvasive: {
-      label: 'Pas d’instrument introduit dans le corps',
-      text: 'Aucun instrument n’entre dans le corps au cours de cet examen. Les prises de sang, la pose d’électrodes et l’application de gel sur la peau ne comptent pas ici.',
+      label: 'Sans endoscope ni cathéter dans un organe',
+      text: 'Selon l’examen, une aiguille peut être utilisée, notamment pour une prise de sang ou une injection.',
     },
     radiation: {
-      label: 'Faible dose de rayonnement',
-      text: 'Vous recevez une faible dose de rayonnement. Si vous êtes enceinte ou pensez l’être, dites-le au médecin avant l’examen.',
+      label: 'Rayonnements ionisants',
+      text: 'La dose dépend de l’examen et de la technique utilisée. Si vous êtes enceinte ou pensez l’être, dites-le au médecin avant l’examen.',
     },
     noRadiation: {
       label: 'Sans rayonnement ionisant',
