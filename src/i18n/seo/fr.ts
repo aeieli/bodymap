@@ -1,3 +1,4 @@
+import care from '../../content/i18n/fr/care.json' with { type: 'json' };
 import type { DepartmentId } from '../../domain/departments';
 import type { Disease, Exam, PainType, Symptom, Vital } from '../../domain/types';
 import { shortName } from '../../lib/names';
@@ -14,7 +15,7 @@ const firstSentence = (text: string) => text.split(/(?<!\b[A-Z]\.)(?<=[.!?])\s+/
 const sentence = (text: string) => /[.!?]$/.test(text) ? text : `${text}.`;
 const fit = (...titles: string[]) => titles.find((title) => textLength(title) <= LOCALES.fr.titleMax) ?? titles.at(-1)!;
 const describe = (leads: readonly string[], ...details: readonly (readonly string[])[]) => descriptionFrom('fr', leads, ...details);
-const action = 'Faites-vous soigner aux urgences sans attendre.';
+const action = `Appelez le ${care.emergencyNumber} ou le 112 sans attendre.`;
 
 function examples(items: readonly string[], limit = 3): string[] {
   const shown = items.slice(0, limit);
@@ -53,7 +54,7 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
     ...(disease.urgency === 'emergency'
       ? [facts, examples(tests, 2).map((test) => `Examens possibles : ${test}.`)]
       : [examples(tests, 2).map((test) => `Examens possibles : ${test}.`), facts]),
-    ['Voyez quels signes surveiller et quand consulter un médecin.'],
+    ['Voyez quand prendre contact avec votre médecin traitant.'],
     ['La fiche indique aussi où les symptômes peuvent se manifester et quels examens les médecins utilisent.'],
   );
 }
@@ -128,10 +129,10 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
     return 'Sang dans les urines : des calculs rénaux sont possibles. Une hépatite virale aiguë peut les rendre brun foncé. Une infection urinaire peut les rendre troubles.';
   }
   if (symptom.id === 'gi-bleeding') {
-    return 'Vomissements de sang ou selles noires : un ulcère peut saigner. Allez aux urgences sans attendre. Une diverticulite peut donner du sang dans les selles.';
+    return 'Vomissements de sang ou selles noires : un ulcère peut saigner. Appelez le 15 ou le 112. Une diverticulite peut donner du sang dans les selles.';
   }
   if (symptom.id === 'chest-pain') {
-    return 'Mal à la poitrine, soudain ou persistant ? Allez aux urgences sans attendre. Causes possibles : infarctus, dissection aortique ou embolie pulmonaire.';
+    return 'Mal à la poitrine, soudain ou persistant ? Appelez le 15 ou le 112. Causes possibles : infarctus, dissection aortique ou embolie pulmonaire.';
   }
   const name = symptomName(symptom);
   const causes = examples(diseases.map((disease) => label(disease.name)).filter((cause) => cause !== label(name)), 2);
@@ -141,28 +142,28 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
   ];
   if (diseases[0]?.urgency === 'emergency') {
     const urgent = symptom.id === 'slurred-speech'
-      ? 'Allez aux urgences sans attendre si vous avez soudain du mal à articuler.'
+      ? 'Appelez le 15 ou le 112 si vous avez soudain du mal à articuler.'
       : diseases[1]?.urgency === 'emergency'
-      ? 'Au moindre signe d’alerte, allez aux urgences sans attendre.'
-      : 'En cas de signe d’urgence, allez aux urgences sans attendre.';
+      ? 'Au moindre signe d’alerte, appelez le 15 ou le 112.'
+      : 'En cas de signe d’urgence, appelez le 15 ou le 112.';
     return describe(
       [...leads.map((lead) => `${lead} ${urgent}`),
         `${name} : quels signes doivent vous inquiéter et que vérifie le médecin ? ${urgent}`],
       ['Voyez aussi les examens possibles.', 'La fiche indique les signes à surveiller.'],
     );
   }
-  const clinics = departments.filter((id) => id !== 'emergency').map((id) => label(terms.departments[id]));
+  const hasFamilyDoctor = departments.includes('general-practice');
   return describe(leads,
-    [...examples(clinics, 2).map((clinic) => `Services à consulter : ${clinic}.`), 'Voyez quel médecin consulter.'],
+    [hasFamilyDoctor ? 'Commencez par votre médecin traitant.' : 'Voyez qui contacter en France.'],
     [diseases.some((disease) => disease.redFlags.length)
-      ? 'Repérez les signes qui imposent d’aller aux urgences sans attendre.'
+      ? 'Repérez les signes qui imposent d’appeler le 15 ou le 112.'
       : 'Voyez quand prendre rendez-vous avec un médecin.'],
     ['Voyez les examens possibles.', 'La fiche indique les examens que le médecin peut prescrire.'],
     ['Repérez les signes à surveiller.']);
 }
 
 const DOCTORS: Partial<Record<DepartmentId, string>> = {
-  'general-practice': 'un médecin généraliste',
+  'general-practice': 'son médecin traitant',
   cardiology: 'un cardiologue',
   respiratory: 'un pneumologue',
   gastroenterology: 'un gastro-entérologue',
@@ -171,14 +172,13 @@ const DOCTORS: Partial<Record<DepartmentId, string>> = {
   nephrology: 'un néphrologue',
   hematology: 'un hématologue',
   rheumatology: 'un rhumatologue',
-  'general-surgery': 'un chirurgien généraliste',
+  'general-surgery': 'un chirurgien digestif',
   'hepatobiliary-surgery': 'un chirurgien hépatobiliaire',
   'vascular-surgery': 'un chirurgien vasculaire',
   urology: 'un urologue',
   orthopedics: 'un orthopédiste',
-  'spine-surgery': 'un chirurgien du dos',
-  'pain-management': 'un spécialiste de la douleur',
-  rehabilitation: 'un médecin de réadaptation',
+  'spine-surgery': 'un chirurgien du rachis',
+  rehabilitation: 'un médecin de médecine physique et réadaptation',
   dermatology: 'un dermatologue',
   gynecology: 'un gynécologue',
   ophthalmology: 'un ophtalmologue',
@@ -187,11 +187,15 @@ const DOCTORS: Partial<Record<DepartmentId, string>> = {
 
 function departmentHeading(id: DepartmentId): string {
   const name = shortName(terms.departments[id]);
-  return id === 'emergency' ? 'Quand aller aux urgences ?' : fit(`${name} : que traite ce service ?`, name);
+  if (id === 'emergency') return 'Urgences en France : quand appeler le 15 ?';
+  if (id === 'fever-clinic') return 'Fièvre en France : qui contacter ?';
+  if (id === 'general-practice') return 'Médecin traitant : quand le contacter ?';
+  return fit(`${name} : quelles prises en charge ?`, name);
 }
 
 function departmentTitle(id: DepartmentId): string {
   const doctor = DOCTORS[id];
+  if (id === 'pain-management') return 'Centre de la douleur chronique : comment y accéder ?';
   return doctor ? fit(`Quand consulter ${doctor} ?`, departmentHeading(id)) : departmentHeading(id);
 }
 
@@ -202,7 +206,7 @@ function departmentDescription(id: DepartmentId, diseases: readonly Disease[], s
       `${name} : découvrez les maladies et les symptômes pris en charge dans ce service.`],
     examples(symptoms.map((symptom) => label(symptom.name)), 2).map((sign) => `Symptômes fréquents : ${sign}.`),
     examples(exams.map((exam) => label(exam.name)), 2).map((test) => `Examens courants : ${test}.`),
-    [id === 'emergency' ? 'Voyez quand appeler les secours.' : 'Voyez quand consulter ou quand aller directement aux urgences.'],
+    [id === 'emergency' ? 'Voyez quand appeler le 15 ou le 112.' : 'Votre médecin traitant peut vous orienter.'],
     ['La fiche indique aussi les examens que l’équipe peut proposer selon vos symptômes.'],
   );
 }
@@ -225,7 +229,7 @@ function examTitle(exam: Exam): string {
 const EXAM_LEADS: Partial<Record<string, string>> = {
   'head-cta': 'Un angioscanner de la tête et du cou utilise un produit de contraste pour repérer un anévrisme ou un rétrécissement des vaisseaux.',
   'hepatitis-serology': 'La prise de sang recherche des antigènes ou des anticorps pour savoir quel virus de l’hépatite est présent et si l’infection est récente.',
-  'office-bp': 'On mesure votre tension au cabinet et à domicile sur plusieurs jours. La moyenne aide à savoir si vous faites de l’hypertension.',
+  'office-bp': 'Si votre tension est élevée au cabinet, votre médecin peut la vérifier à domicile par la règle des 3 ou avec une mesure sur 24 heures.',
   'exercise-ecg': 'Pendant une épreuve d’effort, un ECG enregistre l’activité de votre cœur pendant que vous pédalez ou marchez sur un tapis roulant.',
   gastroscopy: 'Pour une gastroscopie, le médecin examine l’œsophage, l’estomac et le duodénum à l’aide d’un tube souple muni d’une caméra.',
   'lumbar-puncture': 'Lors d’une ponction lombaire, une aiguille fine prélève du liquide dans le bas du dos pour rechercher du sang ou une infection.',

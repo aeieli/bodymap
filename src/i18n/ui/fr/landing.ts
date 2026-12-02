@@ -6,7 +6,7 @@ const list = (items: readonly string[]) => and.format(items);
 const labels = (items: readonly string[]) => items.join(', ');
 const names = (items: readonly string[]) => list(items.map(shortName));
 const conditions = (n: number) => n === 1 ? '1 maladie' : `${n} maladies`;
-const emergencyEmpty = 'Pour ces maladies, le site ne liste aucun signe qui impose d’appeler les secours immédiatement. Si votre état s’aggrave brutalement ou vous inquiète, vous pouvez aller directement aux urgences.';
+const emergencyEmpty = 'Si votre état s’aggrave brutalement ou si vous avez un doute sur la gravité, appelez le 15.';
 
 export const landing: Dict['landing'] = {
   list,
@@ -52,35 +52,35 @@ export const landing: Dict['landing'] = {
     painIntro: 'Ouvrez une fiche pour voir une animation en 3D et trouver ce qui ressemble le plus à votre douleur.',
     nearbyTitle: 'Symptômes souvent associés',
     nearbyIntro: (symptom) => `En plus du symptôme « ${shortName(symptom)} », ces maladies provoquent souvent les signes suivants, du plus fréquent au moins fréquent.`,
-    emergencyTitle: 'Quand aller aux urgences sans attendre ?',
-    emergencyEmpty: () => 'Pour ces maladies, le site ne liste aucun signe qui impose d’appeler les secours immédiatement. Si votre état s’aggrave soudainement et fortement, ou si vous sentez que quelque chose ne va pas, vous pouvez aller directement aux urgences.',
-    departmentsTitle: 'Quel service consulter ?',
-    departmentsMany: 'Les services qui prennent en charge le plus de ces maladies apparaissent d’abord',
+    emergencyTitle: 'Quand appeler immédiatement le 15 ou le 112 ?',
+    emergencyEmpty: () => 'Si votre état s’aggrave brutalement ou si vous avez un doute sur la gravité, appelez le 15.',
+    departmentsTitle: 'Qui contacter en France ?',
+    departmentsMany: 'Commencez par votre médecin traitant pour les problèmes non urgents.',
     departmentsOne: (items) => `Ordre habituel pour cette maladie : ${names(items)}`,
     ctaTitle: 'Affinez votre recherche de symptômes',
     ctaNote: 'Indiquez le type de douleur et les autres gênes pour voir les causes qui correspondent le mieux',
-    soonTitle: 'Consultez aujourd’hui ou demain si vous remarquez l’un de ces signes',
-    safetySources: 'Les signes d’urgence sans nom de maladie renvoient à des causes que le site ne couvre pas encore. Sources (principalement en anglais) : ',
+    soonTitle: 'Contactez votre médecin traitant rapidement si vous remarquez l’un de ces signes',
+    safetySources: 'Les signes d’urgence sans nom de maladie renvoient à des causes que le site ne couvre pas encore. Sources : ',
   },
   department: {
     role: {
       first: 'À consulter en premier',
-      'after-emergency': 'Spécialiste à voir après les urgences',
-      alternative: 'Autre service possible',
-      'when-severe': 'À consulter si la douleur est forte',
+      'after-emergency': 'Spécialité mobilisée après l’appel au SAMU',
+      alternative: 'Spécialité qui peut intervenir',
+      'when-severe': 'En cas de signe d’urgence, appelez le 15',
     },
     ledeOne: (total, items) =>
       `Sur les ${total} maladies fréquentes présentées ici, une seule fiche oriente vers ce service : ${names(items)}. Le service prend aussi en charge d’autres maladies qui ne figurent pas encore sur le site.`,
     ledeMany: (total, n, firsts) =>
-      `Ce service prend en charge ${n} des ${total} maladies fréquentes du site. C’est le premier choix pour ${firsts} d’entre elles.`,
+      `Ce service peut intervenir pour ${n} des ${total} maladies du site.${firsts ? ` C’est le premier contact indiqué pour ${firsts}.` : ""}`,
     order: (departments) => `Ordre de consultation : ${departments.join(' → ')}`,
     diseasesTitle: (department) => `${department} : maladies fréquentes`,
     examsTitle: 'Examens fréquents',
-    emergencyTitle: 'Appelez les secours immédiatement si vous remarquez l’un de ces signes',
-    skipClinicTitle: 'Allez directement aux urgences si vous remarquez l’un de ces signes',
+    emergencyTitle: 'Appelez le 15 ou le 112 immédiatement si vous remarquez l’un de ces signes',
+    skipClinicTitle: 'Appelez le 15 ou le 112 si vous remarquez l’un de ces signes',
     emergencyEmpty,
-    alongsideTitle: 'Autres services qui prennent en charge ces maladies',
-    emergencyLink: 'Ce que prennent en charge les urgences',
+    alongsideTitle: 'Autres services qui peuvent intervenir',
+    emergencyLink: 'Quand appeler le SAMU',
   },
   exam: {
     crumb: 'Examens',

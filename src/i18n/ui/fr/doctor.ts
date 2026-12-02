@@ -1,9 +1,9 @@
 import type { Dict } from '../types';
 
 export const doctor: Dict['doctor'] = {
-  emergencyTitle: 'Quand faut-il aller aux urgences sans attendre ?',
-  soonTitle: 'Consultez aujourd’hui ou demain si vous remarquez l’un de ces signes',
-  emergencyEmpty: 'Pour ces maladies, le site ne liste aucun signe qui impose d’appeler les secours immédiatement. Si votre état s’aggrave soudainement et fortement, ou si vous sentez que quelque chose ne va pas, vous pouvez aller directement aux urgences.',
+  emergencyTitle: 'Quand appeler immédiatement le 15 ou le 112 ?',
+  soonTitle: 'Contactez votre médecin traitant rapidement si vous remarquez l’un de ces signes',
+  emergencyEmpty: 'Si votre état s’aggrave brutalement ou si vous avez un doute sur la gravité, appelez le 15.',
   general: {
     note: 'Le site ne couvre pas encore de maladie dont c’est le principal type de douleur. Les signes ci-dessous valent pour toute douleur.',
     emergency: [
@@ -19,7 +19,7 @@ export const doctor: Dict['doctor'] = {
       'Douleur qui ne s’améliore pas après quelques jours, ou qui continue de s’aggraver',
       'Douleur accompagnée de fièvre',
       'Douleur qui vous réveille la nuit',
-      'Si votre peau est rouge, chaude, gonflée et douloureuse, consultez aujourd’hui. Si la rougeur s’étend ou si vous avez de la fièvre, faites-vous soigner sans attendre.',
+      'Si votre peau est rouge, chaude, gonflée et douloureuse, consultez aujourd’hui. Si la rougeur s’étend ou s’accompagne de fièvre, appelez le 15 pour être orienté sans attendre.',
     ],
   },
 };

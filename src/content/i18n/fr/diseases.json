@@ -8,20 +8,32 @@
     "signs": [
       "La plupart des gens ne ressentent rien du tout ; seul un contrôle de la tension artérielle le montrera",
       "Quelques personnes ont des maux de tête ou une vision floue, et parfois des douleurs thoraciques.",
-      "La tension est élevée si elle atteint 140/90 mmHg ou plus lors d’une mesure par un professionnel en cabinet, à l’hôpital ou en pharmacie, ou 135/85 ou plus lors d’une mesure chez vous",
-      "Si vous avez plus de 40 ans et que votre tension artérielle n’a pas été vérifiée depuis plus de 5 ans, faites-la vérifier."
+      "Au cabinet, une tension qui reste à 140 mmHg ou plus pour le chiffre du haut ou à 90 mmHg ou plus pour celui du bas évoque une hypertension. Pour la confirmer à domicile, faites 3 mesures le matin et 3 le soir, 3 jours de suite. Le seuil est de 135 mmHg pour le chiffre du haut ou de 85 mmHg pour celui du bas, en moyenne.",
+      "Faites contrôler régulièrement votre tension, par exemple chez votre médecin traitant ou en pharmacie. L’Assurance Maladie conseille une mesure au moins une fois par an."
     ],
     "redFlags": [
-      "Pression artérielle supérieure à 180/120 mmHg accompagnée de douleurs thoraciques, d’essoufflement ou de maux de dos",
-      "Tension artérielle supérieure à 180/120 accompagnée d’un engourdissement ou d’une faiblesse des mains ou des pieds, d’un changement soudain de la vision ou de difficultés à parler",
-      "Tension artérielle supérieure à 180/120 accompagnée d’un mal de tête inhabituellement intense, de nausées et de vomissements, d’agitation, de confusion ou de crises épileptiques, avec ou sans convulsions"
+      "Tension élevée avec douleur à la poitrine ou au dos, ou avec un essoufflement",
+      "Tension élevée avec engourdissement ou faiblesse soudaine, changement soudain de la vue ou difficulté à parler",
+      "Tension élevée avec un mal de tête inhabituellement intense, des nausées et vomissements, une agitation, une confusion ou une crise épileptique, avec ou sans convulsions"
     ],
     "seeDoctorSoon": [
-      "Tension artérielle supérieure à 180/120 mais vous vous sentez bien : reposez-vous au moins 1 minute et reprenez la mesure ; si elle est toujours aussi élevée, contactez votre médecin dès que possible pour adapter votre traitement",
+      "Le chiffre du haut atteint 180 mmHg ou celui du bas 110 mmHg et vous vous sentez bien : demandez un avis médical le jour même. Si votre médecin traitant est injoignable, appelez le 15. En cas de signe d’urgence, appelez le 15 ou le 112 sans attendre ni reprendre la mesure.",
       "Maux de tête fréquents ou vision floue",
-      "Douleur thoracique qui va et vient"
+      "Douleur thoracique qui revient : en cas de doute sur sa gravité, appelez le 15."
     ],
     "sources": [
+      {
+        "title": "Définition et causes de l’hypertension artérielle",
+        "url": "https://www.ameli.fr/assure/sante/themes/hypertension-arterielle-hta/definition-facteurs-favorisants"
+      },
+      {
+        "title": "Symptômes et diagnostic de l’hypertension artérielle",
+        "url": "https://www.ameli.fr/assure/sante/themes/hypertension-arterielle-hta/symptomes-diagnostic"
+      },
+      {
+        "title": "Prise en charge de l’hypertension artérielle de l’adulte",
+        "url": "https://www.has-sante.fr/jcms/c_2059286/fr/prise-en-charge-de-l-hypertension-arterielle-de-l-adulte"
+      },
       {
         "title": "NHS: High blood pressure (hypertension)",
         "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
@@ -29,10 +41,6 @@
       {
         "title": "MSD Manual Consumer Version: High Blood Pressure",
         "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure"
-      },
-      {
-        "title": "American Heart Association: Hypertensive crisis, when you should call 911 for high blood pressure",
-        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/hypertensive-crisis-when-you-should-call-911-for-high-blood-pressure"
       }
     ],
     "msd": {
@@ -42,9 +50,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "cardiology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "cardiology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "office-bp",
@@ -66,22 +79,34 @@
       "Une oppression soudaine dans la poitrine, une sensation de serrement ou de pression, ou une douleur sourde",
       "La douleur peut également être ressentie au niveau du cou, de la mâchoire, de l’épaule ou du bras.",
       "En général déclenchée par l’effort, le stress, une émotion forte ou le froid, même si parfois il n’y a pas de déclencheur évident",
-      "Une crise dure en général moins de 10 minutes et s’arrête après quelques minutes de repos ou après la prise de votre médicament contre l’angine de poitrine (trinitrine, aussi appelée nitroglycérine)",
+      "Dans l’angine de poitrine stable, la douleur se calme généralement en quelques minutes au repos ou après la trinitrine (par exemple Natispray) si elle vous a été prescrite.",
       "Pendant une crise, vous pouvez avoir la nausée, être essoufflé, avoir des étourdissements ou transpirer"
     ],
     "redFlags": [
-      "Un médecin vous a diagnostiqué une angine de poitrine et la douleur thoracique ne passe pas avec le repos ou le médicament (ne prenez pas le volant vous-même pour aller à l’hôpital)",
-      "Vous prenez de la trinitrine (nitroglycérine) : la première dose ne fait pas effet, vous prenez une deuxième dose 5 minutes plus tard et vous avez encore des symptômes 5 minutes après cette deuxième dose",
+      "La douleur thoracique persiste au repos ou malgré le traitement prescrit. Appelez le 15 ou le 112. Ne prenez pas le volant.",
+      "Si Natispray 0,15 mg/dose vous a été prescrit pour une crise habituelle, suivez votre ordonnance et la notice. Appelez le 15 si la douleur persiste au-delà de 5 minutes malgré deux pulvérisations espacées de 3 minutes, ou immédiatement si elle s’aggrave. En cas de douleur inhabituelle ou au repos, appelez sans attendre la deuxième pulvérisation.",
       "Douleur ou gêne soudaine dans la poitrine, qui ne passe pas et qui serre, appuie, brûle ou ressemble à une indigestion",
       "Douleur thoracique qui se propage au bras gauche ou droit, au cou, à la mâchoire, à l’épaule, au haut du ventre ou au dos",
       "Douleur thoracique accompagnée de transpiration, de nausées, d’étourdissements ou d’essoufflement",
       "Un médecin vous a diagnostiqué une angine de poitrine, mais les crises sont plus fortes, plus fréquentes ou plus longues qu’avant, ou surviennent au repos"
     ],
     "seeDoctorSoon": [
-      "Vous pensez que vous pourriez souffrir d’angine de poitrine",
+      "Une nouvelle douleur qui se déclenche à l’effort puis disparaît au repos : contactez votre médecin traitant dans la journée. En cas de doute sur la gravité, appelez le 15.",
       "Douleurs thoraciques ou autres symptômes d’angine de poitrine qui vont et viennent"
     ],
     "sources": [
+      {
+        "title": "Angine de poitrine : définition, causes et fréquence",
+        "url": "https://www.ameli.fr/assure/sante/themes/angine-de-poitrine-angor/definition-causes-frequence-angine-poitrine"
+      },
+      {
+        "title": "Rappel du lot 24005T de Natispray 0,15 mg/dose : les patients sont invités à rapporter leur flacon en pharmacie pour échange",
+        "url": "https://ansm.sante.fr/actualites/impression/5440"
+      },
+      {
+        "title": "NATISPRAY 0,15 mg/dose, solution pour pulvérisation buccale",
+        "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60259242/extrait"
+      },
       {
         "title": "NHS: Angina",
         "url": "https://www.nhs.uk/conditions/angina/"
@@ -106,9 +131,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "cardiology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "cardiology",
+          "access": "referral"
+        }
+      ],
+      "timeframe": "Dans la journée"
     },
     "exams": [
       "ecg",
@@ -121,7 +152,7 @@
   "myocardial-infarction": {
     "name": "Crise cardiaque (infarctus aigu du myocarde)",
     "symptomNotes": {
-      "chest-pain": "Sensation d’un poids lourd qui appuie au centre de la poitrine ; plus forte et plus longue que dans l’angine de poitrine, et non soulagée par le repos ni par la trinitrine (nitroglycérine)",
+      "chest-pain": "Sensation d’un poids lourd qui appuie au centre de la poitrine ; plus forte et plus longue que dans l’angine de poitrine, et non soulagée par le repos ni par la trinitrine prescrite",
       "arm-hand-pain": "Se propage généralement au bras gauche, parfois au bras droit",
       "face-pain": "Peut se propager au cou et à la mâchoire",
       "upper-back-pain": "Peut se propager au dos",
@@ -130,22 +161,31 @@
     "signs": [
       "Une sensation au centre de la poitrine comme si quelque chose de lourd appuyait dessus ou la serrait",
       "La douleur peut se propager aux bras (généralement le gauche, parfois le droit), au cou, à la mâchoire ou au dos ; parfois, seuls ces endroits font mal et la poitrine ne fait pas mal",
-      "Plus forte et plus longue que dans l’angine de poitrine, et non soulagée par le repos ni par la trinitrine (nitroglycérine)",
+      "Plus forte et plus longue que dans l’angine de poitrine, et non soulagée par le repos ni par la trinitrine prescrite",
       "S’accompagne souvent d’essoufflement, de sueurs, de nausées et de vomissements ; certaines personnes la ressentent comme une indigestion, avec une brûlure ou une sensation de poids dans la poitrine",
-      "Environ un tiers des personnes ne ressentent aucune douleur thoracique ; les personnes âgées peuvent principalement se sentir essoufflées et les femmes présentent souvent des symptômes moins typiques"
+      "Environ un tiers des personnes ne ressentent aucune douleur thoracique ; les personnes âgées peuvent principalement se sentir essoufflées et les femmes présentent souvent des symptômes moins typiques",
+      "Après l’hospitalisation, le suivi peut associer un cardiologue et un programme de réadaptation cardiaque."
     ],
     "redFlags": [
-      "Douleur à la poitrine qui serre ou qui comprime (appelez les secours immédiatement ; ne prenez pas le volant vous-même pour aller à l’hôpital)",
+      "Douleur à la poitrine qui serre ou qui comprime. Appelez immédiatement le 15 ou le 112. Ne prenez pas le volant.",
       "Douleur thoracique qui se propage aux bras, au cou ou à la mâchoire",
       "Grande difficulté à respirer : la personne halète, s’étouffe ou n’arrive pas à parler",
       "Lèvres ou peau pâles, bleues ou grises",
-      "La personne s’effondre, on n’arrive pas à la réveiller ou elle ne réagit pas normalement ; si elle ne respire pas normalement, commencez immédiatement la réanimation cardio-pulmonaire",
+      "La personne s’effondre, ne se réveille pas ou ne réagit pas normalement. Appelez le 15 ou le 112. Si elle ne respire pas normalement, commencez immédiatement un massage cardiaque et suivez les consignes des secours.",
       "Essoufflement soudain, plus fort que d’habitude",
       "Douleur thoracique accompagnée de nausées ou de vomissements",
       "Douleur à la poitrine avec l’impression que le cœur bat très vite, très lentement, saute des battements ou palpite"
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Définition et facteurs favorisants de l’infarctus du myocarde",
+        "url": "https://www.ameli.fr/assure/sante/themes/infarctus-myocarde/definition-survenue-facteurs-favorisants"
+      },
+      {
+        "title": "Reconnaître un infarctus (ou crise cardiaque) et agir au plus vite",
+        "url": "https://www.ameli.fr/assure/sante/themes/infarctus-myocarde/reconnaitre-infarctus-agir"
+      },
       {
         "title": "NHS: Heart attack symptoms",
         "url": "https://www.nhs.uk/conditions/heart-attack/symptoms/"
@@ -166,12 +206,12 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "cardiology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -202,11 +242,15 @@
       "Un rythme cardiaque rapide ou irrégulier avec un mal de tête intense, une faiblesse ou un engourdissement d’un côté du visage ou du corps, une vision floue ou une perte de la vue, une confusion ou des difficultés à parler (accident vasculaire cérébral possible)"
     ],
     "seeDoctorSoon": [
-      "Vous pensez souffrir de fibrillation auriculaire",
+      "Vous remarquez un pouls nouvellement irrégulier ou votre appareil signale une fibrillation auriculaire. Contactez votre médecin traitant dans la journée.",
       "Palpitations qui reviennent sans cesse ou s’aggravent",
       "Vous avez reçu un diagnostic de fibrillation auriculaire mais vos symptômes ne se sont pas améliorés avec le traitement."
     ],
     "sources": [
+      {
+        "title": "Fibrillation auriculaire ou fibrillation atriale",
+        "url": "https://www.ameli.fr/assure/sante/themes/fibrillation-auriculaire-atriale"
+      },
       {
         "title": "NHS: Atrial fibrillation",
         "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
@@ -223,9 +267,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "cardiology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "cardiology",
+          "access": "referral"
+        }
+      ],
+      "timeframe": "Dans la journée"
     },
     "exams": [
       "ecg",
@@ -246,7 +296,8 @@
       "La douleur se situe généralement derrière le sternum et peut également se situer dans le dos, entre les omoplates.",
       "La douleur se déplace à mesure que la déchirure se propage et peut atteindre le cou, les bras, le ventre ou le bas du dos.",
       "Vous pouvez vous évanouir, vous sentir étourdi ou essoufflé, ou présenter des symptômes semblables à ceux d’un accident vasculaire cérébral ; un médecin peut constater que la tension artérielle diffère entre vos bras gauche et droit",
-      "Plus fréquente chez les personnes qui ont une hypertension artérielle (plus des deux tiers des patients en ont une), les personnes de 40 à 70 ans, les hommes et les personnes atteintes d’une maladie du tissu conjonctif comme le syndrome de Marfan"
+      "Plus fréquente chez les personnes qui ont une hypertension artérielle (plus des deux tiers des patients en ont une), les personnes de 40 à 70 ans, les hommes et les personnes atteintes d’une maladie du tissu conjonctif comme le syndrome de Marfan",
+      "Le SAMU oriente vers l’équipe hospitalière adaptée. Une équipe de chirurgie cardiaque ou vasculaire peut intervenir selon la partie de l’aorte touchée."
     ],
     "redFlags": [
       "Douleur soudaine et intense dans la poitrine ou le dos, comme une déchirure ou un coup de couteau",
@@ -270,12 +321,12 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "vascular-surgery",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -295,17 +346,25 @@
     },
     "signs": [
       "Douleur pulsatile dans une jambe (rarement les deux), en général au mollet ou à la cuisse",
-      "Gonflement dans la même jambe",
+      "Gonflement dans la même jambe.",
       "La peau autour de la zone douloureuse devient rouge, bleuâtre ou plus foncée (plus difficile à voir sur une peau foncée) et les veines gonflent.",
-      "Plus probable si vous : avez plus de 60 ans, êtes en surpoids, fumez, êtes hospitalisé ou avez récemment été hospitalisé ou opéré, êtes alité depuis plus de 3 jours, faites un trajet de plus de 4 heures en avion, en train ou en voiture, êtes enceinte ou avez accouché au cours des 6 dernières semaines, ou prenez une pilule contraceptive ou un traitement hormonal substitutif contenant des œstrogènes"
+      "Le risque augmente notamment après une opération, une hospitalisation ou une immobilisation prolongée, lors d’un voyage de plus de 4 heures, pendant la grossesse et après l’accouchement, ou avec certains traitements contenant des œstrogènes. L’âge, le surpoids et le tabac augmentent aussi le risque."
     ],
     "redFlags": [
       "Essoufflement ou douleur thoracique, avec une jambe douloureuse et gonflée : le caillot a pu migrer jusqu’aux poumons (embolie pulmonaire), ce qui peut mettre la vie en danger"
     ],
     "seeDoctorSoon": [
-      "Vous pensez avoir un caillot de sang dans la jambe"
+      "Vous pensez avoir une phlébite. Contactez votre médecin traitant dans la journée. Il peut vous orienter pour un écho-Doppler chez un médecin vasculaire."
     ],
     "sources": [
+      {
+        "title": "Phlébite : définition et facteurs favorisants",
+        "url": "https://www.ameli.fr/assure/sante/themes/phlebite/definition-facteurs-favorisants"
+      },
+      {
+        "title": "Prévenir la phlébite",
+        "url": "https://www.ameli.fr/assure/sante/themes/phlebite/prevention"
+      },
       {
         "title": "NHS: Deep vein thrombosis (DVT)",
         "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
@@ -322,9 +381,10 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "vascular-surgery"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [],
+      "timeframe": "Dans la journée"
     },
     "exams": [
       "d-dimer",
@@ -342,18 +402,27 @@
       "Nez bouché ou qui coule, éternuements, mal de gorge, voix rauque, toux",
       "Les symptômes apparaissent progressivement sur deux ou trois jours et touchent principalement le nez et la gorge.",
       "Vous pouvez avoir de la fièvre, des douleurs musculaires, une perte du goût ou de l’odorat et une sensation de pression dans les oreilles et le visage.",
-      "S’améliore en général en 1 à 2 semaines ; la grippe arrive vite (en quelques heures) et vous rend trop malade pour continuer vos activités habituelles"
+      "Le rhume guérit généralement tout seul. La grippe commence souvent plus brusquement et peut vous empêcher de poursuivre vos activités habituelles.",
+      "Demandez conseil en pharmacie si les symptômes vous gênent. Contactez votre médecin traitant si le rhume persiste ou s’aggrave."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Une fièvre qui dure plus de 3 jours",
-      "Les symptômes s’aggravent ou ne se sont pas améliorés après 10 jours",
-      "Une température très élevée ou une sensation de chaud et de froid accompagnée de frissons",
-      "Essoufflement ou douleur thoracique",
+      "Une fièvre qui dure plus de 48 heures sans amélioration",
+      "Les symptômes s’aggravent, ou ne s’améliorent pas après 15 à 20 jours",
+      "Une température supérieure à 38,5 °C ou des frissons importants",
+      "Douleur thoracique ou essoufflement : appelez le 15 si le symptôme est soudain, marqué ou persiste.",
       "Une toux qui dure plus de 3 semaines",
       "Vous avez du diabète, une maladie chronique du cœur, des poumons ou des reins, ou des défenses immunitaires affaiblies (par exemple pendant une chimiothérapie)"
     ],
     "sources": [
+      {
+        "title": "Rhinopharyngite de l’adulte",
+        "url": "https://www.ameli.fr/assure/sante/themes/rhinopharyngite-adulte"
+      },
+      {
+        "title": "Rhinopharyngite ou rhume de l’adulte : que faire et quand consulter ?",
+        "url": "https://www.ameli.fr/assure/sante/themes/rhinopharyngite-adulte/que-faire-quand-consulter"
+      },
       {
         "title": "NHS: Common cold",
         "url": "https://www.nhs.uk/conditions/common-cold/"
@@ -370,18 +439,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "general-practice"
+        "service": "pharmacist"
       },
       "specialties": [
         {
-          "department": "respiratory",
-          "access": "direct"
-        },
-        {
-          "department": "fever-clinic",
+          "department": "general-practice",
           "access": "direct"
         }
-      ]
+      ],
+      "timeframe": "Si vous avez besoin de conseils"
     },
     "exams": [
       "physical-exam"
@@ -396,7 +462,7 @@
       "confusion": "Chez les personnes âgées, une confusion apparaît souvent brutalement"
     },
     "signs": [
-      "Une toux, souvent avec des crachats jaunes ou verts",
+      "Une toux, souvent avec des crachats jaunes ou verts.",
       "Fièvre et essoufflement ; votre respiration peut sembler sifflante",
       "Douleur thoracique qui va et vient, ou apparaît lorsque vous inspirez ou toussez",
       "Courbatures dans tout le corps, fatigue extrême, perte d’appétit",
@@ -412,10 +478,18 @@
     "seeDoctorSoon": [
       "Ramener des glaires jaunes ou vertes en toussant",
       "Douleur thoracique qui va et vient, ou qui apparaît lorsque vous respirez ou toussez",
-      "Se sentir essoufflé",
-      "Aucune amélioration après 2 à 3 jours de prise d’antibiotiques à domicile"
+      "Un essoufflement inhabituel. S’il devient difficile de respirer, appelez le 15 ou le 112.",
+      "Vous ne vous améliorez pas après 2 à 3 jours d’antibiotiques ou vous vous sentez plus mal."
     ],
     "sources": [
+      {
+        "title": "Pneumonie ou pneumopathie bactérienne",
+        "url": "https://www.ameli.fr/assure/sante/themes/pneumonie"
+      },
+      {
+        "title": "Traitement de la pneumopathie bactérienne",
+        "url": "https://www.ameli.fr/assure/sante/themes/pneumonie/traitement"
+      },
       {
         "title": "NHS: Pneumonia",
         "url": "https://www.nhs.uk/conditions/pneumonia/"
@@ -432,14 +506,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "respiratory"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "fever-clinic",
-          "access": "direct"
+          "department": "respiratory",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Dans la journée"
     },
     "exams": [
       "physical-exam",
@@ -455,21 +530,33 @@
     },
     "signs": [
       "Une respiration sifflante (un sifflement lorsque vous respirez), une toux, un essoufflement, une oppression thoracique",
-      "Les symptômes vont et viennent et peuvent s’aggraver la nuit et tôt le matin",
+      "Les symptômes vont et viennent et peuvent s’aggraver la nuit et tôt le matin.",
       "Déclencheurs : exercice, forte pollution atmosphérique, air froid et allergènes tels que le pollen, la poussière, les moisissures et les animaux ; les infections et la fumée peuvent également le déclencher",
       "Débute en général dans l’enfance, mais peut apparaître à tout âge"
     ],
     "redFlags": [
       "À n’importe quel moment d’une crise d’asthme, vous vous sentez plus mal",
-      "Votre inhalateur de secours, utilisé comme l’indique votre médecin ou votre plan d’action contre l’asthme, ne vous soulage pas. Si la crise s’aggrave, appelez le numéro d’urgence sans attendre d’avoir pris le nombre maximal de bouffées",
+      "Votre inhalateur de secours, par exemple un inhalateur de salbutamol s’il vous a été prescrit, ne vous soulage pas malgré les prises prévues dans votre plan d’action. Appelez le 15 ou le 112. En cas d’aggravation ou d’étouffement, appelez tout de suite, sans attendre d’autres bouffées.",
       "Vous faites une crise d’asthme et n’avez pas votre inhalateur avec vous"
     ],
     "seeDoctorSoon": [
-      "Après une crise d’asthme, consultez un médecin dans les 2 jours, même si vous vous sentez mieux",
+      "Après une crise, recontactez rapidement votre médecin traitant, même si vous vous sentez mieux.",
       "Vous présentez des symptômes d’asthme ou le traitement ne fonctionne pas et vous avez de plus en plus souvent besoin de votre inhalateur.",
       "Les symptômes affectent vos activités quotidiennes ou vous réveillent la nuit"
     ],
     "sources": [
+      {
+        "title": "Comprendre l'asthme de l'adulte",
+        "url": "https://www.ameli.fr/assure/sante/themes/asthme-adulte/asthme-comprendre"
+      },
+      {
+        "title": "Asthme et exacerbation : repérer et traiter",
+        "url": "https://www.ameli.fr/assure/sante/themes/asthme-adulte/asthme-traitement/asthme-exacerbation"
+      },
+      {
+        "title": "Asthme",
+        "url": "https://www.sante.fr/asthme"
+      },
       {
         "title": "NHS: Asthma",
         "url": "https://www.nhs.uk/conditions/asthma/"
@@ -486,9 +573,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "respiratory"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "respiratory",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "spirometry",
@@ -506,7 +598,8 @@
       "Une toux grasse qui ne passe pas, et des infections respiratoires à répétition",
       "Les symptômes apparaissent lentement et s’aggravent au fil des années",
       "Plus fréquente chez les fumeurs et les anciens fumeurs, et chez les personnes qui ont respiré de la poussière, des fumées ou des produits chimiques au travail pendant de nombreuses années",
-      "Les infections respiratoires, la fumée inhalée, les odeurs fortes comme celles des produits ménagers ou du parfum, le temps très froid ou très chaud, ou le vent peuvent l’aggraver brusquement"
+      "Les infections respiratoires, la fumée inhalée, les odeurs fortes comme celles des produits ménagers ou du parfum, le temps très froid ou très chaud, ou le vent peuvent l’aggraver brusquement",
+      "Si vous êtes exposé à des poussières, des fumées ou des produits irritants au travail, vous pouvez prendre rendez-vous directement avec le médecin du travail."
     ],
     "redFlags": [
       "Grande difficulté à respirer : la personne halète, s’étouffe ou n’arrive pas à parler",
@@ -519,6 +612,14 @@
       "Une toux qui dure au moins 3 semaines, ou des infections répétées des bronches ou des poumons"
     ],
     "sources": [
+      {
+        "title": "BPCO (bronchopneumopathie chronique obstructive)",
+        "url": "https://www.ameli.fr/assure/sante/themes/bpco-bronchite-chronique"
+      },
+      {
+        "title": "Médecine du travail pour un salarié du secteur privé",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2211"
+      },
       {
         "title": "NHS: Chronic obstructive pulmonary disease (COPD)",
         "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/"
@@ -535,9 +636,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "respiratory"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "respiratory",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "spirometry",
@@ -556,7 +662,7 @@
       "Ballonnements, sensation de ventre plein, et moins d’appétit",
       "Nausées et parfois vomissements",
       "De nombreuses personnes ne présentent aucun symptôme",
-      "Causes courantes : infection par la bactérie H. pylori, prise fréquente d’analgésiques tels que l’ibuprofène ou l’aspirine et consommation excessive d’alcool."
+      "Causes courantes : infection par la bactérie H. pylori, prise fréquente d’anti-inflammatoires (AINS) comme l’ibuprofène ou l’aspirine et consommation excessive d’alcool."
     ],
     "redFlags": [
       "Vomissements de sang rouge vif ou vomi qui ressemble à du marc de café",
@@ -571,6 +677,10 @@
       "Vomissements à répétition"
     ],
     "sources": [
+      {
+        "title": "Douleurs à l’estomac et gastrite : manifestations et causes",
+        "url": "https://www.ameli.fr/assure/sante/themes/douleurs-estomac-gastrite/douleurs-l-estomac-et-gastrite-manifestations-et-causes"
+      },
       {
         "title": "NHS: Gastritis",
         "url": "https://www.nhs.uk/conditions/gastritis/"
@@ -587,9 +697,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "h-pylori-breath-test",
@@ -605,9 +720,9 @@
     },
     "signs": [
       "Douleur dans le haut du ventre, juste sous le sternum ; elle peut être brûlante, sourde ou donner une impression de rongement, et ressemble parfois à une sensation de faim",
-      "Un ulcère duodénal commence souvent à faire mal vers 10 heures du matin et peut vous réveiller la nuit ; le lait, la nourriture ou les antiacides le soulagent, mais la douleur revient deux ou trois heures plus tard",
+      "Un ulcère duodénal peut faire mal entre les repas ou vous réveiller la nuit. La douleur peut se calmer un moment après avoir mangé ou pris un antiacide, puis revenir.",
       "Il peut également y avoir une indigestion, des brûlures d’estomac, des ballonnements, des nausées ou des vomissements.",
-      "Causes courantes : infection par la bactérie H. pylori et prise fréquente d’analgésiques tels que l’ibuprofène ; le tabagisme et l’âge avancé augmentent également le risque"
+      "Causes courantes : infection par la bactérie H. pylori et prise fréquente d’anti-inflammatoires (AINS) comme l’ibuprofène ; le tabagisme et l’âge avancé augmentent également le risque"
     ],
     "redFlags": [
       "Vomissements de sang rouge vif ou vomi qui ressemble à du marc de café",
@@ -627,6 +742,10 @@
     ],
     "sources": [
       {
+        "title": "Ulcère de l'estomac ou du duodénum (ulcère gastroduodénal) : définition et causes",
+        "url": "https://www.ameli.fr/assure/sante/themes/ulcere-estomac-duodenum/definition-causes"
+      },
+      {
         "title": "NHS: Stomach ulcer",
         "url": "https://www.nhs.uk/conditions/stomach-ulcer/"
       },
@@ -642,9 +761,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "gastroscopy",
@@ -677,6 +801,10 @@
     "seeDoctorSoon": [],
     "sources": [
       {
+        "title": "L'appendicite aiguë : symptômes, diagnostic et évolution",
+        "url": "https://www.ameli.fr/assure/sante/themes/appendicite-aigue/symptomes-diagnostic-evolution"
+      },
+      {
         "title": "NHS: Appendicitis",
         "url": "https://www.nhs.uk/conditions/appendicitis/"
       },
@@ -692,12 +820,12 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "general-surgery",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -721,7 +849,8 @@
       "Crise de colique hépatique (calculs biliaires) : douleur intense et continue au milieu du haut du ventre ou sous les côtes à droite, qui dure plus d’une demi-heure et jusqu’à plusieurs heures, souvent avec des nausées et des vomissements",
       "Cholécystite aiguë (vésicule biliaire enflammée) : douleur soudaine et vive en haut à droite du ventre, qui s’étend vers l’épaule droite et ne se calme pas en quelques heures",
       "La douleur augmente quand vous inspirez profondément, et le haut du ventre à droite est très douloureux quand on le touche",
-      "La cholécystite s’accompagne souvent de fièvre, de sueurs et d’une perte d’appétit, et parfois d’un jaunissement de la peau et du blanc des yeux."
+      "La cholécystite s’accompagne souvent de fièvre, de sueurs et d’une perte d’appétit, et parfois d’un jaunissement de la peau et du blanc des yeux.",
+      "L’équipe peut aussi faire intervenir un gastro-entérologue, notamment si elle soupçonne un calcul dans les voies biliaires."
     ],
     "redFlags": [
       "Douleurs abdominales soudaines et intenses",
@@ -730,9 +859,13 @@
       "Jaunissement de la peau ou du blanc des yeux"
     ],
     "seeDoctorSoon": [
-      "Douleur au ventre qui dure plus de 30 minutes"
+      "Douleur du haut du ventre qui dure plus de 30 minutes ou revient après une crise. Entre deux crises, contactez votre médecin traitant. Si la douleur est intense ou s’accompagne de fièvre, de vomissements ou de jaunisse, appelez le 15."
     ],
     "sources": [
+      {
+        "title": "Lithiase vésiculaire ou calculs biliaires",
+        "url": "https://www.ameli.fr/assure/sante/themes/lithiase-vesiculaire"
+      },
       {
         "title": "NHS: Gallstones",
         "url": "https://www.nhs.uk/conditions/gallstones/"
@@ -753,16 +886,12 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
-          "department": "hepatobiliary-surgery",
-          "access": "direct"
-        },
-        {
-          "department": "gastroenterology",
-          "access": "direct"
+          "department": "general-surgery",
+          "access": "referral"
         }
       ]
     },
@@ -799,6 +928,10 @@
     "seeDoctorSoon": [],
     "sources": [
       {
+        "title": "Pancréatite aiguë",
+        "url": "https://www.snfge.org/grand-public/maladies-digestives/pancreatite-aigue"
+      },
+      {
         "title": "NHS: Acute pancreatitis",
         "url": "https://www.nhs.uk/conditions/acute-pancreatitis/"
       },
@@ -818,16 +951,16 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "gastroenterology",
-          "access": "direct"
+          "access": "referral"
         },
         {
           "department": "hepatobiliary-surgery",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -865,6 +998,10 @@
     ],
     "sources": [
       {
+        "title": "Reflux gastro-œsophagien (RGO) de l’adulte : définition, symptômes et causes",
+        "url": "https://www.ameli.fr/assure/sante/themes/rgo-adulte/definition-symptomes-causes"
+      },
+      {
         "title": "NHS: Heartburn and acid reflux",
         "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
       },
@@ -880,9 +1017,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "gastroscopy",
@@ -912,6 +1054,10 @@
     ],
     "sources": [
       {
+        "title": "Syndrome de l'intestin irritable (colopathie fonctionnelle)",
+        "url": "https://www.ameli.fr/assure/sante/themes/syndrome-intestin-irritable"
+      },
+      {
         "title": "NHS: Irritable bowel syndrome (IBS) symptoms",
         "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/"
       },
@@ -927,9 +1073,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -948,7 +1099,7 @@
       "rlq-pain": "La douleur, d’un côté du dos sous les côtes, descend par vagues vers le bas du ventre et l’aine du même côté",
       "groin-pain": "La douleur se propage du côté vers l’intérieur de l’aine",
       "testicle-pain": "La douleur peut se propager à la zone autour des testicules",
-      "painful-urination": "Un calcul près de la vessie peut rendre les mictions douloureuses et donner un besoin pressant d’uriner ; en cas de fièvre ou de frissons, allez aux urgences maintenant"
+      "painful-urination": "Un calcul près de la vessie peut rendre les mictions douloureuses et donner un besoin pressant d’uriner ; en cas de fièvre ou de frissons, appelez le 15 ou le 112 immédiatement"
     },
     "signs": [
       "La douleur commence généralement sur le côté du ventre ou dans le bas du dos d’un côté, entre les côtes et la hanche.",
@@ -959,10 +1110,15 @@
     ],
     "redFlags": [
       "Douleur extrêmement intense",
-      "Fièvre, ou une sensation de chaud et de froid avec des frissons : un rein bouché qui est aussi infecté doit être traité immédiatement"
+      "Fièvre, ou une sensation de chaud et de froid avec des frissons : un rein bouché qui est aussi infecté doit être traité immédiatement",
+      "Une douleur de colique néphrétique pendant une grossesse ou si vous n’avez qu’un seul rein, ou si vous n’urinez plus"
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Colique néphrétique (calcul rénal ou urinaire)",
+        "url": "https://www.ameli.fr/assure/sante/urgence/pathologies/colique-nephretique-calcul-renal-urinaire"
+      },
       {
         "title": "NHS: Kidney stones",
         "url": "https://www.nhs.uk/conditions/kidney-stones/"
@@ -987,18 +1143,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "urology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "emergency",
-          "access": "direct"
-        },
-        {
-          "department": "nephrology",
-          "access": "direct"
+          "department": "urology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Dans la journée"
     },
     "exams": [
       "urine-routine",
@@ -1020,18 +1173,31 @@
       "Besoin d’uriner souvent et de façon pressante, et besoin de se lever la nuit pour uriner plus que d’habitude",
       "Urine trouble ou sanglante, douleur dans le bas du ventre, sensation de fatigue ou de faiblesse",
       "Une douleur dans le dos ou sur le côté, sous les côtes, avec de la fièvre, des frissons ou des tremblements, peut indiquer que l’infection a atteint un rein",
-      "Les personnes âgées ou fragiles peuvent devenir confuses ou agitées, ou avoir plus de fuites urinaires qu’avant ; les enfants peuvent avoir de la fièvre, être irritables, manger et boire moins, faire pipi au lit ou vomir"
+      "Les personnes âgées ou fragiles peuvent devenir confuses ou agitées, ou avoir plus de fuites urinaires qu’avant ; les enfants peuvent avoir de la fièvre, être irritables, manger et boire moins, faire pipi au lit ou vomir",
+      "En cas de brûlures en urinant ou d’envies fréquentes, sans fièvre ni douleur dans le dos, une femme de 16 à 65 ans peut consulter un pharmacien formé ou son médecin traitant. Après un test urinaire positif, le pharmacien peut délivrer un antibiotique sans ordonnance si les critères sont réunis. En cas de grossesse possible, consultez un médecin."
     ],
     "redFlags": [
       "Vous ou votre enfant êtes confus, très somnolent ou avez des difficultés à parler"
     ],
     "seeDoctorSoon": [
-      "Sang dans les urines ou douleur dans le dos ou sur le côté",
-      "Les symptômes s’aggravent rapidement, ne se sont pas améliorés après 48 heures ou reviennent sans cesse.",
+      "Sang dans les urines, fièvre ou douleur dans le dos ou sur le côté : contactez votre médecin traitant dans la journée.",
+      "Les symptômes s’aggravent, persistent malgré le traitement ou reviennent souvent. Contactez votre médecin traitant.",
       "Une température très élevée ou très basse, ou des frissons",
-      "Symptômes d’infection urinaire chez une personne de 65 ans ou plus, de 15 ans ou moins, de sexe masculin, enceinte, diabétique, porteuse d’une sonde urinaire, ou dont le système immunitaire est affaibli"
+      "Symptômes chez un homme, un enfant ou une personne enceinte, de plus de 75 ans, de plus de 65 ans et fragile, ou avec une anomalie des voies urinaires, une sonde, une insuffisance rénale sévère ou des défenses immunitaires très affaiblies : contactez un médecin dans la journée."
     ],
     "sources": [
+      {
+        "title": "Infection urinaire (cystite)",
+        "url": "https://www.sante.fr/infection-urinaire-cystite"
+      },
+      {
+        "title": "Cystite aiguë simple, à risque de complication ou récidivante, de la femme",
+        "url": "https://www.has-sante.fr/jcms/c_2722827/fr/cystite-aigue-simple-a-risque-de-complication-ou-recidivante-de-la-femme"
+      },
+      {
+        "title": "Dans quels cas un pharmacien peut-il délivrer un antibiotique sans ordonnance ?",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F37682"
+      },
       {
         "title": "NHS: Urinary tract infections (UTIs)",
         "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
@@ -1048,14 +1214,19 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "urology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "urology",
+          "access": "referral"
+        },
+        {
           "department": "nephrology",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Dans la journée"
     },
     "exams": [
       "urine-routine",
@@ -1076,7 +1247,8 @@
       "La douleur qui descend à l’arrière de la jambe est souvent vive ou brûlante",
       "La jambe ou le pied peut être engourdi, fourmiller ou sembler faible",
       "Bouger, éternuer ou tousser peut augmenter la douleur",
-      "S’accompagne souvent de douleurs dans le bas du dos ; le plus souvent due à un disque du bas de la colonne qui fait saillie et appuie sur le nerf sciatique ou le frotte"
+      "S’accompagne souvent de douleurs dans le bas du dos ; le plus souvent due à un disque du bas de la colonne qui fait saillie et appuie sur le nerf sciatique ou le frotte",
+      "Votre médecin traitant peut prescrire des séances de kinésithérapie ou vous orienter vers un rhumatologue ou un médecin de réadaptation. Selon la cause et l’évolution, il peut demander un avis chirurgical ou un avis en centre de la douleur si les douleurs durent plus de 3 mois."
     ],
     "redFlags": [
       "Sciatique dans les deux jambes",
@@ -1093,6 +1265,10 @@
       "Maux de dos qui s’aggravent la nuit"
     ],
     "sources": [
+      {
+        "title": "Sciatique, comment la reconnaître ?",
+        "url": "https://www.ameli.fr/assure/sante/themes/sciatique/reconnaitre-sciatique"
+      },
       {
         "title": "NHS: Sciatica",
         "url": "https://www.nhs.uk/conditions/sciatica/"
@@ -1113,16 +1289,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "spine-surgery",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "rehabilitation",
+          "access": "referral"
         }
       ]
     },
@@ -1145,7 +1317,8 @@
       "Douleurs ou raideurs au cou et aux épaules qui vont et viennent",
       "Maux de tête qui commencent souvent à la nuque",
       "Il s’agit de l’usure normale de la colonne cervicale avec l’âge, surtout fréquente après 40 ans, et beaucoup de personnes n’ont aucun symptôme",
-      "Certaines personnes ont des fourmillements dans un bras ou des douleurs entre les omoplates ; si cela se produit, consultez rapidement un médecin"
+      "Certaines personnes ont des fourmillements dans un bras ou des douleurs entre les omoplates ; si cela se produit, consultez rapidement un médecin",
+      "Votre médecin traitant peut prescrire des séances de kinésithérapie ou vous orienter vers un rhumatologue ou un médecin de réadaptation. Selon la cause et l’évolution, il peut demander un avis chirurgical ou un avis en centre de la douleur si les douleurs durent plus de 3 mois."
     ],
     "redFlags": [
       "Nouvelle difficulté à marcher",
@@ -1162,6 +1335,10 @@
     ],
     "sources": [
       {
+        "title": "Cervicalgie (douleur du cou) : causes et symptômes",
+        "url": "https://www.ameli.fr/assure/sante/themes/cervicalgie/definition-symptomes-causes"
+      },
+      {
         "title": "NHS: Cervical spondylosis",
         "url": "https://www.nhs.uk/conditions/cervical-spondylosis/"
       },
@@ -1177,16 +1354,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "spine-surgery",
-          "access": "direct"
-        },
-        {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1207,7 +1380,8 @@
       "Douleur à l’épaule qui peut s’aggraver la nuit et perturber votre sommeil",
       "Une épaule raide et difficile à bouger",
       "Souvent, il n’y a pas de cause claire ; cela est plus probable après une blessure à l’épaule ou une intervention chirurgicale qui vous a empêché de bouger normalement votre bras, ainsi que chez les personnes atteintes de diabète.",
-      "L’amélioration peut prendre des mois, voire des années, mais la douleur et la raideur finissent généralement par disparaître."
+      "L’amélioration peut prendre des mois, voire des années, mais la douleur et la raideur finissent généralement par disparaître.",
+      "Votre médecin traitant peut prescrire de la kinésithérapie ou demander l’avis d’un rhumatologue, d’un médecin du sport ou d’un médecin de réadaptation. Selon la cause et l’évolution, il peut vous orienter vers un chirurgien orthopédiste."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -1215,6 +1389,10 @@
       "Douleur qui rend difficile le mouvement du bras et de l’épaule"
     ],
     "sources": [
+      {
+        "title": "Épaule douloureuse chronique : définition, causes, facteurs favorisants",
+        "url": "https://www.ameli.fr/assure/sante/themes/epaule-douloureuse/definition-causes-facteurs-favorisants"
+      },
       {
         "title": "NHS: Frozen shoulder",
         "url": "https://www.nhs.uk/conditions/frozen-shoulder/"
@@ -1227,16 +1405,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1259,7 +1433,8 @@
       "L’articulation est sensible au toucher et peut enfler, et vous pouvez entendre ou sentir un grincement lorsqu’elle bouge ; parfois le genou cède soudainement",
       "Douleur et raideur après une période d’immobilité ; le matin, il n’y a pas de raideur ou elle ne dure pas plus de 30 minutes, et une raideur matinale plus longue peut faire penser à une polyarthrite rhumatoïde",
       "Les symptômes peuvent aller et venir, en fonction de votre niveau d’activité et même de la météo.",
-      "Plus fréquente avec l’âge ; les femmes, les personnes obèses, les personnes qui se sont blessées à l’articulation et celles qui ont des antécédents familiaux d’arthrose ont un risque plus élevé"
+      "Plus fréquente avec l’âge ; les femmes, les personnes obèses, les personnes qui se sont blessées à l’articulation et celles qui ont des antécédents familiaux d’arthrose ont un risque plus élevé",
+      "Votre médecin traitant peut prescrire de la kinésithérapie ou demander l’avis d’un rhumatologue. Il peut vous orienter vers un chirurgien orthopédiste si une prothèse est envisagée."
     ],
     "redFlags": [
       "Douleur soudaine et intense dans une articulation, avec un gonflement autour, un changement de couleur de la peau et une difficulté à la bouger, ou douleur articulaire avec de la fièvre ou une sensation de chaud et de froid avec des frissons : il peut s’agir d’une infection de l’articulation (arthrite septique)"
@@ -1268,6 +1443,10 @@
       "Des symptômes d’arthrose qui ne disparaissent pas"
     ],
     "sources": [
+      {
+        "title": "Arthrose du genou (gonarthrose)",
+        "url": "https://www.ameli.fr/assure/sante/themes/arthrose-genou"
+      },
       {
         "title": "NHS: Osteoarthritis",
         "url": "https://www.nhs.uk/conditions/osteoarthritis/"
@@ -1292,16 +1471,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rheumatology",
-          "access": "direct"
-        },
-        {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1328,12 +1503,16 @@
     ],
     "redFlags": [
       "Douleur et gonflement d’une articulation qui s’aggravent, avec une forte fièvre ou une sensation de chaud et de froid avec des frissons, ou avec des nausées et l’impossibilité de manger : il peut s’agir d’une infection à l’intérieur de l’articulation",
-      "Une température supérieure à 38,3 °C, des frissons ou des symptômes graves tels qu’une faiblesse, des vomissements, une éruption cutanée ou un essoufflement."
+      "Fièvre ou frissons avec une articulation douloureuse, ou signes graves comme une faiblesse marquée, des vomissements, une éruption ou un essoufflement"
     ],
     "seeDoctorSoon": [
       "Vous présentez des symptômes de goutte pour la première fois"
     ],
     "sources": [
+      {
+        "title": "Goutte",
+        "url": "https://www.sante.fr/goutte-0"
+      },
       {
         "title": "NHS: Gout",
         "url": "https://www.nhs.uk/conditions/gout/"
@@ -1354,14 +1533,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "rheumatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "endocrinology",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Dans les prochains jours"
     },
     "exams": [
       "uric-acid",
@@ -1380,7 +1560,8 @@
       "Douleur sous le pied, autour du talon et de la voûte plantaire",
       "La douleur est pire lorsque vous commencez à marcher après le réveil ou le repos, et s’atténue à mesure que vous vous déplacez.",
       "La douleur s’aggrave après une longue période de position debout, de marche ou de course et lorsque la plante du pied est étirée",
-      "Plus probable si vous avez entre 40 et 60 ans, si vous êtes en surpoids, si vous venez de commencer à faire de l’exercice sur des surfaces dures ou si vous portez des chaussures avec un mauvais amorti ou un mauvais soutien."
+      "Plus probable si vous avez entre 40 et 60 ans, si vous êtes en surpoids, si vous venez de commencer à faire de l’exercice sur des surfaces dures ou si vous portez des chaussures avec un mauvais amorti ou un mauvais soutien.",
+      "Votre médecin traitant peut prescrire de la kinésithérapie ou demander l’avis d’un rhumatologue, d’un médecin du sport ou d’un médecin de réadaptation. Selon la cause et l’évolution, il peut vous orienter vers un chirurgien orthopédiste."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -1389,6 +1570,10 @@
       "Douleur au pied si vous êtes diabétique"
     ],
     "sources": [
+      {
+        "title": "Définition et causes des douleurs du talon",
+        "url": "https://www.ameli.fr/assure/sante/themes/talalgie-douleur-au-talon/definition-causes-possibles"
+      },
       {
         "title": "NHS: Plantar fasciitis",
         "url": "https://www.nhs.uk/conditions/plantar-fasciitis/"
@@ -1405,12 +1590,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1430,13 +1615,18 @@
       "Les cas légers provoquent une gêne uniquement lorsque vous utilisez le bras ; les cas graves provoquent une douleur constante qui perturbe le sommeil",
       "La douleur est pire lorsque vous soulevez, pliez le bras, saisissez ou tournez le poignet",
       "Le coude fait mal au toucher ou est légèrement enflé",
-      "Le plus souvent dû à des gestes répétés de prise et de torsion du poignet et de l’avant-bras, par exemple en tapant au clavier, en utilisant une souris, en cousant, en utilisant un tournevis, en jouant au tennis ou d’un instrument"
+      "Le plus souvent dû à des gestes répétés de prise et de torsion du poignet et de l’avant-bras, par exemple en tapant au clavier, en utilisant une souris, en cousant, en utilisant un tournevis, en jouant au tennis ou d’un instrument",
+      "Votre médecin traitant peut prescrire de la kinésithérapie ou demander l’avis d’un rhumatologue, d’un médecin du sport ou d’un médecin de réadaptation. Selon la cause et l’évolution, il peut vous orienter vers un chirurgien orthopédiste."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Le coude fait toujours mal après au moins 2 semaines de repos et de soins par vous-même"
     ],
     "sources": [
+      {
+        "title": "Épicondylite (douleur du coude) : définition, symptômes et facteurs de risque",
+        "url": "https://www.ameli.fr/assure/sante/themes/epicondylite/definition-symptomes-facteurs-risque"
+      },
       {
         "title": "NHS: Tennis elbow",
         "url": "https://www.nhs.uk/conditions/tennis-elbow/"
@@ -1453,16 +1643,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1478,7 +1664,8 @@
     "signs": [
       "Les maux de dos sont très fréquents, surtout dans le bas du dos",
       "Une cause fréquente est une blessure telle qu’une élongation musculaire",
-      "Cela s’améliore généralement en quelques semaines, mais dure parfois plus longtemps ou revient sans cesse."
+      "Cela s’améliore généralement en quelques semaines, mais dure parfois plus longtemps ou revient sans cesse.",
+      "Votre médecin traitant peut prescrire des séances de kinésithérapie ou vous orienter vers un rhumatologue ou un médecin de réadaptation. Selon la cause et l’évolution, il peut demander un avis chirurgical ou un avis en centre de la douleur si les douleurs durent plus de 3 mois."
     ],
     "redFlags": [
       "Maux de dos avec douleur, picotements, faiblesse ou engourdissement dans les deux jambes",
@@ -1497,6 +1684,10 @@
     ],
     "sources": [
       {
+        "title": "Mal de dos (lombalgie)",
+        "url": "https://www.sante.fr/mal-de-dos-lombalgie"
+      },
+      {
         "title": "NHS: Back pain",
         "url": "https://www.nhs.uk/conditions/back-pain/"
       },
@@ -1512,16 +1703,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1546,9 +1733,13 @@
       "Douleur soudaine et intense dans la poitrine ou le dos, comme si quelque chose se déchirait à l’intérieur, avec un essoufflement ou une difficulté à marcher, à voir ou à parler : il peut s’agir d’une déchirure de la principale artère du corps (dissection aortique)"
     ],
     "seeDoctorSoon": [
-      "Même si vous pensez qu’il s’agit d’une costochondrite, consultez rapidement un médecin pour écarter d’abord les causes plus graves de douleur thoracique"
+      "Une douleur à la poitrine doit être évaluée rapidement. Au moindre doute sur sa gravité ou si elle ne passe pas, appelez le 15."
     ],
     "sources": [
+      {
+        "title": "Définition et causes d'une douleur thoracique",
+        "url": "https://www.ameli.fr/assure/sante/themes/douleur-thoracique/definition-causes"
+      },
       {
         "title": "NHS: Costochondritis",
         "url": "https://www.nhs.uk/conditions/costochondritis/"
@@ -1561,18 +1752,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "general-practice"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "cardiology",
-          "access": "direct"
-        },
-        {
-          "department": "orthopedics",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Dans la journée"
     },
     "exams": [
       "physical-exam",
@@ -1590,7 +1778,7 @@
     },
     "signs": [
       "Un mal de tête pulsatile, qui peut être intense, souvent d’un seul côté de la tête et aggravé quand vous bougez",
-      "Une crise dure généralement de 4 heures à 3 jours",
+      "Une crise dure généralement de 4 heures à 3 jours.",
       "Nausées ou vomissements, et grande sensibilité à la lumière et au bruit",
       "Certaines personnes ont des signes avant la crise (aura) : lignes en zigzag ou lumières qui clignotent, engourdissements ou fourmillements, étourdissements ou difficulté à parler. L’aura ne dure généralement pas plus de 1 heure"
     ],
@@ -1611,6 +1799,10 @@
       "Les crises sont intenses, s’aggravent, durent plus longtemps que d’habitude ou surviennent plus d’une fois par semaine"
     ],
     "sources": [
+      {
+        "title": "Maux de tête et migraine",
+        "url": "https://www.sante.fr/maux-de-tete-et-migraine"
+      },
       {
         "title": "NHS: Migraine",
         "url": "https://www.nhs.uk/conditions/migraine/"
@@ -1635,9 +1827,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -1675,6 +1872,10 @@
     ],
     "sources": [
       {
+        "title": "Maux de tête et migraine",
+        "url": "https://www.sante.fr/maux-de-tete-et-migraine"
+      },
+      {
         "title": "NHS: Tension headaches",
         "url": "https://www.nhs.uk/conditions/tension-headaches/"
       },
@@ -1698,9 +1899,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam"
@@ -1724,17 +1930,22 @@
       "Bras : la personne n’arrive pas à lever complètement les deux bras et à les garder levés",
       "Parole : la personne articule mal ou ses paroles sont confuses",
       "Autres signes : faiblesse ou engourdissement d’un côté du corps, vision floue ou perte de la vue d’un ou des deux yeux, difficulté à trouver les mots",
-      "Autres signes : confusion, perte de mémoire, étourdissements ou chutes, mal de tête intense, nausées ou vomissements"
+      "Autres signes : confusion, perte de mémoire, étourdissements ou chutes, mal de tête intense, nausées ou vomissements",
+      "Un seul signe soudain suffit pour appeler le 15 ou le 112. Notez l’heure de début si vous la connaissez. Le SAMU vous orientera vers l’hôpital adapté."
     ],
     "redFlags": [
       "Un côté du visage s’affaisse et la personne ne peut pas sourire",
       "La personne n’arrive pas à lever les deux bras et à les garder levés",
       "Paroles mal articulées ou incompréhensibles",
-      "Signes d’AVC à n’importe quel moment au cours des dernières 24 heures : appelez les secours même s’ils ont disparu",
+      "Signes d’AVC, même s’ils ont disparu : appelez immédiatement le 15 ou le 112.",
       "Perte d’équilibre soudaine ou incapacité à tenir debout ou à marcher sans chanceler"
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Accident vasculaire cérébral (AVC)",
+        "url": "https://www.sante.fr/accident-vasculaire-cerebral-avc-3"
+      },
       {
         "title": "NHS: Stroke symptoms",
         "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
@@ -1755,12 +1966,12 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "neurology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1784,7 +1995,7 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Consultez un médecin si vous avez souvent ou tout le temps mal au visage ; les antidouleurs habituels peuvent ne pas soulager, et mieux vaut voir d’abord un dentiste pour écarter un problème dentaire"
+      "Contactez votre médecin traitant si vous avez souvent mal au visage ou si la douleur persiste. Si la douleur semble venir d’une dent, vous pouvez consulter directement un chirurgien-dentiste."
     ],
     "sources": [
       {
@@ -1803,12 +2014,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "neurology",
+          "access": "referral"
         }
       ]
     },
@@ -1827,15 +2038,37 @@
       "Le premier signe est une zone cutanée qui picote, fait mal ou démange, parfois accompagnée d’un mal de tête ou d’un malaise général ; cela peut commencer 2 à 3 jours avant l’éruption cutanée",
       "Ensuite, des taches rouges et des cloques apparaissent sur la même zone de peau.",
       "L’éruption cutanée ne concerne qu’un seul côté du corps, le plus souvent sur la poitrine et le ventre, mais elle peut également apparaître sur le visage, autour des yeux ou sur les organes génitaux ; une éruption cutanée sur les côtés gauche et droit du corps n’est généralement pas un zona",
-      "Quelques personnes ressentent de la douleur sans éruption cutanée"
+      "Quelques personnes ressentent de la douleur sans éruption cutanée",
+      "Couvrez les lésions et évitez les contacts avec les personnes immunodéprimées, les femmes enceintes qui ne sont pas immunisées contre la varicelle et les enfants de moins d’un an.",
+      "La vaccination par Shingrix est recommandée à partir de 65 ans et dès 18 ans si vos défenses immunitaires sont affaiblies. Le schéma habituel comporte deux doses espacées habituellement de 2 mois. Demandez conseil à votre médecin ou à votre pharmacien."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Consultez rapidement un médecin si vous pensez avoir un zona ; les antiviraux sont plus efficaces s’ils sont commencés dans les 3 jours après l’apparition de l’éruption, et peuvent ne plus agir après 3 jours",
+      "Contactez votre médecin traitant dès l’apparition de l’éruption. Si un antiviral est indiqué, il est préférable de le commencer dans les 72 heures.",
       "L’éruption touche un œil ou le nez, ou votre vision change",
-      "Vous êtes enceinte ; vous allaitez et l’éruption cutanée est présente sur votre sein ; votre système immunitaire est gravement affaibli, par exemple par la chimiothérapie ; ou vous avez 17 ans ou moins"
+      "Demandez vite un avis médical si vous êtes enceinte, si vous allaitez et que l’éruption touche un sein, si vos défenses immunitaires sont affaiblies ou si les symptômes concernent un enfant."
     ],
     "sources": [
+      {
+        "title": "Zona",
+        "url": "https://www.sante.fr/zona"
+      },
+      {
+        "title": "Zona : que faire ?",
+        "url": "https://www.ameli.fr/assure/sante/themes/zona/bons-reflexes-cas-faut-consulter"
+      },
+      {
+        "title": "Calendrier simplifié des vaccinations 2026",
+        "url": "https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006840.pdf"
+      },
+      {
+        "title": "Survenue de maladies infectieuses dans une collectivité. Conduites à tenir",
+        "url": "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=306"
+      },
+      {
+        "title": "La HAS actualise la stratégie de vaccination contre le zona",
+        "url": "https://www.has-sante.fr/jcms/p_3499761/fr/la-has-actualise-la-strategie-de-vaccination-contre-le-zona"
+      },
       {
         "title": "NHS: Shingles",
         "url": "https://www.nhs.uk/conditions/shingles/"
@@ -1852,14 +2085,19 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "dermatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "dermatology",
+          "access": "referral"
+        },
+        {
+          "department": "ophthalmology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Dès l’apparition de l’éruption"
     },
     "exams": [
       "physical-exam"
@@ -1876,13 +2114,22 @@
       "Douleur sourde, brûlante ou vive, constante ou intermittente",
       "La peau est très sensible à la douleur : un léger contact, une pression, le chaud ou le froid peuvent faire mal ; elle peut aussi démanger ou être engourdie",
       "Cela s’améliore généralement lentement, sur une période allant de quelques mois à plus d’un an.",
-      "Plus probable si le zona était grave ou si l’éruption couvrait une grande surface, ainsi que chez les personnes âgées, diabétiques ou dont les défenses immunitaires sont affaiblies"
+      "Plus probable si le zona était grave ou si l’éruption couvrait une grande surface, ainsi que chez les personnes âgées, diabétiques ou dont les défenses immunitaires sont affaiblies",
+      "Si les douleurs persistent plus de 3 mois, votre médecin traitant peut vous adresser à une structure spécialisée dans la douleur chronique."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Après le zona, la zone où se trouvait l’éruption continue de faire mal et ne s’améliore pas"
     ],
     "sources": [
+      {
+        "title": "Zona",
+        "url": "https://www.sante.fr/zona"
+      },
+      {
+        "title": "Les structures de prise en charge de la douleur chronique (SDC)",
+        "url": "https://www.sante.fr/node/6344601"
+      },
       {
         "title": "NHS: Post-herpetic neuralgia",
         "url": "https://www.nhs.uk/conditions/post-herpetic-neuralgia/"
@@ -1899,12 +2146,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "pain-management"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "dermatology",
-          "access": "direct"
+          "department": "pain-management",
+          "access": "referral"
+        },
+        {
+          "department": "neurology",
+          "access": "referral"
         }
       ]
     },
@@ -1924,13 +2175,18 @@
       "Engourdissements, picotements ou fourmillements, principalement au niveau du pouce, de l’index, du majeur et de la moitié de l’annulaire côté pouce ; les doigts, la main ou le bras peuvent également faire mal",
       "Pire la nuit : vous pouvez vous réveiller avec une douleur brûlante et un engourdissement, et secouer la main fait revenir la sensibilité.",
       "Un pouce faible et des difficultés à saisir les objets ; avec le temps, les muscles à la base du pouce peuvent s’affaiblir et fondre",
-      "Plus probable si vous êtes en surpoids ou enceinte, si votre travail ou vos loisirs vous font plier le poignet de façon répétée ou serrer fort (par exemple avec des outils qui vibrent), si vous avez de l’arthrite ou un diabète, si un parent, un frère ou une sœur en est atteint, ou si vous vous êtes blessé au poignet"
+      "Plus probable si vous êtes en surpoids ou enceinte, si votre travail ou vos loisirs vous font plier le poignet de façon répétée ou serrer fort (par exemple avec des outils qui vibrent), si vous avez de l’arthrite ou un diabète, si un parent, un frère ou une sœur en est atteint, ou si vous vous êtes blessé au poignet",
+      "Votre médecin peut vous orienter pour un électromyogramme, réalisé en neurologie ou en médecine physique et de réadaptation."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Les symptômes s’aggravent ou ne disparaissent pas, ou les soins à la maison n’ont pas suffi"
     ],
     "sources": [
+      {
+        "title": "Syndrome du canal carpien : définition, fréquence et causes",
+        "url": "https://www.ameli.fr/assure/sante/themes/syndrome-canal-carpien/comprendre-syndrome-canal-carpien"
+      },
       {
         "title": "NHS: Carpal tunnel syndrome",
         "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/"
@@ -1947,12 +2203,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "neurology",
-          "access": "direct"
+          "access": "referral"
+        },
+        {
+          "department": "orthopedics",
+          "access": "referral"
         }
       ]
     },
@@ -1972,7 +2232,8 @@
       "Provoqué par un changement de position de la tête, comme tourner la tête sur l’oreiller au réveil, se retourner dans le lit, se pencher ou incliner la tête en arrière pour atteindre quelque chose de haut.",
       "Chaque épisode ne dure que quelques secondes à quelques minutes",
       "Peut s’accompagner de nausées ou de vomissements ; il ne provoque pas de perte auditive ni de bourdonnement dans les oreilles",
-      "Ce n’est en général pas dangereux en soi, mais vous pouvez tomber pendant une crise, et une crise au volant est dangereuse"
+      "Ce n’est en général pas dangereux en soi, mais vous pouvez tomber pendant une crise, et une crise au volant est dangereuse",
+      "Votre médecin traitant peut vous orienter vers un kinésithérapeute formé aux vertiges ou un ORL."
     ],
     "redFlags": [
       "Vertiges avec vision double ou perte de la vue",
@@ -1987,6 +2248,10 @@
       "Vertiges avec une température très élevée, ou une sensation de chaleur avec des frissons"
     ],
     "sources": [
+      {
+        "title": "Vertiges",
+        "url": "https://www.sante.fr/vertiges"
+      },
       {
         "title": "NHS: Vertigo",
         "url": "https://www.nhs.uk/conditions/vertigo/"
@@ -2003,12 +2268,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ent"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "neurology",
-          "access": "direct"
+          "department": "rehabilitation",
+          "access": "referral"
+        },
+        {
+          "department": "ent",
+          "access": "referral"
         }
       ]
     },
@@ -2032,13 +2301,18 @@
       "La plupart des gens vont mieux dans les 6 mois ; certains prennent plus de temps"
     ],
     "redFlags": [
-      "Un côté du visage qui s’affaisse, une incapacité à lever les deux bras et à les garder levés, ou une parole mal articulée : ce peuvent être des signes d’accident vasculaire cérébral"
+      "Un côté du visage qui s’affaisse, une incapacité à lever les deux bras et à les garder levés, ou une parole mal articulée : ce peuvent être des signes d’accident vasculaire cérébral",
+      "Un côté du visage s’affaisse soudainement, notamment avec faiblesse d’un bras ou d’une jambe ou difficulté à parler. Un AVC doit être écarté immédiatement."
     ],
     "seeDoctorSoon": [
-      "Consultez rapidement un médecin si votre visage s’affaiblit ainsi ; le traitement est plus efficace s’il est commencé dans les 72 heures",
+      "Si un côté du visage devient soudain difficile à bouger, demandez un avis sans attendre. Si vous suspectez un AVC, appelez le 15 ou le 112, même si le visage est le seul signe. Si un médecin diagnostique une paralysie de Bell, le traitement est plus efficace s’il commence dans les 72 heures.",
       "Consultez à nouveau un médecin si vos symptômes ne s’améliorent pas après 3 semaines"
     ],
     "sources": [
+      {
+        "title": "Paralysie faciale : définition et causes",
+        "url": "https://www.ameli.fr/assure/sante/themes/paralysie-faciale-peripherique/definition-causes"
+      },
       {
         "title": "NHS: Bell's palsy",
         "url": "https://www.nhs.uk/conditions/bells-palsy/"
@@ -2055,14 +2329,19 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "neurology",
+          "access": "referral"
+        },
+        {
           "department": "ent",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Dans la journée"
     },
     "exams": [
       "physical-exam",
@@ -2079,19 +2358,31 @@
       "Fatigue permanente, besoin d’uriner plus que d’habitude et soif constante",
       "Perte de poids sans raison",
       "Vision floue, coupures et plaies qui cicatrisent lentement, démangeaisons autour du pénis ou du vagin, ou mycoses génitales qui reviennent sans cesse",
-      "Tout le monde n’a pas de symptômes, et ils peuvent apparaître lentement ; seule une analyse de la glycémie permet de le dépister",
-      "Risque plus élevé : personnes d’origine chinoise, sud-asiatique ou africaine de plus de 25 ans, personnes blanches de plus de 40 ans, personnes dont un parent, un frère ou une sœur souffre de diabète de type 2, personnes en surpoids et inactives et personnes souffrant d’hypertension artérielle."
+      "Le diabète peut évoluer sans donner de symptômes. Le dépistage repose sur une prise de sang à jeun.",
+      "La HAS recommande de discuter d’un dépistage à partir de 45 ans en présence d’au moins un facteur de risque. Il peut s’agir d’un IMC supérieur à 28, d’une hypertension, d’une anomalie des lipides, d’un diabète chez un parent proche, d’un diabète pendant la grossesse, de la naissance d’un bébé de plus de 4 kg, d’un ancien diabète provoqué par une maladie ou un traitement, ou de certains facteurs liés à l’origine ou au parcours migratoire. Si le résultat est normal, le dépistage est habituellement renouvelé tous les 3 ans."
     ],
     "redFlags": [
       "Vous avez soif et urinez beaucoup, et vous présentez aussi de la confusion ou de la somnolence, ou il est impossible de vous réveiller (peut-être un état hyperosmolaire hyperglycémique, plus fréquent dans le diabète de type 2)",
       "Vous avez soif et urinez beaucoup, avec un mal de ventre, des nausées ou des vomissements, une respiration plus profonde et plus rapide que d’habitude, ou une haleine qui sent le fruit ou le dissolvant pour vernis à ongles (peut-être une acidocétose diabétique)",
-      "Si vous utilisez de l’insuline : un taux de cétones dans le sang supérieur à 3 mmol/L ou des cétones urinaires de 2+ ou plus"
+      "Si vous prenez de l’insuline et que les cétones atteignent le seuil d’urgence fixé par votre équipe soignante, appelez le 15 ou le 112. Si le résultat est positif et que vous ne savez pas comment l’interpréter, appelez le 15 pour être orienté."
     ],
     "seeDoctorSoon": [
       "Vous pensez que vous ou votre enfant pourriez avoir un diabète de type 2, ou vous faites partie d’un groupe à risque élevé",
-      "Si vous utilisez de l’insuline : votre glycémie est élevée et ne diminue pas après la prise d’insuline ; vos cétones sanguines sont comprises entre 0,6 et 1,5 mmol/L et vous ne vous sentez pas bien ; ou vos cétones sanguines sont comprises entre 1,6 et 3 mmol/L, même si vous vous sentez bien"
+      "Si votre glycémie reste élevée malgré l’insuline ou si vous détectez des cétones, demandez rapidement un avis à votre équipe soignante. Suivez le plan qu’elle vous a donné. En cas de signes d’acidocétose, appelez le 15 ou le 112."
     ],
     "sources": [
+      {
+        "title": "Qu'est-ce que le diabète de type 2 ? Causes, complications, traitements",
+        "url": "https://www.sante.fr/quest-ce-que-le-diabete-de-type-2-causes-complications-traitements"
+      },
+      {
+        "title": "Diabète : hypoglycémie, hyperglycémie et acidocétose",
+        "url": "https://www.ameli.fr/assure/sante/themes/diabete-adulte/diabete-symptomes-evolution/acido-cetose-hypoglycemie-hyperglycemie"
+      },
+      {
+        "title": "Principes de dépistage du diabète de type 2",
+        "url": "https://www.has-sante.fr/jcms/c_464100/fr/principes-de-depistage-du-diabete-de-type-2"
+      },
       {
         "title": "NHS: Type 2 diabetes symptoms",
         "url": "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/"
@@ -2116,9 +2407,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "endocrinology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "endocrinology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "blood-glucose"
@@ -2151,6 +2447,10 @@
     ],
     "sources": [
       {
+        "title": "Hyperthyroïdie",
+        "url": "https://www.sante.fr/hyperthyroidie"
+      },
+      {
         "title": "NHS: Overactive thyroid (hyperthyroidism) symptoms",
         "url": "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/symptoms/"
       },
@@ -2166,9 +2466,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "endocrinology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "endocrinology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "thyroid-function",
@@ -2183,13 +2488,18 @@
       "Fatigue, manque d’énergie, essoufflement et palpitations",
       "Peau pâle et maux de tête",
       "Moins fréquent : bourdonnements d’oreilles, goût modifié, démangeaisons, langue douloureuse, chute de cheveux, difficulté à avaler, petites plaies aux coins de la bouche, ongles creusés en cuillère, et envie de croquer des glaçons, du papier ou d’autres choses qui ne sont pas des aliments",
-      "Causes fréquentes : règles abondantes, grossesse, et saignements de l’estomac ou de l’intestin (qui peuvent venir d’antidouleurs comme l’ibuprofène ou l’aspirine, d’ulcères de l’estomac, d’une inflammation de l’intestin ou de l’œsophage, d’hémorroïdes, ou de tumeurs de l’estomac ou de l’intestin)"
+      "Causes fréquentes : règles abondantes, grossesse, et saignements de l’estomac ou de l’intestin (qui peuvent venir d’anti-inflammatoires (AINS) comme l’ibuprofène ou l’aspirine, d’ulcères de l’estomac, d’une inflammation de l’intestin ou de l’œsophage, d’hémorroïdes, ou de tumeurs de l’estomac ou de l’intestin)",
+      "Votre médecin recherche la cause du manque de fer. Selon les symptômes, il peut demander un avis en gastro-entérologie ou en gynécologie. Un avis en hématologie peut être nécessaire dans certains cas."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Vous pensez souffrir d’anémie ferriprive"
     ],
     "sources": [
+      {
+        "title": "Qu'est-ce qu'une anémie par carence en fer et quelles sont les causes ?",
+        "url": "https://www.ameli.fr/assure/sante/themes/anemie-par-carence-en-fer/definition-causes-anemie-carence-fer"
+      },
       {
         "title": "NHS: Iron deficiency anaemia",
         "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
@@ -2206,12 +2516,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "hematology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "gastroenterology",
-          "access": "direct"
+          "access": "referral"
+        },
+        {
+          "department": "hematology",
+          "access": "referral"
         }
       ]
     },
@@ -2249,6 +2563,10 @@
     ],
     "sources": [
       {
+        "title": "Otite aiguë chez l’enfant",
+        "url": "https://www.sante.fr/otite-aigue-chez-lenfant"
+      },
+      {
         "title": "NHS: Ear infections",
         "url": "https://www.nhs.uk/conditions/ear-infections/"
       },
@@ -2268,9 +2586,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "ent"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "ent",
+          "access": "referral"
+        }
+      ],
+      "timeframe": "Aujourd’hui ou demain"
     },
     "exams": [
       "otoscopy"
@@ -2287,7 +2611,8 @@
       "Amygdales rouges et gonflées, parfois avec des points de pus ou des plaques blanches",
       "Fièvre, mal de tête, toux, mal d’oreille, nausées ou vomissements, et fatigue",
       "Ganglions gonflés et douloureux dans le cou, et mauvaise haleine",
-      "S’améliore en général en 3 à 4 jours, mais peut prendre plus longtemps"
+      "Une angine guérit le plus souvent en quelques jours. La plupart sont dues à un virus.",
+      "Dès 10 ans, un pharmacien formé peut réaliser un test rapide de l’angine si la situation s’y prête. Si le test indique une angine à streptocoque, il peut délivrer un antibiotique sans ordonnance si les critères sont réunis. Si le test est négatif, un antibiotique ne sert pas. Pour un enfant de moins de 10 ans ou en cas de grossesse ou d’immunodépression, adressez-vous à un médecin."
     ],
     "redFlags": [
       "Mal de gorge très intense qui s’aggrave vite",
@@ -2300,6 +2625,14 @@
       "Une gorge si douloureuse qu’il est difficile de manger ou de boire"
     ],
     "sources": [
+      {
+        "title": "Définition, symptômes et diagnostic de l'angine",
+        "url": "https://www.ameli.fr/assure/sante/themes/angine/definition-symptomes-diagnostic"
+      },
+      {
+        "title": "Dans quels cas un pharmacien peut-il délivrer un antibiotique sans ordonnance ?",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F37682"
+      },
       {
         "title": "NHS: Tonsillitis",
         "url": "https://www.nhs.uk/conditions/tonsillitis/"
@@ -2316,7 +2649,7 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ent"
+        "service": "pharmacist"
       },
       "specialties": [
         {
@@ -2324,8 +2657,8 @@
           "access": "direct"
         },
         {
-          "department": "fever-clinic",
-          "access": "direct"
+          "department": "ent",
+          "access": "referral"
         }
       ]
     },
@@ -2343,10 +2676,10 @@
     },
     "signs": [
       "Douleur et gonflement au niveau des joues, autour des yeux ou du front, qui font mal quand on appuie",
-      "Nez bouché ou qui coule, avec des sécrétions jaunes ou vertes, et odorat diminué",
+      "Nez bouché ou qui coule, avec des sécrétions jaunes ou vertes, et odorat diminué.",
       "Peut s’accompagner de fièvre, de mal de tête, de mal de dents, de mauvaise haleine, de toux ou d’une sensation d’oreilles bouchées",
       "Les maux de tête et les douleurs au visage peuvent s’aggraver lorsque vous vous allongez ou vous penchez en avant.",
-      "Elle guérit en général toute seule en 4 semaines"
+      "La plupart des sinusites aiguës guérissent spontanément. Consultez votre médecin traitant si vous vous sentez plus mal ou si la douleur persiste."
     ],
     "redFlags": [
       "Rougeur et gonflement marqués autour des yeux ou modifications de la vision",
@@ -2358,6 +2691,10 @@
       "Vous avez des défenses immunitaires affaiblies, par exemple pendant une chimiothérapie"
     ],
     "sources": [
+      {
+        "title": "Sinusite",
+        "url": "https://www.sante.fr/sinusite-1"
+      },
       {
         "title": "NHS: Sinusitis (sinus infection)",
         "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/"
@@ -2374,9 +2711,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ent"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "ent",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -2394,7 +2736,7 @@
       "Douleur à l’œil soudaine et intense, et œil rouge ; la zone autour de l’œil fait mal quand on appuie",
       "Vision floue et halos colorés, comme un arc-en-ciel, autour des lumières vives ; la vue peut baisser brutalement",
       "Maux de tête, nausées et vomissements",
-      "Sans traitement rapide, une crise aiguë peut entraîner une perte totale de la vue en 2 à 3 heures.",
+      "Une crise aiguë peut faire perdre la vue en quelques heures. En cas de douleur soudaine à l’œil avec baisse de la vue, appelez le 15 ou le 112.",
       "Le glaucome chronique ne donne en général aucun symptôme et est surtout découvert lors d’un examen de la vue de routine"
     ],
     "redFlags": [
@@ -2402,6 +2744,10 @@
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Tout savoir sur le glaucome",
+        "url": "https://www.sante.fr/tout-savoir-sur-le-glaucome"
+      },
       {
         "title": "NHS: Glaucoma",
         "url": "https://www.nhs.uk/conditions/glaucoma/"
@@ -2418,12 +2764,12 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "ophthalmology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2441,18 +2787,29 @@
     "signs": [
       "Yeux rouges qui brûlent ou qui grattent comme s’il y avait du sable dedans",
       "Écoulement ressemblant à du pus qui colle aux cils, avec des yeux larmoyants et qui démangent",
-      "Affecte généralement les deux yeux",
-      "La douleur oculaire n’est pas un signe habituel de conjonctivite ; la douleur peut signifier un problème oculaire plus grave"
+      "Affecte généralement les deux yeux.",
+      "La douleur oculaire n’est pas un signe habituel de conjonctivite ; la douleur peut signifier un problème oculaire plus grave",
+      "Un pharmacien peut vous conseiller si l’œil est irrité sans douleur ni baisse de la vue. Si nécessaire, votre médecin traitant vous oriente vers un ophtalmologue."
     ],
-    "redFlags": [],
+    "redFlags": [
+      "Douleur soudaine et forte dans un œil ou baisse brutale de la vue"
+    ],
     "seeDoctorSoon": [
-      "Douleur oculaire",
-      "Sensibilité à la lumière",
-      "Modifications de la vision, par exemple vous voyez des lignes ondulées ou des éclairs lumineux",
+      "Un œil douloureux ou très sensible à la lumière : demandez un avis médical dans la journée.",
+      "Une forte gêne à la lumière, surtout si vous portez des lentilles",
+      "Votre vision change, par exemple vous voyez des lignes ondulées ou des éclairs lumineux. Une perte soudaine de la vue est une urgence.",
       "Un œil ou les deux très rouges",
-      "Un bébé de moins de 30 jours a un œil rouge avec des sécrétions collantes"
+      "Un nourrisson de moins de 2 ans a un œil rouge avec du pus : consultez son médecin dans la journée."
     ],
     "sources": [
+      {
+        "title": "Yeux rouges (conjonctivite)",
+        "url": "https://www.sante.fr/yeux-rouges-conjonctivite"
+      },
+      {
+        "title": "Œil rouge : que faire et quand consulter ?",
+        "url": "https://www.ameli.fr/assure/sante/themes/oeil-rouge/que-faire-quand-consulter"
+      },
       {
         "title": "NHS: Conjunctivitis",
         "url": "https://www.nhs.uk/conditions/conjunctivitis/"
@@ -2469,9 +2826,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ophthalmology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "ophthalmology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -2489,7 +2851,8 @@
       "Crampes douloureuses dans le bas du ventre qui surviennent par vagues et peuvent se propager au bas du dos et aux cuisses.",
       "Cela peut être une douleur aiguë ou une douleur sourde",
       "Ne dure généralement pas plus de 3 jours et peut gêner les activités quotidiennes",
-      "L’endométriose, l’adénomyose, les fibromes, l’infection génitale haute (maladie inflammatoire pelvienne) et le stérilet (DIU), surtout dans les 3 à 6 premiers mois après sa pose, peuvent aussi provoquer des règles douloureuses"
+      "L’endométriose, l’adénomyose, les fibromes, l’infection génitale haute (maladie inflammatoire pelvienne) et le stérilet (DIU), surtout dans les 3 à 6 premiers mois après sa pose, peuvent aussi provoquer des règles douloureuses",
+      "Pour parler de règles douloureuses, vous pouvez consulter votre médecin traitant, une sage-femme ou votre gynécologue si vous avez déclaré un médecin traitant."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -2500,6 +2863,10 @@
       "Douleur pendant les rapports sexuels, en urinant ou en allant à la selle"
     ],
     "sources": [
+      {
+        "title": "Règles douloureuses (Dysménorrhées)",
+        "url": "https://www.sante.fr/regles-douloureuses-dysmenorrhees"
+      },
       {
         "title": "NHS: Period pain",
         "url": "https://www.nhs.uk/conditions/period-pain/"
@@ -2516,9 +2883,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gynecology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gynecology",
+          "access": "direct"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -2537,7 +2909,9 @@
       "Ronflements très bruyants et réveils fréquents la nuit",
       "Forte envie de dormir pendant la journée, difficultés de concentration, sautes d’humeur et mal de tête au réveil le matin",
       "Souvent, les personnes ne savent pas qu’elles se sont réveillées de nombreuses fois dans la nuit ; c’est en général quelqu’un qui vit avec elles qui le remarque",
-      "Plus fréquente chez les personnes en surpoids, qui ont un cou large, plus âgées, qui ont des antécédents familiaux, qui boivent de l’alcool, qui fument, qui ont de grosses amygdales ou de grosses végétations, ou qui dorment sur le dos"
+      "Plus fréquente chez les personnes en surpoids, qui ont un cou large, plus âgées, qui ont des antécédents familiaux, qui boivent de l’alcool, qui fument, qui ont de grosses amygdales ou de grosses végétations, ou qui dorment sur le dos",
+      "Votre médecin traitant peut vous orienter vers un pneumologue ou un médecin du sommeil pour un enregistrement du sommeil.",
+      "Un ORL peut intervenir pour examiner les voies respiratoires supérieures."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -2545,6 +2919,10 @@
       "Vous avez toujours très sommeil dans la journée"
     ],
     "sources": [
+      {
+        "title": "Qu’est-ce qu’un syndrome d’apnées du sommeil",
+        "url": "https://www.sante.fr/quest-ce-quun-syndrome-dapnees-du-sommeil"
+      },
       {
         "title": "NHS: Sleep apnoea",
         "url": "https://www.nhs.uk/conditions/sleep-apnoea/"
@@ -2561,12 +2939,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "respiratory"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "ent",
-          "access": "direct"
+          "department": "respiratory",
+          "access": "referral"
         }
       ]
     },
@@ -2583,7 +2961,8 @@
     "signs": [
       "Les maux de dos sont très courants ; une cause fréquente est une blessure telle qu’une élongation musculaire",
       "Il peut y avoir une raideur, des spasmes musculaires ou un gonflement du dos.",
-      "Souvent, il n’y a pas de cause claire ; la douleur s’améliore en général d’elle-même en quelques semaines, mais elle peut durer plus longtemps ou revenir régulièrement"
+      "Souvent, il n’y a pas de cause claire ; la douleur s’améliore en général d’elle-même en quelques semaines, mais elle peut durer plus longtemps ou revenir régulièrement",
+      "Votre médecin traitant peut prescrire des séances de kinésithérapie ou vous orienter vers un rhumatologue ou un médecin de réadaptation. Selon la cause et l’évolution, il peut demander un avis chirurgical ou un avis en centre de la douleur si les douleurs durent plus de 3 mois."
     ],
     "redFlags": [
       "Maux de dos avec douleur, picotements, faiblesse ou engourdissement dans les deux jambes",
@@ -2603,6 +2982,10 @@
     ],
     "sources": [
       {
+        "title": "Mal de dos (lombalgie)",
+        "url": "https://www.sante.fr/mal-de-dos-lombalgie"
+      },
+      {
         "title": "NHS: Back pain",
         "url": "https://www.nhs.uk/conditions/back-pain/"
       }
@@ -2614,16 +2997,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2659,6 +3038,10 @@
     ],
     "sources": [
       {
+        "title": "Symptômes, diagnostic et évolution de la spondylarthrite",
+        "url": "https://www.ameli.fr/assure/sante/themes/spondylarthrite-ankylosante/symptomes-diagnostic-evolution"
+      },
+      {
         "title": "NHS: Ankylosing spondylitis",
         "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
       },
@@ -2678,12 +3061,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "rheumatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "orthopedics",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         }
       ]
     },
@@ -2705,7 +3088,7 @@
       "L’ostéoporose rend les os fragiles : une petite chute ou un petit choc peut suffire à casser un os ; c’est souvent le premier signe de l’ostéoporose",
       "De petites fractures des vertèbres peuvent provoquer des douleurs dans le dos, un dos courbé ou voûté et une perte de taille",
       "De nombreuses personnes atteintes d’ostéoporose ne présentent aucun symptôme",
-      "Plus probable chez les personnes âgées, les femmes après la ménopause, les personnes dont un parent a eu de l’ostéoporose, les personnes qui prennent des corticoïdes en comprimés pendant longtemps, les fumeurs, les gros buveurs et les personnes trop maigres ou qui manquent de calcium ou de vitamine D"
+      "Le risque de fracture augmente avec l’âge, après la ménopause, en particulier avant 40 ans, après une fracture due à un choc léger ou si votre mère s’est fracturé la hanche. La maigreur, le tabac, l’excès d’alcool, le manque de calcium ou de vitamine D et les traitements prolongés par corticoïdes augmentent aussi le risque. Parlez-en avec votre médecin traitant."
     ],
     "redFlags": [
       "Douleur intense après une chute ou une blessure",
@@ -2717,6 +3100,14 @@
       "Votre colonne s’est courbée, vous vous tenez voûté ou vous avez perdu de la taille"
     ],
     "sources": [
+      {
+        "title": "Ostéoporose",
+        "url": "https://www.sante.fr/osteoporose-1"
+      },
+      {
+        "title": "Les médicaments de l’ostéoporose",
+        "url": "https://www.has-sante.fr/jcms/c_1751307/fr/les-medicaments-de-l-osteoporose"
+      },
       {
         "title": "NHS: Osteoporosis",
         "url": "https://www.nhs.uk/conditions/osteoporosis/"
@@ -2733,18 +3124,19 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "spine-surgery",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         },
         {
-          "department": "endocrinology",
-          "access": "direct"
+          "department": "spine-surgery",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Dans les prochains jours"
     },
     "exams": [
       "spine-xray",
@@ -2764,16 +3156,21 @@
       "La douleur peut être vive, sourde, brûlante, en coup de poignard, ou s’étendre le long de la côte ; elle peut être permanente ou aller et venir",
       "La toux, les éternuements, les sauts et la respiration l’aggravent",
       "Causes courantes : chirurgie thoracique, zona, blessure, drain thoracique ou chirurgie mammaire ; une grossesse, un nerf coincé, une infection ou une inflammation peuvent également en être la cause",
-      "La douleur peut persister longtemps après la guérison de la cause initiale"
+      "La douleur peut persister longtemps après la guérison de la cause initiale",
+      "Si les douleurs durent plus de 3 mois, votre médecin peut demander l’avis d’une structure spécialisée dans la douleur chronique."
     ],
     "redFlags": [
       "Douleur dans la poitrine ou dans le haut du dos avec difficulté respiratoire soudaine, rythme cardiaque très rapide ou évanouissement : il peut s’agir d’un caillot de sang dans le poumon (embolie pulmonaire)"
     ],
     "seeDoctorSoon": [
-      "Première douleur thoracique : faites d’abord écarter par un médecin un problème cardiaque ou pulmonaire",
+      "Une première douleur thoracique doit être évaluée rapidement. Si elle est soudaine ou si vous avez un doute sur sa gravité, appelez le 15.",
       "Une éruption cutanée ou des cloques sur une zone du côté douloureux : il peut s’agir d’un zona, et plus vite un médecin l’examine, mieux c’est"
     ],
     "sources": [
+      {
+        "title": "Définition et causes d'une douleur thoracique",
+        "url": "https://www.ameli.fr/assure/sante/themes/douleur-thoracique/definition-causes"
+      },
       {
         "title": "WebMD: What to Know About Intercostal Neuralgia",
         "url": "https://www.webmd.com/pain-management/what-to-know-intercostal-neuralgia"
@@ -2790,14 +3187,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "neurology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Dans la journée"
     },
     "exams": [
       "physical-exam",
@@ -2815,7 +3213,8 @@
       "Les muscles du cou se contractent en spasme ou en crampe, ce qui cause douleur et raideur ; la tête peut être tirée d’un côté",
       "Causes fréquentes : le cou est resté dans une mauvaise position pendant le sommeil, une position assise inconfortable pendant longtemps (par exemple en avion), ou un petit étirement d’un muscle du cou",
       "Elle est fréquente chez les jeunes et n’est généralement pas liée à une blessure antérieure au cou.",
-      "Cela s’améliore généralement en 7 à 10 jours"
+      "Cela s’améliore généralement en 7 à 10 jours",
+      "Votre médecin traitant peut prescrire des séances de kinésithérapie ou vous orienter vers un rhumatologue ou un médecin de réadaptation. Selon la cause et l’évolution, il peut demander un avis chirurgical ou un avis en centre de la douleur si les douleurs durent plus de 3 mois."
     ],
     "redFlags": [
       "De la fièvre, un mal de gorge, des difficultés à avaler ou plus de salive que d’habitude qui s’écoule de la bouche",
@@ -2828,6 +3227,10 @@
       "Les antidouleurs ne soulagent pas"
     ],
     "sources": [
+      {
+        "title": "Torticolis et mal de nuque",
+        "url": "https://www.sante.fr/torticolis-et-mal-de-nuque"
+      },
       {
         "title": "NHS: Neck pain",
         "url": "https://www.nhs.uk/conditions/neck-pain/"
@@ -2844,16 +3247,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2870,7 +3269,8 @@
       "La douleur est en général sourde, avec parfois des douleurs vives",
       "La douleur s’aggrave quand on est assis, qu’on s’assoit ou se relève, qu’on se penche en avant ou qu’on va à la selle. Elle peut gêner le sommeil et la vie de tous les jours",
       "Causes fréquentes : grossesse et accouchement, chute sur le coccyx, longues périodes de conduite ou de vélo, mauvaise posture, surpoids ou insuffisance pondérale et articulation trop lâche ou trop raide ; parfois aucune cause n’est trouvée",
-      "Cela peut s’améliorer après quelques semaines, mais cela dure parfois plus longtemps"
+      "Cela peut s’améliorer après quelques semaines, mais cela dure parfois plus longtemps",
+      "Votre médecin traitant peut prescrire des séances de kinésithérapie ou vous orienter vers un rhumatologue ou un médecin de réadaptation. Selon la cause et l’évolution, il peut demander un avis chirurgical ou un avis en centre de la douleur si les douleurs durent plus de 3 mois."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -2891,16 +3291,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "pain-management",
-          "access": "direct"
-        },
-        {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2927,12 +3323,19 @@
       "Difficulté soudaine à respirer",
       "Douleur dans la poitrine ou dans le haut du dos",
       "Un rythme cardiaque très rapide",
-      "Quelqu’un s’est évanoui"
+      "Quelqu’un s’est évanoui",
+      "Toux avec des crachats de sang, surtout si vous avez des facteurs de risque de phlébite ou d’autres signes d’embolie pulmonaire"
     ],
-    "seeDoctorSoon": [
-      "Cracher du sang en toussant"
-    ],
+    "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Embolie pulmonaire",
+        "url": "https://www.ameli.fr/assure/sante/urgence/pathologies/embolie-pulmonaire"
+      },
+      {
+        "title": "Prévention et traitement de la maladie thromboembolique veineuse en médecine – Argumentaire",
+        "url": "https://ansm.sante.fr/uploads/2021/03/11/5e0d9dde31597a32d4f5c315a7690521.pdf"
+      },
       {
         "title": "NHS: Pulmonary embolism",
         "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
@@ -2945,12 +3348,12 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "respiratory",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2975,17 +3378,22 @@
       "Elle affecte généralement un sein et les symptômes apparaissent souvent rapidement.",
       "Les rougeurs peuvent être plus difficiles à voir sur une peau noire ou brune",
       "Le mamelon peut laisser échapper un liquide blanc ou strié de sang",
-      "Le tabac, un mamelon abîmé (piercing ou eczéma), des implants mammaires, des défenses immunitaires affaiblies (par exemple par un diabète), et le rasage ou l’épilation des poils autour du mamelon augmentent le risque"
+      "Le tabac, un mamelon abîmé (piercing ou eczéma), des implants mammaires, des défenses immunitaires affaiblies (par exemple par un diabète), et le rasage ou l’épilation des poils autour du mamelon augmentent le risque",
+      "Si vous pensez avoir une mastite, contactez votre médecin traitant dans la journée. Si vous allaitez, vous pouvez aussi contacter directement une sage-femme."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Vous vous sentez très mal",
       "Les symptômes s’aggravent rapidement",
-      "Pas de début d’amélioration 12 à 24 heures après le début des soins à la maison",
-      "Pas de début d’amélioration 48 heures après le début des antibiotiques",
+      "Les soins à domicile ne vous soulagent pas : contactez votre médecin traitant ou votre sage-femme dans la journée.",
+      "Les symptômes persistent malgré le traitement antibiotique ou s’aggravent. Recontactez le prescripteur.",
       "Vous avez une mastite et vous n’allaitez pas"
     ],
     "sources": [
+      {
+        "title": "Les premiers mois de votre bébé : du lait uniquement",
+        "url": "https://www.ameli.fr/assure/sante/themes/alimentation/alimentation-0-3-ans/premiers-mois-lait-uniquement"
+      },
       {
         "title": "NHS: Mastitis",
         "url": "https://www.nhs.uk/conditions/mastitis/"
@@ -2998,9 +3406,19 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "general-surgery"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gynecology",
+          "access": "direct"
+        },
+        {
+          "department": "general-surgery",
+          "access": "referral"
+        }
+      ],
+      "timeframe": "Dans la journée"
     },
     "exams": [
       "physical-exam",
@@ -3015,7 +3433,9 @@
     "signs": [
       "La douleur mammaire liée aux règles commence jusqu’à 2 semaines avant les règles, augmente, puis disparaît à la fin des règles ; elle touche souvent les deux seins et peut s’étendre jusqu’à l’aisselle",
       "Autres causes : une entorse ou une élongation au cou, à l’épaule ou au dos, ressentie comme une douleur au sein ; la pilule contraceptive, le traitement hormonal de la ménopause et certains antidépresseurs ; une mastite ou un abcès du sein ; une grossesse ; les changements hormonaux de la ménopause ; un soutien-gorge mal ajusté",
-      "Il est peu probable que la douleur mammaire à elle seule soit un signe de cancer du sein"
+      "Il est peu probable que la douleur mammaire à elle seule soit un signe de cancer du sein",
+      "Pour une douleur au sein, parlez-en à votre médecin traitant, à une sage-femme ou à votre gynécologue si vous avez déclaré un médecin traitant. Si vous sentez une grosseur, consultez votre médecin traitant pour faire le point.",
+      "En France, le dépistage organisé du cancer du sein propose une mammographie tous les 2 ans de 50 à 74 ans, en l’absence de symptômes. Si vous remarquez une grosseur, une douleur nouvelle ou un autre changement, consultez sans attendre le prochain dépistage."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -3030,6 +3450,10 @@
       {
         "title": "NHS: Breast pain",
         "url": "https://www.nhs.uk/conditions/breast-pain/"
+      },
+      {
+        "title": "Dépistage du cancer du sein",
+        "url": "https://www.cancer.fr/professionnels-de-sante/prevention-et-depistages/depistage-et-detection-precoce/depistage-du-cancer-du-sein"
       }
     ],
     "msd": {
@@ -3039,9 +3463,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "general-surgery"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gynecology",
+          "access": "direct"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -3065,7 +3494,8 @@
       "La cause la plus fréquente est l’éclatement d’un anévrisme cérébral (un renflement de la paroi d’un vaisseau sanguin) ; un traumatisme crânien grave ou un défaut dans la formation des vaisseaux sanguins du cerveau peuvent également en être la cause ; des antécédents familiaux d’anévrismes le rendent plus probable",
       "Cela peut survenir à tout moment, mais cela est plus probable en toussant, en faisant un effort pour aller aux toilettes, en soulevant quelque chose de lourd ou pendant les rapports sexuels.",
       "Il peut également y avoir une sensibilité à la lumière, des convulsions ou des tremblements incontrôlés.",
-      "Le rétablissement peut prendre des mois, voire des années, et certaines personnes se retrouvent avec des problèmes physiques ou mentaux durables."
+      "Le rétablissement peut prendre des mois, voire des années, et certaines personnes se retrouvent avec des problèmes physiques ou mentaux durables.",
+      "Le SAMU oriente vers une équipe hospitalière spécialisée qui peut faire intervenir la neurochirurgie ou la neuroradiologie interventionnelle."
     ],
     "redFlags": [
       "Un mal de tête soudain et extrêmement douloureux qui ne disparaît pas",
@@ -3076,6 +3506,10 @@
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Anévrisme",
+        "url": "https://www.sante.fr/anevrisme-0"
+      },
       {
         "title": "NHS: Subarachnoid haemorrhage",
         "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/"
@@ -3088,12 +3522,12 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "neurology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -3106,8 +3540,8 @@
   "gastroenteritis": {
     "name": "Gastro-entérite (gastro)",
     "symptomNotes": {
-      "diarrhea": "Selles très molles ou liquides. La diarrhée s’arrête généralement en 5 à 7 jours",
-      "nausea-vomiting": "Les vomissements s’arrêtent généralement en 1 ou 2 jours",
+      "diarrhea": "Selles très molles ou liquides. La diarrhée disparaît souvent en quelques jours.",
+      "nausea-vomiting": "Les vomissements se calment souvent en quelques jours.",
       "periumbilical-pain": "Douleur au ventre",
       "epigastric-pain": "Douleur au ventre",
       "thirst": "La diarrhée et les vomissements peuvent vous déshydrater : vous avez soif et vous urinez moins."
@@ -3116,9 +3550,9 @@
       "Le plus souvent due à un virus ou une bactérie qui s’attrape facilement, ou à des aliments qui n’étaient pas sains",
       "L’intoxication alimentaire commence en général quelques heures à quelques jours après avoir mangé l’aliment en cause, parfois quelques semaines plus tard",
       "Diarrhée, nausées ou vomissements, et parfois mal au ventre, forte fièvre et sensation générale de malaise",
-      "La diarrhée s’arrête généralement en 5 à 7 jours et les vomissements en 1 ou 2 jours.",
-      "Buvez beaucoup, par petites gorgées si vous avez la nausée ; mangez quand vous le pouvez et évitez au début les aliments gras ou épicés",
-      "Elle se transmet facilement : lavez-vous souvent les mains à l’eau et au savon, et n’allez ni au travail ni à l’école tant que vous n’avez pas passé 2 jours sans diarrhée ni vomissements"
+      "Chez l’adulte, les symptômes disparaissent le plus souvent en 2 à 3 jours.",
+      "Buvez souvent par petites gorgées si vous avez la nausée. Pour un jeune enfant, demandez au pharmacien ou à votre médecin comment utiliser un soluté de réhydratation orale (SRO).",
+      "Lavez-vous souvent les mains à l’eau et au savon. Évitez les activités en collectivité pendant la phase aiguë et renseignez-vous sur les consignes de l’établissement ou de la crèche. Si votre travail vous amène à manipuler des aliments, cessez de le faire tant que vous avez la diarrhée."
     ],
     "redFlags": [
       "Vomissements de sang ou vomissements qui ressemblent à du marc de café",
@@ -3129,17 +3563,34 @@
       "Un mal de ventre soudain et intense",
       "Peau, lèvres ou langue bleues, grises, pâles ou marbrées",
       "Grande difficulté à respirer, ou respiration rapide et superficielle",
-      "Confusion, ou la personne ne réagit pas comme d’habitude"
+      "Confusion, ou la personne ne réagit pas comme d’habitude",
+      "Signes de déshydratation, comme une grande soif avec la bouche sèche et très peu d’urine, ou une personne âgée qui ne boit plus et devient somnolente ou confuse"
     ],
     "seeDoctorSoon": [
       "Vous vomissez sans arrêt et vous ne gardez pas ce que vous buvez",
       "Diarrhée sanglante ou saignement par l’anus",
-      "Diarrhée pendant plus de 7 jours ou vomissements pendant plus de 2 jours",
-      "Signes de déshydratation qui persistent après l’utilisation des sachets de réhydratation orale",
+      "Chez l’adulte, diarrhée ou vomissements qui durent plus de 2 jours.",
+      "Signes de déshydratation qui persistent malgré le soluté de réhydratation orale. En cas de soif avec bouche sèche et diminution des urines, appelez le 15.",
       "Un enfant de moins de 5 ans présentant des signes de déshydratation, comme moins de couches mouillées",
       "Un bébé de moins de 12 mois qui vous inquiète, ou un enfant qui arrête de s’alimenter au sein ou au biberon alors qu’il est malade"
     ],
     "sources": [
+      {
+        "title": "Symptômes, causes et évolution de la gastro-entérite chez un adulte",
+        "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-adulte/reconnaitre-gastro-enterite"
+      },
+      {
+        "title": "Règlement (CE) nº 852/2004 relatif à l’hygiène des denrées alimentaires",
+        "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02004R0852-20210324"
+      },
+      {
+        "title": "Survenue de maladies infectieuses dans une collectivité. Conduites à tenir",
+        "url": "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=306"
+      },
+      {
+        "title": "Diarrhée et gastro-entérite de l’adulte : que faire ?",
+        "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-adulte/bons-reflexes-que-faire"
+      },
       {
         "title": "NHS: Diarrhoea and vomiting",
         "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
@@ -3160,12 +3611,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-practice",
-          "access": "direct"
+          "department": "gastroenterology",
+          "access": "referral"
         }
       ]
     },
@@ -3192,7 +3643,9 @@
       "Maux de ventre, ballonnements et nausées",
       "Causes fréquentes : manque de fibres ou de boisson, temps prolongé en position assise ou allongée, envie d’aller à la selle qu’on retient, changement d’alimentation ou d’habitudes, certains médicaments, stress, anxiété ou dépression",
       "Plus fréquente pendant et après la grossesse et après 65 ans ; rarement due à une maladie comme la maladie diverticulaire ou un cancer de l’intestin",
-      "Quand la constipation dure, les selles peuvent s’accumuler dans le rectum. Il est fréquent que des selles liquides s’écoulent autour du bouchon"
+      "Quand la constipation dure, les selles peuvent s’accumuler dans le rectum. Il est fréquent que des selles liquides s’écoulent autour du bouchon",
+      "Un pharmacien peut vous conseiller si la constipation est passagère. Si elle est nouvelle, revient souvent ou s’accompagne de sang dans les selles, parlez-en à votre médecin traitant.",
+      "Le dépistage organisé du cancer colorectal en France propose un test immunologique dans les selles tous les 2 ans, de 50 à 74 ans, aux personnes sans symptômes. Si votre transit change ou si vous voyez du sang, consultez votre médecin traitant sans attendre ce test."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -3206,6 +3659,14 @@
       "Douleur au ventre"
     ],
     "sources": [
+      {
+        "title": "Constipation de l'adulte : définition, symptômes, facteurs favorisants",
+        "url": "https://www.ameli.fr/assure/sante/themes/constipation-adulte/definition-symptomes-facteurs-favorisants"
+      },
+      {
+        "title": "Dépistage du cancer colorectal",
+        "url": "https://www.cancer.fr/professionnels-de-sante/prevention-et-depistages/depistage-et-detection-precoce/depistage-du-cancer-colorectal"
+      },
       {
         "title": "NHS: Constipation",
         "url": "https://www.nhs.uk/conditions/constipation/"
@@ -3222,12 +3683,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-practice",
-          "access": "direct"
+          "department": "gastroenterology",
+          "access": "referral"
         }
       ]
     },
@@ -3252,21 +3713,27 @@
       "Lorsque les poches s’enflamment ou s’infectent, il s’agit d’une diverticulite : la douleur est plus intense et constante, souvent accompagnée d’une température élevée.",
       "Constipation, diarrhée, ballonnements et sang ou mucus dans vos selles",
       "Les symptômes peuvent ressembler à ceux du syndrome de l’intestin irritable (côlon irritable)",
-      "Rarement, cela entraîne un abcès, une obstruction intestinale ou un trou dans l’intestin."
+      "Rarement, cela entraîne un abcès, une obstruction intestinale ou un trou dans l’intestin.",
+      "Un chirurgien viscéral et digestif peut intervenir en cas de complication."
     ],
     "redFlags": [
       "Douleur intense au ventre avec vomissements, ventre gonflé ou impossibilité d’aller à la selle ou d’évacuer des gaz",
       "Saignement abondant par l’anus",
-      "Confusion, peau pâle ou marbrée, température très élevée ou température basse, ou respiration rapide (signe possible de sepsis, une réaction grave à une infection)"
+      "Confusion, peau pâle ou marbrée, température très élevée ou température basse, ou respiration rapide (signe possible de sepsis, une réaction grave à une infection)",
+      "Douleur au ventre avec fièvre et vomissements, ou saignement par l’anus avec douleur intense ou malaise"
     ],
     "seeDoctorSoon": [
       "Sang ou glaires dans les selles",
       "Des douleurs au ventre qui s’aggravent ou ne disparaissent pas",
       "Une température élevée ou une sensation de chaud et de froid accompagnée de frissons",
       "Vous vomissez à répétition et vous ne gardez pas ce que vous buvez",
-      "Diarrhée pendant plus de 7 jours ou vomissements pendant plus de 2 jours"
+      "Diarrhée ou vomissements qui persistent. Si vous suspectez une diverticulite, contactez votre médecin traitant dans la journée."
     ],
     "sources": [
+      {
+        "title": "Diverticulose et diverticulite du côlon",
+        "url": "https://www.sante.fr/diverticulose-et-diverticulite-du-colon"
+      },
       {
         "title": "NHS: Diverticular disease and diverticulitis",
         "url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/"
@@ -3283,18 +3750,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-surgery",
-          "access": "direct"
-        },
-        {
-          "department": "emergency",
-          "access": "direct"
+          "department": "gastroenterology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Dans la journée"
     },
     "exams": [
       "blood-routine",
@@ -3351,12 +3815,12 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "general-surgery",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -3378,9 +3842,10 @@
       "Douleur, brûlure ou gêne dans le haut du ventre ; sensation d’être rassasié trop vite ou d’avoir l’estomac trop plein après le repas ; ballonnements, nausées et rots",
       "Les symptômes apparaissent généralement après avoir mangé ou bu et reviennent régulièrement.",
       "On parle de dyspepsie fonctionnelle quand les examens, comme une endoscopie, ne trouvent ni ulcère, ni inflammation, ni autre cause ; c’est un trouble du fonctionnement entre l’intestin et le cerveau",
-      "Différence avec la gastrite et l’ulcère de l’estomac : dans ces maladies, l’endoscopie montre une muqueuse de l’estomac enflammée ou un ulcère, souvent dus à H. pylori ou à des antidouleurs comme l’ibuprofène ; dans la dyspepsie fonctionnelle, ces examens ne trouvent rien",
-      "Ce qui peut déclencher les symptômes : café, alcool, chocolat, aliments gras ou épicés, anxiété ou dépression, et antidouleurs comme l’ibuprofène ou l’aspirine",
-      "L’indigestion est plus probable si vous êtes en surpoids, si vous fumez ou si vous êtes enceinte"
+      "Différence avec la gastrite et l’ulcère de l’estomac : dans ces maladies, l’endoscopie montre une muqueuse de l’estomac enflammée ou un ulcère, souvent dus à H. pylori ou à des anti-inflammatoires (AINS) comme l’ibuprofène ; dans la dyspepsie fonctionnelle, ces examens ne trouvent rien",
+      "Ce qui peut déclencher les symptômes : café, alcool, chocolat, aliments gras ou épicés, anxiété ou dépression, et anti-inflammatoires (AINS) comme l’ibuprofène ou l’aspirine",
+      "L’indigestion est plus probable si vous êtes en surpoids, si vous fumez ou si vous êtes enceinte",
+      "Si vous envisagez de prendre un antiacide ou un pansement gastrique, demandez conseil au pharmacien et suivez la notice."
     ],
     "redFlags": [
       "Douleur à la poitrine, à la mâchoire, au cou ou au bras",
@@ -3401,6 +3866,10 @@
     ],
     "sources": [
       {
+        "title": "Qu’est-ce que la dyspepsie ou digestion difficile ?",
+        "url": "https://www.ameli.fr/assure/sante/themes/dyspepsie-mauvaise-digestion/definition-causes-symptomes-dyspepsie"
+      },
+      {
         "title": "NHS: Indigestion",
         "url": "https://www.nhs.uk/conditions/indigestion/"
       },
@@ -3420,9 +3889,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "h-pylori-breath-test",
@@ -3446,9 +3920,12 @@
       "Beaucoup de personnes, surtout les enfants, n’ont que des symptômes légers, ou aucun",
       "L’hépatite A se transmet par les selles : eau souillée, aliments lavés ou cultivés avec de l’eau souillée, aliments préparés par une personne infectée, ou contact rapproché ; elle guérit en général d’elle-même en 3 à 6 mois",
       "L’hépatite B se transmet par le sang et les autres liquides du corps : rapports sexuels sans préservatif, partage d’aiguilles, matériel non stérilisé pour les tatouages, les piercings ou les soins médicaux, et de la mère au bébé à la naissance ; chez l’adulte, une infection récente guérit en général en 1 à 3 mois, et on parle d’hépatite chronique si elle dure plus de 6 mois",
-      "Ne buvez pas d’alcool pendant la maladie, et demandez conseil à un pharmacien ou à un médecin avant de prendre des antidouleurs"
+      "Ne buvez pas d’alcool pendant la maladie, et demandez conseil à un pharmacien ou à un médecin avant de prendre des antidouleurs",
+      "En cas d’hépatite A, les collectivités (école, crèche, etc.) prévoient une éviction de 10 jours à partir de la jaunisse ou des premiers signes en l’absence de jaunisse. L’hépatite B ne nécessite pas d’éviction. La vaccination contre l’hépatite B est obligatoire chez le nourrisson."
     ],
-    "redFlags": [],
+    "redFlags": [
+      "Peau ou yeux jaunes avec confusion, somnolence inhabituelle ou saignement"
+    ],
     "seeDoctorSoon": [
       "Symptômes d’hépatite pendant la grossesse",
       "Symptômes d’hépatite après 60 ans",
@@ -3457,6 +3934,18 @@
       "Vous avez peut-être été exposé à l’hépatite B, par exemple lors de rapports sexuels sans préservatif ou en partageant des aiguilles"
     ],
     "sources": [
+      {
+        "title": "Hépatite B",
+        "url": "https://www.sante.fr/hepatite-b"
+      },
+      {
+        "title": "Calendrier simplifié des vaccinations 2026",
+        "url": "https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006840.pdf"
+      },
+      {
+        "title": "Survenue de maladies infectieuses dans une collectivité. Conduites à tenir",
+        "url": "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=306"
+      },
       {
         "title": "NHS: Hepatitis A",
         "url": "https://www.nhs.uk/conditions/hepatitis-a/"
@@ -3477,14 +3966,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-practice",
-          "access": "direct"
+          "department": "gastroenterology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Dans les prochains jours"
     },
     "exams": [
       "blood-biochemistry",
@@ -3520,6 +4010,10 @@
     ],
     "sources": [
       {
+        "title": "Hernie inguinale de l'adulte",
+        "url": "https://www.ameli.fr/assure/sante/themes/hernie-inguinale-adulte"
+      },
+      {
         "title": "NHS: Hernia",
         "url": "https://www.nhs.uk/conditions/hernia/"
       },
@@ -3539,9 +4033,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "general-surgery"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "general-surgery",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam"
@@ -3557,13 +4056,13 @@
     "signs": [
       "Le testicule se tord, provoquant une douleur soudaine et intense dans un testicule",
       "Elle peut s’accompagner de nausées, de vomissements ou d’un mal de ventre",
-      "Une douleur au testicule qui dure plus d’une heure ou ne se calme pas au repos doit être considérée comme une torsion possible",
-      "Sans traitement rapide, on peut perdre le testicule : allez à l’hôpital le plus vite possible"
+      "Une douleur soudaine d’un testicule, même si elle s’atténue ensuite, peut être une torsion.",
+      "Appelez le 15 ou le 112 immédiatement. L’intervention doit avoir lieu dans les 6 heures qui suivent la torsion pour limiter le risque de perdre le testicule."
     ],
     "redFlags": [
       "Douleur soudaine et intense dans un testicule",
       "Douleur au testicule avec des nausées, des vomissements ou un mal de ventre",
-      "Douleur au testicule qui dure plus de 1 heure ou persiste au repos"
+      "Douleur au testicule qui persiste au repos ou revient après un début brutal. N’attendez pas qu’elle dure une heure."
     ],
     "seeDoctorSoon": [
       "Douleur ou inconfort dans un testicule qui vous inquiète",
@@ -3571,6 +4070,10 @@
       "Un testicule plus gros que l’autre"
     ],
     "sources": [
+      {
+        "title": "Torsion du testicule",
+        "url": "https://www.ameli.fr/assure/sante/urgence/pathologies/torsion-testicule"
+      },
       {
         "title": "NHS: Testicle pain",
         "url": "https://www.nhs.uk/conditions/testicle-pain/"
@@ -3587,12 +4090,12 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "urology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -3619,7 +4122,7 @@
       "Du même côté que la douleur : un œil rouge et larmoyant, une paupière tombante et gonflée, une pupille plus petite, un visage en sueur et un nez bouché ou qui coule",
       "Les crises peuvent revenir plusieurs fois par jour pendant des semaines ou des mois, souvent à la même période de l’année ou à la même heure ; les intervalles entre ces périodes peuvent durer de quelques semaines à plusieurs années, ou il peut n’y en avoir aucun",
       "Plus fréquente chez les hommes de 30 à 39 ans ou de 40 à 49 ans et chez les personnes qui ont un proche parent atteint. Le tabac, l’alcool, les odeurs fortes comme le parfum, la peinture ou l’essence et l’exercice peuvent déclencher une crise",
-      "Le paracétamol (acétaminophène) et l’ibuprofène ne soulagent pas ; les crises se traitent par oxygène ou par un triptan en injection ou en spray nasal"
+      "Le paracétamol et l’ibuprofène ne soulagent généralement pas ces crises. Le médecin peut prescrire de l’oxygène médical ou une injection de sumatriptan (Imiject)."
     ],
     "redFlags": [
       "Une paupière tombante d’un côté pour la première fois",
@@ -3634,6 +4137,14 @@
       "Le diagnostic a été posé, mais les maux de tête s’aggravent, durent plus longtemps, ou votre traitement habituel ne fait plus effet"
     ],
     "sources": [
+      {
+        "title": "Céphalées : consultation médicale et traitement",
+        "url": "https://www.ameli.fr/assure/sante/themes/mal-tete/examen-traitement"
+      },
+      {
+        "title": "IMIJECT 6 mg/0,5 ml, solution injectable pour voie sous-cutanée",
+        "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/66276750/extrait"
+      },
       {
         "title": "NHS: Cluster headaches",
         "url": "https://www.nhs.uk/conditions/cluster-headaches/"
@@ -3654,9 +4165,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -3680,7 +4196,8 @@
       "Vision double ou perte de la vue d’un ou des deux yeux",
       "Symptômes ressemblant à la grippe, fatigue, perte de poids sans raison et moral en baisse",
       "Certaines personnes ressentent également des douleurs et des raideurs autour des épaules, du cou et des hanches (polymyalgie rhumatismale).",
-      "Sans traitement rapide, elle peut rendre aveugle ou provoquer un accident vasculaire cérébral ; à cause du risque pour la vue, les médecins commencent souvent un traitement par corticoïdes avant même que le diagnostic soit confirmé"
+      "Sans traitement rapide, la maladie peut faire perdre la vue ou provoquer un AVC. Si le médecin la soupçonne fortement, il peut commencer des corticoïdes avant d’avoir tous les résultats, en urgence si la vue est touchée.",
+      "Selon la situation, votre médecin traitant peut demander un avis en médecine interne, en rhumatologie ou en ophtalmologie."
     ],
     "redFlags": [
       "Vision double soudaine ou perte de la vue d’un ou des deux yeux"
@@ -3689,6 +4206,14 @@
       "Vous pensez avoir une artérite temporale : un mal de tête nouveau avec des douleurs aux tempes ou au cuir chevelu, ou une douleur à la mâchoire en mangeant"
     ],
     "sources": [
+      {
+        "title": "Mal de tête (céphalée) : définition et causes",
+        "url": "https://www.ameli.fr/assure/sante/themes/mal-tete/definition-causes"
+      },
+      {
+        "title": "Protocole National de Diagnostic et de Soins (PNDS) – Artérite à Cellules Géantes (Horton)",
+        "url": "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"
+      },
       {
         "title": "NHS: Temporal arteritis",
         "url": "https://www.nhs.uk/conditions/giant-cell-arteritis/"
@@ -3709,18 +4234,19 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "rheumatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "ophthalmology",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         },
         {
-          "department": "neurology",
-          "access": "direct"
+          "department": "ophthalmology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Dans la journée"
     },
     "exams": [
       "esr-crp",
@@ -3743,7 +4269,8 @@
       "La hanche est raide après une position assise prolongée ou au réveil, il devient donc difficile de mettre des chaussures et des chaussettes ou de monter et descendre d’une voiture.",
       "La hanche peut grincer ou se bloquer quand elle bouge ; elle bouge moins loin qu’avant, et vous pouvez boiter",
       "Les symptômes vont et viennent et peuvent changer en fonction de votre niveau d’activité et de la météo.",
-      "Plus fréquente après 50 ans. Le risque augmente en cas de surpoids, de blessure passée à la hanche, d’arthrose de la hanche dans votre famille ou de malformation de la hanche présente dès la naissance (dysplasie de la hanche)."
+      "Plus fréquente après 50 ans. Le risque augmente en cas de surpoids, de blessure passée à la hanche, d’arthrose de la hanche dans votre famille ou de malformation de la hanche présente dès la naissance (dysplasie de la hanche).",
+      "Votre médecin traitant peut prescrire de la kinésithérapie ou demander l’avis d’un rhumatologue. Il peut vous orienter vers un chirurgien orthopédiste si une prothèse est envisagée."
     ],
     "redFlags": [
       "Douleur intense à la hanche après une chute ou une blessure",
@@ -3758,6 +4285,10 @@
       "Raideur de la hanche durant plus de 30 minutes après le réveil"
     ],
     "sources": [
+      {
+        "title": "Arthrose de la hanche (coxarthrose)",
+        "url": "https://www.ameli.fr/assure/sante/themes/arthrose-hanche"
+      },
       {
         "title": "NHS: Hip pain in adults",
         "url": "https://www.nhs.uk/conditions/hip-pain/"
@@ -3786,16 +4317,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rheumatology",
-          "access": "direct"
-        },
-        {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -3816,7 +4343,8 @@
       "Le point sensible fait mal lorsqu’on appuie dessus ; la douleur est généralement sourde",
       "On l’appelait autrefois bursite trochantérienne ; on pense aujourd’hui qu’elle vient surtout d’une sollicitation répétée des tendons des muscles fessiers, qui s’attachent sur la face externe de l’os de la hanche (tendinopathie des fessiers)",
       "Elle s’améliore lentement, en général en 6 à 9 mois, parfois plus ; les poussées en cours de route se calment en général en 6 semaines environ",
-      "Plus fréquente entre 40 et 60 ans, et environ 4 fois plus fréquente chez les femmes ; plus probable en cas de lombalgie, d’arthrose de la hanche ou du genou, de surpoids, d’augmentation soudaine de l’activité, ou si l’on s’assoit sur des sièges bas"
+      "Plus fréquente entre 40 et 60 ans, et environ 4 fois plus fréquente chez les femmes ; plus probable en cas de lombalgie, d’arthrose de la hanche ou du genou, de surpoids, d’augmentation soudaine de l’activité, ou si l’on s’assoit sur des sièges bas",
+      "Votre médecin traitant peut prescrire de la kinésithérapie ou demander l’avis d’un rhumatologue, d’un médecin du sport ou d’un médecin de réadaptation. Selon la cause et l’évolution, il peut vous orienter vers un chirurgien orthopédiste."
     ],
     "redFlags": [
       "Douleur intense à la hanche après une chute ou une blessure",
@@ -3830,6 +4358,10 @@
       "Pas d’amélioration, ou aggravation, après 1 à 2 semaines de soins par vous-même"
     ],
     "sources": [
+      {
+        "title": "Tendinopathies (tendinites)",
+        "url": "https://www.sante.fr/tendinopathies-tendinites"
+      },
       {
         "title": "NHS: Hip pain in adults",
         "url": "https://www.nhs.uk/conditions/hip-pain/"
@@ -3858,16 +4390,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -3890,7 +4418,8 @@
       "Le tendon peut être chaud et douloureux quand on appuie, et paraître gonflé ou épaissi ; il peut craquer quand vous bougez la cheville",
       "Certaines personnes ressentent des douleurs pendant l’exercice, d’autres après ou en marchant et en portant du poids.",
       "Plus fréquente entre 30 et 50 ans, et plus fréquente chez les hommes ; plus probable après une augmentation soudaine de l’activité, et en cas de surpoids, de diabète, d’arthrite inflammatoire comme la polyarthrite rhumatoïde, de corticoïdes en comprimés pris longtemps, de certains antibiotiques (fluoroquinolones), de tabagisme ou de chaussures très plates et dures",
-      "La plupart des gens vont mieux dans les 6 mois en suivant les conseils ; pour certains, il faut jusqu’à un an"
+      "La plupart des gens vont mieux dans les 6 mois en suivant les conseils ; pour certains, il faut jusqu’à un an",
+      "Votre médecin traitant peut prescrire de la kinésithérapie ou demander l’avis d’un rhumatologue, d’un médecin du sport ou d’un médecin de réadaptation. Selon la cause et l’évolution, il peut vous orienter vers un chirurgien orthopédiste."
     ],
     "redFlags": [
       "Vous avez entendu un claquement lorsque vous avez été blessé et avez ressenti une douleur soudaine et intense à l’arrière du talon ou du mollet (le tendon s’est peut-être déchiré)",
@@ -3900,9 +4429,18 @@
       "Gonflement et ecchymoses au mollet et à la cheville",
       "La douleur vous donne l’impression que vous allez vous évanouir, des étourdissements ou la nausée",
       "Pas d’amélioration après 2 semaines de soins à la maison, ou aggravation",
-      "Des picotements ou un engourdissement dans le pied ; ou une douleur au talon si vous êtes diabétique"
+      "Des picotements ou un engourdissement dans le pied ; ou une douleur au talon si vous êtes diabétique",
+      "Une douleur au tendon apparaît pendant ou après la prise d’un antibiotique de la famille des fluoroquinolones : contactez rapidement le prescripteur dès les premiers signes et suivez sa consigne. Signalez-lui toute prise de corticoïdes."
     ],
     "sources": [
+      {
+        "title": "Tendinopathies (tendinites)",
+        "url": "https://www.sante.fr/tendinopathies-tendinites"
+      },
+      {
+        "title": "Fluoroquinolones",
+        "url": "https://ansm.sante.fr/dossiers-thematiques/fluoroquinolones"
+      },
       {
         "title": "NHS: Heel pain",
         "url": "https://www.nhs.uk/conditions/heel-pain/"
@@ -3923,12 +4461,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -3951,19 +4489,24 @@
       "Douleur, sensation de tension, raideur ou douleur sourde au genou ou à la jambe ; le genou est difficile à plier et peut craquer ; pire après la marche",
       "Chez l’adulte, il vient en général d’un autre problème du genou, comme une blessure, de l’arthrose, une polyarthrite rhumatoïde ou de la goutte ; surtout entre 35 et 70 ans",
       "Si le kyste se rompt, la douleur et le gonflement de la jambe sont plus forts que d’habitude pendant quelques semaines. Une douleur et un gonflement soudains et plus forts au mollet, avec une peau rouge ou plus foncée et chaude au toucher, ressemblent beaucoup à un caillot de sang dans la jambe (thrombose veineuse profonde) ; seul un médecin peut faire la différence",
-      "Il peut disparaître tout seul ou diminuer une fois le problème du genou traité ; le rétablissement complet peut prendre des mois, voire des années"
+      "Il peut disparaître tout seul ou diminuer une fois le problème du genou traité ; le rétablissement complet peut prendre des mois, voire des années",
+      "Votre médecin traitant peut prescrire de la kinésithérapie ou demander l’avis d’un rhumatologue, d’un médecin du sport ou d’un médecin de réadaptation. Selon la cause et l’évolution, il peut vous orienter vers un chirurgien orthopédiste."
     ],
     "redFlags": [
       "Essoufflement ou douleur thoracique, avec une jambe douloureuse et gonflée : un caillot a pu migrer jusqu’aux poumons (embolie pulmonaire), ce qui peut mettre la vie en danger"
     ],
     "seeDoctorSoon": [
-      "Douleur ou gonflement de la jambe qui s’aggrave soudainement",
+      "Le mollet devient douloureux ou gonfle, ou les symptômes s’aggravent soudainement. Contactez votre médecin traitant dans la journée pour écarter une phlébite.",
       "Gonflement, ecchymoses et peau chaude sur votre jambe",
       "Peau rouge ou plus foncée sur votre jambe (plus difficile à voir sur une peau brune ou noire)",
       "Gonflement de la jambe qui devient plus dur ou plus mou",
       "Une grosseur n’importe où sur le corps, sans que vous sachiez ce que c’est"
     ],
     "sources": [
+      {
+        "title": "Gonalgie : définition, symptômes et causes",
+        "url": "https://www.ameli.fr/assure/sante/themes/gonalgie/definition-symptomes-causes"
+      },
       {
         "title": "NHS: Baker's cyst",
         "url": "https://www.nhs.uk/conditions/bakers-cyst/"
@@ -3980,12 +4523,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "rheumatology",
-          "access": "direct"
+          "department": "rehabilitation",
+          "access": "referral"
         }
       ]
     },
@@ -4007,7 +4550,8 @@
       "L’arrière de la cuisse fait mal quand on appuie, et un gonflement et des bleus apparaissent en quelques heures",
       "Il est difficile de se tenir debout ou de marcher sur la jambe blessée",
       "Les blessures légères s’améliorent en quelques jours ; les blessures graves demandent des semaines ou des mois, et plusieurs mois après une opération",
-      "Plus probable quand vous n’êtes pas en forme, que vos muscles sont fatigués ou que vous ne vous échauffez pas"
+      "Plus probable quand vous n’êtes pas en forme, que vos muscles sont fatigués ou que vous ne vous échauffez pas",
+      "Votre médecin traitant peut prescrire de la kinésithérapie ou demander l’avis d’un rhumatologue, d’un médecin du sport ou d’un médecin de réadaptation. Selon la cause et l’évolution, il peut vous orienter vers un chirurgien orthopédiste."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -4019,6 +4563,10 @@
       "Une température très élevée ou une sensation de chaleur et de frissons"
     ],
     "sources": [
+      {
+        "title": "Douleurs musculaires : crampes et courbatures",
+        "url": "https://www.sante.fr/douleurs-musculaires-crampes-et-courbatures"
+      },
       {
         "title": "NHS: Hamstring injury",
         "url": "https://www.nhs.uk/conditions/hamstring-injury/"
@@ -4035,12 +4583,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -4058,7 +4606,8 @@
       "Douleur le long du devant de la jambe (le tibia), qui est sensible au toucher",
       "Elle survient en général après un effort comme la course ou les sauts, quand la jambe a été trop sollicitée",
       "Plus probable lorsque vous commencez à faire de l’exercice après une pause, que vous courez ou sautez sur un sol dur, ou que vous courez avec une mauvaise technique.",
-      "Cela s’améliore généralement en quelques semaines ; passez à des exercices doux comme la natation ou le yoga pendant la guérison, puis reprenez lentement"
+      "Cela s’améliore généralement en quelques semaines ; passez à des exercices doux comme la natation ou le yoga pendant la guérison, puis reprenez lentement",
+      "Votre médecin traitant peut prescrire de la kinésithérapie ou demander l’avis d’un rhumatologue, d’un médecin du sport ou d’un médecin de réadaptation. Selon la cause et l’évolution, il peut vous orienter vers un chirurgien orthopédiste."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -4067,6 +4616,10 @@
       "La douleur s’aggrave, ou ne s’améliore pas malgré ce que vous avez essayé par vous-même"
     ],
     "sources": [
+      {
+        "title": "Tendinopathies (tendinites)",
+        "url": "https://www.sante.fr/tendinopathies-tendinites"
+      },
       {
         "title": "NHS: Shin splints",
         "url": "https://www.nhs.uk/conditions/shin-splints/"
@@ -4083,12 +4636,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -4123,12 +4676,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "neurology",
+          "access": "referral"
+        },
+        {
+          "department": "rehabilitation",
+          "access": "referral"
         }
       ]
     },
@@ -4148,13 +4705,26 @@
       "Douleur après avoir répété encore et encore le même mouvement avec une partie du corps ; fréquente aux épaules, aux coudes, aux avant-bras, aux poignets, aux mains et aux doigts",
       "Elle commence en général progressivement ; la douleur peut être brûlante, sourde ou lancinante, avec parfois raideur, faiblesse, picotements, engourdissement, crampes ou gonflement",
       "Liée à certains métiers et sports, comme la coiffure, la peinture en bâtiment, la saisie au clavier, le travail à la chaîne, les sports de raquette ou le golf, aux mauvaises postures au travail et aux outils électriques tenus à la main ; le travail répétitif n’en est pas toujours la cause, et l’âge et d’autres facteurs jouent un rôle",
-      "La plupart des gens vont mieux sans traitement ; ne mettez pas la partie douloureuse au repos plus de quelques jours, car elle peut devenir plus raide et plus faible, et parlez avec votre employeur d’un changement dans votre façon de travailler ou votre temps de travail"
+      "Évitez le repos complet prolongé. Si vos gestes au travail déclenchent ou entretiennent la douleur, vous pouvez prendre rendez-vous directement avec le médecin du travail pour adapter votre poste ou vos horaires. Certains troubles musculo-squelettiques peuvent être reconnus comme maladie professionnelle.",
+      "Votre médecin traitant peut prescrire de la kinésithérapie ou demander l’avis d’un rhumatologue, d’un médecin du sport ou d’un médecin de réadaptation. Selon la cause et l’évolution, il peut vous orienter vers un chirurgien orthopédiste."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Les symptômes ne disparaissent pas ou s’aggravent"
     ],
     "sources": [
+      {
+        "title": "Comprendre les troubles musculo-squelettiques",
+        "url": "https://www.ameli.fr/assure/sante/themes/tms/comprendre-troubles-musculosquelettiques"
+      },
+      {
+        "title": "Troubles musculosquelettiques (TMS). Ce qu’il faut retenir",
+        "url": "https://www.inrs.fr/risques/tms-troubles-musculosquelettiques/ce-qu-il-faut-retenir.html"
+      },
+      {
+        "title": "Médecine du travail pour un salarié du secteur privé",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2211"
+      },
       {
         "title": "NHS: Repetitive strain injury (RSI)",
         "url": "https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/"
@@ -4167,16 +4737,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -4197,7 +4763,7 @@
       "Des cloques peuvent se former sur la peau ; vous pouvez vous sentir mal comme si vous aviez la grippe, avec de la fièvre ou des frissons et des ganglions gonflés et douloureux",
       "Les bactéries pénètrent dans les couches profondes de la peau par une brèche, comme une morsure, une coupure ou une peau sèche et crevassée, parfois trop petite pour être remarquée ; elle ne se transmet pas aux autres",
       "Plus probable en cas de mauvaise circulation dans les bras ou les jambes (par exemple à cause d’un surpoids), de difficultés à se déplacer, de défenses immunitaires affaiblies (par exemple par une chimiothérapie ou un diabète), de lymphœdème, d’injection de drogues, de plaie chirurgicale, ou d’une cellulite infectieuse dans le passé",
-      "Elle se traite par antibiotiques ; les symptômes peuvent s’aggraver pendant les 48 premières heures du traitement puis s’améliorer, et la plupart des gens guérissent en 7 à 10 jours. Sans traitement, l’infection peut se propager au sang, aux muscles et aux os"
+      "Cette infection nécessite des antibiotiques prescrits par un médecin. Sans traitement, elle peut se propager. Demandez un avis rapidement si elle s’étend ou si vous vous sentez plus mal."
     ],
     "redFlags": [
       "Une température très élevée, ou une sensation de chaud, de froid ou des frissons",
@@ -4206,13 +4772,18 @@
       "Étourdissements ou impression d’être sur le point de s’évanouir",
       "Confusion, ou vous ne savez plus où vous êtes",
       "Peau froide, moite ou pâle",
-      "La personne ne réagit pas ou perd connaissance"
+      "La personne ne réagit pas ou perd connaissance",
+      "Rougeur qui s’étend avec de la fièvre, une confusion ou des taches violettes"
     ],
     "seeDoctorSoon": [
       "Une zone de peau douloureuse, chaude et enflée",
       "Pas d’amélioration 2 à 3 jours après le début des antibiotiques"
     ],
     "sources": [
+      {
+        "title": "Érysipèle",
+        "url": "https://www.sante.fr/erysipele-0"
+      },
       {
         "title": "NHS: Cellulitis",
         "url": "https://www.nhs.uk/conditions/cellulitis/"
@@ -4229,14 +4800,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "dermatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-surgery",
-          "access": "direct"
+          "department": "dermatology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Dans la journée"
     },
     "exams": [
       "physical-exam",

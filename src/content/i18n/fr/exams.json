@@ -4,7 +4,7 @@
     "plain": "Le médecin vous pose des questions sur vos symptômes. Il observe la zone touchée, l’écoute, appuie dessus et la fait bouger. Il peut ainsi évaluer de nombreux problèmes, parfois sans examen avec un appareil."
   },
   "blood-routine": {
-    "name": "Numération formule sanguine (NFS, FSC)",
+    "name": "Numération formule sanguine (NFS)",
     "plain": "On prélève un tube de sang pour compter vos globules rouges, vos globules blancs et vos plaquettes et rechercher une infection ou une anémie."
   },
   "blood-biochemistry": {
@@ -13,7 +13,7 @@
   },
   "blood-glucose": {
     "name": "Glycémie et HbA1c",
-    "plain": "On mesure le sucre dans le sang à partir d’une prise de sang faite à jeun ou après une boisson sucrée. L’HbA1c indique la glycémie moyenne des 2 à 3 derniers mois."
+    "plain": "Une prise de sang à jeun mesure le glucose pour rechercher un diabète. Dans certaines situations, le médecin demande une mesure après une boisson au glucose. L’HbA1c indique la glycémie moyenne des 2 à 3 derniers mois et sert au suivi du diabète."
   },
   "uric-acid": {
     "name": "Dosage de l’acide urique",
@@ -193,7 +193,7 @@
   },
   "sleep-study": {
     "name": "Enregistrement du sommeil",
-    "plain": "Vous dormez 1 nuit avec des capteurs qui enregistrent votre respiration, le taux d’oxygène dans votre sang et votre sommeil. Le résultat indique le nombre d’arrêts respiratoires par heure."
+    "plain": "Vous dormez 1 nuit avec des capteurs qui enregistrent votre respiration et l’oxygène dans votre sang. La polysomnographie enregistre aussi votre sommeil. L’indice d’apnées-hypopnées (IAH) indique le nombre d’arrêts ou de baisses de la respiration par heure."
   },
   "eye-pressure": {
     "name": "Mesure de la pression de l’œil (tonométrie)",

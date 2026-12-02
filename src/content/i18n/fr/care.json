@@ -11,57 +11,70 @@
       "label": "Pharmacien"
     },
     "ambulance": {
-      "label": "Urgences médicales",
+      "label": "SAMU",
       "department": "emergency",
       "number": "emergency"
+    },
+    "on-call-gp": {
+      "label": "Médecin généraliste de garde, selon le secteur",
+      "number": "advice"
+    },
+    "sage-femme": {
+      "label": "Sage-femme"
+    },
+    "dentist": {
+      "label": "Chirurgien-dentiste"
     }
   },
   "departmentLabels": {
     "emergency": "Urgences",
-    "fever-clinic": "Consultation pour la fièvre",
+    "fever-clinic": "Consultation dédiée à la fièvre",
     "general-practice": "Médecine générale",
     "cardiology": "Cardiologie",
     "respiratory": "Pneumologie",
     "gastroenterology": "Gastro-entérologie",
     "neurology": "Neurologie",
     "endocrinology": "Endocrinologie",
-    "nephrology": "Néphrologie (reins)",
-    "hematology": "Hématologie (sang)",
+    "nephrology": "Néphrologie",
+    "hematology": "Hématologie",
     "rheumatology": "Rhumatologie",
-    "general-surgery": "Chirurgie générale",
-    "hepatobiliary-surgery": "Chirurgie du foie et de la vésicule biliaire",
+    "general-surgery": "Chirurgie digestive",
+    "hepatobiliary-surgery": "Chirurgie hépato-biliaire",
     "vascular-surgery": "Chirurgie vasculaire",
     "urology": "Urologie",
-    "orthopedics": "Orthopédie",
-    "spine-surgery": "Chirurgie du dos (rachis)",
-    "pain-management": "Consultation de la douleur",
-    "rehabilitation": "Médecine physique et réadaptation",
-    "dermatology": "Dermatologie (peau)",
+    "orthopedics": "Chirurgie orthopédique",
+    "spine-surgery": "Chirurgie du rachis",
+    "pain-management": "Centre douleur chronique",
+    "rehabilitation": "Réadaptation (MPR)",
+    "dermatology": "Dermatologie",
     "gynecology": "Gynécologie",
-    "ophthalmology": "Ophtalmologie (yeux)",
-    "ent": "Oto-rhino-laryngologie (ORL)"
+    "ophthalmology": "Ophtalmologie",
+    "ent": "ORL"
   },
-  "unavailableDepartments": [],
+  "unavailableDepartments": [
+    "fever-clinic"
+  ],
   "labels": {
-    "start": "Qui contacter en premier",
-    "specialties": "Spécialités concernées",
+    "start": "Premier contact",
+    "specialties": "Spécialités",
     "referral": "Sur orientation",
     "direct": "Accès direct",
-    "unavailable": "Ce service n’existe pas localement"
+    "unavailable": "Service sans équivalent en France"
   },
   "copy": {
-    "footer": "Ces informations de santé ne permettent pas de poser un diagnostic. En cas de signe d’urgence, appelez les secours : {emergencyNumber} ou 112 en France, 112 en Belgique, 144 en Suisse, 911 au Canada.",
-    "urgentAction": "Allez aux urgences maintenant ou appelez les secours ({emergencyNumber} ou 112 en France, 112 en Belgique, 144 en Suisse, 911 au Canada).",
-    "directoryIntro": "La liste suit l’organisation des consultations à l’hôpital en Chine continentale. Plusieurs services peuvent recevoir les patients pour une même maladie. Chaque fiche indique si le service est le premier choix ou une autre possibilité.",
+    "footer": "Ces informations ne remplacent pas un avis médical. En cas d’urgence en France, appelez le {emergencyNumber} (SAMU) ou le 112. Si vous êtes sourd, malentendant, sourdaveugle ou aphasique, contactez le 114. Pour un problème non urgent, contactez votre médecin traitant. Si vous avez besoin d’un avis rapide et qu’il est injoignable, le 15 vous oriente. En dehors des horaires habituels, vous pouvez joindre un médecin de garde au 116 117 là où ce numéro est en service.",
+    "urgentAction": "Appelez immédiatement le {emergencyNumber} (SAMU) ou le 112. Si vous êtes sourd, malentendant, sourdaveugle ou aphasique, contactez le 114 par SMS, sur urgence114.fr ou avec l’application Urgence 114. Ne prenez pas le volant vous-même.",
+    "directoryIntro": "Contactez votre médecin traitant. En cas d’urgence, appelez le 15 ou le 112.",
     "organization": {
-      "lead": "Nous suivons l’organisation des hôpitaux de Chine continentale. ",
-      "text": "Les services correspondent aux consultations hospitalières de Chine continentale, dans l’ordre où les consulter. Les examens sont présentés dans leur ordre habituel. Chaque maladie indique le délai de prise en charge : urgence possible, consultation aujourd’hui ou demain, ou rendez-vous ordinaire."
+      "lead": "Les fiches suivent le parcours de soins en France. ",
+      "text": "Le médecin traitant assure les premiers soins et oriente vers les spécialistes. Une consultation hors de ce parcours peut être moins bien remboursée. Si vous avez déclaré un médecin traitant, certaines consultations chez le gynécologue, l’ophtalmologue ou le stomatologue sont en accès direct. Vous pouvez aussi consulter directement un psychiatre si vous avez entre 16 et 25 ans. Vous pouvez consulter directement un chirurgien-dentiste ou une sage-femme. La kinésithérapie est le plus souvent prescrite. Sans ordonnance, l’accès est possible dans certaines structures de soins coordonnées, avec au plus 8 séances sans diagnostic médical préalable. Une structure douleur chronique reçoit sur orientation médicale pour des douleurs qui durent plus de 3 mois. Si votre médecin traitant est absent, joignez son remplaçant, un autre cabinet ou un centre de santé. À défaut, le 15 peut vous orienter. En soirée, le week-end et les jours fériés, le 116 117 vous met en relation avec un médecin de garde là où le service fonctionne. La chirurgie hépato-biliaire fait partie de la chirurgie viscérale et digestive. La chirurgie du rachis relève de l’orthopédie ou de la neurochirurgie."
     },
-    "routeHelp": "Les fiches des maladies précisent dans quel délai consulter, qui contacter en premier et quels spécialistes peuvent intervenir."
+    "routeHelp": "Chaque fiche indique aussi les signes d’alerte et les examens possibles."
   },
   "urgency": {
-    "emergency": "Peut nécessiter des soins d’urgence",
+    "emergency": "Appelez le 15 ou le 112",
     "soon": "Consultez rapidement",
-    "routine": "Prenez un rendez-vous ordinaire"
-  }
+    "routine": "Si nécessaire"
+  },
+  "adviceLine": "116 117"
 }

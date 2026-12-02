@@ -8,12 +8,12 @@ export const directory: Dict['directory'] = {
     title: (n) => `${n} symptômes fréquents : causes et médecins à consulter`,
     description: (n) => `Mal de tête, douleur à la poitrine, mal de ventre, vertiges, toux et ${n - 5} autres symptômes. Voyez les causes, les signes d’urgence et les examens courants.`,
     heading: 'Symptômes fréquents',
-    lede: (n) => `${n} symptômes fréquents expliqués avec des mots simples. Ouvrez une fiche pour voir les causes possibles, qui consulter, quels examens sont courants et quand aller aux urgences sans attendre.`,
+    lede: (n) => `${n} symptômes fréquents expliqués avec des mots simples. Ouvrez une fiche pour voir les causes possibles, qui consulter, quels examens sont courants et quand appeler le 15 ou le 112.`,
     hint: (shown, total) => `${shown.join(', ')}${total > shown.length ? ` et ${total - shown.length} de plus` : ''}`,
   },
   departments: {
-    title: (n) => `${n} services hospitaliers : qui consulter et pour quoi ?`,
-    description: (n) => `Quel service consulter ? Découvrez ${n} services, les maladies qu’ils prennent en charge, les symptômes, les examens courants et quand aller aux urgences.`,
+    title: (n) => `${n} services et spécialités en France`,
+    description: (n) => `Découvrez ${n} services et spécialités, le rôle du médecin traitant et les situations qui nécessitent d’appeler le 15 en France.`,
     lede: care.copy.directoryIntro,
     hint: (shown, total) => `${total === 1 ? '1 maladie' : `${total} maladies`} : ${shown.join(', ')}${total > shown.length ? ' et d’autres' : ''}`,
   },
@@ -36,8 +36,8 @@ export const directory: Dict['directory'] = {
     system: { label: 'Système du corps' },
     department: {
       label: 'Service',
-      hint: 'Choisissez d’abord un service. Plusieurs services peuvent traiter une même maladie. Si la douleur est intense ou si vous avez des signes d’urgence, allez aux urgences.',
-      emergencyNote: 'Allez d’abord aux urgences. L’équipe vous orientera vers un spécialiste.',
+      hint: 'Filtrez par service pour explorer la liste. Pour savoir qui contacter en premier en France, ouvrez le parcours de soins de la maladie.',
+      emergencyNote: 'Appelez le 15 ou le 112. Le SAMU vous orientera vers le service adapté.',
     },
     pain: {
       label: 'Type de douleur',
@@ -47,8 +47,8 @@ export const directory: Dict['directory'] = {
     },
     urgency: {
       label: 'Urgence',
-      hint: 'Une même maladie peut être bénigne ou grave. Le service à consulter dépend de la gravité. Suivez les indications de la fiche sur les signes d’urgence.',
-      emergencyNote: 'Si vous avez des signes d’urgence, appelez les secours ou allez directement aux urgences.',
+      hint: 'Une même maladie peut être bénigne ou grave. Votre médecin traitant vous oriente selon la situation. Suivez les indications de la fiche sur les signes d’urgence.',
+      emergencyNote: 'En cas de signe d’urgence, appelez le 15 ou le 112. Le 114 est accessible aux personnes sourdes, malentendantes, sourdaveugles ou aphasiques.',
     },
     device: {
       label: 'Mesures à domicile',

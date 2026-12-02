@@ -3,7 +3,7 @@ import type { Dict } from '../types';
 
 export const finder: Dict['finder'] = {
   title: 'Recherche par symptôme : où avez-vous mal et pourquoi ?',
-  description: 'Touchez la zone qui vous gêne sur un corps en 3D. Choisissez le type de douleur et les autres symptômes, comme la fièvre. Voyez les causes et examens possibles.',
+  description: 'Situez votre douleur sur un corps en 3D. Ajoutez vos symptômes pour explorer les causes possibles et savoir qui contacter en France.',
   name: 'Rechercher par symptôme',
   railLabel: 'Étapes de la recherche',
   railNote: '5 étapes rapides pour vous informer, sans poser de diagnostic',
@@ -41,9 +41,9 @@ export const finder: Dict['finder'] = {
   results: {
     heading: 'Ce qui pourrait expliquer vos symptômes',
     order: 'Les causes les plus proches de vos choix s’affichent d’abord. Ces résultats ne sont pas un diagnostic.',
-    alarm: 'Si vous avez une douleur intense ou qui ne s’atténue pas, ou si vous avez des sueurs froides, perdez connaissance ou avez du mal à respirer, arrêtez la recherche et allez aux urgences ou appelez les secours.',
+    alarm: 'Si vous avez une douleur intense ou qui ne s’atténue pas, ou si vous avez des sueurs froides, perdez connaissance ou avez du mal à respirer, arrêtez la recherche et appelez le 15 ou le 112. Si vous êtes sourd, malentendant, sourdaveugle ou aphasique, contactez le 114.',
     restartRegion: 'Repartir du corps',
-    departments: 'Service',
+    departments: 'Qui contacter',
     exams: 'Examens habituels',
     go: 'Lire la fiche',
     goWhich: (name) => ` : ${name}`,
@@ -84,7 +84,7 @@ export const finder: Dict['finder'] = {
     symptomNote: 'Ces symptômes sont souvent associés à votre choix. Cochez ceux que vous avez.',
     symptomNoteAt: '{name} : voici les symptômes souvent associés. Cochez ceux que vous avez.',
     matches: 'Correspond à {n} de vos choix',
-    noMatch: 'Aucune des maladies fréquentes couvertes ici ne correspond à cette combinaison. Essayez avec moins de critères. Si la gêne dure ou s’aggrave, consultez un médecin.',
+    noMatch: 'Aucune des maladies fréquentes couvertes ici ne correspond à cette combinaison. Essayez avec moins de critères. Si la gêne dure ou s’aggrave, contactez votre médecin traitant.',
     noPicks: 'Commencez par choisir une zone du corps pour lancer la recherche. Vous pourrez ensuite préciser le type de douleur et les autres symptômes.',
     modelMismatch: 'Ces choix ne s’appliquent pas au modèle actuel : {symptoms}. Vous pouvez changer de modèle à la première étape.',
     changeModel: 'Changer de modèle',
