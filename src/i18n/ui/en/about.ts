@@ -1,4 +1,5 @@
 import care from '../../../content/i18n/en/care.json' with { type: 'json' };
+import { fill } from '../../format';
 import type { Dict } from '../types';
 import type { AboutCounts } from '../zh/about';
 
@@ -54,7 +55,7 @@ export const about: Dict['about'] = {
     items: [
       'This site offers health information to help you understand common conditions in general. Do not use it to diagnose yourself; it does not replace seeing a doctor.',
       'The same symptom can come from many conditions, and this site covers only some common ones. A condition you cannot find here is not ruled out.',
-      'Call 911 for life-threatening symptoms or if you cannot get to the emergency room safely. For other emergency warning signs, go to the emergency room now.',
+      fill(care.copy.urgentAction, { emergencyNumber: care.emergencyNumber }),
       "Follow your doctor's advice on medicines, tests and treatment. Readings from home blood pressure monitors, pulse oximeters and watches are only a guide.",
     ],
   },

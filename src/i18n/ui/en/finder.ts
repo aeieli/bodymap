@@ -1,4 +1,5 @@
 import care from '../../../content/i18n/en/care.json' with { type: 'json' };
+import { fill } from '../../format';
 import type { Dict } from '../types';
 
 export const finder: Dict['finder'] = {
@@ -43,7 +44,7 @@ export const finder: Dict['finder'] = {
     heading: 'These may be linked',
     order: 'Sorted by how well they match what you picked · For information only, not a diagnosis',
     alarm:
-      'Call 911 for severe trouble breathing, fainting or other life-threatening symptoms. Go to the emergency room now for severe pain that won’t ease or pain with a cold sweat. Call 911 if you cannot get there safely.',
+      'Call 911 now for possible heart attack symptoms such as chest pain or pressure or pain with a cold sweat. Also call 911 for trouble breathing, fainting, stroke signs or other life-threatening symptoms. Do not drive yourself. Go to the emergency room now for other severe pain that won’t ease. Call 911 if you cannot get there safely.',
     restartRegion: 'Start again from the body',
     departments: 'Where to get care',
     exams: 'Usual tests',
@@ -71,7 +72,7 @@ export const finder: Dict['finder'] = {
     urgentArea: { head: 'head or neck', chest: 'chest', back: 'back', belly: 'belly' },
     urgentAt: 'Sudden, severe pain in the {area} can need emergency care. Here are some possible causes.',
     urgentAnywhere: 'Sudden, severe pain can need emergency care. Here are some possible causes.',
-    urgentAction: care.copy.urgentAction.replace('{emergencyNumber}', care.emergencyNumber),
+    urgentAction: fill(care.copy.urgentAction, { emergencyNumber: care.emergencyNumber }),
     urgentNoWait: 'You don’t need to finish these steps first.',
     painJoin: '; ',
     symptomJoin: ', ',

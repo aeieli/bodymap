@@ -83,7 +83,7 @@
   },
   "copy": {
     "footer": "For emergency warning signs, call {emergencyNumber}. For a mental health or substance use crisis, call or text 988. For possible poisoning, call Poison Help at 1-800-222-1222. BodyMap provides health information.",
-    "urgentAction": "Call {emergencyNumber} for life-threatening symptoms or if you cannot get to an emergency room safely. For other emergency warning signs, go to the emergency room now.",
+    "urgentAction": "Call {emergencyNumber} now for trouble breathing, fainting, pain with a cold sweat, sudden severe chest, back or head pain, stroke signs or other life-threatening symptoms. Do not drive yourself. For other emergency warning signs, go to the emergency room now. Call {emergencyNumber} if you cannot get there safely.",
     "directoryIntro": "Start with primary care for most concerns. Check your plan for specialist referrals.",
     "organization": {
       "lead": "Care guidance follows the U.S. health system. ",

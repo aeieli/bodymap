@@ -80,7 +80,7 @@ export const landing: Dict['landing'] = {
     diseasesTitle: (department: string) => `${department}: common conditions`,
     examsTitle: 'Common tests',
     emergencyTitle: 'When to get emergency care right away',
-    skipClinicTitle: 'Skip the clinic and go to the emergency department for these',
+    skipClinicTitle: 'Get emergency care now for any of these signs. For possible heart attack or stroke, trouble breathing or fainting, call 911 and wait for the ambulance.',
     emergencyEmpty:
       'Get emergency care if symptoms suddenly become severe. Call 911 for life-threatening symptoms or if you cannot get to the emergency room safely.',
     alongsideTitle: 'Other services involved in care',

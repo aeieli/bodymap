@@ -8,7 +8,7 @@
       {
         "id": "possible-low",
         "label": "Possible low blood pressure",
-        "range": "Readings below 90/60 may suggest low blood pressure",
+        "range": "Top below 90 or bottom below 60 may suggest low blood pressure when the reading is otherwise in the normal category",
         "severity": "low",
         "feelings": [
           "Dizziness",
@@ -33,7 +33,7 @@
       {
         "id": "normal",
         "label": "Normal",
-        "range": "Top below 120 and bottom below 80",
+        "range": "Top 90–119 and bottom 60–79",
         "severity": "normal",
         "usual": true,
         "feelings": [
@@ -64,7 +64,7 @@
       {
         "id": "stage-2",
         "label": "Stage 2 hypertension",
-        "range": "Top 140 or higher or bottom 90 or higher, with neither above 180/120",
+        "range": "Top 140 or higher or bottom 90 or higher, with the top at most 180 and the bottom at most 120",
         "severity": "high",
         "feelings": [
           "Usually nothing you can feel"
@@ -73,8 +73,8 @@
       },
       {
         "id": "severe",
-        "label": "Severe hypertension",
-        "range": "Top above 180 or bottom above 120, without emergency symptoms",
+        "label": "Severe hypertension. Call 911 for emergency symptoms",
+        "range": "Top above 180 or bottom above 120. If you have emergency symptoms, call 911 now. If you feel well, wait at least 1 minute and check again. If it stays this high, contact your provider as soon as possible.",
         "severity": "high",
         "feelings": [
           "You may feel nothing"
@@ -87,7 +87,7 @@
         "range": "Top above 180 or bottom above 120, with emergency symptoms. Call 911.",
         "severity": "critical",
         "feelings": [
-          "Headache",
+          "An unusually severe headache",
           "Chest pain",
           "Back pain",
           "Shortness of breath",
@@ -155,7 +155,7 @@
         },
         {
           "band": "possible-low",
-          "match": "all",
+          "match": "any",
           "systolic": {
             "below": 90
           },
@@ -170,7 +170,7 @@
       "An office reading of 130/80 corresponds to 130/80 at home and 125/75 on a 24-hour monitor. An office reading of 140/90 corresponds to 135/85 at home and 130/80 on a 24-hour monitor.",
       "For a home check, use a validated upper-arm cuff that fits your arm. Avoid smoking, caffeine and exercise for 30 minutes and empty your bladder. Sit quietly for at least 5 minutes with your feet flat and your bare arm supported at heart level. Take 2 readings 1 minute apart and write them down.",
       "Follow the cuff maker’s size chart. Typical upper-arm sizes are small 8.7–10.2 in (22–26 cm), adult 10.6–13.4 in (27–34 cm), large 13.8–17.3 in (35–44 cm) and extra large 17.7–20.5 in (45–52 cm).",
-      "Call 911 now if you have chest or back pain, trouble breathing, numbness, weakness, a change in vision, difficulty speaking or other emergency symptoms and your top number is above 180 or your bottom number is above 120. If you feel well, wait at least 1 minute and check again. If it stays that high, contact your provider as soon as possible.",
+      "Call 911 now for chest pain or signs of a stroke, whatever your blood pressure reading. Do not drive yourself. If your top number is above 180 or your bottom number is above 120 and you have any of the emergency symptoms listed above, call 911 now. If you feel well, wait at least 1 minute and check again. If it stays this high, contact your provider as soon as possible.",
       "Ask your provider about unusually low readings, especially if you feel dizzy or faint. Call 911 for signs of shock such as cold, clammy skin, rapid breathing or a weak, fast pulse.",
       "If you get dizzy when you stand, your provider can check for a blood pressure drop after 5 minutes lying down and again within 3 minutes of standing. A drop of at least 20 mmHg in the top number or 10 mmHg in the bottom number can signal orthostatic hypotension.",
       "The guideline’s usual treatment goal is below 130/80 mmHg. Ask your provider what target is right for you."
@@ -233,6 +233,18 @@
       {
         "title": "watchOS Feature Availability",
         "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "MSD Manual: High Blood Pressure",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure"
+      },
+      {
+        "title": "NHLBI: Heart Attack Symptoms",
+        "url": "https://www.nhlbi.nih.gov/health/heart-attack/symptoms"
+      },
+      {
+        "title": "CDC: Signs and Symptoms of Stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
       }
     ],
     "review": [
@@ -253,7 +265,7 @@
       {
         "id": "slow",
         "label": "Slow resting heart rate (non-athletes)",
-        "range": "Under 60 at rest",
+        "range": "Under 60 at rest. Call 911 for chest pain or pressure, fainting or severe trouble breathing.",
         "severity": "low",
         "feelings": [
           "Feeling weak or tired",
@@ -297,7 +309,7 @@
       {
         "id": "fast",
         "label": "Fast resting heart rate",
-        "range": "Over 100 at rest",
+        "range": "Over 100 at rest. Call 911 for chest pain or pressure, fainting or severe trouble breathing.",
         "severity": "elevated",
         "feelings": [
           "A very fast heartbeat, which may come in bursts",
@@ -326,7 +338,7 @@
       "Sit or lie down before you feel the pulse in your neck, and press on only one side at a time. Pressing both sides at once reduces blood flow to the head.",
       "Your heart rate can drop below 60 while you sleep. Athletes and people who exercise regularly may also have a resting heart rate below 60.",
       "See a doctor if your resting heart rate stays too fast or too slow, or your pulse is irregular.",
-      "Call 911 if your heart rate suddenly becomes very fast or very slow for you, or if you have chest pain, tightness or pressure. Get help right away even if your device has not sent an alert.",
+      "Call 911 if your heart rate suddenly becomes very fast or very slow for you, or if you faint, have severe trouble breathing or have chest pain, tightness or pressure. Get help right away even if your device has not sent an alert.",
       "Children may have different resting rates depending on their age."
     ],
     "devices": [
@@ -373,6 +385,10 @@
       {
         "title": "All About Heart Rate",
         "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse"
+      },
+      {
+        "title": "MedlinePlus: When to use the emergency room",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000593.htm"
       }
     ],
     "review": [
@@ -512,6 +528,10 @@
       {
         "title": "Warning Signs of a Heart Attack",
         "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
+      },
+      {
+        "title": "NHLBI: Heart Attack Symptoms",
+        "url": "https://www.nhlbi.nih.gov/health/heart-attack/symptoms"
       }
     ],
     "review": [
@@ -531,7 +551,7 @@
       {
         "id": "emergency",
         "label": "Get medical help now",
-        "range": "≤ 88%",
+        "range": "88% or lower. Get medical help right away. Call 911 for blue or gray lips, severe trouble breathing, chest pain or tightness, or other emergency symptoms.",
         "severity": "critical",
         "feelings": [
           "Blue or purple lips, nails or face",
@@ -553,15 +573,10 @@
         "range": "89%–92%",
         "severity": "low",
         "feelings": [
-          "Blue or purple lips, nails or face",
-          "Difficulty breathing or shortness of breath",
-          "Chest pain or tightness",
+          "Shortness of breath with activity",
           "Fast heartbeat"
         ],
         "regions": [
-          "face-jaw",
-          "wrist-hand-l",
-          "wrist-hand-r",
           "chest-center",
           "chest-l"
         ]
@@ -589,7 +604,7 @@
       "Your usual level may be lower if you have a chronic lung condition such as COPD or live at high altitude. Follow the target your provider gives you.",
       "An oximeter reading can be 2%–4% higher or lower than the true value. When an exact value is needed, the hospital takes blood from an artery for a blood gas test.",
       "Dark nail polish, artificial nails, darker skin, poor circulation, cold skin and smoking can all affect the reading.",
-      "Contact your provider at 92% or lower. At 88% or lower, get medical help right away. Call 911 for severe trouble breathing, blue or gray lips or other emergency symptoms, whatever the reading says.",
+      "Contact your provider at 92% or lower. At 88% or lower, get medical help right away. Call 911 for severe trouble breathing, blue or gray lips, chest pain or tightness, or other emergency symptoms, whatever the reading says.",
       "Pay attention to how you feel. Symptoms that are serious or getting worse need care even with a reassuring reading."
     ],
     "devices": [
@@ -626,6 +641,10 @@
       {
         "title": "When to use the emergency room - adult",
         "url": "https://medlineplus.gov/ency/patientinstructions/000593.htm"
+      },
+      {
+        "title": "FDA: Pulse Oximeter Basics",
+        "url": "https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics"
       }
     ],
     "review": [
@@ -668,8 +687,8 @@
       },
       {
         "id": "slightly-raised",
-        "label": "Slightly raised oral temperature",
-        "range": "Above 99–99.5°F (37.2–37.5°C), depending on the time of day, and below 100.4°F (38°C)",
+        "label": "Slightly raised oral temperature in adults",
+        "range": "Adults, by mouth: above 99–99.5°F (37.2–37.5°C), depending on the time of day, and below 100.4°F (38°C)",
         "severity": "elevated",
         "feelings": [
           "Feeling hot or cold",
@@ -682,7 +701,7 @@
       {
         "id": "fever",
         "label": "Fever",
-        "range": "100.4°F (38°C) or higher",
+        "range": "Usually 100.4°F (38°C) or higher. In children, 99.5°F (37.5°C) or higher by mouth or 99°F (37.2°C) or higher in the armpit can also count as a fever.",
         "severity": "high",
         "feelings": [
           "Your chest or back feels hotter than usual to touch",
@@ -744,7 +763,7 @@
         "name": "Digital thermometer",
         "feature": "Measures temperature by mouth, rectum, armpit, forehead or ear, depending on the device",
         "measuresDirectly": true,
-        "notes": "A rectal reading is most accurate for babies under 3 months. Use a forehead thermometer at any age, an ear thermometer from 6 months or an oral thermometer from age 4. Armpit readings are mainly for screening. Avoid mercury thermometers."
+        "notes": "A rectal reading is most accurate for babies under 3 months. A temporal artery (forehead) thermometer can be used at any age. Follow the device instructions for swiping or aiming the sensor. Use an ear thermometer from 6 months or an oral thermometer from age 4. Armpit readings are mainly for screening. Avoid mercury thermometers."
       },
       {
         "name": "Apple Watch",
@@ -872,8 +891,8 @@
       },
       {
         "id": "normal",
-        "label": "Normal fasting blood sugar",
-        "range": "Fasting below 100 mg/dL (5.6 mmol/L) · 2-hour glucose test below 140 mg/dL (7.8 mmol/L) · A1C below 5.7%",
+        "label": "Normal (lab tests)",
+        "range": "A blood sugar reading below 70 mg/dL (3.9 mmol/L) is low. For lab results above that low range, the usual cutoffs are: fasting below 100 mg/dL (5.6 mmol/L) · 2-hour glucose test below 140 mg/dL (7.8 mmol/L) · A1C below 5.7%.",
         "severity": "normal",
         "feelings": [
           "Usually nothing you can feel"
@@ -909,7 +928,7 @@
       },
       {
         "id": "crisis",
-        "label": "High blood sugar crisis (diabetic ketoacidosis, hyperosmolar state)",
+        "label": "High blood sugar crisis (diabetic ketoacidosis or hyperosmolar hyperglycemic state)",
         "range": "Blood sugar stays at 300 mg/dL (16.7 mmol/L) or higher, or you have signs of a blood sugar emergency",
         "severity": "critical",
         "feelings": [
@@ -937,7 +956,7 @@
       "For many adults with diabetes, usual targets are A1C below 7%, 80–130 mg/dL (4.4–7.2 mmol/L) before meals and below 180 mg/dL (10.0 mmol/L) 1–2 hours after a meal starts. Your diabetes care team can set individual targets.",
       "Follow your diabetes plan for a low. If you can swallow and your blood sugar is 70 mg/dL (3.9 mmol/L) or lower, most adults take 15 g of fast-acting carbs and check again after 15 minutes. Repeat if it is still low.",
       "If someone with severe low blood sugar cannot safely swallow, passes out or has a seizure, give glucagon if available and call 911 right away, including if you have no glucagon. Keep food and drink out of their mouth.",
-      "If you have diabetes and are sick or your blood sugar reaches 250 mg/dL (13.9 mmol/L), the CDC advises checking glucose every 4–6 hours and checking for ketones. Get emergency care for high ketones, a blood sugar level that stays at 300 mg/dL (16.7 mmol/L) or higher, fruity breath, trouble breathing, vomiting that prevents drinking, or several signs of ketoacidosis. Ketoacidosis can happen at a lower glucose level.",
+      "If you have diabetes and are sick or your blood sugar reaches 250 mg/dL (13.9 mmol/L), the CDC advises checking glucose every 4–6 hours and checking for ketones. Go to the emergency room or call 911 for high ketones (including moderate or large urine ketones), a blood sugar level that stays at 300 mg/dL (16.7 mmol/L) or higher, fruity breath, trouble breathing, vomiting that prevents drinking, or several signs of ketoacidosis. Ketoacidosis can happen at a lower glucose level.",
       "Ask your primary care provider for lab testing if your home readings are often high. Follow the instructions for your meter, sensor and medicines."
     ],
     "devices": [
@@ -1008,6 +1027,14 @@
       {
         "title": "Do Not Use Smartwatches or Smart Rings to Measure Blood Glucose Levels: FDA Safety Communication",
         "url": "https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication"
+      },
+      {
+        "title": "CDC: Managing Sick Days",
+        "url": "https://www.cdc.gov/diabetes/living-with/managing-sick-days.html"
+      },
+      {
+        "title": "American Diabetes Association: Sick Day Guide for People with Diabetes",
+        "url": "https://professional.diabetes.org/sites/dpro/files/2026-05/Sick-Day-Guide-PA-ENG-2026.pdf"
       }
     ],
     "review": [
@@ -1134,6 +1161,14 @@
       {
         "title": "Poison Help",
         "url": "https://poisonhelp.hrsa.gov/"
+      },
+      {
+        "title": "MedlinePlus: Opioid Overdose",
+        "url": "https://medlineplus.gov/opioidoverdose.html"
+      },
+      {
+        "title": "MedlinePlus: Head injury first aid",
+        "url": "https://medlineplus.gov/ency/article/000028.htm"
       }
     ],
     "review": [
