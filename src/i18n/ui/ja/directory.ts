@@ -15,7 +15,7 @@ export const directory: Dict['directory'] = {
   departments: {
     title: (n: number) => `診療科一覧：${n}科で診る病気と受診の目安`,
     description: (n: number) =>
-      `何科を受診すればよいか迷ったときに。${n}の診療科ごとに、主に診る病気、よくある症状、代表的な検査、外来を待たず救急外来へ行くべきサインをまとめました。`,
+      `何科を受診すればよいか迷ったときに。${n}の診療科ごとに、主に診る病気、よくある症状、代表的な検査、119番で救急車を呼ぶべきサインをまとめました。`,
     lede: care.copy.directoryIntro,
     hint: (shown: readonly string[], total: number) =>
       `${total}種類の病気：${shown.join('、')}${total > shown.length ? ' など' : ''}`,
@@ -43,8 +43,8 @@ export const directory: Dict['directory'] = {
     },
     department: {
       label: '診療科',
-      hint: '受診する診療科から探せます。1つの病気でも複数の科で診られることがありますが、強い痛みや緊急サインがある場合は救急外来へ。',
-      emergencyNote: 'まず救急科（救急外来）を受診し、その後必要に応じて専門科へ引き継ぎます。',
+      hint: '診療科から病気を探せます。各ページには最初に相談できるクリニックと、必要に応じて関わる診療科を載せています。突然の激痛など緊急サインがあるときは119番へ。',
+      emergencyNote: `緊急時は${care.emergencyNumber}番へ。救急外来で診察を受け、必要に応じて専門科に引き継がれます。`,
     },
     pain: {
       label: '痛みの感じ方',
@@ -55,7 +55,7 @@ export const directory: Dict['directory'] = {
     urgency: {
       label: '緊急度',
       hint: '同じ病気でも軽症から重症まで幅があり、受診先も変わります。各病気ページの緊急サインを目安にしてください。',
-      emergencyNote: `緊急サインがある場合は、${care.emergencyNumber}番（救急車）に連絡するか、すぐに救急外来を受診してください。`,
+      emergencyNote: `緊急サインがある場合は、すぐに${care.emergencyNumber}番に電話して救急車を呼んでください。`,
     },
     device: {
       label: '家庭で測れるもの',

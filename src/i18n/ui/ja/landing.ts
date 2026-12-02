@@ -53,7 +53,7 @@ export const landing: Dict['landing'] = {
     nearbyIntro: (symptom: string) => `${symptom}に加えて、これらの病気では次のような症状が伴うことがあります（共通して多い順）。`,
     emergencyTitle: '今すぐ救急受診が必要なサイン',
     emergencyEmpty: (_symptom: string) =>
-      `ここで挙げている病気には、ただちに${care.emergencyNumber}番（救急車）を呼ぶべき特定のサインは記載されていません。ただし、急に大きく悪化した場合や、何かいつもと違うと感じる場合は、救急外来を直接受診できます。`,
+      `突然の激痛、急な息苦しさ、意識の異常があれば、すぐに${care.emergencyNumber}番で救急車を呼んでください。急な悪化で受診先や救急車が必要か迷ったときは、実施地域・時間帯では${care.adviceLine}へ。子どもの症状の相談は#8000へ。`,
     departmentsTitle: '受診する診療科',
     departmentsMany: '関係する病気を多く診る診療科の順に表示',
     departmentsOne: (items: readonly string[]) => `${names(items)}で検討する一般的な順番`,
@@ -64,7 +64,7 @@ export const landing: Dict['landing'] = {
   },
   department: {
     role: {
-      first: '最初に検討する診療科',
+      first: '最初に相談できる診療科',
       'after-emergency': '救急対応のあとに診る専門科',
       alternative: '別の選択肢となる診療科',
       'when-severe': '痛みが強いときに受診',
@@ -72,14 +72,14 @@ export const landing: Dict['landing'] = {
     ledeOne: (total: number, items: readonly string[], _department: string) =>
       `本サイトに掲載している${total}種類の身近な病気のうち、この診療科を挙げているのは${names(items)}のみです。未掲載の病気も数多く診療しています。`,
     ledeMany: (total: number, n: number, firsts: number, _department: string) =>
-      `本サイトに掲載している${total}種類の身近な病気のうち${n}種類がこの診療科で診られ、そのうち${firsts}種類では最初に検討する診療科です。`,
-    order: (departments: readonly string[]) => `受診順の目安：${departments.join(' → ')}`,
+      `本サイトに掲載している${total}種類の身近な病気のうち${n}種類がこの診療科が関わり、そのうち${firsts}種類では最初に相談できる診療科です。`,
+    order: (departments: readonly string[]) => `受診・紹介の流れ：${departments.join(' → ')}`,
     diseasesTitle: (department: string) => `${department}で診る主な病気`,
     examsTitle: 'よく行われる検査',
     emergencyTitle: `次のサインのどれか一つでもあれば、今すぐ${care.emergencyNumber}番（救急車）へ`,
     skipClinicTitle: '次のサインのどれか一つでもあれば、通常外来を待たず救急外来へ',
     emergencyEmpty:
-      `本サイト上では、これらの病気にただちに${care.emergencyNumber}番（救急車）を呼ぶべき特定のサインは記載されていません。ただし、急に大きく悪化した場合や、何かいつもと違うと感じる場合は、救急外来を直接受診できます。`,
+      `突然の激痛、急な息苦しさ、意識の異常があれば、すぐに${care.emergencyNumber}番で救急車を呼んでください。急な悪化で受診先や救急車が必要か迷ったときは、実施地域・時間帯では${care.adviceLine}へ。子どもの症状の相談は#8000へ。`,
     alongsideTitle: '同じ病気を診るほかの診療科',
     emergencyLink: '救急科で診る病気を見る',
   },

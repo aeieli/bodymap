@@ -8,20 +8,36 @@
     "signs": [
       "ほとんどの人は自覚症状がなく、血圧を測って初めてわかります。",
       "一部の人に頭痛や視界のかすみが出ることがあり、まれに胸の痛みが現れることもあります。",
-      "クリニック・病院・薬局などで医療従事者が測った血圧が140/90 mmHg以上、または自宅で測った血圧が135/85以上の場合、血圧値が高いと判断されます。",
-      "40歳を超え、最後に血圧を測ってから5年を超えていたら、血圧を測りましょう。"
+      "診察室では上が140 mmHg以上または下が90 mmHg以上、家庭で繰り返し測った平均では上が135 mmHg以上または下が85 mmHg以上が、高血圧の目安です。",
+      "40〜74歳の方は、年1回の特定健診などで血圧を確認しましょう。家庭でも定期的に測り、結果をかかりつけ医に見せてください。"
     ],
     "redFlags": [
-      "血圧が180/120 mmHgを超え、胸の痛み、息切れ、背中の痛みのいずれかを伴う",
-      "血圧が180/120を超え、手や足のしびれまたは脱力、急な見え方の変化、話しにくさのいずれか一つを伴う",
-      "血圧が180/120を超え、普段に比べて異常に強い頭痛、吐き気と嘔吐、落ち着きのなさ、混乱、発作（けいれんや突然の反応の途切れなど）のいずれか一つを伴う"
+      "血圧が非常に高いときの胸の痛み、息切れ、背中の痛み。胸の中央が締め付けられる痛みが2〜3分続く、急に息が苦しい、胸や背中に突然の激痛があるときは、測り直さず今すぐ119番",
+      "急に手足がしびれる、力が入らない、見え方が変わる、話しにくくなる。血圧が分からなくても今すぐ119番",
+      "突然の激しい頭痛、または血圧の著しい上昇に伴う普段にない強い頭痛、吐き気・嘔吐、落ち着きのなさ、混乱、けいれんや突然の反応の途切れ"
     ],
     "seeDoctorSoon": [
-      "血圧が180/120を超えているが自覚症状はない：少なくとも1分以上安静にしてから測り直し、それでも同じように高ければ、薬の調整についてできるだけ早く医師に連絡する",
+      "非常に高い値が出たが症状はない。安静にして測り直し、それでも高ければ今日中にかかりつけ医へ連絡する。降圧薬の量は自分で変えない",
       "頭痛または視界のかすみが頻繁に起こる",
       "胸の痛みを繰り返す"
     ],
     "sources": [
+      {
+        "title": "高血圧",
+        "url": "https://kennet.mhlw.go.jp/information/information/metabolic/m-05-003.html"
+      },
+      {
+        "title": "特定健診・特定保健指導について",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000161103.html"
+      },
+      {
+        "title": "標準的な健診・保健指導プログラム（令和６年度版） 別紙５ 健診検査項目の保健指導判定値及び受診勧奨判定値 / フィードバック文例集",
+        "url": "https://www.mhlw.go.jp/content/10900000/001231392.pdf"
+      },
+      {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
+      },
       {
         "title": "NHS: High blood pressure (hypertension)",
         "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
@@ -42,9 +58,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "cardiology"
+        "service": "heart-clinic"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "nephrology",
+          "access": "referral"
+        }
+      ],
+      "timeframe": "通常の診療時間に相談。ほかの病気が原因と考えられるときは専門の医療機関へ"
     },
     "exams": [
       "office-bp",
@@ -66,22 +88,30 @@
       "胸が急に締めつけられる、押しつぶされる・圧迫されるような感じ、または鈍い痛みが出ます。",
       "痛みは首、あご、肩、腕にも感じられることがあります。",
       "通常は運動、ストレス、強い感情の起伏、寒さなどがきっかけで起きますが、はっきりした誘因がないこともあります。",
-      "発作は通常10分未満で、数分休むか狭心症の薬（ニトログリセリン）を使うと治まります。",
+      "発作は数分で治まることがあります。発作時のニトログリセリン（舌下錠やスプレー）を処方されている場合は、主治医から指示された使い方に従ってください。",
       "発作中は吐き気、息切れ、めまい、発汗を伴うことがあります。"
     ],
     "redFlags": [
       "狭心症と診断されており、安静にしても胸の痛みが治まらない、または発作時の薬を使っても胸の痛みが治まらない。自分で車を運転して病院へ行かないでください。",
-      "ニトログリセリンを1回使っても効かず、5分後に2回目を使っても、さらに5分たって症状が残っている",
+      "処方された発作時の薬を指示どおり使っても痛みが治まらない、またはすぐぶり返す。強い痛みや、胸の中央を締め付ける痛みが2〜3分続くときは、追加の薬を待たず今すぐ119番",
       "突然の胸の痛みや不快感が治まらず、締めつけ感、圧迫感、焼けるような感じ、胃もたれのような感じのいずれかがある",
       "胸の痛みが、左腕、右腕、首、あご、肩、お腹の上のほう、背中のいずれか一つに広がる",
       "胸の痛みがあり、発汗、吐き気、ふらつき、息切れのいずれか一つを伴う",
       "狭心症と診断されており、発作が以前より強い、回数が増えた、長く続く、安静時にも起きるようになった、のいずれか一つがある"
     ],
     "seeDoctorSoon": [
-      "狭心症かもしれないと感じる",
+      "初めて狭心症を疑う発作があり、すでに治まっている。今日中に内科か循環器内科に相談する",
       "胸の痛みなど、狭心症が疑われる症状を繰り返す"
     ],
     "sources": [
+      {
+        "title": "虚血性心疾患",
+        "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/ischemic-heart-disease.html"
+      },
+      {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
+      },
       {
         "title": "NHS: Angina",
         "url": "https://www.nhs.uk/conditions/angina/"
@@ -106,9 +136,10 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "cardiology"
+        "service": "heart-clinic"
       },
-      "specialties": []
+      "specialties": [],
+      "timeframe": "今日から明日を目安に。初めての発作や、頻度・強さが増したときは今日中に。胸の中央を締め付ける痛みが2〜3分続くときは今すぐ119番"
     },
     "exams": [
       "ecg",
@@ -121,7 +152,7 @@
   "myocardial-infarction": {
     "name": "心筋梗塞",
     "symptomNotes": {
-      "chest-pain": "胸の真ん中を重いもので押さえつけられるような痛み。狭心症より強く長く続き、休んでもニトログリセリンを使っても治まらない",
+      "chest-pain": "胸の真ん中を重いもので押さえつけられるような痛み。痛みを我慢したり、薬の効き目を待ったりせずに119番へ",
       "arm-hand-pain": "多くは左腕、ときに右腕に広がる",
       "face-pain": "首やあごに広がることがある",
       "upper-back-pain": "背中に広がることがある",
@@ -130,22 +161,34 @@
     "signs": [
       "胸の真ん中を重いもので押さえつけられたり、締めつけられたりするような感覚があります。",
       "痛みは腕（多くは左腕、ときに右腕）、首、あご、背中に広がることがあり、胸は痛まずこれらの場所だけが痛むこともあります。",
-      "狭心症より痛みが強く長く続き、休んでもニトログリセリンを使っても治まりません。",
+      "狭心症より痛みが強く長く続き、休んでも治まらないことがあります。心筋梗塞が疑われたら、薬の効き目を待たずに119番に電話してください。",
       "息切れ、発汗、吐き気や嘔吐を伴うことが多く、消化不良のように胸の焼ける感じや張りを感じる人もいます。",
       "約3分の1の人には胸の痛みがありません。高齢者では息切れが主な症状になることがあり、女性では典型的でない症状が出やすい傾向があります。"
     ],
     "redFlags": [
-      "締めつけられる・押しつぶされるような胸の痛みがある（すぐに119番（救急車）に連絡し、自分で車を運転して病院へ行かないこと）",
+      "胸の中央を締め付ける、押しつぶされるような痛み。今すぐ119番に電話する。自分で運転しない",
       "胸の痛みが腕、首、あごのいずれか一つに広がる",
       "強い呼吸困難があり、あえぐ、息が詰まる、話せない、のいずれか一つがある",
       "唇や皮膚が青白い、青紫、または灰色っぽい",
-      "倒れる、呼びかけても目を覚まさない、反応が普段と違う、のいずれか一つがある。普段どおりの呼吸がなければ、すぐに心肺蘇生（胸骨圧迫など）を始める",
+      "倒れた、呼びかけても反応がない、反応が普段と違う。119番へ通報し、普段どおりの呼吸がなければすぐに胸骨圧迫を始める。AEDがあれば音声の指示に従う",
       "普段より急に息切れが強くなった",
       "胸の痛みがあり、吐き気がするか、吐く",
       "胸の痛みに加えて、脈が非常に速い・非常に遅い・飛ぶ・バタバタするなど動悸がある"
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "虚血性心疾患",
+        "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/ischemic-heart-disease.html"
+      },
+      {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
+      },
+      {
+        "title": "救急車を上手に使いましょう ～救急車 必要なのはどんなとき?～ (令和７年12月)",
+        "url": "https://www.fdma.go.jp/publication/portal/items/portal002_japanese2511.pdf"
+      },
       {
         "title": "NHS: Heart attack symptoms",
         "url": "https://www.nhs.uk/conditions/heart-attack/symptoms/"
@@ -166,12 +209,12 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "cardiology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -208,6 +251,10 @@
     ],
     "sources": [
       {
+        "title": "不整脈",
+        "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/arrhythmia.html"
+      },
+      {
         "title": "NHS: Atrial fibrillation",
         "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
       },
@@ -223,9 +270,10 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "cardiology"
+        "service": "heart-clinic"
       },
-      "specialties": []
+      "specialties": [],
+      "timeframe": "今日から明日を目安に。必要に応じて病院の循環器内科へ"
     },
     "exams": [
       "ecg",
@@ -250,10 +298,19 @@
     ],
     "redFlags": [
       "胸や背中に突然の引き裂かれるような激痛、またはナイフで切り裂かれるような激痛がある",
-      "胸や背中の痛みに加えて、失神、息切れ、または手足に急に力が入らない・動かせないなど脳卒中に似た症状がある"
+      "胸や背中の痛みに加えて、失神、息切れ、または手足に急に力が入らない・動かせないなど脳卒中に似た症状がある",
+      "胸や背中に突然激しい痛みが出た。痛みが移動することもある。今すぐ119番で救急車を呼ぶ"
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "大動脈瘤と大動脈解離",
+        "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/aortic-aneurysm_dissection.html"
+      },
+      {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
+      },
       {
         "title": "MSD Manual Consumer Version: Aortic Dissection",
         "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
@@ -270,14 +327,15 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "vascular-surgery",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "今すぐ。搬送先で心臓血管外科などが対応します"
     },
     "exams": [
       "ecg",
@@ -297,7 +355,7 @@
       "片側の脚（まれに両側）、多くはふくらはぎや太ももにズキズキとした痛みが出ます。",
       "同じ側の脚に腫れがみられます。",
       "痛む部分の周囲の皮膚が赤色や青紫色、または濃い色に変わり（肌の色が濃い場合は見分けにくいことがあります）、静脈が浮き出て腫れます。",
-      "60歳を超えること、太りすぎ（過体重）、喫煙、入院中または最近の入院・手術、3日を超えるの安静臥床（寝たきり）、飛行機・電車・車での4時間を超えるの移動、妊娠中または出産後6週間以内、エストロゲンを含む経口避妊薬（ピル）やホルモン補充療法の使用がある場合に起こりやすくなります。"
+      "高齢、肥満、喫煙、入院や手術の直後、寝たきり、長時間座ったままの移動、妊娠中や産後、エストロゲンを含む薬の使用などで、血栓ができやすくなります。"
     ],
     "redFlags": [
       "脚の痛みと腫れがあり、息切れまたは胸の痛みもある。血栓が肺に達した肺塞栓症の可能性があり、命に関わることがある"
@@ -306,6 +364,14 @@
       "脚に血栓ができているかもしれないと感じる"
     ],
     "sources": [
+      {
+        "title": "肺血栓塞栓症",
+        "url": "https://www.jrs.or.jp/citizen/disease/f/f-01.html"
+      },
+      {
+        "title": "エコノミークラス症候群の予防のために",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212521_00001.html"
+      },
       {
         "title": "NHS: Deep vein thrombosis (DVT)",
         "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
@@ -322,9 +388,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "vascular-surgery"
+        "service": "heart-clinic"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "vascular-surgery",
+          "access": "referral"
+        }
+      ],
+      "timeframe": "今日中。急な息苦しさや胸痛があれば今すぐ119番"
     },
     "exams": [
       "d-dimer",
@@ -342,7 +414,8 @@
       "鼻づまり、鼻水、くしゃみ、のどの痛み、声のかすれ、咳が出ます。",
       "症状は2〜3日かけて徐々に現れ、主に鼻とのどに出ます。",
       "発熱、筋肉の痛み、味覚・嗅覚の低下、耳や顔面の圧迫感を伴うことがあります。",
-      "通常は1〜2週間で治ります。一方、インフルエンザは数時間のうちに急激に発症し、普段どおりに過ごせないほど強いだるさが出ます。"
+      "通常は1〜2週間で治ります。一方、インフルエンザは数時間のうちに急激に発症し、普段どおりに過ごせないほど強いだるさが出ます。",
+      "市販薬を使うときは、薬剤師や登録販売者に相談し、添付文書に従ってください。ほかに飲んでいる薬があれば伝えましょう。"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -350,10 +423,22 @@
       "症状が悪化している、または10日たっても良くならない",
       "非常に高い熱がある、または熱っぽく寒気がして体が震える",
       "息切れまたは胸の痛みがある",
-      "咳が3週間を超えて続く",
+      "咳が2週間以上続く、または痰に血が混じる。内科や呼吸器内科に相談する",
       "糖尿病、心臓・肺・腎臓の持病がある、または抗がん剤治療中などで免疫力が低下している"
     ],
     "sources": [
+      {
+        "title": "かぜ症候群",
+        "url": "https://www.jrs.or.jp/citizen/disease/a/a-01.html"
+      },
+      {
+        "title": "一般用医薬品のインターネット販売について (平成26年7月), linked from 医薬品の販売制度",
+        "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-11120000-Iyakushokuhinkyoku/sinseido.pdf"
+      },
+      {
+        "title": "A-07 肺結核",
+        "url": "https://www.jrs.or.jp/citizen/disease/a/a-07.html"
+      },
       {
         "title": "NHS: Common cold",
         "url": "https://www.nhs.uk/conditions/common-cold/"
@@ -370,18 +455,9 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "general-practice"
+        "service": "cold-clinic"
       },
-      "specialties": [
-        {
-          "department": "respiratory",
-          "access": "direct"
-        },
-        {
-          "department": "fever-clinic",
-          "access": "direct"
-        }
-      ]
+      "specialties": []
     },
     "exams": [
       "physical-exam"
@@ -413,9 +489,13 @@
       "黄色や緑色の痰が出る",
       "胸の痛みが出たり治まったりする、または息をしたときや咳をしたときに胸が痛む",
       "息切れがある",
-      "自宅で抗菌薬（抗生物質）を2〜3日飲んでも良くならない"
+      "処方された抗菌薬（抗生物質）を指示どおりに使っても回復しない、または悪化してきた。今日中に処方した医療機関に連絡する"
     ],
     "sources": [
+      {
+        "title": "市中で起こる肺炎",
+        "url": "https://www.jrs.or.jp/citizen/disease/a/a-04.html"
+      },
       {
         "title": "NHS: Pneumonia",
         "url": "https://www.nhs.uk/conditions/pneumonia/"
@@ -432,14 +512,10 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "respiratory"
+        "service": "lung-clinic"
       },
-      "specialties": [
-        {
-          "department": "fever-clinic",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "今日から明日を目安に。発熱があれば受診方法をクリニックに確認できます"
     },
     "exams": [
       "physical-exam",
@@ -460,16 +536,28 @@
       "通常は子どものころに始まりますが、どの年齢でも発症することがあります。"
     ],
     "redFlags": [
-      "喘息発作中に、どのタイミングであれ症状が悪化していると感じる",
-      "発作止めの吸入薬を、主治医の指示や自分の喘息アクションプランに従って使っても改善しない。発作が悪化したら、吸入回数が上限に達するのを待たずに119番に電話してください。",
-      "喘息発作が起きているのに、手元に吸入薬がない"
+      "ぜん息の発作が悪化している。息苦しさが強い、会話が難しい、意識がはっきりしないときはすぐに119番",
+      "発作治療薬を主治医と決めたアクションプランどおりに使っても改善しない。息苦しさが強くなったら、吸入を繰り返すより先に119番へ",
+      "ぜん息の発作が起きているのに、手元に発作治療薬がない"
     ],
     "seeDoctorSoon": [
-      "喘息発作を起こしたあとは、症状が落ち着いても2日以内に受診する",
+      "発作が治まっても今日中に主治医に連絡し、薬の使い方と次の発作への対応を確認する",
       "喘息の症状がある、または治療が効かず吸入薬を使う回数がどんどん増えている",
       "症状で日常生活に支障が出ている、または夜間に目が覚める"
     ],
     "sources": [
+      {
+        "title": "成人のぜん息",
+        "url": "https://allergyportal.jp/knowledge/adult-asthma/"
+      },
+      {
+        "title": "C-01 気管支ぜんそく",
+        "url": "https://www.jrs.or.jp/citizen/disease/c/c-01.html"
+      },
+      {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
+      },
       {
         "title": "NHS: Asthma",
         "url": "https://www.nhs.uk/conditions/asthma/"
@@ -486,9 +574,10 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "respiratory"
+        "service": "lung-clinic"
       },
-      "specialties": []
+      "specialties": [],
+      "timeframe": "通常の診療時間に相談。必要に応じて病院の呼吸器内科へ"
     },
     "exams": [
       "spirometry",
@@ -516,9 +605,17 @@
     "seeDoctorSoon": [
       "普段より息切れが強い",
       "咳と一緒に血が出る、または痰に血が混じる（喀血・血痰）",
-      "咳が3週間以上続く、または気管支や肺の感染症を繰り返す"
+      "咳が2週間以上続く、痰に血が混じる、または気管支や肺の感染症を繰り返す"
     ],
     "sources": [
+      {
+        "title": "慢性閉塞性肺疾患（COPD）",
+        "url": "https://www.jrs.or.jp/citizen/disease/b/b-01.html"
+      },
+      {
+        "title": "A-07 肺結核",
+        "url": "https://www.jrs.or.jp/citizen/disease/a/a-07.html"
+      },
       {
         "title": "NHS: Chronic obstructive pulmonary disease (COPD)",
         "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/"
@@ -535,9 +632,10 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "respiratory"
+        "service": "lung-clinic"
       },
-      "specialties": []
+      "specialties": [],
+      "timeframe": "通常の診療時間に相談。必要に応じて病院の呼吸器内科へ"
     },
     "exams": [
       "spirometry",
@@ -556,7 +654,8 @@
       "お腹の張り、満腹感、食欲の低下がみられます。",
       "吐き気があり、ときに嘔吐することもあります。",
       "まったく症状が出ない人も多くいます。",
-      "主な原因は、ピロリ菌の感染、イブプロフェンやアスピリンなどの痛み止め（解熱鎮痛薬）の頻繁な服用、飲みすぎです。"
+      "主な原因は、ピロリ菌の感染、ロキソプロフェン、イブプロフェンやアスピリンなどの痛み止め（解熱鎮痛薬）の頻繁な服用、飲みすぎです。",
+      "日本の胃がん検診は、50歳から2年に1回、胃のエックス線検査か胃内視鏡検査を受けるのが目安です。ピロリ菌の抗体検査などだけで胃がん検診の代わりにはなりません。症状があるときは消化器内科に相談してください。"
     ],
     "redFlags": [
       "鮮やかな赤い血を吐く、またはコーヒーのかすのような見た目のものを吐く",
@@ -571,6 +670,10 @@
       "何度も嘔吐を繰り返す"
     ],
     "sources": [
+      {
+        "title": "胃がん検診について",
+        "url": "https://ganjoho.jp/public/pre_scr/screening/stomach.html"
+      },
       {
         "title": "NHS: Gastritis",
         "url": "https://www.nhs.uk/conditions/gastritis/"
@@ -587,7 +690,7 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "gi-clinic"
       },
       "specialties": []
     },
@@ -605,9 +708,10 @@
     },
     "signs": [
       "胸骨のすぐ下のみぞおち（上腹部）に、焼けるような痛み、鈍い痛み、シクシクえぐられるような痛みが出て、空腹感のように感じることもあります。",
-      "十二指腸潰瘍では午前10時ごろから痛み始めることが多く、夜間に痛みで目が覚めることもあります。牛乳、食事、胃酸を中和する薬（制酸薬）で和らぎますが、2〜3時間後にまた痛み出します。",
+      "十二指腸潰瘍では空腹時や夜間に痛み、食事や胃酸を中和する薬（制酸薬）で一時的に和らぐことがあります。鎮痛薬や胃薬を使うときは、薬の説明書や医師の指示に従ってください。",
       "胃もたれ（消化不良）、胸やけ、お腹の張り、吐き気や嘔吐を伴うこともあります。",
-      "主な原因は、ピロリ菌の感染と、イブプロフェンなどの痛み止め（解熱鎮痛薬）の頻繁な服用です。喫煙や高齢もリスクを高めます。"
+      "主な原因は、ピロリ菌の感染と、ロキソプロフェン、イブプロフェンなどの痛み止め（解熱鎮痛薬）の頻繁な服用です。喫煙や高齢もリスクを高めます。",
+      "日本の胃がん検診は、50歳から2年に1回、胃のエックス線検査か胃内視鏡検査を受けるのが目安です。ピロリ菌の抗体検査などだけで胃がん検診の代わりにはなりません。症状があるときは消化器内科に相談してください。"
     ],
     "redFlags": [
       "鮮やかな赤い血を吐く、またはコーヒーのかすのような見た目のものを吐く",
@@ -627,6 +731,14 @@
     ],
     "sources": [
       {
+        "title": "消化性潰瘍ガイド2023",
+        "url": "https://www.jsge.or.jp/committees/guideline/disease/pdf/kaiyou_2023.pdf"
+      },
+      {
+        "title": "胃がん検診について",
+        "url": "https://ganjoho.jp/public/pre_scr/screening/stomach.html"
+      },
+      {
         "title": "NHS: Stomach ulcer",
         "url": "https://www.nhs.uk/conditions/stomach-ulcer/"
       },
@@ -642,7 +754,7 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "gi-clinic"
       },
       "specialties": []
     },
@@ -681,6 +793,10 @@
         "url": "https://www.nhs.uk/conditions/appendicitis/"
       },
       {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
+      },
+      {
         "title": "MSD Manual Consumer Version: Appendicitis",
         "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis"
       }
@@ -692,14 +808,15 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "urgent-hospital"
       },
       "specialties": [
         {
           "department": "general-surgery",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "突然の激しい腹痛や治まらない激しい腹痛があれば、今すぐ119番"
     },
     "exams": [
       "physical-exam",
@@ -734,6 +851,14 @@
     ],
     "sources": [
       {
+        "title": "胆石症ガイド2023",
+        "url": "https://www.jsge.or.jp/committees/guideline/disease/pdf/tansekisyou_2023.pdf"
+      },
+      {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
+      },
+      {
         "title": "NHS: Gallstones",
         "url": "https://www.nhs.uk/conditions/gallstones/"
       },
@@ -753,18 +878,19 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "urgent-hospital"
       },
       "specialties": [
         {
           "department": "hepatobiliary-surgery",
-          "access": "direct"
+          "access": "referral"
         },
         {
           "department": "gastroenterology",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "突然の激しい腹痛や治まらない激しい腹痛があれば、今すぐ119番"
     },
     "exams": [
       "abdominal-ultrasound",
@@ -803,6 +929,10 @@
         "url": "https://www.nhs.uk/conditions/acute-pancreatitis/"
       },
       {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
+      },
+      {
         "title": "MSD Manual Consumer Version: Acute Pancreatitis",
         "url": "https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis"
       },
@@ -818,18 +948,19 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "urgent-hospital"
       },
       "specialties": [
         {
           "department": "gastroenterology",
-          "access": "direct"
+          "access": "referral"
         },
         {
           "department": "hepatobiliary-surgery",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "突然の激しい腹痛や治まらない激しい腹痛があれば、今すぐ119番"
     },
     "exams": [
       "amylase-lipase",
@@ -847,7 +978,7 @@
       "sore-throat": "声がかすれる",
       "bloating": "げっぷやお腹の張りがある",
       "difficulty-swallowing": "食べ物がのどにつかえる感じがある。早めに受診が必要",
-      "chest-pain": "胸骨の奥の焼けるような痛みで、食後・横になったとき・前かがみになったときに悪化しやすい。この胸の症状が新たに出た場合や、息切れ、発汗、腕やあごの痛みのいずれか一つを伴う場合は、心臓の病気とみなしてすぐに救急外来を受診するか119番（救急車）に連絡する"
+      "chest-pain": "胸骨の奥の焼けるような痛みで、食後・横になったとき・前かがみになったときに悪化しやすい。この胸の症状が新たに出た場合や、息切れ、発汗、腕やあごの痛みのいずれか一つを伴う場合は、心臓の病気とみなしてすぐに119番（救急車）に連絡する"
     },
     "signs": [
       "胸の真ん中、胸骨の奥に焼けるような感じ（胸やけ）があります。",
@@ -865,6 +996,10 @@
     ],
     "sources": [
       {
+        "title": "胃食道逆流症(GERD)ガイド2023",
+        "url": "https://www.jsge.or.jp/committees/guideline/disease/pdf/gerd_2023.pdf"
+      },
+      {
         "title": "NHS: Heartburn and acid reflux",
         "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
       },
@@ -880,7 +1015,7 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "gi-clinic"
       },
       "specialties": []
     },
@@ -901,9 +1036,12 @@
       "お腹が膨らんで苦しいほどの張り感（腹部膨満感）があります。",
       "下痢（水っぽい便や急な便意）または便秘（いきむ必要がある、出しきれていない感じが残る）があり、症状は良くなったり悪くなったりを繰り返します。",
       "おならが増える、便に粘液が混じる、だるさ、吐き気、腰や背中の痛みを伴うこともあります。",
-      "アルコール、カフェイン、辛い食事や脂っこい食事、ストレス、不安が症状の悪化を引き起こすことがあります。"
+      "アルコール、カフェイン、辛い食事や脂っこい食事、ストレス、不安が症状の悪化を引き起こすことがあります。",
+      "症状がない方の大腸がん検診は、40歳から年1回、2日分の便を採る便潜血検査が目安です。血便や普段と違う便通がある場合は検診を待たずに受診してください。"
     ],
-    "redFlags": [],
+    "redFlags": [
+      "血を吐く、真っ黒い便が出る、または便に血が混じる。今すぐ119番に連絡する"
+    ],
     "seeDoctorSoon": [
       "原因不明の明らかな体重減少がある",
       "肛門からの出血、または血の混じった下痢（血便）がある",
@@ -911,6 +1049,18 @@
       "息切れ、動悸（心臓がドキドキする）、皮膚が普段より青白い"
     ],
     "sources": [
+      {
+        "title": "過敏性腸症候群(IBS)ガイド2023",
+        "url": "https://www.jsge.or.jp/committees/guideline/disease/pdf/ibs_2023.pdf"
+      },
+      {
+        "title": "大腸がん検診について",
+        "url": "https://ganjoho.jp/public/pre_scr/screening/colon.html"
+      },
+      {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
+      },
       {
         "title": "NHS: Irritable bowel syndrome (IBS) symptoms",
         "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/"
@@ -927,7 +1077,7 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "gi-clinic"
       },
       "specialties": []
     },
@@ -948,7 +1098,7 @@
       "rlq-pain": "片側の肋骨の下の背中から、同じ側の下腹部や足の付け根（鼠径部）へ波のように痛みが広がる",
       "groin-pain": "わき腹から足の付け根（鼠径部）の内側へ痛みが広がる",
       "testicle-pain": "精巣（睾丸）の周辺まで痛みが広がることがある",
-      "painful-urination": "結石が膀胱の近くにあると排尿時の痛みや強い尿意が出る。発熱や寒気（悪寒）を伴う場合は、今すぐ救急外来を受診する"
+      "painful-urination": "結石が膀胱の近くにあると、排尿時に痛んだり、強い尿意を感じたりします。発熱や寒気を伴うときはすぐに救急外来へ。突然の激痛がある場合は119番"
     },
     "signs": [
       "痛みは通常、片側の肋骨と腰骨の間にあるわき腹や腰から始まります。",
@@ -963,6 +1113,10 @@
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "腎臓のあたりが痛む",
+        "url": "https://www.urol.or.jp/public/symptom/13.html"
+      },
       {
         "title": "NHS: Kidney stones",
         "url": "https://www.nhs.uk/conditions/kidney-stones/"
@@ -987,18 +1141,10 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "urology"
+        "service": "urology-clinic"
       },
-      "specialties": [
-        {
-          "department": "emergency",
-          "access": "direct"
-        },
-        {
-          "department": "nephrology",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "今日中。突然の激痛がある場合は119番"
     },
     "exams": [
       "urine-routine",
@@ -1029,9 +1175,14 @@
       "尿に血が混じる、または背中やわき腹に痛みがある",
       "症状が急に悪化する、48時間たっても良くならない、または何度も繰り返す",
       "非常に高い熱または極端に低い体温、あるいは震えがある",
-      "65歳以上、15歳以下、男性、妊娠中、糖尿病がある、尿道カテーテルが入っている、または免疫力が低下している人に尿路感染症の症状が出た"
+      "子ども、高齢の方、男性、妊娠中の方、糖尿病がある方、尿道カテーテルを使う方、免疫力が低下している方に尿路感染症の症状が出た",
+      "排尿時の痛みなどに加え、発熱やわき腹の痛みがある。今日中に内科または泌尿器科へ"
     ],
     "sources": [
+      {
+        "title": "排尿痛がある、排尿時に痛い",
+        "url": "https://www.urol.or.jp/public/symptom/21.html"
+      },
       {
         "title": "NHS: Urinary tract infections (UTIs)",
         "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
@@ -1048,14 +1199,10 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "urology"
+        "service": "urinary-clinic"
       },
-      "specialties": [
-        {
-          "department": "nephrology",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "今日から明日を目安に。発熱やわき腹の痛みがあれば今日中に"
     },
     "exams": [
       "urine-routine",
@@ -1094,6 +1241,10 @@
     ],
     "sources": [
       {
+        "title": "腰椎椎間板ヘルニア",
+        "url": "https://www.joa.or.jp/public/sick/condition/lumbar_disc_herniation.html"
+      },
+      {
         "title": "NHS: Sciatica",
         "url": "https://www.nhs.uk/conditions/sciatica/"
       },
@@ -1113,18 +1264,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
-          "department": "spine-surgery",
-          "access": "direct"
-        },
-        {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "通常の診療時間に相談。手術などが必要なら病院の整形外科を紹介してもらえます"
     },
     "exams": [
       "physical-exam",
@@ -1162,6 +1310,10 @@
     ],
     "sources": [
       {
+        "title": "頚椎症性神経根症",
+        "url": "https://www.joa.or.jp/public/sick/condition/cervical_radiculopathy.html"
+      },
+      {
         "title": "NHS: Cervical spondylosis",
         "url": "https://www.nhs.uk/conditions/cervical-spondylosis/"
       },
@@ -1177,18 +1329,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
-          "department": "spine-surgery",
-          "access": "direct"
-        },
-        {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "通常の診療時間に相談。手術などが必要なら病院の整形外科を紹介してもらえます"
     },
     "exams": [
       "physical-exam",
@@ -1216,6 +1365,10 @@
     ],
     "sources": [
       {
+        "title": "五十肩（肩関節周囲炎）",
+        "url": "https://www.joa.or.jp/public/sick/condition/frozen_shoulder.html"
+      },
+      {
         "title": "NHS: Frozen shoulder",
         "url": "https://www.nhs.uk/conditions/frozen-shoulder/"
       }
@@ -1227,16 +1380,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         },
         {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1269,6 +1422,10 @@
     ],
     "sources": [
       {
+        "title": "変形性膝関節症",
+        "url": "https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html"
+      },
+      {
         "title": "NHS: Osteoarthritis",
         "url": "https://www.nhs.uk/conditions/osteoarthritis/"
       },
@@ -1292,16 +1449,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
-          "department": "rheumatology",
-          "access": "direct"
-        },
-        {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1328,12 +1481,16 @@
     ],
     "redFlags": [
       "関節の痛みと腫れが悪化し、高熱、熱っぽく寒気がして体が震える、吐き気があって食べられない、のいずれか一つを伴う。関節内の感染症の可能性がある",
-      "38.3°Cを超える発熱、悪寒（寒気）、または脱力・嘔吐・発疹・息切れなどの重い症状がある"
+      "発熱、悪寒（寒気）、脱力・嘔吐・発疹・息苦しさなどの重い症状がある"
     ],
     "seeDoctorSoon": [
       "痛風の症状が初めて出た"
     ],
     "sources": [
+      {
+        "title": "痛風",
+        "url": "https://www.joa.or.jp/public/sick/condition/gout.html"
+      },
       {
         "title": "NHS: Gout",
         "url": "https://www.nhs.uk/conditions/gout/"
@@ -1354,12 +1511,12 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "rheumatology"
+        "service": "gout-clinic"
       },
       "specialties": [
         {
-          "department": "endocrinology",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         }
       ]
     },
@@ -1390,6 +1547,10 @@
     ],
     "sources": [
       {
+        "title": "足の慢性障害",
+        "url": "https://www.joa.or.jp/public/sick/condition/chronic_problem_with_foot.html"
+      },
+      {
         "title": "NHS: Plantar fasciitis",
         "url": "https://www.nhs.uk/conditions/plantar-fasciitis/"
       },
@@ -1405,12 +1566,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1438,6 +1599,10 @@
     ],
     "sources": [
       {
+        "title": "テニス肘（上腕骨外側上顆炎）",
+        "url": "https://www.joa.or.jp/public/sick/condition/lateral_epicondylitis.html"
+      },
+      {
         "title": "NHS: Tennis elbow",
         "url": "https://www.nhs.uk/conditions/tennis-elbow/"
       },
@@ -1453,16 +1618,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         },
         {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1478,7 +1643,8 @@
     "signs": [
       "背中や腰の痛みは非常に多く、特に腰の下のほうによく起こります。",
       "よくある原因の1つは、筋肉の肉離れや筋違えなどのけがです。",
-      "通常は数週間以内に良くなりますが、長引いたり繰り返したりすることもあります。"
+      "通常は数週間以内に良くなりますが、長引いたり繰り返したりすることもあります。",
+      "痛みの原因を調べたいときは、整形外科のクリニックを受診してください。接骨院・整骨院は柔道整復師が施術を行う施設です。"
     ],
     "redFlags": [
       "腰が痛み、両脚に痛み、ピリピリ感、脱力、しびれのいずれか一つがある",
@@ -1497,6 +1663,14 @@
     ],
     "sources": [
       {
+        "title": "腰痛",
+        "url": "https://www.joa.or.jp/public/sick/condition/lumbago.html"
+      },
+      {
+        "title": "柔道整復師等の施術にかかる療養費の取扱いについて",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/jyuudou/index.html"
+      },
+      {
         "title": "NHS: Back pain",
         "url": "https://www.nhs.uk/conditions/back-pain/"
       },
@@ -1512,16 +1686,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         },
         {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1561,16 +1735,12 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "general-practice"
+        "service": "heart-clinic"
       },
       "specialties": [
         {
-          "department": "cardiology",
-          "access": "direct"
-        },
-        {
           "department": "orthopedics",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1612,6 +1782,10 @@
     ],
     "sources": [
       {
+        "title": "片頭痛",
+        "url": "https://www.neurology-jp.org/public/disease/zutsu_detail.html#z_01"
+      },
+      {
         "title": "NHS: Migraine",
         "url": "https://www.nhs.uk/conditions/migraine/"
       },
@@ -1635,9 +1809,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "headache-clinic"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "referral"
+        }
+      ],
+      "timeframe": "通常の診療時間に相談。頭痛を診る脳神経内科・脳神経外科にも直接相談できます"
     },
     "exams": [
       "physical-exam",
@@ -1675,6 +1855,10 @@
     ],
     "sources": [
       {
+        "title": "緊張型頭痛",
+        "url": "https://www.neurology-jp.org/public/disease/zutsu_detail.html#z_02"
+      },
+      {
         "title": "NHS: Tension headaches",
         "url": "https://www.nhs.uk/conditions/tension-headaches/"
       },
@@ -1698,9 +1882,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "headache-clinic"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "referral"
+        }
+      ],
+      "timeframe": "通常の診療時間に相談。頭痛を診る脳神経内科・脳神経外科にも直接相談できます"
     },
     "exams": [
       "physical-exam"
@@ -1724,17 +1914,28 @@
       "腕：片方が十分に上がらない、または上げても片方が下がるなど、両腕を十分に上げたまま保てません。",
       "言葉：ろれつが回らない、または言葉が聞き取りにくく不明瞭になります。",
       "その他のサイン：体の片側の脱力やしびれ、片目または両目のかすみ目や視力喪失、言葉が出てこないことがあります。",
-      "その他のサイン：意識の混乱、記憶障害、めまいや転倒、激しい頭痛、吐き気や嘔吐が起こることがあります。"
+      "その他のサイン：意識の混乱、記憶障害、めまいや転倒、激しい頭痛、吐き気や嘔吐が起こることがあります。",
+      "脳卒中が疑われたら今すぐ119番に電話し、症状が始まった時刻、分からなければ最後に普段どおりだった時刻を伝えてください。一部の脳梗塞では発症から4時間半以内に薬で血栓を溶かす治療を検討します。"
     ],
     "redFlags": [
       "顔の片側が下がり、笑顔が作れない",
       "両腕を上げようとしても片方が上がらない、または上げても片方が下がるなど、両腕を上げたまま保てない",
       "ろれつが回らない、または言葉が不明瞭",
-      "過去24時間以内に脳卒中のサインが一度でもあった：症状がすでに消えていても119番（救急車）に連絡してください",
-      "突然バランスを崩す、またはしっかり立ったり歩いたりできない"
+      "脳卒中のサインが出た。症状が消えていても、今すぐ119番に電話する",
+      "突然バランスを崩す、またはしっかり立ったり歩いたりできない",
+      "片側の手足に突然しびれが出る、急に力が入らなくなる。今すぐ119番",
+      "突然、物が二重に見える、視野が欠ける、または激しい頭痛が起きる。今すぐ119番"
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "脳卒中",
+        "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/stroke.html"
+      },
+      {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
+      },
       {
         "title": "NHS: Stroke symptoms",
         "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
@@ -1755,14 +1956,15 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "neurology",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "今すぐ。搬送先では脳卒中チームや脳神経外科が関わることもあります"
     },
     "exams": [
       "head-ct",
@@ -1788,6 +1990,10 @@
     ],
     "sources": [
       {
+        "title": "三叉神経痛・顔面けいれん",
+        "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/trigeminal-neuralgia_facial-spasm/"
+      },
+      {
         "title": "NHS: Trigeminal neuralgia",
         "url": "https://www.nhs.uk/conditions/trigeminal-neuralgia/"
       },
@@ -1803,14 +2009,19 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "dental-clinic"
       },
       "specialties": [
         {
-          "department": "pain-management",
+          "department": "neurology",
           "access": "direct"
+        },
+        {
+          "department": "pain-management",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "まず歯の病気がないか確認し、必要に応じて脳神経内科・脳神経外科へ"
     },
     "exams": [
       "physical-exam",
@@ -1827,15 +2038,24 @@
       "最初のサインは皮膚の一部がピリピリする、痛む、またはかゆくなることで、頭痛や全身の体調不良を伴うこともあります。発疹が出る2〜3日前から始まることがあります。",
       "その後、同じ部分の皮膚に赤い発疹と水ぶくれが現れます。",
       "発疹は体の片側のみに出るのが特徴で、胸やお腹に最も多いですが、顔や目の周り、性器に出ることもあります。体の左右両方に出る発疹は、通常は帯状疱疹ではありません。",
-      "まれに、発疹が出ず痛みだけが起こる人もいます。"
+      "まれに、発疹が出ず痛みだけが起こる人もいます。",
+      "帯状疱疹ワクチンは、65歳になる年度の方と、60〜64歳でHIVによる重い免疫機能障害がある方が定期接種の対象です。2025〜2029年度は、その年度に70、75、80、85、90、95、100歳になる方も対象です。生ワクチンは1回、組換えワクチンは通常2か月以上の間隔を空けて2回接種します。接種できる時期は市区町村に確認してください。"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "帯状疱疹が疑われる場合は早めに受診してください。抗ウイルス薬は発疹が出てから3日以内に開始するのが最も効果的で、3日を過ぎると効かないことがあります",
-      "発疹が目や鼻に出ている、または見え方に変化がある",
-      "妊娠中、授乳中で乳房に発疹がある、抗がん剤治療などで免疫力が著しく低下している、または17歳以下である"
+      "帯状疱疹が疑われる。発疹に気づいたらすぐ皮膚科へ相談する。抗ヘルペスウイルス薬を早く始められるよう、発疹が出た時期を伝える",
+      "発疹が目や鼻に出ている、または見え方が変わった。今日中に眼科に相談する",
+      "妊娠中、授乳中で乳房に発疹がある、抗がん剤治療などで免疫力が大きく低下している、または子どもに症状が出た。子どもは小児科や皮膚科に相談する"
     ],
     "sources": [
+      {
+        "title": "ヘルペスと帯状疱疹 - 皮膚科Q＆A",
+        "url": "https://qa.dermatol.or.jp/qa5/index.html"
+      },
+      {
+        "title": "帯状疱疹ワクチン｜厚生労働省",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/vaccine/shingles/index.html"
+      },
       {
         "title": "NHS: Shingles",
         "url": "https://www.nhs.uk/conditions/shingles/"
@@ -1852,14 +2072,19 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "dermatology"
+        "service": "dermatology-clinic"
       },
       "specialties": [
         {
-          "department": "pain-management",
+          "department": "ophthalmology",
           "access": "direct"
+        },
+        {
+          "department": "pain-management",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "発疹に気づいたらすぐに相談。目の周りに発疹があれば今日中に"
     },
     "exams": [
       "physical-exam"
@@ -1884,6 +2109,10 @@
     ],
     "sources": [
       {
+        "title": "ヘルペスと帯状疱疹",
+        "url": "https://qa.dermatol.or.jp/qa5/index.html"
+      },
+      {
         "title": "NHS: Post-herpetic neuralgia",
         "url": "https://www.nhs.uk/conditions/post-herpetic-neuralgia/"
       },
@@ -1899,7 +2128,7 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "pain-management"
+        "service": "pain-management-clinic"
       },
       "specialties": [
         {
@@ -1932,6 +2161,10 @@
     ],
     "sources": [
       {
+        "title": "手根管症候群",
+        "url": "https://www.joa.or.jp/public/sick/condition/carpal_tunnel_syndrome.html"
+      },
+      {
         "title": "NHS: Carpal tunnel syndrome",
         "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/"
       },
@@ -1947,14 +2180,9 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
-      "specialties": [
-        {
-          "department": "neurology",
-          "access": "direct"
-        }
-      ]
+      "specialties": []
     },
     "exams": [
       "physical-exam",
@@ -1988,6 +2216,10 @@
     ],
     "sources": [
       {
+        "title": "良性発作性頭位めまい症",
+        "url": "https://www.jibika.or.jp/modules/disease/index.php?content_id=24#ryosei"
+      },
+      {
         "title": "NHS: Vertigo",
         "url": "https://www.nhs.uk/conditions/vertigo/"
       },
@@ -2003,14 +2235,9 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ent"
+        "service": "ent-clinic"
       },
-      "specialties": [
-        {
-          "department": "neurology",
-          "access": "direct"
-        }
-      ]
+      "specialties": []
     },
     "exams": [
       "positional-test"
@@ -2032,13 +2259,22 @@
       "ほとんどの人は6か月以内に回復しますが、さらに時間がかかる場合もあります。"
     ],
     "redFlags": [
-      "顔の片側が下がる、片腕が上がらないか下がってしまい両腕を上げたまま保てない、ろれつが回らない、のいずれか一つがあれば脳卒中の可能性がある"
+      "顔の片側が下がる、片腕が上がらないか下がってしまい両腕を上げたまま保てない、ろれつが回らない、のいずれか一つがあれば脳卒中の可能性がある",
+      "顔の片側が突然動きにくくなった、または急にゆがんだ。脳卒中の可能性があるため、顔の症状だけでも今すぐ119番"
     ],
     "seeDoctorSoon": [
       "このような顔の脱力が現れたら早めに受診してください。発症から72時間以内に治療を始めるとより効果的です",
       "3週間たっても症状が改善しない場合は再受診してください"
     ],
     "sources": [
+      {
+        "title": "顔面神経麻痺",
+        "url": "https://www.jibika.or.jp/modules/disease/index.php?content_id=24#ganmen"
+      },
+      {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
+      },
       {
         "title": "NHS: Bell's palsy",
         "url": "https://www.nhs.uk/conditions/bells-palsy/"
@@ -2055,14 +2291,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "neurology"
+        "service": "ent-clinic"
       },
       "specialties": [
         {
-          "department": "ent",
+          "department": "neurology",
           "access": "direct"
         }
-      ]
+      ],
+      "timeframe": "顔の動かしにくさに気づいたらすぐ。突然の顔のゆがみは119番"
     },
     "exams": [
       "physical-exam",
@@ -2080,18 +2317,35 @@
       "ダイエットをしていないのに体重が減ることがあります。",
       "目がかすむ、切り傷などの傷が治りにくい、陰茎や腟の周辺がかゆい、カンジダ症を繰り返すといった症状が出ることがあります。",
       "すべての人に症状が出るわけではなく、ゆっくり現れることもあるため、発見には血糖検査が必要です。",
-      "発症リスクが高いのは、25歳を超えるの中国系・南アジア系・アフリカ系の人、40歳を超えるの白人の人、親やきょうだいに2型糖尿病がある人、体重が重く運動不足の人、高血圧がある人です。"
+      "家族に糖尿病がある、食べ過ぎや運動不足が続く、甘い飲み物が多い、肥満や高血圧がある、喫煙や飲酒の習慣があるとリスクが高くなります。日本では太っていない方にも起こるため、年に1回は健診などで血糖値を確認しましょう。",
+      "特定健診で空腹時血糖が126 mg/dL以上、またはHbA1cが6.5%以上で、治療を受けていない場合は、早めに内科や糖尿病内科を受診してください。"
     ],
     "redFlags": [
       "のどが渇いて尿の量が増え、混乱する、普段と違ってうとうとする、呼びかけても目を覚まさない、のいずれか一つがある（2型糖尿病に多い高浸透圧高血糖状態の可能性がある）",
       "のどが渇いて尿の量が増え、腹痛、吐き気、嘔吐、普段より深く速い呼吸、果物や除光液のような口臭のいずれか一つがある（糖尿病ケトアシドーシスの可能性がある）",
-      "インスリンを使用している場合：血中ケトン体が3 mmol/Lを超える、または尿ケトン体が2+以上"
+      "インスリンを使用している方で、主治医の計画で緊急受診が必要とされるケトン体の値が出た。意識がはっきりしない、呼びかけに反応しない、呼吸が普段と違う場合は今すぐ119番"
     ],
     "seeDoctorSoon": [
       "自分や子どもが2型糖尿病かもしれないと思う、または高リスクに当てはまる",
-      "インスリンを使用している場合：血糖値が高くインスリンを使っても下がらない、血中ケトン体が0.6〜1.5 mmol/Lで体調が悪い、または体調が悪くなくても血中ケトン体が1.6〜3 mmol/Lである"
+      "インスリンを使っても血糖値が高いまま、またはケトン体が検出された。体調が良くても主治医の計画に従い早めに連絡し、体調が悪ければすぐに連絡する"
     ],
     "sources": [
+      {
+        "title": "糖尿病は早く見つけましょう",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/030/010/01.html"
+      },
+      {
+        "title": "糖尿病 (更新 2025-10-15)",
+        "url": "https://kennet.mhlw.go.jp/information/information/metabolic/m-05-002.html"
+      },
+      {
+        "title": "標準的な健診・保健指導プログラム（令和６年度版） 別紙５ 健診検査項目の保健指導判定値及び受診勧奨判定値 / フィードバック文例集",
+        "url": "https://www.mhlw.go.jp/content/10900000/001231392.pdf"
+      },
+      {
+        "title": "糖尿病診療ガイドライン 2024 第1章 糖尿病診断の指針",
+        "url": "https://www.jds.or.jp/uploads/files/publications/gl2024/01.pdf"
+      },
       {
         "title": "NHS: Type 2 diabetes symptoms",
         "url": "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/"
@@ -2116,9 +2370,10 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "endocrinology"
+        "service": "diabetes-clinic"
       },
-      "specialties": []
+      "specialties": [],
+      "timeframe": "通常の診療時間に相談。専門治療が必要なら病院の糖尿病・内分泌内科へ"
     },
     "exams": [
       "blood-glucose"
@@ -2151,6 +2406,10 @@
     ],
     "sources": [
       {
+        "title": "甲状腺の病気について",
+        "url": "https://www.japanthyroid.jp/public/about_thyroid/index.html"
+      },
+      {
         "title": "NHS: Overactive thyroid (hyperthyroidism) symptoms",
         "url": "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/symptoms/"
       },
@@ -2166,9 +2425,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "endocrinology"
+        "service": "thyroid-clinic"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "endocrinology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "thyroid-function",
@@ -2183,7 +2447,7 @@
       "だるさや気力の低下、息切れ、動悸がみられます。",
       "顔や肌が青白くなり、頭痛が起こることがあります。",
       "まれな症状として、耳鳴り、味覚の変化、皮膚のかゆみ、舌の痛み、抜け毛、飲み込みにくさ、口角のただれ、スプーンのように反った爪、氷や紙など食べ物以外のものを無性に食べたくなる症状がみられることがあります。",
-      "主な原因は、経血量の多い生理、妊娠、胃や腸からの出血です。胃や腸の出血は、イブプロフェンやアスピリンなどの鎮痛薬、胃潰瘍、腸や食道の炎症、痔、胃や腸の腫瘍などによって起こります。"
+      "主な原因は、経血量の多い生理、妊娠、胃や腸からの出血です。胃や腸の出血は、ロキソプロフェン、イブプロフェンやアスピリンなどの鎮痛薬、胃潰瘍、腸や食道の炎症、痔、胃や腸の腫瘍などによって起こります。"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -2206,14 +2470,23 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "hematology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "gastroenterology",
+          "department": "gynecology",
           "access": "direct"
+        },
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        },
+        {
+          "department": "hematology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "通常の診療時間に相談。月経量が多い場合は婦人科へ"
     },
     "exams": [
       "blood-routine",
@@ -2249,6 +2522,10 @@
     ],
     "sources": [
       {
+        "title": "中耳炎",
+        "url": "https://www.jibika.or.jp/modules/disease/index.php?content_id=20#cyuji"
+      },
+      {
         "title": "NHS: Ear infections",
         "url": "https://www.nhs.uk/conditions/ear-infections/"
       },
@@ -2268,9 +2545,10 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "ent"
+        "service": "ent-clinic"
       },
-      "specialties": []
+      "specialties": [],
+      "timeframe": "今日から明日を目安に。子どもは小児科にも相談できます"
     },
     "exams": [
       "otoscopy"
@@ -2301,6 +2579,10 @@
     ],
     "sources": [
       {
+        "title": "扁桃炎",
+        "url": "https://www.jibika.or.jp/modules/disease/index.php?content_id=22#hentouen"
+      },
+      {
         "title": "NHS: Tonsillitis",
         "url": "https://www.nhs.uk/conditions/tonsillitis/"
       },
@@ -2316,18 +2598,9 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ent"
+        "service": "ent-clinic"
       },
-      "specialties": [
-        {
-          "department": "general-practice",
-          "access": "direct"
-        },
-        {
-          "department": "fever-clinic",
-          "access": "direct"
-        }
-      ]
+      "specialties": []
     },
     "exams": [
       "physical-exam",
@@ -2359,6 +2632,10 @@
     ],
     "sources": [
       {
+        "title": "副鼻腔炎",
+        "url": "https://www.jibika.or.jp/modules/disease/index.php?content_id=21#fukubiku"
+      },
+      {
         "title": "NHS: Sinusitis (sinus infection)",
         "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/"
       },
@@ -2374,7 +2651,7 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ent"
+        "service": "ent-clinic"
       },
       "specialties": []
     },
@@ -2394,11 +2671,11 @@
       "突然の激しい目の痛みと充血が起こり、目の周りを押すと痛みます。",
       "視界がかすみ、明るい光の周りに虹色の輪が見え、視力が急激に低下することがあります。",
       "頭痛、吐き気、嘔吐を伴うことがあります。",
-      "急性発作は速やかに治療しないと、2〜3時間以内に完全に失明するおそれがあります。",
+      "治療が遅れると視力を失うおそれがあります。急な発作が疑われたら、すぐに眼科か救急外来を受診してください。",
       "慢性緑内障はほとんど自覚症状がなく、定期的な眼科検診で見つかることが大半です。"
     ],
     "redFlags": [
-      "突然の目の痛み、充血、かすみ目、光の周りに虹の輪が見える、頭痛、吐き気と嘔吐、のいずれか一つがある。自分で運転して病院へ行かないでください"
+      "突然の目の痛み、充血、かすみ目、光の周りに虹の輪が見える、頭痛、吐き気と嘔吐のいずれかがある。症状が強い、またはすぐ診てもらえる眼科がない場合は119番へ。自分で運転しない"
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -2418,14 +2695,15 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "urgent-eye"
       },
       "specialties": [
         {
           "department": "ophthalmology",
           "access": "direct"
         }
-      ]
+      ],
+      "timeframe": "今すぐ。夜間などに受診先に迷ったら、実施地域・時間帯では#7119に相談できます"
     },
     "exams": [
       "eye-pressure",
@@ -2469,7 +2747,7 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ophthalmology"
+        "service": "ophthalmology-clinic"
       },
       "specialties": []
     },
@@ -2501,6 +2779,10 @@
     ],
     "sources": [
       {
+        "title": "子宮内膜症",
+        "url": "https://www.jsog.or.jp/citizen/5712/"
+      },
+      {
         "title": "NHS: Period pain",
         "url": "https://www.nhs.uk/conditions/period-pain/"
       },
@@ -2516,7 +2798,7 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gynecology"
+        "service": "gynecology-clinic"
       },
       "specialties": []
     },
@@ -2546,6 +2828,10 @@
     ],
     "sources": [
       {
+        "title": "睡眠時無呼吸症候群（SAS）",
+        "url": "https://www.jrs.or.jp/citizen/disease/i/i-05.html"
+      },
+      {
         "title": "NHS: Sleep apnoea",
         "url": "https://www.nhs.uk/conditions/sleep-apnoea/"
       },
@@ -2561,14 +2847,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "respiratory"
+        "service": "sleep-clinic"
       },
       "specialties": [
         {
           "department": "ent",
           "access": "direct"
         }
-      ]
+      ],
+      "timeframe": "通常の診療時間に相談。精密な睡眠検査は病院や睡眠センターへ"
     },
     "exams": [
       "sleep-study"
@@ -2583,7 +2870,8 @@
     "signs": [
       "背中の痛みは非常にありふれた症状で、よくある原因のひとつが筋違いや肉離れなどの筋肉の傷めです。",
       "背中のこわばりや筋肉のけいれん、腫れがみられることがあります。",
-      "はっきりした原因が特定できないことも多く、通常は数週間以内に自然に良くなりますが、長引いたり繰り返したりすることもあります。"
+      "はっきりした原因が特定できないことも多く、通常は数週間以内に自然に良くなりますが、長引いたり繰り返したりすることもあります。",
+      "痛みの原因を調べたいときは、整形外科のクリニックを受診してください。接骨院・整骨院は柔道整復師が施術を行う施設です。"
     ],
     "redFlags": [
       "背中の痛みがあり、両脚に痛み、ピリピリ感、脱力、しびれのいずれか一つがある",
@@ -2603,6 +2891,14 @@
     ],
     "sources": [
       {
+        "title": "腰痛",
+        "url": "https://www.joa.or.jp/public/sick/condition/lumbago.html"
+      },
+      {
+        "title": "柔道整復師等の施術にかかる療養費の取扱いについて",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/jyuudou/index.html"
+      },
+      {
         "title": "NHS: Back pain",
         "url": "https://www.nhs.uk/conditions/back-pain/"
       }
@@ -2614,16 +2910,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         },
         {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2659,6 +2955,10 @@
     ],
     "sources": [
       {
+        "title": "強直性脊椎炎（指定難病271）",
+        "url": "https://www.nanbyou.or.jp/entry/4847"
+      },
+      {
         "title": "NHS: Ankylosing spondylitis",
         "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
       },
@@ -2678,14 +2978,10 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "rheumatology"
+        "service": "joint-clinic"
       },
-      "specialties": [
-        {
-          "department": "orthopedics",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "通常の診療時間に相談。必要に応じて病院のリウマチ・膠原病内科へ"
     },
     "exams": [
       "physical-exam",
@@ -2718,6 +3014,10 @@
     ],
     "sources": [
       {
+        "title": "脊椎椎体骨折",
+        "url": "https://www.joa.or.jp/public/sick/condition/vertebral_compression_fracture.html"
+      },
+      {
         "title": "NHS: Osteoporosis",
         "url": "https://www.nhs.uk/conditions/osteoporosis/"
       },
@@ -2733,18 +3033,9 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
-      "specialties": [
-        {
-          "department": "spine-surgery",
-          "access": "direct"
-        },
-        {
-          "department": "endocrinology",
-          "access": "direct"
-        }
-      ]
+      "specialties": []
     },
     "exams": [
       "spine-xray",
@@ -2790,11 +3081,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "pain-management",
+          "access": "referral"
+        },
+        {
+          "department": "dermatology",
           "access": "direct"
         }
       ]
@@ -2815,7 +3110,8 @@
       "首の筋肉がけいれん・つるように収縮して痛みやこわばりが起こり、頭が片側に引っ張られて傾くことがあります。",
       "主な原因は、睡眠中に無理な姿勢で首が固定されること、飛行機内などで長時間不自然な姿勢で座り続けること、首の筋肉の軽い傷めなどです。",
       "若い人に多くみられ、通常は過去の首のけがとは関係ありません。",
-      "通常は7〜10日以内に良くなります。"
+      "通常は7〜10日以内に良くなります。",
+      "痛みの原因を調べたいときは、整形外科のクリニックを受診してください。接骨院・整骨院は柔道整復師が施術を行う施設です。"
     ],
     "redFlags": [
       "発熱、のどの痛み、飲み込みにくさ、いつもより多いよだれのいずれか一つがある",
@@ -2828,6 +3124,14 @@
       "鎮痛薬が効かない"
     ],
     "sources": [
+      {
+        "title": "寝違え",
+        "url": "https://www.joa.or.jp/public/sick/condition/sprained_neck.html"
+      },
+      {
+        "title": "柔道整復師等の施術にかかる療養費の取扱いについて",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/jyuudou/index.html"
+      },
       {
         "title": "NHS: Neck pain",
         "url": "https://www.nhs.uk/conditions/neck-pain/"
@@ -2844,16 +3148,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         },
         {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2891,16 +3195,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         },
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2920,8 +3224,8 @@
     },
     "signs": [
       "通常は、脚の静脈にできた血栓（深部静脈血栓症）がはがれて肺の血管に詰まることで起こります。",
-      "別の病気で入院している人や、飛行機・電車・車などで4時間以上じっと座り続ける移動をする人は、脚に血栓ができやすくなります。",
-      "早期に見つけて治療すれば多くは完全に回復します。治療には血栓を防ぐ抗凝固薬を少なくとも3か月間使用します。"
+      "入院中など体を動かしにくいときや、飛行機や車などで長時間座り続けると、脚に血栓ができやすくなります。このような血栓症は「エコノミークラス症候群」とも呼ばれます。",
+      "早く見つけて治療することが大切です。抗凝固薬を使う期間は、血栓ができた原因や再発のリスクを見て医師が判断します。自己判断で薬を中止しないでください。"
     ],
     "redFlags": [
       "突然息が苦しくなった",
@@ -2934,6 +3238,14 @@
     ],
     "sources": [
       {
+        "title": "肺血栓塞栓症",
+        "url": "https://www.jrs.or.jp/citizen/disease/f/f-01.html"
+      },
+      {
+        "title": "エコノミークラス症候群の予防のために",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212521_00001.html"
+      },
+      {
         "title": "NHS: Pulmonary embolism",
         "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
       }
@@ -2945,12 +3257,16 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
+          "department": "cardiology",
+          "access": "referral"
+        },
+        {
           "department": "respiratory",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2981,8 +3297,8 @@
     "seeDoctorSoon": [
       "体調が非常に悪い",
       "症状が急速に悪化している",
-      "自宅でケアをしてから12〜24時間たっても良くなり始めない",
-      "抗菌薬（抗生物質）を飲み始めて48時間たっても良くなり始めない",
+      "自宅でケアをしても良くなり始めない。今日中に乳腺外科に相談する",
+      "処方された抗菌薬を指示どおりに使っても良くなり始めない。今日中に処方した医療機関に連絡する",
       "授乳中ではないのに乳腺炎の症状がある"
     ],
     "sources": [
@@ -2998,7 +3314,7 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "general-surgery"
+        "service": "breast-clinic"
       },
       "specialties": []
     },
@@ -3015,18 +3331,23 @@
     "signs": [
       "生理周期に伴う乳房の痛みは、生理の最大2週間前から始まって徐々に強くなり、生理が終わると治まります。両方の乳房に起こることが多く、わきの下まで広がることがあります。",
       "そのほかの原因として、首・肩・背中のねんざや筋違いの痛みが乳房の痛みとして感じられること、経口避妊薬（ピル）・ホルモン補充療法・一部の抗うつ薬、乳腺炎や乳腺膿瘍、妊娠、更年期のホルモン変化、サイズの合わないブラジャーなどが挙げられます。",
-      "乳房の痛みだけであれば、乳がんのサインである可能性は低いです。"
+      "乳房の痛みだけであれば、乳がんのサインである可能性は低いです。",
+      "症状のない女性は、40歳から2年に1回のマンモグラフィによる乳がん検診が目安です。しこりや血の混じった乳頭分泌、皮膚のへこみがあるときは、検診の日を待たず乳腺外科へ。"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "乳房の痛みに加え、非常に高い熱がある、または熱っぽさと寒気・震えがある",
       "乳房の一部が熱い、腫れている、または色が変化している（赤くなる・濃くなる）",
-      "しこり、腫れ、乳頭の変化、または乳房の皮膚のへこみ・えくぼがある",
+      "しこり、腫れ、乳頭の変化、血の混じった分泌物、乳房の皮膚のへこみ・えくぼがある。乳腺外科に早めに相談する",
       "痛みが良くならない、または鎮痛薬が効かない",
-      "家族に乳がんの既往がある",
+      "乳がんになった家族がいて、乳房の痛みや気になる変化がある。受診時に家族の病歴を伝える",
       "乳房の痛みが新たに出た、またはこれまでと違う痛みがある"
     ],
     "sources": [
+      {
+        "title": "乳がん検診について",
+        "url": "https://ganjoho.jp/public/pre_scr/screening/breast.html"
+      },
       {
         "title": "NHS: Breast pain",
         "url": "https://www.nhs.uk/conditions/breast-pain/"
@@ -3039,7 +3360,7 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "general-surgery"
+        "service": "breast-clinic"
       },
       "specialties": []
     },
@@ -3077,6 +3398,10 @@
     "seeDoctorSoon": [],
     "sources": [
       {
+        "title": "脳動脈瘤",
+        "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/cerebralaneurysm/"
+      },
+      {
         "title": "NHS: Subarachnoid haemorrhage",
         "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/"
       }
@@ -3088,14 +3413,10 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
-      "specialties": [
-        {
-          "department": "neurology",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "今すぐ。搬送先で脳神経外科などが対応します"
     },
     "exams": [
       "head-ct",
@@ -3117,13 +3438,14 @@
       "食中毒は原因となる食品を食べてから数時間〜数日後に発症することが多いですが、まれに数週間後に現れることもあります。",
       "下痢、吐き気や嘔吐がみられ、腹痛、発熱、全身のだるさを伴うこともあります。",
       "下痢は通常5〜7日以内、嘔吐は1〜2日以内に治まります。",
-      "水分をしっかりとってください。吐き気があるときは少しずつこまめに飲み、食べられるようになったら食事を再開し、最初は脂っこいものや辛いものを避けましょう。",
-      "人にうつりやすいため、石けんと流水でこまめに手を洗い、下痢や嘔吐が止まってから2日間は仕事や学校を休んでください。"
+      "脱水を防ぐため、経口補水液などを少しずつこまめに飲んでください。食べられるようになったら少量から食事を再開しましょう。",
+      "トイレやおむつ交換のあと、食事の前は石けんと流水で手を洗いましょう。保育所の登園は嘔吐や下痢が治まり、普段の食事がとれることが目安です。学校・職場への復帰は、医師や施設に確認してください。",
+      "ノロウイルスが疑われるときは自己判断で下痢止めを使わず、医師や薬剤師に相談してください。食品を扱う仕事では、症状がある間と回復直後は食品を直接扱う作業を避け、職場の指示に従ってください。"
     ],
     "redFlags": [
       "血を吐く、またはコーヒーのかすのような見た目のものを吐く",
       "緑色のものを吐く",
-      "有毒なものを飲み込んだ可能性がある",
+      "有毒なものを飲み込んだ可能性がある。すぐに救急外来へ。意識や呼吸の異常、けいれんなどがあれば今すぐ119番。応急処置の相談先は中毒110番（大阪 072-727-2499、つくば 029-852-9999）",
       "首がこわばり、明るい光を見ると痛みを感じる",
       "突然の激しい頭痛",
       "突然の激しい腹痛",
@@ -3140,6 +3462,22 @@
       "生後12か月未満の赤ちゃんで心配な様子がある、または体調不良の間に母乳やミルクを飲まなくなった"
     ],
     "sources": [
+      {
+        "title": "ノロウイルスに関するＱ＆Ａ",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/kanren/yobou/040204-1.html"
+      },
+      {
+        "title": "保育所における感染症対策ガイドライン（2018年改訂版）(2023年5月一部改訂, 10月一部修正)",
+        "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/e4b817c9-5282-4ccc-b0d5-ce15d7b5018c/cd6e454e/20231010_policies_hoiku_25.pdf"
+      },
+      {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
+      },
+      {
+        "title": "日本中毒情報センター",
+        "url": "https://www.j-poison-ic.jp/"
+      },
       {
         "title": "NHS: Diarrhoea and vomiting",
         "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
@@ -3160,14 +3498,10 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "gi-clinic"
       },
-      "specialties": [
-        {
-          "department": "general-practice",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "通常の診療時間に相談。子どもは小児科へ"
     },
     "exams": [
       "physical-exam",
@@ -3192,9 +3526,12 @@
       "腹痛、お腹の張り、吐き気を伴うことがあります。",
       "主な原因は、食物繊維や水分の不足、座ったり横になったりしている時間が長いこと、便意を我慢すること、食事や生活リズムの変化、一部の薬、ストレス・不安・抑うつなどです。",
       "妊娠中・産後や65歳を超えるで起こりやすく、まれに大腸憩室症や大腸がんなどの病気が原因のこともあります。",
-      "慢性の便秘では直腸に硬い便がたまり、その隙間から水っぽい便が漏れ出ることがよくあります。"
+      "慢性の便秘では直腸に硬い便がたまり、その隙間から水っぽい便が漏れ出ることがよくあります。",
+      "症状がない方の大腸がん検診は、40歳から年1回、2日分の便を採る便潜血検査が目安です。血便や普段と違う便通がある場合は検診を待たずに受診してください。"
     ],
-    "redFlags": [],
+    "redFlags": [
+      "血を吐く、真っ黒い便が出る、または便に血が混じる。今すぐ119番に連絡する"
+    ],
     "seeDoctorSoon": [
       "対処しても改善しない、または便秘を繰り返している",
       "お腹の張りが頻繁に続く",
@@ -3211,6 +3548,14 @@
         "url": "https://www.nhs.uk/conditions/constipation/"
       },
       {
+        "title": "大腸がん検診について",
+        "url": "https://ganjoho.jp/public/pre_scr/screening/colon.html"
+      },
+      {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
+      },
+      {
         "title": "MSD Manual Consumer Version: Constipation in Adults",
         "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults"
       }
@@ -3222,14 +3567,9 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "gi-clinic"
       },
-      "specialties": [
-        {
-          "department": "general-practice",
-          "access": "direct"
-        }
-      ]
+      "specialties": []
     },
     "exams": [
       "physical-exam",
@@ -3240,24 +3580,26 @@
   "diverticulitis": {
     "name": "大腸憩室炎",
     "symptomNotes": {
-      "lower-abdominal-pain": "多くは左下腹部に強く持続的な痛みが出るが、右側が痛む人もいる",
+      "lower-abdominal-pain": "右か左の下腹部に強く持続的な痛みが出る",
       "fever": "発熱、または寒気や震えを伴うほてり",
       "gi-bleeding": "肛門（お尻）からの出血、または便に血や粘液が混じる",
-      "llq-pain": "欧米では左下腹部に起こることが多く、炎症が起きると強く持続的な痛みと発熱を伴いやすい",
-      "rlq-pain": "アジア系の人では右下腹部に起こることが多く、炎症が起きると強く持続的な痛みと発熱を伴いやすい"
+      "llq-pain": "左下腹部が強く持続的に痛み、発熱を伴うことがある",
+      "rlq-pain": "右下腹部が強く持続的に痛み、発熱を伴うことがある"
     },
     "signs": [
       "加齢とともに大腸の壁に「憩室」と呼ばれる小さなくぼみができやすくなりますが、多くは症状を起こしません。",
-      "大腸の憩室によって症状が出る場合、通常は左下腹部が痛み、食後に強くなり、排便やおならの後に軽くなります。",
+      "大腸の憩室で症状が出る場合、右か左の下腹部が痛み、食後に強くなり、排便やおならの後に軽くなることがあります。",
       "憩室に炎症や感染が起きると大腸憩室炎となり、痛みがより強く持続的になり、発熱を伴うことが多くなります。",
       "便秘、下痢、お腹の張り、便に血や粘液が混じるなどの症状がみられます。",
       "過敏性腸症候群（IBS）と症状が似ていることがあります。",
-      "まれに膿瘍（うみのたまり）、腸閉塞、腸に穴が開く穿孔（せんこう）を引き起こすことがあります。"
+      "まれに膿瘍（うみのたまり）、腸閉塞、腸に穴が開く穿孔（せんこう）を引き起こすことがあります。",
+      "症状がない方の大腸がん検診は、40歳から年1回、2日分の便を採る便潜血検査が目安です。血便や普段と違う便通がある場合は検診を待たずに受診してください。"
     ],
     "redFlags": [
       "激しい腹痛があり、嘔吐、お腹の膨らみ、便やおならが出ないことのいずれか一つを伴う",
       "肛門（お尻）からの大量の出血",
-      "混乱する、皮膚が青白いかまだらになる、非常に高い熱があるか体温が低い、呼吸が速い、のいずれか一つがある（敗血症の可能性）"
+      "混乱する、皮膚が青白いかまだらになる、非常に高い熱があるか体温が低い、呼吸が速い、のいずれか一つがある（敗血症の可能性）",
+      "血を吐く、真っ黒い便が出る、または便に血が混じる。今すぐ119番に連絡する"
     ],
     "seeDoctorSoon": [
       "便に血や粘液が混じる",
@@ -3272,6 +3614,14 @@
         "url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/"
       },
       {
+        "title": "大腸がん検診について",
+        "url": "https://ganjoho.jp/public/pre_scr/screening/colon.html"
+      },
+      {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
+      },
+      {
         "title": "MSD Manual Consumer Version: Diverticulitis",
         "url": "https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis"
       }
@@ -3283,18 +3633,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "gastroenterology"
+        "service": "gi-clinic"
       },
       "specialties": [
         {
           "department": "general-surgery",
-          "access": "direct"
-        },
-        {
-          "department": "emergency",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "今日中。突然の激しい腹痛や続く激痛があれば119番"
     },
     "exams": [
       "blood-routine",
@@ -3336,6 +3683,10 @@
         "url": "https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/"
       },
       {
+        "title": "こんな時は迷わず119へ",
+        "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/urgency.html"
+      },
+      {
         "title": "Cleveland Clinic: Ruptured Spleen",
         "url": "https://my.clevelandclinic.org/health/diseases/17953-ruptured-spleen"
       },
@@ -3351,14 +3702,15 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "urgent-hospital"
       },
       "specialties": [
         {
           "department": "general-surgery",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "突然の激しい腹痛や治まらない激しい腹痛があれば、今すぐ119番"
     },
     "exams": [
       "abdominal-ultrasound",
@@ -3401,6 +3753,10 @@
     ],
     "sources": [
       {
+        "title": "機能性ディスペプシア(FD)ガイド2023",
+        "url": "https://www.jsge.or.jp/committees/guideline/disease/pdf/fd_2023.pdf"
+      },
+      {
         "title": "NHS: Indigestion",
         "url": "https://www.nhs.uk/conditions/indigestion/"
       },
@@ -3420,7 +3776,7 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "gi-clinic"
       },
       "specialties": []
     },
@@ -3446,17 +3802,26 @@
       "特に子どもでは、症状が軽いか、まったく出ない人も少なくありません。",
       "A型肝炎は便を介して感染し、不衛生な水やそれで洗った・育てた食品、感染者が扱った食品、濃厚接触などからうつります。通常は3〜6か月以内に自然に治ります。",
       "B型肝炎は血液や体液を介して感染し、コンドームを使わない性交渉、注射針の共用、滅菌されていない器具でのタトゥー・ピアス・医療処置、出産時の母子感染などが原因になります。成人での新たな感染は通常1〜3か月以内に治りますが、6か月を超えて続く場合は慢性肝炎と呼ばれます。",
-      "肝炎にかかっている間は、症状の有無にかかわらず飲酒しないでください。鎮痛薬を使う前に医師か薬剤師に相談してください。"
+      "肝炎にかかっている間は飲酒しないでください。市販の鎮痛薬を使う前に医師か薬剤師に相談してください。",
+      "乳児のB型肝炎ワクチンは定期接種です。通常は生後2か月、3か月、7〜8か月の計3回です。母子感染を防ぐために別の接種計画が必要な場合は、出産した医療機関の指示に従ってください。"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "妊娠中に肝炎の症状がある",
-      "60歳を超えるで肝炎の症状がある",
+      "高齢の方に肝炎の症状がある",
       "すでに肝臓の病気がある",
       "A型肝炎が多い地域に最近渡航した、または感染者と濃厚接触した",
       "コンドームを使わない性交渉や注射針の共用などで、B型肝炎ウイルスにさらされた可能性がある"
     ],
     "sources": [
+      {
+        "title": "急性肝炎",
+        "url": "https://www.kanen.jihs.go.jp/sick/kinds/kyuusei.html"
+      },
+      {
+        "title": "B型肝炎ワクチン｜厚生労働省",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/vaccine/hepatitis-b/index.html"
+      },
       {
         "title": "NHS: Hepatitis A",
         "url": "https://www.nhs.uk/conditions/hepatitis-a/"
@@ -3477,14 +3842,10 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "gastroenterology"
+        "service": "gi-clinic"
       },
-      "specialties": [
-        {
-          "department": "general-practice",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "今日から明日を目安に。必要に応じて病院の消化器内科・肝臓内科へ"
     },
     "exams": [
       "blood-biochemistry",
@@ -3539,7 +3900,7 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "general-surgery"
+        "service": "digestive-surgery-clinic"
       },
       "specialties": []
     },
@@ -3557,13 +3918,13 @@
     "signs": [
       "精巣（睾丸）がねじれることで、片側の精巣に突然激しい痛みが起こります。",
       "吐き気や嘔吐、腹痛を伴うことがあります。",
-      "精巣の痛みが1時間を超えて続く、または安静にしても治まらない場合は、精巣捻転の可能性を考えて対応する必要があります。",
-      "早急に治療しないと精巣が壊死して失われるおそれがあるため、できるだけ早く病院（救急外来）を受診してください。"
+      "突然の陰のうの痛みや腫れ、安静にしても治まらない精巣の痛みは、精巣捻転の可能性があります。",
+      "治療が遅れると精巣を失うおそれがあります。すぐに救急外来へ。突然の激痛があるときは119番に電話して救急車を呼んでください。"
     ],
     "redFlags": [
       "精巣に突然起こる激しい痛み",
       "精巣の痛みがあり、吐き気、嘔吐、腹痛のいずれか一つを伴う",
-      "1時間を超えて続く、または安静にしても治まらない精巣の痛み"
+      "安静にしても治まらない精巣の痛み。痛みが続く時間を測らず、すぐに救急外来へ"
     ],
     "seeDoctorSoon": [
       "精巣に気になる鈍い痛みや違和感がある",
@@ -3571,6 +3932,10 @@
       "片側の精巣がもう一方より大きい"
     ],
     "sources": [
+      {
+        "title": "陰嚢内が痛い",
+        "url": "https://www.urol.or.jp/public/symptom/12.html"
+      },
       {
         "title": "NHS: Testicle pain",
         "url": "https://www.nhs.uk/conditions/testicle-pain/"
@@ -3587,12 +3952,12 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "urgent-hospital"
       },
       "specialties": [
         {
           "department": "urology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -3619,7 +3984,7 @@
       "痛みのある側と同じ側に、目の充血や涙、まぶたの垂れ下がりと腫れ、瞳孔が小さくなる、顔の発汗、鼻づまりや鼻水といった症状が出ます。",
       "発作は数週間〜数か月にわたって1日に何度も起こり、同じ季節や同じ時間帯に集中しやすい傾向があります。発作期の間には数週間〜数年の間隔があくこともあれば、間隔がないこともあります。",
       "30代〜40代の男性や、近親者に群発頭痛の人がいる場合に多くみられます。喫煙、飲酒、香水・塗料・ガソリンなどの強いにおい、運動が発作の引き金になることがあります。",
-      "アセトアミノフェンとイブプロフェンは発作には効きません。発作の治療には酸素吸入やトリプタン系の注射・点鼻薬が使われます。"
+      "アセトアミノフェンやイブプロフェンなどの一般的な鎮痛薬は、発作には効きにくい薬です。発作には医師が処方するトリプタン系の薬や酸素吸入を使うことがあります。使い方は主治医と確認してください。"
     ],
     "redFlags": [
       "片側のまぶたが初めて垂れ下がった",
@@ -3634,6 +3999,10 @@
       "すでに診断を受けているが、頭痛が悪化している、持続時間が長くなっている、またはいつもの治療が効かない"
     ],
     "sources": [
+      {
+        "title": "群発頭痛",
+        "url": "https://www.neurology-jp.org/public/disease/zutsu_detail.html#z_03"
+      },
       {
         "title": "NHS: Cluster headaches",
         "url": "https://www.nhs.uk/conditions/cluster-headaches/"
@@ -3654,9 +4023,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "headache-clinic"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "referral"
+        }
+      ],
+      "timeframe": "通常の診療時間に相談。頭痛を診る脳神経内科・脳神経外科にも直接相談できます"
     },
     "exams": [
       "physical-exam",
@@ -3683,12 +4058,16 @@
       "早急に治療しないと失明や脳卒中につながるおそれがあるため、視力を守る目的で診断が確定する前からステロイド治療を始めることが多くあります。"
     ],
     "redFlags": [
-      "突然、物が二重に見えるようになった、または片目・両目が見えなくなった"
+      "物が二重に見える、見えにくい、片目または両目が見えなくなるなど、新しい見え方の変化がある。今すぐ眼科か救急外来へ。突然の場合は119番へ"
     ],
     "seeDoctorSoon": [
-      "こめかみや頭皮の痛みを伴う頭痛が新たに出た、または食事中にあごが痛むなど、側頭動脈炎が疑われる"
+      "こめかみや頭皮の痛みを伴う頭痛が新たに出た、または食事中にあごが痛む。今日中に内科へ相談する"
     ],
     "sources": [
+      {
+        "title": "巨細胞性動脈炎",
+        "url": "https://www.nanbyou.or.jp/entry/3928"
+      },
       {
         "title": "NHS: Temporal arteritis",
         "url": "https://www.nhs.uk/conditions/giant-cell-arteritis/"
@@ -3709,18 +4088,19 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "rheumatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "ophthalmology",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         },
         {
-          "department": "neurology",
+          "department": "ophthalmology",
           "access": "direct"
         }
-      ]
+      ],
+      "timeframe": "今日中。見え方が変わったら今すぐ眼科か救急外来へ"
     },
     "exams": [
       "esr-crp",
@@ -3759,6 +4139,10 @@
     ],
     "sources": [
       {
+        "title": "変形性股関節症",
+        "url": "https://www.joa.or.jp/public/sick/condition/hip_osteoarthritis.html"
+      },
+      {
         "title": "NHS: Hip pain in adults",
         "url": "https://www.nhs.uk/conditions/hip-pain/"
       },
@@ -3786,16 +4170,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
-          "department": "rheumatology",
-          "access": "direct"
-        },
-        {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -3858,16 +4238,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         },
         {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -3923,12 +4303,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -3980,14 +4360,9 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
-      "specialties": [
-        {
-          "department": "rheumatology",
-          "access": "direct"
-        }
-      ]
+      "specialties": []
     },
     "exams": [
       "physical-exam",
@@ -4020,6 +4395,10 @@
     ],
     "sources": [
       {
+        "title": "肉離れ",
+        "url": "https://www.joa.or.jp/public/sick/condition/pulled_muscle.html"
+      },
+      {
         "title": "NHS: Hamstring injury",
         "url": "https://www.nhs.uk/conditions/hamstring-injury/"
       },
@@ -4035,12 +4414,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -4083,12 +4462,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -4123,12 +4502,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "leg-nerve-clinic"
       },
       "specialties": [
         {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -4167,16 +4546,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "orthopedics-clinic"
       },
       "specialties": [
         {
           "department": "rehabilitation",
-          "access": "direct"
+          "access": "referral"
         },
         {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -4197,7 +4576,7 @@
       "皮膚に水ぶくれができることがあり、発熱や寒気、リンパ節の腫れや痛みなど、インフルエンザにかかったような体調不良を伴うこともあります。",
       "虫刺され、切り傷、乾燥によるひび割れなど、気づかないほど小さな皮膚の傷から細菌が皮膚の深い層に入り込んで起こります。人から人へはうつりません。",
       "肥満などによる手足の血行不良、体を動かしにくい状態、抗がん剤治療や糖尿病などによる免疫力の低下、リンパ浮腫、薬物の注射、手術の傷、過去に蜂窩織炎を起こしたことがある場合などに発症しやすくなります。",
-      "抗菌薬（抗生物質）による治療が必要です。治療開始後最初の48時間は症状がいったん悪化してから改善することがあり、多くは7〜10日で回復します。治療せずに放置すると、感染が血液や筋肉、骨に広がることがあります。"
+      "抗菌薬（抗生物質）による治療が必要です。薬を使っても赤みが広がる、発熱する、紫色の斑点が出る場合は、改善を待たずすぐに受診してください。放置すると感染が血液や筋肉、骨に広がることがあります。"
     ],
     "redFlags": [
       "非常に高い熱がある、または熱っぽさ、寒気、震えのいずれか一つがある",
@@ -4210,7 +4589,7 @@
     ],
     "seeDoctorSoon": [
       "皮膚の一部が痛く、熱感や腫れがある",
-      "抗菌薬（抗生物質）を飲み始めて2〜3日たっても改善しない"
+      "処方された抗菌薬を指示どおりに使っても改善しない。今日中に処方した医療機関に連絡する"
     ],
     "sources": [
       {
@@ -4229,14 +4608,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "dermatology"
+        "service": "dermatology-clinic"
       },
       "specialties": [
         {
           "department": "general-surgery",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "今日中。赤みが広がる、発熱、紫色の斑点がある場合はすぐに受診"
     },
     "exams": [
       "physical-exam",

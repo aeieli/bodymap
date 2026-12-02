@@ -116,9 +116,9 @@ export const terms: Dict['terms'] = {
   },
   urgency: care.urgency,
   urgencyGroup: {
-    emergency: '今すぐ救急受診が必要な場合がある',
-    soon: '1〜2日以内に受診する',
-    routine: '通常外来での受診・継続管理',
+    emergency: '今すぐ救急受診・119番が必要な場合がある',
+    soon: '今日から明日を目安に受診',
+    routine: '通常の診療時間にクリニックで相談',
   },
   painLevel: {
     mild: '普段通り動けるが、気になる',

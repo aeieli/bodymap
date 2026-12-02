@@ -9,6 +9,7 @@ import type { SeoCopy } from './types';
 
 const LIMITS = LOCALES.ja;
 const DEPARTMENTS = terms.departments;
+const unavailable = new Set<string>(careProfile.unavailableDepartments);
 const describe = (leads: readonly string[], ...details: readonly (readonly string[])[]) => descriptionFrom('ja', leads, ...details);
 const fits = (candidates: readonly string[], fallback: string) =>
   candidates.find((c) => len(c) <= LIMITS.titleMax) ?? fallback;
@@ -47,7 +48,7 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   const examNames = disease.exams.filter((id) => id !== 'physical-exam').slice(0, 2)
     .map((id) => shortName(exams.get(id)!.name));
   const allExams = examNames.length ? examNames : disease.exams.slice(0, 2).map((id) => shortName(exams.get(id)!.name));
-  const departments = disease.departments.filter((id) => id !== 'emergency').slice(0, 2).map((id) => DEPARTMENTS[id]).join('や');
+  const firstContact = disease.care.steps[0]?.label;
   const facts = disease.signs.map(firstSentence).filter((f) => len(f) >= 14);
   const emergency = disease.urgency === 'emergency';
   const emergencyAction = disease.id === 'subarachnoid-haemorrhage'
@@ -61,7 +62,7 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
     : [`${name}の症状の特徴や、医療機関での診察・検査の流れを解説しています。`];
   const leads = emergency ? baseLeads.map((lead) => `${lead}${emergencyAction}`) : baseLeads;
   const tests = allExams.map((_, i) => `主な検査は${allExams.slice(0, allExams.length - i).join('、')}などです。`);
-  const care = departments ? [`受診科の目安は${departments}です。`] : [];
+  const care = firstContact ? [`最初の受診先は${firstContact}です。`] : [];
   return describe(
     leads,
     ...(emergency ? [facts, tests] : [tests, facts, care]),
@@ -148,10 +149,10 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
     return '血尿は腎結石、濃い茶色の尿は急性ウイルス性肝炎、尿の濁りは尿路感染症などでみられます。伴いやすい症状や受診する診療科、主な検査をまとめています。';
   }
   if (symptom.id === 'gi-bleeding') {
-    return `吐血や黒いタール状の便は、胃潰瘍や十二指腸潰瘍からの出血のサインであることがあります。今すぐ${careProfile.emergencyNumber}番に電話するか救急外来を受診してください。憩室炎でも血便が出ることがあります。`;
+    return `吐血や黒いタール状の便は、胃潰瘍や十二指腸潰瘍からの出血のサインであることがあります。今すぐ${careProfile.emergencyNumber}番に電話してください。憩室炎でも血便が出ることがあります。`;
   }
   if (symptom.id === 'chest-pain') {
-    return `胸が突然痛む、または痛みが続くときは今すぐ${careProfile.emergencyNumber}番（救急車）へ。胸の痛みは心筋梗塞、大動脈解離、肺塞栓症のサインのことがあります。緊急サインと主な検査を確認できます。`;
+    return `突然の激しい胸痛、胸の中央を締め付ける痛みが2〜3分続くときは今すぐ${careProfile.emergencyNumber}番（救急車）へ。胸の痛みは心筋梗塞、大動脈解離、肺塞栓症のサインのことがあります。緊急サインと主な検査を確認できます。`;
   }
   const label = shortName(symptom.name);
   const firstDisease = shortName(diseases[0]!.name);
@@ -183,18 +184,19 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
   const visit = departments.filter((id) => id !== 'emergency').slice(0, 2).map((id) => DEPARTMENTS[id]).join('や');
   return describe(
     [cause, shortCause],
-    visit ? [`主な受診科の目安は${visit}です。`] : [],
+    visit ? [`関係する診療科は${visit}です。`] : [],
     [diseases.some((d) => d.redFlags.length) ? `${careProfile.emergencyNumber}番が必要な緊急サインと主な検査も確認できます。` : '早めに受診すべきサインと主な検査も確認できます。'],
     ['3D人体図で症状が出やすい部位も示しています。'],
   );
 }
 
 function departmentHeading(id: DepartmentId): string {
-  return `${DEPARTMENTS[id]}で診る病気は？`;
+  return unavailable.has(id) ? DEPARTMENTS[id] : `${DEPARTMENTS[id]}で診る病気は？`;
 }
 
 function departmentTitle(id: DepartmentId): string {
   const name = DEPARTMENTS[id];
+  if (unavailable.has(id)) return `${name}｜日本での受診先`;
   return fits([
     `${name}は何を診る？主な病気・症状と検査`,
     `${name}で診る病気・症状と検査`,

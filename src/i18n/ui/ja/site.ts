@@ -17,7 +17,7 @@ export const site: Dict['site'] = {
     kinds: { symptom: '症状', disease: '病気', pain: '痛み辞典' },
     empty: '「{text}」は見つかりませんでした。どのあたりに症状がありますか？「右下腹部の痛み」のように部位を添えて検索するか、人体図でその部位を選んでください。',
     unavailable: '検索を一時的に利用できません。もう一度お試しください。',
-    bloodPressure: '血圧 {reading} · {band}',
+    bloodPressure: '血圧 {reading} · 診察室の区分：{band}',
   },
   links: {
     symptoms: 'よくある症状',
@@ -57,7 +57,7 @@ export const site: Dict['site'] = {
   sources: {
     heading: '参考資料（英語ページを含みます）',
     line: (shown: readonly string[], total: number) =>
-      `このページの参考資料（主に英語）：${shown.join('、')}${total > shown.length ? ` など計${total}件` : ''}。`,
+      `このページの参考資料：${shown.join('、')}${total > shown.length ? ` など計${total}件` : ''}。`,
     all: 'このページの参考資料をすべて見る',
   },
   language: {

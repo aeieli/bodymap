@@ -4,64 +4,167 @@
   "guidance": "{country}向けの案内",
   "services": {
     "family-doctor": {
-      "label": "かかりつけ医",
-      "department": "general-practice"
+      "label": "かかりつけ医・近くの内科クリニック"
     },
     "pharmacist": {
-      "label": "薬剤師"
+      "label": "薬剤師・登録販売者（市販薬の相談）"
     },
     "ambulance": {
-      "label": "救急要請",
+      "label": "今すぐ救急車を呼ぶ",
       "department": "emergency",
       "number": "emergency"
+    },
+    "urgent-hospital": {
+      "label": "今すぐ救急外来へ。突然の激痛や強い症状がある場合は119番",
+      "department": "emergency"
+    },
+    "urgent-eye": {
+      "label": "今すぐ眼科または救急外来へ。症状が強い、またはすぐ診てもらえる眼科がない場合は119番",
+      "department": "emergency"
+    },
+    "pediatric-clinic": {
+      "label": "小児科のクリニック"
+    },
+    "breast-clinic": {
+      "label": "乳腺外科のクリニック"
+    },
+    "dental-clinic": {
+      "label": "歯科のクリニック"
+    },
+    "headache-clinic": {
+      "label": "かかりつけ医・内科、または頭痛外来のあるクリニック"
+    },
+    "thyroid-clinic": {
+      "label": "内科または甲状腺専門のクリニック"
+    },
+    "digestive-surgery-clinic": {
+      "label": "外科・消化器外科のクリニック",
+      "department": "general-surgery"
+    },
+    "urgent-advice": {
+      "label": "救急安心センター（実施地域・時間帯のみ）",
+      "number": "advice"
+    },
+    "orthopedics-clinic": {
+      "label": "整形外科のクリニック",
+      "department": "orthopedics"
+    },
+    "urology-clinic": {
+      "label": "泌尿器科のクリニック",
+      "department": "urology"
+    },
+    "pain-management-clinic": {
+      "label": "ペインクリニック内科（麻酔科）のクリニック",
+      "department": "pain-management"
+    },
+    "dermatology-clinic": {
+      "label": "皮膚科のクリニック",
+      "department": "dermatology"
+    },
+    "gynecology-clinic": {
+      "label": "婦人科のクリニック",
+      "department": "gynecology"
+    },
+    "ophthalmology-clinic": {
+      "label": "眼科のクリニック",
+      "department": "ophthalmology"
+    },
+    "ent-clinic": {
+      "label": "耳鼻咽喉科のクリニック",
+      "department": "ent"
+    },
+    "heart-clinic": {
+      "label": "内科または循環器内科のクリニック",
+      "department": "cardiology"
+    },
+    "lung-clinic": {
+      "label": "内科または呼吸器内科のクリニック",
+      "department": "respiratory"
+    },
+    "gi-clinic": {
+      "label": "内科または消化器内科のクリニック",
+      "department": "gastroenterology"
+    },
+    "cold-clinic": {
+      "label": "内科または耳鼻咽喉科のクリニック。子どもは小児科",
+      "department": "ent"
+    },
+    "diabetes-clinic": {
+      "label": "内科または糖尿病内科のクリニック",
+      "department": "endocrinology"
+    },
+    "urinary-clinic": {
+      "label": "内科または泌尿器科のクリニック",
+      "department": "urology"
+    },
+    "joint-clinic": {
+      "label": "整形外科またはリウマチ科のクリニック",
+      "department": "rheumatology"
+    },
+    "leg-nerve-clinic": {
+      "label": "整形外科または脳神経内科のクリニック",
+      "department": "orthopedics"
+    },
+    "gout-clinic": {
+      "label": "整形外科または内科のクリニック",
+      "department": "orthopedics"
+    },
+    "sleep-clinic": {
+      "label": "内科、呼吸器内科、耳鼻咽喉科、または睡眠外来",
+      "department": "respiratory"
     }
   },
   "departmentLabels": {
-    "emergency": "救急科",
+    "emergency": "救急外来",
     "fever-clinic": "発熱外来",
     "general-practice": "総合診療科",
     "cardiology": "循環器内科",
     "respiratory": "呼吸器内科",
     "gastroenterology": "消化器内科",
     "neurology": "脳神経内科",
-    "endocrinology": "内分泌内科",
+    "endocrinology": "糖尿病・内分泌内科",
     "nephrology": "腎臓内科",
     "hematology": "血液内科",
     "rheumatology": "リウマチ科",
-    "general-surgery": "一般外科",
-    "hepatobiliary-surgery": "肝胆膵外科",
+    "general-surgery": "外科",
+    "hepatobiliary-surgery": "消化器外科（肝臓・胆のう・すい臓）",
     "vascular-surgery": "血管外科",
     "urology": "泌尿器科",
     "orthopedics": "整形外科",
     "spine-surgery": "脊椎外科",
-    "pain-management": "ペインクリニック",
+    "pain-management": "ペインクリニック内科（麻酔科）",
     "rehabilitation": "リハビリテーション科",
     "dermatology": "皮膚科",
     "gynecology": "婦人科",
     "ophthalmology": "眼科",
     "ent": "耳鼻咽喉科"
   },
-  "unavailableDepartments": [],
+  "unavailableDepartments": [
+    "fever-clinic",
+    "general-practice",
+    "spine-surgery"
+  ],
   "labels": {
-    "start": "最初の相談先",
-    "specialties": "関係する診療科",
-    "referral": "紹介受診",
-    "direct": "直接受診",
-    "unavailable": "国内にはこの診療科はありません"
+    "start": "最初の受診・相談先",
+    "specialties": "次に関わる診療科",
+    "referral": "必要に応じて紹介",
+    "direct": "直接受診可",
+    "unavailable": "日本での受診先案内の対象外"
   },
   "copy": {
-    "footer": "本サイトは一般的な健康情報であり、医師の診断に代わるものではありません。緊急サインがある場合は、すぐに{emergencyNumber}番（救急車）へ連絡してください。",
-    "urgentAction": "今すぐ救急外来を受診するか、{emergencyNumber}番（救急車）に連絡してください。",
-    "directoryIntro": "病院の診療科ごとに整理しています。診療科の並びは中国本土の病院外来体制をもとにしつつ、日本の医療機関で一般的な科名をあてています。1つの病気でも複数の科で診られることが多く、各ページで最初に検討する科か別の選択肢かを示しています。",
+    "footer": "一般的な健康情報を提供しています。診断や治療は医療機関に相談してください。緊急のときは{emergencyNumber}番で救急車を。救急車を呼ぶか迷ったら、実施地域・時間帯では#7119（救急安心センター）、子どもの症状の相談は#8000へ。地域によって受付時間や番号が異なります。",
+    "urgentAction": "突然の激しい痛み、治まらない激痛、急な息苦しさ、意識の異常などがあれば、今すぐ{emergencyNumber}番に電話して救急車を呼んでください。ほかの緊急サインでも、すぐに救急外来を受診してください。",
+    "directoryIntro": "緊急時は119番。ふだんは、かかりつけ医や通いやすい内科・専門科のクリニックに相談できます。子どもは小児科へ。検査や専門治療が必要な場合は、クリニックから病院を紹介してもらえます。",
     "organization": {
-      "lead": "診療科の構成について。",
-      "text": "診療科の分類と受診の順番は中国本土の病院の外来体制をもとに整理しており、日本語版では日本の医療機関で一般的な診療科名をあてています。検査は通常行われる順に並べ、緊急度は「今すぐ救急受診が必要な場合がある」「1〜2日以内に受診する」「通常外来での受診・継続管理」の3段階で示しています。"
+      "lead": "日本での受診のしかた",
+      "text": "まず、かかりつけ医や地域の内科・専門科のクリニックへ。子どもは小児科に相談できます。必要に応じて紹介状を受け取り、専門の病院を受診します。一部の大きな病院では、紹介状なしで受診すると追加料金がかかることがあります。市販薬を選ぶときや飲み合わせが気になるときは、薬剤師に相談してください。薬によっては登録販売者にも相談できます。"
     },
-    "routeHelp": "各病気のページでは、症状に応じていつ受診するか、最初にどこへ相談するか、どの診療科が関わるかを案内しています。"
+    "routeHelp": "最初は身近なクリニックへ。子どもは小児科に相談できます。夜間・休日は医療情報ネット（ナビイ）で診療中の医療機関や休日夜間急患センターを検索できます。"
   },
   "urgency": {
-    "emergency": "今すぐ救急受診が必要かも",
-    "soon": "早めに受診",
-    "routine": "通常の受診で相談"
-  }
+    "emergency": "今すぐ",
+    "soon": "今日から明日を目安に",
+    "routine": "通常の診療時間に相談"
+  },
+  "adviceLine": "#7119"
 }
