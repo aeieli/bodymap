@@ -122,7 +122,7 @@ const BASE_LOCALES: Readonly<Record<Locale, Omit<LocaleInfo, keyof LocalePresent
   },
   ko: {
     code: 'ko',
-    enabled: false,
+    enabled: true,
     tag: 'ko',
     ogLocale: 'ko_KR',
     native: '한국어',

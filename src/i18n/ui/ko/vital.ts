@@ -1,0 +1,45 @@
+import type { Dict } from '../types';
+import { iGa, joinComma } from './josa';
+
+export const vital: Dict['vital'] = {
+  list: joinComma,
+  phrases: joinComma,
+  feelings: (items) => items.join(', '),
+  shortUnit: (unit) => unit.split(';')[0]!.replace(/\s*\([^()]*\)$/, ''),
+  measuresDirectly: (devices) => `직접 측정: ${devices}`,
+  hintOnly: (devices) => `알림·참고용: ${devices}`,
+  index: {
+    title: '신체 수치: 혈압·심박수·산소포화도 정상 범위',
+    description:
+      '혈압, 심박수, 혈중 산소, 체온, 혈당의 정상 범위와 이상할 때의 느낌, 가정용 기기와 스마트워치로 측정할 수 있는 항목을 정리했습니다.',
+    lede: '혈압이 높으면 몸으로 느껴질까요? 스마트워치로 잡아낼 수 있을까요?',
+    bandCount: (count) => `${count}개 구간`,
+    bandTitle: (label, range) => `${label}: ${range}`,
+    bandHidden: (label, severity) => `${label} (${severity})`,
+  },
+  page: {
+    unit: (unit) => `단위: ${unit}`,
+    bands: '수치 구간과 몸의 느낌',
+    bandsLabel: '구간을 선택하면 어느 부위에서 증상이 느껴지는지 볼 수 있습니다',
+    devices: '측정할 수 있는 기기',
+    device: '기기',
+    feature: '기능',
+    reading: '측정 방식',
+    caution: '주의할 점',
+    direct: '직접 측정',
+    hint: '참고 알림',
+    notes: '함께 알아두면 좋은 점',
+    related: '관련 질환',
+    viewerLabel: (name) => `3D 인체: ${iGa(name)} 선택한 구간일 때 증상이 느껴지는 부위`,
+    feltIn: (where) => `느껴지는 부위: ${where}`,
+    nothingFelt: '이 구간에서는 보통 자각 증상이 없습니다',
+    check: {
+      heading: '내 혈압 수치 확인하기',
+      top: '수축기 혈압 (높은 숫자)',
+      bottom: '이완기 혈압 (낮은 숫자)',
+      result: '측정값 {reading} → {band}',
+      split: '두 숫자가 서로 다른 구간에 속하면 더 높은 구간을 기준으로 봅니다.',
+      invalid: '숫자를 확인해 주세요. 정수만 입력할 수 있으며, 수축기 60–300, 이완기 30–200, 수축기가 더 커야 합니다.',
+    },
+  },
+};

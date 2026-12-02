@@ -1,0 +1,3021 @@
+{
+  "hypertension": {
+    "name": "고혈압",
+    "symptomNotes": {
+      "headache": "드물게 두통이 생기기도 하지만 대부분 아무 증상이 없어 혈압을 재 봐야 알 수 있습니다",
+      "blurred-vision": "드물게 시야가 흐려질 수 있습니다"
+    },
+    "signs": [
+      "대부분 아무 증상도 느끼지 못하며 혈압을 측정해야만 알 수 있습니다",
+      "드물게 두통이나 시야 흐림, 간혹 가슴 통증이 나타날 수 있습니다",
+      "병원·의원·약국에서 의료진이 잰 혈압이 140/90 mmHg 이상이거나, 집에서 잰 혈압이 135/85 이상이면 고혈압에 해당합니다",
+      "만 40세 이상이면서 5년 넘게 혈압을 잰 적이 없다면 꼭 측정해 보세요"
+    ],
+    "redFlags": [
+      "혈압이 180/120 mmHg를 넘으면서 가슴 통증, 숨참, 등 통증이 함께 있는 경우",
+      "혈압이 180/120을 넘으면서 손발 저림이나 힘 빠짐, 갑작스러운 시력 변화, 말하기 어려움이 동반된 경우",
+      "혈압이 180/120을 넘으면서 평소와 다른 심한 두통, 메스꺼움·구토, 안절부절못함, 의식 혼란, 경련이 동반된 경우"
+    ],
+    "seeDoctorSoon": [
+      "혈압이 180/120을 넘지만 몸에 이상이 느껴지지 않는 경우: 최소 1분 이상 쉬었다가 다시 재 보고 여전히 높다면 약 조절을 위해 가능한 한 빨리 의사와 상담하세요",
+      "두통이나 시야 흐림이 자주 나타나는 경우",
+      "가슴 통증이 생겼다 사라졌다 반복되는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: High blood pressure (hypertension)",
+        "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: High Blood Pressure",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure"
+      },
+      {
+        "title": "American Heart Association: Hypertensive crisis, when you should call 911 for high blood pressure",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/hypertensive-crisis-when-you-should-call-911-for-high-blood-pressure"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/hypertension/hypertension"
+    }
+  },
+  "angina": {
+    "name": "협심증(관상동맥 질환)",
+    "symptomNotes": {
+      "chest-pain": "가슴이 답답하고 조이는 느낌이나 둔한 통증으로, 주로 활동·강한 감정 변화·추위로 유발되고 몇 분 쉬면 가라앉습니다",
+      "shoulder-pain": "통증이 어깨로 퍼질 수 있습니다",
+      "arm-hand-pain": "통증이 팔(주로 왼팔)로 퍼질 수 있습니다",
+      "face-pain": "턱이나 목도 함께 아플 수 있습니다"
+    },
+    "signs": [
+      "가슴이 갑자기 답답해지거나 쥐어짜는 듯, 짓누르는 듯한 느낌 또는 둔한 통증이 나타납니다",
+      "통증이 목, 턱, 어깨, 팔에서도 느껴질 수 있습니다",
+      "주로 운동, 스트레스, 강한 감정 변화, 추위에 의해 유발되지만 뚜렷한 계기 없이 생기기도 합니다",
+      "발작은 대개 10분 미만으로 이어지며, 몇 분간 쉬거나 협심증 약(니트로글리세린)을 사용하면 가라앉습니다",
+      "발작 중에 메스꺼움, 숨참, 어지럼증, 식은땀이 동반될 수 있습니다"
+    ],
+    "redFlags": [
+      "협심증 진단을 받았는데 쉬거나 약을 써도 가슴 통증이 가라앉지 않는 경우(직접 운전해서 병원에 가지 마세요)",
+      "니트로글리세린을 1회 사용해도 효과가 없어 5분 뒤 2회째를 사용했는데, 그로부터 5분이 지나도 증상이 계속되는 경우",
+      "갑자기 시작된 가슴 통증이나 불편감이 사라지지 않고 조임·압박감·화끈거림·소화불량처럼 느껴지는 경우",
+      "가슴 통증이 왼팔·오른팔, 목, 턱, 어깨, 윗배, 등으로 퍼지는 경우",
+      "가슴 통증과 함께 식은땀, 메스꺼움, 어지럼증, 숨참이 동반되는 경우",
+      "협심증 진단을 받았는데 발작이 이전보다 더 심하거나 자주, 오래 나타나거나 쉬고 있을 때도 생기는 경우"
+    ],
+    "seeDoctorSoon": [
+      "협심증이 의심되는 경우",
+      "가슴 통증이나 다른 협심증 증상이 생겼다 사라졌다 반복되는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Angina",
+        "url": "https://www.nhs.uk/conditions/angina/"
+      },
+      {
+        "title": "NHS: Angina treatment",
+        "url": "https://www.nhs.uk/conditions/angina/treatment/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Angina in Coronary Artery Disease",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina"
+      },
+      {
+        "title": "American Heart Association: Angina (chest pain)",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/angina-chest-pain"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/stable-angina"
+    }
+  },
+  "myocardial-infarction": {
+    "name": "급성 심근경색",
+    "symptomNotes": {
+      "chest-pain": "가슴 한가운데를 무거운 돌로 짓누르는 듯한 느낌으로, 협심증보다 심하고 오래가며 휴식이나 니트로글리세린으로 가라앉지 않습니다",
+      "arm-hand-pain": "주로 왼팔, 때로는 오른팔로 퍼집니다",
+      "face-pain": "목과 턱으로 퍼질 수 있습니다",
+      "upper-back-pain": "등으로 퍼질 수 있습니다",
+      "heartburn": "가슴이 화끈거리거나 꽉 찬 소화불량처럼 느끼는 사람도 있습니다"
+    },
+    "signs": [
+      "가슴 한가운데를 무거운 것으로 짓누르거나 쥐어짜는 듯한 느낌이 듭니다",
+      "통증이 팔(주로 왼팔, 때로는 오른팔), 목, 턱, 등으로 퍼질 수 있으며, 가슴은 아프지 않고 이런 부위만 아픈 경우도 있습니다",
+      "협심증보다 더 심하고 오래 지속되며, 쉬거나 니트로글리세린을 써도 나아지지 않습니다",
+      "숨참, 식은땀, 메스꺼움·구토가 동반되는 경우가 많으며, 가슴이 화끈거리거나 꽉 찬 소화불량처럼 느끼는 사람도 있습니다",
+      "약 3분의 1은 가슴 통증이 없으며, 고령자는 주로 숨참만 느끼고 여성은 비전형적인 증상이 나타나는 경우가 많습니다"
+    ],
+    "redFlags": [
+      "조이거나 짓누르는 듯한 가슴 통증(지금 바로 119에 신고하세요. 직접 운전해서 병원에 가지 마세요)",
+      "팔, 목, 턱으로 퍼지는 가슴 통증",
+      "심한 호흡곤란: 헐떡이거나 숨이 막히거나 말을 할 수 없음",
+      "입술이나 피부가 창백하거나 파랗거나 회색빛으로 변함",
+      "쓰러져 깨어나지 않거나 정상적으로 반응하지 않음(정상적으로 숨을 쉬지 않으면 즉시 심폐소생술을 시작하세요)",
+      "평소보다 갑자기 심해진 숨참",
+      "메스꺼움이나 구토가 동반된 가슴 통증",
+      "심장이 매우 빠르거나 매우 느리거나 건너뛰고 펄럭이는 느낌이 동반된 가슴 통증"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Heart attack symptoms",
+        "url": "https://www.nhs.uk/conditions/heart-attack/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Myocardial Infarction; Unstable Angina)",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      },
+      {
+        "title": "American Heart Association: Warning signs of a heart attack",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/acute-myocardial-infarction-mi"
+    }
+  },
+  "atrial-fibrillation": {
+    "name": "심방세동",
+    "symptomNotes": {
+      "palpitations": "심장 박동이 불규칙하며 분당 100회를 넘는 경우가 많습니다",
+      "dizziness": "어지럼증이나 쓰러질 것 같은 느낌이 듭니다",
+      "chest-tightness": "가슴 통증이나 가슴 답답함이 나타나는 사람도 있습니다"
+    },
+    "signs": [
+      "심장 박동이 불규칙하여 맥박을 짚어 보면 고르지 않게 뜁니다",
+      "두근거림: 몇 초에서 몇 분간 심장이 쿵쾅거리거나 빠르게 뛰고, 펄럭이거나 건너뛰는 느낌이 듭니다",
+      "심박수가 분당 100회를 넘을 수 있습니다",
+      "피로감, 운동하기 힘듦, 숨참, 어지럼증, 쓰러질 것 같은 느낌이 들 수 있습니다",
+      "가슴 통증이나 답답함이 있는 사람도 있고, 아무 증상도 못 느끼는 사람도 있습니다"
+    ],
+    "redFlags": [
+      "빠르거나 불규칙한 심장 박동과 함께 가슴 통증, 숨참, 식은땀, 메스꺼움·구토가 있는 경우",
+      "빠르거나 불규칙한 심장 박동과 함께 실신, 어지럼증, 낙상이 발생한 경우",
+      "빠르거나 불규칙한 심장 박동과 함께 심한 두통, 얼굴이나 몸 한쪽의 힘 빠짐·감각 저하, 시야 흐림·시력 상실, 의식 혼란, 말하기 어려움이 있는 경우(뇌졸중 가능성)"
+    ],
+    "seeDoctorSoon": [
+      "심방세동이 의심되는 경우",
+      "두근거림이 계속 반복되거나 심해지는 경우",
+      "심방세동 진단을 받고 치료 중인데 증상이 나아지지 않는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Atrial fibrillation",
+        "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Atrial Fibrillation",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-fibrillation"
+    }
+  },
+  "aortic-dissection": {
+    "name": "대동맥 박리",
+    "symptomNotes": {
+      "chest-pain": "주로 가슴뼈 뒤쪽에서 갑자기 시작되는 찢어지는 듯한 극심한 통증입니다",
+      "upper-back-pain": "등 날개뼈 사이에 극심한 통증이 나타납니다",
+      "low-back-pain": "찢어짐이 진행되면서 통증이 배와 허리 쪽으로 내려갑니다"
+    },
+    "signs": [
+      "갑자기 시작되는 극심한 통증으로, 흔히 찢어지거나 갈라지는 듯하다고 표현합니다",
+      "주로 가슴뼈 뒤쪽이 아프며 등 날개뼈 사이에서도 나타날 수 있습니다",
+      "혈관 벽이 찢어지는 범위가 넓어지면서 통증이 목, 팔, 배, 허리로 이동할 수 있습니다",
+      "실신, 어지럼증, 숨참, 뇌졸중과 비슷한 증상이 생길 수 있으며 진찰 시 왼팔과 오른팔의 혈압 차이가 나타날 수 있습니다",
+      "고혈압 환자(전체 환자의 3분의 2 이상), 40~70세, 남성, 마르판 증후군 같은 결합조직 질환이 있는 사람에게 더 흔합니다"
+    ],
+    "redFlags": [
+      "가슴이나 등에 갑자기 생긴 찢어지는 듯하거나 칼로 베는 듯한 극심한 통증",
+      "가슴·등 통증과 함께 실신, 숨참, 갑자기 팔다리에 힘이 빠지거나 움직일 수 없는 등 뇌졸중과 비슷한 증상이 동반된 경우"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "MSD Manual Consumer Version: Aortic Dissection",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+      },
+      {
+        "title": "MedlinePlus: Aortic dissection",
+        "url": "https://medlineplus.gov/ency/article/000181.htm"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+    }
+  },
+  "deep-vein-thrombosis": {
+    "name": "다리 혈전(심부정맥혈전증)",
+    "symptomNotes": {
+      "leg-pain": "한쪽 다리, 주로 종아리에 욱신거리는 통증이 생깁니다",
+      "leg-swelling": "같은 쪽 다리가 붓고 아픈 부위의 피부가 붉거나 어둡게 변합니다",
+      "red-swollen-skin": "아픈 부위 피부가 붉거나 어둡고 열감이 있으며 같은 쪽 다리가 붓습니다"
+    },
+    "signs": [
+      "한쪽 다리(양쪽은 드묾), 주로 종아리나 허벅지에 욱신거리는 통증이 생깁니다",
+      "같은 쪽 다리가 붓습니다",
+      "아픈 부위 주변 피부가 붉어지거나 푸르스름·어둡게 변하며(피부색이 어두우면 잘 안 보일 수 있음) 정맥이 도드라져 보입니다",
+      "60세 이상, 과체중, 흡연, 입원 중이거나 최근 입원·수술, 3일 넘게 침대에 누워 지냄, 4시간 넘는 비행기·기차·자동차 이동, 임신 중이거나 출산 후 6주 이내, 에스트로겐이 든 피임약·호르몬 대체요법 복용 시 위험이 높아집니다"
+    ],
+    "redFlags": [
+      "다리 통증·부종과 함께 숨참이나 가슴 통증이 나타나는 경우: 혈전이 폐로 이동한 폐색전증일 수 있으며 생명을 위협할 수 있습니다"
+    ],
+    "seeDoctorSoon": [
+      "다리 혈전(심부정맥혈전증)이 의심되는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Deep vein thrombosis (DVT)",
+        "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Deep Vein Thrombosis in the Legs",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt",
+      "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt"
+    }
+  },
+  "common-cold": {
+    "name": "감기(상기도 감염)",
+    "symptomNotes": {
+      "sore-throat": "목이 아프고 목소리가 쉴 수 있습니다",
+      "fever": "열이 날 수 있습니다",
+      "smell-taste-loss": "냄새나 맛을 잘 못 느낄 수 있습니다"
+    },
+    "signs": [
+      "코막힘·콧물, 재채기, 목 아픔, 쉰 목소리, 기침이 나타납니다",
+      "증상이 2~3일에 걸쳐 서서히 나타나며 주로 코와 목에 집중됩니다",
+      "열, 근육통, 미각·후각 저하, 귀와 얼굴이 먹먹한 압박감이 동반될 수 있습니다",
+      "보통 1~2주 안에 좋아집니다. 독감은 몇 시간 만에 갑자기 시작되고 일상생활이 어려울 정도로 심하게 아픕니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "열이 3일 넘게 계속되는 경우",
+      "증상이 점점 심해지거나 10일이 지나도 나아지지 않는 경우",
+      "매우 높은 고열이 나거나 덥고 추우며 오한이 나는 경우",
+      "숨이 차거나 가슴이 아픈 경우",
+      "기침이 3주 넘게 이어지는 경우",
+      "당뇨병, 만성 심장·폐·신장 질환이 있거나 항암치료 등으로 면역력이 떨어진 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Common cold",
+        "url": "https://www.nhs.uk/conditions/common-cold/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Common Cold (Upper Respiratory Infection)",
+        "url": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/respiratory-viruses/common-cold"
+    }
+  },
+  "pneumonia": {
+    "name": "폐렴",
+    "symptomNotes": {
+      "cough": "누렇거나 초록빛 가래가 나오는 기침이 흔합니다",
+      "wheezing": "숨을 쉴 때 쌕쌕거리는 소리가 날 수 있습니다",
+      "chest-pain": "숨을 들이쉬거나 기침할 때 가슴이 아픕니다",
+      "confusion": "고령자는 갑자기 의식이 혼란해지는 경우가 흔합니다"
+    },
+    "signs": [
+      "기침이 나며 누렇거나 초록빛 가래가 함께 나오는 경우가 많습니다",
+      "발열과 숨참이 있으며 숨을 쉴 때 쌕쌕거리는 소리가 날 수 있습니다",
+      "가슴 통증이 생겼다 사라졌다 하거나 숨을 들이쉬고 기침할 때 나타납니다",
+      "온몸이 쑤시고 극심한 피로감과 식욕 저하가 동반됩니다",
+      "고령자는 갑자기 의식이 혼란해지는 경우가 흔하며, 아기는 끙끙거리는 소리를 내거나 호흡이 빨라지고 갑자기 수유를 거부하는 것이 유일한 신호일 수 있습니다"
+    ],
+    "redFlags": [
+      "심한 호흡곤란: 숨이 막히거나 헐떡이거나 말을 할 수 없음",
+      "피부, 입술, 혀가 창백하거나 파랗거나 얼룩덜룩하게 변함",
+      "기침할 때 피가 섞여 나옴",
+      "자신이 어디에 있는지 모를 정도로 갑작스러운 의식 혼란",
+      "아기가 깨어나지 않거나 축 늘어짐"
+    ],
+    "seeDoctorSoon": [
+      "누렇거나 초록빛 가래가 나오는 기침",
+      "생겼다 사라졌다 하거나 숨 쉬고 기침할 때 나타나는 가슴 통증",
+      "숨이 차는 느낌",
+      "집에서 항생제를 2~3일간 복용했는데도 나아지지 않는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pneumonia",
+        "url": "https://www.nhs.uk/conditions/pneumonia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Pneumonia",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pneumonia/overview-of-pneumonia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pneumonia/overview-of-pneumonia",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/overview-of-pneumonia"
+    }
+  },
+  "asthma": {
+    "name": "천식",
+    "symptomNotes": {
+      "wheezing": "생겼다 사라졌다 하며 밤과 이른 아침에 더 심해질 수 있습니다"
+    },
+    "signs": [
+      "숨 쉴 때 쌕쌕거리는 소리(천명음), 기침, 숨참, 가슴 답답함이 나타납니다",
+      "증상이 좋아졌다 나빠졌다 반복되며 밤이나 이른 아침에 더 심해질 수 있습니다",
+      "유발 요인: 운동, 심한 대기오염, 찬 공기, 꽃가루·먼지·곰팡이·동물 털 같은 알레르겐, 감염, 연기 등",
+      "주로 어린 시절에 시작되지만 어느 나이에나 생길 수 있습니다"
+    ],
+    "redFlags": [
+      "천식 발작 중 어느 시점이든 증상이 더 악화되는 경우",
+      "발작 시 증상 완화 흡입제를 최대 횟수까지 사용했는데도 나아지지 않는 경우(파란색 증상 완화 흡입제: 30~60초 간격으로 1회씩 최대 10회, 또는 의사가 준 천식 행동 지침에 따름)",
+      "천식 발작이 왔는데 흡입제를 가지고 있지 않은 경우"
+    ],
+    "seeDoctorSoon": [
+      "천식 발작을 겪은 뒤에는 증상이 나아졌더라도 2일 이내에 진료를 받으세요",
+      "천식 증상이 있거나 치료가 잘 듣지 않아 흡입제를 점점 더 자주 쓰게 되는 경우",
+      "증상 때문에 일상 활동이 방해받거나 밤에 잠에서 깨는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Asthma",
+        "url": "https://www.nhs.uk/conditions/asthma/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Asthma",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma"
+    }
+  },
+  "copd": {
+    "name": "만성폐쇄성폐질환(COPD)",
+    "symptomNotes": {
+      "shortness-of-breath": "움직이거나 활동한 뒤 숨이 차며 여러 해에 걸쳐 서서히 심해집니다",
+      "cough": "가래가 섞인 기침이 없어지지 않고 계속됩니다"
+    },
+    "signs": [
+      "오르막길을 걷는 등 활동 중이나 활동 후 숨이 차며, 예전에는 거뜬하던 일에도 숨이 가빠집니다",
+      "가래가 나오는 기침이 멈추지 않고 기관지·폐 감염이 반복됩니다",
+      "증상이 천천히 시작되어 여러 해에 걸쳐 서서히 악화됩니다",
+      "현재 흡연 중이거나 과거 흡연자, 그리고 직장에서 오랜 기간 먼지·연기·화학물질을 들이마신 사람에게 가장 흔합니다",
+      "호흡기 감염, 연기 흡입, 세제나 향수 같은 강한 냄새, 매우 춥거나 덥거나 바람이 센 날씨에 갑자기 악화될 수 있습니다"
+    ],
+    "redFlags": [
+      "심한 호흡곤란: 헐떡이거나 숨이 막히거나 말을 할 수 없음",
+      "입술이나 피부가 매우 창백하거나 파랗거나 회색빛으로 변함",
+      "자신이 어디에 있는지 모를 정도로 갑작스러운 의식 혼란"
+    ],
+    "seeDoctorSoon": [
+      "평소보다 숨이 더 참",
+      "기침할 때 피가 섞여 나옴",
+      "기침이 3주 이상 계속되거나 호흡기 감염이 반복되는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Chronic obstructive pulmonary disease (COPD)",
+        "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Chronic Obstructive Pulmonary Disease",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd"
+    }
+  },
+  "gastritis": {
+    "name": "위염",
+    "symptomNotes": {
+      "epigastric-pain": "윗배(명치 부근)에 통증이나 불편감이 나타납니다",
+      "bloating": "배가 더부룩하고 꽉 찬 느낌이 들며 소화가 잘 안 됩니다"
+    },
+    "signs": [
+      "윗배에 통증이나 불편감이 있으며 소화불량이 동반되는 경우가 많습니다",
+      "복부 팽만감, 더부룩함, 식욕 저하가 나타납니다",
+      "메스꺼움과 때때로 구토가 동반됩니다",
+      "증상이 전혀 없는 사람도 많습니다",
+      "흔한 원인: 헬리코박터균 감염, 이부프로펜·아스피린 같은 진통제의 잦은 복용, 과음"
+    ],
+    "redFlags": [
+      "선홍색 피를 토하거나 커피 찌꺼기 같은 어두운 구토를 하는 경우",
+      "검고 끈적거리며 악취가 심한 대변(흑색변)",
+      "배나 가슴에 갑자기 시작된 극심한 통증"
+    ],
+    "seeDoctorSoon": [
+      "식욕이 떨어지거나 조금만 먹어도 금방 배가 부름",
+      "이유 없이 체중이 줄어듦",
+      "배에서 덩어리가 만져짐",
+      "삼킬 때 아프거나 삼키기 어려움",
+      "구토가 계속 반복됨"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Gastritis",
+        "url": "https://www.nhs.uk/conditions/gastritis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gastritis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/gastritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/gastritis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/overview-of-gastritis"
+    }
+  },
+  "peptic-ulcer": {
+    "name": "위·십이지장 궤양(소화성 궤양)",
+    "symptomNotes": {
+      "epigastric-pain": "타는 듯하거나 둔하고 갉아먹는 듯한 통증으로, 십이지장 궤양은 공복에 아프고 식사나 제산제 복용 후 덜해지는 경우가 많습니다",
+      "poor-sleep": "통증 때문에 밤에 잠에서 깰 수 있습니다",
+      "gi-bleeding": "피를 토하거나 검은 변을 보면 즉시 응급 진료가 필요합니다"
+    },
+    "signs": [
+      "가슴뼈 바로 아래 윗배에 통증이 있으며 타는 듯하거나 둔하고 갉아먹는 듯하며 때로는 배고픈 느낌처럼 느껴집니다",
+      "십이지장 궤양은 오전 10시 무렵부터 아프기 시작하거나 밤에 잠을 깨우는 경우가 많고, 우유·음식·제산제로 가라앉았다가 2~3시간 뒤 다시 아픕니다",
+      "소화불량, 속쓰림, 더부룩함, 메스꺼움, 구토가 함께 나타날 수 있습니다",
+      "흔한 원인은 헬리코박터균 감염과 이부프로펜 같은 진통제의 잦은 복용이며, 흡연과 고령도 위험을 높입니다"
+    ],
+    "redFlags": [
+      "선홍색 피를 토하거나 커피 찌꺼기 같은 구토를 하는 경우",
+      "대변에 피가 섞이거나 검고 끈적거리며 악취가 심한 변(흑색변)",
+      "극심한 복통",
+      "배를 살짝만 건드려도 매우 아픔",
+      "갑자기 시작된 가슴 통증"
+    ],
+    "seeDoctorSoon": [
+      "점점 심해지거나 사라지지 않는 복통",
+      "식욕이 떨어지거나 조금만 먹어도 금방 배가 부름",
+      "이유 없이 체중이 줄어듦",
+      "배에서 덩어리가 만져짐",
+      "삼킬 때 아프거나 삼키기 어려움",
+      "구토가 계속 반복됨",
+      "항상 피곤함"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Stomach ulcer",
+        "url": "https://www.nhs.uk/conditions/stomach-ulcer/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+    }
+  },
+  "appendicitis": {
+    "name": "급성 충수염(맹장염)",
+    "symptomNotes": {
+      "periumbilical-pain": "통증이 배꼽 주변에서 시작되는 경우가 많습니다",
+      "rlq-pain": "몇 시간 뒤 오른쪽 아랫배로 옮겨가며 심해지고, 눌렀다 뗄 때 더 아픕니다",
+      "diarrhea": "설사가 동반될 수 있습니다",
+      "constipation": "변비가 동반될 수 있습니다",
+      "confusion": "고령자는 갑자기 의식이 혼란해질 수 있습니다"
+    },
+    "signs": [
+      "통증이 보통 배꼽 주변에서 시작해 몇 시간 뒤 오른쪽 아랫배로 옮겨가며 점점 심해집니다",
+      "걷거나 기침하거나 오른쪽 아랫배를 누르면 더 아프고, 무릎을 가슴 쪽으로 끌어당기면 조금 덜합니다",
+      "의사가 오른쪽 아랫배를 눌렀다가 손을 떼면 통증이 갑자기 훨씬 심해집니다(반발통)",
+      "메스꺼움, 구토, 식욕 저하, 발열이 동반되며 변비나 설사가 생길 수도 있습니다",
+      "임신부, 어린이, 고령자는 통증이 덜하거나 천천히 오고 위치가 다를 수 있으며, 고령자는 갑작스러운 의식 혼란이 나타날 수 있습니다"
+    ],
+    "redFlags": [
+      "심한 복통, 특히 통증이 잠시 덜해졌다가 배 전체로 퍼지며 조금만 움직여도 아픈 경우(충수가 터졌을 가능성)",
+      "의식 혼란 또는 피부가 얼룩덜룩하거나 평소보다 창백함(패혈증 가능성)",
+      "호흡곤란",
+      "서서히 심해지거나 사라지지 않는 복통",
+      "오른쪽 아랫배로 옮겨간 복통"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+    }
+  },
+  "gallstones-cholecystitis": {
+    "name": "담석증과 급성 담낭염",
+    "symptomNotes": {
+      "ruq-pain": "오른쪽 갈비뼈 아래에 30분에서 몇 시간 이어지는 심한 통증이 생기며 숨을 깊이 들이쉴 때 더 아픕니다",
+      "epigastric-pain": "윗배 한가운데가 아플 수도 있습니다",
+      "shoulder-pain": "통증이 오른쪽 어깨 쪽으로 퍼집니다",
+      "fever": "담낭에 염증이 생긴 담낭염은 열이 나는 경우가 많습니다",
+      "jaundice": "피부와 눈 흰자가 노래지는 황달이 생길 수 있습니다"
+    },
+    "signs": [
+      "담석 발작: 윗배 한가운데나 오른쪽 갈비뼈 아래에 30분 이상 최대 몇 시간 동안 지속되는 심한 통증이 생기며 메스꺼움·구토가 동반되는 경우가 많습니다",
+      "급성 담낭염(쓸개 염증): 오른쪽 윗배에 갑자기 날카로운 통증이 생겨 오른쪽 어깨로 퍼지고 몇 시간이 지나도 가라앉지 않습니다",
+      "숨을 깊이 들이쉴 때 통증이 심해지고 오른쪽 윗배를 누르면 매우 아픕니다",
+      "담낭염에는 발열, 식은땀, 식욕 저하가 동반되는 경우가 많으며 때로 피부와 눈 흰자가 노래집니다"
+    ],
+    "redFlags": [
+      "갑자기 시작된 극심한 복통",
+      "구토를 동반하며 등으로 퍼지는 복통",
+      "매우 높은 고열이 나거나 덥고 추우며 오한이 나는 경우",
+      "피부나 눈 흰자가 노래짐(황달)"
+    ],
+    "seeDoctorSoon": [
+      "30분 넘게 이어지는 복통"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Gallstones",
+        "url": "https://www.nhs.uk/conditions/gallstones/"
+      },
+      {
+        "title": "NHS: Acute cholecystitis",
+        "url": "https://www.nhs.uk/conditions/acute-cholecystitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gallstones and Acute Cholecystitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones",
+      "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/cholelithiasis"
+    }
+  },
+  "acute-pancreatitis": {
+    "name": "급성 췌장염",
+    "symptomNotes": {
+      "epigastric-pain": "칼로 베는 듯한 갑작스럽고 극심한 통증이 가라앉지 않으며, 몸을 앞으로 숙이거나 무릎을 끌어안으면 덜합니다",
+      "flank-pain": "통증이 양쪽 옆구리로 퍼질 수 있습니다",
+      "upper-back-pain": "통증이 등으로 퍼질 수 있습니다",
+      "luq-pain": "윗배 한쪽에서 갑작스럽고 극심한 통증이 계속 이어질 수 있습니다"
+    },
+    "signs": [
+      "칼로 베는 듯한 갑작스럽고 극심한 복통이 가라앉지 않으며, 윗배 한가운데나 한쪽, 또는 배 전체가 아플 수 있습니다",
+      "통증이 양쪽 옆구리와 등으로 퍼질 수 있습니다",
+      "음식을 먹거나 움직이거나 반듯이 누우면 더 아프고, 몸을 앞으로 숙이거나 무릎을 끌어안으면 덜해집니다",
+      "발열, 메스꺼움, 구토가 동반됩니다",
+      "가장 흔한 원인은 담석과 과음입니다"
+    ],
+    "redFlags": [
+      "등으로 퍼지는 갑작스럽고 극심한 복통",
+      "사라지지 않거나 계속 재발하는 복부 팽만이 동반된 갑작스럽고 극심한 복통",
+      "매우 빠른 심장 박동이나 호흡곤란이 동반된 갑작스럽고 극심한 복통",
+      "배꼽 주변, 양쪽 옆구리, 허벅지 위쪽 바깥 피부에 푸르스름한 멍 같은 변색이 동반된 갑작스럽고 극심한 복통",
+      "사라지지 않거나 계속 재발하는 갑작스럽고 극심한 복통",
+      "발열이나 덥고 추우며 오한이 동반된 갑작스럽고 극심한 복통"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Acute pancreatitis",
+        "url": "https://www.nhs.uk/conditions/acute-pancreatitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Pancreatitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis"
+      },
+      {
+        "title": "MedlinePlus: Acute pancreatitis",
+        "url": "https://medlineplus.gov/ency/article/000287.htm"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/pancreatitis/acute-pancreatitis"
+    }
+  },
+  "gerd": {
+    "name": "역류성 식도염(위식도 역류질환)",
+    "symptomNotes": {
+      "heartburn": "가슴뼈 뒤쪽이 화끈거리고 입안에서 신맛이 나며 식사 후, 누울 때, 허리를 숙일 때 심해집니다",
+      "cough": "기침이 계속 반복됩니다",
+      "sore-throat": "목소리가 쉽니다",
+      "bloating": "트림과 복부 팽만감이 나타납니다",
+      "difficulty-swallowing": "목에 음식이 걸린 느낌이 들면 곧 병원에서 진료를 받으세요",
+      "chest-pain": "가슴뼈 뒤쪽이 화끈거리며 식사 후·누울 때·허리 숙일 때 심해집니다. 처음 생긴 가슴 통증이거나 숨참·식은땀·팔이나 턱 통증이 동반되면 심장 문제로 보고 즉시 응급 진료를 받으세요"
+    },
+    "signs": [
+      "가슴 한가운데, 가슴뼈 뒤쪽이 타는 듯이 화끈거립니다(속쓰림)",
+      "위산이 올라와 입안에서 신맛이 느껴집니다",
+      "식사 후, 누웠을 때, 허리를 숙였을 때 더 심해지는 경우가 많습니다",
+      "반복되는 기침이나 딸꾹질, 쉰 목소리, 입 냄새, 더부룩함, 메스꺼움이 함께 나타날 수 있습니다",
+      "커피, 토마토, 술, 초콜릿, 기름지거나 매운 음식과 과체중, 흡연, 임신, 스트레스, 일부 약물이 증상을 유발하거나 악화시킬 수 있습니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "증상이 점점 심해지는 경우",
+      "음식을 삼킬 때 목에 걸린 느낌이 드는 경우",
+      "자주 토하는 경우",
+      "특별한 이유 없이 체중이 줄어드는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Heartburn and acid reflux",
+        "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gastroesophageal Reflux Disease (GERD)",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd"
+    }
+  },
+  "ibs": {
+    "name": "과민성 대장증후군",
+    "symptomNotes": {
+      "lower-abdominal-pain": "주로 아랫배가 아프며 식사 후 심해지고 배변 후 나아집니다",
+      "llq-pain": "복통이나 경련이 왼쪽 아랫배에 나타날 수 있으며 대변을 보면 덜해집니다",
+      "rlq-pain": "복통이나 경련이 오른쪽 아랫배에 나타날 수 있으며 대변을 보면 덜해집니다"
+    },
+    "signs": [
+      "주로 아랫배에 복통이나 경련이 나타나며 식사 후 심해지고 배변 후 덜해집니다",
+      "복부 팽만감: 배가 부풀고 불편하게 꽉 찬 느낌이 듭니다",
+      "설사(물 같은 변과 갑작스러운 변의) 또는 변비(힘을 줘야 하고 덜 본 느낌)가 좋아졌다 나빠졌다 반복됩니다",
+      "가스가 많이 차거나 대변에 점액이 섞이고, 피로감, 메스꺼움, 허리 통증이 동반될 수 있습니다",
+      "술, 카페인, 맵거나 기름진 음식, 스트레스와 불안이 증상을 악화시킬 수 있습니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "특별한 원인 없이 눈에 띄게 체중이 줄어든 경우",
+      "항문에서 피가 나거나 피가 섞인 설사를 하는 경우",
+      "배에서 단단한 덩어리가 만져지거나 부어오른 경우",
+      "숨참, 심장 두근거림과 함께 피부가 평소보다 창백해진 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Irritable bowel syndrome (IBS) symptoms",
+        "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Irritable Bowel Syndrome",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs"
+    }
+  },
+  "kidney-stone": {
+    "name": "신장 결석(요로 결석)",
+    "symptomNotes": {
+      "flank-pain": "한쪽 옆구리나 허리에서 파도처럼 밀려오는 극심한 통증이 사타구니까지 뻗칠 수 있습니다",
+      "frequent-urination": "소변을 자주 보게 됩니다",
+      "urine-change": "소변이 탁하거나 진하거나 피가 섞여 나옵니다",
+      "llq-pain": "갈비뼈 아래 한쪽 옆구리에서 시작된 통증이 같은 쪽 아랫배와 사타구니로 파도처럼 내려옵니다",
+      "rlq-pain": "갈비뼈 아래 한쪽 옆구리에서 시작된 통증이 같은 쪽 아랫배와 사타구니로 파도처럼 내려옵니다",
+      "groin-pain": "통증이 옆구리에서 사타구니 안쪽으로 뻗칩니다",
+      "testicle-pain": "통증이 고환 주변까지 내려올 수 있습니다",
+      "painful-urination": "결석이 방광 가까이 내려오면 소변 볼 때 아프고 급하게 마려우며, 발열이나 오한이 동반되면 지금 바로 응급실로 가세요"
+    },
+    "signs": [
+      "통증은 주로 갈비뼈와 골반 사이 한쪽 옆구리나 허리에서 시작됩니다",
+      "통증이 사타구니 안쪽과 고환 주변 또는 질 입구 쪽으로 뻗칠 수 있습니다",
+      "통증이 파도처럼 밀려왔다 잦아들며 심할 때는 극심하게 아픕니다",
+      "소변을 자주 보고 소변이 탁하거나 진하거나 피가 섞여 나올 수 있습니다",
+      "메스꺼움과 구토가 동반됩니다"
+    ],
+    "redFlags": [
+      "참기 어려울 정도로 극심한 통증",
+      "발열이 있거나 덥고 추우며 오한이 나는 경우: 요로가 막힌 상태에서 감염이 동반된 신장은 즉시 치료가 필요합니다"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Kidney stones",
+        "url": "https://www.nhs.uk/conditions/kidney-stones/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Quick Facts: Stones in the Urinary Tract (Kidney Stones)",
+        "url": "https://www.msdmanuals.com/home/quick-facts-kidney-and-urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract-kidney-stones"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Kidney Stones (Renal Colic)",
+        "url": "https://www.msdmanuals.com/home/urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract"
+      },
+      {
+        "title": "European Association of Urology: Urolithiasis guidelines",
+        "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract",
+      "professional": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+    }
+  },
+  "uti": {
+    "name": "요로 감염(방광염·신우신염)",
+    "symptomNotes": {
+      "painful-urination": "소변을 볼 때 아프거나 화끈거립니다",
+      "frequent-urination": "소변을 자주, 급하게 보게 되고 밤에도 평소보다 자주 깹니다",
+      "lower-abdominal-pain": "아랫배가 아픕니다",
+      "flank-pain": "갈비뼈 아래 옆구리 통증과 함께 열이 나면 신장 감염(신우신염)일 수 있습니다",
+      "confusion": "고령자나 쇠약한 분은 의식이 혼란해지거나 안절부절못할 수 있습니다"
+    },
+    "signs": [
+      "소변을 볼 때 통증이나 화끈거리는 느낌이 있습니다",
+      "소변을 자주, 급하게 보게 되고 밤에도 평소보다 자주 일어나 소변을 봅니다",
+      "소변이 탁하거나 피가 섞여 나오고 아랫배 통증, 피로감이나 기운 없음이 동반됩니다",
+      "갈비뼈 아래 등이나 옆구리 통증과 함께 발열·오한·떨림이 나타나면 감염이 신장까지 올라갔을 수 있습니다",
+      "고령자나 쇠약한 분은 의식 혼란·안절부절못함·요실금 악화가 나타날 수 있고, 어린이는 발열·보챔·식욕 저하·야뇨·구토가 나타날 수 있습니다"
+    ],
+    "redFlags": [
+      "본인이나 아이가 의식이 혼란하거나 매우 졸려 하거나 말하기 어려워하는 경우"
+    ],
+    "seeDoctorSoon": [
+      "소변에 피가 섞여 나오거나 등·옆구리가 아픈 경우",
+      "증상이 빠르게 악화되거나 48시간이 지나도 나아지지 않거나 계속 재발하는 경우",
+      "체온이 매우 높거나 매우 낮거나 오한이 나는 경우",
+      "만 65세 이상, 만 15세 이하, 남성, 임신부, 당뇨병 환자, 소변줄(도뇨관)을 사용 중이거나 면역력이 떨어진 사람에게 요로 감염 증상이 나타난 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Urinary tract infections (UTIs)",
+        "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bladder Infection",
+        "url": "https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/bladder-infection"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/overview-of-urinary-tract-infections-utis",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/urinary-tract-infections/introduction-to-urinary-tract-infections"
+    }
+  },
+  "lumbar-disc-herniation": {
+    "name": "허리 디스크(요추 추간판 탈출증)",
+    "symptomNotes": {
+      "leg-pain": "엉덩이에서 한쪽 다리 뒤쪽을 따라 발까지 내려오는 날카롭거나 화끈거리는 통증이 나타납니다",
+      "numbness": "다리나 발이 저리거나 따끔거립니다",
+      "weakness": "다리에 힘이 빠집니다",
+      "bladder-bowel-control": "대소변 조절이 안 되거나 소변·대변이 나오지 않으면 응급 상황입니다"
+    },
+    "signs": [
+      "통증은 주로 엉덩이와 한쪽 다리 뒤쪽을 따라 내려가며 발과 발가락까지 뻗치는 경우가 많습니다",
+      "다리 뒤쪽으로 내려가는 통증은 날카롭거나 화끈거리는 양상인 경우가 많습니다",
+      "다리나 발이 저리거나 바늘로 찌르듯 따끔거리고 힘이 빠질 수 있습니다",
+      "움직이거나 재채기·기침을 하면 통증이 심해질 수 있습니다",
+      "허리 통증이 동반되는 경우가 많으며, 보통 허리 척추의 디스크가 튀어나와 좌골신경을 누르거나 자극해서 생깁니다"
+    ],
+    "redFlags": [
+      "양쪽 다리에 모두 좌골신경통이 나타나는 경우",
+      "양쪽 다리의 힘 빠짐이나 저림이 심하거나 점점 악화되거나, 한쪽 또는 양쪽 다리의 감각이 사라진 경우",
+      "생식기나 항문 주변의 감각이 무뎌진 경우",
+      "평소와 달리 소변 보기 어렵거나 소변이 나오지 않거나 소변 조절이 안 되는 경우",
+      "평소와 달리 대변이 마려운 느낌이 안 들거나 대변 조절이 안 되는 경우",
+      "교통사고 같은 큰 사고 뒤에 생긴 허리 통증"
+    ],
+    "seeDoctorSoon": [
+      "집에서 몇 주간 관리해도 나아지지 않거나 점점 심해지거나 일상생활에 지장이 있는 경우",
+      "고열이나 덥고 추우며 오한이 동반된 허리 통증",
+      "이유 없는 체중 감소나 등·허리에 멍울이 동반된 허리 통증",
+      "밤에 더 심해지는 허리 통증"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sciatica",
+        "url": "https://www.nhs.uk/conditions/sciatica/"
+      },
+      {
+        "title": "NHS: Slipped disc",
+        "url": "https://www.nhs.uk/conditions/slipped-disc/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Herniated Disc in the Lower Back (Sciatica)",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
+    }
+  },
+  "cervical-spondylosis": {
+    "name": "경추증",
+    "symptomNotes": {
+      "neck-pain": "목과 어깨 통증이나 뻣뻣함이 생겼다 사라졌다 반복됩니다",
+      "headache": "주로 뒷목에서 시작되는 두통이 나타납니다",
+      "arm-hand-pain": "한쪽 팔에 통증이 생깁니다",
+      "numbness": "한쪽 팔이 저리거나 따끔거립니다. 이런 증상이 있으면 곧 진료를 받으세요",
+      "upper-back-pain": "날개뼈 사이가 아픕니다"
+    },
+    "signs": [
+      "목과 어깨의 통증이나 뻣뻣함이 좋아졌다 나빠졌다 반복됩니다",
+      "주로 뒷목에서 시작되는 두통이 나타납니다",
+      "나이가 들면서 목뼈에 생기는 자연스러운 퇴행성 변화로 40대 이후에 가장 흔하며 증상이 전혀 없는 사람도 많습니다",
+      "한쪽 팔 저림이나 날개뼈 사이 통증이 나타나는 사람도 있으며, 이 경우 곧 진료를 받는 것이 좋습니다"
+    ],
+    "redFlags": [
+      "갑자기 걷기가 어려워짐",
+      "대소변 조절이 안 됨",
+      "단추를 채우기 힘들 정도로 손이 갑자기 서툴러짐",
+      "뇌졸중 징후: 한쪽 얼굴 처짐, 양팔을 모두 들어 유지할 수 없음, 말이 어눌하거나 불분명함"
+    ],
+    "seeDoctorSoon": [
+      "갑작스럽고 심한 목 통증 또는 빠르게 악화되는 통증",
+      "팔이나 다리가 무겁거나 힘이 빠지는 느낌",
+      "한쪽 팔의 저림·따끔거림이 동반된 목이나 팔 통증",
+      "날개뼈 사이 통증",
+      "몇 주가 지나도 나아지지 않거나 움직일 때 심해지는 목 통증·뻣뻣함"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cervical spondylosis",
+        "url": "https://www.nhs.uk/conditions/cervical-spondylosis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cervical Spondylosis",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/cervical-spondylosis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/cervical-spondylosis",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/cervical-spondylosis-and-spondylotic-cervical-myelopathy"
+    }
+  },
+  "frozen-shoulder": {
+    "name": "오십견(유착성 관절낭염)",
+    "symptomNotes": {
+      "shoulder-pain": "밤에 더 심해질 수 있습니다",
+      "stiffness": "어깨가 뻣뻣해지고 팔을 들어 올리기 어렵습니다",
+      "poor-sleep": "어깨 통증 때문에 잠을 설치게 됩니다"
+    },
+    "signs": [
+      "어깨 통증이 밤에 더 심해져 수면을 방해할 수 있습니다",
+      "어깨가 뻣뻣해져 움직이기 어렵습니다",
+      "뚜렷한 원인이 없는 경우가 많으며, 어깨 부상이나 수술 후 팔을 정상적으로 움직이지 못했거나 당뇨병이 있으면 더 잘 생깁니다",
+      "회복까지 몇 달에서 몇 년이 걸릴 수 있지만 대개 결국 통증과 뻣뻣함은 가라앉습니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "사라지지 않고 계속되는 어깨 통증과 뻣뻣함",
+      "통증 때문에 팔과 어깨를 움직이기 어려운 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Frozen shoulder",
+        "url": "https://www.nhs.uk/conditions/frozen-shoulder/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "knee-osteoarthritis": {
+    "name": "무릎 퇴행성 관절염(무릎 골관절염)",
+    "symptomNotes": {
+      "joint-pain": "무릎 통증이 있으며 걸을 때, 특히 계단이나 오르막·내리막을 다닐 때 뚜렷합니다",
+      "stiffness": "쉬고 난 뒤 뻣뻣하며, 아침 뻣뻣함은 30분을 넘지 않습니다",
+      "joint-swelling": "무릎이 부을 수 있습니다",
+      "knee-pain": "무릎 통증이 있으며 걸을 때, 특히 계단이나 오르막·내리막을 다닐 때 뚜렷합니다"
+    },
+    "signs": [
+      "무릎 통증, 뻣뻣함, 움직임 제한이 나타나며 특히 계단이나 경사로를 오르내리며 걸을 때 가장 아픕니다",
+      "관절을 누르면 아프고 부을 수 있으며, 움직일 때 삐걱거리거나 갈리는 느낌·소리가 나고 가끔 무릎에 힘이 쑥 빠질 수 있습니다",
+      "움직이지 않고 쉰 뒤에 통증과 뻣뻣함이 생기며, 아침 뻣뻣함은 없거나 30분 이하입니다. 아침 뻣뻣함이 그보다 오래가면 류마티스 관절염을 의심할 수 있습니다",
+      "활동량이나 날씨에 따라 증상이 좋아졌다 나빠졌다 할 수 있습니다",
+      "나이가 들수록 흔하며 여성, 비만, 과거 관절 부상, 가족력이 있으면 위험이 높아집니다"
+    ],
+    "redFlags": [
+      "한 관절에 갑자기 극심한 통증이 생기면서 주변이 붓고 피부색이 변하며 움직이기 어렵거나, 관절 통증에 발열이나 덥고 추우며 오한이 동반되는 경우: 관절 감염(화농성 관절염)일 수 있습니다"
+    ],
+    "seeDoctorSoon": [
+      "사라지지 않고 계속되는 퇴행성 관절염 증상"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Osteoarthritis",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+      },
+      {
+        "title": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Osteoarthritis of the Knee",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa"
+    }
+  },
+  "gout": {
+    "name": "통풍",
+    "symptomNotes": {
+      "joint-pain": "갑자기 시작되는 극심한 관절 통증으로, 밤에 시작되는 경우가 많습니다",
+      "foot-pain": "엄지발가락 뿌리 관절에 가장 흔합니다",
+      "joint-swelling": "관절이 빨갛게 붓고 뜨거우며 살짝만 닿아도 매우 아픕니다",
+      "knee-pain": "무릎이 갑자기 빨갛게 붓고 극심하게 아플 수도 있습니다",
+      "red-swollen-skin": "관절 위 피부가 빨갛게 붓고 열감이 있습니다"
+    },
+    "signs": [
+      "갑자기 극심한 관절 통증이 생기며 엄지발가락 뿌리에 가장 흔하지만 발, 발목, 무릎, 손, 손목, 팔꿈치에도 나타날 수 있습니다",
+      "밤에 시작되는 경우가 많으며 통증이 점점 더 심해집니다",
+      "관절이 빨갛게 붓고 뜨거우며 움직이거나 무엇이 스치기만 해도 통증이 심해집니다",
+      "치료하지 않으면 발작은 대개 1~2주간 이어집니다",
+      "열이 나는 질환, 과음, 과식, 탈수, 관절 부상, 일부 약물이 발작을 유발할 수 있습니다"
+    ],
+    "redFlags": [
+      "관절 통증과 부종이 점점 심해지면서 고열, 덥고 추우며 오한, 메스꺼움이나 식사 불가가 동반되는 경우: 관절 내부 감염일 수 있습니다",
+      "38.3°C를 넘는 발열, 오한 또는 기운 빠짐·구토·발진·숨참 같은 심한 증상이 동반된 경우"
+    ],
+    "seeDoctorSoon": [
+      "통풍 증상이 처음 나타난 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Gout",
+        "url": "https://www.nhs.uk/conditions/gout/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Gout",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/crystal-induced-arthritides/gout"
+    }
+  },
+  "plantar-fasciitis": {
+    "name": "족저근막염",
+    "symptomNotes": {
+      "foot-pain": "발뒤꿈치와 발바닥 아치 부위가 아프며, 아침에 일어나 첫발을 디딜 때나 쉰 뒤 걷기 시작할 때 가장 심합니다",
+      "heel-pain": "발뒤꿈치와 발바닥 아치 부위가 아프며, 아침에 일어나 첫발을 디딜 때나 쉰 뒤 걷기 시작할 때 가장 심합니다"
+    },
+    "signs": [
+      "발뒤꿈치와 발바닥 아치 주변에 통증이 나타납니다",
+      "잠에서 깨거나 쉰 뒤 걷기 시작할 때 가장 아프고, 조금 움직이다 보면 덜해집니다",
+      "오래 서 있거나 걷고 달린 뒤, 또는 발바닥을 늘릴 때 통증이 심해집니다",
+      "40~60세, 과체중, 딱딱한 바닥에서 운동을 막 시작한 경우, 쿠션이나 지지력이 부족한 신발을 신는 경우 더 잘 생깁니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "스스로 관리한 지 2주가 지나도 나아지지 않는 경우",
+      "발이 저리거나 감각이 무뎌진 경우",
+      "당뇨병이 있는 상태에서 발 통증이 생긴 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Plantar fasciitis",
+        "url": "https://www.nhs.uk/conditions/plantar-fasciitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Plantar Fasciitis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/plantar-fasciitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/plantar-fasciitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/plantar-fasciitis"
+    }
+  },
+  "tennis-elbow": {
+    "name": "테니스 엘보(외측상과염)",
+    "symptomNotes": {
+      "arm-hand-pain": "팔꿈치 바깥쪽이 아프며 물건을 들거나 쥐거나 손목을 비틀 때 심해집니다",
+      "poor-sleep": "심하면 수면을 방해할 수 있습니다"
+    },
+    "signs": [
+      "팔꿈치 바깥쪽이 아프며 아래팔까지 아플 수 있습니다",
+      "가벼울 때는 팔을 쓸 때만 불편하지만, 심하면 계속 아파서 잠을 설치기도 합니다",
+      "물건을 들어 올리거나 팔을 구부리거나 쥐고 손목을 돌릴 때 더 아픕니다",
+      "팔꿈치를 누르면 아프거나 약간 부을 수 있습니다",
+      "주로 타자 치기, 마우스 사용, 바느질, 드라이버 작업, 테니스, 악기 연주처럼 손목과 아래팔을 반복해서 쥐고 비트는 동작으로 생깁니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "최소 2주간 쉬고 자가 관리를 했는데도 팔꿈치가 계속 아픈 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tennis elbow",
+        "url": "https://www.nhs.uk/conditions/tennis-elbow/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Tennis Elbow (Lateral Epicondylitis)",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/lateral-epicondylitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/lateral-epicondylitis",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/lateral-epicondylitis"
+    }
+  },
+  "low-back-strain": {
+    "name": "허리 염좌(비특이적 요통)",
+    "symptomNotes": {
+      "low-back-pain": "주로 허리 아래쪽에 나타나며 대개 몇 주 안에 좋아집니다"
+    },
+    "signs": [
+      "허리 통증은 매우 흔하며 특히 허리 아래쪽에 잘 생깁니다",
+      "흔한 원인 중 하나는 근육이 늘어나거나 삐끗하는 부상입니다",
+      "보통 몇 주 안에 좋아지지만 더 오래가거나 반복해서 재발하기도 합니다"
+    ],
+    "redFlags": [
+      "양쪽 다리의 통증, 저림, 힘 빠짐, 감각 저하가 동반된 허리 통증",
+      "생식기나 항문 주변의 감각이 없는 경우",
+      "소변 보기 어렵거나 소변·대변을 참지 못하는 등 배뇨·배변 습관의 변화",
+      "성관계 시 음경이나 질의 감각 변화, 또는 갑작스러운 발기 불능이나 오르가슴 도달 불가",
+      "가슴 통증이 동반된 허리 통증",
+      "교통사고 같은 큰 사고 이후 시작된 허리 통증"
+    ],
+    "seeDoctorSoon": [
+      "발열, 열감과 오한, 전반적인 몸살 기운이 동반된 허리 통증",
+      "갑자기 극심하게 시작되거나 빠르게 악화되는 허리 통증",
+      "이유 없는 체중 감소, 등·허리의 멍울, 허리 모양 변화",
+      "쉬어도 나아지지 않거나 밤에 더 심한 통증, 재채기·기침·배변 시 심해지는 통증",
+      "몇 주간 집에서 관리해도 나아지지 않거나, 허리가 아니라 어깨 사이 등 위쪽이 아픈 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Low Back Strain and Non-specific Low Back Pain",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/overview-of-neck-and-back-pain"
+    }
+  },
+  "costochondritis": {
+    "name": "늑연골염",
+    "symptomNotes": {
+      "chest-pain": "가슴 앞쪽이나 옆쪽의 날카로운 통증으로, 가슴뼈 옆이나 갈비뼈를 누르면 아프고 심호흡이나 상체 움직임에 심해집니다"
+    },
+    "signs": [
+      "가슴 앞쪽이나 옆쪽에 날카로운 통증이 나타납니다",
+      "상체를 움직이거나 눕거나 숨을 깊이 들이쉴 때 더 아픕니다",
+      "가슴 한가운데나 갈비뼈를 누르면 통증이 느껴집니다",
+      "몇 주에서 몇 달 동안 이어질 수 있습니다"
+    ],
+    "redFlags": [
+      "갑자기 시작되거나 팔·목·턱으로 퍼지는 가슴 통증, 또는 가슴이 조이는 느낌: 심근경색일 수 있습니다",
+      "호흡곤란, 매우 빠른 심장 박동, 객혈(피 섞인 기침)이 동반된 가슴 통증: 폐 혈관에 혈전이 막힌 폐색전증일 수 있습니다",
+      "가슴이나 등에 속이 찢어지는 듯한 갑작스럽고 극심한 통증이 생기면서 숨참이나 걷기·보기·말하기 어려움이 동반된 경우: 대동맥 벽이 찢어진 대동맥 박리일 수 있습니다"
+    ],
+    "seeDoctorSoon": [
+      "늑연골염이라고 생각되더라도 더 심각한 가슴 통증 원인을 먼저 배제하기 위해 곧 병원에서 진료를 받으세요"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Costochondritis",
+        "url": "https://www.nhs.uk/conditions/costochondritis/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "migraine": {
+    "name": "편두통",
+    "symptomNotes": {
+      "headache": "주로 머리 한쪽이 욱신거리고 움직이면 심해지며 4시간에서 3일간 이어집니다. 빛과 소리가 매우 거슬립니다",
+      "blurred-vision": "발작 전에 지그재그 선이나 번쩍이는 빛이 보이는 전조 증상이 나타날 수 있습니다",
+      "numbness": "전조 증상으로 저림이나 따끔거림이 나타날 수도 있습니다",
+      "vertigo": "편두통과 관련된 어지럼증(전정 편두통)을 겪는 사람도 있습니다. 대개 전조 증상은 아니며 드문 유형의 편두통에서만 전조로 나타납니다"
+    },
+    "signs": [
+      "욱신거리는 두통으로 심할 수 있으며 주로 머리 한쪽에 나타나고 움직일 때 더 아픕니다",
+      "한 번 발작하면 대개 4시간에서 3일간 이어집니다",
+      "메스꺼움이나 구토가 동반되고 빛과 소리에 매우 예민해집니다",
+      "일부 사람은 발작 전에 전조 증상(지그재그 선이나 번쩍이는 빛, 저림·따끔거림, 어지럼증, 말하기 어려움)을 겪으며 보통 1시간을 넘지 않습니다"
+    ],
+    "redFlags": [
+      "갑자기 시작된 극심한 두통",
+      "말하기 어려움 또는 기억력 장애",
+      "시력 상실, 시야 흐림 또는 물체가 두 개로 보임(복시)",
+      "졸림·기면 또는 의식 혼란",
+      "경련(발작)",
+      "고열과 함께 목이 뻣뻣하거나 유리컵으로 눌러도 사라지지 않는 발진 등 뇌수막염 징후가 동반된 경우",
+      "한쪽 팔다리나 얼굴 한쪽의 힘 빠짐 또는 움직일 수 없음",
+      "최근 머리를 다친 경우"
+    ],
+    "seeDoctorSoon": [
+      "발작이 72시간 넘게 이어지는 경우",
+      "전조 증상이 1시간 넘게 이어지는 경우",
+      "임신 중이거나 출산 직후에 나타난 편두통",
+      "발작이 심하거나 점점 악화되고 평소보다 오래가거나 일주일에 1회 넘게 발생하는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Migraine",
+        "url": "https://www.nhs.uk/conditions/migraine/"
+      },
+      {
+        "title": "NHS: Meningitis",
+        "url": "https://www.nhs.uk/conditions/meningitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Migraine",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/migraines"
+      },
+      {
+        "title": "International Headache Society: ICHD-3 A1.6.6 Vestibular migraine",
+        "url": "https://ichd-3.org/appendix/a1-migraine/a1-6-episodic-syndromes-that-may-be-associated-with-migraine/a1-6-6-vestibular-migraine/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/migraines",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/migraine"
+    }
+  },
+  "tension-headache": {
+    "name": "긴장형 두통",
+    "symptomNotes": {
+      "headache": "머리 양쪽이 띠로 꽉 조이는 듯이 아프며 두피를 만지면 더 아픕니다",
+      "neck-pain": "목도 함께 아플 수 있습니다",
+      "face-pain": "얼굴도 함께 아플 수 있습니다"
+    },
+    "signs": [
+      "머리 양쪽, 얼굴 또는 목에 통증이 나타납니다",
+      "머리가 눌리거나 단단한 띠로 조이는 듯한 느낌이 듭니다",
+      "아픈 부위를 누르면 아프고 두피를 만지면 통증이 심해집니다",
+      "한 번 시작되면 최소 30분에서 며칠까지 이어질 수 있습니다",
+      "스트레스, 수면 부족, 카페인과 관련이 깊으며, 진통제를 너무 자주 또는 오래 복용해도 두통이 생길 수 있습니다"
+    ],
+    "redFlags": [
+      "머리를 다친 뒤에 생긴 두통",
+      "갑자기 시작된 극심한 두통",
+      "갑작스러운 말하기 어려움 또는 기억력 장애",
+      "시력 상실",
+      "졸림·기면 또는 의식 혼란",
+      "고열과 함께 목이 뻣뻣하거나 유리컵으로 눌러도 사라지지 않는 발진 등 뇌수막염 징후가 동반된 경우",
+      "눈 흰자가 충혈되면서 동반된 두통",
+      "팔다리 저림이나 힘 빠짐이 동반된 심한 두통"
+    ],
+    "seeDoctorSoon": [
+      "음식을 씹을 때 턱 통증, 시야 흐림·복시, 두피 압통이 동반된 심한 두통",
+      "일주일에 여러 번 생기거나 심한 두통이 진통제와 휴식으로 나아지지 않는 경우",
+      "머리 한쪽이나 이마가 욱신거리거나 메스꺼움·구토·빛과 소리 과민이 동반된 두통: 편두통이나 다른 유형의 두통일 수 있습니다"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tension headaches",
+        "url": "https://www.nhs.uk/conditions/tension-headaches/"
+      },
+      {
+        "title": "NHS: Meningitis",
+        "url": "https://www.nhs.uk/conditions/meningitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Tension-Type Headaches",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches"
+      },
+      {
+        "title": "CDC: Signs and symptoms of stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/tension-type-headache"
+    }
+  },
+  "stroke": {
+    "name": "뇌졸중",
+    "symptomNotes": {
+      "facial-droop": "얼굴 한쪽이 처지고 웃으려 해도 잘 되지 않을 수 있습니다",
+      "weakness": "한쪽 팔이나 몸 한쪽에 힘이 빠져 양팔을 동시에 들어 올릴 수 없습니다",
+      "numbness": "몸 한쪽의 감각이 무뎌집니다",
+      "slurred-speech": "말이 어눌해지거나 단어를 떠올리기 어렵습니다",
+      "blurred-vision": "한쪽 또는 양쪽 눈의 시야가 흐려지거나 안 보입니다",
+      "dizziness": "어지럼증이나 넘어짐이 나타납니다",
+      "headache": "심한 두통이 나타납니다",
+      "vertigo": "갑자기 세상이 빙글빙글 돌며 균형을 잃거나 넘어집니다",
+      "difficulty-swallowing": "삼키기 어려워지고 음식이나 물이 기도로 넘어갈 수 있습니다"
+    },
+    "signs": [
+      "얼굴: 한쪽 얼굴이 처지고 웃으려 해도 제대로 웃지 못할 수 있습니다",
+      "팔: 양팔을 끝까지 들어 올려 유지하지 못합니다",
+      "말: 발음이 어눌하거나 무슨 말인지 알아듣기 어렵습니다",
+      "기타 징후: 몸 한쪽의 힘 빠짐이나 감각 저하, 한쪽 또는 양쪽 눈의 시야 흐림·시력 상실, 단어 찾기 어려움",
+      "기타 징후: 의식 혼란, 기억 상실, 어지럼증·낙상, 심한 두통, 메스꺼움·구토"
+    ],
+    "redFlags": [
+      "얼굴 한쪽이 처지고 웃지 못함",
+      "양팔을 모두 들어 올려 유지하지 못함",
+      "말이 어눌하거나 알아듣기 어려움",
+      "최근 24시간 안에 뇌졸중 징후가 한 번이라도 있었다면 지금 사라졌더라도 즉시 119에 신고하세요",
+      "갑작스러운 균형 상실 또는 똑바로 서거나 걷지 못함"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Stroke symptoms",
+        "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Stroke",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke"
+      },
+      {
+        "title": "CDC: Signs and symptoms of stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke"
+    }
+  },
+  "trigeminal-neuralgia": {
+    "name": "삼차신경통",
+    "symptomNotes": {
+      "face-pain": "얼굴 한쪽 아래 절반에 전기가 통하듯 갑자기 극심한 통증이 몇 초~2분간 나타나며, 세수·식사·양치질·바람에도 유발됩니다"
+    },
+    "signs": [
+      "보통 얼굴 한쪽, 특히 아래 절반에 나타나며 턱·치아·잇몸에 갑자기 날카롭게 쏘거나 전기가 통하는 듯한 통증이 옵니다",
+      "한 번 발작은 몇 초에서 약 2분간 이어지며 갑자기 시작해 갑자기 멈춥니다",
+      "세수, 식사, 양치질처럼 얼굴을 가볍게 건드릴 때 잘 유발되며 약한 바람이나 에어컨 바람에도 생길 수 있고, 계기 없이 오기도 합니다",
+      "남성보다 여성에게 더 흔하며 보통 50~60대에 시작되고 40세 미만 성인에서는 드뭅니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "얼굴이 자주 또는 계속 아프면 진료를 받으세요. 일반 진통제는 잘 듣지 않을 수 있으며 치아 문제를 먼저 배제하기 위해 치과를 먼저 방문하는 것이 좋습니다"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Trigeminal neuralgia",
+        "url": "https://www.nhs.uk/conditions/trigeminal-neuralgia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Trigeminal Neuralgia",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/trigeminal-neuralgia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/trigeminal-neuralgia",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/trigeminal-neuralgia"
+    }
+  },
+  "herpes-zoster": {
+    "name": "대상포진",
+    "symptomNotes": {
+      "skin-band-pain": "발진이 나오기 2~3일 전부터 몸 한쪽 피부가 따끔거리거나 아프고 가렵기 시작합니다",
+      "rash-blisters": "이어서 같은 부위 피부 한쪽에만 붉은 반점과 물집이 올라옵니다"
+    },
+    "signs": [
+      "첫 증상은 피부가 따끔거리거나 아프고 가려운 것이며 두통이나 몸살 기운이 동반되기도 합니다. 발진보다 2~3일 먼저 시작될 수 있습니다",
+      "이후 같은 피부 부위에 붉은 반점과 물집이 나타납니다",
+      "발진은 몸의 한쪽에만 생기며 가슴과 배에 가장 흔하지만 얼굴, 눈 주변, 생식기에도 나타날 수 있습니다. 좌우 양쪽에 모두 생긴 발진은 대개 대상포진이 아닙니다",
+      "드물게 발진 없이 통증만 나타나는 사람도 있습니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "대상포진이 의심되면 곧 진료를 받으세요. 항바이러스제는 발진이 나타난 지 3일 이내에 시작할 때 가장 효과가 좋으며 3일이 지나면 효과가 떨어질 수 있습니다",
+      "발진이 눈이나 코에 생겼거나 시력에 변화가 있는 경우",
+      "임신 중이거나, 수유 중인데 유방에 발진이 생겼거나, 항암치료 등으로 면역력이 크게 떨어졌거나, 만 17세 이하인 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Shingles",
+        "url": "https://www.nhs.uk/conditions/shingles/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shingles",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/herpes-zoster"
+    }
+  },
+  "postherpetic-neuralgia": {
+    "name": "대상포진 후 신경통",
+    "symptomNotes": {
+      "skin-band-pain": "발진이 있던 자리에 쑤시거나 화끈거리거나 날카로운 통증이 남으며, 가볍게 스치기만 해도 아픕니다",
+      "itching": "피부가 가렵거나 감각이 무뎌질 수도 있습니다"
+    },
+    "signs": [
+      "대상포진 발진이 있던 부위가 아픕니다. 발진이 있는 동안이나 아문 직후 시작되는 경우가 많고, 드물게 몇 주 또는 몇 달 뒤 시작되기도 합니다",
+      "쑤시거나 화끈거리거나 날카로운 통증이 계속 이어지거나 생겼다 사라졌다 합니다",
+      "피부가 통증에 매우 예민해져 가벼운 접촉, 압박, 뜨겁거나 차가운 자극에도 아프며 가렵거나 감각이 무뎌질 수도 있습니다",
+      "보통 몇 달에서 1년 이상에 걸쳐 서서히 좋아집니다",
+      "대상포진이 심했거나 발진 범위가 넓었던 경우, 고령자, 당뇨병 환자, 면역력이 떨어진 사람에게 더 잘 생깁니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "대상포진을 앓은 뒤 발진이 있던 부위가 계속 아프고 나아지지 않는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Post-herpetic neuralgia",
+        "url": "https://www.nhs.uk/conditions/post-herpetic-neuralgia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Postherpetic Neuralgia",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/postherpetic-neuralgia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/postherpetic-neuralgia",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/herpes-zoster"
+    }
+  },
+  "carpal-tunnel-syndrome": {
+    "name": "손목터널증후군(수근관증후군)",
+    "symptomNotes": {
+      "numbness": "엄지, 검지, 중지가 저리거나 따끔거리며 밤에 심해지고 손을 털면 나아집니다",
+      "arm-hand-pain": "손가락, 손 또는 팔이 쑤십니다",
+      "weakness": "엄지에 힘이 빠지고 물건을 쥐기 어렵습니다",
+      "poor-sleep": "손 저림 때문에 밤에 잠에서 깹니다"
+    },
+    "signs": [
+      "주로 엄지, 검지, 중지와 약지의 엄지 쪽 절반이 저리거나 따끔거리며 손가락·손·팔이 쑤실 수도 있습니다",
+      "밤에 더 심해져 화끈거리는 통증과 저림으로 잠에서 깰 수 있으며, 손을 털면 감각이 돌아옵니다",
+      "엄지 힘이 약해지고 물건을 쥐기 어려워지며, 오래되면 엄지 뿌리 근육이 약해지고 마를 수 있습니다",
+      "과체중, 임신, 진동 공구 사용 등 손목을 반복해서 굽히거나 강하게 쥐는 일·취미, 관절염, 당뇨병, 부모·형제자매의 가족력, 손목 부상이 있으면 더 잘 생깁니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "증상이 점점 심해지거나 사라지지 않고 집에서 관리해도 나아지지 않는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Carpal tunnel syndrome",
+        "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Carpal Tunnel Syndrome",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/carpal-tunnel-syndrome"
+    }
+  },
+  "bppv": {
+    "name": "이석증(양성 발작성 체위 현훈)",
+    "symptomNotes": {
+      "vertigo": "몸을 뒤척이거나 고개를 돌리고 숙이거나 쳐다볼 때 갑자기 세상이 빙글빙글 돌며 매번 몇 초에서 몇 분간 이어집니다"
+    },
+    "signs": [
+      "갑자기 본인이나 주변이 빙글빙글 도는 느낌이 들며 심하면 똑바로 서기 어렵습니다",
+      "잠에서 깨어 베개 위에서 고개를 돌리거나 침대에서 돌아눕거나, 허리를 숙이거나, 높은 곳을 보려고 고개를 뒤로 젖히는 등 머리 위치 변화로 유발됩니다",
+      "한 번 증상은 몇 초에서 몇 분만 이어집니다",
+      "메스꺼움이나 구토가 동반될 수 있으며, 청력 저하나 귀울림(이명)은 일으키지 않습니다",
+      "질환 자체는 보통 위험하지 않지만 발작 중 넘어질 수 있고 운전 중 발작하면 위험합니다"
+    ],
+    "redFlags": [
+      "물체가 두 개로 보이거나 시력 상실이 동반된 현훈",
+      "청력 저하가 동반된 현훈",
+      "말하기 어려움이 동반된 현훈",
+      "팔다리의 힘 빠짐, 감각 저하 또는 저림이 동반된 현훈",
+      "깨워도 일어나지 못하는 경우"
+    ],
+    "seeDoctorSoon": [
+      "심한 두통이 동반된 현훈",
+      "구토나 심한 메스꺼움이 동반된 현훈",
+      "매우 높은 고열이나 열감과 오한이 동반된 현훈"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Vertigo",
+        "url": "https://www.nhs.uk/conditions/vertigo/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Benign Paroxysmal Positional Vertigo",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo"
+    }
+  },
+  "bells-palsy": {
+    "name": "벨 마비(안면신경마비)",
+    "symptomNotes": {
+      "facial-droop": "며칠 안에 얼굴 한쪽에 힘이 빠지거나 움직이지 않으며 눈을 감기 어렵습니다",
+      "ear-pain": "얼굴 마비가 오기 몇 시간에서 1~2일 전에 귀 뒤쪽 통증이 먼저 나타나는 경우가 많습니다",
+      "eye-irritation": "눈이 건조하거나 눈물이 흐릅니다",
+      "smell-taste-loss": "미각이 저하됩니다"
+    },
+    "signs": [
+      "보통 며칠에 걸쳐 얼굴 한쪽이 약해지거나 완전히 움직이지 않게 됩니다",
+      "눈꺼풀이나 입꼬리가 처지고 그쪽 눈이 잘 감기지 않습니다",
+      "침이 흐르거나 입이 마르고 미각이 떨어지며 눈이 건조하거나 눈물이 납니다",
+      "얼굴에 힘이 빠지기 몇 시간에서 1~2일 전에 귀 뒤쪽 통증이 먼저 오는 경우가 많습니다",
+      "대부분 6개월 안에 회복되지만 더 오래 걸리는 경우도 있습니다"
+    ],
+    "redFlags": [
+      "한쪽 얼굴 처짐, 양팔을 모두 들어 유지할 수 없음, 말이 어눌함: 뇌졸중 징후일 수 있습니다"
+    ],
+    "seeDoctorSoon": [
+      "이처럼 얼굴에 힘이 빠지면 곧 진료를 받으세요. 72시간 이내에 치료를 시작하면 효과가 더 좋습니다",
+      "3주가 지나도 증상이 나아지지 않으면 다시 진료를 받으세요"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Bell's palsy",
+        "url": "https://www.nhs.uk/conditions/bells-palsy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bell Palsy",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy"
+    }
+  },
+  "type-2-diabetes": {
+    "name": "제2형 당뇨병",
+    "symptomNotes": {
+      "frequent-urination": "소변을 평소보다 자주·많이 봅니다",
+      "itching": "생식기 주변이 가렵거나 칸디다질염 등 곰팡이 감염이 반복됩니다"
+    },
+    "signs": [
+      "항상 피곤하고 소변을 평소보다 많이 보며 늘 목이 마릅니다",
+      "다이어트하지 않았는데 체중이 줄어듭니다",
+      "시야가 흐려지고 상처가 잘 아물지 않으며 성기 주변이 가렵거나 칸디다 감염(아구창·질염)이 반복됩니다",
+      "모든 사람에게 증상이 나타나지는 않으며 서서히 진행하므로 혈당 검사를 해야 알 수 있습니다",
+      "고위험군: 25세 이상의 중국계·남아시아계·아프리카계, 40세 이상의 백인, 부모·형제자매 중 제2형 당뇨병 환자가 있는 경우, 과체중이고 활동량이 적은 경우, 고혈압이 있는 경우"
+    ],
+    "redFlags": [
+      "갈증과 잦은 소변에 더해 의식 혼란, 심한 졸림, 깨워도 일어나지 못하는 경우(제2형 당뇨병에 더 흔한 고삼투압성 고혈당 상태일 수 있음)",
+      "갈증과 잦은 소변에 더해 복통, 메스꺼움·구토, 평소보다 깊고 빠른 호흡, 입에서 과일 냄새나 매니큐어 리무버 같은 냄새가 나는 경우(당뇨병성 케톤산증일 수 있음)",
+      "인슐린 사용 중 혈중 케톤이 3 mmol/L를 넘거나 소변 케톤이 2+ 이상인 경우"
+    ],
+    "seeDoctorSoon": [
+      "본인이나 아이에게 제2형 당뇨병이 의심되거나 고위험군에 해당하는 경우",
+      "인슐린 사용 중 인슐린을 맞아도 혈당이 내려가지 않거나, 혈중 케톤이 0.6~1.5 mmol/L이면서 몸이 안 좋거나, 몸이 괜찮더라도 혈중 케톤이 1.6~3 mmol/L인 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Type 2 diabetes symptoms",
+        "url": "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/"
+      },
+      {
+        "title": "NHS: Diabetic ketoacidosis",
+        "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Complications of Diabetes",
+        "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/acute-complications-of-diabetes-mellitus"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Type 2 Diabetes",
+        "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus",
+      "professional": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/type-2-diabetes-mellitus"
+    }
+  },
+  "hyperthyroidism": {
+    "name": "갑상선기능항진증",
+    "symptomNotes": {
+      "palpitations": "심장이 빠르거나 불규칙하게 뛰며 손 떨림이 동반되는 경우가 많습니다",
+      "sweating": "더위를 많이 타고 땀이 많이 납니다",
+      "weight-loss": "먹는 양은 늘었는데 체중이 줄어듭니다",
+      "fatigue": "항상 피곤하고 근육에 힘이 빠집니다",
+      "poor-sleep": "예민하고 초조하며 잠을 잘 못 잡니다",
+      "neck-swelling": "목 앞쪽이 부어오릅니다",
+      "eye-irritation": "눈이 충혈되고 건조하거나 눈이 돌출됩니다"
+    },
+    "signs": [
+      "가슴 두근거림, 빠르거나 불규칙한 심장 박동, 손 떨림이 나타납니다",
+      "더위를 못 참고 땀을 많이 흘리며 피부가 따뜻합니다",
+      "식사량은 늘었는데 살이 빠집니다. 고령자는 다른 증상 없이 체중 감소, 기운 없음, 말수 감소, 무기력만 나타나는 경우가 많습니다",
+      "초조하고 예민하며 안절부절못하고 잠을 잘 못 자고 감정 기복이 심하면서도 늘 피곤하고 근력이 떨어집니다",
+      "목 앞쪽이 붓고(갑상선종), 눈이 붉거나 건조하고 시력 문제가 생기거나 안구가 돌출될 수 있습니다"
+    ],
+    "redFlags": [
+      "발열, 극심한 기운 빠짐, 안절부절못함과 함께 매우 빠른 맥박이나 불규칙한 심장 박동이 나타나는 경우(갑상선 중독 위기 가능성)",
+      "갑상선기능항진증 환자가 의식이 혼란하거나 정신 상태가 변하거나 혼수상태에 빠진 경우"
+    ],
+    "seeDoctorSoon": [
+      "위의 갑상선기능항진증 증상이나 징후가 하나라도 있는 경우(증상을 미리 적어 가면 진료에 도움이 됩니다)"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Overactive thyroid (hyperthyroidism) symptoms",
+        "url": "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/symptoms/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Hyperthyroidism",
+        "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism",
+      "professional": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hyperthyroidism"
+    }
+  },
+  "iron-deficiency-anaemia": {
+    "name": "철결핍성 빈혈",
+    "symptomNotes": {},
+    "signs": [
+      "피로감, 기운 없음, 숨참, 가슴 두근거림이 나타납니다",
+      "피부가 창백해지고 두통이 생깁니다",
+      "덜 흔한 증상: 이명(귀울림), 미각 변화, 피부 가려움, 혀 통증, 탈모, 삼킴 곤란, 입꼬리 염증, 숟가락 모양 손톱, 얼음·종이처럼 음식이 아닌 것을 먹고 싶은 욕구",
+      "흔한 원인: 생리량 과다, 임신, 위장관 출혈(이부프로펜·아스피린 같은 진통제, 위궤양, 장·식도 염증, 치질, 위장관 종양 등이 원인일 수 있음)"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "철결핍성 빈혈이 의심되는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Iron deficiency anaemia",
+        "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Iron Deficiency Anemia",
+        "url": "https://www.msdmanuals.com/home/blood-disorders/anemia/iron-deficiency-anemia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/blood-disorders/anemia/iron-deficiency-anemia",
+      "professional": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia"
+    }
+  },
+  "acute-otitis-media": {
+    "name": "급성 중이염",
+    "symptomNotes": {
+      "ear-pain": "귀 안쪽 통증과 먹먹한 느낌이 있으며 진물이 나올 수 있습니다. 영유아는 귀를 비비거나 잡아당깁니다",
+      "hearing-loss": "소리가 잘 안 들립니다"
+    },
+    "signs": [
+      "귀 안쪽이 아프고 귀가 먹먹하거나 압박감이 느껴집니다",
+      "열이 나고 소리가 잘 들리지 않습니다",
+      "귀에서 액체나 진물이 흘러나올 수 있습니다",
+      "아기나 어린이는 귀를 비비거나 잡아당기고 일부 소리에 반응하지 않으며 보채고 수유를 거부하거나 걸을 때 자꾸 균형을 잃을 수 있습니다",
+      "감기와 함께 오는 경우가 많으며 어린이에게 가장 흔합니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "전반적으로 몸 상태가 매우 안 좋은 경우",
+      "매우 높은 고열이 나거나 열감과 오한이 나는 경우",
+      "귀 주변이 부은 경우",
+      "귀에서 액체나 진물이 흘러나오는 경우",
+      "청력이 변하거나 갑자기 안 들리는 경우",
+      "메스꺼움, 구토, 어지럼증 또는 매우 심한 목 통증이 동반된 경우",
+      "만 1세 미만 아기가 양쪽 귀 모두 아파하는 경우",
+      "당뇨병, 심장·폐·신장·신경계 질환이 있거나 면역력이 떨어진 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Ear infections",
+        "url": "https://www.nhs.uk/conditions/ear-infections/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Earache",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/earache"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Otitis Media",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/middle-ear-and-tympanic-membrane-disorders/otitis-media-acute"
+    }
+  },
+  "tonsillitis": {
+    "name": "급성 편도염",
+    "symptomNotes": {
+      "sore-throat": "편도가 빨갛게 붓고 고름 반점이나 하얀 막이 생길 수 있습니다",
+      "neck-swelling": "목의 림프절(임파선)이 붓고 아픕니다"
+    },
+    "signs": [
+      "목이 아프고 침이나 음식을 삼키기 어렵습니다",
+      "편도가 빨갛게 붓고 고름 반점이나 하얀 반점이 보일 수 있습니다",
+      "발열, 두통, 기침, 귀 통증, 메스꺼움·구토, 피로감이 동반됩니다",
+      "목 림프절이 붓고 아프며 입 냄새가 날 수 있습니다",
+      "보통 3~4일 안에 좋아지지만 더 오래갈 수도 있습니다"
+    ],
+    "redFlags": [
+      "빠르게 악화되는 매우 심한 목 통증",
+      "입안과 목구멍 안쪽이 부어오름",
+      "말하기 어렵거나 입을 벌릴 수 없거나 삼킬 수 없음",
+      "호흡곤란"
+    ],
+    "seeDoctorSoon": [
+      "편도에 고름 반점이 보이는 경우",
+      "목이 너무 아파 먹거나 마시기 어려운 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tonsillitis",
+        "url": "https://www.nhs.uk/conditions/tonsillitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Tonsillitis",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/tonsillopharyngitis"
+    }
+  },
+  "sinusitis": {
+    "name": "부비동염(축농증)",
+    "symptomNotes": {
+      "face-pain": "볼, 눈 주변, 이마가 누르면 아프며 눕거나 고개를 숙일 때 심해집니다",
+      "nasal-congestion": "누렇거나 초록빛 콧물이 나옵니다",
+      "hearing-loss": "귀가 먹먹하게 꽉 찬 느낌이 듭니다"
+    },
+    "signs": [
+      "볼, 눈 주변, 이마에 통증과 부종이 있으며 누르면 아픕니다",
+      "코가 막히거나 누렇고 초록빛 콧물이 흐르며 냄새를 잘 못 맡습니다",
+      "발열, 두통, 치통, 입 냄새, 기침, 귀 먹먹함이 동반될 수 있습니다",
+      "눕거나 몸을 앞으로 숙이면 두통과 얼굴 통증이 심해질 수 있습니다",
+      "보통 4주 안에 저절로 좋아집니다"
+    ],
+    "redFlags": [
+      "눈 주변이 뚜렷하게 빨갛게 붓거나 시력에 변화가 생긴 경우",
+      "의식 혼란이 동반된 심한 두통"
+    ],
+    "seeDoctorSoon": [
+      "몸 상태가 매우 안 좋은 경우",
+      "진통제가 듣지 않거나 증상이 점점 심해지는 경우",
+      "항암치료 등으로 면역력이 떨어진 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sinusitis (sinus infection)",
+        "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Sinusitis",
+        "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/sinusitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/sinusitis",
+      "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/nose-and-paranasal-sinus-disorders/sinusitis"
+    }
+  },
+  "acute-angle-closure-glaucoma": {
+    "name": "급성 폐쇄각 녹내장",
+    "symptomNotes": {
+      "eye-pain": "갑자기 극심한 눈 통증이 생기며 눈 주변을 누르면 아픕니다",
+      "blurred-vision": "불빛 주위에 무지개빛 달무리가 보이고 시력이 갑자기 떨어질 수 있습니다"
+    },
+    "signs": [
+      "갑자기 극심한 눈 통증과 눈 충혈이 생기며 눈 주변을 누르면 아픕니다",
+      "시야가 흐려지고 밝은 불빛 주위에 무지개빛 고리가 보이며 시력이 갑자기 떨어질 수 있습니다",
+      "두통, 메스꺼움, 구토가 동반됩니다",
+      "즉시 치료하지 않으면 급성 발작 시 2~3시간 안에 시력을 완전히 잃을 수 있습니다",
+      "만성 녹내장은 보통 증상이 없어 정기 안과 검진에서 발견되는 경우가 대부분입니다"
+    ],
+    "redFlags": [
+      "갑작스러운 눈 통증, 눈 충혈, 시야 흐림, 불빛 주위 무지개빛 고리, 두통 또는 메스꺼움·구토(직접 운전해서 병원에 가지 마세요)"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Glaucoma",
+        "url": "https://www.nhs.uk/conditions/glaucoma/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Glaucoma",
+        "url": "https://www.msdmanuals.com/home/eye-disorders/glaucoma/glaucoma"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/eye-disorders/glaucoma/glaucoma",
+      "professional": "https://www.msdmanuals.com/professional/eye-disorders/glaucoma/angle-closure-glaucoma"
+    }
+  },
+  "conjunctivitis": {
+    "name": "결막염(눈병)",
+    "symptomNotes": {
+      "eye-irritation": "눈이 가렵고 눈물이 나며 모래가 들어간 듯 뻑뻑하고 속눈썹에 눈곱이 달라붙습니다"
+    },
+    "signs": [
+      "눈이 충혈되고 화끈거리거나 모래가 들어간 듯 뻑뻑합니다",
+      "속눈썹에 달라붙는 고름 같은 눈곱이 끼고 눈이 가렵고 눈물이 납니다",
+      "보통 양쪽 눈에 모두 생깁니다",
+      "눈 통증은 결막염의 전형적인 증상이 아니므로 눈이 아프다면 더 심각한 안과 질환일 수 있습니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "눈 통증",
+      "빛에 대한 눈부심(광과민)",
+      "선이 구불구불 보이거나 불빛이 번쩍이는 등 시력 변화",
+      "한쪽 또는 양쪽 눈의 심한 충혈",
+      "생후 30일 미만 아기의 눈이 충혈되고 끈적한 눈곱이 끼는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Conjunctivitis",
+        "url": "https://www.nhs.uk/conditions/conjunctivitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Conjunctivitis (Pink Eye)",
+        "url": "https://www.msdmanuals.com/home/eye-disorders/conjunctival-and-scleral-disorders/infectious-conjunctivitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/eye-disorders/conjunctival-and-scleral-disorders/infectious-conjunctivitis",
+      "professional": "https://www.msdmanuals.com/professional/eye-disorders/conjunctival-and-scleral-disorders/overview-of-conjunctivitis"
+    }
+  },
+  "dysmenorrhea": {
+    "name": "생리통(월경곤란증)",
+    "symptomNotes": {
+      "menstrual-pain": "생리 전후로 아랫배가 쥐어짜듯 파도처럼 아프며 날카롭거나 둔할 수 있고 보통 3일을 넘지 않습니다",
+      "low-back-pain": "허리와 허벅지로 퍼질 수 있습니다"
+    },
+    "signs": [
+      "생리가 시작되거나 시작 직전에 아랫배가 아픕니다",
+      "아랫배가 파도처럼 쥐어짜듯 아프며 허리와 허벅지로 퍼질 수 있습니다",
+      "날카로운 통증일 수도 있고 둔한 통증일 수도 있습니다",
+      "보통 3일을 넘지 않지만 일상생활에 지장을 줄 수 있습니다",
+      "자궁내막증, 자궁선근증, 자궁근종, 골반염, 자궁 내 피임장치(루프, 특히 삽입 후 첫 3~6개월)도 생리통을 유발할 수 있습니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "골반 통증이나 생리통이 매우 심하거나 평소보다 악화되었고 진통제가 듣지 않는 경우",
+      "생리통이 점점 심해지거나 생리량이 늘거나 주기가 불규칙해진 경우",
+      "생리 기간이 아닌데 출혈이 있는 경우",
+      "배가 부풀거나 식욕이 떨어지거나 이유 없이 체중이 줄어든 경우",
+      "성관계 시, 소변 볼 때 또는 대변 볼 때 통증이 있는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Period pain",
+        "url": "https://www.nhs.uk/conditions/period-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Period Pain",
+        "url": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-uterine-bleeding/menstrual-cramps"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-uterine-bleeding/menstrual-cramps",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea"
+    }
+  },
+  "obstructive-sleep-apnoea": {
+    "name": "폐쇄성 수면 무호흡증",
+    "symptomNotes": {
+      "snoring": "코골이가 매우 심하고 자는 동안 숨이 멈췄다 다시 쉬기를 반복하며 헐떡이거나 숨 막혀 깹니다",
+      "poor-sleep": "밤에 자주 깨지만 본인은 모르는 경우가 많습니다",
+      "headache": "아침에 일어날 때 두통이 있습니다"
+    },
+    "signs": [
+      "자는 동안 숨이 멈췄다 다시 쉬기를 반복하며 헐떡이거나 코를 크게 골며 숨이 막혀 깹니다",
+      "코골이가 매우 심하고 밤에 자주 깹니다",
+      "낮에 심하게 졸리고 집중하기 어렵고 감정 기복이 생기며 아침에 두통이 나타납니다",
+      "밤에 여러 번 깼다는 사실을 본인은 모르고 함께 자는 사람이 먼저 알아차리는 경우가 많습니다",
+      "과체중, 목둘레가 굵은 경우, 고령, 가족력, 음주, 흡연, 편도나 아데노이드 비대, 천장을 보고 누워 자는 습관이 있으면 더 흔합니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "자는 동안 숨이 멈췄다 다시 쉬거나 헐떡이고 숨 막히는 소리를 내는 경우(자는 모습을 본 가족과 함께 진료받으면 도움이 됩니다)",
+      "낮에 항상 심하게 졸린 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sleep apnoea",
+        "url": "https://www.nhs.uk/conditions/sleep-apnoea/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Sleep Apnea",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea-osa"
+    }
+  },
+  "back-muscle-strain": {
+    "name": "등 근육 염좌",
+    "symptomNotes": {
+      "upper-back-pain": "날개뼈 사이나 등 가운데가 아프며 뻣뻣함이 동반되는 경우가 많습니다",
+      "stiffness": "등이 뻣뻣하고 근육이 뭉치거나 경련이 일어납니다"
+    },
+    "signs": [
+      "등 통증은 매우 흔하며 대표적인 원인 중 하나는 근육이 늘어나거나 삐끗하는 부상입니다",
+      "등이 뻣뻣하거나 근육 경련, 부종이 동반될 수 있습니다",
+      "뚜렷한 원인을 못 찾는 경우도 많으며 보통 몇 주 안에 저절로 좋아지지만 더 오래가거나 반복되기도 합니다"
+    ],
+    "redFlags": [
+      "양쪽 다리의 통증, 저림, 힘 빠짐, 감각 저하가 동반된 등·허리 통증",
+      "생식기나 항문 주변의 감각이 없는 경우",
+      "소변 보기 어렵거나 소변·대변을 참지 못하는 등 배뇨·배변 습관의 변화",
+      "성관계 시 음경이나 질의 감각 변화, 또는 갑작스러운 발기 불능이나 오르가슴 도달 불가",
+      "가슴 통증이 동반된 등 통증",
+      "교통사고 같은 큰 사고 이후 시작된 등 통증"
+    ],
+    "seeDoctorSoon": [
+      "발열, 열감과 오한, 전반적인 몸살 기운이 동반된 등 통증",
+      "갑자기 극심하게 시작되거나 빠르게 악화되는 등 통증",
+      "어깨 사이 등 위쪽의 통증: 이 부위 통증은 근육 외 다른 원인이 없는지 의사의 확인이 필요합니다",
+      "이유 없는 체중 감소, 등의 멍울, 등 모양 변화",
+      "쉬어도 나아지지 않거나 밤에 더 심한 통증, 재채기·기침·배변 시 심해지는 통증",
+      "몇 주간 집에서 관리해도 나아지지 않거나 일상생활에 지장이 있는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "ankylosing-spondylitis": {
+    "name": "강직성 척추염(축성 척추관절염)",
+    "symptomNotes": {
+      "low-back-pain": "아침과 밤에 더 심해 잠에서 깰 수 있으며, 쉬면 나아지지 않고 움직이고 운동하면 덜해집니다",
+      "stiffness": "허리와 등이 뻣뻣하며 아침에 가장 심합니다",
+      "leg-pain": "엉덩이 주변에 통증이 나타납니다",
+      "foot-pain": "발뒤꿈치 아래나 뒤쪽(아킬레스건)이 아픕니다",
+      "joint-pain": "고관절과 무릎 같은 관절이 아프고 붓고 열감이 있으며 움직일 때 아픕니다",
+      "chest-pain": "갈비뼈와 가슴뼈가 만나는 부위가 아파 심호흡하기 어려울 수 있습니다",
+      "fatigue": "극심한 피로감이 나타납니다",
+      "red-eye": "눈 앞쪽이 빨갛게 충혈되고 붓습니다(홍채염)",
+      "knee-pain": "무릎이 아프고 붓고 열감이 있을 수 있습니다",
+      "heel-pain": "발뒤꿈치 아래나 뒤쪽(아킬레스건)이 아픕니다"
+    },
+    "signs": [
+      "보통 만 18세에서 40세 사이에 시작됩니다",
+      "증상이 수개월에서 수년에 걸쳐 서서히 진행되며 좋아졌다 나빠졌다 할 수 있고, 호전되는 사람도 있지만 악화되는 사람도 있습니다",
+      "허리 통증과 뻣뻣함이 주된 증상이며, 고관절·무릎 같은 관절과 발뒤꿈치·앞가슴처럼 힘줄이 뼈에 붙는 부위도 침범할 수 있습니다",
+      "홍채염, 건선, 염증성 장질환이 함께 나타나는 경우가 많습니다",
+      "정확한 원인은 밝혀지지 않았으나 HLA-B27 유전자 변이와 관련이 있습니다",
+      "심하면 척추가 굳어 뻣뻣해지고 골다공증과 척추 골절이 뒤따를 수 있습니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "사라지지 않거나 계속 재발하는 허리 통증과 뻣뻣함, 특히 아침에 심하고 운동하면 나아지는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Ankylosing spondylitis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
+      },
+      {
+        "title": "NHS: Ankylosing spondylitis – Symptoms",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/"
+      },
+      {
+        "title": "NHS: Ankylosing spondylitis – Diagnosis",
+        "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/diagnosis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/ankylosing-spondylitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/ankylosing-spondylitis"
+    }
+  },
+  "osteoporotic-vertebral-fracture": {
+    "name": "골다공증성 척추 압박골절",
+    "symptomNotes": {
+      "upper-back-pain": "등 가운데 통증이 몇 주가 지나도 나아지지 않습니다",
+      "low-back-pain": "허리 통증이 몇 주가 지나도 나아지지 않습니다"
+    },
+    "signs": [
+      "골다공증은 뼈를 약하게 만들어 가벼운 넘어짐이나 충격에도 골절이 생기게 하며, 이것이 골다공증의 첫 신호인 경우가 많습니다",
+      "척추뼈에 작은 골절이 생기면 등·허리 통증, 등이 굽고 구부정해짐, 키가 줄어드는 증상이 나타날 수 있습니다",
+      "골다공증이 있어도 증상이 전혀 없는 사람이 많습니다",
+      "고령자, 폐경 후 여성, 부모가 골다공증을 앓은 경우, 스테로이드 약을 오래 복용하는 사람, 흡연자, 과음하는 사람, 저체중이거나 칼슘·비타민 D가 부족한 사람에게 더 잘 생깁니다"
+    ],
+    "redFlags": [
+      "넘어지거나 다친 뒤 생긴 심한 통증",
+      "양쪽 다리의 통증·저림·힘 빠짐·감각 저하나 배뇨·배변 습관 변화가 동반된 등·허리 통증"
+    ],
+    "seeDoctorSoon": [
+      "최근 넘어지거나 다친 뒤 통증이 나아지지 않는 경우",
+      "몇 주가 지나도 좋아지지 않는 등·허리 통증",
+      "척추가 휘거나 등이 구부정해지거나 키가 줄어든 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Osteoporosis",
+        "url": "https://www.nhs.uk/conditions/osteoporosis/"
+      },
+      {
+        "title": "NHS: Back pain",
+        "url": "https://www.nhs.uk/conditions/back-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/fractures/compression-fractures-of-the-spine",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/vertebral-compression-fractures"
+    }
+  },
+  "intercostal-neuralgia": {
+    "name": "늑간신경통",
+    "symptomNotes": {
+      "skin-band-pain": "갈비뼈를 따라 가슴이나 배를 감싸는 띠 모양으로 통증이 나타납니다",
+      "chest-pain": "한쪽 가슴벽이 아프며 기침, 재채기, 숨 쉴 때 더 아픕니다",
+      "upper-back-pain": "등이나 날개뼈 부위에서도 통증이 느껴질 수 있습니다",
+      "numbness": "아픈 피부 부위가 저리거나 감각이 무뎌집니다"
+    },
+    "signs": [
+      "갈비뼈 사이 신경이 다치거나 자극받아 생기는 통증으로, 가슴이나 배를 감싸는 띠 모양으로 나타나는 경우가 많습니다",
+      "날카롭거나 쑤시거나 화끈거리거나 찌르는 듯하고 갈비뼈를 따라 퍼지며, 계속 이어지거나 생겼다 사라졌다 합니다",
+      "기침, 재채기, 뛰기, 호흡할 때 더 아픕니다",
+      "흔한 원인: 가슴 수술, 대상포진, 외상, 흉관 삽입, 유방 수술. 임신, 신경 압박, 감염, 염증도 원인이 될 수 있습니다",
+      "원인이 된 질환이 나은 뒤에도 통증이 오래 남을 수 있습니다"
+    ],
+    "redFlags": [
+      "가슴이나 등 위쪽 통증과 함께 갑작스러운 호흡곤란, 매우 빠른 심장 박동, 실신이 동반된 경우: 폐 혈관에 혈전이 막힌 폐색전증일 수 있습니다"
+    ],
+    "seeDoctorSoon": [
+      "처음 겪는 가슴 통증: 먼저 의사의 진료를 받아 심장과 폐 질환을 배제하세요",
+      "아픈 쪽 피부에 발진이나 물집이 올라온 경우: 대상포진일 수 있으므로 빨리 진료받을수록 좋습니다"
+    ],
+    "sources": [
+      {
+        "title": "WebMD: What to Know About Intercostal Neuralgia",
+        "url": "https://www.webmd.com/pain-management/what-to-know-intercostal-neuralgia"
+      },
+      {
+        "title": "NHS: Pulmonary embolism",
+        "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "torticollis": {
+    "name": "급성 사경(목 담 결림)",
+    "symptomNotes": {
+      "neck-pain": "목이 아프고 고개를 돌리기 어렵습니다",
+      "stiffness": "목이 뻣뻣해지며 고개가 한쪽으로 기울 수 있습니다",
+      "headache": "두통이 함께 나타날 수 있습니다"
+    },
+    "signs": [
+      "목 근육에 경련이 일어나 통증과 뻣뻣함이 생기며 고개가 한쪽으로 당겨질 수 있습니다",
+      "흔한 원인: 자는 동안 불편한 자세로 목이 굳었거나 비행기 탑승처럼 오래 어색한 자세로 앉아 있었거나 가벼운 목 근육 염좌",
+      "젊은 사람에게 흔하며 대개 이전의 목 부상과는 관련이 없습니다",
+      "보통 7~10일 안에 좋아집니다"
+    ],
+    "redFlags": [
+      "발열이 있거나 목 통증, 삼킴 곤란, 평소보다 심한 침 흘림이 동반된 경우",
+      "호흡곤란"
+    ],
+    "seeDoctorSoon": [
+      "시력 변화",
+      "저림, 따끔거림, 팔이 차가워짐, 힘 빠짐 등 팔다리의 감각이나 움직임 변화",
+      "통증이 심해지거나 7~10일이 지나도 나아지지 않는 경우",
+      "진통제가 듣지 않는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Neck pain",
+        "url": "https://www.nhs.uk/conditions/neck-pain/"
+      },
+      {
+        "title": "healthdirect (Australia): Torticollis",
+        "url": "https://www.healthdirect.gov.au/torticollis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/neck-pain",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/overview-of-neck-and-back-pain"
+    }
+  },
+  "coccydynia": {
+    "name": "꼬리뼈 통증(미골통)",
+    "symptomNotes": {
+      "tailbone-pain": "엉덩이 바로 위 척추 끝부분이 아프고 누르면 아픕니다. 앉아 있거나 앉고 일어설 때, 허리를 숙이거나 대변 볼 때 더 아픕니다"
+    },
+    "signs": [
+      "보통 둔하고 쑤시는 통증이며 가끔 날카로운 통증이 옵니다",
+      "앉아 있거나 앉고 일어설 때, 앞으로 숙이거나 대변 볼 때 심해지며 수면과 일상생활이 불편해질 수 있습니다",
+      "흔한 원인: 임신과 출산, 엉덩방아를 찧으며 꼬리뼈를 다침, 장시간 운전이나 자전거 타기, 나쁜 자세, 과체중이나 저체중, 관절의 과도한 이완이나 경직. 원인을 못 찾는 경우도 있습니다",
+      "몇 주 안에 좋아질 수 있지만 더 오래가기도 합니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "몇 주간 집에서 관리해도 나아지지 않는 경우",
+      "통증 때문에 일상생활이 어려운 경우",
+      "고열과 함께 꼬리뼈 통증 및 복통·허리 통증 등 다른 부위 통증이 동반된 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Tailbone (coccyx) pain",
+        "url": "https://www.nhs.uk/conditions/tailbone-coccyx-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/coccyx-disorders/coccygeal-area-pain"
+    }
+  },
+  "pulmonary-embolism": {
+    "name": "폐색전증",
+    "symptomNotes": {
+      "shortness-of-breath": "갑작스러운 호흡곤란이 나타납니다",
+      "chest-pain": "숨을 들이쉴 때 더 아픕니다",
+      "upper-back-pain": "등 위쪽 통증이 나타납니다",
+      "cough": "기침할 때 피가 섞여 나옵니다",
+      "palpitations": "심장이 매우 빠르게 뜁니다",
+      "leg-swelling": "한쪽 다리(주로 종아리)가 아프고 부으며 피부가 빨갛거나 푸르스름·어둡게 변합니다(다리 혈전 징후)"
+    },
+    "signs": [
+      "보통 다리에 생긴 혈전(심부정맥혈전증)이 떨어져 나가 폐 혈관을 막으면서 발생합니다",
+      "다른 질환으로 입원 중이거나 비행기·기차·자동차로 4시간 이상 움직이지 않고 앉아 이동한 사람은 다리 혈전이 생길 위험이 높습니다",
+      "조기에 발견해 치료하면 대부분 완전히 회복하며, 최소 3개월 이상 항응고제 치료를 받습니다"
+    ],
+    "redFlags": [
+      "갑작스러운 호흡곤란",
+      "가슴이나 등 위쪽 통증",
+      "매우 빠른 심장 박동",
+      "실신(기절)"
+    ],
+    "seeDoctorSoon": [
+      "기침할 때 피가 섞여 나오는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pulmonary embolism",
+        "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pulmonary-embolism/pulmonary-embolism-pe",
+      "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/pulmonary-embolism/pulmonary-embolism-pe"
+    }
+  },
+  "mastitis": {
+    "name": "유선염",
+    "symptomNotes": {
+      "breast-pain": "한쪽 유방의 일부가 빨갛게 붓고 뜨겁고 아프며 쐐기 모양의 멍울이 만져지기도 하고 화끈거릴 수 있습니다",
+      "fever": "고열이 나거나 덥고 추우며 오한이 납니다",
+      "body-aches": "독감처럼 온몸이 쑤십니다",
+      "red-swollen-skin": "유방 피부 일부가 빨갛게 붓고 뜨겁습니다"
+    },
+    "signs": [
+      "모유 수유 중인 여성에게 가장 흔하며 주로 젖이 고여서 생깁니다. 수유하지 않는 여성이나 남성에게도 생길 수 있습니다",
+      "보통 한쪽 유방에 생기며 증상이 빠르게 나타나는 경우가 많습니다",
+      "피부색이 어두우면 붉은 기가 잘 보이지 않을 수 있습니다",
+      "유두에서 하얗거나 피가 섞인 분비물이 나올 수 있습니다",
+      "흡연, 유두 손상(피어싱·습진), 유방 보형물, 당뇨병 등으로 인한 면역 저하, 유두 주변 면도나 제모가 위험을 높입니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "몸 상태가 매우 안 좋은 경우",
+      "증상이 빠르게 악화되는 경우",
+      "집에서 대처한 지 12~24시간이 지나도 좋아지기 시작하지 않는 경우",
+      "항생제를 시작한 지 48시간이 지나도 좋아지기 시작하지 않는 경우",
+      "모유 수유 중이 아닌데 유선염이 생긴 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Mastitis",
+        "url": "https://www.nhs.uk/conditions/mastitis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/postpartum-care/mastitis",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/mastitis"
+    }
+  },
+  "breast-pain": {
+    "name": "유방 통증(유방통)",
+    "symptomNotes": {
+      "breast-pain": "한쪽 또는 양쪽 유방이 무겁고 둔하거나 쑤시며 겨드랑이로 퍼지기도 합니다"
+    },
+    "signs": [
+      "생리와 관련된 유방 통증은 생리 최대 2주 전부터 시작해 점점 심해지다 생리가 끝나면 사라지며, 양쪽 유방 모두에 나타나 겨드랑이로 퍼지는 경우가 많습니다",
+      "기타 원인: 목·어깨·등의 염좌가 유방 통증으로 느껴짐, 피임약·호르몬 대체요법·일부 항우울제, 유선염이나 유방 농양, 임신, 폐경기 호르몬 변화, 맞지 않는 브래지어",
+      "다른 증상 없이 유방 통증만 있는 경우는 유방암 징후일 가능성이 낮습니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "매우 높은 고열이나 덥고 추우며 오한이 동반된 유방 통증",
+      "유방 일부가 뜨겁고 붓거나 색이 변함(붉거나 어두워짐)",
+      "멍울, 부종, 유두 변화 또는 유방 피부 함몰(보조개처럼 패임)",
+      "통증이 나아지지 않거나 진통제가 듣지 않는 경우",
+      "유방암 가족력이 있는 경우",
+      "처음 생겼거나 이전과 양상이 다른 통증"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Breast pain",
+        "url": "https://www.nhs.uk/conditions/breast-pain/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/breast-disorders/breast-pain",
+      "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/breast-disorders/mastalgia-breast-pain"
+    }
+  },
+  "subarachnoid-haemorrhage": {
+    "name": "지주막하 출혈",
+    "symptomNotes": {
+      "headache": "가라앉지 않고 갑자기 찾아오는 극심한 두통(벼락 두통)이 나타납니다",
+      "neck-pain": "목 통증이 나타납니다",
+      "stiffness": "목이 뻣뻣해집니다",
+      "confusion": "의식 혼란이나 심한 졸림이 나타납니다",
+      "facial-droop": "한쪽 얼굴에 힘이 빠지거나 처져 웃지 못합니다",
+      "slurred-speech": "말하기 어렵거나 단어를 떠올리기 힘듭니다",
+      "weakness": "한쪽 팔이나 몸 한쪽에 힘이 빠집니다",
+      "blurred-vision": "한쪽 또는 양쪽 눈의 시야가 흐려지거나 안 보입니다"
+    },
+    "signs": [
+      "드문 유형의 뇌졸중으로, 뇌 표면의 혈관이 터져 뇌 주변 공간으로 출혈이 일어나 생명을 위협할 수 있습니다",
+      "가장 흔한 원인은 뇌동맥류(뇌혈관 벽이 부풀어 오른 곳) 파열이며, 심한 머리 외상이나 뇌혈관 기형도 원인이 됩니다. 동맥류 가족력이 있으면 위험이 높아집니다",
+      "언제든 발생할 수 있지만 기침하거나 화장실에서 힘을 줄 때, 무거운 것을 들 때, 성관계 중에 더 잘 발생합니다",
+      "눈부심(광과민), 경련 또는 조절되지 않는 떨림이 동반될 수 있습니다",
+      "회복에 몇 달에서 몇 년이 걸릴 수 있으며 일부는 신체적·정신적 후유증이 남습니다"
+    ],
+    "redFlags": [
+      "사라지지 않는 갑작스럽고 극심한 두통",
+      "한쪽 얼굴에 힘이 빠지거나 처져 웃지 못함",
+      "한쪽 팔이나 몸 한쪽의 힘 빠짐·감각 저하, 또는 양팔을 모두 들어 유지하지 못함",
+      "말하기 어려움, 의식 혼란 또는 단어 찾기 어려움",
+      "한쪽 또는 양쪽 눈의 시야 흐림이나 시력 상실"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Subarachnoid haemorrhage",
+        "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/subarachnoid-hemorrhage",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage"
+    }
+  },
+  "gastroenteritis": {
+    "name": "급성 위장염(장염)",
+    "symptomNotes": {
+      "diarrhea": "묽거나 물 같은 설사가 나오며 보통 5~7일 안에 멈춥니다",
+      "nausea-vomiting": "구토는 보통 1~2일 안에 멈춥니다",
+      "periumbilical-pain": "배 통증이 나타납니다",
+      "epigastric-pain": "배 통증이 나타납니다",
+      "thirst": "설사와 구토로 탈수가 생겨 갈증이 나고 소변량이 줄어듭니다"
+    },
+    "signs": [
+      "주로 바이러스·세균에 의한 장염이나 상한 음식(식중독) 때문에 생깁니다",
+      "식중독은 보통 문제 음식을 먹은 지 몇 시간에서 며칠 뒤에 시작되며, 드물게 몇 주 뒤에 나타나기도 합니다",
+      "설사, 메스꺼움·구토가 주된 증상이며 복통, 고열, 전반적인 몸살 기운이 동반되기도 합니다",
+      "설사는 보통 5~7일, 구토는 1~2일 안에 멈춥니다",
+      "수분을 충분히 마시고 속이 울렁거리면 조금씩 나누어 마시세요. 먹을 수 있을 때 식사를 시작하되 처음에는 기름지거나 매운 음식을 피하세요",
+      "전염성이 강하므로 비누와 물로 손을 자주 씻고, 설사와 구토가 완전히 멈춘 뒤 2일이 지날 때까지 직장이나 학교에 가지 마세요"
+    ],
+    "redFlags": [
+      "피를 토하거나 커피 찌꺼기 같은 구토",
+      "초록색 구토",
+      "독성 물질을 삼켰을 가능성이 있는 경우",
+      "목이 뻣뻣하고 밝은 빛을 볼 때 눈이 아픔",
+      "갑작스럽고 심한 두통",
+      "갑작스럽고 심한 복통",
+      "피부, 입술, 혀가 파랗거나 회색빛이거나 창백하고 얼룩덜룩함",
+      "심한 호흡곤란 또는 빠르고 얕은 호흡",
+      "의식 혼란 또는 평소와 다르게 반응하지 않음"
+    ],
+    "seeDoctorSoon": [
+      "구토가 계속되어 수분을 전혀 넘기지 못하는 경우",
+      "피가 섞인 설사 또는 항문 출혈",
+      "설사가 7일 넘게 이어지거나 구토가 2일 넘게 이어지는 경우",
+      "경구 수액제(전해질 보충액)를 마셔도 탈수 증상이 계속되는 경우",
+      "만 5세 미만 어린이에게 기저귀가 덜 젖는 등 탈수 징후가 있는 경우",
+      "생후 12개월 미만 아기의 상태가 걱정되거나 아픈 동안 모유·분유 수유를 멈춘 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diarrhoea and vomiting",
+        "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
+      },
+      {
+        "title": "NHS: Food poisoning",
+        "url": "https://www.nhs.uk/conditions/food-poisoning/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Gastroenteritis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis",
+      "professional": null
+    }
+  },
+  "constipation": {
+    "name": "변비",
+    "symptomNotes": {
+      "constipation": "일주일에 대변을 3회 미만 보거나, 건조하고 딱딱하거나 덩어리진 변 때문에 힘을 많이 줘야 합니다",
+      "bloating": "배가 더부룩하고 가스가 찹니다",
+      "lower-abdominal-pain": "배 통증이 나타납니다",
+      "nausea-vomiting": "속이 메스껍습니다",
+      "confusion": "고령자나 치매 환자는 통증을 말로 표현하지 못하고 의식 혼란이나 행동 변화만 나타날 수 있습니다",
+      "llq-pain": "복통이나 복부 팽만감이 동반될 수 있으며 때로 왼쪽 아랫배가 아픕니다"
+    },
+    "signs": [
+      "최근 일주일간 배변 횟수가 3회 미만이거나 평소보다 덜 봅니다",
+      "변이 비정상적으로 크거나 작고 건조하며 딱딱하거나 덩어리져 있습니다",
+      "대변 볼 때 힘을 많이 주거나 아프고 덜 본 듯한 잔변감이 남습니다",
+      "복통, 복부 팽만감, 메스꺼움이 동반됩니다",
+      "흔한 원인: 식이섬유 부족, 수분 섭취 부족, 오래 앉아 있거나 누워 지냄, 변의를 참음, 식단이나 생활 습관 변화, 일부 약물, 스트레스·불안·우울",
+      "임신 중·출산 후와 65세 이상에서 더 흔하며, 드물게 게실 질환이나 대장암이 원인일 수 있습니다",
+      "변비가 오래되면 직장에 단단한 변이 쌓여 그 틈으로 묽은 변이 새어 나오는 증상이 흔히 생깁니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "치료해도 나아지지 않거나 변비가 자주 반복되는 경우",
+      "배가 자주 더부룩하게 부푸는 경우",
+      "대변에 피가 섞여 나오는 경우",
+      "이유 없이 체중이 줄어드는 경우",
+      "변비와 함께 항상 피곤한 경우",
+      "마약성(오피오이드) 진통제처럼 복용 중인 약 때문에 변비가 생긴 경우",
+      "배변 습관이 갑자기 바뀐 경우",
+      "복통이 동반된 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Constipation",
+        "url": "https://www.nhs.uk/conditions/constipation/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Constipation in Adults",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/constipation"
+    }
+  },
+  "diverticulitis": {
+    "name": "게실염",
+    "symptomNotes": {
+      "lower-abdominal-pain": "주로 왼쪽 아랫배에 심하고 지속적인 통증이 생기며, 드물게 오른쪽이 아프기도 합니다",
+      "fever": "고열이 나거나 덥고 추우며 오한이 납니다",
+      "gi-bleeding": "항문 출혈이 있거나 대변에 피·점액이 섞여 나옵니다",
+      "llq-pain": "서구권에서는 주로 왼쪽 아랫배에 나타나며, 염증이 생기면 발열과 함께 심하고 지속적인 통증이 옵니다",
+      "rlq-pain": "아시아인에서는 오른쪽 아랫배에 나타나는 경우가 많으며, 염증이 생기면 발열과 함께 심하고 지속적인 통증이 옵니다"
+    },
+    "signs": [
+      "나이가 들면서 많은 사람의 대장 벽에 게실이라는 작은 주머니가 생기며 대부분은 증상이 없습니다",
+      "증상이 나타나면 게실 질환이라 하며 주로 왼쪽 아랫배 통증이 식사 후 심해지고 배변이나 방귀 후 덜해집니다",
+      "주머니에 염증이나 감염이 생기면 게실염이 되며, 통증이 더 심하고 지속적이며 고열이 동반되는 경우가 많습니다",
+      "변비, 설사, 복부 팽만감, 대변의 피나 점액이 동반됩니다",
+      "증상이 과민성 대장증후군(IBS)과 비슷할 수 있습니다",
+      "드물게 고름집(농양), 장폐색 또는 장 천공(구멍)으로 이어질 수 있습니다"
+    ],
+    "redFlags": [
+      "구토, 배 부풀어 오름, 대변이나 방귀가 전혀 나오지 않음이 동반된 극심한 복통",
+      "항문에서의 많은 출혈",
+      "의식 혼란, 창백하거나 얼룩덜룩한 피부, 매우 높거나 낮은 체온, 빠른 호흡(패혈증 가능성)"
+    ],
+    "seeDoctorSoon": [
+      "대변에 피나 점액이 섞여 나오는 경우",
+      "점점 심해지거나 사라지지 않는 복통",
+      "고열이 나거나 덥고 추우며 오한이 나는 경우",
+      "구토가 반복되어 수분을 섭취하지 못하는 경우",
+      "설사가 7일 넘게 이어지거나 구토가 2일 넘게 이어지는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Diverticular disease and diverticulitis",
+        "url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Diverticulitis",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/diverticular-disease/colonic-diverticulitis"
+    }
+  },
+  "ruptured-spleen": {
+    "name": "비장 파열",
+    "symptomNotes": {
+      "luq-pain": "왼쪽 갈비뼈 뒤쪽이 아프고 누르면 더 아픕니다",
+      "shoulder-pain": "통증이 왼쪽 어깨 끝이나 왼쪽 가슴으로 퍼질 수 있으며 숨을 들이쉴 때 심해집니다",
+      "dizziness": "내부 출혈과 저혈압으로 어지럼증이 생깁니다",
+      "palpitations": "심장이 빠르게 뜁니다",
+      "fainting": "쓰러질 것 같은 느낌이 듭니다",
+      "confusion": "의식 혼란, 안절부절못함, 불안감이 나타납니다",
+      "nausea-vomiting": "속이 메스껍습니다"
+    },
+    "signs": [
+      "비장은 왼쪽 윗배 갈비뼈 뒤쪽에 있으며, 파열의 가장 흔한 원인은 교통사고, 스포츠 충격, 폭행, 갈비뼈 골절 같은 외상입니다",
+      "비장은 다친 직후 터질 수도 있고 며칠 또는 몇 주 뒤에 터질 수도 있습니다",
+      "전염성 단핵구증, 말라리아, 림프종 등으로 비장이 커져 있으면 더 쉽게 파열되며 드물게 외상 없이도 터질 수 있습니다",
+      "왼쪽 갈비뼈 뒤쪽에 통증과 압통이 있고, 통증이 왼쪽 어깨 끝이나 왼쪽 가슴으로 퍼지며 숨을 들이쉴 때 심해질 수 있습니다",
+      "내부 출혈로 어지럼증, 빠른 심장 박동, 창백한 피부, 안절부절못함·의식 혼란, 메스꺼움, 시야 흐림이 나타날 수 있습니다",
+      "같은 사고로 생긴 갈비뼈 골절 등 다른 부상 때문에 통증의 원인을 구분하기 어려울 수 있습니다",
+      "생명을 위협하는 내부 출혈을 일으킬 수 있어 응급 치료가 필요합니다. 일부 파열은 수술 없이 치료하거나 출혈을 막는 시술을 하며, 지혈이 안 되면 비장을 절제합니다"
+    ],
+    "redFlags": [
+      "배를 다친 뒤 왼쪽 윗배나 왼쪽 갈비뼈 뒤쪽에 생긴 심한 통증(다친 지 며칠 또는 몇 주가 지났더라도)",
+      "왼쪽 윗배 통증이나 최근 복부 외상과 함께 왼쪽 어깨 끝이나 왼쪽 가슴 통증이 있는 경우",
+      "복부 외상 후 어지럼증, 빠른 심장 박동, 창백한 피부, 쓰러질 것 같은 느낌, 의식 혼란이 나타나는 경우",
+      "전염성 단핵구증 등으로 비장이 커져 있는 사람에게 갑자기 왼쪽 윗배 통증이 생긴 경우"
+    ],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS: Spleen problems and spleen removal",
+        "url": "https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/"
+      },
+      {
+        "title": "Cleveland Clinic: Ruptured Spleen",
+        "url": "https://my.clevelandclinic.org/health/diseases/17953-ruptured-spleen"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Spleen Injury",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/abdominal-trauma/splenic-injury"
+    }
+  },
+  "functional-dyspepsia": {
+    "name": "기능성 소화불량",
+    "symptomNotes": {
+      "epigastric-pain": "주로 음식이나 음료를 먹은 뒤 윗배에 통증, 화끈거림, 불편감이 나타납니다",
+      "bloating": "몇 숟가락만 먹어도 금방 배가 부르거나 적은 식사 뒤에도 불편할 정도로 배부르며, 더부룩하고 트림이 납니다",
+      "nausea-vomiting": "속이 메스껍습니다",
+      "heartburn": "속쓰림이 함께 나타날 수 있지만 속쓰림과 소화불량은 서로 다른 문제입니다"
+    },
+    "signs": [
+      "윗배 통증·화끈거림·불편감, 식사 중 조기 포만감이나 식후 불편한 포만감, 복부 팽만감, 메스꺼움, 트림이 나타납니다",
+      "증상은 대개 먹거나 마신 뒤에 나타나며 계속 재발합니다",
+      "위내시경 같은 검사에서 궤양, 염증 등 다른 원인이 발견되지 않을 때 기능성이라고 부르며, 위장과 뇌의 상호작용 문제로 봅니다",
+      "위염·위궤양과의 차이: 위염과 궤양은 내시경에서 위 점막 염증이나 궤양이 보이며 헬리코박터균이나 이부프로펜 같은 진통제가 원인인 경우가 많지만, 기능성 소화불량에서는 이런 검사에서 이상이 나오지 않습니다",
+      "증상 유발 요인: 커피, 술, 초콜릿, 기름지거나 매운 음식, 불안·우울, 이부프로펜·아스피린 같은 진통제",
+      "과체중, 흡연, 임신 중일 때 소화불량이 더 잘 생깁니다"
+    ],
+    "redFlags": [
+      "가슴, 턱, 목 또는 팔의 통증",
+      "숨참",
+      "피를 토함",
+      "검고 끈적한 대변(흑색변)",
+      "심하고 지속적인 복통"
+    ],
+    "seeDoctorSoon": [
+      "계속 반복되는 소화불량 또는 심한 통증",
+      "삼킴 곤란 또는 삼킬 때 통증",
+      "반복되는 구토",
+      "이유 없는 체중 감소 또는 식욕 저하",
+      "오래가는 복부 팽만감 또는 배가 부풀어 오름",
+      "피부나 눈 흰자가 노래짐(황달)",
+      "철결핍성 빈혈",
+      "배에 덩어리가 있는 느낌"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Indigestion",
+        "url": "https://www.nhs.uk/conditions/indigestion/"
+      },
+      {
+        "title": "NIDDK: Symptoms & Causes of Indigestion",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Indigestion",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/dyspepsia"
+    }
+  },
+  "acute-hepatitis": {
+    "name": "급성 바이러스성 간염",
+    "symptomNotes": {
+      "jaundice": "피부와 눈 흰자가 노래집니다",
+      "urine-change": "소변이 진한 갈색으로 변합니다",
+      "body-aches": "독감처럼 근육이 쑤십니다",
+      "ruq-pain": "윗배에 통증이 나타납니다",
+      "itching": "피부가 가렵고 때로 두드러기 같은 발진이 올라옵니다",
+      "diarrhea": "설사나 변비가 나타납니다"
+    },
+    "signs": [
+      "처음에는 고열, 피로감, 두통, 근육통 등 독감처럼 느껴질 수 있습니다",
+      "메스꺼움·구토, 윗배 통증, 설사 또는 변비가 나타납니다",
+      "피부와 눈 흰자가 노래지고 소변 색이 진해지며 대변이 옅은 노란색이나 회색으로 변하고 피부가 가렵습니다",
+      "많은 사람, 특히 어린이는 증상이 가볍거나 전혀 없을 수 있습니다",
+      "A형 간염은 대변을 통해 전파됩니다(오염된 물, 오염된 물로 씻거나 키운 음식, 감염자가 다룬 음식, 밀접 접촉). 보통 3~6개월 안에 저절로 회복됩니다",
+      "B형 간염은 혈액과 체액으로 전파됩니다(콘돔 없는 성관계, 주사기 공동 사용, 멸균되지 않은 문신·피어싱·의료 기구, 출산 시 모자 수직 감염). 성인의 급성 감염은 대개 1~3개월 안에 낫고, 6개월 넘게 이어지면 만성 간염이라 합니다",
+      "아픈 동안 술을 마시지 말고 진통제를 먹기 전에 의사나 약사와 상의하세요"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "임신 중 간염 증상이 나타난 경우",
+      "만 60세 이상에서 간염 증상이 나타난 경우",
+      "이미 간 질환을 앓고 있는 경우",
+      "최근 A형 간염이 흔한 국가에 다녀왔거나 감염자와 밀접 접촉한 경우",
+      "콘돔 없는 성관계나 주사기 공동 사용 등으로 B형 간염에 노출되었을 가능성이 있는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hepatitis A",
+        "url": "https://www.nhs.uk/conditions/hepatitis-a/"
+      },
+      {
+        "title": "NHS: Hepatitis B",
+        "url": "https://www.nhs.uk/conditions/hepatitis-b/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis",
+      "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+    }
+  },
+  "inguinal-hernia": {
+    "name": "서혜부 탈장(사타구니 탈장)",
+    "symptomNotes": {
+      "groin-lump": "사타구니가 불룩하게 튀어나오며 기침·재채기·힘줄 때 커지고 누우면 작아집니다",
+      "groin-pain": "사타구니 돌출 부위가 아프거나 묵직하게 아래로 처지는 느낌이 들고 힘을 주면 심해집니다",
+      "testicle-pain": "탈장이 음낭까지 내려오면 고환 부위가 쑤시거나 묵직할 수 있습니다"
+    },
+    "signs": [
+      "뱃속 장이나 다른 조직의 일부가 사타구니의 약해진 부위를 통해 밀려 나오는 질환입니다",
+      "사타구니에 불룩한 덩어리가 만져지며 기침하거나 재채기하거나 울 때 커지고 누우면 작아지거나 사라집니다",
+      "돌출된 부위 피부가 팽팽하게 당겨 보일 수 있습니다",
+      "다리가 묵직하고 당기는 느낌이 들 수 있습니다",
+      "작은 탈장일수록 아프기 쉬우며, 탈장 부위가 아프다면 빠져나온 조직이 끼어 조이고 있다는 신호일 수 있습니다",
+      "큰 탈장은 보기에는 불편해 보여도 아프지 않을 수 있습니다",
+      "일반적인 치료는 교정 수술이며, 증상이 없는 탈장은 먼저 경과를 지켜보기도 합니다"
+    ],
+    "redFlags": [
+      "탈장 부위가 갑자기 매우 아프거나 누르면 아프고, 돌출 부위가 갑자기 커지거나 빨개지거나, 원래 들어가던 것이 더 이상 들어가지 않는 경우(탈장이 끼었을 가능성)",
+      "복부 팽만감, 메스꺼움·구토, 대변을 보지 못함이 동반된 탈장",
+      "고열이나 덥고 추우며 오한이 동반된 탈장",
+      "피를 토하거나 커피 찌꺼기 같은 구토",
+      "갑작스러운 의식 혼란"
+    ],
+    "seeDoctorSoon": [
+      "갑자기 극심하게 시작된 것은 아니고 돌출 부위가 여전히 들어가지만 탈장 부위나 주변에 통증이 있는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hernia",
+        "url": "https://www.nhs.uk/conditions/hernia/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Inguinal Hernia",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia"
+      },
+      {
+        "title": "NIDDK: Inguinal hernia",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia",
+      "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/inguinal-hernia"
+    }
+  },
+  "testicular-torsion": {
+    "name": "고환 염전(고환 꼬임)",
+    "symptomNotes": {
+      "testicle-pain": "한쪽 고환에 갑자기 극심한 통증이 생깁니다",
+      "lower-abdominal-pain": "복통이 동반될 수 있습니다",
+      "groin-pain": "한쪽 고환의 갑작스럽고 극심한 통증으로, 일부 사람은 사타구니나 배 통증으로 느끼기도 합니다"
+    },
+    "signs": [
+      "고환이 꼬이면서 한쪽 고환에 갑자기 극심한 통증이 생깁니다",
+      "메스꺼움, 구토, 복통이 동반될 수 있습니다",
+      "1시간 넘게 이어지거나 쉬어도 가라앉지 않는 고환 통증은 고환 염전 가능성을 염두에 두어야 합니다",
+      "빠르게 치료하지 않으면 고환을 잃을 수 있으므로 가능한 한 빨리 병원으로 가야 합니다"
+    ],
+    "redFlags": [
+      "갑자기 시작된 극심한 고환 통증",
+      "메스꺼움, 구토 또는 복통이 동반된 고환 통증",
+      "1시간 넘게 이어지거나 쉬어도 계속되는 고환 통증"
+    ],
+    "seeDoctorSoon": [
+      "걱정되는 고환 통증이나 불편감",
+      "고환 부종, 멍울 또는 모양·촉감 변화",
+      "한쪽 고환이 다른 쪽보다 커진 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Testicle pain",
+        "url": "https://www.nhs.uk/conditions/testicle-pain/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Testicular Torsion",
+        "url": "https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion",
+      "professional": "https://www.msdmanuals.com/professional/genitourinary-disorders/penile-and-scrotal-disorders/testicular-torsion"
+    }
+  },
+  "cluster-headache": {
+    "name": "군발 두통",
+    "symptomNotes": {
+      "headache": "한쪽 눈 주변에 극심한 통증이 15분~3시간 이어지며 하루에 여러 번 나타납니다",
+      "eye-pain": "한쪽 눈 주변이 아픕니다",
+      "red-eye": "아픈 쪽 눈이 충혈됩니다",
+      "eye-irritation": "아픈 쪽 눈에서 눈물이 납니다",
+      "nasal-congestion": "같은 쪽 코가 막히거나 콧물이 납니다",
+      "sweating": "얼굴에 땀이 납니다",
+      "nausea-vomiting": "속이 메스껍습니다"
+    },
+    "signs": [
+      "머리 한쪽, 특히 눈 주변에 날카롭거나 화끈거리거나 뚫는 듯한 극심한 통증이 나타납니다",
+      "발작은 예고 없이 갑자기 시작해 갑자기 끝나며 대략 15분에서 3시간 이어집니다",
+      "통증 때문에 가만히 있지 못하고 안절부절못하며 서성거리게 됩니다",
+      "아픈 쪽에 눈 충혈·눈물, 눈꺼풀 처짐과 부종, 동공 축소, 얼굴 발한, 코막힘·콧물이 동반됩니다",
+      "발작이 몇 주에서 몇 달간 하루 여러 차례 몰아서 나타나며 매년 같은 시기나 매일 같은 시간대에 오는 경우가 많습니다. 발작기 사이의 휴지기는 몇 주에서 몇 년까지 다양하거나 아예 없을 수도 있습니다",
+      "30~40대 남성과 직계 가족력이 있는 사람에게 더 흔하며, 흡연·음주·향수나 페인트·휘발유 같은 강한 냄새·운동이 발작을 유발할 수 있습니다",
+      "아세트아미노펜(타이레놀)이나 이부프로펜은 효과가 없으며, 발작은 산소 흡입이나 트립탄 주사·비강 스프레이로 치료합니다"
+    ],
+    "redFlags": [
+      "한쪽 눈꺼풀이 처음 처진 경우",
+      "한쪽 눈의 동공이 반대쪽보다 처음 작아진 경우",
+      "팔다리 저림이나 힘 빠짐이 동반된 심한 두통"
+    ],
+    "seeDoctorSoon": [
+      "음식을 먹을 때 턱 통증이 동반된 심한 두통",
+      "시야 흐림이나 물체가 두 개로 보임(복시)이 동반된 심한 두통",
+      "두피 통증이 동반된 심한 두통",
+      "반복되고 진통제가 듣지 않는 두통",
+      "이미 진단받았지만 두통이 더 심해지거나 오래가거나 평소 치료가 듣지 않는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cluster Headaches",
+        "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches"
+      },
+      {
+        "title": "CDC: Signs and symptoms of stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches",
+      "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/cluster-headache"
+    }
+  },
+  "giant-cell-arteritis": {
+    "name": "거대세포동맥염(측두동맥염)",
+    "symptomNotes": {
+      "headache": "잦고 심한 두통이 있으며 관자놀이나 두피를 만지면 아픕니다",
+      "face-pain": "음식을 먹거나 말할 때 턱이 아픕니다",
+      "blurred-vision": "물체가 두 개로 보이거나 한쪽 또는 양쪽 눈의 시력이 떨어집니다",
+      "body-aches": "독감처럼 전반적으로 몸 상태가 안 좋습니다",
+      "stiffness": "어깨, 목, 고관절 주변의 통증과 뻣뻣함이 동반되는 사람도 있습니다"
+    },
+    "signs": [
+      "동맥, 특히 관자놀이 동맥에 염증이 생기는 질환입니다",
+      "잦고 심한 두통이 나타납니다",
+      "관자놀이나 두피에 통증이나 압통이 있습니다",
+      "음식을 씹거나 말할 때 턱이 아픕니다",
+      "복시(물체가 두 개로 보임) 또는 한쪽·양쪽 눈의 시력 상실이 나타날 수 있습니다",
+      "독감 같은 몸살 기운, 피로감, 이유 없는 체중 감소, 우울감이 동반됩니다",
+      "어깨·목·고관절 주변 통증과 뻣뻣함(류마티스 다발근통)이 함께 나타나는 사람도 있습니다",
+      "빨리 치료하지 않으면 실명이나 뇌졸중으로 이어질 수 있어, 시력 보호를 위해 확진 전부터 스테로이드 치료를 시작하는 경우가 많습니다"
+    ],
+    "redFlags": [
+      "갑작스러운 복시(물체가 두 개로 보임) 또는 한쪽·양쪽 눈의 시력 상실"
+    ],
+    "seeDoctorSoon": [
+      "측두동맥염이 의심되는 경우: 새로 생긴 두통과 함께 관자놀이·두피 통증이나 식사 시 턱 통증이 있을 때"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Temporal arteritis",
+        "url": "https://www.nhs.uk/conditions/giant-cell-arteritis/"
+      },
+      {
+        "title": "NHS: Cluster headaches",
+        "url": "https://www.nhs.uk/conditions/cluster-headaches/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Giant Cell Arteritis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/giant-cell-arteritis"
+    }
+  },
+  "hip-osteoarthritis": {
+    "name": "고관절 퇴행성 관절염(고관절 골관절염)",
+    "symptomNotes": {
+      "hip-pain": "사타구니나 골반 바깥쪽이 아프며 걷거나 움직일 때 심해집니다",
+      "stiffness": "앉아 있다가 일어나거나 아침에 깰 때 고관절이 뻣뻣해 신발·양말 신기나 차 타고 내리기가 어렵습니다",
+      "joint-pain": "문제는 고관절에 있는데 무릎까지 함께 아플 수 있습니다",
+      "knee-pain": "문제는 고관절에 있는데 무릎까지 함께 아플 수 있습니다",
+      "groin-pain": "사타구니가 아프며 걷거나 움직일 때 심해집니다"
+    },
+    "signs": [
+      "주로 사타구니나 골반 바깥쪽이 아프며 허벅지, 엉덩이, 무릎으로 퍼질 수 있습니다",
+      "대개 서서히 시작해 시간이 지나면서 악화되며 걷거나 움직일 때 더 아프고 나중에는 쉴 때나 밤에도 아플 수 있습니다",
+      "오래 앉아 있다 일어나거나 아침에 일어날 때 고관절이 뻣뻣해 신발·양말 신기나 승하차가 어려워집니다",
+      "움직일 때 갈리거나 걸리는 느낌이 들고 움직임 범위가 줄며 절뚝거리게 될 수 있습니다",
+      "활동량과 날씨에 따라 증상이 좋아졌다 나빠졌다 합니다",
+      "50세 이상에서 가장 흔하며 과체중, 과거 고관절 부상, 가족력, 선천성 고관절 이형성증이 있으면 더 잘 생깁니다"
+    ],
+    "redFlags": [
+      "넘어지거나 다친 뒤 생긴 심한 고관절 통증",
+      "걷거나 다리에 체중을 실을 수 없음",
+      "부상 후 고관절이나 다리의 저림 또는 감각 상실",
+      "고열, 열감과 오한, 전반적인 몸살 기운이 동반된 고관절 통증"
+    ],
+    "seeDoctorSoon": [
+      "넘어지거나 다치지 않았는데 갑자기 시작된 심한 고관절 통증",
+      "고관절이 붓거나 뜨겁거나 주변 피부색이 변한 경우",
+      "일상 활동이나 수면을 방해하거나 점점 악화·재발하거나 2주간 집에서 관리해도 나아지지 않는 고관절 통증",
+      "아침에 일어난 뒤 30분 넘게 지속되는 고관절 뻣뻣함"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Osteoarthritis symptoms",
+        "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/"
+      },
+      {
+        "title": "AAOS OrthoInfo: Osteoarthritis of the Hip",
+        "url": "https://www.orthoinfo.org/en/diseases--conditions/osteoarthritis-of-the-hip/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Osteoarthritis (OA)",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa"
+    }
+  },
+  "greater-trochanteric-pain": {
+    "name": "대전자 통증 증후군(골반 바깥쪽 통증)",
+    "symptomNotes": {
+      "hip-pain": "골반 바깥쪽이 아프며 아픈 쪽으로 옆으로 눕거나 계단을 오르거나 오래 서고 앉아 있을 때 심해집니다",
+      "poor-sleep": "아픈 쪽으로 누우면 아파서 잠을 설치게 됩니다"
+    },
+    "signs": [
+      "골반 바깥쪽에 통증이 생기며 허벅지 바깥쪽이나 엉덩이에서도 느껴질 수 있습니다",
+      "아픈 쪽으로 눕기, 걷기, 계단 오르기, 한 발로 오래 서기, 오래 앉아 있기, 의자에서 일어나기, 다리 꼬기로 통증이 유발될 수 있습니다",
+      "아픈 부위를 누르면 아프며 보통 둔한 통증입니다",
+      "예전에는 대전자 점액낭염이라 불렀으나, 현재는 골반 바깥쪽 뼈에 붙는 엉덩이 힘줄의 반복적 과부하(둔근 건병증)가 주된 원인으로 봅니다",
+      "회복이 느려 보통 6~9개월, 때로는 더 오래 걸리며 중간에 악화되더라도 대개 약 6주 안에 가라앉습니다",
+      "40~60세에 가장 흔하고 여성에게 약 4배 더 많으며, 요통, 고관절·무릎 골관절염, 과체중, 갑작스러운 활동량 증가, 낮은 의자에 앉는 습관이 있으면 더 잘 생깁니다"
+    ],
+    "redFlags": [
+      "넘어지거나 다친 뒤 생긴 심한 고관절 통증",
+      "걷거나 다리에 체중을 실을 수 없음",
+      "부상 후 고관절이나 다리의 저림 또는 감각 상실",
+      "고열이나 덥고 추우며 오한이 동반된 고관절 통증"
+    ],
+    "seeDoctorSoon": [
+      "고관절이 붓거나 뜨겁거나 주변 피부색이 변한 경우",
+      "관절을 움직일 수 없거나 통증이 매우 심하고 날카롭거나 쏘는 듯한 경우",
+      "1~2주간 스스로 관리해도 나아지지 않거나 더 심해지는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hip pain in adults",
+        "url": "https://www.nhs.uk/conditions/hip-pain/"
+      },
+      {
+        "title": "NHS: Bursitis",
+        "url": "https://www.nhs.uk/conditions/bursitis/"
+      },
+      {
+        "title": "NHS Lanarkshire: Greater Trochanteric Pain Syndrome (GTPS)",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/greater-trochanteric-pain-syndrome/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Bursitis",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis"
+      },
+      {
+        "title": "NHS: Septic arthritis",
+        "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/bursa-muscle-and-tendon-disorders/bursitis"
+    }
+  },
+  "achilles-tendinopathy": {
+    "name": "아킬레스건병증(아킬레스건염)",
+    "symptomNotes": {
+      "foot-pain": "발뒤꿈치 뒤쪽이 아프며 아침에 일어나 첫발을 디디거나 앉아 있다 일어날 때 가장 심합니다",
+      "stiffness": "아침이나 쉰 뒤에 힘줄이 뻣뻣합니다",
+      "leg-pain": "통증이 발목과 종아리 쪽으로 올라갈 수 있습니다",
+      "heel-pain": "발뒤꿈치 뒤쪽이 아프며 아침에 일어나 첫발을 디디거나 앉아 있다 일어날 때 가장 심합니다"
+    },
+    "signs": [
+      "발목 뒤쪽의 굵은 힘줄(아킬레스건)에 통증이 생기며 보통 발뒤꿈치 위 2~6 cm 부위나 뒤꿈치뼈에 붙는 부위가 아픕니다",
+      "대개 서서히 시작되며 잠에서 깨거나 쉰 뒤 첫발을 디딜 때 뒤꿈치 뒤쪽이 아프고 뻣뻣합니다",
+      "힘줄이 따뜻하고 누르면 아프며 부었거나 두꺼워 보일 수 있고 발목을 움직일 때 딸깍 소리가 날 수 있습니다",
+      "운동 중에 아픈 사람도 있고 운동 후나 걷고 무거운 것을 들 때 아픈 사람도 있습니다",
+      "30~50세와 남성에게 더 흔하며, 갑작스러운 활동량 증가, 과체중, 당뇨병, 류마티스 관절염 같은 염증성 관절염, 스테로이드 장기 복용, 일부 플루오로퀴놀론계 항생제, 흡연, 아주 평평하고 딱딱한 신발이 위험을 높입니다",
+      "권장 관리를 따르면 대부분 6개월 안에 좋아지며 일부는 최대 1년 걸릴 수 있습니다"
+    ],
+    "redFlags": [
+      "다칠 때 '뚝' 또는 '퍽' 하는 소리가 나며 발뒤꿈치 뒤쪽이나 종아리에 갑자기 극심한 통증이 생긴 경우(힘줄 파열 가능성)",
+      "걷거나 까치발로 서거나 계단을 오를 수 없음"
+    ],
+    "seeDoctorSoon": [
+      "종아리와 발목의 부종과 멍",
+      "통증 때문에 쓰러질 것 같거나 어지럽거나 메스꺼운 경우",
+      "2주간 집에서 관리해도 나아지지 않거나 심해지는 경우",
+      "발의 저림·감각 저하, 또는 당뇨병이 있는 상태에서 발뒤꿈치 통증이 생긴 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Heel pain",
+        "url": "https://www.nhs.uk/conditions/heel-pain/"
+      },
+      {
+        "title": "NHS Lanarkshire: Achilles Tendinopathy",
+        "url": "https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/achilles-tendinopathy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Achilles Tendinopathy",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/achilles-tendinopathy"
+    }
+  },
+  "bakers-cyst": {
+    "name": "베이커 낭종(슬와 낭종)",
+    "symptomNotes": {
+      "knee-back-lump": "무릎 뒤쪽에 말랑한 혹이 만져지며 서 있을 때 더 잘 보입니다",
+      "joint-pain": "무릎이나 다리가 아프고 당기며 걸은 뒤에 심해집니다",
+      "stiffness": "무릎이 뻣뻣하고 구부리기 어렵습니다",
+      "leg-swelling": "낭종이 터지면 종아리가 갑자기 더 아프고 부을 수 있습니다",
+      "knee-pain": "무릎 뒤쪽의 말랑한 혹과 함께 무릎이 아프거나 당깁니다"
+    },
+    "signs": [
+      "무릎 뒤쪽에 액체가 찬 말랑한 혹이 생기며 서 있을 때 더 잘 보입니다",
+      "무릎이나 다리가 아프고 팽팽하게 당기며 뻣뻣하거나 쑤시고, 무릎을 구부리기 어렵고 딸깍 소리가 날 수 있으며 걸은 뒤 심해집니다",
+      "성인에서는 대개 무릎 부상, 퇴행성 관절염, 류마티스 관절염, 통풍 같은 다른 무릎 문제 때문에 생기며 35~70세에 가장 흔합니다",
+      "낭종이 터지면 몇 주간 평소보다 다리 통증과 부종이 심해집니다. 종아리가 갑자기 더 아프고 붓고 피부가 붉거나 어둡고 따뜻해지면 다리 혈전(심부정맥혈전증)과 매우 비슷해 보이므로 의사만 구분할 수 있습니다",
+      "저절로 사라지거나 원인 무릎 질환을 치료하면 줄어들 수 있으며 완전 회복까지 몇 달에서 몇 년이 걸릴 수 있습니다"
+    ],
+    "redFlags": [
+      "다리 통증·부종과 함께 숨참이나 가슴 통증이 나타나는 경우: 혈전이 폐로 이동한 폐색전증일 수 있으며 생명을 위협할 수 있습니다"
+    ],
+    "seeDoctorSoon": [
+      "다리 통증이나 부종이 갑자기 심해진 경우",
+      "다리의 부종, 멍, 피부 열감",
+      "다리 피부가 붉거나 어둡게 변한 경우(어두운 피부에서는 잘 안 보일 수 있음)",
+      "다리 부기가 더 단단해지거나 말랑해지는 경우",
+      "몸 어느 부위든 정체를 모르는 혹이 만져지는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Baker's cyst",
+        "url": "https://www.nhs.uk/conditions/bakers-cyst/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Baker Cysts",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/baker-cysts"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/baker-cysts",
+      "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/bursa-muscle-and-tendon-disorders/popliteal-cysts"
+    }
+  },
+  "hamstring-injury": {
+    "name": "햄스트링 손상",
+    "symptomNotes": {
+      "leg-pain": "운동 중 허벅지 뒤쪽에 갑자기 날카로운 통증이 생깁니다",
+      "leg-swelling": "몇 시간 안에 허벅지 뒤쪽이 붓고 멍이 듭니다"
+    },
+    "signs": [
+      "운동이나 스포츠 중에 허벅지 뒤쪽에 갑자기 날카로운 통증이 생기며, 심하게 다치면 '뚝' 끊어지는 느낌이나 소리가 날 수 있습니다",
+      "허벅지 뒤쪽을 누르면 아프고 몇 시간 안에 부종과 멍이 나타납니다",
+      "다친 다리로 서거나 걷기 어렵습니다",
+      "가벼운 손상은 며칠 안에 낫고, 심한 손상은 몇 주에서 몇 달, 수술 후에는 여러 달이 걸립니다",
+      "체력이 떨어져 있거나 근육이 피로할 때, 준비운동을 건너뛰었을 때 더 잘 다칩니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "매우 아프거나 통증이 점점 심해지는 경우",
+      "부종이나 멍이 매우 심하거나 점점 커지는 경우",
+      "다친 다리로 서거나 걸을 때 아픈 경우",
+      "다리가 매우 뻣뻣하거나 움직이기 어려운 경우",
+      "스스로 관리해도 나아지지 않는 경우",
+      "매우 높은 고열이 나거나 열감과 오한이 나는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Hamstring injury",
+        "url": "https://www.nhs.uk/conditions/hamstring-injury/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Hamstring Injury",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/hamstring-injury"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/hamstring-injury",
+      "professional": null
+    }
+  },
+  "shin-splints": {
+    "name": "신스플린트(내측 경골 스트레스 증후군)",
+    "symptomNotes": {
+      "leg-pain": "주로 달리기 같은 운동 뒤 정강이 앞쪽을 따라 통증이 생기고 누르면 아픕니다"
+    },
+    "signs": [
+      "종아리 앞쪽 정강이뼈를 따라 통증이 있으며 누르면 아픕니다",
+      "주로 달리기나 점프 같은 운동으로 다리에 무리가 간 뒤에 발생합니다",
+      "쉬었다가 운동을 다시 시작하거나 딱딱한 바닥에서 달리고 뛰거나 잘못된 달리기 자세일 때 더 잘 생깁니다",
+      "보통 몇 주 안에 좋아지며, 회복하는 동안 수영이나 요가 같은 부드러운 운동으로 바꾼 뒤 천천히 강도를 늘려야 합니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "통증이 심한 경우",
+      "정강이를 직접 다친 경우",
+      "스스로 관리해 봐도 통증이 심해지거나 나아지지 않는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Shin splints",
+        "url": "https://www.nhs.uk/conditions/shin-splints/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shin Splints",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/shin-splints"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/shin-splints",
+      "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/shin-splints"
+    }
+  },
+  "meralgia-paraesthetica": {
+    "name": "허벅지 바깥쪽 신경 압박(지각이상성 대퇴신경통)",
+    "symptomNotes": {
+      "leg-pain": "허벅지 바깥쪽 피부 일부가 저리고 따끔거리며 아프고, 손가락으로 경계를 그릴 수 있습니다"
+    },
+    "signs": [
+      "허벅지 바깥쪽에 감각이 무뎌지고 아픈 부위가 생기며 손가락으로 경계를 뚜렷이 짚을 수 있습니다",
+      "같은 부위가 바늘로 찌르듯 따끔거리며 매우 불편할 수 있습니다",
+      "다리의 다른 부위에는 증상이 없습니다",
+      "허벅지 바깥쪽 피부 감각을 담당하는 신경(외측대퇴피신경)이 주로 사타구니 부위에서 눌려 생기며, 최근 체중 증가와 임신이 가장 흔한 원인입니다",
+      "해롭지 않아 대부분 치료가 필요 없으며, 한동안 이어질 수 있고 통증이 불편하면 의사가 약을 처방할 수 있습니다"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [],
+    "sources": [
+      {
+        "title": "NHS Borders Right Decisions: Meralgia paraesthetica",
+        "url": "https://rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/neurology/nerve-entrapment-syndromes/meralgia-paraesthetica"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "repetitive-strain-injury": {
+    "name": "반복 사용 손상(RSI)",
+    "symptomNotes": {
+      "arm-hand-pain": "어깨, 팔꿈치, 아래팔, 손목, 손가락이 화끈거리거나 쑤시거나 욱신거립니다",
+      "stiffness": "뻣뻣합니다",
+      "numbness": "따끔거리거나 저리고 감각이 무뎌집니다",
+      "weakness": "힘이 빠집니다"
+    },
+    "signs": [
+      "신체 한 부위를 같은 방식으로 반복해서 움직인 뒤 생기는 통증으로 어깨, 팔꿈치, 아래팔, 손목, 손, 손가락에 흔합니다",
+      "보통 서서히 시작되며 화끈거리거나 쑤시거나 욱신거리고 뻣뻣함, 힘 빠짐, 저림, 감각 저하, 경련, 부종이 동반될 수 있습니다",
+      "미용, 인테리어 도장, 타이핑, 조립 작업, 라켓 스포츠, 골프, 나쁜 작업 자세, 휴대용 전동 공구와 관련이 있으며 반복 작업만으로 항상 생기는 것은 아니고 나이와 다른 요인도 작용합니다",
+      "대부분 별도 치료 없이 좋아집니다. 아픈 부위를 며칠 넘게 완전히 쓰지 않으면 더 뻣뻣하고 약해질 수 있으므로 피하고, 직장에 작업 방식이나 근무 시간 조정을 요청해 보세요"
+    ],
+    "redFlags": [],
+    "seeDoctorSoon": [
+      "증상이 사라지지 않거나 점점 심해지는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Repetitive strain injury (RSI)",
+        "url": "https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/"
+      }
+    ],
+    "msd": {
+      "consumer": null,
+      "professional": null
+    }
+  },
+  "cellulitis": {
+    "name": "봉와직염(연조직염)",
+    "symptomNotes": {
+      "red-swollen-skin": "피부 일부가 아프고 뜨겁고 부으며 누르면 아프고, 주로 종아리에 생깁니다",
+      "fever": "고열이나 오한이 납니다",
+      "rash-blisters": "부은 피부에 물집이 잡힐 수 있습니다"
+    },
+    "signs": [
+      "피부 일부가 아프고 뜨겁고 붓고 압통이 있으며 대개 붉게 보입니다(어두운 피부에서는 잘 안 보일 수 있음)",
+      "종아리에 가장 흔하며 손, 손가락, 발(특히 무좀이 있는 발가락 주변)에도 생기고, 눈 주변은 드물지만 매우 위험합니다",
+      "피부에 물집이 생길 수 있고 독감처럼 몸살 기운이 돌며 발열·오한과 림프절 부종·통증이 동반될 수 있습니다",
+      "벌레 물림, 베인 상처, 갈라진 건조한 피부처럼 눈에 잘 안 띌 정도로 작은 틈을 통해 세균이 피부 깊은 층으로 들어가 생기며 다른 사람에게 전염되지는 않습니다",
+      "과체중 등으로 인한 팔다리 혈액순환 저하, 거동 불편, 항암치료나 당뇨병으로 인한 면역 저하, 림프부종, 주사 약물 사용, 수술 상처, 과거 봉와직염 병력이 있으면 더 잘 생깁니다",
+      "항생제 치료가 필요하며, 치료 첫 48시간 동안은 증상이 더 심해 보였다가 좋아지고 대부분 7~10일 안에 회복합니다. 치료하지 않으면 감염이 혈액, 근육, 뼈로 퍼질 수 있습니다"
+    ],
+    "redFlags": [
+      "매우 높은 고열이나 덥고 추우며 오한이 나는 경우",
+      "빠른 심장 박동이나 빠른 호흡",
+      "피부의 보라색 반점(어두운 피부에서는 잘 안 보일 수 있음)",
+      "어지럼증이나 쓰러질 것 같은 느낌",
+      "의식 혼란 또는 자신이 어디에 있는지 모름",
+      "차갑고 축축하거나 창백한 피부",
+      "반응이 없거나 실신함"
+    ],
+    "seeDoctorSoon": [
+      "피부 일부가 아프고 뜨겁고 부은 경우",
+      "항생제를 시작한 지 2~3일이 지나도 나아지지 않는 경우"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Cellulitis",
+        "url": "https://www.nhs.uk/conditions/cellulitis/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Cellulitis",
+        "url": "https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis"
+      }
+    ],
+    "msd": {
+      "consumer": "https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis",
+      "professional": "https://www.msdmanuals.com/professional/infectious-diseases/bacterial-skin-infections/cellulitis"
+    }
+  }
+}
