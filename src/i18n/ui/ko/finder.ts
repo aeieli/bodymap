@@ -4,7 +4,7 @@ import type { Dict } from '../types';
 export const finder: Dict['finder'] = {
   title: '증상 확인: 아픈 부위별 원인 질환·진료과 찾기',
   description:
-    '3D 인체에서 불편한 부위를 고르고 아픈 느낌과 발열 등 동반 증상을 선택해 보세요. 관련 가능한 질환, 진료과, 병원 검사를 정리해 드립니다.',
+    '3D 인체에서 불편한 부위를 고르고 아픈 느낌과 발열 등 동반 증상을 선택해 보세요. 관련 질환, 먼저 진료받을 곳과 주요 검사를 안내합니다.',
   name: '증상 확인',
   railLabel: '확인 단계',
   railNote: '간단한 5단계 확인. 진단이 아닌 참고 정보입니다',
@@ -43,15 +43,15 @@ export const finder: Dict['finder'] = {
     heading: '관련될 수 있는 질환',
     order: '선택한 내용과 일치하는 순으로 정렬 · 진단이 아닌 참고 정보입니다',
     alarm:
-      `통증이 심하거나 가라앉지 않으면 더 찾아보지 말고 즉시 응급실에 가거나 ${care.emergencyNumber}에 신고하세요. 통증이 없어도 식은땀이 나거나, 실신하거나, 숨쉬기 어려우면 즉시 같은 조치를 취하세요.`,
+      `통증이 심하거나 가라앉지 않으면 더 찾아보지 말고 즉시 ${care.emergencyNumber}에 신고하거나 응급실로 가세요. 통증이 없어도 식은땀이 나거나 실신하거나 숨쉬기 어려우면 즉시 같은 조치를 취하세요. 응급 상황인지 헷갈릴 때는 ${care.adviceLine}에 문의하세요.`,
     restartRegion: '인체에서 다시 고르기',
-    departments: '진료과',
+    departments: '먼저 진료받을 곳',
     exams: '주요 검사',
     go: '질환 정보 보기',
     goWhich: (name) => `: ${name}`,
     restart: '처음부터 다시',
   },
-  why: (signs) => signs.map((sign) => `${sign}.`).join(' '),
+  why: (signs) => signs.join(' '),
   exams: (names) => names.join(', '),
   painCard: (card) => card.join(', '),
   client: {

@@ -21,11 +21,11 @@ export const disease: Dict['disease'] = {
   msdConsumerNote: '누구나 이해하기 쉽게 설명한 영어 원문 페이지',
   msdProfessional: 'MSD 매뉴얼 · 전문가용 (영어)',
   msdProfessionalNote: '진단, 감별, 치료를 다룬 영어 원문 페이지',
-  hospital: '어느 진료과에 갈까요?',
+  hospital: '어디에서 진료받을까요?',
   departments: '진료과',
   severePain: (department) => `통증이 심할 때 · ${department}`,
   exams: '보통 시행하는 검사',
   redFlags: `아래 중 하나라도 있으면 지금 바로 ${care.emergencyNumber}에 신고하거나 응급실로 가세요`,
-  seeDoctorSoon: '아래 중 하나라도 있으면 오늘이나 내일 안에 진료를 받으세요',
+  seeDoctorSoon: '아래 중 하나라도 있으면 오늘 또는 내일 진료받으세요',
   related: '같은 부위의 다른 질환',
 };

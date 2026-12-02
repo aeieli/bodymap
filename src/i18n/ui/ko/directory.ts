@@ -13,9 +13,9 @@ export const directory: Dict['directory'] = {
     hint: (shown: readonly string[], total: number) => `${joinComma(shown)}${total > shown.length ? ` 외 ${total - shown.length}개` : ''}`,
   },
   departments: {
-    title: (n: number) => `병원 진료과 ${n}곳: 각 과에서 보는 흔한 질환`,
+    title: (n: number) => `의원·병원 진료과 ${n}곳과 흔한 질환`,
     description: (n: number) =>
-      `어느 진료과에 가야 할지 모르겠다면 확인해 보세요. 병원 진료과 ${n}곳에서 다루는 흔한 질환, 주요 증상, 검사, 바로 응급실에 가야 하는 경우를 정리했습니다.`,
+      `어느 진료과에 가야 할지 모르겠다면 확인해 보세요. 의원과 병원의 진료과 ${n}곳에서 다루는 흔한 질환과 검사, 119에 신고할 응급 신호를 안내합니다.`,
     lede: care.copy.directoryIntro,
     hint: (shown: readonly string[], total: number) =>
       `질환 ${total}개: ${joinComma(shown)}${total > shown.length ? ' 등' : ''}`,
@@ -43,7 +43,7 @@ export const directory: Dict['directory'] = {
     },
     department: {
       label: '진료과',
-      hint: '먼저 진료과를 골라 보세요. 같은 질환도 여러 과에서 볼 수 있으며, 통증이 심하거나 응급 위험 신호가 있으면 바로 응급실로 가세요.',
+      hint: '질환별로 동네 의원이나 병원에서 먼저 진료받을 곳을 확인하세요. 통증이 심하거나 응급 위험 신호가 있으면 즉시 119에 신고하거나 응급실로 가세요.',
       emergencyNote: '먼저 응급실에 가시면 상태에 따라 해당 전문과로 연계됩니다.',
     },
     pain: {

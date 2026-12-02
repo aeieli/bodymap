@@ -70,7 +70,8 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   const leads = emergency ? symptomLeads.map((lead) => `${lead} ${emergencyAction}`) : symptomLeads;
   const tests = examNames.map((_, i) => `주요 검사는 ${joinComma(examNames.slice(0, examNames.length - i))} 등입니다.`);
   const nonEmergencyDepts = disease.departments.filter((id) => id !== 'emergency');
-  const care = nonEmergencyDepts.length ? [`주로 ${departmentList(nonEmergencyDepts)}에서 진료합니다.`] : [];
+  const first = disease.care.steps[0]?.label;
+  const care = first ? [`먼저 진료받을 곳은 ${first}입니다.`] : nonEmergencyDepts.length ? [`주로 ${departmentList(nonEmergencyDepts)}에서 진료합니다.`] : [];
   return describe(
     leads,
     ...(emergency ? [facts, tests] : [tests, facts, care]),
@@ -190,10 +191,14 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
 
 const DEPARTMENT_TITLES: Partial<Record<DepartmentId, string>> = {
   cardiology: '순환기내과(심장내과) 진료 질환과 검사',
-  emergency: '응급실 진료 질환: 바로 가야 하는 증상',
+  emergency: '응급실 진료와 119에 신고할 증상',
+  'fever-clinic': '열이 날 때 갈 수 있는 진료과',
+  'spine-surgery': '척추 질환 진료과 | 정형외과·신경외과',
 };
 
 function departmentHeading(id: DepartmentId): string {
+  if (id === 'fever-clinic') return '열이 나면 어디에서 진료받을까요?';
+  if (id === 'spine-surgery') return '척추 질환은 어디에서 진료받을까요?';
   return `${DEPARTMENTS[id]}에서는 어떤 질환을 보나요?`;
 }
 
@@ -238,7 +243,7 @@ function examTitle(exam: Exam): string {
 const EXAM_LEADS: Partial<Record<string, string>> = {
   'head-cta': '머리·목 혈관 CT 조영술은 조영제를 주사해 머리와 목 혈관의 동맥류나 협착을 확인하는 검사입니다.',
   'hepatitis-serology': '간염 바이러스 혈액검사는 항원·항체를 확인해 간염 종류와 최근 감염 여부를 가려냅니다.',
-  'office-bp': '병원과 집에서 며칠간 혈압을 여러 번 측정해 평균값으로 고혈압 여부를 판단합니다.',
+  'office-bp': '의원이나 병원에서 재는 혈압과 집에서 여러 날 재어 평균 낸 혈압은 각각 다른 진단 기준을 적용합니다.',
   'exercise-ecg': '운동부하 심전도 검사는 러닝머신이나 자전거 운동 중 심전도를 기록해 심장 혈류 부족을 확인합니다.',
   gastroscopy: '위내시경 검사는 카메라가 달린 부드러운 관으로 식도, 위, 십이지장을 직접 관찰합니다.',
   'lumbar-puncture': '요추천자는 허리뼈 사이로 가는 바늘을 넣어 뇌척수액을 채취해 출혈이나 감염을 확인합니다.',

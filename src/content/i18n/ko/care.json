@@ -3,22 +3,83 @@
   "emergencyNumber": "119",
   "guidance": "{country} 기준 안내",
   "services": {
-    "family-doctor": {
-      "label": "주치의",
+    "internal-medicine": {
+      "label": "동네 내과 의원"
+    },
+    "internal-or-orthopedics": {
+      "label": "동네 내과 또는 정형외과 의원",
+      "department": "orthopedics"
+    },
+    "internal-or-urology": {
+      "label": "동네 비뇨의학과 또는 내과 의원",
+      "department": "urology"
+    },
+    "internal-or-surgery": {
+      "label": "동네 내과 또는 외과 의원",
+      "department": "general-surgery"
+    },
+    "internal-or-general-hospital": {
+      "label": "동네 내과 의원 또는 초음파 검사가 가능한 종합병원"
+    },
+    "internal-or-family-medicine": {
+      "label": "동네 내과 또는 가정의학과 의원",
       "department": "general-practice"
     },
+    "ent-or-internal": {
+      "label": "동네 이비인후과 또는 내과 의원",
+      "department": "ent"
+    },
+    "ent-or-internal-or-family-medicine": {
+      "label": "동네 이비인후과, 내과 또는 가정의학과 의원",
+      "department": "ent"
+    },
+    "ent-or-pediatrics": {
+      "label": "동네 이비인후과 의원 (아이는 소아청소년과도 가능)",
+      "department": "ent"
+    },
+    "orthopedics-or-neurosurgery": {
+      "label": "동네 정형외과 또는 신경외과 의원",
+      "department": "orthopedics"
+    },
+    "neurology-or-ent": {
+      "label": "동네 신경과 또는 이비인후과 의원",
+      "department": "neurology"
+    },
+    "dermatology-or-internal": {
+      "label": "동네 피부과, 내과 또는 가정의학과 의원",
+      "department": "dermatology"
+    },
+    "dermatology-or-surgery": {
+      "label": "동네 피부과, 외과 또는 내과 의원",
+      "department": "dermatology"
+    },
+    "breast-surgery": {
+      "label": "유방을 진료하는 외과 의원",
+      "department": "general-surgery"
+    },
+    "breast-surgery-or-obgyn": {
+      "label": "유방을 진료하는 외과 의원 (수유 중이면 산부인과도 가능)",
+      "department": "general-surgery"
+    },
+    "dentist": {
+      "label": "치과 의원"
+    },
     "pharmacist": {
-      "label": "약사"
+      "label": "약국 약사"
     },
     "ambulance": {
-      "label": "응급 구조",
+      "label": "구급차 요청",
       "department": "emergency",
       "number": "emergency"
+    },
+    "medical-advice": {
+      "label": "응급 여부·응급처치 상담",
+      "number": "advice"
     }
   },
   "departmentLabels": {
     "emergency": "응급실",
-    "fever-clinic": "발열 클리닉",
+    "fever-clinic": "발열 전담 외래",
     "general-practice": "가정의학과",
     "cardiology": "순환기내과",
     "respiratory": "호흡기내과",
@@ -28,7 +89,7 @@
     "nephrology": "신장내과",
     "hematology": "혈액내과",
     "rheumatology": "류마티스내과",
-    "general-surgery": "일반외과",
+    "general-surgery": "외과",
     "hepatobiliary-surgery": "간담췌외과",
     "vascular-surgery": "혈관외과",
     "urology": "비뇨의학과",
@@ -41,27 +102,31 @@
     "ophthalmology": "안과",
     "ent": "이비인후과"
   },
-  "unavailableDepartments": [],
+  "unavailableDepartments": [
+    "fever-clinic",
+    "spine-surgery"
+  ],
   "labels": {
-    "start": "먼저 연락할 곳",
-    "specialties": "관련 진료과",
-    "referral": "의뢰 후 진료",
-    "direct": "직접 진료",
-    "unavailable": "국내에는 이 진료과가 없습니다"
+    "start": "먼저 진료받을 곳",
+    "specialties": "함께 진료하는 전문과",
+    "referral": "진료의뢰서 필요",
+    "direct": "직접 진료 가능",
+    "unavailable": "국내 별도 진료과 없음"
   },
   "copy": {
-    "footer": "이 사이트는 진단이 아닌 건강 정보입니다. 응급 위험 신호가 보이면 즉시 {emergencyNumber}에 신고하세요.",
-    "urgentAction": "지금 바로 응급실에 가거나 {emergencyNumber}에 신고하세요.",
-    "directoryIntro": "병원 진료과 목록입니다. 외래 분류는 중국 본토 병원의 체계를 바탕으로 하며 한국에서 널리 쓰이는 진료과 명칭으로 옮겼습니다. 한 질환도 여러 진료과에서 볼 수 있으며, 각 진료과 페이지에서 우선 방문 과인지 대안인지 안내합니다.",
+    "footer": "건강 참고 정보입니다. 응급 위험 신호가 있으면 즉시 {emergencyNumber}에 신고하세요. 응급 여부나 응급처치도 {adviceLine}에서 상담받을 수 있습니다.",
+    "urgentAction": "지금 바로 {emergencyNumber}에 신고하거나 가까운 응급실로 가세요.",
+    "directoryIntro": "동네 의원이나 병원·종합병원에서 먼저 진료받을 수 있습니다. 상급종합병원 진료에는 응급 등 예외를 제외하면 진료의뢰서가 필요합니다.",
     "organization": {
-      "lead": "중국 본토 병원의 외래 진료과 체계를 기준으로 정리했습니다. ",
-      "text": "진료과 목록은 중국 본토 병원의 외래 분류를 따르며, 먼저 방문해 볼 순서대로 나열했습니다. 주요 검사도 보통 먼저 시행하는 순서로 적었습니다. 각 질환에는 즉시 응급 진료 필요 가능, 1~2일 안에 진료, 일반 외래 진료의 세 단계로 응급도를 표시합니다."
+      "lead": "대한민국의 의료 이용 절차를 따릅니다. ",
+      "text": "평소 진료는 동네 의원이나 병원·종합병원을 직접 선택할 수 있습니다. 상급종합병원에서 건강보험 진료를 받으려면 보통 진료의뢰서와 신분증이 필요합니다. 상급 진료가 필요하다는 의사 소견이 담긴 건강검진 결과로도 의뢰서를 대신할 수 있습니다. 응급 진료, 출산, 치과, 가정의학과 등에는 예외가 있습니다. 밤이나 휴일에 문 연 병·의원, 약국, 달빛어린이병원은 중앙응급의료센터 E-GEN에서 찾아보세요. 휴일 진료기관과 약국 정보는 보건복지상담센터 129에서도 안내합니다. 응급 여부나 응급처치 상담은 119에 문의하세요. 가벼운 증상에 쓸 일반의약품은 약국에서 약사와 상의하세요. 순환기내과 등 내과 분과와 간담췌외과·혈관외과는 병원에서 쓰는 전문 진료 명칭입니다. 척추 질환은 정형외과나 신경외과 의원에서, 응급 신호가 없는 발열은 내과·가정의학과·이비인후과에서 진료받을 수 있습니다. 아이는 소아청소년과를 이용할 수 있습니다."
     },
-    "routeHelp": "각 질환 안내에서 증상에 따라 언제 진료를 받아야 하는지, 먼저 누구에게 연락해야 하는지, 어떤 진료과가 관여하는지 확인할 수 있습니다."
+    "routeHelp": "응급 위험 신호가 있으면 즉시 119에 신고하세요. 외래에서 먼저 진료받을 곳과 관련 전문과를 확인할 수 있습니다."
   },
   "urgency": {
-    "emergency": "즉시 응급 진료 필요 가능",
-    "soon": "가급적 빨리 진료",
+    "emergency": "지금 바로 응급 진료",
+    "soon": "오늘 또는 내일 진료",
     "routine": "일반 외래 진료"
-  }
+  },
+  "adviceLine": "119"
 }
