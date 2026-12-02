@@ -8,20 +8,24 @@
     "signs": [
       "Most people feel nothing at all; only a blood pressure check will show it",
       "A few people get headaches or blurred vision, and occasionally chest pain",
-      "Your blood pressure counts as high if a health worker at a clinic, hospital or pharmacy measures 140/90 mmHg or higher, or if you measure 135/85 or higher at home",
-      "If you are over 40 and have not had your blood pressure checked for more than 5 years, get it checked"
+      "The 2025 U.S. guideline puts the start of stage 1 high blood pressure at a top number of 130 or a bottom number of 80 mmHg. Your provider can confirm a diagnosis from repeat readings, including readings taken outside the office.",
+      "Adults 18 and older should have their blood pressure checked. Get checked yearly from age 40 or if you are at higher risk. If you are 18–39, at lower risk and your last reading was normal, get checked every 3–5 years."
     ],
     "redFlags": [
-      "Blood pressure above 180/120 mmHg together with chest pain, shortness of breath or back pain",
-      "Blood pressure above 180/120 together with numbness or weakness in the hands or feet, a sudden change in your vision, or difficulty speaking",
-      "Blood pressure above 180/120 together with an unusually severe headache, nausea and vomiting, restlessness, confusion or seizures"
+      "A top number above 180 or a bottom number above 120 mmHg, together with chest pain, shortness of breath or back pain. Call 911 right away.",
+      "A top number above 180 or a bottom number above 120 mmHg, together with numbness or weakness in the hands or feet, a sudden change in your vision, or difficulty speaking. Call 911 right away.",
+      "A top number above 180 or a bottom number above 120 mmHg, together with an unusually severe headache, nausea and vomiting, restlessness, confusion or seizures. Call 911 right away."
     ],
     "seeDoctorSoon": [
-      "Blood pressure above 180/120 but you feel fine: rest for at least 1 minute and measure again; if it is still that high, contact your doctor as soon as you can to adjust your medicine",
+      "If the top number is above 180 or the bottom is above 120 and you feel well, wait at least 1 minute and check again. If it stays that high, contact your provider as soon as possible.",
       "Frequent headaches or blurred vision",
       "Chest pain that comes and goes"
     ],
     "sources": [
+      {
+        "title": "High Blood Pressure",
+        "url": "https://medlineplus.gov/highbloodpressure.html"
+      },
       {
         "title": "NHS: High blood pressure (hypertension)",
         "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
@@ -33,6 +37,14 @@
       {
         "title": "American Heart Association: Hypertensive crisis, when you should call 911 for high blood pressure",
         "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/hypertensive-crisis-when-you-should-call-911-for-high-blood-pressure"
+      },
+      {
+        "title": "Understanding Blood Pressure Readings",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings"
+      },
+      {
+        "title": "Hypertension in Adults: Screening",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening"
       }
     ],
     "msd": {
@@ -42,9 +54,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "cardiology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "cardiology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "office-bp",
@@ -70,8 +87,8 @@
       "During an attack you may feel sick, short of breath, dizzy or sweaty"
     ],
     "redFlags": [
-      "You have been diagnosed with angina and the chest pain does not stop after rest or medicine (do not drive yourself to the hospital)",
-      "Using nitroglycerin: the first dose does not work, you take a second dose 5 minutes later, and you still have symptoms 5 minutes after the second dose",
+      "Call 911 right away for new or unexplained chest pain that is still happening, or chest pain that does not stop with rest or your usual medicine. Do not drive yourself.",
+      "For your usual angina, take your prescribed nitroglycerin as directed. Call 911 if the pain has not improved 5 minutes after the first dose, gets worse, or comes back. Follow a different dosing plan only if your provider gave you one.",
       "Sudden chest pain or discomfort that does not go away and feels like squeezing, pressure, burning or indigestion",
       "Chest pain that spreads to your left or right arm, neck, jaw, shoulder, upper belly or back",
       "Chest pain with sweating, nausea, lightheadedness or shortness of breath",
@@ -79,9 +96,13 @@
     ],
     "seeDoctorSoon": [
       "You think you might have angina",
-      "Chest pain or other angina symptoms that come and go"
+      "For stable, unchanged angina, contact your primary care provider or cardiologist within a few days."
     ],
     "sources": [
+      {
+        "title": "Angina",
+        "url": "https://medlineplus.gov/angina.html"
+      },
       {
         "title": "NHS: Angina",
         "url": "https://www.nhs.uk/conditions/angina/"
@@ -97,6 +118,14 @@
       {
         "title": "American Heart Association: Angina (chest pain)",
         "url": "https://www.heart.org/en/health-topics/heart-attack/angina-chest-pain"
+      },
+      {
+        "title": "Angina - when you have chest pain",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000088.htm"
+      },
+      {
+        "title": "Angina (Chest Pain)",
+        "url": "https://www.nhlbi.nih.gov/health/angina"
       }
     ],
     "msd": {
@@ -106,9 +135,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "cardiology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "cardiology",
+          "access": "referral"
+        }
+      ],
+      "timeframe": "Call today for new chest pain that has stopped"
     },
     "exams": [
       "ecg",
@@ -121,7 +156,7 @@
   "myocardial-infarction": {
     "name": "Heart attack (acute myocardial infarction)",
     "symptomNotes": {
-      "chest-pain": "Feels like a heavy weight pressing on the center of the chest; worse and longer-lasting than angina, and not relieved by rest or nitroglycerin",
+      "chest-pain": "Pressure, squeezing or pain in the center of the chest. It may last or come and go. Call 911 right away if you think it could be a heart attack.",
       "arm-hand-pain": "Usually spreads to the left arm, sometimes the right",
       "face-pain": "Can spread to the neck and jaw",
       "upper-back-pain": "Can spread to the back",
@@ -130,12 +165,12 @@
     "signs": [
       "A feeling in the center of the chest as if something heavy is pressing on it or squeezing it",
       "The pain can spread to the arms (usually the left, sometimes the right), neck, jaw or back; sometimes only these places hurt and the chest does not",
-      "Worse and longer-lasting than angina, and not relieved by rest or nitroglycerin",
+      "Chest discomfort can last or come and go. Call 911 right away for possible heart attack symptoms.",
       "Often comes with shortness of breath, sweating, nausea and vomiting; some people feel it as indigestion, with burning or fullness in the chest",
       "About a third of people have no chest pain; older people may mainly feel short of breath, and women often have less typical symptoms"
     ],
     "redFlags": [
-      "Chest pain that feels tight or squeezing (call emergency services right away; do not drive yourself to the hospital)",
+      "Chest pain that feels tight or squeezing. Call 911 right away for possible heart attack symptoms, even if you are unsure. Do not drive yourself.",
       "Chest pain that spreads to the arms, neck or jaw",
       "Severe difficulty breathing: gasping, choking, or unable to speak",
       "Lips or skin that are pale, blue or gray",
@@ -147,6 +182,10 @@
     "seeDoctorSoon": [],
     "sources": [
       {
+        "title": "Heart Attack",
+        "url": "https://medlineplus.gov/heartattack.html"
+      },
+      {
         "title": "NHS: Heart attack symptoms",
         "url": "https://www.nhs.uk/conditions/heart-attack/symptoms/"
       },
@@ -157,6 +196,10 @@
       {
         "title": "American Heart Association: Warning signs of a heart attack",
         "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
+      },
+      {
+        "title": "Heart Attack Symptoms",
+        "url": "https://www.nhlbi.nih.gov/health/heart-attack/symptoms"
       }
     ],
     "msd": {
@@ -166,14 +209,15 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "cardiology",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Call 911 now. Do not drive"
     },
     "exams": [
       "ecg",
@@ -197,9 +241,9 @@
       "Some people have chest pain or chest tightness; others notice nothing at all"
     ],
     "redFlags": [
-      "A fast or irregular heartbeat with chest pain, shortness of breath, sweating, nausea or vomiting",
-      "A fast or irregular heartbeat with fainting, dizziness or a fall",
-      "A fast or irregular heartbeat with a severe headache, weakness or numbness on one side of the face or body, blurred vision or loss of sight, confusion, or difficulty speaking (possible stroke)"
+      "A fast or irregular heartbeat with chest pain, shortness of breath, sweating, nausea or vomiting. Call 911.",
+      "A fast or irregular heartbeat with fainting, dizziness or a fall. Call 911.",
+      "A fast or irregular heartbeat with a severe headache, weakness or numbness on one side of the face or body, blurred vision or loss of sight, confusion, or difficulty speaking (possible stroke). Call 911."
     ],
     "seeDoctorSoon": [
       "You think you might have atrial fibrillation",
@@ -208,12 +252,24 @@
     ],
     "sources": [
       {
+        "title": "Atrial Fibrillation",
+        "url": "https://medlineplus.gov/atrialfibrillation.html"
+      },
+      {
         "title": "NHS: Atrial fibrillation",
         "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
       },
       {
         "title": "MSD Manual Consumer Version: Atrial Fibrillation",
         "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter"
+      },
+      {
+        "title": "Signs and Symptoms of Stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      },
+      {
+        "title": "What are the Symptoms of Atrial Fibrillation?",
+        "url": "https://www.heart.org/en/health-topics/atrial-fibrillation/what-are-the-symptoms-of-atrial-fibrillation-afib-or-af"
       }
     ],
     "msd": {
@@ -223,9 +279,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "cardiology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "cardiology",
+          "access": "referral"
+        }
+      ],
+      "timeframe": "Call today for new symptoms"
     },
     "exams": [
       "ecg",
@@ -255,12 +317,16 @@
     "seeDoctorSoon": [],
     "sources": [
       {
+        "title": "Aortic dissection",
+        "url": "https://medlineplus.gov/ency/article/000181.htm"
+      },
+      {
         "title": "MSD Manual Consumer Version: Aortic Dissection",
         "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
       },
       {
-        "title": "MedlinePlus: Aortic dissection",
-        "url": "https://medlineplus.gov/ency/article/000181.htm"
+        "title": "When to use the emergency room - adult",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000593.htm"
       }
     ],
     "msd": {
@@ -270,14 +336,15 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "vascular-surgery",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Call 911 now. Do not drive"
     },
     "exams": [
       "ecg",
@@ -297,15 +364,20 @@
       "Throbbing pain in one leg (rarely both), usually in the calf or thigh",
       "Swelling in the same leg",
       "The skin around the painful area turns red, bluish or darker (harder to see on dark skin), and the veins swell",
-      "More likely if you: are over 60, are overweight, smoke, are in hospital or recently had a hospital stay or surgery, have been in bed for more than 3 days, travel by plane, train or car for more than 4 hours, are pregnant or gave birth in the last 6 weeks, or take birth control pills or hormone replacement therapy that contain estrogen"
+      "Risk is higher with older age, overweight, smoking, a recent hospital stay or surgery, extended bed rest, travel longer than 4 hours, pregnancy or recent childbirth, or birth control or hormone therapy that contains estrogen."
     ],
     "redFlags": [
-      "Shortness of breath or chest pain along with leg pain and swelling: the clot may have reached your lungs (pulmonary embolism), which can be life-threatening"
+      "Call 911 for shortness of breath or chest pain, especially with leg pain and swelling. A clot may have reached your lungs."
     ],
     "seeDoctorSoon": [
-      "You think you might have a blood clot in your leg"
+      "Call your primary care provider right away if you think you may have a clot in your leg. You need a same-day assessment.",
+      "If you cannot get a same-day exam and any tests you need, go to an emergency room."
     ],
     "sources": [
+      {
+        "title": "Deep Vein Thrombosis",
+        "url": "https://medlineplus.gov/deepveinthrombosis.html"
+      },
       {
         "title": "NHS: Deep vein thrombosis (DVT)",
         "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
@@ -313,6 +385,10 @@
       {
         "title": "MSD Manual Consumer Version: Deep Vein Thrombosis in the Legs",
         "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt"
+      },
+      {
+        "title": "Understanding Your Risk for Blood Clots with Travel",
+        "url": "https://www.cdc.gov/blood-clots/risk-factors/travel.html"
       }
     ],
     "msd": {
@@ -322,9 +398,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "vascular-surgery"
+        "service": "in-person-today"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "hematology",
+          "access": "referral"
+        }
+      ],
+      "timeframe": "Get checked in person today"
     },
     "exams": [
       "d-dimer",
@@ -346,14 +428,18 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "A fever that lasts more than 3 days",
+      "A fever that lasts more than 4 days. Call promptly for a baby 3 months old or younger with a temperature of 100.4°F (38°C) or higher.",
       "Symptoms get worse, or have not improved after 10 days",
       "A very high temperature, or feeling hot and cold with shivering",
       "Shortness of breath or chest pain",
-      "A cough that lasts more than 3 weeks",
+      "A cough that persists, comes back after getting better, or worsens.",
       "You have diabetes, a long-term heart, lung or kidney condition, or a weakened immune system (for example, during chemotherapy)"
     ],
     "sources": [
+      {
+        "title": "Common Cold",
+        "url": "https://medlineplus.gov/commoncold.html"
+      },
       {
         "title": "NHS: Common cold",
         "url": "https://www.nhs.uk/conditions/common-cold/"
@@ -361,6 +447,10 @@
       {
         "title": "MSD Manual Consumer Version: Common Cold (Upper Respiratory Infection)",
         "url": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold"
+      },
+      {
+        "title": "Manage Common Cold",
+        "url": "https://www.cdc.gov/common-cold/treatment/index.html"
       }
     ],
     "msd": {
@@ -370,18 +460,10 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "general-practice"
+        "service": "primary-urgent-or-telehealth"
       },
-      "specialties": [
-        {
-          "department": "respiratory",
-          "access": "direct"
-        },
-        {
-          "department": "fever-clinic",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "Start with self-care"
     },
     "exams": [
       "physical-exam"
@@ -413,9 +495,13 @@
       "Coughing up yellow or green phlegm",
       "Chest pain that comes and goes, or comes on when you breathe or cough",
       "Feeling short of breath",
-      "No improvement after 2 to 3 days of taking antibiotics at home"
+      "You are getting worse or not starting to improve on the treatment your provider prescribed. Contact your provider promptly."
     ],
     "sources": [
+      {
+        "title": "Pneumonia",
+        "url": "https://medlineplus.gov/pneumonia.html"
+      },
       {
         "title": "NHS: Pneumonia",
         "url": "https://www.nhs.uk/conditions/pneumonia/"
@@ -432,14 +518,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "respiratory"
+        "service": "primary-or-urgent-care"
       },
       "specialties": [
         {
-          "department": "fever-clinic",
-          "access": "direct"
+          "department": "respiratory",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Get an in-person exam today"
     },
     "exams": [
       "physical-exam",
@@ -460,16 +547,20 @@
       "Usually starts in childhood, but can begin at any age"
     ],
     "redFlags": [
-      "During an asthma attack, you feel worse at any point",
-      "No improvement after using your reliever inhaler the maximum number of times for an attack (blue reliever inhaler: 1 puff every 30 to 60 seconds, up to 10 puffs; or follow the asthma action plan your doctor gave you)",
-      "You are having an asthma attack and do not have your inhaler with you"
+      "Call 911 if breathing is very hard or you are getting worse at any point during an asthma attack.",
+      "Use your rescue inhaler as directed by your asthma action plan as soon as symptoms start. Call 911 if your medicine is not relieving the attack.",
+      "Call 911 if you are having an asthma attack and do not have your rescue inhaler."
     ],
     "seeDoctorSoon": [
-      "After an asthma attack, see a doctor within 2 days, even if you feel better",
-      "You have asthma symptoms, or treatment is not working and you need your inhaler more and more often",
+      "Contact your primary care provider promptly after an asthma attack, even if you feel better. Follow your asthma action plan for follow-up.",
+      "Your asthma symptoms or need for rescue medicine are increasing. Ask your provider to review your plan.",
       "Symptoms affect your daily activities or wake you up at night"
     ],
     "sources": [
+      {
+        "title": "Asthma",
+        "url": "https://medlineplus.gov/asthma.html"
+      },
       {
         "title": "NHS: Asthma",
         "url": "https://www.nhs.uk/conditions/asthma/"
@@ -477,6 +568,10 @@
       {
         "title": "MSD Manual Consumer Version: Asthma",
         "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma"
+      },
+      {
+        "title": "Asthma Attack",
+        "url": "https://www.nhlbi.nih.gov/health/asthma/attacks"
       }
     ],
     "msd": {
@@ -486,9 +581,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "respiratory"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "respiratory",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "spirometry",
@@ -506,7 +606,8 @@
       "A cough with phlegm that will not go away, and repeated chest infections",
       "Symptoms come on slowly and get worse over many years",
       "Most common in people who smoke or used to smoke, and in people who have breathed in dust, fumes or chemicals at work for many years",
-      "Chest infections, breathing in smoke, strong smells such as cleaning products or perfume, very cold or hot weather, or windy weather can make it suddenly worse"
+      "Chest infections, breathing in smoke, strong smells such as cleaning products or perfume, very cold or hot weather, or windy weather can make it suddenly worse",
+      "Tell your primary care provider if you have a lasting cough, mucus or shortness of breath, especially if you smoke or used to smoke. They may check how well you breathe with spirometry."
     ],
     "redFlags": [
       "Severe difficulty breathing: gasping, choking, or unable to speak",
@@ -516,9 +617,13 @@
     "seeDoctorSoon": [
       "More breathless than usual",
       "Coughing up blood",
-      "A cough that lasts 3 weeks or more, or repeated chest infections"
+      "A cough that will not go away, or repeated lung infections."
     ],
     "sources": [
+      {
+        "title": "COPD",
+        "url": "https://medlineplus.gov/copd.html"
+      },
       {
         "title": "NHS: Chronic obstructive pulmonary disease (COPD)",
         "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/"
@@ -526,6 +631,10 @@
       {
         "title": "MSD Manual Consumer Version: Chronic Obstructive Pulmonary Disease",
         "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd"
+      },
+      {
+        "title": "Chronic Obstructive Pulmonary Disease: Screening",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chronic-obstructive-pulmonary-disease-screening"
       }
     ],
     "msd": {
@@ -535,9 +644,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "respiratory"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "respiratory",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "spirometry",
@@ -556,7 +670,7 @@
       "Bloating, a feeling of fullness, and a poorer appetite",
       "Nausea, and sometimes vomiting",
       "Many people have no symptoms at all",
-      "Common causes: infection with H. pylori bacteria, often taking painkillers such as ibuprofen or aspirin, and drinking too much alcohol"
+      "Common causes: infection with H. pylori bacteria, often taking pain relievers such as ibuprofen or aspirin, and drinking too much alcohol"
     ],
     "redFlags": [
       "Vomiting bright red blood, or vomit that looks like coffee grounds",
@@ -571,6 +685,10 @@
       "Vomiting again and again"
     ],
     "sources": [
+      {
+        "title": "Gastritis",
+        "url": "https://medlineplus.gov/ency/article/001150.htm"
+      },
       {
         "title": "NHS: Gastritis",
         "url": "https://www.nhs.uk/conditions/gastritis/"
@@ -587,9 +705,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "h-pylori-breath-test",
@@ -607,7 +730,7 @@
       "Pain in the upper belly just below the breastbone; it can be burning, dull or gnawing, and sometimes feels like hunger",
       "A duodenal ulcer often starts to hurt around 10 in the morning and can wake you at night; milk, food or antacids ease it, but the pain comes back two or three hours later",
       "There may also be indigestion, heartburn, bloating, nausea or vomiting",
-      "Common causes: infection with H. pylori bacteria and often taking painkillers such as ibuprofen; smoking and older age also raise the risk"
+      "Common causes: infection with H. pylori bacteria and often taking pain relievers such as ibuprofen; smoking and older age also raise the risk"
     ],
     "redFlags": [
       "Vomiting bright red blood, or vomit that looks like coffee grounds",
@@ -627,6 +750,10 @@
     ],
     "sources": [
       {
+        "title": "Peptic Ulcer",
+        "url": "https://medlineplus.gov/pepticulcer.html"
+      },
+      {
         "title": "NHS: Stomach ulcer",
         "url": "https://www.nhs.uk/conditions/stomach-ulcer/"
       },
@@ -642,9 +769,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "gastroscopy",
@@ -677,6 +809,10 @@
     "seeDoctorSoon": [],
     "sources": [
       {
+        "title": "Appendicitis",
+        "url": "https://medlineplus.gov/appendicitis.html"
+      },
+      {
         "title": "NHS: Appendicitis",
         "url": "https://www.nhs.uk/conditions/appendicitis/"
       },
@@ -697,9 +833,10 @@
       "specialties": [
         {
           "department": "general-surgery",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Go to an emergency room now"
     },
     "exams": [
       "physical-exam",
@@ -730,9 +867,13 @@
       "Yellowing of the skin or the whites of the eyes"
     ],
     "seeDoctorSoon": [
-      "Belly pain that lasts more than 30 minutes"
+      "Contact your provider right away if you think you are having a gallbladder attack. Follow the emergency advice above for severe pain, fever with chills or yellow skin or eyes."
     ],
     "sources": [
+      {
+        "title": "Gallstones",
+        "url": "https://medlineplus.gov/gallstones.html"
+      },
       {
         "title": "NHS: Gallstones",
         "url": "https://www.nhs.uk/conditions/gallstones/"
@@ -744,6 +885,14 @@
       {
         "title": "MSD Manual Consumer Version: Gallstones and Acute Cholecystitis",
         "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones"
+      },
+      {
+        "title": "Acute cholecystitis",
+        "url": "https://medlineplus.gov/ency/article/000264.htm"
+      },
+      {
+        "title": "Treatment for Gallstones",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/treatment"
       }
     ],
     "msd": {
@@ -757,14 +906,15 @@
       },
       "specialties": [
         {
-          "department": "hepatobiliary-surgery",
-          "access": "direct"
+          "department": "general-surgery",
+          "access": "referral"
         },
         {
           "department": "gastroenterology",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Go to an emergency room now"
     },
     "exams": [
       "abdominal-ultrasound",
@@ -799,16 +949,16 @@
     "seeDoctorSoon": [],
     "sources": [
       {
+        "title": "Acute pancreatitis",
+        "url": "https://medlineplus.gov/ency/article/000287.htm"
+      },
+      {
         "title": "NHS: Acute pancreatitis",
         "url": "https://www.nhs.uk/conditions/acute-pancreatitis/"
       },
       {
         "title": "MSD Manual Consumer Version: Acute Pancreatitis",
         "url": "https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis"
-      },
-      {
-        "title": "MedlinePlus: Acute pancreatitis",
-        "url": "https://medlineplus.gov/ency/article/000287.htm"
       }
     ],
     "msd": {
@@ -823,13 +973,14 @@
       "specialties": [
         {
           "department": "gastroenterology",
-          "access": "direct"
+          "access": "referral"
         },
         {
-          "department": "hepatobiliary-surgery",
-          "access": "direct"
+          "department": "general-surgery",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Go to an emergency room now"
     },
     "exams": [
       "amylase-lipase",
@@ -865,6 +1016,10 @@
     ],
     "sources": [
       {
+        "title": "GERD",
+        "url": "https://medlineplus.gov/gerd.html"
+      },
+      {
         "title": "NHS: Heartburn and acid reflux",
         "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
       },
@@ -880,9 +1035,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "gastroscopy",
@@ -893,8 +1053,8 @@
     "name": "Irritable bowel syndrome",
     "symptomNotes": {
       "lower-abdominal-pain": "Usually in the lower belly; worse after eating and better after a bowel movement",
-      "llq-pain": "Belly pain or cramps, can be in the lower left; eases after a poo",
-      "rlq-pain": "Belly pain or cramps, can be in the lower right; eases after a poo"
+      "llq-pain": "Belly pain or cramps, can be in the lower left; eases after a stool",
+      "rlq-pain": "Belly pain or cramps, can be in the lower right; eases after a stool"
     },
     "signs": [
       "Belly pain or cramps, usually in the lower belly, worse after eating and better after a bowel movement",
@@ -912,6 +1072,10 @@
     ],
     "sources": [
       {
+        "title": "Irritable Bowel Syndrome",
+        "url": "https://medlineplus.gov/irritablebowelsyndrome.html"
+      },
+      {
         "title": "NHS: Irritable bowel syndrome (IBS) symptoms",
         "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/"
       },
@@ -927,9 +1091,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -961,8 +1130,14 @@
       "Extremely bad pain",
       "A fever, or feeling hot and cold with shivering: a blocked kidney that is also infected needs treatment straight away"
     ],
-    "seeDoctorSoon": [],
+    "seeDoctorSoon": [
+      "If you cannot get a same-day exam and any tests you need, go to an emergency room."
+    ],
     "sources": [
+      {
+        "title": "Kidney Stones",
+        "url": "https://medlineplus.gov/kidneystones.html"
+      },
       {
         "title": "NHS: Kidney stones",
         "url": "https://www.nhs.uk/conditions/kidney-stones/"
@@ -987,18 +1162,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "urology"
+        "service": "in-person-today"
       },
       "specialties": [
         {
-          "department": "emergency",
-          "access": "direct"
-        },
-        {
-          "department": "nephrology",
-          "access": "direct"
+          "department": "urology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Get checked in person today"
     },
     "exams": [
       "urine-routine",
@@ -1027,11 +1199,15 @@
     ],
     "seeDoctorSoon": [
       "Blood in your urine, or pain in your back or side",
-      "Symptoms get worse quickly, have not improved after 48 hours, or keep coming back",
+      "Symptoms get worse quickly, do not improve with treatment, or keep coming back.",
       "A very high or very low temperature, or shivering",
-      "UTI symptoms in someone who is 65 or older, 15 or younger, male, pregnant, has diabetes, has a urinary catheter, or has a weakened immune system"
+      "Call promptly for UTI symptoms in a child, during pregnancy, with a urinary catheter, or if you have diabetes or a weakened immune system. A baby 3 months old or younger with a fever of 100.4°F (38°C) or higher needs care right away. Contact a provider promptly if you are an older adult or if you are male."
     ],
     "sources": [
+      {
+        "title": "Urinary Tract Infections",
+        "url": "https://medlineplus.gov/urinarytractinfections.html"
+      },
       {
         "title": "NHS: Urinary tract infections (UTIs)",
         "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
@@ -1039,6 +1215,10 @@
       {
         "title": "MSD Manual Consumer Version: Bladder Infection",
         "url": "https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/bladder-infection"
+      },
+      {
+        "title": "Urinary Tract Infection Basics",
+        "url": "https://www.cdc.gov/uti/about/index.html"
       }
     ],
     "msd": {
@@ -1048,14 +1228,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "urology"
+        "service": "primary-urgent-or-telehealth"
       },
       "specialties": [
         {
-          "department": "nephrology",
-          "access": "direct"
+          "department": "urology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Contact a provider promptly"
     },
     "exams": [
       "urine-routine",
@@ -1064,7 +1245,7 @@
     ]
   },
   "lumbar-disc-herniation": {
-    "name": "Slipped disc in the lower back (sciatica)",
+    "name": "Slipped disk in the lower back (sciatica)",
     "symptomNotes": {
       "leg-pain": "Sharp or burning pain in the buttock and down the back of one leg, often reaching the foot",
       "numbness": "Numbness or pins and needles in the leg or foot",
@@ -1076,7 +1257,8 @@
       "The pain running down the back of the leg is often sharp or burning",
       "The leg or foot may feel numb, tingle like pins and needles, or feel weak",
       "Moving, sneezing or coughing may make it hurt more",
-      "Often comes with lower back pain; usually caused by a disc in the lower spine bulging out and pressing on or rubbing the sciatic nerve"
+      "Often comes with lower back pain; usually caused by a disk in the lower spine bulging out and pressing on or rubbing the sciatic nerve",
+      "If you need a spine specialist, your provider may refer you to an orthopedic spine surgeon or a neurosurgeon."
     ],
     "redFlags": [
       "Sciatica in both legs",
@@ -1094,6 +1276,10 @@
     ],
     "sources": [
       {
+        "title": "Herniated Disk",
+        "url": "https://medlineplus.gov/herniateddisk.html"
+      },
+      {
         "title": "NHS: Sciatica",
         "url": "https://www.nhs.uk/conditions/sciatica/"
       },
@@ -1104,6 +1290,10 @@
       {
         "title": "MSD Manual Consumer Version: Herniated Disc in the Lower Back (Sciatica)",
         "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc"
+      },
+      {
+        "title": "Back Pain: Diagnosis, Treatment, and Steps to Take",
+        "url": "https://www.niams.nih.gov/health-topics/back-pain/diagnosis-treatment-and-steps-to-take"
       }
     ],
     "msd": {
@@ -1113,18 +1303,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
       "specialties": [
         {
-          "department": "spine-surgery",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Get care if pain persists"
     },
     "exams": [
       "physical-exam",
@@ -1145,7 +1332,8 @@
       "Neck and shoulder pain or stiffness that comes and goes",
       "Headaches that often start at the back of the neck",
       "It is the normal wear and tear of the neck spine that comes with age, most common after 40, and many people have no symptoms at all",
-      "Some people get pins and needles in one arm or pain between the shoulder blades; if this happens, see a doctor soon"
+      "Some people get pins and needles in one arm or pain between the shoulder blades; if this happens, see a doctor soon",
+      "If you need a spine specialist, your provider may refer you to an orthopedic spine surgeon or a neurosurgeon."
     ],
     "redFlags": [
       "New difficulty walking",
@@ -1162,12 +1350,20 @@
     ],
     "sources": [
       {
+        "title": "Cervical spondylosis",
+        "url": "https://medlineplus.gov/ency/article/000436.htm"
+      },
+      {
         "title": "NHS: Cervical spondylosis",
         "url": "https://www.nhs.uk/conditions/cervical-spondylosis/"
       },
       {
         "title": "MSD Manual Consumer Version: Cervical Spondylosis",
         "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/cervical-spondylosis"
+      },
+      {
+        "title": "Back Pain: Diagnosis, Treatment, and Steps to Take",
+        "url": "https://www.niams.nih.gov/health-topics/back-pain/diagnosis-treatment-and-steps-to-take"
       }
     ],
     "msd": {
@@ -1177,18 +1373,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
       "specialties": [
         {
-          "department": "spine-surgery",
-          "access": "direct"
-        },
-        {
-          "department": "rehabilitation",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Schedule a visit if symptoms persist"
     },
     "exams": [
       "physical-exam",
@@ -1216,6 +1409,10 @@
     ],
     "sources": [
       {
+        "title": "Frozen shoulder",
+        "url": "https://medlineplus.gov/ency/article/000455.htm"
+      },
+      {
         "title": "NHS: Frozen shoulder",
         "url": "https://www.nhs.uk/conditions/frozen-shoulder/"
       }
@@ -1227,18 +1424,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Schedule a visit if symptoms persist"
     },
     "exams": [
       "physical-exam",
@@ -1269,6 +1463,10 @@
     ],
     "sources": [
       {
+        "title": "Osteoarthritis",
+        "url": "https://medlineplus.gov/osteoarthritis.html"
+      },
+      {
         "title": "NHS: Osteoarthritis",
         "url": "https://www.nhs.uk/conditions/osteoarthritis/"
       },
@@ -1292,18 +1490,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
       "specialties": [
         {
-          "department": "rheumatology",
-          "access": "direct"
-        },
-        {
-          "department": "rehabilitation",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Schedule a visit if symptoms persist"
     },
     "exams": [
       "physical-exam",
@@ -1328,12 +1523,16 @@
     ],
     "redFlags": [
       "Joint pain and swelling that are getting worse, together with a high fever or feeling hot and cold with shivering, or nausea and being unable to eat: this may be an infection inside the joint",
-      "A temperature above 38.3°C, chills, or serious symptoms such as weakness, vomiting, a rash or shortness of breath"
+      "A temperature above 101°F (38.3°C), chills, weakness, vomiting, rash or shortness of breath along with a painful, swollen joint."
     ],
     "seeDoctorSoon": [
       "You have gout symptoms for the first time"
     ],
     "sources": [
+      {
+        "title": "Gout",
+        "url": "https://medlineplus.gov/gout.html"
+      },
       {
         "title": "NHS: Gout",
         "url": "https://www.nhs.uk/conditions/gout/"
@@ -1354,14 +1553,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "rheumatology"
+        "service": "primary-or-urgent-care"
       },
       "specialties": [
         {
-          "department": "endocrinology",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Get checked within a day or two for a first attack"
     },
     "exams": [
       "uric-acid",
@@ -1390,6 +1590,10 @@
     ],
     "sources": [
       {
+        "title": "Plantar fasciitis",
+        "url": "https://medlineplus.gov/ency/article/007021.htm"
+      },
+      {
         "title": "NHS: Plantar fasciitis",
         "url": "https://www.nhs.uk/conditions/plantar-fasciitis/"
       },
@@ -1405,14 +1609,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Schedule a visit if symptoms persist"
     },
     "exams": [
       "physical-exam",
@@ -1438,6 +1643,10 @@
     ],
     "sources": [
       {
+        "title": "Tennis elbow",
+        "url": "https://medlineplus.gov/ency/article/000449.htm"
+      },
+      {
         "title": "NHS: Tennis elbow",
         "url": "https://www.nhs.uk/conditions/tennis-elbow/"
       },
@@ -1453,18 +1662,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Schedule a visit if symptoms persist"
     },
     "exams": [
       "physical-exam"
@@ -1497,6 +1703,10 @@
     ],
     "sources": [
       {
+        "title": "Low back pain - acute",
+        "url": "https://medlineplus.gov/ency/article/007425.htm"
+      },
+      {
         "title": "NHS: Back pain",
         "url": "https://www.nhs.uk/conditions/back-pain/"
       },
@@ -1512,18 +1722,10 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
-      "specialties": [
-        {
-          "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "Schedule a visit if symptoms persist"
     },
     "exams": [
       "physical-exam"
@@ -1550,6 +1752,10 @@
     ],
     "sources": [
       {
+        "title": "Costochondritis",
+        "url": "https://medlineplus.gov/ency/article/000164.htm"
+      },
+      {
         "title": "NHS: Costochondritis",
         "url": "https://www.nhs.uk/conditions/costochondritis/"
       }
@@ -1561,18 +1767,10 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "general-practice"
+        "service": "primary-or-urgent-care"
       },
-      "specialties": [
-        {
-          "department": "cardiology",
-          "access": "direct"
-        },
-        {
-          "department": "orthopedics",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "Get checked today for new chest pain"
     },
     "exams": [
       "physical-exam",
@@ -1591,7 +1789,7 @@
     "signs": [
       "A throbbing headache, which may be severe, often on one side of the head and worse when you move",
       "An attack usually lasts 4 hours to 3 days",
-      "Feeling or being sick, and being very sensitive to light and sound",
+      "Nausea or vomiting, and being very sensitive to light and sound",
       "Some people get warning signs (an aura) before an attack: zigzag lines or flashing lights, numbness or pins and needles, dizziness, or difficulty speaking; the aura usually lasts no more than 1 hour"
     ],
     "redFlags": [
@@ -1611,6 +1809,10 @@
       "Attacks are severe, getting worse, lasting longer than usual, or happening more than once a week"
     ],
     "sources": [
+      {
+        "title": "Migraine",
+        "url": "https://medlineplus.gov/migraine.html"
+      },
       {
         "title": "NHS: Migraine",
         "url": "https://www.nhs.uk/conditions/migraine/"
@@ -1635,9 +1837,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -1652,11 +1859,11 @@
       "face-pain": "The face may hurt too"
     },
     "signs": [
-      "Pain on both sides of the head, in the face or in the neck",
+      "Pain on both sides of the head, in the face or in the neck.",
       "Feels like pressure on the head, or a tight band squeezing it",
       "The painful area may be tender, and touching the scalp makes it worse",
       "Each episode lasts at least 30 minutes and can go on for several days",
-      "Often linked to stress, poor sleep and caffeine; taking painkillers too often or for too long can also cause headaches"
+      "Often linked to stress, poor sleep and caffeine; taking pain relievers too often or for too long can also cause headaches"
     ],
     "redFlags": [
       "A headache after a head injury",
@@ -1670,10 +1877,14 @@
     ],
     "seeDoctorSoon": [
       "A severe headache with jaw pain when eating, blurred or double vision, or a tender scalp",
-      "Headaches several times a week, or severe headaches, that painkillers and relaxing do not help",
+      "Headaches several times a week, or severe headaches, that pain relievers and relaxing do not help",
       "Throbbing pain on one side of the head or in the forehead, or headaches with nausea, vomiting, or sensitivity to light and sound: this may be migraine or another type of headache"
     ],
     "sources": [
+      {
+        "title": "Tension headache",
+        "url": "https://medlineplus.gov/ency/article/000797.htm"
+      },
       {
         "title": "NHS: Tension headaches",
         "url": "https://www.nhs.uk/conditions/tension-headaches/"
@@ -1698,7 +1909,7 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": []
     },
@@ -1720,21 +1931,28 @@
       "difficulty-swallowing": "Swallowing can become hard, and food or drink may go down the wrong way"
     },
     "signs": [
-      "Face: one side of the face has drooped, and the person may not be able to smile",
-      "Arms: the person cannot lift both arms all the way and keep them there",
-      "Speech: slurred speech, or speech that sounds garbled",
-      "Other signs: weakness or numbness on one side of the body, blurred vision or loss of sight in one or both eyes, trouble finding words",
-      "Other signs: confusion, memory loss, dizziness or falling, a severe headache, feeling or being sick"
+      "Use B.E. F.A.S.T. to recognize stroke. Balance: sudden dizziness, loss of balance or trouble walking.",
+      "Eyes: sudden trouble seeing in one or both eyes.",
+      "Face: ask the person to smile and look for drooping on one side.",
+      "Arms: ask them to lift both arms and watch whether one drifts down.",
+      "Speech: ask them to repeat a simple phrase. Listen for slurred speech or difficulty getting words out.",
+      "Time: call 911 right away if any of these signs start. Note when the symptoms first appeared.",
+      "Sudden confusion, weakness or numbness on one side, or a severe headache can also be signs. Some people also have nausea or vomiting."
     ],
     "redFlags": [
       "One side of the face droops and the person cannot smile",
       "The person cannot lift both arms and keep them there",
       "Slurred or garbled speech",
-      "Stroke signs at any time in the past 24 hours: call emergency services even if they have gone",
-      "Sudden loss of balance, or being unable to stand or walk steadily"
+      "Call 911 immediately for any possible stroke signs, even if they have already gone away. Do not drive yourself.",
+      "Sudden loss of balance, or being unable to stand or walk steadily",
+      "Sudden trouble seeing in one or both eyes, sudden weakness or numbness on one side, sudden confusion, or a sudden severe headache with no known cause."
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Stroke",
+        "url": "https://medlineplus.gov/stroke.html"
+      },
       {
         "title": "NHS: Stroke symptoms",
         "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
@@ -1755,14 +1973,15 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "neurology",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Call 911 now. Do not drive"
     },
     "exams": [
       "head-ct",
@@ -1784,9 +2003,13 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "See a doctor if your face hurts often or all the time; ordinary painkillers may not work, and it is best to see a dentist first to rule out a tooth problem"
+      "See your primary care provider if facial pain keeps coming back or does not go away. Tell them if it feels like a toothache. They can check for other causes and refer you if needed."
     ],
     "sources": [
+      {
+        "title": "Trigeminal neuralgia",
+        "url": "https://medlineplus.gov/ency/article/000742.htm"
+      },
       {
         "title": "NHS: Trigeminal neuralgia",
         "url": "https://www.nhs.uk/conditions/trigeminal-neuralgia/"
@@ -1803,12 +2026,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "neurology",
+          "access": "referral"
         }
       ]
     },
@@ -1826,16 +2049,21 @@
     "signs": [
       "The first sign is a patch of skin that tingles, hurts or itches, sometimes with a headache or feeling generally unwell; this can start 2 to 3 days before the rash",
       "Then red patches and blisters appear on the same area of skin",
-      "The rash is on one side of the body only, most often on the chest and tummy, but it can also appear on the face, around the eyes or on the genitals; a rash on both the left and right sides of the body is usually not shingles",
-      "A few people have the pain without a rash"
+      "The rash is on one side of the body only, most often on the chest and belly, but it can also appear on the face, around the eyes or on the genitals; a rash on both the left and right sides of the body is usually not shingles",
+      "A few people have the pain without a rash",
+      "The CDC recommends shingles vaccination with Shingrix for adults 50 and older and for adults 19 and older with weakened immune systems. Ask your provider or pharmacist about it."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "See a doctor soon if you think you have shingles; antiviral medicine works best when started within 3 days of the rash appearing, and may not work after 3 days",
-      "The rash is on your eye or nose, or your vision changes",
-      "You are pregnant; you are breastfeeding and the rash is on your breast; your immune system is severely weakened, for example by chemotherapy; or you are 17 or under"
+      "Contact a provider as soon as you suspect shingles. Antiviral medicine works best when started within 72 hours of the first symptoms.",
+      "Get medical care right away if you develop a rash near the eye or on the nose, or have a change in vision.",
+      "Call promptly if you are pregnant, breastfeeding with a rash on the breast, have a weakened immune system, or are caring for a child with suspected shingles."
     ],
     "sources": [
+      {
+        "title": "Shingles",
+        "url": "https://medlineplus.gov/shingles.html"
+      },
       {
         "title": "NHS: Shingles",
         "url": "https://www.nhs.uk/conditions/shingles/"
@@ -1843,6 +2071,14 @@
       {
         "title": "MSD Manual Consumer Version: Shingles",
         "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      },
+      {
+        "title": "Clinical Overview of Shingles (Herpes Zoster)",
+        "url": "https://www.cdc.gov/shingles/hcp/clinical-overview/index.html"
+      },
+      {
+        "title": "Shingles Vaccination",
+        "url": "https://www.cdc.gov/shingles/vaccines/index.html"
       }
     ],
     "msd": {
@@ -1852,14 +2088,10 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "dermatology"
+        "service": "primary-urgent-or-telehealth"
       },
-      "specialties": [
-        {
-          "department": "pain-management",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "Get care as soon as you suspect shingles"
     },
     "exams": [
       "physical-exam"
@@ -1884,6 +2116,10 @@
     ],
     "sources": [
       {
+        "title": "Postherpetic neuralgia - aftercare",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000555.htm"
+      },
+      {
         "title": "NHS: Post-herpetic neuralgia",
         "url": "https://www.nhs.uk/conditions/post-herpetic-neuralgia/"
       },
@@ -1899,12 +2135,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "pain-management"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "dermatology",
-          "access": "direct"
+          "department": "pain-management",
+          "access": "referral"
         }
       ]
     },
@@ -1932,6 +2168,10 @@
     ],
     "sources": [
       {
+        "title": "Carpal Tunnel Syndrome",
+        "url": "https://medlineplus.gov/carpaltunnelsyndrome.html"
+      },
+      {
         "title": "NHS: Carpal tunnel syndrome",
         "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/"
       },
@@ -1947,12 +2187,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "neurology",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         }
       ]
     },
@@ -1988,6 +2228,10 @@
     ],
     "sources": [
       {
+        "title": "Benign positional vertigo",
+        "url": "https://medlineplus.gov/ency/article/001420.htm"
+      },
+      {
         "title": "NHS: Vertigo",
         "url": "https://www.nhs.uk/conditions/vertigo/"
       },
@@ -2003,12 +2247,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ent"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "neurology",
-          "access": "direct"
+          "department": "ent",
+          "access": "referral"
+        },
+        {
+          "department": "rehabilitation",
+          "access": "referral"
         }
       ]
     },
@@ -2032,13 +2280,17 @@
       "Most people get better within 6 months; some take longer"
     ],
     "redFlags": [
-      "One side of the face drooping, being unable to lift both arms and keep them there, or slurred speech: these may be signs of a stroke"
+      "Call 911 for sudden facial drooping, arm weakness or slurred speech. These can be signs of a stroke."
     ],
     "seeDoctorSoon": [
-      "See a doctor soon if your face weakens like this; treatment works better if it starts within 72 hours",
-      "See a doctor again if your symptoms are no better after 3 weeks"
+      "Get new facial weakness checked right away. Early treatment helps. Follow the emergency advice above for possible stroke signs.",
+      "Contact your provider again if your symptoms are not improving."
     ],
     "sources": [
+      {
+        "title": "Bell's Palsy",
+        "url": "https://medlineplus.gov/bellspalsy.html"
+      },
       {
         "title": "NHS: Bell's palsy",
         "url": "https://www.nhs.uk/conditions/bells-palsy/"
@@ -2046,6 +2298,14 @@
       {
         "title": "MSD Manual Consumer Version: Bell Palsy",
         "url": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy"
+      },
+      {
+        "title": "Signs and Symptoms of Stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      },
+      {
+        "title": "Bell palsy",
+        "url": "https://medlineplus.gov/ency/article/000773.htm"
       }
     ],
     "msd": {
@@ -2055,14 +2315,19 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "neurology"
+        "service": "primary-or-urgent-care"
       },
       "specialties": [
         {
+          "department": "neurology",
+          "access": "referral"
+        },
+        {
           "department": "ent",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Get checked right away for new facial weakness"
     },
     "exams": [
       "physical-exam",
@@ -2080,18 +2345,24 @@
       "Losing weight without trying",
       "Blurred vision, cuts and wounds that heal slowly, itching around the penis or vagina, or thrush that keeps coming back",
       "Not everyone has symptoms, and they can come on slowly; a blood sugar test is needed to find it",
-      "Higher risk: people of Chinese, South Asian or African descent over 25, white people over 40, people whose parent, brother or sister has type 2 diabetes, people who are overweight and inactive, and people with high blood pressure"
+      "Risk is higher at age 45 or older, with overweight, a parent or sibling with type 2 diabetes, low physical activity, high blood pressure or a history of diabetes during pregnancy. Some racial and ethnic groups in the United States also have higher rates.",
+      "The USPSTF recommends screening adults ages 35–70 with overweight or obesity. Ask about earlier screening if you are at higher risk, or about screening at a BMI of 23 or higher if you are Asian American."
     ],
     "redFlags": [
       "Thirst and peeing a lot, together with confusion, drowsiness or being impossible to wake (possibly hyperosmolar hyperglycemic state, which is more common in type 2 diabetes)",
-      "Thirst and peeing a lot, together with tummy pain, nausea or vomiting, breathing that is deeper and faster than usual, or breath that smells fruity or like nail polish remover (possibly diabetic ketoacidosis)",
-      "If you use insulin: a blood ketone level above 3 mmol/L, or urine ketones of 2+ or more"
+      "Thirst and peeing a lot, together with belly pain, nausea or vomiting, breathing that is deeper and faster than usual, or breath that smells fruity or like nail polish remover (possibly diabetic ketoacidosis)",
+      "High ketones, such as moderate or large urine ketones, can signal ketoacidosis. Call 911 or go to the emergency room right away.",
+      "Blood sugar that stays at 300 mg/dL (16.7 mmol/L) or higher, fruity-smelling breath, trouble breathing or vomiting that keeps you from drinking. Go to the emergency room or call 911."
     ],
     "seeDoctorSoon": [
-      "You think you or your child may have type 2 diabetes, or you are in a high-risk group",
-      "If you use insulin: your blood sugar is high and does not come down after taking insulin; your blood ketones are 0.6 to 1.5 mmol/L and you feel unwell; or your blood ketones are 1.6 to 3 mmol/L, even if you feel well"
+      "Ask a primary care provider about testing if you or your child have symptoms, or if you have risk factors.",
+      "If you are sick or your blood sugar reaches 250 mg/dL (13.9 mmol/L), follow your sick-day plan and check for ketones. Contact your diabetes care team promptly if your blood sugar stays high despite treatment or you are unsure what your ketone result means. Get emergency care for high ketones or the warning signs above."
     ],
     "sources": [
+      {
+        "title": "Diabetes Type 2",
+        "url": "https://medlineplus.gov/diabetestype2.html"
+      },
       {
         "title": "NHS: Type 2 diabetes symptoms",
         "url": "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/"
@@ -2107,6 +2378,22 @@
       {
         "title": "MSD Manual Consumer Version: Type 2 Diabetes",
         "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus"
+      },
+      {
+        "title": "Diabetic Ketoacidosis",
+        "url": "https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html"
+      },
+      {
+        "title": "Diabetes Risk Factors",
+        "url": "https://www.cdc.gov/diabetes/risk-factors/index.html"
+      },
+      {
+        "title": "Prediabetes and Type 2 Diabetes: Screening",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes"
+      },
+      {
+        "title": "Ketones urine test",
+        "url": "https://medlineplus.gov/ency/article/003585.htm"
       }
     ],
     "msd": {
@@ -2116,9 +2403,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "endocrinology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "endocrinology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "blood-glucose"
@@ -2151,6 +2443,10 @@
     ],
     "sources": [
       {
+        "title": "Hyperthyroidism",
+        "url": "https://medlineplus.gov/hyperthyroidism.html"
+      },
+      {
         "title": "NHS: Overactive thyroid (hyperthyroidism) symptoms",
         "url": "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/symptoms/"
       },
@@ -2166,9 +2462,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "endocrinology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "endocrinology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "thyroid-function",
@@ -2183,13 +2484,17 @@
       "Tiredness, lack of energy, shortness of breath and palpitations",
       "Pale skin and headaches",
       "Less common: ringing in the ears, changes in taste, itchy skin, a sore tongue, hair loss, difficulty swallowing, sores at the corners of the mouth, spoon-shaped nails, and craving ice, paper or other things that are not food",
-      "Common causes: heavy periods, pregnancy, and bleeding in the stomach or gut (which can be caused by painkillers such as ibuprofen or aspirin, stomach ulcers, inflammation of the bowel or food pipe, piles, or tumors of the stomach or gut)"
+      "Common causes: heavy periods, pregnancy, and bleeding in the stomach or gut (which can be caused by pain relievers such as ibuprofen or aspirin, stomach ulcers, inflammation of the bowel or esophagus, hemorrhoids, or tumors of the stomach or gut)"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "You think you may have iron deficiency anemia"
     ],
     "sources": [
+      {
+        "title": "Iron deficiency anemia",
+        "url": "https://medlineplus.gov/ency/article/000584.htm"
+      },
       {
         "title": "NHS: Iron deficiency anaemia",
         "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
@@ -2206,12 +2511,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "hematology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
           "department": "gastroenterology",
-          "access": "direct"
+          "access": "referral"
+        },
+        {
+          "department": "hematology",
+          "access": "referral"
         }
       ]
     },
@@ -2239,15 +2548,21 @@
     "redFlags": [],
     "seeDoctorSoon": [
       "Feeling generally unwell",
-      "A very high temperature, or feeling hot and shivery",
+      "A fever of 102.2°F (39°C) or higher, or feeling very hot with chills. A baby 3 months old or younger with a fever of 100.4°F (38°C) or higher needs care right away.",
       "Swelling around the ear",
       "Fluid coming out of the ear",
       "Changes in hearing, or new hearing loss",
       "Nausea, vomiting or dizziness, or a very sore throat",
       "A child under 1 with pain in both ears",
-      "You have diabetes, a heart, lung, kidney or nervous system condition, or a weakened immune system"
+      "You have diabetes, a heart, lung, kidney or nervous system condition, or a weakened immune system",
+      "Symptoms are getting worse or lasting more than 2–3 days.",
+      "If your provider cannot see you promptly, urgent care is another option."
     ],
     "sources": [
+      {
+        "title": "Ear Infections",
+        "url": "https://medlineplus.gov/earinfections.html"
+      },
       {
         "title": "NHS: Ear infections",
         "url": "https://www.nhs.uk/conditions/ear-infections/"
@@ -2259,6 +2574,10 @@
       {
         "title": "MSD Manual Consumer Version: Acute Otitis Media",
         "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute"
+      },
+      {
+        "title": "Ear Infection Basics",
+        "url": "https://www.cdc.gov/ear-infection/about/index.html"
       }
     ],
     "msd": {
@@ -2268,9 +2587,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "ent"
+        "service": "primary-or-pediatrician"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "ent",
+          "access": "referral"
+        }
+      ],
+      "timeframe": "Call today if symptoms are bad or worsening"
     },
     "exams": [
       "otoscopy"
@@ -2285,7 +2610,7 @@
     "signs": [
       "A sore throat and difficulty swallowing",
       "Red, swollen tonsils, possibly with spots of pus or white patches",
-      "Fever, headache, cough, earache, feeling or being sick, and tiredness",
+      "Fever, headache, cough, earache, nausea or vomiting, and tiredness",
       "Swollen, painful glands in the neck, and bad breath",
       "Usually gets better in 3 to 4 days, but can take longer"
     ],
@@ -2297,9 +2622,14 @@
     ],
     "seeDoctorSoon": [
       "Spots of pus on the tonsils",
-      "A throat so sore that it is hard to eat or drink"
+      "A throat so sore that it is hard to eat or drink",
+      "A sore throat that has not started to improve within a few days, blood in saliva or mucus, or signs of dehydration."
     ],
     "sources": [
+      {
+        "title": "Tonsillitis",
+        "url": "https://medlineplus.gov/tonsillitis.html"
+      },
       {
         "title": "NHS: Tonsillitis",
         "url": "https://www.nhs.uk/conditions/tonsillitis/"
@@ -2307,6 +2637,10 @@
       {
         "title": "MSD Manual Consumer Version: Acute Tonsillitis",
         "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection"
+      },
+      {
+        "title": "Sore Throat Basics",
+        "url": "https://www.cdc.gov/sore-throat/about/index.html"
       }
     ],
     "msd": {
@@ -2316,18 +2650,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ent"
+        "service": "primary-urgent-or-telehealth"
       },
       "specialties": [
         {
-          "department": "general-practice",
-          "access": "direct"
-        },
-        {
-          "department": "fever-clinic",
-          "access": "direct"
+          "department": "ent",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Start with self-care"
     },
     "exams": [
       "physical-exam",
@@ -2354,10 +2685,14 @@
     ],
     "seeDoctorSoon": [
       "Feeling very unwell",
-      "Painkillers do not help, or symptoms are getting worse",
+      "Pain relievers do not help, or symptoms are getting worse",
       "A weakened immune system, for example during chemotherapy"
     ],
     "sources": [
+      {
+        "title": "Sinusitis",
+        "url": "https://medlineplus.gov/sinusitis.html"
+      },
       {
         "title": "NHS: Sinusitis (sinus infection)",
         "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/"
@@ -2374,9 +2709,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ent"
+        "service": "primary-urgent-or-telehealth"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "ent",
+          "access": "referral"
+        }
+      ],
+      "timeframe": "Start with self-care"
     },
     "exams": [
       "physical-exam",
@@ -2394,7 +2735,7 @@
       "Sudden severe eye pain and a red eye; the area around the eye hurts to press",
       "Blurred vision and rainbow-colored rings around bright lights; vision can drop suddenly",
       "Headache, nausea and vomiting",
-      "Without prompt treatment, an acute attack can cause complete loss of sight within 2 to 3 hours",
+      "An acute attack can cause vision loss without immediate treatment.",
       "Chronic glaucoma usually causes no symptoms and is mostly found during a routine eye test"
     ],
     "redFlags": [
@@ -2402,6 +2743,10 @@
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Types of Glaucoma",
+        "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma/types-glaucoma"
+      },
       {
         "title": "NHS: Glaucoma",
         "url": "https://www.nhs.uk/conditions/glaucoma/"
@@ -2423,9 +2768,10 @@
       "specialties": [
         {
           "department": "ophthalmology",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Go to an emergency room now"
     },
     "exams": [
       "eye-pressure",
@@ -2442,17 +2788,22 @@
       "Red eyes that burn or feel gritty",
       "Pus-like discharge that sticks to the eyelashes, with itchy, watery eyes",
       "Usually affects both eyes",
-      "Eye pain is not a usual sign of conjunctivitis; pain may mean a more serious eye problem"
+      "Eye pain is not a usual sign of conjunctivitis; pain may mean a more serious eye problem",
+      "Wash your hands often and avoid sharing towels, pillowcases or eye drops. Ask your provider about going back to school or work, especially if you still have symptoms and will be in close contact with others."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Eye pain",
-      "Sensitivity to light",
-      "Changes in vision, such as seeing wavy lines or flashing lights",
-      "Very red eyes (one or both)",
-      "A baby less than 30 days old has a red eye with sticky discharge"
+      "Eye pain. Get checked by an eye doctor today.",
+      "Sensitivity to light. Get checked by an eye doctor today.",
+      "Changes in vision, such as seeing wavy lines or flashing lights. Get checked by an eye doctor today.",
+      "Severe redness in one or both eyes. Get checked by an eye doctor today.",
+      "Call the pediatrician right away if a newborn has a red eye or discharge. Go to the emergency room if the baby cannot be seen right away."
     ],
     "sources": [
+      {
+        "title": "Conjunctivitis or pink eye",
+        "url": "https://medlineplus.gov/ency/article/001010.htm"
+      },
       {
         "title": "NHS: Conjunctivitis",
         "url": "https://www.nhs.uk/conditions/conjunctivitis/"
@@ -2460,6 +2811,14 @@
       {
         "title": "MSD Manual Consumer Version: Conjunctivitis (Pink Eye)",
         "url": "https://www.msdmanuals.com/home/eye-disorders/conjunctival-and-scleral-disorders/infectious-conjunctivitis"
+      },
+      {
+        "title": "About Pink Eye",
+        "url": "https://www.cdc.gov/conjunctivitis/about/index.html"
+      },
+      {
+        "title": "How to Prevent Pink Eye",
+        "url": "https://www.cdc.gov/conjunctivitis/prevention/index.html"
       }
     ],
     "msd": {
@@ -2469,9 +2828,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "ophthalmology"
+        "service": "primary-urgent-or-telehealth"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "ophthalmology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -2481,25 +2845,29 @@
   "dysmenorrhea": {
     "name": "Period pain (dysmenorrhea)",
     "symptomNotes": {
-      "menstrual-pain": "Cramping pain in the lower tummy that comes in waves around your period; it can be sharp or dull and usually lasts no more than 3 days",
+      "menstrual-pain": "Cramping pain in the lower belly that comes in waves around your period; it can be sharp or dull and usually lasts no more than 3 days",
       "low-back-pain": "Can spread to the lower back and thighs"
     },
     "signs": [
-      "Tummy pain when your period starts or is about to start",
-      "Cramping pain in the lower tummy that comes in waves and can spread to the lower back and thighs",
+      "Belly pain when your period starts or is about to start.",
+      "Cramping pain in the lower belly that comes in waves and can spread to the lower back and thighs",
       "It can be a sharp pain or a dull ache",
       "Usually lasts no more than 3 days, and may get in the way of daily activities",
-      "Endometriosis, adenomyosis, fibroids, pelvic inflammatory disease and an IUD (coil), especially in the first 3 to 6 months after it is fitted, can also cause period pain"
+      "Endometriosis, adenomyosis, fibroids, pelvic inflammatory disease and an intrauterine device (IUD) can cause cramping. Ask your provider if pain is new or worse after IUD placement."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Pelvic pain or period pain that is very bad or worse than usual, and painkillers do not help",
+      "Pelvic pain or period pain that is very bad or worse than usual, and pain relievers do not help",
       "Periods become more painful, heavier or irregular",
       "Bleeding between periods",
-      "A swollen tummy, loss of appetite, or unexplained weight loss",
+      "A swollen belly, loss of appetite, or unexplained weight loss",
       "Pain during sex, when peeing or when having a bowel movement"
     ],
     "sources": [
+      {
+        "title": "Period Pain",
+        "url": "https://medlineplus.gov/periodpain.html"
+      },
       {
         "title": "NHS: Period pain",
         "url": "https://www.nhs.uk/conditions/period-pain/"
@@ -2516,9 +2884,10 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gynecology"
+        "service": "ob-gyn"
       },
-      "specialties": []
+      "specialties": [],
+      "timeframe": "Schedule a routine visit"
     },
     "exams": [
       "physical-exam",
@@ -2542,9 +2911,14 @@
     "redFlags": [],
     "seeDoctorSoon": [
       "Your breathing stops and starts during sleep, or you make gasping or choking noises (it helps to bring someone who has seen you sleep to the appointment)",
-      "You always feel very sleepy during the day"
+      "You always feel very sleepy during the day",
+      "Tell your primary care provider about snoring, pauses in breathing or daytime sleepiness. They can refer you to a sleep medicine specialist or sleep lab."
     ],
     "sources": [
+      {
+        "title": "Obstructive sleep apnea - adults",
+        "url": "https://medlineplus.gov/ency/article/000811.htm"
+      },
       {
         "title": "NHS: Sleep apnoea",
         "url": "https://www.nhs.uk/conditions/sleep-apnoea/"
@@ -2561,14 +2935,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "respiratory"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "ent",
-          "access": "direct"
+          "department": "respiratory",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Schedule a visit with primary care"
     },
     "exams": [
       "sleep-study"
@@ -2603,6 +2978,10 @@
     ],
     "sources": [
       {
+        "title": "Back Pain",
+        "url": "https://medlineplus.gov/backpain.html"
+      },
+      {
         "title": "NHS: Back pain",
         "url": "https://www.nhs.uk/conditions/back-pain/"
       }
@@ -2614,18 +2993,10 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
-      "specialties": [
-        {
-          "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "Schedule a visit if symptoms persist"
     },
     "exams": [
       "physical-exam"
@@ -2659,6 +3030,10 @@
     ],
     "sources": [
       {
+        "title": "Ankylosing Spondylitis",
+        "url": "https://medlineplus.gov/ankylosingspondylitis.html"
+      },
+      {
         "title": "NHS: Ankylosing spondylitis",
         "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
       },
@@ -2678,12 +3053,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "rheumatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "orthopedics",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         }
       ]
     },
@@ -2705,7 +3080,9 @@
       "Osteoporosis makes bones fragile, so a minor fall or injury can break one; this is often the first sign of osteoporosis",
       "Small breaks in the bones of the spine can cause back pain, a curved or hunched back, and getting shorter",
       "Many people with osteoporosis have no symptoms",
-      "More likely in older people, women after the menopause, people whose parent had osteoporosis, people taking steroid tablets for a long time, smokers, heavy drinkers, and people who are underweight or low in calcium or vitamin D"
+      "More likely in older people, women after the menopause, people whose parent had osteoporosis, people taking steroid tablets for a long time, smokers, heavy drinkers, and people who are underweight or low in calcium or vitamin D",
+      "If you need a spine specialist, your provider may refer you to an orthopedic spine surgeon or a neurosurgeon.",
+      "The USPSTF recommends osteoporosis screening for women 65 and older and for younger postmenopausal women at increased risk of breaking a bone."
     ],
     "redFlags": [
       "Severe pain after a fall or injury",
@@ -2714,9 +3091,14 @@
     "seeDoctorSoon": [
       "A recent fall or injury, and the pain is not getting better",
       "Back pain that is not getting better after a few weeks",
-      "Your spine has become curved, your posture hunched, or you have got shorter"
+      "Your spine has become curved, your posture hunched, or you have got shorter",
+      "If you cannot get a same-day exam and any tests you need, go to an emergency room."
     ],
     "sources": [
+      {
+        "title": "Compression fractures of the back",
+        "url": "https://medlineplus.gov/ency/article/000443.htm"
+      },
       {
         "title": "NHS: Osteoporosis",
         "url": "https://www.nhs.uk/conditions/osteoporosis/"
@@ -2724,6 +3106,14 @@
       {
         "title": "NHS: Back pain",
         "url": "https://www.nhs.uk/conditions/back-pain/"
+      },
+      {
+        "title": "Back Pain: Diagnosis, Treatment, and Steps to Take",
+        "url": "https://www.niams.nih.gov/health-topics/back-pain/diagnosis-treatment-and-steps-to-take"
+      },
+      {
+        "title": "Osteoporosis to Prevent Fractures: Screening",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening"
       }
     ],
     "msd": {
@@ -2733,18 +3123,19 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "orthopedics"
+        "service": "in-person-today"
       },
       "specialties": [
         {
-          "department": "spine-surgery",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         },
         {
           "department": "endocrinology",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Get checked in person today"
     },
     "exams": [
       "spine-xray",
@@ -2775,6 +3166,10 @@
     ],
     "sources": [
       {
+        "title": "Neuralgia",
+        "url": "https://medlineplus.gov/ency/article/001407.htm"
+      },
+      {
         "title": "WebMD: What to Know About Intercostal Neuralgia",
         "url": "https://www.webmd.com/pain-management/what-to-know-intercostal-neuralgia"
       },
@@ -2790,14 +3185,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "neurology"
+        "service": "primary-or-urgent-care"
       },
       "specialties": [
         {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Get checked today for new chest pain"
     },
     "exams": [
       "physical-exam",
@@ -2815,7 +3211,7 @@
       "Neck muscles go into spasm or cramp, causing pain and stiffness; the head may be pulled to one side",
       "Common causes: the neck getting stuck in an awkward position during sleep, sitting awkwardly for a long time (for example on a flight), or a minor strain of a neck muscle",
       "It is common in young people and is usually not linked to an earlier neck injury",
-      "It usually gets better within 7 to 10 days"
+      "It usually gets better within 7 to 10 days."
     ],
     "redFlags": [
       "A fever, or also a sore throat, trouble swallowing or more drooling than usual",
@@ -2825,9 +3221,13 @@
       "Changes in vision",
       "Changes in feeling or movement in the arms or legs, such as numbness, pins and needles, a cold arm or weakness",
       "Pain that gets worse, or is no better after 7 to 10 days",
-      "Painkillers do not help"
+      "Pain relievers do not help"
     ],
     "sources": [
+      {
+        "title": "Neck pain",
+        "url": "https://medlineplus.gov/ency/article/003025.htm"
+      },
       {
         "title": "NHS: Neck pain",
         "url": "https://www.nhs.uk/conditions/neck-pain/"
@@ -2844,18 +3244,10 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
-      "specialties": [
-        {
-          "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "Schedule a visit if symptoms persist"
     },
     "exams": [
       "physical-exam"
@@ -2864,11 +3256,11 @@
   "coccydynia": {
     "name": "Tailbone pain (coccydynia)",
     "symptomNotes": {
-      "tailbone-pain": "Pain and tenderness at the base of the spine, just above the buttocks; worse when sitting, sitting down or standing up, bending forward and pooing"
+      "tailbone-pain": "Pain and tenderness at the base of the spine, just above the buttocks; worse when sitting, sitting down or standing up, bending forward and having bowel movements"
     },
     "signs": [
       "The pain is usually dull and achy, with occasional sharp pains",
-      "Sitting, sitting down or standing up, bending forward and pooing make it worse; it can make sleep and daily life hard",
+      "Sitting, sitting down or standing up, bending forward and having bowel movements make it worse; it can make sleep and daily life hard",
       "Common causes: pregnancy and childbirth, a fall onto the tailbone, long periods of driving or cycling, poor posture, being overweight or underweight, and a joint that is too loose or too stiff; sometimes no cause is found",
       "It may get better after a few weeks, but sometimes lasts longer"
     ],
@@ -2876,9 +3268,13 @@
     "seeDoctorSoon": [
       "No better after a few weeks of home care",
       "The pain affects your daily life",
-      "A high temperature together with tailbone pain and pain somewhere else, such as the tummy or lower back"
+      "A high temperature together with tailbone pain and pain somewhere else, such as the belly or lower back"
     ],
     "sources": [
+      {
+        "title": "Tailbone trauma",
+        "url": "https://medlineplus.gov/ency/article/000008.htm"
+      },
       {
         "title": "NHS: Tailbone (coccyx) pain",
         "url": "https://www.nhs.uk/conditions/tailbone-coccyx-pain/"
@@ -2891,18 +3287,10 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
-      "specialties": [
-        {
-          "department": "pain-management",
-          "access": "direct"
-        },
-        {
-          "department": "rehabilitation",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "Schedule a visit if symptoms persist"
     },
     "exams": [
       "physical-exam"
@@ -2920,8 +3308,8 @@
     },
     "signs": [
       "It usually happens when a blood clot from the leg (deep vein thrombosis) breaks off and blocks a blood vessel in the lungs",
-      "People in hospital for other conditions, and people sitting still on a plane, train or car journey of 4 hours or more, are more likely to get a clot in the leg",
-      "Most people recover fully when it is found and treated early; treatment is with anticoagulant medicine for at least 3 months"
+      "A hospital stay or sitting most of the time on a plane, train, bus or car trip longer than 4 hours can raise the risk of a blood clot.",
+      "Early treatment improves the chance of recovery. If you are prescribed a blood thinner, take it for as long as your care team tells you."
     ],
     "redFlags": [
       "Sudden difficulty breathing",
@@ -2934,8 +3322,24 @@
     ],
     "sources": [
       {
+        "title": "Pulmonary Embolism",
+        "url": "https://medlineplus.gov/pulmonaryembolism.html"
+      },
+      {
         "title": "NHS: Pulmonary embolism",
         "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+      },
+      {
+        "title": "When to use the emergency room - adult",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000593.htm"
+      },
+      {
+        "title": "Understanding Your Risk for Blood Clots with Travel",
+        "url": "https://www.cdc.gov/blood-clots/risk-factors/travel.html"
+      },
+      {
+        "title": "Blood Thinners",
+        "url": "https://medlineplus.gov/bloodthinners.html"
       }
     ],
     "msd": {
@@ -2945,14 +3349,19 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "respiratory",
-          "access": "direct"
+          "access": "referral"
+        },
+        {
+          "department": "hematology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Call 911 now. Do not drive"
     },
     "exams": [
       "d-dimer",
@@ -2981,11 +3390,15 @@
     "seeDoctorSoon": [
       "You feel very unwell",
       "Symptoms get worse quickly",
-      "Not starting to get better 12 to 24 hours after treating it at home",
-      "Not starting to get better 48 hours after starting antibiotics",
+      "Symptoms persist despite home care. Contact a clinician promptly.",
+      "You are not improving on antibiotics or have a painful lump that could be an abscess.",
       "You have mastitis and are not breastfeeding"
     ],
     "sources": [
+      {
+        "title": "Breast infection",
+        "url": "https://medlineplus.gov/ency/article/001490.htm"
+      },
       {
         "title": "NHS: Mastitis",
         "url": "https://www.nhs.uk/conditions/mastitis/"
@@ -2998,9 +3411,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "general-surgery"
+        "service": "primary-or-ob-gyn"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "general-surgery",
+          "access": "referral"
+        }
+      ],
+      "timeframe": "Contact a clinician today or by the next day"
     },
     "exams": [
       "physical-exam",
@@ -3014,7 +3433,7 @@
     },
     "signs": [
       "Breast pain linked to periods starts up to 2 weeks before a period, gets worse and goes away when the period ends; it often affects both breasts and can spread to the armpit",
-      "Other causes: a sprain or strain in the neck, shoulder or back felt as breast pain; the contraceptive pill, hormone replacement therapy and some antidepressants; mastitis or a breast abscess; pregnancy; hormone changes at the menopause; a badly fitting bra",
+      "Other causes: a sprain or strain in the neck, shoulder or back felt as breast pain; the birth control pill, hormone replacement therapy and some antidepressants; mastitis or a breast abscess; pregnancy; hormone changes at the menopause; a badly fitting bra",
       "Breast pain on its own is unlikely to be a sign of breast cancer"
     ],
     "redFlags": [],
@@ -3022,11 +3441,15 @@
       "Breast pain with a very high temperature, or feeling hot, cold and shivery",
       "Part of the breast is hot, swollen or has changed colour (red or darker)",
       "A lump, swelling, a change in the nipple, or dimpled skin on the breast",
-      "The pain is not getting better, or painkillers do not help",
-      "A family history of breast cancer",
+      "The pain is not getting better, or pain relievers do not help",
+      "A family history of breast cancer. Ask your primary care provider or OB-GYN what screening is right for you.",
       "The pain is new or different from before"
     ],
     "sources": [
+      {
+        "title": "Breast pain",
+        "url": "https://medlineplus.gov/ency/article/003152.htm"
+      },
       {
         "title": "NHS: Breast pain",
         "url": "https://www.nhs.uk/conditions/breast-pain/"
@@ -3039,9 +3462,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "general-surgery"
+        "service": "primary-or-ob-gyn"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "general-surgery",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -3049,7 +3477,7 @@
     ]
   },
   "subarachnoid-haemorrhage": {
-    "name": "Subarachnoid haemorrhage",
+    "name": "Subarachnoid hemorrhage",
     "symptomNotes": {
       "headache": "A sudden, extremely severe headache that does not ease (thunderclap headache)",
       "neck-pain": "Neck pain",
@@ -3077,8 +3505,16 @@
     "seeDoctorSoon": [],
     "sources": [
       {
+        "title": "Subarachnoid hemorrhage",
+        "url": "https://medlineplus.gov/ency/article/000701.htm"
+      },
+      {
         "title": "NHS: Subarachnoid haemorrhage",
         "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/"
+      },
+      {
+        "title": "When to use the emergency room - adult",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000593.htm"
       }
     ],
     "msd": {
@@ -3088,14 +3524,15 @@
     "careRoute": {
       "urgency": "emergency",
       "first": {
-        "department": "emergency"
+        "service": "ambulance"
       },
       "specialties": [
         {
           "department": "neurology",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Call 911 now. Do not drive"
     },
     "exams": [
       "head-ct",
@@ -3106,40 +3543,45 @@
   "gastroenteritis": {
     "name": "Gastroenteritis (stomach bug)",
     "symptomNotes": {
-      "diarrhea": "Runny or watery poo, which usually stops within 5 to 7 days",
-      "nausea-vomiting": "Vomiting usually stops within 1 or 2 days",
-      "periumbilical-pain": "Tummy pain",
-      "epigastric-pain": "Tummy pain",
-      "thirst": "Diarrhoea and vomiting can dehydrate you: thirst and peeing less"
+      "diarrhea": "Loose or watery stool. How long it lasts depends on the cause.",
+      "nausea-vomiting": "Nausea or throwing up. Norovirus symptoms usually improve in 1–3 days.",
+      "periumbilical-pain": "Belly pain",
+      "epigastric-pain": "Belly pain",
+      "thirst": "Diarrhea and vomiting can dehydrate you: thirst and peeing less"
     },
     "signs": [
-      "Usually caused by a stomach bug or by food that was not safe to eat",
+      "Usually caused by a stomach bug or by food that was not safe to eat.",
       "Food poisoning usually starts a few hours to a few days after the food, occasionally a few weeks later",
-      "Diarrhoea, feeling or being sick, and sometimes tummy pain, a high temperature and feeling generally unwell",
-      "Diarrhoea usually stops within 5 to 7 days and vomiting within 1 or 2 days",
+      "Diarrhea, nausea or vomiting, and sometimes belly pain, fever and feeling unwell.",
+      "How long it lasts depends on the cause. Norovirus symptoms usually improve in 1–3 days.",
       "Drink plenty of fluids, in small sips if you feel sick; eat when you can and avoid fatty or spicy food at first",
-      "It spreads easily: wash your hands with soap and water often, and stay off work or school until you have had no diarrhoea or vomiting for 2 days"
+      "If you may have norovirus, stay home from work, school or daycare until at least 48 hours after symptoms stop. Wash hands with soap and water for at least 20 seconds. Food workers should also follow workplace and local health rules."
     ],
     "redFlags": [
       "Vomiting blood, or vomit that looks like coffee grounds",
       "Green vomit",
-      "You may have swallowed something poisonous",
+      "Possible poisoning: get help immediately. Call Poison Help at 1-800-222-1222. Call 911 first if the person collapses, has a seizure, has trouble breathing or cannot be woken.",
       "A stiff neck and pain when looking at bright lights",
       "A sudden, severe headache",
-      "A sudden, severe tummy ache",
-      "Blue, grey, pale or blotchy skin, lips or tongue",
+      "A sudden, severe belly ache",
+      "Blue, gray, pale or blotchy skin, lips or tongue",
       "Severe difficulty breathing, or fast, shallow breathing",
       "Confusion, or not responding as usual"
     ],
     "seeDoctorSoon": [
-      "You keep being sick and cannot keep fluids down",
-      "Bloody diarrhoea or bleeding from the bottom",
-      "Diarrhoea for more than 7 days, or vomiting for more than 2 days",
-      "Signs of dehydration that last after using oral rehydration sachets",
-      "A child under 5 with signs of dehydration, such as fewer wet nappies",
-      "A baby under 12 months who worries you, or a child who stops breast or bottle feeding while ill"
+      "You keep throwing up and cannot keep liquids down. Get medical advice right away.",
+      "Bloody diarrhea or bleeding from the rectum.",
+      "Contact your provider right away for diarrhea lasting more than 2 days in an adult or more than a day in a child, or for frequent vomiting at any age.",
+      "Signs of dehydration that continue despite drinking oral rehydration solution.",
+      "Get medical advice right away for dehydration, such as dizziness, very little urine or fewer wet diapers in a child.",
+      "An infant has vomiting or diarrhea, or a child stops breast- or bottle-feeding while sick. Contact their provider promptly.",
+      "Call a provider right away for symptoms during pregnancy, in older adults or if you have a weakened immune system."
     ],
     "sources": [
+      {
+        "title": "Gastroenteritis",
+        "url": "https://medlineplus.gov/gastroenteritis.html"
+      },
       {
         "title": "NHS: Diarrhoea and vomiting",
         "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
@@ -3151,6 +3593,22 @@
       {
         "title": "MSD Manual Consumer Version: Overview of Gastroenteritis",
         "url": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis"
+      },
+      {
+        "title": "Poison Help",
+        "url": "https://poisonhelp.hrsa.gov/"
+      },
+      {
+        "title": "About Norovirus",
+        "url": "https://www.cdc.gov/norovirus/about/index.html"
+      },
+      {
+        "title": "How to Prevent Norovirus",
+        "url": "https://www.cdc.gov/norovirus/prevention/index.html"
+      },
+      {
+        "title": "Symptoms & Causes of Viral Gastroenteritis (“Stomach Flu”)",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/symptoms-causes"
       }
     ],
     "msd": {
@@ -3160,14 +3618,10 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": [
-        {
-          "department": "general-practice",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "Start with self-care"
     },
     "exams": [
       "physical-exam",
@@ -3178,34 +3632,38 @@
   "constipation": {
     "name": "Constipation",
     "symptomNotes": {
-      "constipation": "Fewer than 3 poos in a week; poo that is dry, hard or lumpy and needs straining",
-      "bloating": "Bloated tummy",
-      "lower-abdominal-pain": "Tummy ache",
+      "constipation": "Fewer than 3 bowel movements in a week; stool that is dry, hard or lumpy and needs straining",
+      "bloating": "Bloated belly",
+      "lower-abdominal-pain": "Belly ache",
       "nausea-vomiting": "Feeling sick",
       "confusion": "Older people or people with dementia may not say they are in pain; confusion or a change in behaviour may be the only sign",
       "llq-pain": "Can come with belly pain or bloating, sometimes in the lower left"
     },
     "signs": [
-      "Fewer than 3 poos in the last week, or pooing less often than usual",
-      "Poo that is unusually large or small, and dry, hard or lumpy",
-      "Straining or pain when pooing, and feeling you have not fully emptied your bowels",
-      "Tummy ache, bloating and feeling sick",
-      "Common causes: too little fibre, too little to drink, sitting or lying down a lot, ignoring the urge to poo, changes to diet or routine, some medicines, stress, anxiety or depression",
-      "More common during and after pregnancy and over 65; rarely caused by a condition such as diverticular disease or bowel cancer",
-      "Long-term constipation can make poo build up in the back passage; a common sign is runny poo leaking around it"
+      "Fewer than 3 bowel movements in the last week, or having bowel movements less often than usual",
+      "Stool that is unusually large or small, and dry, hard or lumpy",
+      "Straining or pain when having bowel movements, and feeling you have not fully emptied your bowels",
+      "Belly ache, bloating and feeling sick",
+      "Common causes: too little fiber, too little to drink, sitting or lying down a lot, ignoring the urge to stool, changes to diet or routine, some medicines, stress, anxiety or depression",
+      "More common during and after pregnancy and over 65; rarely caused by a condition such as diverticular disease or colorectal cancer",
+      "Long-term constipation can make stool build up in the back passage; a common sign is runny stool leaking around it"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Not getting better with treatment, or constipated regularly",
       "Bloated regularly",
-      "Blood in your poo",
+      "Blood in your stool",
       "Losing weight without trying",
       "Constipated and tired all the time",
-      "A medicine you take is causing it, such as an opioid painkiller",
+      "A medicine you take is causing it, such as an opioid pain reliever",
       "A sudden change in your bowel habits",
-      "Tummy pain"
+      "Belly pain"
     ],
     "sources": [
+      {
+        "title": "Constipation",
+        "url": "https://medlineplus.gov/constipation.html"
+      },
       {
         "title": "NHS: Constipation",
         "url": "https://www.nhs.uk/conditions/constipation/"
@@ -3222,12 +3680,12 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-practice",
-          "access": "direct"
+          "department": "gastroenterology",
+          "access": "referral"
         }
       ]
     },
@@ -3242,31 +3700,36 @@
     "symptomNotes": {
       "lower-abdominal-pain": "Usually in the lower left belly, severe and constant; a few people feel it on the right",
       "fever": "A high temperature, or feeling hot and cold with shivering",
-      "gi-bleeding": "Bleeding from the bottom, or blood or mucus in your poo",
+      "gi-bleeding": "Bleeding from the bottom, or blood or mucus in your stool",
       "llq-pain": "In Western countries usually in the lower left; when inflamed the pain is severe and constant, often with fever",
       "rlq-pain": "In people of Asian descent it is often in the lower right; when inflamed the pain is severe and constant, often with fever"
     },
     "signs": [
       "Small pouches called diverticula form in the wall of the large intestine as many people age; most never cause symptoms",
-      "When they cause symptoms it is called diverticular disease: usually pain in the lower left belly that gets worse after eating and better after pooing or passing wind",
+      "When they cause symptoms it is called diverticular disease: usually pain in the lower left belly that gets worse after eating and better after having bowel movements or passing wind",
       "When the pouches become inflamed or infected it is diverticulitis: the pain is more severe and constant, often with a high temperature",
-      "Constipation, diarrhoea, bloating, and blood or mucus in your poo",
+      "Constipation, diarrhea, bloating, and blood or mucus in your stool",
       "The symptoms can be similar to irritable bowel syndrome (IBS)",
       "Rarely it leads to an abscess, a blocked bowel or a hole in the bowel"
     ],
     "redFlags": [
-      "Severe tummy pain with vomiting, a swollen tummy, or being unable to poo or pass wind",
+      "Severe belly pain with vomiting, a swollen belly, or being unable to stool or pass wind",
       "Heavy bleeding from the bottom",
       "Confusion, pale or blotchy skin, a very high or low temperature, or fast breathing (possible sepsis)"
     ],
     "seeDoctorSoon": [
-      "Blood or mucus in your poo",
-      "Tummy pain that is getting worse or not going away",
+      "Blood or mucus in your stool",
+      "Belly pain that is getting worse or not going away",
       "A high temperature, or feeling hot and cold with shivering",
       "Repeated vomiting and you cannot keep fluids down",
-      "Diarrhoea for more than 7 days, or vomiting for more than 2 days"
+      "Ongoing diarrhea or vomiting. Contact your provider promptly, especially if you cannot keep fluids down.",
+      "If you cannot get a same-day exam and any tests you need, go to an emergency room."
     ],
     "sources": [
+      {
+        "title": "Diverticulosis and Diverticulitis",
+        "url": "https://medlineplus.gov/diverticulosisanddiverticulitis.html"
+      },
       {
         "title": "NHS: Diverticular disease and diverticulitis",
         "url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/"
@@ -3283,18 +3746,19 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "gastroenterology"
+        "service": "in-person-today"
       },
       "specialties": [
         {
-          "department": "general-surgery",
-          "access": "direct"
+          "department": "gastroenterology",
+          "access": "referral"
         },
         {
-          "department": "emergency",
-          "access": "direct"
+          "department": "general-surgery",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Get checked in person today"
     },
     "exams": [
       "blood-routine",
@@ -3317,20 +3781,24 @@
     "signs": [
       "The spleen sits in the upper left belly behind the left ribs; the commonest cause of rupture is an injury such as a car accident, a blow in sport, a punch or broken ribs",
       "The spleen can rupture at the time of the injury or days or even weeks later",
-      "An enlarged spleen, for example from glandular fever (mononucleosis), malaria or lymphoma, ruptures more easily and occasionally ruptures without an injury",
+      "An enlarged spleen, for example from mono (infectious mononucleosis), malaria or lymphoma, ruptures more easily and occasionally ruptures without an injury",
       "Pain behind the left ribs that is tender to touch; the pain can spread to the tip of the left shoulder or the left chest and gets worse when breathing in",
       "Internal bleeding can cause dizziness, a fast heartbeat, pale skin, restlessness or confusion, nausea and blurred vision",
       "Other injuries from the same accident, such as broken ribs, can make it hard to tell where the pain comes from",
       "It can cause life-threatening internal bleeding and needs emergency care; some tears are treated without surgery or with a procedure to block the bleeding, and the spleen is removed when bleeding cannot be stopped"
     ],
     "redFlags": [
-      "Severe pain in the upper left belly or behind the left ribs after an injury to the tummy, even if the injury was days or weeks ago",
-      "Pain at the tip of the left shoulder or in the left chest with upper left belly pain or a recent tummy injury",
-      "Dizziness, a fast heartbeat, pale skin, feeling faint or confusion after a tummy injury",
-      "Sudden upper left belly pain in someone with an enlarged spleen, such as from glandular fever"
+      "Severe pain in the upper left belly or behind the left ribs after an injury to the belly, even if the injury was days or weeks ago",
+      "Pain at the tip of the left shoulder or in the left chest with upper left belly pain or a recent belly injury",
+      "Dizziness, a fast heartbeat, pale skin, feeling faint or confusion after a belly injury",
+      "Sudden upper left belly pain in someone with an enlarged spleen, such as from mono (infectious mononucleosis)"
     ],
     "seeDoctorSoon": [],
     "sources": [
+      {
+        "title": "Spleen Diseases",
+        "url": "https://medlineplus.gov/spleendiseases.html"
+      },
       {
         "title": "NHS: Spleen problems and spleen removal",
         "url": "https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/"
@@ -3356,9 +3824,10 @@
       "specialties": [
         {
           "department": "general-surgery",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Go to an emergency room now"
     },
     "exams": [
       "abdominal-ultrasound",
@@ -3378,28 +3847,32 @@
       "Pain, burning or discomfort in the upper belly; feeling full too soon or uncomfortably full after eating; bloating, feeling sick and burping",
       "Symptoms usually come on after eating or drinking, and keep coming back",
       "It is called functional when tests such as an endoscopy find no ulcer, inflammation or other cause; it is a problem with how the gut and brain work together",
-      "How it differs from gastritis and stomach ulcers: those show an inflamed stomach lining or an ulcer on endoscopy, often caused by H. pylori or by painkillers such as ibuprofen; in functional dyspepsia these tests find nothing",
-      "Things that can set off symptoms: coffee, alcohol, chocolate, fatty or spicy food, anxiety or depression, and painkillers such as ibuprofen or aspirin",
+      "How it differs from gastritis and stomach ulcers: those show an inflamed stomach lining or an ulcer on endoscopy, often caused by H. pylori or by pain relievers such as ibuprofen; in functional dyspepsia these tests find nothing",
+      "Things that can set off symptoms: coffee, alcohol, chocolate, fatty or spicy food, anxiety or depression, and pain relievers such as ibuprofen or aspirin",
       "Indigestion is more likely if you are overweight, smoke or are pregnant"
     ],
     "redFlags": [
       "Pain in the chest, jaw, neck or arm",
       "Shortness of breath",
       "Vomiting blood",
-      "Black, tarry poo",
-      "Severe, constant tummy pain"
+      "Black, tarry stool",
+      "Severe, constant belly pain"
     ],
     "seeDoctorSoon": [
       "Indigestion that keeps coming back, or severe pain",
       "Difficulty swallowing, or pain when swallowing",
       "Repeated vomiting",
       "Losing weight without trying, or losing your appetite",
-      "Long-lasting bloating, or a swollen tummy",
+      "Long-lasting bloating, or a swollen belly",
       "Yellow skin or whites of the eyes",
-      "Iron deficiency anaemia",
-      "A feeling of a lump in your tummy"
+      "Iron deficiency anemia",
+      "A feeling of a lump in your belly"
     ],
     "sources": [
+      {
+        "title": "Indigestion",
+        "url": "https://medlineplus.gov/indigestion.html"
+      },
       {
         "title": "NHS: Indigestion",
         "url": "https://www.nhs.uk/conditions/indigestion/"
@@ -3420,9 +3893,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "h-pylori-breath-test",
@@ -3435,28 +3913,34 @@
       "jaundice": "Yellow skin and whites of the eyes",
       "urine-change": "Dark brown pee",
       "body-aches": "Aching muscles, like flu",
-      "ruq-pain": "Pain in the upper tummy",
+      "ruq-pain": "Pain in the upper belly",
       "itching": "Itchy skin, sometimes with a raised rash (hives)",
-      "diarrhea": "Diarrhoea, or constipation"
+      "diarrhea": "Diarrhea, or constipation"
     },
     "signs": [
       "At first it can feel like flu: a high temperature, tiredness, headache and aching muscles",
-      "Feeling or being sick, pain in the upper tummy, diarrhoea or constipation",
-      "Yellow skin and whites of the eyes, dark pee, pale yellow or grey poo, and itchy skin",
+      "Nausea or vomiting, pain in the upper belly, diarrhea or constipation",
+      "Yellow skin and whites of the eyes, dark urine, pale yellow or gray stool, and itchy skin",
       "Many people, especially children, have mild symptoms or none",
-      "Hepatitis A spreads through poo: unclean water, food washed or grown in unclean water, food handled by someone with it, or close contact; it usually clears up on its own within 3 to 6 months",
-      "Hepatitis B spreads through blood and body fluids: sex without a condom, shared needles, unsterilised equipment for tattoos, piercings or medical treatment, and from mother to baby at birth; in adults a new infection usually clears within 1 to 3 months, and it is called chronic if it lasts more than 6 months",
-      "Do not drink alcohol while ill, and ask a pharmacist or doctor before taking painkillers"
+      "Hepatitis A spreads when tiny amounts of stool from someone with the virus get into food, water or another person’s mouth. Most people recover completely.",
+      "Hepatitis B spreads through blood and certain body fluids. It can spread through sex, shared needles or unsterile equipment, and from parent to baby at birth. An infection that lasts at least 6 months is called chronic.",
+      "Avoid alcohol while you are sick. Ask a provider or pharmacist before taking pain relievers, including acetaminophen or ibuprofen.",
+      "Vaccines can prevent hepatitis A and B. Ask your provider about hepatitis A vaccination before travel and about hepatitis B vaccination for infants, unvaccinated children and teens, adults ages 19–59 and older adults with risk factors."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Symptoms of hepatitis while pregnant",
       "Symptoms of hepatitis when you are over 60",
       "You already have a liver condition",
-      "You have recently been to a country where hepatitis A is common, or been in close contact with someone who has it",
-      "You may have been exposed to hepatitis B, for example through sex without a condom or shared needles"
+      "Contact your provider promptly after a possible hepatitis A exposure. If you are unvaccinated and exposure was within the last 2 weeks, ask about vaccination or other preventive treatment.",
+      "You may have been exposed to hepatitis B, for example through sex without a condom or shared needles",
+      "Get care today if your skin or eyes turn yellow and you feel sick."
     ],
     "sources": [
+      {
+        "title": "Hepatitis",
+        "url": "https://medlineplus.gov/hepatitis.html"
+      },
       {
         "title": "NHS: Hepatitis A",
         "url": "https://www.nhs.uk/conditions/hepatitis-a/"
@@ -3468,6 +3952,14 @@
       {
         "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
         "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      },
+      {
+        "title": "Hepatitis A Vaccine",
+        "url": "https://www.cdc.gov/hepatitis-a/vaccination/index.html"
+      },
+      {
+        "title": "Hepatitis B Vaccine",
+        "url": "https://www.cdc.gov/hepatitis-b/vaccination/index.html"
       }
     ],
     "msd": {
@@ -3477,14 +3969,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "gastroenterology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "general-practice",
-          "access": "direct"
+          "department": "gastroenterology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Get care within a few days"
     },
     "exams": [
       "blood-biochemistry",
@@ -3500,7 +3993,7 @@
       "testicle-pain": "When the hernia bulges into the scrotum, the testicle area can ache or feel heavy"
     },
     "signs": [
-      "Part of the bowel or other tissue from inside the tummy pushes through a weak spot in the groin",
+      "Part of the bowel or other tissue from inside the belly pushes through a weak spot in the groin",
       "A bulge in the groin that gets bigger when you cough, sneeze or cry, and smaller or gone when you lie down",
       "The skin over the bulge may look tight and stretched",
       "A heavy, dragging feeling in the leg",
@@ -3510,7 +4003,7 @@
     ],
     "redFlags": [
       "The hernia suddenly becomes very painful or tender, the bulge suddenly gets bigger or turns red, or it no longer goes back in when it used to (the hernia may be stuck)",
-      "A hernia with a bloated tummy, feeling or being sick, or being unable to poo",
+      "A hernia with a bloated belly, nausea or vomiting, or being unable to stool",
       "A hernia with a high temperature, or feeling hot and cold with shivering",
       "Vomiting blood, or vomit that looks like coffee grounds",
       "Sudden confusion"
@@ -3520,16 +4013,16 @@
     ],
     "sources": [
       {
+        "title": "Inguinal Hernia",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia"
+      },
+      {
         "title": "NHS: Hernia",
         "url": "https://www.nhs.uk/conditions/hernia/"
       },
       {
         "title": "MSD Manual Consumer Version: Inguinal Hernia",
         "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia"
-      },
-      {
-        "title": "NIDDK: Inguinal hernia",
-        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia"
       }
     ],
     "msd": {
@@ -3539,9 +4032,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "general-surgery"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "general-surgery",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam"
@@ -3551,19 +4049,19 @@
     "name": "Testicular torsion",
     "symptomNotes": {
       "testicle-pain": "Sudden, severe pain in one testicle",
-      "lower-abdominal-pain": "Tummy pain can come with it",
+      "lower-abdominal-pain": "Belly pain can come with it",
       "groin-pain": "Sudden severe pain in one testicle, which some people describe as groin or belly pain"
     },
     "signs": [
       "The testicle twists, causing sudden, severe pain in one testicle",
-      "Feeling sick, being sick or tummy pain can come with it",
-      "Testicle pain that lasts more than an hour or does not ease with rest should be treated as possible torsion",
-      "Without quick treatment the testicle can be lost, so go to hospital as soon as possible"
+      "Nausea, vomiting or belly pain can happen along with testicle pain.",
+      "Sudden testicle pain can be torsion even if the pain eases or goes away.",
+      "Go to an emergency room right away. Surgery may be needed within hours to save the testicle."
     ],
     "redFlags": [
       "Sudden, severe pain in a testicle",
-      "Testicle pain with feeling sick, being sick or tummy pain",
-      "Testicle pain that lasts more than an hour or continues when you rest"
+      "Testicle pain with nausea, vomiting or belly pain",
+      "Testicle pain that continues at rest, or sudden testicle pain that goes away on its own. Get emergency care right away."
     ],
     "seeDoctorSoon": [
       "Aching or discomfort in a testicle that worries you",
@@ -3571,6 +4069,10 @@
       "One testicle larger than the other"
     ],
     "sources": [
+      {
+        "title": "Testicular torsion",
+        "url": "https://medlineplus.gov/ency/article/000517.htm"
+      },
       {
         "title": "NHS: Testicle pain",
         "url": "https://www.nhs.uk/conditions/testicle-pain/"
@@ -3592,9 +4094,10 @@
       "specialties": [
         {
           "department": "urology",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Go to an emergency room now"
     },
     "exams": [
       "physical-exam",
@@ -3618,8 +4121,8 @@
       "The pain makes you restless, so you may want to walk around",
       "On the same side as the pain: a red, watering eye, a drooping and swollen eyelid, a smaller pupil, a sweaty face, and a blocked or runny nose",
       "Attacks can come several times a day for weeks or months, often at the same time of year or the same time of day; the gaps between these periods can last weeks to years, or there may be no gap",
-      "More common in men in their 30s and 40s and in people with a close relative who has them; smoking, alcohol, strong smells such as perfume, paint or petrol, and exercise can set off an attack",
-      "Paracetamol and ibuprofen do not help; attacks are treated with oxygen or a triptan injection or nasal spray"
+      "More common in men in their 30s and 40s and in people with a close relative who has them; smoking, alcohol, strong smells such as perfume, paint or gasoline, and exercise can set off an attack",
+      "Acetaminophen and ibuprofen usually do not help a cluster headache attack. A clinician can recommend treatment such as oxygen or a sumatriptan injection. Follow your treatment plan."
     ],
     "redFlags": [
       "A drooping eyelid on one side for the first time",
@@ -3630,10 +4133,14 @@
       "A severe headache with jaw pain when eating",
       "A severe headache with blurred or double vision",
       "A severe headache with a sore scalp",
-      "Headaches that keep coming back and painkillers do not help",
+      "Headaches that keep coming back and pain relievers do not help",
       "You have been diagnosed but the headaches are getting worse, lasting longer, or your usual treatment is not working"
     ],
     "sources": [
+      {
+        "title": "Cluster headache",
+        "url": "https://medlineplus.gov/ency/article/000786.htm"
+      },
       {
         "title": "NHS: Cluster headaches",
         "url": "https://www.nhs.uk/conditions/cluster-headaches/"
@@ -3645,6 +4152,10 @@
       {
         "title": "CDC: Signs and symptoms of stroke",
         "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      },
+      {
+        "title": "IMITREX- sumatriptan injection",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fee7d073-0b99-48f2-7985-0d8cf970894b"
       }
     ],
     "msd": {
@@ -3654,9 +4165,14 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
-      "specialties": []
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "referral"
+        }
+      ]
     },
     "exams": [
       "physical-exam",
@@ -3690,6 +4206,10 @@
     ],
     "sources": [
       {
+        "title": "Giant cell arteritis",
+        "url": "https://medlineplus.gov/ency/article/000448.htm"
+      },
+      {
         "title": "NHS: Temporal arteritis",
         "url": "https://www.nhs.uk/conditions/giant-cell-arteritis/"
       },
@@ -3709,18 +4229,19 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "rheumatology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
-          "department": "ophthalmology",
-          "access": "direct"
+          "department": "rheumatology",
+          "access": "referral"
         },
         {
-          "department": "neurology",
-          "access": "direct"
+          "department": "ophthalmology",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Get checked today"
     },
     "exams": [
       "esr-crp",
@@ -3759,6 +4280,10 @@
     ],
     "sources": [
       {
+        "title": "Osteoarthritis",
+        "url": "https://medlineplus.gov/osteoarthritis.html"
+      },
+      {
         "title": "NHS: Hip pain in adults",
         "url": "https://www.nhs.uk/conditions/hip-pain/"
       },
@@ -3786,18 +4311,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
       "specialties": [
         {
-          "department": "rheumatology",
-          "access": "direct"
-        },
-        {
-          "department": "rehabilitation",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Schedule a visit if symptoms persist"
     },
     "exams": [
       "physical-exam",
@@ -3831,6 +4353,10 @@
     ],
     "sources": [
       {
+        "title": "Greater trochanteric pain syndrome",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000777.htm"
+      },
+      {
         "title": "NHS: Hip pain in adults",
         "url": "https://www.nhs.uk/conditions/hip-pain/"
       },
@@ -3858,18 +4384,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Get care if pain persists"
     },
     "exams": [
       "physical-exam",
@@ -3885,7 +4408,7 @@
       "heel-pain": "Pain at the back of the heel, worst on the first steps out of bed or after sitting"
     },
     "signs": [
-      "Pain in the thick tendon at the back of the ankle (the Achilles tendon), usually 2 to 6 cm above the heel, or where the tendon attaches to the heel bone",
+      "Pain in the thick tendon at the back of the ankle, usually ¾ to 2⅜ inches (2 to 6 cm) above the heel or where it attaches to the heel bone.",
       "It usually comes on gradually; the back of the heel is painful and stiff on the first steps after getting up or after rest",
       "The tendon can feel warm and tender and may look swollen or thickened; it may click when you move the ankle",
       "Some people feel pain during exercise, others afterwards or when walking and carrying weight",
@@ -3904,6 +4427,10 @@
     ],
     "sources": [
       {
+        "title": "Achilles tendinitis",
+        "url": "https://medlineplus.gov/ency/article/001072.htm"
+      },
+      {
         "title": "NHS: Heel pain",
         "url": "https://www.nhs.uk/conditions/heel-pain/"
       },
@@ -3914,6 +4441,10 @@
       {
         "title": "MSD Manual Consumer Version: Achilles Tendinopathy",
         "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy"
+      },
+      {
+        "title": "FDAAA Implementation – Highlights One Year After Enactment",
+        "url": "https://www.fda.gov/regulatory-information/food-and-drug-administration-amendments-act-fdaaa-2007/fdaaa-implementation-highlights-one-year-after-enactment"
       }
     ],
     "msd": {
@@ -3923,14 +4454,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Get care if pain persists"
     },
     "exams": [
       "physical-exam",
@@ -3954,16 +4486,20 @@
       "It may go away by itself, or shrink once the knee problem is treated; full recovery can take months to years"
     ],
     "redFlags": [
-      "Shortness of breath or chest pain along with leg pain and swelling: a clot may have reached your lungs (pulmonary embolism), which can be life-threatening"
+      "Call 911 for shortness of breath or chest pain, especially with leg pain and swelling. A clot may have reached your lungs."
     ],
     "seeDoctorSoon": [
-      "Pain or swelling in your leg that suddenly gets worse",
+      "Get same-day care if pain or swelling in your leg suddenly gets worse.",
       "Swelling, bruising and warm skin on your leg",
       "Red or darker skin on your leg (harder to see on brown or black skin)",
       "Swelling in your leg that gets harder or softer",
       "A lump anywhere on your body and you do not know what it is"
     ],
     "sources": [
+      {
+        "title": "Baker cyst",
+        "url": "https://medlineplus.gov/ency/article/001222.htm"
+      },
       {
         "title": "NHS: Baker's cyst",
         "url": "https://www.nhs.uk/conditions/bakers-cyst/"
@@ -3980,14 +4516,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
       "specialties": [
         {
-          "department": "rheumatology",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Schedule a visit if symptoms persist"
     },
     "exams": [
       "physical-exam",
@@ -4020,6 +4557,10 @@
     ],
     "sources": [
       {
+        "title": "Hamstring strain - aftercare",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000551.htm"
+      },
+      {
         "title": "NHS: Hamstring injury",
         "url": "https://www.nhs.uk/conditions/hamstring-injury/"
       },
@@ -4035,14 +4576,15 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Schedule a visit if symptoms persist"
     },
     "exams": [
       "physical-exam",
@@ -4068,6 +4610,10 @@
     ],
     "sources": [
       {
+        "title": "Shin splints - self-care",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000654.htm"
+      },
+      {
         "title": "NHS: Shin splints",
         "url": "https://www.nhs.uk/conditions/shin-splints/"
       },
@@ -4083,21 +4629,22 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
       "specialties": [
         {
-          "department": "rehabilitation",
-          "access": "direct"
+          "department": "orthopedics",
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Schedule a visit if symptoms persist"
     },
     "exams": [
       "physical-exam"
     ]
   },
   "meralgia-paraesthetica": {
-    "name": "Meralgia paraesthetica (trapped thigh nerve)",
+    "name": "Meralgia paresthetica (trapped thigh nerve)",
     "symptomNotes": {
       "leg-pain": "A patch of numb, tingling, painful skin on the outer thigh, with edges you can trace with a finger"
     },
@@ -4114,6 +4661,10 @@
       {
         "title": "NHS Borders Right Decisions: Meralgia paraesthetica",
         "url": "https://rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/neurology/nerve-entrapment-syndromes/meralgia-paraesthetica"
+      },
+      {
+        "title": "Meralgia paresthetica - Symptoms and causes",
+        "url": "https://www.mayoclinic.org/diseases-conditions/meralgia-paresthetica/symptoms-causes/syc-20355635"
       }
     ],
     "msd": {
@@ -4123,12 +4674,16 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "neurology"
+        "service": "family-doctor"
       },
       "specialties": [
         {
+          "department": "neurology",
+          "access": "referral"
+        },
+        {
           "department": "pain-management",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -4156,6 +4711,10 @@
     ],
     "sources": [
       {
+        "title": "Ergonomics",
+        "url": "https://medlineplus.gov/ergonomics.html"
+      },
+      {
         "title": "NHS: Repetitive strain injury (RSI)",
         "url": "https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/"
       }
@@ -4167,18 +4726,10 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "department": "orthopedics"
+        "service": "primary-or-physical-therapy"
       },
-      "specialties": [
-        {
-          "department": "rehabilitation",
-          "access": "direct"
-        },
-        {
-          "department": "pain-management",
-          "access": "direct"
-        }
-      ]
+      "specialties": [],
+      "timeframe": "Schedule a visit if symptoms persist"
     },
     "exams": [
       "physical-exam"
@@ -4196,8 +4747,8 @@
       "Most common on the lower legs; also on the hands, fingers or feet (near the toes, especially with athlete's foot); around the eye it is rare but very serious",
       "The skin may blister; you may feel unwell as if you had flu, with a fever or chills and swollen, painful glands",
       "Bacteria get into the deeper skin through a break, such as a bite, a cut or cracked dry skin, which may be too small to notice; it does not spread to other people",
-      "More likely with poor circulation in the arms or legs (for example from being overweight), difficulty moving around, a weak immune system (for example from chemotherapy or diabetes), lymphoedema, injecting drugs, a surgical wound, or cellulitis before",
-      "It needs antibiotics; symptoms can get worse in the first 48 hours of treatment and then improve, and most people recover in 7 to 10 days. Untreated, the infection can spread to the blood, muscles and bones"
+      "More likely with poor circulation in the arms or legs (for example from being overweight), difficulty moving around, a weak immune system (for example from chemotherapy or diabetes), lymphedema, injecting drugs, a surgical wound, or cellulitis before",
+      "Cellulitis needs antibiotic treatment. Take antibiotics as prescribed and get care promptly if symptoms worsen, because the infection can spread."
     ],
     "redFlags": [
       "A very high temperature, or feeling hot, cold or shivery",
@@ -4210,9 +4761,13 @@
     ],
     "seeDoctorSoon": [
       "A patch of skin that is painful, hot and swollen",
-      "No better 2 to 3 days after starting antibiotics"
+      "Symptoms get worse or do not start to improve on antibiotics. Contact your provider promptly."
     ],
     "sources": [
+      {
+        "title": "Cellulitis",
+        "url": "https://medlineplus.gov/cellulitis.html"
+      },
       {
         "title": "NHS: Cellulitis",
         "url": "https://www.nhs.uk/conditions/cellulitis/"
@@ -4220,6 +4775,10 @@
       {
         "title": "MSD Manual Consumer Version: Cellulitis",
         "url": "https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis"
+      },
+      {
+        "title": "Healthy Habits: Antibiotic Do’s and Don’ts",
+        "url": "https://www.cdc.gov/antibiotic-use/about/index.html"
       }
     ],
     "msd": {
@@ -4229,14 +4788,15 @@
     "careRoute": {
       "urgency": "soon",
       "first": {
-        "department": "dermatology"
+        "service": "primary-or-urgent-care"
       },
       "specialties": [
         {
           "department": "general-surgery",
-          "access": "direct"
+          "access": "referral"
         }
-      ]
+      ],
+      "timeframe": "Get checked today"
     },
     "exams": [
       "physical-exam",

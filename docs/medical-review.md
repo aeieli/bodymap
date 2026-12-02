@@ -4585,8 +4585,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Cardiology
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Cardiology (By referral)
 
 **Tests in order**
 
@@ -4605,33 +4605,36 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] Most people feel nothing at all; only a blood pressure check will show it
 - [ ] A few people get headaches or blurred vision, and occasionally chest pain
-- [ ] Your blood pressure counts as high if a health worker at a clinic, hospital or pharmacy measures 140/90 mmHg or higher, or if you measure 135/85 or higher at home
-- [ ] If you are over 40 and have not had your blood pressure checked for more than 5 years, get it checked
+- [ ] The 2025 U.S. guideline puts the start of stage 1 high blood pressure at a top number of 130 or a bottom number of 80 mmHg. Your provider can confirm a diagnosis from repeat readings, including readings taken outside the office.
+- [ ] Adults 18 and older should have their blood pressure checked. Get checked yearly from age 40 or if you are at higher risk. If you are 18–39, at lower risk and your last reading was normal, get checked every 3–5 years.
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] Blood pressure above 180/120 mmHg together with chest pain, shortness of breath or back pain
-- [ ] Blood pressure above 180/120 together with numbness or weakness in the hands or feet, a sudden change in your vision, or difficulty speaking
-- [ ] Blood pressure above 180/120 together with an unusually severe headache, nausea and vomiting, restlessness, confusion or seizures
+- [ ] A top number above 180 or a bottom number above 120 mmHg, together with chest pain, shortness of breath or back pain. Call 911 right away.
+- [ ] A top number above 180 or a bottom number above 120 mmHg, together with numbness or weakness in the hands or feet, a sudden change in your vision, or difficulty speaking. Call 911 right away.
+- [ ] A top number above 180 or a bottom number above 120 mmHg, together with an unusually severe headache, nausea and vomiting, restlessness, confusion or seizures. Call 911 right away.
 
 **See a doctor soon**
 
-- [ ] Blood pressure above 180/120 but you feel fine: rest for at least 1 minute and measure again; if it is still that high, contact your doctor as soon as you can to adjust your medicine
+- [ ] If the top number is above 180 or the bottom is above 120 and you feel well, wait at least 1 minute and check again. If it stays that high, contact your provider as soon as possible.
 - [ ] Frequent headaches or blurred vision
 - [ ] Chest pain that comes and goes
 
 **Sources**
 
+- High Blood Pressure: https://medlineplus.gov/highbloodpressure.html
 - NHS: High blood pressure (hypertension): https://www.nhs.uk/conditions/high-blood-pressure/
 - MSD Manual Consumer Version: High Blood Pressure: https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure
 - American Heart Association: Hypertensive crisis, when you should call 911 for high blood pressure: https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/hypertensive-crisis-when-you-should-call-911-for-high-blood-pressure
+- Understanding Blood Pressure Readings: https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings
+- Hypertension in Adults: Screening: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening
 
 ### Angina from coronary heart disease (`angina`)
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Cardiology
+- [ ] Call today for new chest pain that has stopped
+- [ ] Primary care provider (PCP) → Cardiology (By referral)
 
 **Tests in order**
 
@@ -4658,8 +4661,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] You have been diagnosed with angina and the chest pain does not stop after rest or medicine (do not drive yourself to the hospital)
-- [ ] Using nitroglycerin: the first dose does not work, you take a second dose 5 minutes later, and you still have symptoms 5 minutes after the second dose
+- [ ] Call 911 right away for new or unexplained chest pain that is still happening, or chest pain that does not stop with rest or your usual medicine. Do not drive yourself.
+- [ ] For your usual angina, take your prescribed nitroglycerin as directed. Call 911 if the pain has not improved 5 minutes after the first dose, gets worse, or comes back. Follow a different dosing plan only if your provider gave you one.
 - [ ] Sudden chest pain or discomfort that does not go away and feels like squeezing, pressure, burning or indigestion
 - [ ] Chest pain that spreads to your left or right arm, neck, jaw, shoulder, upper belly or back
 - [ ] Chest pain with sweating, nausea, lightheadedness or shortness of breath
@@ -4668,21 +4671,24 @@ The English pages show the text below, written from the Chinese above and the En
 **See a doctor soon**
 
 - [ ] You think you might have angina
-- [ ] Chest pain or other angina symptoms that come and go
+- [ ] For stable, unchanged angina, contact your primary care provider or cardiologist within a few days.
 
 **Sources**
 
+- Angina: https://medlineplus.gov/angina.html
 - NHS: Angina: https://www.nhs.uk/conditions/angina/
 - NHS: Angina treatment: https://www.nhs.uk/conditions/angina/treatment/
 - MSD Manual Consumer Version: Angina in Coronary Artery Disease: https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina
 - American Heart Association: Angina (chest pain): https://www.heart.org/en/health-topics/heart-attack/angina-chest-pain
+- Angina - when you have chest pain: https://medlineplus.gov/ency/patientinstructions/000088.htm
+- Angina (Chest Pain): https://www.nhlbi.nih.gov/health/angina
 
 ### Heart attack (acute myocardial infarction) (`myocardial-infarction`)
 
 **Care**
 
-- [ ] May need emergency care now
-- [ ] Emergency department → Cardiology
+- [ ] Call 911 now. Do not drive
+- [ ] Ambulance (911) → Cardiology (By referral)
 
 **Tests in order**
 
@@ -4693,7 +4699,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Symptom notes**
 
-- [ ] Chest pain: Feels like a heavy weight pressing on the center of the chest; worse and longer-lasting than angina, and not relieved by rest or nitroglycerin
+- [ ] Chest pain: Pressure, squeezing or pain in the center of the chest. It may last or come and go. Call 911 right away if you think it could be a heart attack.
 - [ ] Arm or hand pain: Usually spreads to the left arm, sometimes the right
 - [ ] Face pain: Can spread to the neck and jaw
 - [ ] Upper back pain: Can spread to the back
@@ -4703,13 +4709,13 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] A feeling in the center of the chest as if something heavy is pressing on it or squeezing it
 - [ ] The pain can spread to the arms (usually the left, sometimes the right), neck, jaw or back; sometimes only these places hurt and the chest does not
-- [ ] Worse and longer-lasting than angina, and not relieved by rest or nitroglycerin
+- [ ] Chest discomfort can last or come and go. Call 911 right away for possible heart attack symptoms.
 - [ ] Often comes with shortness of breath, sweating, nausea and vomiting; some people feel it as indigestion, with burning or fullness in the chest
 - [ ] About a third of people have no chest pain; older people may mainly feel short of breath, and women often have less typical symptoms
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] Chest pain that feels tight or squeezing (call emergency services right away; do not drive yourself to the hospital)
+- [ ] Chest pain that feels tight or squeezing. Call 911 right away for possible heart attack symptoms, even if you are unsure. Do not drive yourself.
 - [ ] Chest pain that spreads to the arms, neck or jaw
 - [ ] Severe difficulty breathing: gasping, choking, or unable to speak
 - [ ] Lips or skin that are pale, blue or gray
@@ -4720,16 +4726,18 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Heart Attack: https://medlineplus.gov/heartattack.html
 - NHS: Heart attack symptoms: https://www.nhs.uk/conditions/heart-attack/symptoms/
 - MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Myocardial Infarction; Unstable Angina): https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction
 - American Heart Association: Warning signs of a heart attack: https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack
+- Heart Attack Symptoms: https://www.nhlbi.nih.gov/health/heart-attack/symptoms
 
 ### Atrial fibrillation (AFib) (`atrial-fibrillation`)
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Cardiology
+- [ ] Call today for new symptoms
+- [ ] Primary care provider (PCP) → Cardiology (By referral)
 
 **Tests in order**
 
@@ -4754,9 +4762,9 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] A fast or irregular heartbeat with chest pain, shortness of breath, sweating, nausea or vomiting
-- [ ] A fast or irregular heartbeat with fainting, dizziness or a fall
-- [ ] A fast or irregular heartbeat with a severe headache, weakness or numbness on one side of the face or body, blurred vision or loss of sight, confusion, or difficulty speaking (possible stroke)
+- [ ] A fast or irregular heartbeat with chest pain, shortness of breath, sweating, nausea or vomiting. Call 911.
+- [ ] A fast or irregular heartbeat with fainting, dizziness or a fall. Call 911.
+- [ ] A fast or irregular heartbeat with a severe headache, weakness or numbness on one side of the face or body, blurred vision or loss of sight, confusion, or difficulty speaking (possible stroke). Call 911.
 
 **See a doctor soon**
 
@@ -4766,15 +4774,18 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Atrial Fibrillation: https://medlineplus.gov/atrialfibrillation.html
 - NHS: Atrial fibrillation: https://www.nhs.uk/conditions/atrial-fibrillation/
 - MSD Manual Consumer Version: Atrial Fibrillation: https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter
+- Signs and Symptoms of Stroke: https://www.cdc.gov/stroke/signs-symptoms/index.html
+- What are the Symptoms of Atrial Fibrillation?: https://www.heart.org/en/health-topics/atrial-fibrillation/what-are-the-symptoms-of-atrial-fibrillation-afib-or-af
 
 ### Aortic dissection (`aortic-dissection`)
 
 **Care**
 
-- [ ] May need emergency care now
-- [ ] Emergency department → Vascular surgery
+- [ ] Call 911 now. Do not drive
+- [ ] Ambulance (911) → Vascular surgery (By referral)
 
 **Tests in order**
 
@@ -4804,15 +4815,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Aortic dissection: https://medlineplus.gov/ency/article/000181.htm
 - MSD Manual Consumer Version: Aortic Dissection: https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection
-- MedlinePlus: Aortic dissection: https://medlineplus.gov/ency/article/000181.htm
+- When to use the emergency room - adult: https://medlineplus.gov/ency/patientinstructions/000593.htm
 
 ### Blood clot in the leg (deep vein thrombosis) (`deep-vein-thrombosis`)
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Vascular surgery
+- [ ] Get checked in person today
+- [ ] Primary care or urgent care → Hematology (blood) (By referral)
 
 **Tests in order**
 
@@ -4830,27 +4842,30 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Throbbing pain in one leg (rarely both), usually in the calf or thigh
 - [ ] Swelling in the same leg
 - [ ] The skin around the painful area turns red, bluish or darker (harder to see on dark skin), and the veins swell
-- [ ] More likely if you: are over 60, are overweight, smoke, are in hospital or recently had a hospital stay or surgery, have been in bed for more than 3 days, travel by plane, train or car for more than 4 hours, are pregnant or gave birth in the last 6 weeks, or take birth control pills or hormone replacement therapy that contain estrogen
+- [ ] Risk is higher with older age, overweight, smoking, a recent hospital stay or surgery, extended bed rest, travel longer than 4 hours, pregnancy or recent childbirth, or birth control or hormone therapy that contains estrogen.
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] Shortness of breath or chest pain along with leg pain and swelling: the clot may have reached your lungs (pulmonary embolism), which can be life-threatening
+- [ ] Call 911 for shortness of breath or chest pain, especially with leg pain and swelling. A clot may have reached your lungs.
 
 **See a doctor soon**
 
-- [ ] You think you might have a blood clot in your leg
+- [ ] Call your primary care provider right away if you think you may have a clot in your leg. You need a same-day assessment.
+- [ ] If you cannot get a same-day exam and any tests you need, go to an emergency room.
 
 **Sources**
 
+- Deep Vein Thrombosis: https://medlineplus.gov/deepveinthrombosis.html
 - NHS: Deep vein thrombosis (DVT): https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
 - MSD Manual Consumer Version: Deep Vein Thrombosis in the Legs: https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt
+- Understanding Your Risk for Blood Clots with Travel: https://www.cdc.gov/blood-clots/risk-factors/travel.html
 
 ### Common cold (upper respiratory tract infection) (`common-cold`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] General practice → Respiratory medicine → Fever clinic
+- [ ] Start with self-care
+- [ ] Primary care provider, urgent care, or telehealth
 
 **Tests in order**
 
@@ -4871,24 +4886,26 @@ The English pages show the text below, written from the Chinese above and the En
 
 **See a doctor soon**
 
-- [ ] A fever that lasts more than 3 days
+- [ ] A fever that lasts more than 4 days. Call promptly for a baby 3 months old or younger with a temperature of 100.4°F (38°C) or higher.
 - [ ] Symptoms get worse, or have not improved after 10 days
 - [ ] A very high temperature, or feeling hot and cold with shivering
 - [ ] Shortness of breath or chest pain
-- [ ] A cough that lasts more than 3 weeks
+- [ ] A cough that persists, comes back after getting better, or worsens.
 - [ ] You have diabetes, a long-term heart, lung or kidney condition, or a weakened immune system (for example, during chemotherapy)
 
 **Sources**
 
+- Common Cold: https://medlineplus.gov/commoncold.html
 - NHS: Common cold: https://www.nhs.uk/conditions/common-cold/
 - MSD Manual Consumer Version: Common Cold (Upper Respiratory Infection): https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold
+- Manage Common Cold: https://www.cdc.gov/common-cold/treatment/index.html
 
 ### Pneumonia (`pneumonia`)
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Respiratory medicine → Fever clinic
+- [ ] Get an in-person exam today
+- [ ] Primary care provider or urgent care → Pulmonology (By referral)
 
 **Tests in order**
 
@@ -4925,10 +4942,11 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Coughing up yellow or green phlegm
 - [ ] Chest pain that comes and goes, or comes on when you breathe or cough
 - [ ] Feeling short of breath
-- [ ] No improvement after 2 to 3 days of taking antibiotics at home
+- [ ] You are getting worse or not starting to improve on the treatment your provider prescribed. Contact your provider promptly.
 
 **Sources**
 
+- Pneumonia: https://medlineplus.gov/pneumonia.html
 - NHS: Pneumonia: https://www.nhs.uk/conditions/pneumonia/
 - MSD Manual Consumer Version: Overview of Pneumonia: https://www.msdmanuals.com/home/lung-and-airway-disorders/pneumonia/overview-of-pneumonia
 
@@ -4936,8 +4954,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Respiratory medicine
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Pulmonology (By referral)
 
 **Tests in order**
 
@@ -4957,27 +4975,29 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] During an asthma attack, you feel worse at any point
-- [ ] No improvement after using your reliever inhaler the maximum number of times for an attack (blue reliever inhaler: 1 puff every 30 to 60 seconds, up to 10 puffs; or follow the asthma action plan your doctor gave you)
-- [ ] You are having an asthma attack and do not have your inhaler with you
+- [ ] Call 911 if breathing is very hard or you are getting worse at any point during an asthma attack.
+- [ ] Use your rescue inhaler as directed by your asthma action plan as soon as symptoms start. Call 911 if your medicine is not relieving the attack.
+- [ ] Call 911 if you are having an asthma attack and do not have your rescue inhaler.
 
 **See a doctor soon**
 
-- [ ] After an asthma attack, see a doctor within 2 days, even if you feel better
-- [ ] You have asthma symptoms, or treatment is not working and you need your inhaler more and more often
+- [ ] Contact your primary care provider promptly after an asthma attack, even if you feel better. Follow your asthma action plan for follow-up.
+- [ ] Your asthma symptoms or need for rescue medicine are increasing. Ask your provider to review your plan.
 - [ ] Symptoms affect your daily activities or wake you up at night
 
 **Sources**
 
+- Asthma: https://medlineplus.gov/asthma.html
 - NHS: Asthma: https://www.nhs.uk/conditions/asthma/
 - MSD Manual Consumer Version: Asthma: https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma
+- Asthma Attack: https://www.nhlbi.nih.gov/health/asthma/attacks
 
 ### Chronic obstructive pulmonary disease (COPD) (`copd`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Respiratory medicine
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Pulmonology (By referral)
 
 **Tests in order**
 
@@ -4997,6 +5017,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Symptoms come on slowly and get worse over many years
 - [ ] Most common in people who smoke or used to smoke, and in people who have breathed in dust, fumes or chemicals at work for many years
 - [ ] Chest infections, breathing in smoke, strong smells such as cleaning products or perfume, very cold or hot weather, or windy weather can make it suddenly worse
+- [ ] Tell your primary care provider if you have a lasting cough, mucus or shortness of breath, especially if you smoke or used to smoke. They may check how well you breathe with spirometry.
 
 **Get help now (call emergency services or go to the emergency department)**
 
@@ -5008,19 +5029,21 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] More breathless than usual
 - [ ] Coughing up blood
-- [ ] A cough that lasts 3 weeks or more, or repeated chest infections
+- [ ] A cough that will not go away, or repeated lung infections.
 
 **Sources**
 
+- COPD: https://medlineplus.gov/copd.html
 - NHS: Chronic obstructive pulmonary disease (COPD): https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/
 - MSD Manual Consumer Version: Chronic Obstructive Pulmonary Disease: https://www.msdmanuals.com/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd
+- Chronic Obstructive Pulmonary Disease: Screening: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chronic-obstructive-pulmonary-disease-screening
 
 ### Gastritis (`gastritis`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Gastroenterology
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Gastroenterology (By referral)
 
 **Tests in order**
 
@@ -5038,7 +5061,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Bloating, a feeling of fullness, and a poorer appetite
 - [ ] Nausea, and sometimes vomiting
 - [ ] Many people have no symptoms at all
-- [ ] Common causes: infection with H. pylori bacteria, often taking painkillers such as ibuprofen or aspirin, and drinking too much alcohol
+- [ ] Common causes: infection with H. pylori bacteria, often taking pain relievers such as ibuprofen or aspirin, and drinking too much alcohol
 
 **Get help now (call emergency services or go to the emergency department)**
 
@@ -5056,6 +5079,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Gastritis: https://medlineplus.gov/ency/article/001150.htm
 - NHS: Gastritis: https://www.nhs.uk/conditions/gastritis/
 - MSD Manual Consumer Version: Gastritis: https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/gastritis
 
@@ -5063,8 +5087,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Gastroenterology
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Gastroenterology (By referral)
 
 **Tests in order**
 
@@ -5082,7 +5106,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Pain in the upper belly just below the breastbone; it can be burning, dull or gnawing, and sometimes feels like hunger
 - [ ] A duodenal ulcer often starts to hurt around 10 in the morning and can wake you at night; milk, food or antacids ease it, but the pain comes back two or three hours later
 - [ ] There may also be indigestion, heartburn, bloating, nausea or vomiting
-- [ ] Common causes: infection with H. pylori bacteria and often taking painkillers such as ibuprofen; smoking and older age also raise the risk
+- [ ] Common causes: infection with H. pylori bacteria and often taking pain relievers such as ibuprofen; smoking and older age also raise the risk
 
 **Get help now (call emergency services or go to the emergency department)**
 
@@ -5104,6 +5128,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Peptic Ulcer: https://medlineplus.gov/pepticulcer.html
 - NHS: Stomach ulcer: https://www.nhs.uk/conditions/stomach-ulcer/
 - MSD Manual Consumer Version: Peptic Ulcer Disease: https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease
 
@@ -5111,8 +5136,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] May need emergency care now
-- [ ] Emergency department → General surgery
+- [ ] Go to an emergency room now
+- [ ] Emergency department → General surgery (By referral)
 
 **Tests in order**
 
@@ -5147,6 +5172,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Appendicitis: https://medlineplus.gov/appendicitis.html
 - NHS: Appendicitis: https://www.nhs.uk/conditions/appendicitis/
 - MSD Manual Consumer Version: Appendicitis: https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis
 
@@ -5154,8 +5180,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] May need emergency care now
-- [ ] Emergency department → Liver and gallbladder surgery → Gastroenterology
+- [ ] Go to an emergency room now
+- [ ] Emergency department → General surgery (By referral) → Gastroenterology (By referral)
 
 **Tests in order**
 
@@ -5188,20 +5214,23 @@ The English pages show the text below, written from the Chinese above and the En
 
 **See a doctor soon**
 
-- [ ] Belly pain that lasts more than 30 minutes
+- [ ] Contact your provider right away if you think you are having a gallbladder attack. Follow the emergency advice above for severe pain, fever with chills or yellow skin or eyes.
 
 **Sources**
 
+- Gallstones: https://medlineplus.gov/gallstones.html
 - NHS: Gallstones: https://www.nhs.uk/conditions/gallstones/
 - NHS: Acute cholecystitis: https://www.nhs.uk/conditions/acute-cholecystitis/
 - MSD Manual Consumer Version: Gallstones and Acute Cholecystitis: https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones
+- Acute cholecystitis: https://medlineplus.gov/ency/article/000264.htm
+- Treatment for Gallstones: https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/treatment
 
 ### Acute pancreatitis (`acute-pancreatitis`)
 
 **Care**
 
-- [ ] May need emergency care now
-- [ ] Emergency department → Gastroenterology → Liver and gallbladder surgery
+- [ ] Go to an emergency room now
+- [ ] Emergency department → Gastroenterology (By referral) → General surgery (By referral)
 
 **Tests in order**
 
@@ -5237,16 +5266,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Acute pancreatitis: https://medlineplus.gov/ency/article/000287.htm
 - NHS: Acute pancreatitis: https://www.nhs.uk/conditions/acute-pancreatitis/
 - MSD Manual Consumer Version: Acute Pancreatitis: https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis
-- MedlinePlus: Acute pancreatitis: https://medlineplus.gov/ency/article/000287.htm
 
 ### Gastroesophageal reflux disease (heartburn, acid reflux) (`gerd`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Gastroenterology
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Gastroenterology (By referral)
 
 **Tests in order**
 
@@ -5279,6 +5308,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- GERD: https://medlineplus.gov/gerd.html
 - NHS: Heartburn and acid reflux: https://www.nhs.uk/conditions/heartburn-and-acid-reflux/
 - MSD Manual Consumer Version: Gastroesophageal Reflux Disease (GERD): https://www.msdmanuals.com/home/digestive-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd
 
@@ -5286,8 +5316,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Gastroenterology
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Gastroenterology (By referral)
 
 **Tests in order**
 
@@ -5299,8 +5329,8 @@ The English pages show the text below, written from the Chinese above and the En
 **Symptom notes**
 
 - [ ] Lower abdominal pain: Usually in the lower belly; worse after eating and better after a bowel movement
-- [ ] Lower left abdominal pain: Belly pain or cramps, can be in the lower left; eases after a poo
-- [ ] Lower right abdominal pain: Belly pain or cramps, can be in the lower right; eases after a poo
+- [ ] Lower left abdominal pain: Belly pain or cramps, can be in the lower left; eases after a stool
+- [ ] Lower right abdominal pain: Belly pain or cramps, can be in the lower right; eases after a stool
 
 **Signs**
 
@@ -5319,6 +5349,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Irritable Bowel Syndrome: https://medlineplus.gov/irritablebowelsyndrome.html
 - NHS: Irritable bowel syndrome (IBS) symptoms: https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/
 - MSD Manual Consumer Version: Irritable Bowel Syndrome: https://www.msdmanuals.com/home/digestive-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs
 
@@ -5326,8 +5357,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Urology → Emergency department → Nephrology (kidneys)
+- [ ] Get checked in person today
+- [ ] Primary care or urgent care → Urology (By referral)
 
 **Tests in order**
 
@@ -5359,8 +5390,13 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Extremely bad pain
 - [ ] A fever, or feeling hot and cold with shivering: a blocked kidney that is also infected needs treatment straight away
 
+**See a doctor soon**
+
+- [ ] If you cannot get a same-day exam and any tests you need, go to an emergency room.
+
 **Sources**
 
+- Kidney Stones: https://medlineplus.gov/kidneystones.html
 - NHS: Kidney stones: https://www.nhs.uk/conditions/kidney-stones/
 - MSD Manual Consumer Version: Quick Facts: Stones in the Urinary Tract (Kidney Stones): https://www.msdmanuals.com/home/quick-facts-kidney-and-urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract-kidney-stones
 - MSD Manual Consumer Version: Kidney Stones (Renal Colic): https://www.msdmanuals.com/home/urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract
@@ -5370,8 +5406,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Urology → Nephrology (kidneys)
+- [ ] Contact a provider promptly
+- [ ] Primary care provider, urgent care, or telehealth → Urology (By referral)
 
 **Tests in order**
 
@@ -5402,21 +5438,23 @@ The English pages show the text below, written from the Chinese above and the En
 **See a doctor soon**
 
 - [ ] Blood in your urine, or pain in your back or side
-- [ ] Symptoms get worse quickly, have not improved after 48 hours, or keep coming back
+- [ ] Symptoms get worse quickly, do not improve with treatment, or keep coming back.
 - [ ] A very high or very low temperature, or shivering
-- [ ] UTI symptoms in someone who is 65 or older, 15 or younger, male, pregnant, has diabetes, has a urinary catheter, or has a weakened immune system
+- [ ] Call promptly for UTI symptoms in a child, during pregnancy, with a urinary catheter, or if you have diabetes or a weakened immune system. A baby 3 months old or younger with a fever of 100.4°F (38°C) or higher needs care right away. Contact a provider promptly if you are an older adult or if you are male.
 
 **Sources**
 
+- Urinary Tract Infections: https://medlineplus.gov/urinarytractinfections.html
 - NHS: Urinary tract infections (UTIs): https://www.nhs.uk/conditions/urinary-tract-infections-utis/
 - MSD Manual Consumer Version: Bladder Infection: https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/bladder-infection
+- Urinary Tract Infection Basics: https://www.cdc.gov/uti/about/index.html
 
-### Slipped disc in the lower back (sciatica) (`lumbar-disc-herniation`)
+### Slipped disk in the lower back (sciatica) (`lumbar-disc-herniation`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Spine surgery → Pain clinic
+- [ ] Get care if pain persists
+- [ ] Primary care or physical therapy → Orthopedics (By referral)
 
 **Tests in order**
 
@@ -5437,7 +5475,8 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] The pain running down the back of the leg is often sharp or burning
 - [ ] The leg or foot may feel numb, tingle like pins and needles, or feel weak
 - [ ] Moving, sneezing or coughing may make it hurt more
-- [ ] Often comes with lower back pain; usually caused by a disc in the lower spine bulging out and pressing on or rubbing the sciatic nerve
+- [ ] Often comes with lower back pain; usually caused by a disk in the lower spine bulging out and pressing on or rubbing the sciatic nerve
+- [ ] If you need a spine specialist, your provider may refer you to an orthopedic spine surgeon or a neurosurgeon.
 
 **Get help now (call emergency services or go to the emergency department)**
 
@@ -5457,16 +5496,18 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Herniated Disk: https://medlineplus.gov/herniateddisk.html
 - NHS: Sciatica: https://www.nhs.uk/conditions/sciatica/
 - NHS: Slipped disc: https://www.nhs.uk/conditions/slipped-disc/
 - MSD Manual Consumer Version: Herniated Disc in the Lower Back (Sciatica): https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc
+- Back Pain: Diagnosis, Treatment, and Steps to Take: https://www.niams.nih.gov/health-topics/back-pain/diagnosis-treatment-and-steps-to-take
 
 ### Cervical spondylosis (`cervical-spondylosis`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Spine surgery → Rehabilitation
+- [ ] Schedule a visit if symptoms persist
+- [ ] Primary care or physical therapy → Orthopedics (By referral)
 
 **Tests in order**
 
@@ -5488,6 +5529,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Headaches that often start at the back of the neck
 - [ ] It is the normal wear and tear of the neck spine that comes with age, most common after 40, and many people have no symptoms at all
 - [ ] Some people get pins and needles in one arm or pain between the shoulder blades; if this happens, see a doctor soon
+- [ ] If you need a spine specialist, your provider may refer you to an orthopedic spine surgeon or a neurosurgeon.
 
 **Get help now (call emergency services or go to the emergency department)**
 
@@ -5506,15 +5548,17 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Cervical spondylosis: https://medlineplus.gov/ency/article/000436.htm
 - NHS: Cervical spondylosis: https://www.nhs.uk/conditions/cervical-spondylosis/
 - MSD Manual Consumer Version: Cervical Spondylosis: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/cervical-spondylosis
+- Back Pain: Diagnosis, Treatment, and Steps to Take: https://www.niams.nih.gov/health-topics/back-pain/diagnosis-treatment-and-steps-to-take
 
 ### Frozen shoulder (adhesive capsulitis) (`frozen-shoulder`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Rehabilitation → Pain clinic
+- [ ] Schedule a visit if symptoms persist
+- [ ] Primary care or physical therapy → Orthopedics (By referral)
 
 **Tests in order**
 
@@ -5542,14 +5586,15 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Frozen shoulder: https://medlineplus.gov/ency/article/000455.htm
 - NHS: Frozen shoulder: https://www.nhs.uk/conditions/frozen-shoulder/
 
 ### Knee osteoarthritis (`knee-osteoarthritis`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Rheumatology → Rehabilitation
+- [ ] Schedule a visit if symptoms persist
+- [ ] Primary care or physical therapy → Orthopedics (By referral)
 
 **Tests in order**
 
@@ -5581,6 +5626,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Osteoarthritis: https://medlineplus.gov/osteoarthritis.html
 - NHS: Osteoarthritis: https://www.nhs.uk/conditions/osteoarthritis/
 - NHS: Osteoarthritis symptoms: https://www.nhs.uk/conditions/osteoarthritis/symptoms/
 - NHS: Septic arthritis: https://www.nhs.uk/conditions/septic-arthritis/
@@ -5590,8 +5636,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Rheumatology → Endocrinology
+- [ ] Get checked within a day or two for a first attack
+- [ ] Primary care provider or urgent care → Rheumatology (By referral)
 
 **Tests in order**
 
@@ -5619,7 +5665,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Get help now (call emergency services or go to the emergency department)**
 
 - [ ] Joint pain and swelling that are getting worse, together with a high fever or feeling hot and cold with shivering, or nausea and being unable to eat: this may be an infection inside the joint
-- [ ] A temperature above 38.3°C, chills, or serious symptoms such as weakness, vomiting, a rash or shortness of breath
+- [ ] A temperature above 101°F (38.3°C), chills, weakness, vomiting, rash or shortness of breath along with a painful, swollen joint.
 
 **See a doctor soon**
 
@@ -5627,6 +5673,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Gout: https://medlineplus.gov/gout.html
 - NHS: Gout: https://www.nhs.uk/conditions/gout/
 - MSD Manual Consumer Version: Gout: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout
 - NHS: Septic arthritis: https://www.nhs.uk/conditions/septic-arthritis/
@@ -5635,8 +5682,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Rehabilitation
+- [ ] Schedule a visit if symptoms persist
+- [ ] Primary care or physical therapy → Orthopedics (By referral)
 
 **Tests in order**
 
@@ -5663,6 +5710,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Plantar fasciitis: https://medlineplus.gov/ency/article/007021.htm
 - NHS: Plantar fasciitis: https://www.nhs.uk/conditions/plantar-fasciitis/
 - MSD Manual Consumer Version: Plantar Fasciitis: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/plantar-fasciitis
 
@@ -5670,8 +5718,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Rehabilitation → Pain clinic
+- [ ] Schedule a visit if symptoms persist
+- [ ] Primary care or physical therapy → Orthopedics (By referral)
 
 **Tests in order**
 
@@ -5696,6 +5744,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Tennis elbow: https://medlineplus.gov/ency/article/000449.htm
 - NHS: Tennis elbow: https://www.nhs.uk/conditions/tennis-elbow/
 - MSD Manual Consumer Version: Tennis Elbow (Lateral Epicondylitis): https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/lateral-epicondylitis
 
@@ -5703,8 +5752,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Rehabilitation → Pain clinic
+- [ ] Schedule a visit if symptoms persist
+- [ ] Primary care or physical therapy
 
 **Tests in order**
 
@@ -5739,6 +5788,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Low back pain - acute: https://medlineplus.gov/ency/article/007425.htm
 - NHS: Back pain: https://www.nhs.uk/conditions/back-pain/
 - MSD Manual Consumer Version: Low Back Strain and Non-specific Low Back Pain: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain
 
@@ -5746,8 +5796,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] General practice → Cardiology → Orthopedics
+- [ ] Get checked today for new chest pain
+- [ ] Primary care provider or urgent care
 
 **Tests in order**
 
@@ -5778,14 +5828,15 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Costochondritis: https://medlineplus.gov/ency/article/000164.htm
 - NHS: Costochondritis: https://www.nhs.uk/conditions/costochondritis/
 
 ### Migraine (`migraine`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Neurology
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Neurology (By referral)
 
 **Tests in order**
 
@@ -5803,7 +5854,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] A throbbing headache, which may be severe, often on one side of the head and worse when you move
 - [ ] An attack usually lasts 4 hours to 3 days
-- [ ] Feeling or being sick, and being very sensitive to light and sound
+- [ ] Nausea or vomiting, and being very sensitive to light and sound
 - [ ] Some people get warning signs (an aura) before an attack: zigzag lines or flashing lights, numbness or pins and needles, dizziness, or difficulty speaking; the aura usually lasts no more than 1 hour
 
 **Get help now (call emergency services or go to the emergency department)**
@@ -5826,6 +5877,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Migraine: https://medlineplus.gov/migraine.html
 - NHS: Migraine: https://www.nhs.uk/conditions/migraine/
 - NHS: Meningitis: https://www.nhs.uk/conditions/meningitis/
 - MSD Manual Consumer Version: Migraine: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/migraines
@@ -5835,8 +5887,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Neurology
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP)
 
 **Tests in order**
 
@@ -5850,11 +5902,11 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Signs**
 
-- [ ] Pain on both sides of the head, in the face or in the neck
+- [ ] Pain on both sides of the head, in the face or in the neck.
 - [ ] Feels like pressure on the head, or a tight band squeezing it
 - [ ] The painful area may be tender, and touching the scalp makes it worse
 - [ ] Each episode lasts at least 30 minutes and can go on for several days
-- [ ] Often linked to stress, poor sleep and caffeine; taking painkillers too often or for too long can also cause headaches
+- [ ] Often linked to stress, poor sleep and caffeine; taking pain relievers too often or for too long can also cause headaches
 
 **Get help now (call emergency services or go to the emergency department)**
 
@@ -5870,11 +5922,12 @@ The English pages show the text below, written from the Chinese above and the En
 **See a doctor soon**
 
 - [ ] A severe headache with jaw pain when eating, blurred or double vision, or a tender scalp
-- [ ] Headaches several times a week, or severe headaches, that painkillers and relaxing do not help
+- [ ] Headaches several times a week, or severe headaches, that pain relievers and relaxing do not help
 - [ ] Throbbing pain on one side of the head or in the forehead, or headaches with nausea, vomiting, or sensitivity to light and sound: this may be migraine or another type of headache
 
 **Sources**
 
+- Tension headache: https://medlineplus.gov/ency/article/000797.htm
 - NHS: Tension headaches: https://www.nhs.uk/conditions/tension-headaches/
 - NHS: Meningitis: https://www.nhs.uk/conditions/meningitis/
 - MSD Manual Consumer Version: Tension-Type Headaches: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches
@@ -5884,14 +5937,14 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] May need emergency care now
-- [ ] Emergency department → Neurology
+- [ ] Call 911 now. Do not drive
+- [ ] Ambulance (911) → Neurology (By referral)
 
 **Tests in order**
 
 - [ ] Head CT scan
 - [ ] Brain MRI
-- [ ] Blood sugar and HbA1c
+- [ ] Blood sugar and A1C
 - [ ] ECG (electrocardiogram)
 
 **Symptom notes**
@@ -5908,22 +5961,26 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Signs**
 
-- [ ] Face: one side of the face has drooped, and the person may not be able to smile
-- [ ] Arms: the person cannot lift both arms all the way and keep them there
-- [ ] Speech: slurred speech, or speech that sounds garbled
-- [ ] Other signs: weakness or numbness on one side of the body, blurred vision or loss of sight in one or both eyes, trouble finding words
-- [ ] Other signs: confusion, memory loss, dizziness or falling, a severe headache, feeling or being sick
+- [ ] Use B.E. F.A.S.T. to recognize stroke. Balance: sudden dizziness, loss of balance or trouble walking.
+- [ ] Eyes: sudden trouble seeing in one or both eyes.
+- [ ] Face: ask the person to smile and look for drooping on one side.
+- [ ] Arms: ask them to lift both arms and watch whether one drifts down.
+- [ ] Speech: ask them to repeat a simple phrase. Listen for slurred speech or difficulty getting words out.
+- [ ] Time: call 911 right away if any of these signs start. Note when the symptoms first appeared.
+- [ ] Sudden confusion, weakness or numbness on one side, or a severe headache can also be signs. Some people also have nausea or vomiting.
 
 **Get help now (call emergency services or go to the emergency department)**
 
 - [ ] One side of the face droops and the person cannot smile
 - [ ] The person cannot lift both arms and keep them there
 - [ ] Slurred or garbled speech
-- [ ] Stroke signs at any time in the past 24 hours: call emergency services even if they have gone
+- [ ] Call 911 immediately for any possible stroke signs, even if they have already gone away. Do not drive yourself.
 - [ ] Sudden loss of balance, or being unable to stand or walk steadily
+- [ ] Sudden trouble seeing in one or both eyes, sudden weakness or numbness on one side, sudden confusion, or a sudden severe headache with no known cause.
 
 **Sources**
 
+- Stroke: https://medlineplus.gov/stroke.html
 - NHS: Stroke symptoms: https://www.nhs.uk/conditions/stroke/symptoms/
 - MSD Manual Consumer Version: Stroke: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke
 - CDC: Signs and symptoms of stroke: https://www.cdc.gov/stroke/signs-symptoms/index.html
@@ -5932,8 +5989,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Neurology → Pain clinic
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Neurology (By referral)
 
 **Tests in order**
 
@@ -5953,10 +6010,11 @@ The English pages show the text below, written from the Chinese above and the En
 
 **See a doctor soon**
 
-- [ ] See a doctor if your face hurts often or all the time; ordinary painkillers may not work, and it is best to see a dentist first to rule out a tooth problem
+- [ ] See your primary care provider if facial pain keeps coming back or does not go away. Tell them if it feels like a toothache. They can check for other causes and refer you if needed.
 
 **Sources**
 
+- Trigeminal neuralgia: https://medlineplus.gov/ency/article/000742.htm
 - NHS: Trigeminal neuralgia: https://www.nhs.uk/conditions/trigeminal-neuralgia/
 - MSD Manual Consumer Version: Trigeminal Neuralgia: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/trigeminal-neuralgia
 
@@ -5964,8 +6022,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Dermatology (skin) → Pain clinic
+- [ ] Get care as soon as you suspect shingles
+- [ ] Primary care provider, urgent care, or telehealth
 
 **Tests in order**
 
@@ -5980,26 +6038,30 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] The first sign is a patch of skin that tingles, hurts or itches, sometimes with a headache or feeling generally unwell; this can start 2 to 3 days before the rash
 - [ ] Then red patches and blisters appear on the same area of skin
-- [ ] The rash is on one side of the body only, most often on the chest and tummy, but it can also appear on the face, around the eyes or on the genitals; a rash on both the left and right sides of the body is usually not shingles
+- [ ] The rash is on one side of the body only, most often on the chest and belly, but it can also appear on the face, around the eyes or on the genitals; a rash on both the left and right sides of the body is usually not shingles
 - [ ] A few people have the pain without a rash
+- [ ] The CDC recommends shingles vaccination with Shingrix for adults 50 and older and for adults 19 and older with weakened immune systems. Ask your provider or pharmacist about it.
 
 **See a doctor soon**
 
-- [ ] See a doctor soon if you think you have shingles; antiviral medicine works best when started within 3 days of the rash appearing, and may not work after 3 days
-- [ ] The rash is on your eye or nose, or your vision changes
-- [ ] You are pregnant; you are breastfeeding and the rash is on your breast; your immune system is severely weakened, for example by chemotherapy; or you are 17 or under
+- [ ] Contact a provider as soon as you suspect shingles. Antiviral medicine works best when started within 72 hours of the first symptoms.
+- [ ] Get medical care right away if you develop a rash near the eye or on the nose, or have a change in vision.
+- [ ] Call promptly if you are pregnant, breastfeeding with a rash on the breast, have a weakened immune system, or are caring for a child with suspected shingles.
 
 **Sources**
 
+- Shingles: https://medlineplus.gov/shingles.html
 - NHS: Shingles: https://www.nhs.uk/conditions/shingles/
 - MSD Manual Consumer Version: Shingles: https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles
+- Clinical Overview of Shingles (Herpes Zoster): https://www.cdc.gov/shingles/hcp/clinical-overview/index.html
+- Shingles Vaccination: https://www.cdc.gov/shingles/vaccines/index.html
 
 ### Nerve pain after shingles (postherpetic neuralgia) (`postherpetic-neuralgia`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Pain clinic → Dermatology (skin)
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Pain medicine (By referral)
 
 **Tests in order**
 
@@ -6024,6 +6086,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Postherpetic neuralgia - aftercare: https://medlineplus.gov/ency/patientinstructions/000555.htm
 - NHS: Post-herpetic neuralgia: https://www.nhs.uk/conditions/post-herpetic-neuralgia/
 - MSD Manual Consumer Version: Postherpetic Neuralgia: https://www.msdmanuals.com/home/infections/herpesvirus-infections/postherpetic-neuralgia
 
@@ -6031,8 +6094,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Neurology
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Orthopedics (By referral)
 
 **Tests in order**
 
@@ -6060,6 +6123,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Carpal Tunnel Syndrome: https://medlineplus.gov/carpaltunnelsyndrome.html
 - NHS: Carpal tunnel syndrome: https://www.nhs.uk/conditions/carpal-tunnel-syndrome/
 - MSD Manual Consumer Version: Carpal Tunnel Syndrome: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome
 
@@ -6067,8 +6131,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Ear, nose and throat (ENT) → Neurology
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Ear, nose and throat (ENT) (By referral) → Physical therapy (By referral)
 
 **Tests in order**
 
@@ -6102,6 +6166,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Benign positional vertigo: https://medlineplus.gov/ency/article/001420.htm
 - NHS: Vertigo: https://www.nhs.uk/conditions/vertigo/
 - MSD Manual Consumer Version: Benign Paroxysmal Positional Vertigo: https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo
 
@@ -6109,8 +6174,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Neurology → Ear, nose and throat (ENT)
+- [ ] Get checked right away for new facial weakness
+- [ ] Primary care provider or urgent care → Neurology (By referral) → Ear, nose and throat (ENT) (By referral)
 
 **Tests in order**
 
@@ -6134,28 +6199,31 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] One side of the face drooping, being unable to lift both arms and keep them there, or slurred speech: these may be signs of a stroke
+- [ ] Call 911 for sudden facial drooping, arm weakness or slurred speech. These can be signs of a stroke.
 
 **See a doctor soon**
 
-- [ ] See a doctor soon if your face weakens like this; treatment works better if it starts within 72 hours
-- [ ] See a doctor again if your symptoms are no better after 3 weeks
+- [ ] Get new facial weakness checked right away. Early treatment helps. Follow the emergency advice above for possible stroke signs.
+- [ ] Contact your provider again if your symptoms are not improving.
 
 **Sources**
 
+- Bell's Palsy: https://medlineplus.gov/bellspalsy.html
 - NHS: Bell's palsy: https://www.nhs.uk/conditions/bells-palsy/
 - MSD Manual Consumer Version: Bell Palsy: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy
+- Signs and Symptoms of Stroke: https://www.cdc.gov/stroke/signs-symptoms/index.html
+- Bell palsy: https://medlineplus.gov/ency/article/000773.htm
 
 ### Type 2 diabetes (`type-2-diabetes`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Endocrinology
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Endocrinology (By referral)
 
 **Tests in order**
 
-- [ ] Blood sugar and HbA1c
+- [ ] Blood sugar and A1C
 
 **Symptom notes**
 
@@ -6168,32 +6236,39 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Losing weight without trying
 - [ ] Blurred vision, cuts and wounds that heal slowly, itching around the penis or vagina, or thrush that keeps coming back
 - [ ] Not everyone has symptoms, and they can come on slowly; a blood sugar test is needed to find it
-- [ ] Higher risk: people of Chinese, South Asian or African descent over 25, white people over 40, people whose parent, brother or sister has type 2 diabetes, people who are overweight and inactive, and people with high blood pressure
+- [ ] Risk is higher at age 45 or older, with overweight, a parent or sibling with type 2 diabetes, low physical activity, high blood pressure or a history of diabetes during pregnancy. Some racial and ethnic groups in the United States also have higher rates.
+- [ ] The USPSTF recommends screening adults ages 35–70 with overweight or obesity. Ask about earlier screening if you are at higher risk, or about screening at a BMI of 23 or higher if you are Asian American.
 
 **Get help now (call emergency services or go to the emergency department)**
 
 - [ ] Thirst and peeing a lot, together with confusion, drowsiness or being impossible to wake (possibly hyperosmolar hyperglycemic state, which is more common in type 2 diabetes)
-- [ ] Thirst and peeing a lot, together with tummy pain, nausea or vomiting, breathing that is deeper and faster than usual, or breath that smells fruity or like nail polish remover (possibly diabetic ketoacidosis)
-- [ ] If you use insulin: a blood ketone level above 3 mmol/L, or urine ketones of 2+ or more
+- [ ] Thirst and peeing a lot, together with belly pain, nausea or vomiting, breathing that is deeper and faster than usual, or breath that smells fruity or like nail polish remover (possibly diabetic ketoacidosis)
+- [ ] High ketones, such as moderate or large urine ketones, can signal ketoacidosis. Call 911 or go to the emergency room right away.
+- [ ] Blood sugar that stays at 300 mg/dL (16.7 mmol/L) or higher, fruity-smelling breath, trouble breathing or vomiting that keeps you from drinking. Go to the emergency room or call 911.
 
 **See a doctor soon**
 
-- [ ] You think you or your child may have type 2 diabetes, or you are in a high-risk group
-- [ ] If you use insulin: your blood sugar is high and does not come down after taking insulin; your blood ketones are 0.6 to 1.5 mmol/L and you feel unwell; or your blood ketones are 1.6 to 3 mmol/L, even if you feel well
+- [ ] Ask a primary care provider about testing if you or your child have symptoms, or if you have risk factors.
+- [ ] If you are sick or your blood sugar reaches 250 mg/dL (13.9 mmol/L), follow your sick-day plan and check for ketones. Contact your diabetes care team promptly if your blood sugar stays high despite treatment or you are unsure what your ketone result means. Get emergency care for high ketones or the warning signs above.
 
 **Sources**
 
+- Diabetes Type 2: https://medlineplus.gov/diabetestype2.html
 - NHS: Type 2 diabetes symptoms: https://www.nhs.uk/conditions/type-2-diabetes/symptoms/
 - NHS: Diabetic ketoacidosis: https://www.nhs.uk/conditions/diabetic-ketoacidosis/
 - MSD Manual Consumer Version: Acute Complications of Diabetes: https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/acute-complications-of-diabetes-mellitus
 - MSD Manual Consumer Version: Type 2 Diabetes: https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus
+- Diabetic Ketoacidosis: https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html
+- Diabetes Risk Factors: https://www.cdc.gov/diabetes/risk-factors/index.html
+- Prediabetes and Type 2 Diabetes: Screening: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes
+- Ketones urine test: https://medlineplus.gov/ency/article/003585.htm
 
 ### Overactive thyroid (hyperthyroidism) (`hyperthyroidism`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Endocrinology
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Endocrinology (By referral)
 
 **Tests in order**
 
@@ -6230,6 +6305,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Hyperthyroidism: https://medlineplus.gov/hyperthyroidism.html
 - NHS: Overactive thyroid (hyperthyroidism) symptoms: https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/symptoms/
 - MSD Manual Consumer Version: Hyperthyroidism: https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism
 
@@ -6237,8 +6313,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Hematology (blood) → Gastroenterology
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Gastroenterology (By referral) → Hematology (blood) (By referral)
 
 **Tests in order**
 
@@ -6253,7 +6329,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Tiredness, lack of energy, shortness of breath and palpitations
 - [ ] Pale skin and headaches
 - [ ] Less common: ringing in the ears, changes in taste, itchy skin, a sore tongue, hair loss, difficulty swallowing, sores at the corners of the mouth, spoon-shaped nails, and craving ice, paper or other things that are not food
-- [ ] Common causes: heavy periods, pregnancy, and bleeding in the stomach or gut (which can be caused by painkillers such as ibuprofen or aspirin, stomach ulcers, inflammation of the bowel or food pipe, piles, or tumors of the stomach or gut)
+- [ ] Common causes: heavy periods, pregnancy, and bleeding in the stomach or gut (which can be caused by pain relievers such as ibuprofen or aspirin, stomach ulcers, inflammation of the bowel or esophagus, hemorrhoids, or tumors of the stomach or gut)
 
 **See a doctor soon**
 
@@ -6261,6 +6337,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Iron deficiency anemia: https://medlineplus.gov/ency/article/000584.htm
 - NHS: Iron deficiency anaemia: https://www.nhs.uk/conditions/iron-deficiency-anaemia/
 - MSD Manual Consumer Version: Iron Deficiency Anemia: https://www.msdmanuals.com/home/blood-disorders/anemia/iron-deficiency-anemia
 
@@ -6268,8 +6345,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Ear, nose and throat (ENT)
+- [ ] Call today if symptoms are bad or worsening
+- [ ] Pediatrician or primary care provider → Ear, nose and throat (ENT) (By referral)
 
 **Tests in order**
 
@@ -6291,26 +6368,30 @@ The English pages show the text below, written from the Chinese above and the En
 **See a doctor soon**
 
 - [ ] Feeling generally unwell
-- [ ] A very high temperature, or feeling hot and shivery
+- [ ] A fever of 102.2°F (39°C) or higher, or feeling very hot with chills. A baby 3 months old or younger with a fever of 100.4°F (38°C) or higher needs care right away.
 - [ ] Swelling around the ear
 - [ ] Fluid coming out of the ear
 - [ ] Changes in hearing, or new hearing loss
 - [ ] Nausea, vomiting or dizziness, or a very sore throat
 - [ ] A child under 1 with pain in both ears
 - [ ] You have diabetes, a heart, lung, kidney or nervous system condition, or a weakened immune system
+- [ ] Symptoms are getting worse or lasting more than 2–3 days.
+- [ ] If your provider cannot see you promptly, urgent care is another option.
 
 **Sources**
 
+- Ear Infections: https://medlineplus.gov/earinfections.html
 - NHS: Ear infections: https://www.nhs.uk/conditions/ear-infections/
 - MSD Manual Consumer Version: Earache: https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-ear-disorders/earache
 - MSD Manual Consumer Version: Acute Otitis Media: https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute
+- Ear Infection Basics: https://www.cdc.gov/ear-infection/about/index.html
 
 ### Acute tonsillitis (`tonsillitis`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Ear, nose and throat (ENT) → General practice → Fever clinic
+- [ ] Start with self-care
+- [ ] Primary care provider, urgent care, or telehealth → Ear, nose and throat (ENT) (By referral)
 
 **Tests in order**
 
@@ -6326,7 +6407,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] A sore throat and difficulty swallowing
 - [ ] Red, swollen tonsils, possibly with spots of pus or white patches
-- [ ] Fever, headache, cough, earache, feeling or being sick, and tiredness
+- [ ] Fever, headache, cough, earache, nausea or vomiting, and tiredness
 - [ ] Swollen, painful glands in the neck, and bad breath
 - [ ] Usually gets better in 3 to 4 days, but can take longer
 
@@ -6341,18 +6422,21 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] Spots of pus on the tonsils
 - [ ] A throat so sore that it is hard to eat or drink
+- [ ] A sore throat that has not started to improve within a few days, blood in saliva or mucus, or signs of dehydration.
 
 **Sources**
 
+- Tonsillitis: https://medlineplus.gov/tonsillitis.html
 - NHS: Tonsillitis: https://www.nhs.uk/conditions/tonsillitis/
 - MSD Manual Consumer Version: Acute Tonsillitis: https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection
+- Sore Throat Basics: https://www.cdc.gov/sore-throat/about/index.html
 
 ### Sinusitis (`sinusitis`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Ear, nose and throat (ENT)
+- [ ] Start with self-care
+- [ ] Primary care provider, urgent care, or telehealth → Ear, nose and throat (ENT) (By referral)
 
 **Tests in order**
 
@@ -6382,11 +6466,12 @@ The English pages show the text below, written from the Chinese above and the En
 **See a doctor soon**
 
 - [ ] Feeling very unwell
-- [ ] Painkillers do not help, or symptoms are getting worse
+- [ ] Pain relievers do not help, or symptoms are getting worse
 - [ ] A weakened immune system, for example during chemotherapy
 
 **Sources**
 
+- Sinusitis: https://medlineplus.gov/sinusitis.html
 - NHS: Sinusitis (sinus infection): https://www.nhs.uk/conditions/sinusitis-sinus-infection/
 - MSD Manual Consumer Version: Sinusitis: https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/sinusitis
 
@@ -6394,8 +6479,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] May need emergency care now
-- [ ] Emergency department → Ophthalmology (eyes)
+- [ ] Go to an emergency room now
+- [ ] Emergency department → Ophthalmology (eyes) (By referral)
 
 **Tests in order**
 
@@ -6413,7 +6498,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Sudden severe eye pain and a red eye; the area around the eye hurts to press
 - [ ] Blurred vision and rainbow-colored rings around bright lights; vision can drop suddenly
 - [ ] Headache, nausea and vomiting
-- [ ] Without prompt treatment, an acute attack can cause complete loss of sight within 2 to 3 hours
+- [ ] An acute attack can cause vision loss without immediate treatment.
 - [ ] Chronic glaucoma usually causes no symptoms and is mostly found during a routine eye test
 
 **Get help now (call emergency services or go to the emergency department)**
@@ -6422,6 +6507,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Types of Glaucoma: https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma/types-glaucoma
 - NHS: Glaucoma: https://www.nhs.uk/conditions/glaucoma/
 - MSD Manual Consumer Version: Glaucoma: https://www.msdmanuals.com/home/eye-disorders/glaucoma/glaucoma
 
@@ -6429,8 +6515,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Ophthalmology (eyes)
+- [ ] Schedule a routine visit
+- [ ] Primary care provider, urgent care, or telehealth → Ophthalmology (eyes) (By referral)
 
 **Tests in order**
 
@@ -6447,26 +6533,30 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Pus-like discharge that sticks to the eyelashes, with itchy, watery eyes
 - [ ] Usually affects both eyes
 - [ ] Eye pain is not a usual sign of conjunctivitis; pain may mean a more serious eye problem
+- [ ] Wash your hands often and avoid sharing towels, pillowcases or eye drops. Ask your provider about going back to school or work, especially if you still have symptoms and will be in close contact with others.
 
 **See a doctor soon**
 
-- [ ] Eye pain
-- [ ] Sensitivity to light
-- [ ] Changes in vision, such as seeing wavy lines or flashing lights
-- [ ] Very red eyes (one or both)
-- [ ] A baby less than 30 days old has a red eye with sticky discharge
+- [ ] Eye pain. Get checked by an eye doctor today.
+- [ ] Sensitivity to light. Get checked by an eye doctor today.
+- [ ] Changes in vision, such as seeing wavy lines or flashing lights. Get checked by an eye doctor today.
+- [ ] Severe redness in one or both eyes. Get checked by an eye doctor today.
+- [ ] Call the pediatrician right away if a newborn has a red eye or discharge. Go to the emergency room if the baby cannot be seen right away.
 
 **Sources**
 
+- Conjunctivitis or pink eye: https://medlineplus.gov/ency/article/001010.htm
 - NHS: Conjunctivitis: https://www.nhs.uk/conditions/conjunctivitis/
 - MSD Manual Consumer Version: Conjunctivitis (Pink Eye): https://www.msdmanuals.com/home/eye-disorders/conjunctival-and-scleral-disorders/infectious-conjunctivitis
+- About Pink Eye: https://www.cdc.gov/conjunctivitis/about/index.html
+- How to Prevent Pink Eye: https://www.cdc.gov/conjunctivitis/prevention/index.html
 
 ### Period pain (dysmenorrhea) (`dysmenorrhea`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Gynecology
+- [ ] Schedule a routine visit
+- [ ] In-network OB-GYN
 
 **Tests in order**
 
@@ -6475,27 +6565,28 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Symptom notes**
 
-- [ ] Period pain: Cramping pain in the lower tummy that comes in waves around your period; it can be sharp or dull and usually lasts no more than 3 days
+- [ ] Period pain: Cramping pain in the lower belly that comes in waves around your period; it can be sharp or dull and usually lasts no more than 3 days
 - [ ] Lower back pain: Can spread to the lower back and thighs
 
 **Signs**
 
-- [ ] Tummy pain when your period starts or is about to start
-- [ ] Cramping pain in the lower tummy that comes in waves and can spread to the lower back and thighs
+- [ ] Belly pain when your period starts or is about to start.
+- [ ] Cramping pain in the lower belly that comes in waves and can spread to the lower back and thighs
 - [ ] It can be a sharp pain or a dull ache
 - [ ] Usually lasts no more than 3 days, and may get in the way of daily activities
-- [ ] Endometriosis, adenomyosis, fibroids, pelvic inflammatory disease and an IUD (coil), especially in the first 3 to 6 months after it is fitted, can also cause period pain
+- [ ] Endometriosis, adenomyosis, fibroids, pelvic inflammatory disease and an intrauterine device (IUD) can cause cramping. Ask your provider if pain is new or worse after IUD placement.
 
 **See a doctor soon**
 
-- [ ] Pelvic pain or period pain that is very bad or worse than usual, and painkillers do not help
+- [ ] Pelvic pain or period pain that is very bad or worse than usual, and pain relievers do not help
 - [ ] Periods become more painful, heavier or irregular
 - [ ] Bleeding between periods
-- [ ] A swollen tummy, loss of appetite, or unexplained weight loss
+- [ ] A swollen belly, loss of appetite, or unexplained weight loss
 - [ ] Pain during sex, when peeing or when having a bowel movement
 
 **Sources**
 
+- Period Pain: https://medlineplus.gov/periodpain.html
 - NHS: Period pain: https://www.nhs.uk/conditions/period-pain/
 - MSD Manual Consumer Version: Period Pain: https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-uterine-bleeding/menstrual-cramps
 
@@ -6503,8 +6594,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Respiratory medicine → Ear, nose and throat (ENT)
+- [ ] Schedule a visit with primary care
+- [ ] Primary care provider (PCP) → Pulmonology (By referral)
 
 **Tests in order**
 
@@ -6528,9 +6619,11 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] Your breathing stops and starts during sleep, or you make gasping or choking noises (it helps to bring someone who has seen you sleep to the appointment)
 - [ ] You always feel very sleepy during the day
+- [ ] Tell your primary care provider about snoring, pauses in breathing or daytime sleepiness. They can refer you to a sleep medicine specialist or sleep lab.
 
 **Sources**
 
+- Obstructive sleep apnea - adults: https://medlineplus.gov/ency/article/000811.htm
 - NHS: Sleep apnoea: https://www.nhs.uk/conditions/sleep-apnoea/
 - MSD Manual Consumer Version: Sleep Apnea: https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea
 
@@ -6538,8 +6631,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Rehabilitation → Pain clinic
+- [ ] Schedule a visit if symptoms persist
+- [ ] Primary care or physical therapy
 
 **Tests in order**
 
@@ -6576,14 +6669,15 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Back Pain: https://medlineplus.gov/backpain.html
 - NHS: Back pain: https://www.nhs.uk/conditions/back-pain/
 
 ### Ankylosing spondylitis (axial spondyloarthritis) (`ankylosing-spondylitis`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Rheumatology → Orthopedics
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Rheumatology (By referral)
 
 **Tests in order**
 
@@ -6621,6 +6715,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Ankylosing Spondylitis: https://medlineplus.gov/ankylosingspondylitis.html
 - NHS: Ankylosing spondylitis: https://www.nhs.uk/conditions/ankylosing-spondylitis/
 - NHS: Ankylosing spondylitis – Symptoms: https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/
 - NHS: Ankylosing spondylitis – Diagnosis: https://www.nhs.uk/conditions/ankylosing-spondylitis/diagnosis/
@@ -6629,8 +6724,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Orthopedics → Spine surgery → Endocrinology
+- [ ] Get checked in person today
+- [ ] Primary care or urgent care → Orthopedics (By referral) → Endocrinology (By referral)
 
 **Tests in order**
 
@@ -6648,6 +6743,8 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Small breaks in the bones of the spine can cause back pain, a curved or hunched back, and getting shorter
 - [ ] Many people with osteoporosis have no symptoms
 - [ ] More likely in older people, women after the menopause, people whose parent had osteoporosis, people taking steroid tablets for a long time, smokers, heavy drinkers, and people who are underweight or low in calcium or vitamin D
+- [ ] If you need a spine specialist, your provider may refer you to an orthopedic spine surgeon or a neurosurgeon.
+- [ ] The USPSTF recommends osteoporosis screening for women 65 and older and for younger postmenopausal women at increased risk of breaking a bone.
 
 **Get help now (call emergency services or go to the emergency department)**
 
@@ -6659,18 +6756,22 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] A recent fall or injury, and the pain is not getting better
 - [ ] Back pain that is not getting better after a few weeks
 - [ ] Your spine has become curved, your posture hunched, or you have got shorter
+- [ ] If you cannot get a same-day exam and any tests you need, go to an emergency room.
 
 **Sources**
 
+- Compression fractures of the back: https://medlineplus.gov/ency/article/000443.htm
 - NHS: Osteoporosis: https://www.nhs.uk/conditions/osteoporosis/
 - NHS: Back pain: https://www.nhs.uk/conditions/back-pain/
+- Back Pain: Diagnosis, Treatment, and Steps to Take: https://www.niams.nih.gov/health-topics/back-pain/diagnosis-treatment-and-steps-to-take
+- Osteoporosis to Prevent Fractures: Screening: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening
 
 ### Intercostal neuralgia (`intercostal-neuralgia`)
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Neurology → Pain clinic
+- [ ] Get checked today for new chest pain
+- [ ] Primary care provider or urgent care → Pain medicine (By referral)
 
 **Tests in order**
 
@@ -6703,6 +6804,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Neuralgia: https://medlineplus.gov/ency/article/001407.htm
 - WebMD: What to Know About Intercostal Neuralgia: https://www.webmd.com/pain-management/what-to-know-intercostal-neuralgia
 - NHS: Pulmonary embolism: https://www.nhs.uk/conditions/pulmonary-embolism/
 
@@ -6710,8 +6812,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Rehabilitation → Pain clinic
+- [ ] Schedule a visit if symptoms persist
+- [ ] Primary care or physical therapy
 
 **Tests in order**
 
@@ -6728,7 +6830,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Neck muscles go into spasm or cramp, causing pain and stiffness; the head may be pulled to one side
 - [ ] Common causes: the neck getting stuck in an awkward position during sleep, sitting awkwardly for a long time (for example on a flight), or a minor strain of a neck muscle
 - [ ] It is common in young people and is usually not linked to an earlier neck injury
-- [ ] It usually gets better within 7 to 10 days
+- [ ] It usually gets better within 7 to 10 days.
 
 **Get help now (call emergency services or go to the emergency department)**
 
@@ -6740,10 +6842,11 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Changes in vision
 - [ ] Changes in feeling or movement in the arms or legs, such as numbness, pins and needles, a cold arm or weakness
 - [ ] Pain that gets worse, or is no better after 7 to 10 days
-- [ ] Painkillers do not help
+- [ ] Pain relievers do not help
 
 **Sources**
 
+- Neck pain: https://medlineplus.gov/ency/article/003025.htm
 - NHS: Neck pain: https://www.nhs.uk/conditions/neck-pain/
 - healthdirect (Australia): Torticollis: https://www.healthdirect.gov.au/torticollis
 
@@ -6751,8 +6854,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Pain clinic → Rehabilitation
+- [ ] Schedule a visit if symptoms persist
+- [ ] Primary care or physical therapy
 
 **Tests in order**
 
@@ -6760,12 +6863,12 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Symptom notes**
 
-- [ ] Tailbone pain: Pain and tenderness at the base of the spine, just above the buttocks; worse when sitting, sitting down or standing up, bending forward and pooing
+- [ ] Tailbone pain: Pain and tenderness at the base of the spine, just above the buttocks; worse when sitting, sitting down or standing up, bending forward and having bowel movements
 
 **Signs**
 
 - [ ] The pain is usually dull and achy, with occasional sharp pains
-- [ ] Sitting, sitting down or standing up, bending forward and pooing make it worse; it can make sleep and daily life hard
+- [ ] Sitting, sitting down or standing up, bending forward and having bowel movements make it worse; it can make sleep and daily life hard
 - [ ] Common causes: pregnancy and childbirth, a fall onto the tailbone, long periods of driving or cycling, poor posture, being overweight or underweight, and a joint that is too loose or too stiff; sometimes no cause is found
 - [ ] It may get better after a few weeks, but sometimes lasts longer
 
@@ -6773,18 +6876,19 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] No better after a few weeks of home care
 - [ ] The pain affects your daily life
-- [ ] A high temperature together with tailbone pain and pain somewhere else, such as the tummy or lower back
+- [ ] A high temperature together with tailbone pain and pain somewhere else, such as the belly or lower back
 
 **Sources**
 
+- Tailbone trauma: https://medlineplus.gov/ency/article/000008.htm
 - NHS: Tailbone (coccyx) pain: https://www.nhs.uk/conditions/tailbone-coccyx-pain/
 
 ### Pulmonary embolism (`pulmonary-embolism`)
 
 **Care**
 
-- [ ] May need emergency care now
-- [ ] Emergency department → Respiratory medicine
+- [ ] Call 911 now. Do not drive
+- [ ] Ambulance (911) → Pulmonology (By referral) → Hematology (blood) (By referral)
 
 **Tests in order**
 
@@ -6806,8 +6910,8 @@ The English pages show the text below, written from the Chinese above and the En
 **Signs**
 
 - [ ] It usually happens when a blood clot from the leg (deep vein thrombosis) breaks off and blocks a blood vessel in the lungs
-- [ ] People in hospital for other conditions, and people sitting still on a plane, train or car journey of 4 hours or more, are more likely to get a clot in the leg
-- [ ] Most people recover fully when it is found and treated early; treatment is with anticoagulant medicine for at least 3 months
+- [ ] A hospital stay or sitting most of the time on a plane, train, bus or car trip longer than 4 hours can raise the risk of a blood clot.
+- [ ] Early treatment improves the chance of recovery. If you are prescribed a blood thinner, take it for as long as your care team tells you.
 
 **Get help now (call emergency services or go to the emergency department)**
 
@@ -6822,14 +6926,18 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Pulmonary Embolism: https://medlineplus.gov/pulmonaryembolism.html
 - NHS: Pulmonary embolism: https://www.nhs.uk/conditions/pulmonary-embolism/
+- When to use the emergency room - adult: https://medlineplus.gov/ency/patientinstructions/000593.htm
+- Understanding Your Risk for Blood Clots with Travel: https://www.cdc.gov/blood-clots/risk-factors/travel.html
+- Blood Thinners: https://medlineplus.gov/bloodthinners.html
 
 ### Mastitis (`mastitis`)
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] General surgery
+- [ ] Contact a clinician today or by the next day
+- [ ] Primary care provider or OB-GYN → General surgery (By referral)
 
 **Tests in order**
 
@@ -6855,20 +6963,21 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] You feel very unwell
 - [ ] Symptoms get worse quickly
-- [ ] Not starting to get better 12 to 24 hours after treating it at home
-- [ ] Not starting to get better 48 hours after starting antibiotics
+- [ ] Symptoms persist despite home care. Contact a clinician promptly.
+- [ ] You are not improving on antibiotics or have a painful lump that could be an abscess.
 - [ ] You have mastitis and are not breastfeeding
 
 **Sources**
 
+- Breast infection: https://medlineplus.gov/ency/article/001490.htm
 - NHS: Mastitis: https://www.nhs.uk/conditions/mastitis/
 
 ### Breast pain (`breast-pain`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] General surgery
+- [ ] Schedule a routine visit
+- [ ] Primary care provider or OB-GYN → General surgery (By referral)
 
 **Tests in order**
 
@@ -6882,7 +6991,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Signs**
 
 - [ ] Breast pain linked to periods starts up to 2 weeks before a period, gets worse and goes away when the period ends; it often affects both breasts and can spread to the armpit
-- [ ] Other causes: a sprain or strain in the neck, shoulder or back felt as breast pain; the contraceptive pill, hormone replacement therapy and some antidepressants; mastitis or a breast abscess; pregnancy; hormone changes at the menopause; a badly fitting bra
+- [ ] Other causes: a sprain or strain in the neck, shoulder or back felt as breast pain; the birth control pill, hormone replacement therapy and some antidepressants; mastitis or a breast abscess; pregnancy; hormone changes at the menopause; a badly fitting bra
 - [ ] Breast pain on its own is unlikely to be a sign of breast cancer
 
 **See a doctor soon**
@@ -6890,20 +6999,21 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Breast pain with a very high temperature, or feeling hot, cold and shivery
 - [ ] Part of the breast is hot, swollen or has changed colour (red or darker)
 - [ ] A lump, swelling, a change in the nipple, or dimpled skin on the breast
-- [ ] The pain is not getting better, or painkillers do not help
-- [ ] A family history of breast cancer
+- [ ] The pain is not getting better, or pain relievers do not help
+- [ ] A family history of breast cancer. Ask your primary care provider or OB-GYN what screening is right for you.
 - [ ] The pain is new or different from before
 
 **Sources**
 
+- Breast pain: https://medlineplus.gov/ency/article/003152.htm
 - NHS: Breast pain: https://www.nhs.uk/conditions/breast-pain/
 
-### Subarachnoid haemorrhage (`subarachnoid-haemorrhage`)
+### Subarachnoid hemorrhage (`subarachnoid-haemorrhage`)
 
 **Care**
 
-- [ ] May need emergency care now
-- [ ] Emergency department → Neurology
+- [ ] Call 911 now. Do not drive
+- [ ] Ambulance (911) → Neurology (By referral)
 
 **Tests in order**
 
@@ -6940,14 +7050,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Subarachnoid hemorrhage: https://medlineplus.gov/ency/article/000701.htm
 - NHS: Subarachnoid haemorrhage: https://www.nhs.uk/conditions/subarachnoid-haemorrhage/
+- When to use the emergency room - adult: https://medlineplus.gov/ency/patientinstructions/000593.htm
 
 ### Gastroenteritis (stomach bug) (`gastroenteritis`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Gastroenterology → General practice
+- [ ] Start with self-care
+- [ ] Primary care provider (PCP)
 
 **Tests in order**
 
@@ -6957,54 +7069,60 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Symptom notes**
 
-- [ ] Diarrhea: Runny or watery poo, which usually stops within 5 to 7 days
-- [ ] Nausea and vomiting: Vomiting usually stops within 1 or 2 days
-- [ ] Pain around the belly button: Tummy pain
-- [ ] Stomach ache (upper abdominal pain): Tummy pain
-- [ ] Thirst: Diarrhoea and vomiting can dehydrate you: thirst and peeing less
+- [ ] Diarrhea: Loose or watery stool. How long it lasts depends on the cause.
+- [ ] Nausea and vomiting: Nausea or throwing up. Norovirus symptoms usually improve in 1–3 days.
+- [ ] Pain around the belly button: Belly pain
+- [ ] Stomach ache (upper abdominal pain): Belly pain
+- [ ] Thirst: Diarrhea and vomiting can dehydrate you: thirst and peeing less
 
 **Signs**
 
-- [ ] Usually caused by a stomach bug or by food that was not safe to eat
+- [ ] Usually caused by a stomach bug or by food that was not safe to eat.
 - [ ] Food poisoning usually starts a few hours to a few days after the food, occasionally a few weeks later
-- [ ] Diarrhoea, feeling or being sick, and sometimes tummy pain, a high temperature and feeling generally unwell
-- [ ] Diarrhoea usually stops within 5 to 7 days and vomiting within 1 or 2 days
+- [ ] Diarrhea, nausea or vomiting, and sometimes belly pain, fever and feeling unwell.
+- [ ] How long it lasts depends on the cause. Norovirus symptoms usually improve in 1–3 days.
 - [ ] Drink plenty of fluids, in small sips if you feel sick; eat when you can and avoid fatty or spicy food at first
-- [ ] It spreads easily: wash your hands with soap and water often, and stay off work or school until you have had no diarrhoea or vomiting for 2 days
+- [ ] If you may have norovirus, stay home from work, school or daycare until at least 48 hours after symptoms stop. Wash hands with soap and water for at least 20 seconds. Food workers should also follow workplace and local health rules.
 
 **Get help now (call emergency services or go to the emergency department)**
 
 - [ ] Vomiting blood, or vomit that looks like coffee grounds
 - [ ] Green vomit
-- [ ] You may have swallowed something poisonous
+- [ ] Possible poisoning: get help immediately. Call Poison Help at 1-800-222-1222. Call 911 first if the person collapses, has a seizure, has trouble breathing or cannot be woken.
 - [ ] A stiff neck and pain when looking at bright lights
 - [ ] A sudden, severe headache
-- [ ] A sudden, severe tummy ache
-- [ ] Blue, grey, pale or blotchy skin, lips or tongue
+- [ ] A sudden, severe belly ache
+- [ ] Blue, gray, pale or blotchy skin, lips or tongue
 - [ ] Severe difficulty breathing, or fast, shallow breathing
 - [ ] Confusion, or not responding as usual
 
 **See a doctor soon**
 
-- [ ] You keep being sick and cannot keep fluids down
-- [ ] Bloody diarrhoea or bleeding from the bottom
-- [ ] Diarrhoea for more than 7 days, or vomiting for more than 2 days
-- [ ] Signs of dehydration that last after using oral rehydration sachets
-- [ ] A child under 5 with signs of dehydration, such as fewer wet nappies
-- [ ] A baby under 12 months who worries you, or a child who stops breast or bottle feeding while ill
+- [ ] You keep throwing up and cannot keep liquids down. Get medical advice right away.
+- [ ] Bloody diarrhea or bleeding from the rectum.
+- [ ] Contact your provider right away for diarrhea lasting more than 2 days in an adult or more than a day in a child, or for frequent vomiting at any age.
+- [ ] Signs of dehydration that continue despite drinking oral rehydration solution.
+- [ ] Get medical advice right away for dehydration, such as dizziness, very little urine or fewer wet diapers in a child.
+- [ ] An infant has vomiting or diarrhea, or a child stops breast- or bottle-feeding while sick. Contact their provider promptly.
+- [ ] Call a provider right away for symptoms during pregnancy, in older adults or if you have a weakened immune system.
 
 **Sources**
 
+- Gastroenteritis: https://medlineplus.gov/gastroenteritis.html
 - NHS: Diarrhoea and vomiting: https://www.nhs.uk/conditions/diarrhoea-and-vomiting/
 - NHS: Food poisoning: https://www.nhs.uk/conditions/food-poisoning/
 - MSD Manual Consumer Version: Overview of Gastroenteritis: https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis
+- Poison Help: https://poisonhelp.hrsa.gov/
+- About Norovirus: https://www.cdc.gov/norovirus/about/index.html
+- How to Prevent Norovirus: https://www.cdc.gov/norovirus/prevention/index.html
+- Symptoms & Causes of Viral Gastroenteritis (“Stomach Flu”): https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/symptoms-causes
 
 ### Constipation (`constipation`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Gastroenterology → General practice
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Gastroenterology (By referral)
 
 **Tests in order**
 
@@ -7014,36 +7132,37 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Symptom notes**
 
-- [ ] Constipation: Fewer than 3 poos in a week; poo that is dry, hard or lumpy and needs straining
-- [ ] Bloating: Bloated tummy
-- [ ] Lower abdominal pain: Tummy ache
+- [ ] Constipation: Fewer than 3 bowel movements in a week; stool that is dry, hard or lumpy and needs straining
+- [ ] Bloating: Bloated belly
+- [ ] Lower abdominal pain: Belly ache
 - [ ] Nausea and vomiting: Feeling sick
 - [ ] Sudden confusion: Older people or people with dementia may not say they are in pain; confusion or a change in behaviour may be the only sign
 - [ ] Lower left abdominal pain: Can come with belly pain or bloating, sometimes in the lower left
 
 **Signs**
 
-- [ ] Fewer than 3 poos in the last week, or pooing less often than usual
-- [ ] Poo that is unusually large or small, and dry, hard or lumpy
-- [ ] Straining or pain when pooing, and feeling you have not fully emptied your bowels
-- [ ] Tummy ache, bloating and feeling sick
-- [ ] Common causes: too little fibre, too little to drink, sitting or lying down a lot, ignoring the urge to poo, changes to diet or routine, some medicines, stress, anxiety or depression
-- [ ] More common during and after pregnancy and over 65; rarely caused by a condition such as diverticular disease or bowel cancer
-- [ ] Long-term constipation can make poo build up in the back passage; a common sign is runny poo leaking around it
+- [ ] Fewer than 3 bowel movements in the last week, or having bowel movements less often than usual
+- [ ] Stool that is unusually large or small, and dry, hard or lumpy
+- [ ] Straining or pain when having bowel movements, and feeling you have not fully emptied your bowels
+- [ ] Belly ache, bloating and feeling sick
+- [ ] Common causes: too little fiber, too little to drink, sitting or lying down a lot, ignoring the urge to stool, changes to diet or routine, some medicines, stress, anxiety or depression
+- [ ] More common during and after pregnancy and over 65; rarely caused by a condition such as diverticular disease or colorectal cancer
+- [ ] Long-term constipation can make stool build up in the back passage; a common sign is runny stool leaking around it
 
 **See a doctor soon**
 
 - [ ] Not getting better with treatment, or constipated regularly
 - [ ] Bloated regularly
-- [ ] Blood in your poo
+- [ ] Blood in your stool
 - [ ] Losing weight without trying
 - [ ] Constipated and tired all the time
-- [ ] A medicine you take is causing it, such as an opioid painkiller
+- [ ] A medicine you take is causing it, such as an opioid pain reliever
 - [ ] A sudden change in your bowel habits
-- [ ] Tummy pain
+- [ ] Belly pain
 
 **Sources**
 
+- Constipation: https://medlineplus.gov/constipation.html
 - NHS: Constipation: https://www.nhs.uk/conditions/constipation/
 - MSD Manual Consumer Version: Constipation in Adults: https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults
 
@@ -7051,8 +7170,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Gastroenterology → General surgery → Emergency department
+- [ ] Get checked in person today
+- [ ] Primary care or urgent care → Gastroenterology (By referral) → General surgery (By referral)
 
 **Tests in order**
 
@@ -7065,35 +7184,37 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] Lower abdominal pain: Usually in the lower left belly, severe and constant; a few people feel it on the right
 - [ ] Fever: A high temperature, or feeling hot and cold with shivering
-- [ ] Vomiting blood or black stools: Bleeding from the bottom, or blood or mucus in your poo
+- [ ] Vomiting blood or black stools: Bleeding from the bottom, or blood or mucus in your stool
 - [ ] Lower left abdominal pain: In Western countries usually in the lower left; when inflamed the pain is severe and constant, often with fever
 - [ ] Lower right abdominal pain: In people of Asian descent it is often in the lower right; when inflamed the pain is severe and constant, often with fever
 
 **Signs**
 
 - [ ] Small pouches called diverticula form in the wall of the large intestine as many people age; most never cause symptoms
-- [ ] When they cause symptoms it is called diverticular disease: usually pain in the lower left belly that gets worse after eating and better after pooing or passing wind
+- [ ] When they cause symptoms it is called diverticular disease: usually pain in the lower left belly that gets worse after eating and better after having bowel movements or passing wind
 - [ ] When the pouches become inflamed or infected it is diverticulitis: the pain is more severe and constant, often with a high temperature
-- [ ] Constipation, diarrhoea, bloating, and blood or mucus in your poo
+- [ ] Constipation, diarrhea, bloating, and blood or mucus in your stool
 - [ ] The symptoms can be similar to irritable bowel syndrome (IBS)
 - [ ] Rarely it leads to an abscess, a blocked bowel or a hole in the bowel
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] Severe tummy pain with vomiting, a swollen tummy, or being unable to poo or pass wind
+- [ ] Severe belly pain with vomiting, a swollen belly, or being unable to stool or pass wind
 - [ ] Heavy bleeding from the bottom
 - [ ] Confusion, pale or blotchy skin, a very high or low temperature, or fast breathing (possible sepsis)
 
 **See a doctor soon**
 
-- [ ] Blood or mucus in your poo
-- [ ] Tummy pain that is getting worse or not going away
+- [ ] Blood or mucus in your stool
+- [ ] Belly pain that is getting worse or not going away
 - [ ] A high temperature, or feeling hot and cold with shivering
 - [ ] Repeated vomiting and you cannot keep fluids down
-- [ ] Diarrhoea for more than 7 days, or vomiting for more than 2 days
+- [ ] Ongoing diarrhea or vomiting. Contact your provider promptly, especially if you cannot keep fluids down.
+- [ ] If you cannot get a same-day exam and any tests you need, go to an emergency room.
 
 **Sources**
 
+- Diverticulosis and Diverticulitis: https://medlineplus.gov/diverticulosisanddiverticulitis.html
 - NHS: Diverticular disease and diverticulitis: https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/
 - MSD Manual Consumer Version: Diverticulitis: https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis
 
@@ -7101,8 +7222,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] May need emergency care now
-- [ ] Emergency department → General surgery
+- [ ] Go to an emergency room now
+- [ ] Emergency department → General surgery (By referral)
 
 **Tests in order**
 
@@ -7124,7 +7245,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] The spleen sits in the upper left belly behind the left ribs; the commonest cause of rupture is an injury such as a car accident, a blow in sport, a punch or broken ribs
 - [ ] The spleen can rupture at the time of the injury or days or even weeks later
-- [ ] An enlarged spleen, for example from glandular fever (mononucleosis), malaria or lymphoma, ruptures more easily and occasionally ruptures without an injury
+- [ ] An enlarged spleen, for example from mono (infectious mononucleosis), malaria or lymphoma, ruptures more easily and occasionally ruptures without an injury
 - [ ] Pain behind the left ribs that is tender to touch; the pain can spread to the tip of the left shoulder or the left chest and gets worse when breathing in
 - [ ] Internal bleeding can cause dizziness, a fast heartbeat, pale skin, restlessness or confusion, nausea and blurred vision
 - [ ] Other injuries from the same accident, such as broken ribs, can make it hard to tell where the pain comes from
@@ -7132,13 +7253,14 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] Severe pain in the upper left belly or behind the left ribs after an injury to the tummy, even if the injury was days or weeks ago
-- [ ] Pain at the tip of the left shoulder or in the left chest with upper left belly pain or a recent tummy injury
-- [ ] Dizziness, a fast heartbeat, pale skin, feeling faint or confusion after a tummy injury
-- [ ] Sudden upper left belly pain in someone with an enlarged spleen, such as from glandular fever
+- [ ] Severe pain in the upper left belly or behind the left ribs after an injury to the belly, even if the injury was days or weeks ago
+- [ ] Pain at the tip of the left shoulder or in the left chest with upper left belly pain or a recent belly injury
+- [ ] Dizziness, a fast heartbeat, pale skin, feeling faint or confusion after a belly injury
+- [ ] Sudden upper left belly pain in someone with an enlarged spleen, such as from mono (infectious mononucleosis)
 
 **Sources**
 
+- Spleen Diseases: https://medlineplus.gov/spleendiseases.html
 - NHS: Spleen problems and spleen removal: https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/
 - Cleveland Clinic: Ruptured Spleen: https://my.clevelandclinic.org/health/diseases/17953-ruptured-spleen
 - MSD Manual Consumer Version: Spleen Injury: https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury
@@ -7147,8 +7269,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Gastroenterology
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Gastroenterology (By referral)
 
 **Tests in order**
 
@@ -7167,8 +7289,8 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Pain, burning or discomfort in the upper belly; feeling full too soon or uncomfortably full after eating; bloating, feeling sick and burping
 - [ ] Symptoms usually come on after eating or drinking, and keep coming back
 - [ ] It is called functional when tests such as an endoscopy find no ulcer, inflammation or other cause; it is a problem with how the gut and brain work together
-- [ ] How it differs from gastritis and stomach ulcers: those show an inflamed stomach lining or an ulcer on endoscopy, often caused by H. pylori or by painkillers such as ibuprofen; in functional dyspepsia these tests find nothing
-- [ ] Things that can set off symptoms: coffee, alcohol, chocolate, fatty or spicy food, anxiety or depression, and painkillers such as ibuprofen or aspirin
+- [ ] How it differs from gastritis and stomach ulcers: those show an inflamed stomach lining or an ulcer on endoscopy, often caused by H. pylori or by pain relievers such as ibuprofen; in functional dyspepsia these tests find nothing
+- [ ] Things that can set off symptoms: coffee, alcohol, chocolate, fatty or spicy food, anxiety or depression, and pain relievers such as ibuprofen or aspirin
 - [ ] Indigestion is more likely if you are overweight, smoke or are pregnant
 
 **Get help now (call emergency services or go to the emergency department)**
@@ -7176,8 +7298,8 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Pain in the chest, jaw, neck or arm
 - [ ] Shortness of breath
 - [ ] Vomiting blood
-- [ ] Black, tarry poo
-- [ ] Severe, constant tummy pain
+- [ ] Black, tarry stool
+- [ ] Severe, constant belly pain
 
 **See a doctor soon**
 
@@ -7185,13 +7307,14 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Difficulty swallowing, or pain when swallowing
 - [ ] Repeated vomiting
 - [ ] Losing weight without trying, or losing your appetite
-- [ ] Long-lasting bloating, or a swollen tummy
+- [ ] Long-lasting bloating, or a swollen belly
 - [ ] Yellow skin or whites of the eyes
-- [ ] Iron deficiency anaemia
-- [ ] A feeling of a lump in your tummy
+- [ ] Iron deficiency anemia
+- [ ] A feeling of a lump in your belly
 
 **Sources**
 
+- Indigestion: https://medlineplus.gov/indigestion.html
 - NHS: Indigestion: https://www.nhs.uk/conditions/indigestion/
 - NIDDK: Symptoms & Causes of Indigestion: https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes
 - MSD Manual Consumer Version: Indigestion: https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion
@@ -7200,8 +7323,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Gastroenterology → General practice
+- [ ] Get care within a few days
+- [ ] Primary care provider (PCP) → Gastroenterology (By referral)
 
 **Tests in order**
 
@@ -7214,40 +7337,45 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Yellow skin or eyes (jaundice): Yellow skin and whites of the eyes
 - [ ] Cloudy or bloody urine: Dark brown pee
 - [ ] Body aches: Aching muscles, like flu
-- [ ] Upper right abdominal pain: Pain in the upper tummy
+- [ ] Upper right abdominal pain: Pain in the upper belly
 - [ ] Itchy skin: Itchy skin, sometimes with a raised rash (hives)
-- [ ] Diarrhea: Diarrhoea, or constipation
+- [ ] Diarrhea: Diarrhea, or constipation
 
 **Signs**
 
 - [ ] At first it can feel like flu: a high temperature, tiredness, headache and aching muscles
-- [ ] Feeling or being sick, pain in the upper tummy, diarrhoea or constipation
-- [ ] Yellow skin and whites of the eyes, dark pee, pale yellow or grey poo, and itchy skin
+- [ ] Nausea or vomiting, pain in the upper belly, diarrhea or constipation
+- [ ] Yellow skin and whites of the eyes, dark urine, pale yellow or gray stool, and itchy skin
 - [ ] Many people, especially children, have mild symptoms or none
-- [ ] Hepatitis A spreads through poo: unclean water, food washed or grown in unclean water, food handled by someone with it, or close contact; it usually clears up on its own within 3 to 6 months
-- [ ] Hepatitis B spreads through blood and body fluids: sex without a condom, shared needles, unsterilised equipment for tattoos, piercings or medical treatment, and from mother to baby at birth; in adults a new infection usually clears within 1 to 3 months, and it is called chronic if it lasts more than 6 months
-- [ ] Do not drink alcohol while ill, and ask a pharmacist or doctor before taking painkillers
+- [ ] Hepatitis A spreads when tiny amounts of stool from someone with the virus get into food, water or another person’s mouth. Most people recover completely.
+- [ ] Hepatitis B spreads through blood and certain body fluids. It can spread through sex, shared needles or unsterile equipment, and from parent to baby at birth. An infection that lasts at least 6 months is called chronic.
+- [ ] Avoid alcohol while you are sick. Ask a provider or pharmacist before taking pain relievers, including acetaminophen or ibuprofen.
+- [ ] Vaccines can prevent hepatitis A and B. Ask your provider about hepatitis A vaccination before travel and about hepatitis B vaccination for infants, unvaccinated children and teens, adults ages 19–59 and older adults with risk factors.
 
 **See a doctor soon**
 
 - [ ] Symptoms of hepatitis while pregnant
 - [ ] Symptoms of hepatitis when you are over 60
 - [ ] You already have a liver condition
-- [ ] You have recently been to a country where hepatitis A is common, or been in close contact with someone who has it
+- [ ] Contact your provider promptly after a possible hepatitis A exposure. If you are unvaccinated and exposure was within the last 2 weeks, ask about vaccination or other preventive treatment.
 - [ ] You may have been exposed to hepatitis B, for example through sex without a condom or shared needles
+- [ ] Get care today if your skin or eyes turn yellow and you feel sick.
 
 **Sources**
 
+- Hepatitis: https://medlineplus.gov/hepatitis.html
 - NHS: Hepatitis A: https://www.nhs.uk/conditions/hepatitis-a/
 - NHS: Hepatitis B: https://www.nhs.uk/conditions/hepatitis-b/
 - MSD Manual Consumer Version: Overview of Acute Viral Hepatitis: https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis
+- Hepatitis A Vaccine: https://www.cdc.gov/hepatitis-a/vaccination/index.html
+- Hepatitis B Vaccine: https://www.cdc.gov/hepatitis-b/vaccination/index.html
 
 ### Inguinal hernia (`inguinal-hernia`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] General surgery
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → General surgery (By referral)
 
 **Tests in order**
 
@@ -7261,7 +7389,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Signs**
 
-- [ ] Part of the bowel or other tissue from inside the tummy pushes through a weak spot in the groin
+- [ ] Part of the bowel or other tissue from inside the belly pushes through a weak spot in the groin
 - [ ] A bulge in the groin that gets bigger when you cough, sneeze or cry, and smaller or gone when you lie down
 - [ ] The skin over the bulge may look tight and stretched
 - [ ] A heavy, dragging feeling in the leg
@@ -7272,7 +7400,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Get help now (call emergency services or go to the emergency department)**
 
 - [ ] The hernia suddenly becomes very painful or tender, the bulge suddenly gets bigger or turns red, or it no longer goes back in when it used to (the hernia may be stuck)
-- [ ] A hernia with a bloated tummy, feeling or being sick, or being unable to poo
+- [ ] A hernia with a bloated belly, nausea or vomiting, or being unable to stool
 - [ ] A hernia with a high temperature, or feeling hot and cold with shivering
 - [ ] Vomiting blood, or vomit that looks like coffee grounds
 - [ ] Sudden confusion
@@ -7283,16 +7411,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Inguinal Hernia: https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia
 - NHS: Hernia: https://www.nhs.uk/conditions/hernia/
 - MSD Manual Consumer Version: Inguinal Hernia: https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia
-- NIDDK: Inguinal hernia: https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia
 
 ### Testicular torsion (`testicular-torsion`)
 
 **Care**
 
-- [ ] May need emergency care now
-- [ ] Emergency department → Urology
+- [ ] Go to an emergency room now
+- [ ] Emergency department → Urology (By referral)
 
 **Tests in order**
 
@@ -7302,21 +7430,21 @@ The English pages show the text below, written from the Chinese above and the En
 **Symptom notes**
 
 - [ ] Testicle pain: Sudden, severe pain in one testicle
-- [ ] Lower abdominal pain: Tummy pain can come with it
+- [ ] Lower abdominal pain: Belly pain can come with it
 - [ ] Groin pain: Sudden severe pain in one testicle, which some people describe as groin or belly pain
 
 **Signs**
 
 - [ ] The testicle twists, causing sudden, severe pain in one testicle
-- [ ] Feeling sick, being sick or tummy pain can come with it
-- [ ] Testicle pain that lasts more than an hour or does not ease with rest should be treated as possible torsion
-- [ ] Without quick treatment the testicle can be lost, so go to hospital as soon as possible
+- [ ] Nausea, vomiting or belly pain can happen along with testicle pain.
+- [ ] Sudden testicle pain can be torsion even if the pain eases or goes away.
+- [ ] Go to an emergency room right away. Surgery may be needed within hours to save the testicle.
 
 **Get help now (call emergency services or go to the emergency department)**
 
 - [ ] Sudden, severe pain in a testicle
-- [ ] Testicle pain with feeling sick, being sick or tummy pain
-- [ ] Testicle pain that lasts more than an hour or continues when you rest
+- [ ] Testicle pain with nausea, vomiting or belly pain
+- [ ] Testicle pain that continues at rest, or sudden testicle pain that goes away on its own. Get emergency care right away.
 
 **See a doctor soon**
 
@@ -7326,6 +7454,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Testicular torsion: https://medlineplus.gov/ency/article/000517.htm
 - NHS: Testicle pain: https://www.nhs.uk/conditions/testicle-pain/
 - MSD Manual Consumer Version: Testicular Torsion: https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion
 
@@ -7333,8 +7462,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Neurology
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Neurology (By referral)
 
 **Tests in order**
 
@@ -7358,8 +7487,8 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] The pain makes you restless, so you may want to walk around
 - [ ] On the same side as the pain: a red, watering eye, a drooping and swollen eyelid, a smaller pupil, a sweaty face, and a blocked or runny nose
 - [ ] Attacks can come several times a day for weeks or months, often at the same time of year or the same time of day; the gaps between these periods can last weeks to years, or there may be no gap
-- [ ] More common in men in their 30s and 40s and in people with a close relative who has them; smoking, alcohol, strong smells such as perfume, paint or petrol, and exercise can set off an attack
-- [ ] Paracetamol and ibuprofen do not help; attacks are treated with oxygen or a triptan injection or nasal spray
+- [ ] More common in men in their 30s and 40s and in people with a close relative who has them; smoking, alcohol, strong smells such as perfume, paint or gasoline, and exercise can set off an attack
+- [ ] Acetaminophen and ibuprofen usually do not help a cluster headache attack. A clinician can recommend treatment such as oxygen or a sumatriptan injection. Follow your treatment plan.
 
 **Get help now (call emergency services or go to the emergency department)**
 
@@ -7372,21 +7501,23 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] A severe headache with jaw pain when eating
 - [ ] A severe headache with blurred or double vision
 - [ ] A severe headache with a sore scalp
-- [ ] Headaches that keep coming back and painkillers do not help
+- [ ] Headaches that keep coming back and pain relievers do not help
 - [ ] You have been diagnosed but the headaches are getting worse, lasting longer, or your usual treatment is not working
 
 **Sources**
 
+- Cluster headache: https://medlineplus.gov/ency/article/000786.htm
 - NHS: Cluster headaches: https://www.nhs.uk/conditions/cluster-headaches/
 - MSD Manual Consumer Version: Cluster Headaches: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches
 - CDC: Signs and symptoms of stroke: https://www.cdc.gov/stroke/signs-symptoms/index.html
+- IMITREX- sumatriptan injection: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fee7d073-0b99-48f2-7985-0d8cf970894b
 
 ### Giant cell arteritis (temporal arteritis) (`giant-cell-arteritis`)
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Rheumatology → Ophthalmology (eyes) → Neurology
+- [ ] Get checked today
+- [ ] Primary care provider (PCP) → Rheumatology (By referral) → Ophthalmology (eyes) (By referral)
 
 **Tests in order**
 
@@ -7423,6 +7554,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Giant cell arteritis: https://medlineplus.gov/ency/article/000448.htm
 - NHS: Temporal arteritis: https://www.nhs.uk/conditions/giant-cell-arteritis/
 - NHS: Cluster headaches: https://www.nhs.uk/conditions/cluster-headaches/
 - MSD Manual Consumer Version: Giant Cell Arteritis: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis
@@ -7431,8 +7563,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Rheumatology → Rehabilitation
+- [ ] Schedule a visit if symptoms persist
+- [ ] Primary care or physical therapy → Orthopedics (By referral)
 
 **Tests in order**
 
@@ -7472,6 +7604,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Osteoarthritis: https://medlineplus.gov/osteoarthritis.html
 - NHS: Hip pain in adults: https://www.nhs.uk/conditions/hip-pain/
 - NHS: Osteoarthritis symptoms: https://www.nhs.uk/conditions/osteoarthritis/symptoms/
 - AAOS OrthoInfo: Osteoarthritis of the Hip: https://www.orthoinfo.org/en/diseases--conditions/osteoarthritis-of-the-hip/
@@ -7482,8 +7615,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Rehabilitation → Pain clinic
+- [ ] Get care if pain persists
+- [ ] Primary care or physical therapy → Orthopedics (By referral)
 
 **Tests in order**
 
@@ -7519,6 +7652,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Greater trochanteric pain syndrome: https://medlineplus.gov/ency/patientinstructions/000777.htm
 - NHS: Hip pain in adults: https://www.nhs.uk/conditions/hip-pain/
 - NHS: Bursitis: https://www.nhs.uk/conditions/bursitis/
 - NHS Lanarkshire: Greater Trochanteric Pain Syndrome (GTPS): https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/greater-trochanteric-pain-syndrome/
@@ -7529,8 +7663,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Rehabilitation
+- [ ] Get care if pain persists
+- [ ] Primary care or physical therapy → Orthopedics (By referral)
 
 **Tests in order**
 
@@ -7546,7 +7680,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Signs**
 
-- [ ] Pain in the thick tendon at the back of the ankle (the Achilles tendon), usually 2 to 6 cm above the heel, or where the tendon attaches to the heel bone
+- [ ] Pain in the thick tendon at the back of the ankle, usually ¾ to 2⅜ inches (2 to 6 cm) above the heel or where it attaches to the heel bone.
 - [ ] It usually comes on gradually; the back of the heel is painful and stiff on the first steps after getting up or after rest
 - [ ] The tendon can feel warm and tender and may look swollen or thickened; it may click when you move the ankle
 - [ ] Some people feel pain during exercise, others afterwards or when walking and carrying weight
@@ -7567,16 +7701,18 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Achilles tendinitis: https://medlineplus.gov/ency/article/001072.htm
 - NHS: Heel pain: https://www.nhs.uk/conditions/heel-pain/
 - NHS Lanarkshire: Achilles Tendinopathy: https://www.nhslanarkshire.scot.nhs.uk/services/physiotherapy-msk/achilles-tendinopathy/
 - MSD Manual Consumer Version: Achilles Tendinopathy: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy
+- FDAAA Implementation – Highlights One Year After Enactment: https://www.fda.gov/regulatory-information/food-and-drug-administration-amendments-act-fdaaa-2007/fdaaa-implementation-highlights-one-year-after-enactment
 
 ### Baker's cyst (popliteal cyst) (`bakers-cyst`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Rheumatology
+- [ ] Schedule a visit if symptoms persist
+- [ ] Primary care or physical therapy → Orthopedics (By referral)
 
 **Tests in order**
 
@@ -7603,11 +7739,11 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] Shortness of breath or chest pain along with leg pain and swelling: a clot may have reached your lungs (pulmonary embolism), which can be life-threatening
+- [ ] Call 911 for shortness of breath or chest pain, especially with leg pain and swelling. A clot may have reached your lungs.
 
 **See a doctor soon**
 
-- [ ] Pain or swelling in your leg that suddenly gets worse
+- [ ] Get same-day care if pain or swelling in your leg suddenly gets worse.
 - [ ] Swelling, bruising and warm skin on your leg
 - [ ] Red or darker skin on your leg (harder to see on brown or black skin)
 - [ ] Swelling in your leg that gets harder or softer
@@ -7615,6 +7751,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Baker cyst: https://medlineplus.gov/ency/article/001222.htm
 - NHS: Baker's cyst: https://www.nhs.uk/conditions/bakers-cyst/
 - MSD Manual Consumer Version: Baker Cysts: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/baker-cysts
 
@@ -7622,8 +7759,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Rehabilitation
+- [ ] Schedule a visit if symptoms persist
+- [ ] Primary care or physical therapy → Orthopedics (By referral)
 
 **Tests in order**
 
@@ -7654,6 +7791,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Hamstring strain - aftercare: https://medlineplus.gov/ency/patientinstructions/000551.htm
 - NHS: Hamstring injury: https://www.nhs.uk/conditions/hamstring-injury/
 - MSD Manual Consumer Version: Hamstring Injury: https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/hamstring-injury
 
@@ -7661,8 +7799,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Rehabilitation
+- [ ] Schedule a visit if symptoms persist
+- [ ] Primary care or physical therapy → Orthopedics (By referral)
 
 **Tests in order**
 
@@ -7687,15 +7825,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Shin splints - self-care: https://medlineplus.gov/ency/patientinstructions/000654.htm
 - NHS: Shin splints: https://www.nhs.uk/conditions/shin-splints/
 - MSD Manual Consumer Version: Shin Splints: https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/shin-splints
 
-### Meralgia paraesthetica (trapped thigh nerve) (`meralgia-paraesthetica`)
+### Meralgia paresthetica (trapped thigh nerve) (`meralgia-paraesthetica`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Neurology → Pain clinic
+- [ ] Schedule a routine visit
+- [ ] Primary care provider (PCP) → Neurology (By referral) → Pain medicine (By referral)
 
 **Tests in order**
 
@@ -7716,13 +7855,14 @@ The English pages show the text below, written from the Chinese above and the En
 **Sources**
 
 - NHS Borders Right Decisions: Meralgia paraesthetica: https://rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/neurology/nerve-entrapment-syndromes/meralgia-paraesthetica
+- Meralgia paresthetica - Symptoms and causes: https://www.mayoclinic.org/diseases-conditions/meralgia-paresthetica/symptoms-causes/syc-20355635
 
 ### Repetitive strain injury (RSI) (`repetitive-strain-injury`)
 
 **Care**
 
-- [ ] Book a normal appointment
-- [ ] Orthopedics → Rehabilitation → Pain clinic
+- [ ] Schedule a visit if symptoms persist
+- [ ] Primary care or physical therapy
 
 **Tests in order**
 
@@ -7748,14 +7888,15 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Sources**
 
+- Ergonomics: https://medlineplus.gov/ergonomics.html
 - NHS: Repetitive strain injury (RSI): https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/
 
 ### Cellulitis (`cellulitis`)
 
 **Care**
 
-- [ ] See a doctor soon
-- [ ] Dermatology (skin) → General surgery
+- [ ] Get checked today
+- [ ] Primary care provider or urgent care → General surgery (By referral)
 
 **Tests in order**
 
@@ -7774,8 +7915,8 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Most common on the lower legs; also on the hands, fingers or feet (near the toes, especially with athlete's foot); around the eye it is rare but very serious
 - [ ] The skin may blister; you may feel unwell as if you had flu, with a fever or chills and swollen, painful glands
 - [ ] Bacteria get into the deeper skin through a break, such as a bite, a cut or cracked dry skin, which may be too small to notice; it does not spread to other people
-- [ ] More likely with poor circulation in the arms or legs (for example from being overweight), difficulty moving around, a weak immune system (for example from chemotherapy or diabetes), lymphoedema, injecting drugs, a surgical wound, or cellulitis before
-- [ ] It needs antibiotics; symptoms can get worse in the first 48 hours of treatment and then improve, and most people recover in 7 to 10 days. Untreated, the infection can spread to the blood, muscles and bones
+- [ ] More likely with poor circulation in the arms or legs (for example from being overweight), difficulty moving around, a weak immune system (for example from chemotherapy or diabetes), lymphedema, injecting drugs, a surgical wound, or cellulitis before
+- [ ] Cellulitis needs antibiotic treatment. Take antibiotics as prescribed and get care promptly if symptoms worsen, because the infection can spread.
 
 **Get help now (call emergency services or go to the emergency department)**
 
@@ -7790,21 +7931,23 @@ The English pages show the text below, written from the Chinese above and the En
 **See a doctor soon**
 
 - [ ] A patch of skin that is painful, hot and swollen
-- [ ] No better 2 to 3 days after starting antibiotics
+- [ ] Symptoms get worse or do not start to improve on antibiotics. Contact your provider promptly.
 
 **Sources**
 
+- Cellulitis: https://medlineplus.gov/cellulitis.html
 - NHS: Cellulitis: https://www.nhs.uk/conditions/cellulitis/
 - MSD Manual Consumer Version: Cellulitis: https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis
+- Healthy Habits: Antibiotic Do’s and Don’ts: https://www.cdc.gov/antibiotic-use/about/index.html
 
 ### Pain types
 
 #### Radiating pain (`radiating-pain`)
 
 - [ ] Everyday words: Shoots down arm or leg; card: Starts in one spot / then travels down
-- [ ] Definition: Pain starts in one place and travels along the path of a nerve to somewhere farther away, as if running along a line. When a slipped (herniated) disc in the lower back presses on a nerve root, pain can run from the lower back and buttock down the back of the thigh and the calf, and even into the foot and toes. When a nerve root in the neck is pressed, pain can run from the neck and shoulder into the arm and hand.
-- [ ] Mechanism: When a nerve root in the spine is pressed by a bulging disc, or irritated by inflammatory substances around it, symptoms appear across the whole area that nerve supplies. That is why the pain can be far from the spot being pressed. Coughing, sneezing, sitting for a long time and bending forward often make it worse. Unlike referred pain, radiating pain also hurts at the place where it starts. A study of 169 people found that, for most of them, the pain did not strictly follow the textbook dermatome maps (maps of the skin area each nerve root supplies). Pain followed a dermatome most often when the S1 nerve root was involved.
-- [ ] Examples: Sciatica (a slipped disc in the lower back pressing on a nerve root); Slipped disc in the neck (pain runs from the neck and shoulder into the arm); Leg pain caused by a narrowed spinal canal (spinal stenosis)
+- [ ] Definition: Pain starts in one place and travels along the path of a nerve to somewhere farther away, as if running along a line. When a slipped (herniated) disk in the lower back presses on a nerve root, pain can run from the lower back and buttock down the back of the thigh and the calf, and even into the foot and toes. When a nerve root in the neck is pressed, pain can run from the neck and shoulder into the arm and hand.
+- [ ] Mechanism: When a nerve root in the spine is pressed by a bulging disk, or irritated by inflammatory substances around it, symptoms appear across the whole area that nerve supplies. That is why the pain can be far from the spot being pressed. Coughing, sneezing, sitting for a long time and bending forward often make it worse. Unlike referred pain, radiating pain also hurts at the place where it starts. A study of 169 people found that, for most of them, the pain did not strictly follow the textbook dermatome maps (maps of the skin area each nerve root supplies). Pain followed a dermatome most often when the S1 nerve root was involved.
+- [ ] Examples: Sciatica (a slipped disk in the lower back pressing on a nerve root); Slipped disk in the neck (pain runs from the neck and shoulder into the arm); Leg pain caused by a narrowed spinal canal (spinal stenosis)
 - [ ] Variants: Nerve root pressed in the lower back (sciatica); Nerve root pressed in the neck (neck and shoulder pain running into the arm)
 
 #### Referred pain (`referred-pain`)
@@ -7861,14 +8004,14 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] Everyday words: Like a needle jab; card: Sharp little jabs / again and again
 - [ ] Definition: Pain like being jabbed with a needle. It covers a small area, comes and goes quickly, and can repeat jab after jab.
-- [ ] Mechanism: Sudden pain near the surface of the body is carried to the brain mainly by fast nerve fibers, so the spot is clear and the pain comes and goes quickly. When the pleura (the thin lining around the lungs) is inflamed, every breath in and every cough brings a sharp jab of pain. Sharp chest pain that lasts only a few seconds and comes and goes is rarely caused by a serious illness. But call emergency services or go to the emergency department if chest pain comes on suddenly and lasts more than 15 minutes, spreads to the arm or jaw, or comes with difficulty breathing.
+- [ ] Mechanism: Sudden pain near the surface of the body is carried to the brain mainly by fast nerve fibers, so the spot is clear and the pain comes and goes quickly. When the pleura (the thin lining around the lungs) is inflamed, every breath in and every cough brings a sharp jab of pain. Call for an ambulance for sudden chest pain that does not go away, spreads to your arm or jaw, or comes with trouble breathing.
 - [ ] Examples: Pleurisy (chest pain when breathing in or coughing); Viral pleurisy; Shingles (prickling skin before the rash appears)
 
 #### Burning pain (`burning-pain`)
 
 - [ ] Everyday words: Feels like it's on fire; card: Like being burned / hot and stinging
 - [ ] Definition: A hot, stinging pain, like being burned, scalded or hurt by acid.
-- [ ] Mechanism: There are two common sources. One is the digestive tract. When stomach acid flows back up into the esophagus (food pipe), or when there is an ulcer in the stomach or duodenum, there is a burning pain in the upper abdomen or behind the breastbone. Eating or taking antacids often relieves it. The other is damage to a nerve itself. The damaged nerve sends abnormal pain signals on its own, so it burns even with nothing touching it, often with pins and needles.
+- [ ] Mechanism: There are two common sources. One is the digestive tract. When stomach acid flows back up into the esophagus (the tube from the throat to the stomach), or when there is an ulcer in the stomach or duodenum, there is a burning pain in the upper abdomen or behind the breastbone. Eating or taking antacids often relieves it. The other is damage to a nerve itself. The damaged nerve sends abnormal pain signals on its own, so it burns even with nothing touching it, often with pins and needles.
 - [ ] Examples: Acid reflux, or GERD (heartburn rising from the upper abdomen toward the throat); Stomach or duodenal ulcer, or peptic ulcer (burning pain in the upper abdomen); Diabetic nerve damage (diabetic peripheral neuropathy); Nerve pain after shingles (postherpetic neuralgia)
 
 #### Dull pain (`dull-pain`)
@@ -7882,14 +8025,14 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] Everyday words: Like a knife cut; card: Sharp and intense / you can point to it
 - [ ] Definition: Pain that is sharp, intense and clearly bounded, also described as cutting, like a knife. People can usually point to where it hurts.
-- [ ] Mechanism: Skin, the lining of the bones and the lining of the inner abdominal wall (the peritoneum) have many pain nerve endings. Sudden, intense pain is carried to the brain mainly by fast nerve fibers, so its location is clear. Abdominal pain that starts suddenly and is severe from the start should raise the possibility of a hole (perforation) in the stomach or bowel. Stomach acid or bowel contents leak into the abdomen and directly irritate the peritoneum, and the pain quickly spreads across the whole abdomen. For severe abdominal pain, call emergency services or go to the emergency department.
+- [ ] Mechanism: Skin, the lining of the bones and the lining of the inner abdominal wall (the peritoneum) have many pain nerve endings. Sudden, intense pain is carried to the brain mainly by fast nerve fibers, so its location is clear. Abdominal pain that starts suddenly and is severe from the start should raise the possibility of a hole (perforation) in the stomach or bowel. Stomach acid or bowel contents leak into the abdomen and directly irritate the peritoneum, and the pain quickly spreads across the whole abdomen. For severe abdominal pain, call for an ambulance or go to the emergency department.
 - [ ] Examples: Perforated stomach or duodenal ulcer (sudden severe pain in the upper abdomen that quickly spreads across the whole abdomen); A cut to the skin; Collapsed lung, or pneumothorax (pain on one side of the chest, worse when breathing in)
 
 #### Tearing pain (`tearing-pain`)
 
 - [ ] Everyday words: Like being torn open; card: Sudden and ripping / extremely severe
 - [ ] Definition: Sudden, severe pain that feels like something inside the body is being torn apart. It is usually in the front of the chest or in the back between the shoulder blades. The classic cause is aortic dissection, a tear in the wall of the body's main artery.
-- [ ] Mechanism: A tear opens in the inner lining of the aorta. Blood rushes into the layers of the artery wall and splits the wall apart along the length of the vessel. As the split extends, the pain often moves with it from where it started to other places. Aortic dissection is an emergency. If you have this kind of pain, call emergency services right away.
+- [ ] Mechanism: A tear opens in the inner lining of the aorta. Blood rushes into the layers of the artery wall and splits the wall apart along the length of the vessel. As the split extends, the pain often moves with it from where it started to other places. Aortic dissection is an emergency. If you have this kind of pain, call for an ambulance right away.
 - [ ] Examples: Aortic dissection (sudden severe pain in the front of the chest or between the shoulder blades, which can move as the tear extends)
 
 #### Throbbing pain (`throbbing-pain`)
@@ -7910,7 +8053,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] Everyday words: Squeezing pressure; card: A weight on the chest / tight, hard to breathe
 - [ ] Definition: A heavy, tight pain in the chest, as if a heavy weight were pressing on it or a band were squeezing it. Some people would not call it pain at all and only feel pressure, tightness or heaviness.
-- [ ] Mechanism: When the coronary arteries that supply the heart become narrow, the blood and oxygen the heart needs for its work can exceed what the arteries can deliver. Heart muscle that is short of blood (ischemia) hurts in this way. Pain nerves from the heart overlap with nerves from the arm, jaw and other areas in the nerve ganglia beside the spinal cord, so the pain often spreads to the left shoulder, the inner arm, the jaw or the back. Stable angina is usually brought on by activity, lasts a few minutes and eases with rest. The pain of a heart attack is worse and lasts longer, and does not ease with rest or with nitroglycerin under the tongue. Call emergency services right away.
+- [ ] Mechanism: When the coronary arteries that supply the heart become narrow, the blood and oxygen the heart needs for its work can exceed what the arteries can deliver. Heart muscle that is short of blood (ischemia) hurts in this way. Pain nerves from the heart overlap with nerves from the arm, jaw and other areas in the nerve ganglia beside the spinal cord, so the pain often spreads to the left shoulder, the inner arm, the jaw or the back. Stable angina is usually brought on by activity, lasts a few minutes and eases with rest. Call for an ambulance right away for possible heart attack symptoms, such as new squeezing chest pain or pressure. Get help even if the pain comes and goes.
 - [ ] Examples: Stable angina (brought on by activity, lasts a few minutes, eases with rest); Heart attack, or acute myocardial infarction (worse and longer, does not ease with rest)
 
 #### Vague pain (`vague-pain`)
@@ -7946,7 +8089,7 @@ The English pages show the text below, written from the Chinese above and the En
 - [ ] Everyday words: Hurts when stretched; card: Pulled or stretched / and it starts to hurt
 - [ ] Definition: Pain that appears or gets worse when a nerve or tissue is stretched or pulled.
 - [ ] Mechanism: A nerve root that is pressed on or irritated hurts when it is stretched. Doctors use stretching movements on purpose to bring this pain out. The person lies on their back and the doctor slowly lifts their straightened leg. If pain shoots down the back of the thigh to below the knee, it suggests a nerve root in the lower back is irritated. This is called the straight leg raise test. Straightening the knee while sitting can bring out similar pain.
-- [ ] Examples: Slipped disc in the lower back (back and leg pain gets worse when the straight leg is raised); Slipped disc in the upper part of the lower back (pain in the front of the thigh during the femoral nerve stretch test)
+- [ ] Examples: Slipped disk in the lower back (back and leg pain gets worse when the straight leg is raised); Slipped disk in the upper part of the lower back (pain in the front of the thigh during the femoral nerve stretch test)
 
 #### Cramping pain (`cramping-pain`)
 
@@ -7973,7 +8116,7 @@ The English pages show the text below, written from the Chinese above and the En
 
 - [ ] Everyday words: Pain is turned up; card: Used to hurt a little / now it hurts a lot
 - [ ] Definition: Something that would normally hurt now causes more pain than usual. The kind of sensation is the same, just amplified.
-- [ ] Mechanism: After tissue is injured or inflamed, inflammatory substances such as prostaglandins lower the trigger threshold of pain nerve endings. Ongoing pain signals also amplify transmission in the spinal cord. When the injured area itself becomes more sensitive, this is called primary hyperalgesia. When uninjured tissue around it also becomes more sensitive, this is called secondary hyperalgesia. Long-term use of opioid painkillers can also cause hyperalgesia.
+- [ ] Mechanism: After tissue is injured or inflamed, inflammatory substances such as prostaglandins lower the trigger threshold of pain nerve endings. Ongoing pain signals also amplify transmission in the spinal cord. When the injured area itself becomes more sensitive, this is called primary hyperalgesia. When uninjured tissue around it also becomes more sensitive, this is called secondary hyperalgesia. Long-term use of opioid pain relievers can also cause hyperalgesia.
 - [ ] Examples: Skin after a burn or other injury; Inflamed tissue; Increased pain sensitivity after long-term opioid use (opioid-induced hyperalgesia)
 
 #### Phantom limb pain (`phantom-limb-pain`)
@@ -7987,58 +8130,51 @@ The English pages show the text below, written from the Chinese above and the En
 
 #### Blood pressure (`blood-pressure`)
 
-Unit: mmHg. Standard: Bands follow the office blood pressure grades in China's 2024 hypertension guideline (Guidelines for the Prevention and Treatment of Hypertension in China, 2024 revision). The low blood pressure band uses the cutoff the American Heart Association commonly uses. The hypertensive emergency band follows what the Chinese guideline and the American Heart Association both say.
+Unit: mmHg. Standard: The 2025 AHA/ACC guideline gives these categories for nonpregnant adults. A diagnosis is based on an average of at least 2 careful readings on at least 2 occasions. The checker applies the office categories to this reading only.
 
 **Bands**
 
-- [ ] Low blood pressure: Systolic < 90 or diastolic < 60. Feels like: Dizziness, Nausea, Feeling weak or tired, Fainting, Headache, Blurred vision, A racing or pounding heart (palpitations), Aching neck or back, Confusion
-- [ ] Normal blood pressure: Systolic < 120 and diastolic < 80. Feels like: Usually nothing you can feel
-- [ ] High-normal: Systolic 120–139 and/or diastolic 80–89. Feels like: Usually nothing you can feel
-- [ ] Grade 1 high blood pressure (mild): Systolic 140–159 and/or diastolic 90–99. Feels like: Usually nothing you can feel, A few people get headaches, blurred vision or chest pain
-- [ ] Grade 2 high blood pressure (moderate): Systolic 160–179 and/or diastolic 100–109. Feels like: Usually nothing you can feel, A few people get headaches, blurred vision or chest pain
-- [ ] Grade 3 high blood pressure (severe): Systolic ≥ 180 and/or diastolic ≥ 110. Feels like: You may feel nothing, Headache, Tight chest, Nosebleed, Restlessness or agitation
-- [ ] Hypertensive emergency: A sudden, marked rise in blood pressure (usually systolic > 180 and/or diastolic > 120) together with the symptoms below. Feels like: Headache, Chest pain, Back pain, Shortness of breath, Numbness or weakness, Changes in vision, Difficulty speaking, Nausea and vomiting, Confusion or seizures
+- [ ] Possible low blood pressure: Readings below 90/60 may suggest low blood pressure. Feels like: Dizziness, Nausea, Feeling weak or tired, Fainting, Headache, Blurred vision, A racing or pounding heart (palpitations), Aching neck or back, Confusion
+- [ ] Normal: Top below 120 and bottom below 80. Feels like: Usually nothing you can feel
+- [ ] Elevated: Top 120–129 and bottom below 80. Feels like: Usually nothing you can feel
+- [ ] Stage 1 hypertension: Top 130–139 or bottom 80–89, with neither in a higher category. Feels like: Usually nothing you can feel
+- [ ] Stage 2 hypertension: Top 140 or higher or bottom 90 or higher, with neither above 180/120. Feels like: Usually nothing you can feel
+- [ ] Severe hypertension: Top above 180 or bottom above 120, without emergency symptoms. Feels like: You may feel nothing
+- [ ] Hypertensive emergency: Top above 180 or bottom above 120, with emergency symptoms. Call 911.. Feels like: Headache, Chest pain, Back pain, Shortness of breath, Numbness or weakness, Changes in vision, Difficulty speaking, Nausea and vomiting, Confusion or seizures
 
 **BP rule**
 
-- [ ] {"defaultBand":"normal","thresholds":[{"band":"grade-3","match":"any","systolic":{"min":180},"diastolic":{"min":110},"showSplit":true},{"band":"grade-2","match":"any","systolic":{"min":160},"diastolic":{"min":100},"showSplit":true},{"band":"grade-1","match":"any","systolic":{"min":140},"diastolic":{"min":90},"showSplit":true},{"band":"high-normal","match":"any","systolic":{"min":120},"diastolic":{"min":80},"showSplit":true},{"band":"low","match":"any","systolic":{"below":90},"diastolic":{"below":60}}]}
+- [ ] {"defaultBand":"normal","thresholds":[{"band":"severe","match":"any","systolic":{"min":181},"diastolic":{"min":121},"showSplit":true},{"band":"stage-2","match":"any","systolic":{"min":140},"diastolic":{"min":90},"showSplit":true},{"band":"stage-1","match":"any","systolic":{"min":130},"diastolic":{"min":80},"showSplit":true},{"band":"elevated","match":"all","systolic":{"min":120,"below":130},"diastolic":{"below":80}},{"band":"possible-low","match":"all","systolic":{"below":90},"diastolic":{"below":60}}]}
 
 **Sources**
 
-- Guidelines for the Prevention and Treatment of Hypertension in China (2024 Revision) (Chinese Journal of Hypertension 2024;32(7), slide version of the guideline): https://umed.oss-cn-hangzhou.aliyuncs.com/other/guideline_2024.pdf
-- Xinhua: Guidelines for the Prevention and Treatment of Hypertension in China (2024 Revision) officially released: https://www.news.cn/health/20240812/32ac2d4a596d4efa91f468040022103d/c.html
-- American Heart Association: Understanding Blood Pressure Readings: https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings
-- American Heart Association: Low Blood Pressure - When Blood Pressure Is Too Low: https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/low-blood-pressure-when-blood-pressure-is-too-low
-- MSD Manual Professional Edition: Orthostatic Hypotension: https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/orthostatic-hypotension
-- MSD Manual Consumer Version: High Blood Pressure: https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure
-- NHS: High blood pressure (hypertension): https://www.nhs.uk/conditions/high-blood-pressure/
-- Apple Support: Hypertension notifications on Apple Watch: https://support.apple.com/117296
-- Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
-- Apple (mainland China): Compare Apple Watch models: https://www.apple.com.cn/watch/compare/
-- Huawei: HUAWEI WATCH D2 wrist blood pressure monitor: https://consumer.huawei.com/cn/wearables/watch-d2/
-- Samsung US Support: Galaxy Watch blood pressure measurement: https://www.samsung.com/us/support/answer/ANS10010530/
+- Blood pressure measurement: https://medlineplus.gov/ency/article/007490.htm
+- Understanding Blood Pressure Readings: https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings
+- 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: https://www.ahajournals.org/doi/10.1161/CIR.0000000000001356
+- Home Blood Pressure Monitoring: https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home
+- Low Blood Pressure: https://www.nhlbi.nih.gov/health/low-blood-pressure
+- Orthostatic Hypotension: A Practical Approach: https://www.aafp.org/pubs/afp/issues/2022/0100/p39.html
+- Selecting a Cuff Size: https://targetbp.org/patient-measured-bp/implementing/smbp-selecting-the-right-cuff-size/
+- Devices | Validate BP: https://www.validatebp.org/devices
+- Hypertension Notification Feature (HTNF): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250507
+- Hypertension notifications on your Apple Watch: https://support.apple.com/en-us/117296
+- watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
 
 **Notes**
 
-- [ ] How China's guideline diagnoses high blood pressure: without blood pressure medicine, office readings of 140/90 or higher on 3 different days; or an average home reading of 135/85 or higher over 5–7 days in a row; or a 24-hour ambulatory average of 130/80 or higher (daytime 135/85 or higher, nighttime 120/70 or higher). Any of the three methods can be the basis for a diagnosis.
-- [ ] When your systolic and diastolic readings fall in different grades, the higher grade counts.
-- [ ] People already diagnosed with high blood pressure who take blood pressure medicine still count as having high blood pressure, even when their readings are below the cutoffs above.
-- [ ] How to measure: sit quietly and rest for at least 5 minutes, then measure on the upper arm with the arm at heart level. Use an upper-arm electronic blood pressure monitor that has been validated for accuracy. The guideline does not recommend mercury monitors.
-- [ ] Take 2 readings 30–60 seconds apart and use the average. If the two differ by more than 10 mmHg, take a third and use the average of all 3. The first time, measure both arms. After that, measure the arm that gave the higher reading.
-- [ ] Use a large cuff if your upper arm is more than 32 cm around, and a small cuff if it is less than 24 cm.
-- [ ] Older people, people with diabetes and people who often feel dizzy when they stand up should also measure their blood pressure standing, 1 minute and 3 minutes after getting up.
-- [ ] Low blood pressure on standing (orthostatic hypotension): within 3 minutes of moving from lying or sitting to standing, systolic pressure falls by more than 20 mmHg or diastolic by more than 10 mmHg. After you stand up you feel dizzy, your vision goes dark or blurry, and it eases when you lie down.
-- [ ] If a reading is over 180/120, wait 1 minute and measure again. If it is still that high and you have chest pain, shortness of breath, back pain, numbness or weakness, changes in vision or difficulty speaking, call emergency services now. If you have none of these symptoms, see a doctor as soon as possible.
-- [ ] An occasional low reading with no symptoms is usually nothing to worry about. If you have symptoms such as dizziness or nausea, see a doctor and write down when the symptoms happen.
-- [ ] The American Heart Association (ACC/AHA) uses a different set of categories, with lower cutoffs than China's: normal < 120/80; elevated 120–129/< 80; stage 1 130–139 or 80–89; stage 2 ≥ 140 or ≥ 90. The bands on this page do not use these categories.
-- [ ] Treatment targets in China's guideline: for most patients, bring office blood pressure below 140/90, and further below 130/80 if they can tolerate it.
+- [ ] Use the higher category when the top and bottom numbers fall into different high blood pressure categories. Your provider may use a series of home readings or a monitor you wear for 24 hours to confirm a diagnosis.
+- [ ] An office reading of 130/80 corresponds to 130/80 at home and 125/75 on a 24-hour monitor. An office reading of 140/90 corresponds to 135/85 at home and 130/80 on a 24-hour monitor.
+- [ ] For a home check, use a validated upper-arm cuff that fits your arm. Avoid smoking, caffeine and exercise for 30 minutes and empty your bladder. Sit quietly for at least 5 minutes with your feet flat and your bare arm supported at heart level. Take 2 readings 1 minute apart and write them down.
+- [ ] Follow the cuff maker’s size chart. Typical upper-arm sizes are small 8.7–10.2 in (22–26 cm), adult 10.6–13.4 in (27–34 cm), large 13.8–17.3 in (35–44 cm) and extra large 17.7–20.5 in (45–52 cm).
+- [ ] Call 911 now if you have chest or back pain, trouble breathing, numbness, weakness, a change in vision, difficulty speaking or other emergency symptoms and your top number is above 180 or your bottom number is above 120. If you feel well, wait at least 1 minute and check again. If it stays that high, contact your provider as soon as possible.
+- [ ] Ask your provider about unusually low readings, especially if you feel dizzy or faint. Call 911 for signs of shock such as cold, clammy skin, rapid breathing or a weak, fast pulse.
+- [ ] If you get dizzy when you stand, your provider can check for a blood pressure drop after 5 minutes lying down and again within 3 minutes of standing. A drop of at least 20 mmHg in the top number or 10 mmHg in the bottom number can signal orthostatic hypotension.
+- [ ] The guideline’s usual treatment goal is below 130/80 mmHg. Ask your provider what target is right for you.
 
 **Devices**
 
-- [ ] Upper-arm electronic blood pressure monitor: Measures systolic pressure, diastolic pressure and pulse rate. China's guideline recommends an upper-arm electronic monitor validated for accuracy, for readings at the clinic and at home.
-- [ ] HUAWEI WATCH D2: An airbag built into the strap measures blood pressure at the wrist, either as a single reading or at set times over 24 hours. Registered in China as a Class II medical device (Guangdong registration 20242071034), for people aged 18 and over, measuring at rest. Hold the standard posture and stay still while it measures. A wrist circumference outside 13.0–21.0 cm may affect accuracy. People with an irregular heartbeat (arrhythmia), hardened arteries (arteriosclerosis), diabetes, kidney disease or similar conditions should ask a doctor before using it.
-- [ ] Samsung Galaxy Watch (Samsung Health Monitor blood pressure feature): Measures blood pressure with the watch; readings depend on calibration with a cuff. Calibrate it with an upper-arm cuff when you first use it and every 28 days after that, by taking 3 cuff readings within 30 minutes and entering them in the app. Needs a phone running Android 12 or later. Samsung states it is not meant for diagnosing disease.
-- [ ] Apple Watch: Hypertension notifications. Does not measure blood pressure. It uses data from the optical heart sensor to look for signs of long-term high blood pressure over 30-day periods, and sends a notification when it finds them. After a notification, it prompts you to log readings with a third-party cuff blood pressure monitor for 7 days and then talk to a doctor. Needs Series 9, Ultra 2 or a newer model (SE is not supported), and users who are 22 or older, not diagnosed with high blood pressure and not pregnant. Not everyone with high blood pressure will get a notification. The feature is not available in mainland China: Apple's feature availability page does not list mainland China, and the mainland China model comparison page does not include the feature (checked December 2026).
+- [ ] Automatic upper-arm blood pressure monitor: Measures blood pressure with a cuff. Choose a validated device with a cuff that fits. The American Heart Association recommends an upper-arm cuff over wrist or finger monitors. Use a cuff to check your blood pressure instead of relying on a cuffless wearable.
+- [ ] Apple Watch: Hypertension notifications. The FDA cleared this notification feature for people 22 and older who are not pregnant and have not been diagnosed with hypertension. The feature looks for patterns over 30 days. It is available in the U.S. on compatible Series 9 or later and Ultra 2 or later models paired with iPhone 11 or later. Check Apple’s current compatibility information for Series 12 and Ultra 4. Keep checking with a cuff even if you get no alert.
 
 #### Heart rate (`heart-rate`)
 
@@ -8053,59 +8189,66 @@ Unit: bpm. Standard: Bands follow the adult resting heart rate range from Medlin
 
 **Sources**
 
-- MedlinePlus: Pulse: https://medlineplus.gov/ency/article/003399.htm
+- Pulse: https://medlineplus.gov/ency/article/003399.htm
 - American Heart Association: Tachycardia - Fast Heart Rate: https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate
 - American Heart Association: Bradycardia - Slow Heart Rate: https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/bradycardia--slow-heart-rate
 - Apple Support: Heart health notifications on your Apple Watch: https://support.apple.com/en-us/120276
 - MedlinePlus: Pulse Oximetry: https://medlineplus.gov/lab-tests/pulse-oximetry/
+- All About Heart Rate: https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse
 
 **Notes**
 
-- [ ] Rest for at least 10 minutes before you check your resting heart rate.
+- [ ] Check your resting heart rate when you are calm and sitting or lying down.
 - [ ] Where to feel your pulse: on the palm side of the wrist, just below the base of the thumb, or in the soft hollow beside the Adam's apple. Press flat with your index and middle fingers and count for a full minute, or count for 30 seconds and multiply by 2.
 - [ ] Sit or lie down before you feel the pulse in your neck, and press on only one side at a time. Pressing both sides at once reduces blood flow to the head.
 - [ ] Your heart rate can drop below 60 while you sleep. Athletes and people who exercise regularly may also have a resting heart rate below 60.
 - [ ] See a doctor if your resting heart rate stays too fast or too slow, or your pulse is irregular.
-- [ ] If you have chest pain, chest tightness or pressure in your chest, do not wait for a watch alert. Call emergency services now.
+- [ ] Call 911 if your heart rate suddenly becomes very fast or very slow for you, or if you have chest pain, tightness or pressure. Get help right away even if your device has not sent an alert.
+- [ ] Children may have different resting rates depending on their age.
 
 **Devices**
 
-- [ ] Feeling your pulse with your fingers: Count the pulse on the thumb side of the wrist or the side of the neck. Sit quietly for 10 minutes first, then count for a full minute, or count for 30 seconds and multiply by 2. When you use the neck, press on only one side at a time.
+- [ ] Feeling your pulse with your fingers: Count the pulse on the thumb side of the wrist or the side of the neck. Sit quietly, then count for a full minute, or count for 30 seconds and double it. To check your neck, use only one side at a time.
 - [ ] Apple Watch: Heart Rate app and high and low heart rate notifications. You can set your own high and low heart rate thresholds, and the watch alerts you when your heart rate stays above or below them. Needs Series 1 or a newer model, and age 13 or older. You will not get these alerts while Low Power Mode is on. Apple Watch cannot detect a heart attack.
 - [ ] Fingertip pulse oximeter: Shows your pulse rate while it measures blood oxygen. The number it shows is the count of pulse beats.
 
 #### Heart rhythm (atrial fibrillation) (`heart-rhythm`)
 
-Unit: Rhythm result (sinus rhythm / AFib / inconclusive). Standard: Bands use the result categories of the Apple Watch ECG app (sinus rhythm, atrial fibrillation) and the symptoms and emergency advice on the NHS atrial fibrillation page.
+Unit: Rhythm result (sinus rhythm / AFib / inconclusive). Standard: The Apple Watch ECG app supplies the result labels. The 2023 ACC/AHA/ACCP/HRS atrial fibrillation guideline calls for a clinician to review an ECG (EKG) tracing to make the diagnosis. The American Heart Association supplies the emergency advice.
 
 **Bands**
 
 - [ ] Sinus rhythm (normal rhythm): Regular heartbeat, heart rate 50–100 bpm. Feels like: Usually nothing you can feel
-- [ ] Atrial fibrillation (AFib): Irregular heartbeat; the ECG app reports AFib. Feels like: Some people feel nothing at all, An irregular pulse, Sudden palpitations: a fast, fluttering or skipping heartbeat that lasts a few seconds to a few minutes, Heart rate over 100 bpm, Tiredness, finding exercise hard, Chest pain or tightness, Shortness of breath, Dizziness or feeling faint
-- [ ] AFib with emergency symptoms: A fast or irregular heartbeat together with any of the symptoms below. Feels like: Chest pain, Shortness of breath, Sweating, Nausea or vomiting, Fainting or dizziness, Severe headache, Weakness or numbness on one side of the body, Blurred vision or loss of vision, Confusion or difficulty speaking
+- [ ] Atrial fibrillation (AFib): Irregular heartbeat; the ECG app reports AFib. Feels like: Some people feel nothing at all, An irregular pulse, Sudden palpitations: a fast, fluttering or skipping heartbeat that lasts a few seconds to a few minutes, Heart rate over 100 bpm, Tiredness, finding exercise hard, Shortness of breath, Dizziness or feeling faint
+- [ ] AFib with emergency symptoms: Irregular rhythm with emergency symptoms. Call 911.. Feels like: Chest pain, Shortness of breath, Sweating, Nausea or vomiting, Fainting or dizziness, Severe headache, Weakness or numbness on one side of the body, Blurred vision or loss of vision, Confusion or difficulty speaking, Sudden loss of balance, Sudden facial droop
 
 **Sources**
 
-- NHS: Atrial fibrillation: https://www.nhs.uk/conditions/atrial-fibrillation/
+- Arrhythmia: https://medlineplus.gov/arrhythmia.html
 - Apple Support: Take an ECG with the ECG app on Apple Watch: https://support.apple.com/en-us/120278
 - Apple Support: Heart health notifications on your Apple Watch: https://support.apple.com/en-us/120276
 - Apple Support: Track your AFib History with Apple Watch: https://support.apple.com/en-us/108375
 - Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
-- Apple (mainland China): Compare Apple Watch models: https://www.apple.com.cn/watch/compare/
+- 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193
+- What are the Symptoms of Atrial Fibrillation?: https://www.heart.org/en/health-topics/atrial-fibrillation/what-are-the-symptoms-of-atrial-fibrillation-afib-or-af
+- Atrial Fibrillation Symptoms: https://www.nhlbi.nih.gov/health/atrial-fibrillation/symptoms
+- Signs and Symptoms of Stroke: https://www.cdc.gov/stroke/signs-symptoms/index.html
+- Warning Signs of a Heart Attack: https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack
 
 **Notes**
 
 - [ ] Atrial fibrillation is a heart rhythm problem that makes the heartbeat irregular. Some people have no symptoms and find out during a checkup or another test.
-- [ ] If your heartbeat is fast or irregular and you have any of the emergency symptoms above, call emergency services now. Do not drive yourself to the emergency department.
+- [ ] Call 911 if you have chest pain or pressure, severe breathing trouble or any of the emergency symptoms above. Call for stroke signs even if they go away. Do not drive yourself if you have signs of a heart attack or stroke.
 - [ ] If you think you may have AFib, or your palpitations keep coming back or get worse, see a doctor soon.
 - [ ] AFib treatment often uses blood thinners (anticoagulants) to lower the risk of blood clots and stroke. Take them as your doctor tells you and do not change them yourself.
 - [ ] The Apple Watch ECG and AFib features cannot detect a heart attack, blood clots or a stroke.
+- [ ] Apple’s sinus rhythm label covers a regular beat of 50–100 bpm in the app. The usual resting pulse range for adults is 60–100 bpm. An optical watch alert can prompt an ECG check, and a clinician needs to review the tracing.
 
 **Devices**
 
-- [ ] Apple Watch: ECG app (single-lead ECG). Rest your arm on a table and touch the Digital Crown with a finger of your other hand while it records for 30 seconds. The result is sinus rhythm, AFib, low or high heart rate, or inconclusive; version 2 adds 'poor recording'. Version 2 checks for AFib at heart rates of 50–150 bpm. Needs Series 4 or later or any Ultra (SE is not supported), and age 22 or older. It cannot find a heart attack, blood clots, stroke, high blood pressure, heart failure or other heart rhythm problems. Available in mainland China, where Apple's Chinese page calls it 'mobile ECG AFib alert software'.
-- [ ] Apple Watch: Irregular rhythm notifications. Uses the optical sensor to check your heart rhythm from time to time while you are still, and suggests possible AFib only after it has found an irregular rhythm several times. It does not monitor continuously, and people with AFib may not get an alert. Not for people under 22 or people already diagnosed with AFib. Available in mainland China.
-- [ ] Apple Watch: AFib History. For people aged 22 or older who have been diagnosed with AFib. Every Monday it shows the share of time in the past week that your heart rhythm showed signs of AFib; the lowest value it shows is '2% or less'. To get an estimate every week, wear the watch at least 12 hours a day, 5 days a week. It does not alert you while an AFib episode is happening. Available in mainland China.
+- [ ] Apple Watch: ECG app (single-lead ECG). Rest your arm on a table and touch the Digital Crown with a finger of your other hand while it records for 30 seconds. The result is sinus rhythm, AFib, low or high heart rate, or inconclusive; version 2 adds 'poor recording'. Version 1 checks for AFib at 50–120 bpm and version 2 at 50–150 bpm. Needs Series 4 or later or any Ultra (SE is not supported), and age 22 or older. It cannot find a heart attack, blood clots, stroke, high blood pressure, heart failure or other heart rhythm problems.
+- [ ] Apple Watch: Irregular rhythm notifications. Uses the optical sensor to check your heart rhythm from time to time while you are still, and suggests possible AFib only after it has found an irregular rhythm several times. It does not monitor continuously, and people with AFib may not get an alert. Not for people under 22 or people already diagnosed with AFib. Low Power Mode turns off these checks.
+- [ ] Apple Watch: AFib History. For people aged 22 or older who have been diagnosed with AFib. Every Monday it shows the share of time in the past week that your heart rhythm showed signs of AFib; the lowest value it shows is '2% or less'. To get an estimate every week, wear the watch at least 12 hours a day, 5 days a week. It does not alert you while an AFib episode is happening.
 
 #### Blood oxygen (SpO2) (`spo2`)
 
@@ -8120,126 +8263,145 @@ Unit: %. Standard: Bands follow the MedlinePlus pulse oximetry page (US National
 
 **Sources**
 
-- MedlinePlus: Pulse Oximetry: https://medlineplus.gov/lab-tests/pulse-oximetry/
+- Pulse Oximetry: https://medlineplus.gov/lab-tests/pulse-oximetry/
 - Apple Support: How to use the Blood Oxygen app on Apple Watch: https://support.apple.com/en-us/120358
 - Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
-- Apple (mainland China): Compare Apple Watch models: https://www.apple.com.cn/watch/compare/
+- Pulse Oximeters: https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters
+- When to use the emergency room - adult: https://medlineplus.gov/ency/patientinstructions/000593.htm
 
 **Notes**
 
-- [ ] For people with a lung condition such as COPD or pneumonia, or who live at high altitude, a level slightly below 95% may be acceptable. Go by the target your doctor gives you.
+- [ ] Your usual level may be lower if you have a chronic lung condition such as COPD or live at high altitude. Follow the target your provider gives you.
 - [ ] An oximeter reading can be 2%–4% higher or lower than the true value. When an exact value is needed, the hospital takes blood from an artery for a blood gas test.
 - [ ] Dark nail polish, artificial nails, darker skin, poor circulation, cold skin and smoking can all affect the reading.
+- [ ] Contact your provider at 92% or lower. At 88% or lower, get medical help right away. Call 911 for severe trouble breathing, blue or gray lips or other emergency symptoms, whatever the reading says.
+- [ ] Pay attention to how you feel. Symptoms that are serious or getting worse need care even with a reassuring reading.
 
 **Devices**
 
-- [ ] Fingertip pulse oximeter: Measures blood oxygen and shows your pulse rate at the same time. Readings can be off by 2%–4%. Nail polish, artificial nails, darker skin, cold hands and poor circulation affect the result.
-- [ ] Apple Watch: Blood Oxygen app. Needs Series 6 or later or any Ultra (SE is not supported), and age 18 or older. To measure, rest your wrist flat with the screen facing up and keep still for about 15 seconds. It also measures in the background while you are still. It may not get a reading when there is little blood flow in the skin (for example in cold weather), with some tattoos, when you move, or when your resting heart rate is over 150 bpm. Apple states it is for general wellness only, not for medical use or self-diagnosis. On watches bought in the US after January 18, 2024 whose part number ends in LW/A or LS/A, blood oxygen is calculated on the iPhone and shown only in the iPhone Health app. Available in mainland China.
+- [ ] Fingertip pulse oximeter: Measures blood oxygen and shows your pulse rate at the same time. Choose an FDA-cleared medical-purpose oximeter if you need it for care. Oximeters sold for sports or general wellness have not been reviewed by the FDA for medical decisions.
+- [ ] Apple Watch: Blood Oxygen app. Needs Series 6 or later or any Ultra (SE is not supported), and age 18 or older. To measure, rest your wrist flat with the screen facing up and keep still for about 15 seconds. It also measures in the background while you are still. It may not get a reading when there is little blood flow in the skin (for example in cold weather), with some tattoos, when you move, or when your resting heart rate is over 150 bpm. Apple states it is for general wellness only, not for medical use or self-diagnosis. On watches bought in the US on or after January 18, 2024 whose part number ends in LW/A or LS/A, blood oxygen is calculated on the iPhone and shown only in the iPhone Health app.
 
 #### Body temperature (`body-temperature`)
 
-Unit: °C. Standard: Bands follow the fever grades by mouth (oral) temperature in the Chinese medical textbook Diagnostics. The low body temperature band uses the NHS cutoff (body temperature below 35°C).
+Unit: °F / °C. Standard: MedlinePlus gives the normal temperature range and hypothermia threshold. The American Academy of Pediatrics uses 100.4°F (38°C) or higher as a general fever threshold. Temperature also depends on where you measure it.
 
 **Bands**
 
-- [ ] Low body temperature (hypothermia): Body temperature < 35.0. Feels like: Shivering, Pale, cold, dry skin, Blue or gray lips or skin, Tiredness, In severe cases, slurred speech, slow breathing and confusion
-- [ ] Normal (oral): 36.3–37.2. Feels like: Usually nothing you can feel
-- [ ] Low-grade fever: Oral 37.3–38.0. Feels like: Feeling hot or cold, Shivering
-- [ ] Moderate fever: Oral 38.1–39.0. Feels like: Your chest or back feels hotter than usual to touch, Feeling hot and cold, or shivering, Sweating, Hot, flushed skin
-- [ ] High fever: Oral 39.1–41.0. Feels like: Your chest or back feels hotter than usual to touch, Feeling hot and cold, or shivering, Sweating, Hot, flushed skin
-- [ ] Very high fever (hyperpyrexia): Oral > 41.0. Feels like: Your chest or back feels hotter than usual to touch, Hot, flushed skin
+- [ ] Low body temperature (hypothermia): Below 95°F (35°C). Call 911 for suspected hypothermia.. Feels like: Shivering, Pale, cold, dry skin, Blue or gray lips or skin, Tiredness, In severe cases, slurred speech, slow breathing and confusion
+- [ ] Normal (oral): About 97–99°F (36.1–37.2°C), with 98.6°F (37°C) an average oral temperature. Feels like: Usually nothing you can feel
+- [ ] Slightly raised oral temperature: Above 99–99.5°F (37.2–37.5°C), depending on the time of day, and below 100.4°F (38°C). Feels like: Feeling hot or cold, Shivering
+- [ ] Fever: 100.4°F (38°C) or higher. Feels like: Your chest or back feels hotter than usual to touch, Feeling hot and cold, or shivering, Sweating, Hot, flushed skin
+- [ ] High fever: Children: repeatedly above 104°F (40°C). Adults: 105°F (40.6°C) or higher. Contact a provider right away.. Feels like: Your chest or back feels hotter than usual to touch, Feeling hot and cold, or shivering, Sweating, Hot, flushed skin
+- [ ] Fever with emergency symptoms: Fever with danger signs at any temperature. Call 911.. Feels like: Hard to wake, Confusion, Difficulty breathing, Blue lips, tongue or nails, Very severe headache, Stiff neck, Seizure
 
 **Sources**
 
-- Diagnostics (ed. Zhan Huakui): Fever (Zhangyue e-book): https://s.zhangyue.com/read?bid=13013882&cid=36
-- NHS: Hypothermia: https://www.nhs.uk/conditions/hypothermia/
-- NHS: High temperature (fever) in adults: https://www.nhs.uk/symptoms/fever-in-adults/
+- Body temperature norms: https://medlineplus.gov/ency/article/001982.htm
 - Apple Support: Track your nightly wrist temperature changes with Apple Watch: https://support.apple.com/en-us/102674
 - Apple Support: Track your overnight and daytime vitals with Apple Watch: https://support.apple.com/120142
 - Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
+- Fever: https://medlineplus.gov/ency/article/003090.htm
+- Temperature measurement: https://medlineplus.gov/ency/article/003400.htm
+- How to Take Your Child’s Temperature: https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/How-to-Take-a-Childs-Temperature.aspx
+- Fever Without Fear: Information for Parents: https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/Fever-Without-Fear.aspx
+- Hypothermia: https://medlineplus.gov/ency/article/000038.htm
 
 **Notes**
 
-- [ ] Normal temperature depends on where you measure: in the mouth 36.3–37.2°C, in the rectum 36.5–37.7°C, under the arm 36–37°C. When you write down a temperature, note where you took it.
-- [ ] Body temperature is lowest between 2 and 6 a.m. and highest between 1 and 6 p.m., and the difference is usually no more than 1°C. It runs slightly higher after exercise or a meal, before a period and during pregnancy. Older people tend to run lower.
-- [ ] The NHS calls 38°C or higher a fever. You may still have a fever if the thermometer shows under 38°C but you feel hot, cold or shivery.
-- [ ] If a fever does not get better or gets worse after you treat it at home, see a doctor soon.
-- [ ] If you think someone has hypothermia, call emergency services or go to the emergency department now. Do not drive yourself.
+- [ ] Write down where you took the temperature. Rectal and ear readings often run 0.5–1°F (about 0.3–0.6°C) higher than oral readings. Armpit and forehead readings often run that much lower. Readings are usually lower in the morning and higher in the evening.
+- [ ] Wait 20–30 minutes after eating, smoking or drinking something hot or cold, and at least 1 hour after heavy exercise or a hot bath.
+- [ ] If a baby 3 months old or younger has a rectal temperature of 100.4°F (38°C) or higher, call their provider right away.
+- [ ] Call your child’s provider if fever lasts more than 24 hours in a child under 2, or more than 3 days in a child 2 or older. Get advice if a fever gets worse or the person looks very sick.
+- [ ] Call 911 for suspected hypothermia or if a fever comes with difficulty breathing, a seizure, confusion, a very severe headache, a stiff neck, blue lips or difficulty waking up.
 
 **Devices**
 
-- [ ] Thermometer: Measures temperature in the mouth, under the arm or in the rectum. Normal values differ by site, so read the result against the place you measured.
+- [ ] Digital thermometer: Measures temperature by mouth, rectum, armpit, forehead or ear, depending on the device. A rectal reading is most accurate for babies under 3 months. Use a forehead thermometer at any age, an ear thermometer from 6 months or an oral thermometer from age 4. Armpit readings are mainly for screening. Avoid mercury thermometers.
 - [ ] Apple Watch: Wrist temperature. Measures wrist temperature while you sleep. It needs about 5 nights to set your personal baseline, and after that shows only changes from the baseline, not a temperature reading. It is not a thermometer, cannot take a reading whenever you want, and is not a medical device. Needs Series 8 or later, any Ultra or SE 3, and age 14 or older.
-- [ ] Apple Watch: Vitals app. Brings together overnight heart rate, breathing rate, blood oxygen, wrist temperature and sleep duration. After you sleep with the watch for 7 days to set your typical range, it alerts you the next morning when several measures fall outside that range. Series 12 and Ultra 4 add daytime resting heart rate and HRV. Apple states it is not for medical use. Apple's feature availability page says the feature is available worldwide.
+- [ ] Apple Watch: Vitals app. Apple Vitals compares overnight readings with your typical range after 7 nights. It can flag several values outside that range. On U.S. watches with part numbers ending in LW/A or LS/A purchased on or after January 18, 2024, blood oxygen appears in the iPhone Health app. Vitals is for wellness use.
 
 #### Blood sugar (blood glucose) (`blood-glucose`)
 
-Unit: mmol/L. Standard: Bands follow the Chinese Medical Association's Guideline for the Prevention and Treatment of Diabetes in China (2024 edition): its glucose status categories (which use the WHO 1999 criteria), its diagnostic criteria for diabetes and its levels of low blood sugar. Values are for plasma glucose from a vein.
+Unit: mg/dL / mmol/L. Standard: The American Diabetes Association’s 2026 Standards of Care give the lab ranges for nonpregnant adults and the low blood sugar levels for people with diabetes. A home meter or continuous glucose monitor tracks blood sugar and cannot diagnose diabetes.
 
 **Bands**
 
-- [ ] Level 3 low blood sugar (severe): Not defined by a number: changes in consciousness or behavior, and the person needs someone else's help to treat it. Feels like: Changes in consciousness, Seizures, Coma
-- [ ] Level 2 low blood sugar: < 3.0. Feels like: A pounding or racing heart (palpitations), Sweating, Shaky hands, Dizziness, Changes in consciousness, Slower thinking and judgment
-- [ ] Level 1 low blood sugar (people with diabetes on glucose-lowering medicine): 3.0 to under 3.9. Feels like: A pounding or racing heart (palpitations), Anxiety, Sweating, Dizziness, Shaky hands, Hunger
-- [ ] Normal fasting blood sugar: Fasting 3.9 to under 6.1, and under 7.8 two hours after a glucose drink. Feels like: Usually nothing you can feel
-- [ ] Impaired fasting glucose (prediabetes): Fasting 6.1 to under 7.0, and under 7.8 two hours after a glucose drink. Feels like: nothing
-- [ ] Diabetes: Fasting ≥ 7.0; or ≥ 11.1 two hours after a glucose drink; or a random reading ≥ 11.1 with typical symptoms. Feels like: Very thirsty, drinking a lot, Peeing a lot, Eating a lot, Losing weight for no clear reason, Blurred vision
-- [ ] High blood sugar crisis (diabetic ketoacidosis, hyperosmolar state): Markedly raised blood sugar (≥ 33.3 in the hyperosmolar state; in ketoacidosis, blood sugar is often ≥ 11.1 with raised ketones). Feels like: Poor appetite, Nausea and vomiting, Belly pain, Headache, Restlessness or irritability, Drowsiness, Deep, heavy breathing, with breath that smells of rotten apples, In severe cases, peeing less, dry skin and reduced consciousness
+- [ ] Level 3 low blood sugar: Severe low blood sugar that needs another person’s help, at any reading. Feels like: Changes in consciousness, Seizures, Coma
+- [ ] Level 2 low blood sugar: Below 54 mg/dL (3.0 mmol/L). Feels like: A pounding or racing heart (palpitations), Sweating, Shaky hands, Dizziness, Changes in consciousness, Slower thinking and judgment
+- [ ] Level 1 low blood sugar: 54 to below 70 mg/dL (3.0 to below 3.9 mmol/L). Feels like: A pounding or racing heart (palpitations), Anxiety, Sweating, Dizziness, Shaky hands, Hunger
+- [ ] Normal fasting blood sugar: Fasting below 100 mg/dL (5.6 mmol/L) · 2-hour glucose test below 140 mg/dL (7.8 mmol/L) · A1C below 5.7%. Feels like: Usually nothing you can feel
+- [ ] Prediabetes: Fasting 100–125 mg/dL (5.6–6.9 mmol/L) · 2-hour glucose test 140–199 mg/dL (7.8–11.0 mmol/L) · A1C 5.7–6.4% (39–47 mmol/mol). Feels like: nothing
+- [ ] Diabetes: Fasting 126 mg/dL (7.0 mmol/L) or higher · 2-hour glucose test 200 mg/dL (11.1 mmol/L) or higher · A1C 6.5% (48 mmol/mol) or higher. Feels like: Very thirsty, drinking a lot, Peeing a lot, Eating a lot, Losing weight for no clear reason, Blurred vision
+- [ ] High blood sugar crisis (diabetic ketoacidosis, hyperosmolar state): Blood sugar stays at 300 mg/dL (16.7 mmol/L) or higher, or you have signs of a blood sugar emergency. Feels like: Poor appetite, Nausea and vomiting, Belly pain, Headache, Restlessness or irritability, Drowsiness, Deep, heavy breathing, with breath that smells fruity, In severe cases, peeing less, dry skin and reduced consciousness
 
 **Sources**
 
-- Chinese Diabetes Society, Chinese Medical Association: Guideline for the Prevention and Treatment of Diabetes in China (2024 Edition) (Chinese Journal of Diabetes Mellitus 2025;17(1):16-139): https://files.sciconf.cn/master/50/33230/202501/20250120111901_47273.pdf
-- FDA: Do Not Use Smartwatches or Smart Rings to Measure Blood Glucose Levels (Safety Communication, 2024-02-21): https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication
+- Blood Glucose: https://medlineplus.gov/bloodsugar.html
+- 2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026: https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/
+- 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026: https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/
+- Diabetes Testing: https://www.cdc.gov/diabetes/diabetes-testing/index.html
+- Diabetes Tests & Diagnosis: https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis
+- Low Blood Glucose (Hypoglycemia): https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia
+- Low Blood Sugar (Hypoglycemia): https://www.cdc.gov/diabetes/about/low-blood-sugar-hypoglycemia.html
+- Diabetic Ketoacidosis: https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html
+- Hyperglycaemic crises in adults with diabetes: a consensus report: https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/
+- Blood Glucose Monitoring Devices: https://www.fda.gov/medical-devices/in-vitro-diagnostics/blood-glucose-monitoring-devices
+- FDA Clears First Over-the-Counter Continuous Glucose Monitor: https://www.fda.gov/news-events/press-announcements/fda-clears-first-over-counter-continuous-glucose-monitor
+- Do Not Use Smartwatches or Smart Rings to Measure Blood Glucose Levels: FDA Safety Communication: https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication
 
 **Notes**
 
-- [ ] For people with diabetes who take glucose-lowering medicine, blood sugar below 3.9 counts as low blood sugar. The lower it goes and the faster it falls, the stronger the symptoms.
-- [ ] In older people, low blood sugar often shows up as unusual speech or behavior, or other atypical symptoms.
-- [ ] A level of 7.8 to under 11.1 two hours after a glucose drink, with fasting blood sugar under 7.0, is called impaired glucose tolerance. It also counts as prediabetes.
-- [ ] An HbA1c (glycated hemoglobin) of 6.5% or higher can also be used to diagnose diabetes.
-- [ ] People without typical diabetes symptoms need a repeat test on another day to confirm. One result is not enough for a diagnosis.
-- [ ] A random blood sugar is one taken at any time of day, no matter when you last ate. It cannot be used to identify impaired fasting glucose or impaired glucose tolerance. Fasting means no food for at least 8 hours.
-- [ ] Stress such as an acute infection or an injury can raise blood sugar for a while. Retest after the stress has passed.
+- [ ] For a fasting lab test, go at least 8 hours without calories. For an oral glucose tolerance test, the lab checks blood sugar 2 hours after you drink a solution with 75 g of glucose. An A1C blood test estimates your average blood sugar over about 3 months.
+- [ ] With typical symptoms of high blood sugar or a blood sugar crisis, a random lab result of 200 mg/dL (11.1 mmol/L) or higher can diagnose diabetes. Otherwise a diagnosis generally needs two abnormal lab results. Pregnancy uses different cutoffs. Ask which test is right for you if you have anemia or another condition that affects A1C.
+- [ ] For many adults with diabetes, usual targets are A1C below 7%, 80–130 mg/dL (4.4–7.2 mmol/L) before meals and below 180 mg/dL (10.0 mmol/L) 1–2 hours after a meal starts. Your diabetes care team can set individual targets.
+- [ ] Follow your diabetes plan for a low. If you can swallow and your blood sugar is 70 mg/dL (3.9 mmol/L) or lower, most adults take 15 g of fast-acting carbs and check again after 15 minutes. Repeat if it is still low.
+- [ ] If someone with severe low blood sugar cannot safely swallow, passes out or has a seizure, give glucagon if available and call 911 right away, including if you have no glucagon. Keep food and drink out of their mouth.
+- [ ] If you have diabetes and are sick or your blood sugar reaches 250 mg/dL (13.9 mmol/L), the CDC advises checking glucose every 4–6 hours and checking for ketones. Get emergency care for high ketones, a blood sugar level that stays at 300 mg/dL (16.7 mmol/L) or higher, fruity breath, trouble breathing, vomiting that prevents drinking, or several signs of ketoacidosis. Ketoacidosis can happen at a lower glucose level.
+- [ ] Ask your primary care provider for lab testing if your home readings are often high. Follow the instructions for your meter, sensor and medicines.
 
 **Devices**
 
-- [ ] Finger-prick blood glucose meter: Measures blood sugar in a drop of capillary blood, for checking it yourself. China's guideline advises everyone with diabetes to check their own blood sugar.
-- [ ] Continuous glucose monitor (CGM): A sensor measures glucose in the fluid under the skin (interstitial fluid) continuously. Gives a fuller picture of how blood sugar changes, filling the gap left by HbA1c, which cannot show blood sugar swings.
-- [ ] Apple Watch and other smartwatches and smart rings: Cannot measure blood sugar. On February 21, 2024 the US FDA warned that it has not approved any watch or ring that claims to measure or estimate blood sugar without piercing the skin, and told people not to buy or use them. A watch that displays data from an approved device such as a CGM is a different matter.
+- [ ] Fingerstick blood glucose meter: Measures glucose in a drop of blood and displays mg/dL. Wash and dry your hands. Use compatible, properly stored test strips. Use a fingertip if you suspect a low or your glucose is changing quickly. Use your device and care team’s instructions for insulin dosing.
+- [ ] Continuous glucose monitor (CGM): A sensor under the skin tracks glucose in the fluid around your cells. The U.S. has prescription and over-the-counter CGMs. Check whether the model is meant for you and can alert you to dangerous lows. If a sensor result does not match how you feel, follow your care plan and check with a fingerstick meter.
+- [ ] Smartwatches and smart rings: Apps can display results from a compatible glucose monitor. The FDA has not authorized a watch or ring that measures blood sugar on its own without piercing the skin. Use a glucose meter or a CGM recommended by your care team.
 
 #### Breathing rate (respiratory rate) (`respiratory-rate`)
 
-Unit: breaths per minute. Standard: Bands follow the adult resting breathing rate from MedlinePlus (US National Library of Medicine): 12–20 breaths per minute.
+Unit: breaths per minute. Standard: MedlinePlus’s Rapid shallow breathing guide gives 12–20 breaths per minute for adults at rest. Its Vital signs guide lists 12–18 for healthy adults. This guide uses 12–20 as a comparison range.
 
 **Bands**
 
-- [ ] Breathing too slowly: Under 12 at rest. Feels like: Dizziness, Extreme tiredness, Getting tired quickly when active, Shortness of breath, Weakness, Chest pain, Confusion
+- [ ] Below the usual adult range: Below 12 breaths per minute at rest. Feels like: nothing
 - [ ] Normal: 12–20 at rest. Feels like: Usually nothing you can feel
-- [ ] Breathing too fast: Over 20 at rest. Feels like: Fast, shallow breathing
+- [ ] Above the usual adult range: Above 20 breaths per minute at rest. Feels like: Fast, shallow breathing
 - [ ] Fast breathing with danger signs: Fast breathing together with any of the following. Feels like: Blue or gray skin, nails, gums, lips or skin around the eyes, Chest pain, The chest pulls in with each breath, Fever, Breathing takes effort, You have never breathed this fast before, Symptoms getting worse
 
 **Sources**
 
-- MedlinePlus: Rapid shallow breathing: https://medlineplus.gov/ency/article/007198.htm
-- Cleveland Clinic: Bradypnea: https://my.clevelandclinic.org/health/symptoms/24832-bradypnea
-- Apple Support: Track your sleep with Apple Watch: https://support.apple.com/guide/watch/track-your-sleep-apd830528336/26/watchos/26
-- Apple Support: Track your overnight and daytime vitals with Apple Watch: https://support.apple.com/120142
+- Vital Signs: https://medlineplus.gov/vitalsigns.html
+- Vital signs: https://medlineplus.gov/ency/article/002341.htm
+- Rapid shallow breathing: https://medlineplus.gov/ency/article/007198.htm
+- Track your overnight and daytime vitals with Apple Watch: https://support.apple.com/en-us/120142
+- watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
+- Track your sleep with Apple Watch: https://support.apple.com/guide/watch/track-your-sleep-apd830528336/26/watchos/26
+- Poison Help: https://poisonhelp.hrsa.gov/
 
 **Notes**
 
 - [ ] Fast, shallow breathing is common with asthma, pneumonia, COPD, heart failure, a blood clot in the lung (pulmonary embolism), and anxiety or panic. In diabetic ketoacidosis, breathing is fast and deep.
-- [ ] Slow breathing can be linked to opioid medicines, alcohol, an underactive thyroid (hypothyroidism), a head injury, or poisoning such as carbon monoxide poisoning. See a doctor to find the cause.
-- [ ] After a head injury, or if you have difficulty breathing or blue or gray skin or lips, call emergency services now.
-- [ ] Normal ranges from Cleveland Clinic: 12–20 breaths per minute for ages 18–50, and 13–20 for people over 50.
+- [ ] Contact your provider if your breathing is unusually slow for you. If someone is hard to wake or breathing slowly after taking an opioid or other drug, call 911. For possible poisoning when the person is awake and breathing normally, call Poison Help at 1-800-222-1222.
+- [ ] Call 911 for fast breathing with the danger signs above, severe difficulty breathing, blue or gray skin or lips, or abnormal breathing after a head injury.
+- [ ] Babies normally breathe faster than adults. MedlinePlus gives a usual range of 30–60 breaths per minute for infants.
 
 **Devices**
 
 - [ ] Apple Watch: Breathing rate during sleep. Records your breathing rate while you sleep wearing the watch. You can see the range during sleep under Respiratory in the iPhone Health app. Apple states it is not for medical use.
-- [ ] Apple Watch: Vitals app. Compares your overnight breathing rate, together with heart rate, blood oxygen, wrist temperature and other measures, against your typical range, and alerts you the next morning when several fall outside it. Apple states it is not for medical use.
+- [ ] Apple Watch: Vitals app. Apple Vitals compares overnight readings with your typical range after 7 nights. It can flag several values outside that range. On U.S. watches with part numbers ending in LW/A or LS/A purchased on or after January 18, 2024, blood oxygen appears in the iPhone Health app. Vitals is for wellness use.
 
 #### Heart rate variability (HRV) (`hrv`)
 
-Unit: milliseconds (ms). Standard: No cutoffs for the population: HRV differs from person to person and falls with age. Following Cleveland Clinic's explanation, compare it only with your own past values.
+Unit: milliseconds (ms). Standard: Use Cleveland Clinic’s approach and compare heart rate variability (HRV) with your own readings over time. Typical values vary from person to person.
 
 **Bands**
 
@@ -8247,87 +8409,109 @@ Unit: milliseconds (ms). Standard: No cutoffs for the population: HRV differs fr
 
 **Sources**
 
-- Cleveland Clinic: Heart Rate Variability (HRV): https://my.clevelandclinic.org/health/symptoms/21773-heart-rate-variability-hrv
-- Apple Support: Track your overnight and daytime vitals with Apple Watch: https://support.apple.com/120142
+- Heart Rate Variability: What Is It?: https://my.clevelandclinic.org/health/symptoms/21773-heart-rate-variability-hrv
+- Track your overnight and daytime vitals with Apple Watch: https://support.apple.com/en-us/120142
+- Heart Rate Variability: https://support.ouraring.com/hc/en-us/articles/360025441974-Heart-Rate-Variability
+- watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
+- heartRateVariabilitySDNN: https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn
 
 **Notes**
 
 - [ ] Heart rate variability is the small change in the time between one heartbeat and the next, usually a fraction of a second.
 - [ ] HRV falls as you get older. A value that is normal for one person may not be normal for another.
 - [ ] Too little or poor sleep, high stress, anxiety or depression, a high body mass index (BMI) and a high resting heart rate are all linked to lower HRV.
-- [ ] An ECG at a hospital measures it more accurately. Devices worn on the wrist are usually not sensitive enough, so their readings are mainly useful for watching trends.
+- [ ] An ECG (EKG) can measure HRV more accurately. Wrist trackers are mainly useful for watching trends.
 - [ ] For what a value or a change means, go by your doctor's reading of it.
+- [ ] Compare readings taken with the same device and method. Devices can measure at different times and calculate variability differently.
 
 **Devices**
 
-- [ ] Apple Watch: HRV in the Vitals app. On Series 12 and Ultra 4, the Vitals app shows HRV both overnight and during the day and compares it with your typical range. Apple states it is not for medical use.
+- [ ] Apple Watch: HRV in the Vitals app. On Series 12 and Ultra 4, the Vitals app shows HRV both overnight and during the day and compares it with your typical range. Apple states it is not for medical use. Apple records HRV as SDNN, a measure of how much the time between beats varies. Look for HRV in the iPhone Health app on supported models.
+- [ ] Oura Ring: Overnight heart rate variability. The ring samples HRV during sleep and shows the nightly average in milliseconds. Compare your own readings over time.
 
 #### Sleep apnea (`sleep-breathing`)
 
-Unit: AHI, events per hour (how many times per hour of sleep your breathing stops or becomes very shallow). Standard: Bands follow the severity grades for obstructive sleep apnea by AHI in the MSD Manual Professional Version.
+Unit: AHI, events per hour (how many times per hour of sleep your breathing stops or becomes very shallow). Standard: The American Academy of Sleep Medicine guideline explains when a sleep study can diagnose obstructive sleep apnea in adults. The apnea-hypopnea index (AHI) counts breathing events per hour of sleep.
 
 **Bands**
 
-- [ ] Below the level for a diagnosis: AHI < 5. Feels like: Usually nothing you can feel
-- [ ] Mild: AHI 5 to under 15. Feels like: Snoring, Still feeling unrested after you wake up, Tired and sleepy during the day
-- [ ] Moderate: AHI 15–30. Feels like: Loud snoring, Waking up choking or gasping, or a bed partner sees your breathing stop, Trouble staying asleep, Sleepy during the day, trouble concentrating, Sore throat, dry mouth or headache in the morning
-- [ ] Severe: AHI > 30. Feels like: Loud snoring, Waking up choking or gasping, or a bed partner sees your breathing stop, Trouble staying asleep, Sleepy during the day, trouble concentrating, Sore throat, dry mouth or headache in the morning
+- [ ] Fewer than 5 events per hour: AHI below 5. Talk with your provider if you still have symptoms.. Feels like: Usually nothing you can feel
+- [ ] Mild range: AHI 5 to below 15. Symptoms and the full test result matter for diagnosis.. Feels like: Snoring, Still feeling unrested after you wake up, Tired and sleepy during the day
+- [ ] Moderate to severe range: AHI 15 or more. Ask your sleep specialist what this means for you.. Feels like: Loud snoring, Waking up choking or gasping, or a bed partner sees your breathing stop, Trouble staying asleep, Sleepy during the day, trouble concentrating, Sore throat, dry mouth or headache in the morning
 
 **Sources**
 
-- MSD Manual Professional Version: Obstructive Sleep Apnea: https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea
-- Apple Support: Sleep apnoea notifications on Apple Watch: https://support.apple.com/en-gb/120031
-- Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
-- Apple (mainland China): Compare Apple Watch models: https://www.apple.com.cn/watch/compare/
+- Sleep Apnea: https://medlineplus.gov/sleepapnea.html
+- Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea: An American Academy of Sleep Medicine Clinical Practice Guideline: https://pmc.ncbi.nlm.nih.gov/articles/PMC5337595/
+- Sleep Apnea - Diagnosis: https://www.nhlbi.nih.gov/health/sleep-apnea/diagnosis
+- Obstructive sleep apnea - adults: https://medlineplus.gov/ency/article/000811.htm
+- Sleep apnea notifications on your Apple Watch: https://support.apple.com/en-us/120031
+- watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
+- Samsung Health Monitor: https://www.samsung.com/us/apps/samsung-health-monitor/
+- Sleep Apnea Feature (DEN230041): https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN230041.pdf
+- Sleep Apnea Notification Feature (SANF): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240929
 
 **Notes**
 
-- [ ] For someone with symptoms, an AHI of 5 or more is enough for a diagnosis. For someone without symptoms, the AHI must be 15 or more.
-- [ ] Symptoms here means: waking up unrefreshed, daytime sleepiness or tiredness, falling asleep without meaning to, trouble staying asleep, waking up choking or gasping, or a bed partner noticing loud snoring or pauses in breathing.
-- [ ] A diagnosis needs a sleep study. An overnight study in hospital (polysomnography) is best. A portable home test is convenient and cheaper but cannot measure actual sleep, so if the result is negative and you still have symptoms, you need polysomnography.
+- [ ] A sleep study can support a diagnosis at 5 or more obstructive breathing events per hour with typical symptoms, or 15 or more even without symptoms. Some reports use RDI or REI. Ask your clinician to interpret the index on your report.
+- [ ] Typical symptoms include loud snoring, pauses in breathing, waking up gasping, waking unrefreshed, morning headaches or sleepiness during the day. Tell your primary care provider what you or your bed partner notice.
+- [ ] A clinician may order a sleep lab study or a home sleep apnea test for an adult with symptoms and no complicating conditions. A negative, unclear or technically inadequate home test should be followed by a sleep lab study.
+- [ ] A watch alert or a questionnaire can help you decide to ask about a sleep study. A clinician uses sleep study results to diagnose sleep apnea.
 
 **Devices**
 
-- [ ] Overnight sleep study (polysomnography, PSG): Monitoring overnight at a sleep center to confirm the diagnosis and grade how severe it is. The most complete test, but more involved and more expensive.
-- [ ] Home sleep apnea test: A portable device records heart rate, blood oxygen, breathing effort, body position and airflow through the nose. Convenient and low cost, but it cannot truly measure sleep. If you have symptoms and the result is negative, you need polysomnography as well.
-- [ ] Apple Watch: Sleep apnea notifications. Uses the accelerometer to detect breathing disturbances during sleep and marks each night as 'elevated' or 'not elevated'. It analyzes the data every 30 days and suggests possible moderate to severe sleep apnea when elevated nights keep showing up. You need to sleep with the watch on for at least 10 nights in each 30 days. It does not calculate an AHI and cannot diagnose. Needs Series 9, Ultra 2 or a newer model, or SE 3; for people 18 or older who have not been diagnosed. Not getting a notification does not mean you do not have sleep apnea. Available in mainland China, where Apple's Chinese page calls it 'sleep apnea alerts'.
+- [ ] Overnight sleep study (polysomnography, PSG): Monitoring overnight at a sleep center to confirm the diagnosis and grade how severe it is. A sleep lab tracks sleep, breathing, oxygen and other measures overnight. Your clinician can interpret the results.
+- [ ] Home sleep apnea test: A portable device records heart rate, blood oxygen, breathing effort, body position and airflow through the nose. A clinician can order a home test for some adults. If it is negative, unclear or technically inadequate, ask about an overnight study at a sleep lab.
+- [ ] Apple Watch: Sleep apnea notifications. Uses the accelerometer to detect breathing disturbances during sleep and marks each night as 'elevated' or 'not elevated'. It analyzes the data every 30 days and suggests possible moderate to severe sleep apnea when elevated nights keep showing up. You need to sleep with the watch on for at least 10 nights in each 30 days. It does not calculate an AHI and cannot diagnose. Needs Series 9, Ultra 2 or a newer model, or SE 3; for people 18 or older who have not been diagnosed. Not getting a notification does not mean you do not have sleep apnea.
+- [ ] Samsung Galaxy Watch: Sleep Apnea feature in Samsung Health Monitor. The FDA authorized this feature to look for signs of moderate to severe obstructive sleep apnea in adults 22 and older who have not been diagnosed. It needs a compatible Galaxy watch and phone, and two nights of readings within 10 days. Check Samsung for compatibility and health restrictions. A clinician can confirm a diagnosis with a sleep study. This feature is not for use during pregnancy. Review the device’s other health restrictions before using it.
 
 #### Body weight and BMI (`body-weight`)
 
-Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI categories in China's national health standard WS/T 428-2013, Criteria of Weight for Adults.
+Unit: lb and in / kg and cm. Standard: BMI categories follow the CDC’s guidance for adults age 20 and older. BMI is measured in kg/m² even when you use pounds and inches. Waist guidance is from the National Heart, Lung, and Blood Institute.
 
 **Bands**
 
 - [ ] Underweight: BMI < 18.5. Feels like: nothing
-- [ ] Normal weight: 18.5 ≤ BMI < 24.0. Feels like: Usually nothing you can feel
-- [ ] Overweight: 24.0 ≤ BMI < 28.0. Feels like: nothing
-- [ ] Obesity: BMI ≥ 28.0. Feels like: Shortness of breath, Difficulty moving around, Feeling very tired, Joint and back pain, Snoring, Low mood
+- [ ] Healthy weight: BMI 18.5 to below 25. Feels like: Usually nothing you can feel
+- [ ] Overweight: BMI 25 to below 30. Feels like: nothing
+- [ ] Obesity: BMI 30 or higher. Feels like: nothing
+- [ ] Class 1 obesity: BMI 30 to below 35. Feels like: nothing
+- [ ] Class 2 obesity: BMI 35 to below 40. Feels like: nothing
+- [ ] Class 3 obesity (severe obesity): BMI 40 or higher. Feels like: nothing
 
 **Sources**
 
-- National Health Commission health standards site: standards on healthy weight management (including WS/T 428-2013 Criteria of Weight for Adults): https://wsbz.nhc.gov.cn/wsbzw/upload/news/0c786e8e45394fdb9e471f02bf48cbcc.pdf
-- NHS: Obesity: https://www.nhs.uk/conditions/obesity/
+- Body mass index: https://medlineplus.gov/ency/article/007196.htm
+- Adult BMI Categories: https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html
+- Calculating BMI: https://www.cdc.gov/growth-chart-training/hcp/using-bmi/calculating-bmi.html
+- BMI Frequently Asked Questions: https://www.cdc.gov/bmi/faq/index.html
+- Overweight and Obesity - Symptoms and Diagnosis: https://www.nhlbi.nih.gov/health/overweight-and-obesity/symptoms
+- Assessing Your Weight and Health Risk: https://www.nhlbi.nih.gov/health/educational/lose_wt/risk
+- Weight Loss to Prevent Obesity-Related Morbidity and Mortality in Adults: Behavioral Interventions: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-adults-interventions
+- Prediabetes and Type 2 Diabetes: Screening: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes
+- Weight Gain During Pregnancy: https://www.cdc.gov/maternal-infant-health/pregnancy-weight/index.html
 
 **Notes**
 
-- [ ] Waist size alone can identify central obesity (extra fat around the belly): a waist of 90 cm or more for men, or 85 cm or more for women. A waist of 85–90 cm for men or 80–85 cm for women is pre-central obesity.
-- [ ] Where to measure your waist: on the side of your body, on the line straight down from the middle of the armpit, find the point halfway between the bottom of your lowest rib and the top of your hip bone. Measure straight around your body at that height.
-- [ ] For people aged 80 and over, the suitable BMI range is 22.0–26.9 (WS/T 868-2025).
-- [ ] Children, teenagers and pregnant women have their own standards and should not use the adult BMI categories.
-- [ ] The UK NHS cutoffs for Chinese and other Asian people are: BMI 23–27.4 is overweight, and 27.5 or more is obese. The bands on this page use the Chinese standard.
+- [ ] To calculate BMI in U.S. units, divide weight in pounds by height in inches squared, then multiply by 703. In metric units, divide weight in kilograms by height in meters squared.
+- [ ] BMI is one health measure. It does not tell how much of your weight comes from muscle, bone or fat. Your provider can consider it alongside your waist measurement and other health information.
+- [ ] Stand and measure around your waist just above your hipbones after breathing out. More than 40 in (101.6 cm) for men or more than 35 in (88.9 cm) for women is linked to higher health risks.
+- [ ] Children and teens ages 2–19 use BMI-for-age percentiles. In pregnancy, ask your provider about a weight gain target based on your prepregnancy BMI.
+- [ ] The USPSTF recommends diabetes screening for adults ages 35–70 with overweight or obesity. Ask about screening at a BMI of 23 or higher if you are Asian American.
+- [ ] At a BMI of 30 or higher, ask your primary care provider about an intensive program for long-term support with weight, activity and eating habits.
 
 **Devices**
 
-- [ ] Scale: Measures body weight. Divide your weight by your height in meters squared to get your BMI.
-- [ ] Tape measure: Measures waist size. Measure straight around your waist at the position described above.
+- [ ] Scale: Measures body weight. Record your weight in pounds (or kilograms) and your height in inches (or centimeters). Use the BMI formula with matching units.
+- [ ] Tape measure: Measures waist size. Place the tape just above your hipbones. Measure after breathing out and record the result in inches (or centimeters).
 
 ### General signs on pain terms without a condition
 
 **Get help now (call emergency services or go to the emergency department)**
 
 - [ ] Sudden, severe pain that reaches its worst within minutes
-- [ ] Pain with a heavy or tight chest, trouble breathing, a cold sweat, or fainting
-- [ ] Pain with a drooping face, weakness in an arm or leg, slurred speech, or sudden confusion
+- [ ] Pain with a heavy or tight chest, trouble breathing, a cold sweat, or fainting. Call 911.
+- [ ] Pain with a drooping face, weakness in an arm or leg, slurred speech, or sudden confusion. Call 911.
 - [ ] Pain with sudden numbness or weakness in the legs
 - [ ] Pain with numbness around your genitals or bottom, new trouble starting to pee or not being able to pee, or losing control of your bladder or bowels
 - [ ] Pain with a high fever and shaking chills
@@ -8338,50 +8522,50 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Pain that has not improved after a few days, or keeps getting worse
 - [ ] Pain with a fever
 - [ ] Pain that wakes you at night
-- [ ] If your skin is red, hot, swollen and painful, see a doctor today. If the redness spreads or you have a fever, get medical help right away.
+- [ ] If your skin is red, hot, swollen and painful, contact your provider or urgent care today. If the redness spreads or you have a fever, get medical help right away.
 
 ### Symptoms
 
 - [ ] Headache: also searched as head hurts, head pain, migraine, pounding head, pressure in head, pain in temples
-- [ ] Chest pain: also searched as chest hurts, pain in chest, heart pain, chest ache, pain in middle of chest, front of chest hurts
-- [ ] Stomach ache (upper abdominal pain): also searched as stomach pain, stomach hurts, tummy ache, pain in pit of stomach, pain below breastbone, upper stomach pain, belly ache
+- [ ] Chest pain: also searched as chest hurts, pain in chest, heart pain, chest ache, pain in middle of chest, front of chest hurts, chest pressure, crushing chest pain, chest discomfort, chest pain with sweating
+- [ ] Stomach ache (upper abdominal pain): also searched as stomach pain, stomach hurts, pain in pit of stomach, pain below breastbone, upper stomach pain, belly ache, stomachache, bellyache, upset stomach, abdominal pain
 - [ ] Upper right abdominal pain: also searched as pain under right rib cage, pain under right ribs, upper right stomach pain, liver pain, right side pain under ribs, stomach ache
 - [ ] Pain around the belly button: also searched as belly button pain, pain around navel, navel pain, middle stomach pain, tummy ache, stomach ache
 - [ ] Lower right abdominal pain: also searched as lower right stomach pain, pain in lower right side, right lower tummy pain, appendix pain, stomach ache
 - [ ] Lower left abdominal pain: also searched as lower left stomach pain, pain in lower left side, left lower tummy pain, left lower abdominal pain, stomach ache
 - [ ] Lower abdominal pain: also searched as lower stomach pain, lower tummy ache, pain below belly button, pelvic pain, stomach ache
 - [ ] Side pain (flank pain): also searched as kidney pain, pain in side of back, side hurts, pain between ribs and hip, pain spreading to groin
-- [ ] Lower back pain: also searched as back pain, lower back hurts, sore lower back, achy back, pulled my back, threw my back out
-- [ ] Upper back pain: also searched as back hurts, upper back ache, pain between shoulder blades, middle back pain
+- [ ] Lower back pain: also searched as back pain, lower back hurts, sore lower back, achy back, pulled my back, threw my back out, backache, lower back strain
+- [ ] Upper back pain: also searched as back hurts, upper back ache, pain between shoulder blades, middle back pain, back pain between shoulder blades
 - [ ] Neck pain: also searched as neck hurts, stiff neck, sore neck, pain in back of neck, crick in neck, slept wrong on neck
 - [ ] Shoulder pain: also searched as shoulder hurts, sore shoulder, frozen shoulder, pain around shoulder joint
-- [ ] Arm or hand pain: also searched as arm hurts, elbow pain, wrist pain, hand pain, finger pain, left arm pain
-- [ ] Leg pain: also searched as leg hurts, back of thigh pain, calf pain, buttock pain, sciatica, pain down the leg, numb outer thigh
+- [ ] Arm or hand pain: also searched as arm hurts, elbow pain, wrist pain, hand pain, finger pain, left arm pain, pain in one or both arms or shoulders
+- [ ] Leg pain: also searched as leg hurts, back of thigh pain, calf pain, buttock pain, sciatica, pain down the leg, numb outer thigh, charley horse, leg cramps, muscle cramp, shin splints
 - [ ] Joint pain: also searched as joints hurt, achy joints, big toe pain
 - [ ] Knee pain: also searched as knee hurts, sore knees, knee joint pain, knee pain on stairs, knee pain when squatting
 - [ ] Foot pain: also searched as foot hurts, sole of foot pain, foot pain on first steps out of bed
 - [ ] Heel pain: also searched as heel hurts, pain in heel, heel pain in the morning, back of heel pain, Achilles pain
-- [ ] Face pain: also searched as facial pain, face hurts, cheek pain, jaw pain, cheekbone pain
+- [ ] Face pain: also searched as facial pain, face hurts, cheek pain, jaw pain, cheekbone pain, sinus pain
 - [ ] Painful band of skin on one side: also searched as skin tingling, burning skin, skin hurts to touch, shingles pain, painful strip of skin, pain wrapping around waist
 - [ ] Period pain: also searched as period cramps, menstrual cramps, painful periods, stomach ache during period, cramps on my period
 - [ ] Body aches: also searched as aching all over, everything hurts, sore muscles, muscle aches, bones ache
-- [ ] Fever: also searched as high temperature, running a temperature, low-grade fever, high fever, chills and shivering, feeling hot
-- [ ] Tiredness (fatigue): also searched as always tired, tired all the time, no energy, feeling weak all over, exhausted, worn out, get tired easily
+- [ ] Fever: also searched as running a temperature, low-grade fever, high fever, feeling hot, fever and chills, chills, febrile
+- [ ] Tiredness (fatigue): also searched as always tired, tired all the time, no energy, feeling weak all over, exhausted, worn out, get tired easily, feeling tired, lack of energy, weariness
 - [ ] Excessive sweating: also searched as sweating a lot, cold sweat, breaking out in a sweat, drenched in sweat, can't stand the heat, feeling too hot
-- [ ] Dizziness: also searched as feeling dizzy, lightheaded, woozy, dizzy with blurred vision, head feels heavy and unsteady
+- [ ] Dizziness: also searched as feeling dizzy, lightheaded, woozy, unsteady on my feet, light-headed or faint, loss of balance
 - [ ] Room spinning (vertigo): also searched as vertigo, room is spinning, spinning sensation, dizzy when rolling over in bed, dizzy when lying down
 - [ ] Fainting: also searched as fainted, passed out, blacked out, everything went black, collapsed, syncope
-- [ ] Sudden confusion: also searched as confused, disoriented, talking nonsense, not recognizing people, can't be woken up
+- [ ] Sudden confusion: also searched as confused, disoriented, not recognizing people, can't be woken up, sudden confusion, trouble speaking, difficulty understanding speech, altered mental status, can't think clearly
 - [ ] Losing weight without trying: also searched as unexplained weight loss, losing weight, weight dropping, getting thinner, lost weight without dieting
 - [ ] Thirst: also searched as always thirsty, dry mouth, drinking lots of water, excessive thirst, can't stop drinking water
-- [ ] Cough: also searched as coughing up phlegm, dry cough, cough that won't go away, yellow phlegm, chesty cough
-- [ ] Shortness of breath: also searched as can't breathe, breathless, hard to breathe, out of breath, can't catch my breath, can't get enough air
+- [ ] Cough: also searched as coughing up phlegm, dry cough, cough that won't go away, yellow phlegm, productive cough, coughing up mucus, phlegm, sputum
+- [ ] Shortness of breath: also searched as can't breathe, breathless, hard to breathe, out of breath, can't catch my breath, can't get enough air, short of breath, difficulty breathing, not getting enough air
 - [ ] Wheezing: also searched as whistling when breathing, wheezy chest, noisy breathing, whistling sound in throat, wheeze
 - [ ] Chest tightness: also searched as tight chest, chest feels heavy, pressure on chest, chest feels blocked, heavy feeling in chest
 - [ ] Heart palpitations: also searched as racing heart, heart pounding, fluttering in chest, irregular heartbeat, skipped heartbeats, heart beating fast
-- [ ] Nausea and vomiting: also searched as feeling sick, throwing up, queasy, vomiting, dry heaving, retching
+- [ ] Nausea and vomiting: also searched as throwing up, queasy, vomiting, dry heaving, retching, sick to my stomach, throw up, upset stomach
 - [ ] Heartburn and acid reflux: also searched as acid reflux, burning in chest, sour taste in mouth, acid coming up, bringing up sour liquid, indigestion
-- [ ] Bloating: also searched as bloated stomach, gas, indigestion, full after a few bites, feeling too full, burping
+- [ ] Bloating: also searched as bloated stomach, gas, full after a few bites, feeling too full, burping, passing gas, belching, gas pain
 - [ ] Loss of appetite: also searched as not hungry, no appetite, poor appetite, can't eat, don't feel like eating
 - [ ] Diarrhea: also searched as loose stools, runny poop, watery stool, the runs, upset stomach
 - [ ] Constipation: also searched as can't poop, hard stools, straining to poop, difficulty passing stool, not pooping
@@ -8391,7 +8575,7 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Frequent urination: also searched as peeing a lot, always need to pee, waking at night to pee, urgent need to pee, passing lots of urine
 - [ ] Cloudy or bloody urine: also searched as blood in urine, red urine, pink pee, cloudy pee, dark urine
 - [ ] Can't hold or can't pass urine or stool: also searched as wetting myself, can't hold my pee, can't pee, urinary incontinence, soiling myself, bowel incontinence, urine retention
-- [ ] Blurred vision: also searched as blurry vision, can't see clearly, sudden loss of vision, flashing lights in eyes, double vision, seeing double
+- [ ] Blurred vision: also searched as blurry vision, can't see clearly, sudden loss of vision, flashing lights in eyes, double vision, seeing double, vision problems, trouble seeing, sudden trouble seeing, floaters, flashes of light
 - [ ] Red eye: also searched as red eyes, bloodshot eyes, pink eye, white of eye is red
 - [ ] Eye pain: also searched as eye hurts, sore eyes, pain around eye, eye socket pain, eyeball pain
 - [ ] Itchy, dry or watery eyes: also searched as itchy eyes, dry eyes, watery eyes, gritty eyes, eye discharge, feels like sand in my eye
@@ -8409,12 +8593,12 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Pale skin: also searched as looking pale, pale face, pale lips, no color in face, washed out
 - [ ] Swollen legs: also searched as swollen ankles, swollen feet, swollen calf, puffy legs, one leg swollen, legs feel heavy and tight
 - [ ] Red, swollen joints: also searched as swollen joint, red hot joint, joint warm to touch, swollen knee, swollen toe
-- [ ] Stiffness and limited movement: also searched as stiff joints, morning stiffness, can't lift my arm, can't turn my neck, stiff back, hard to move
-- [ ] Numbness or tingling in hands or feet: also searched as pins and needles, numb hands, numb feet, tingling, prickling feeling, no feeling in hand
+- [ ] Stiffness and limited movement: also searched as stiff joints, morning stiffness, can't lift my arm, can't turn my neck, stiff back, hard to move, stiff joints in the morning, stiffness in a joint, joint pain and stiffness, stiff neck
+- [ ] Numbness or tingling in hands or feet: also searched as pins and needles, numb hands, numb feet, tingling, no feeling in hand, hand falling asleep, foot falling asleep, sudden numbness on one side
 - [ ] Weak arms or legs: also searched as no strength, weak grip, legs giving way, dropping things, can't hold things, weakness on one side of body
 - [ ] Snoring and pauses in breathing during sleep: also searched as loud snoring, snore, waking up gasping, waking up choking, stop breathing while asleep
 - [ ] Daytime sleepiness: also searched as always sleepy, sleepy during the day, dozing off, can't stay awake, can't wake up
-- [ ] Poor sleep: also searched as insomnia, can't sleep, trouble falling asleep, waking up at night, pain wakes me up at night, waking in the middle of the night
+- [ ] Poor sleep: also searched as insomnia, can't sleep, trouble falling asleep, waking up at night, pain wakes me up at night, waking in the middle of the night, trouble staying asleep, waking up too early
 - [ ] Breast pain: also searched as sore breasts, tender breasts, breast tenderness, swollen breast, painful breast
 - [ ] Tailbone pain: also searched as coccyx pain, sore tailbone, pain when sitting on tailbone, bottom of spine pain
 - [ ] Upper left belly pain: also searched as pain under left ribs, left upper abdominal pain, spleen pain, stomach ache
@@ -8429,11 +8613,13 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] You might be pregnant (even if you have not done a test or are not sure) and have pain low down on one side of your belly, especially with vaginal bleeding, dizziness or fainting: go to the emergency department now. It can be a pregnancy growing outside the womb (ectopic pregnancy)
-- [ ] Sudden, severe pain low down on one side of your belly with vomiting: it can be a twisted ovary (ovarian torsion), which is also an emergency. Go to the emergency department now
+- [ ] If you might be pregnant and have pain low down on one side of your belly, go to the emergency room now, especially if you also have vaginal bleeding. Call 911 for sudden severe pain, dizziness or fainting. This could be an ectopic pregnancy.
+- [ ] Go to the emergency room now for sudden, severe pain low on one side of your belly with vomiting. This can happen when an ovary twists and needs emergency treatment.
 
 **Sources**
 
+- Ectopic pregnancy: https://medlineplus.gov/ency/article/000895.htm
+- Ovarian cysts: https://medlineplus.gov/ency/article/001504.htm
 - NHS: Ectopic pregnancy: https://www.nhs.uk/conditions/ectopic-pregnancy/
 - healthdirect: Ovarian torsion: https://www.healthdirect.gov.au/ovarian-torsion
 
@@ -8441,11 +8627,13 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] You might be pregnant (even if you have not done a test or are not sure) and have pain low down on one side of your belly, especially with vaginal bleeding, dizziness or fainting: go to the emergency department now. It can be a pregnancy growing outside the womb (ectopic pregnancy)
-- [ ] Sudden, severe pain low down on one side of your belly with vomiting: it can be a twisted ovary (ovarian torsion), which is also an emergency. Go to the emergency department now
+- [ ] If you might be pregnant and have pain low down on one side of your belly, go to the emergency room now, especially if you also have vaginal bleeding. Call 911 for sudden severe pain, dizziness or fainting. This could be an ectopic pregnancy.
+- [ ] Go to the emergency room now for sudden, severe pain low on one side of your belly with vomiting. This can happen when an ovary twists and needs emergency treatment.
 
 **Sources**
 
+- Ectopic pregnancy: https://medlineplus.gov/ency/article/000895.htm
+- Ovarian cysts: https://medlineplus.gov/ency/article/001504.htm
 - NHS: Ectopic pregnancy: https://www.nhs.uk/conditions/ectopic-pregnancy/
 - healthdirect: Ovarian torsion: https://www.healthdirect.gov.au/ovarian-torsion
 
@@ -8453,11 +8641,13 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] You might be pregnant (even if you have not done a test or are not sure) and have pain low down on one side of your belly, especially with vaginal bleeding, dizziness or fainting: go to the emergency department now. It can be a pregnancy growing outside the womb (ectopic pregnancy)
-- [ ] Sudden, severe pain low down on one side of your belly with vomiting: it can be a twisted ovary (ovarian torsion), which is also an emergency. Go to the emergency department now
+- [ ] If you might be pregnant and have pain low down on one side of your belly, go to the emergency room now, especially if you also have vaginal bleeding. Call 911 for sudden severe pain, dizziness or fainting. This could be an ectopic pregnancy.
+- [ ] Go to the emergency room now for sudden, severe pain low on one side of your belly with vomiting. This can happen when an ovary twists and needs emergency treatment.
 
 **Sources**
 
+- Ectopic pregnancy: https://medlineplus.gov/ency/article/000895.htm
+- Ovarian cysts: https://medlineplus.gov/ency/article/001504.htm
 - NHS: Ectopic pregnancy: https://www.nhs.uk/conditions/ectopic-pregnancy/
 - healthdirect: Ovarian torsion: https://www.healthdirect.gov.au/ovarian-torsion
 
@@ -8465,11 +8655,13 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 
 **Get help now (call emergency services or go to the emergency department)**
 
-- [ ] You might be pregnant (even if you have not done a test or are not sure) and have pain low down on one side of your belly, especially with vaginal bleeding, dizziness or fainting: go to the emergency department now. It can be a pregnancy growing outside the womb (ectopic pregnancy)
-- [ ] Sudden, severe pain low down on one side of your belly with vomiting: it can be a twisted ovary (ovarian torsion), which is also an emergency. Go to the emergency department now
+- [ ] If you might be pregnant and have pain low down on one side of your belly, go to the emergency room now, especially if you also have vaginal bleeding. Call 911 for sudden severe pain, dizziness or fainting. This could be an ectopic pregnancy.
+- [ ] Go to the emergency room now for sudden, severe pain low on one side of your belly with vomiting. This can happen when an ovary twists and needs emergency treatment.
 
 **Sources**
 
+- Ectopic pregnancy: https://medlineplus.gov/ency/article/000895.htm
+- Ovarian cysts: https://medlineplus.gov/ency/article/001504.htm
 - NHS: Ectopic pregnancy: https://www.nhs.uk/conditions/ectopic-pregnancy/
 - healthdirect: Ovarian torsion: https://www.healthdirect.gov.au/ovarian-torsion
 
@@ -8478,7 +8670,7 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Physical exam by a doctor: The doctor asks about your symptoms, then looks at, listens to, presses and moves the affected area. Many conditions can be judged this way, and you may not need any tests with equipment.
 - [ ] Complete blood count (CBC): A tube of blood is taken to count your red cells, white cells and platelets, to check for infection or anemia.
 - [ ] Blood chemistry panel: A tube of blood is taken to check liver function, kidney function, blood fats (lipids), electrolytes and other markers.
-- [ ] Blood sugar and HbA1c: Blood sugar is measured from a blood sample taken after fasting or after a sugary drink. HbA1c shows your average blood sugar over the last 2 to 3 months.
+- [ ] Blood sugar and A1C: Blood sugar is measured from a blood sample taken after fasting or after a sugary drink. A1C shows your average blood sugar over the last 2 to 3 months.
 - [ ] Blood uric acid: A blood test for uric acid. Uric acid that stays high for a long time is the underlying condition for gout.
 - [ ] Ferritin and serum iron: A blood test that shows whether your body has enough stored iron, to tell whether anemia is caused by iron deficiency.
 - [ ] Thyroid function tests: A blood test for thyroid hormones and thyroid-stimulating hormone (TSH), to see whether your thyroid is overactive or underactive.
@@ -8495,7 +8687,7 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Echocardiogram (heart ultrasound): An ultrasound scan of the heart that shows its size, its valves and how strongly it pumps.
 - [ ] Coronary CT angiogram (CTA): Contrast dye is injected into a vein and then a CT scan is done, to see whether the coronary arteries that supply the heart are narrowed.
 - [ ] Coronary angiogram: A thin tube (catheter) is passed from an artery in your wrist or groin up to your heart. Contrast dye is injected and X-ray images are taken. If needed, a stent can be put in during the same procedure.
-- [ ] Blood pressure checks at the clinic and at home: Your blood pressure is measured several times over several days, at the clinic and at home, and the average is used to decide whether you have high blood pressure.
+- [ ] Blood pressure checks at the clinic and at home: Your provider takes repeat blood pressure readings in the office. Readings at home or on an ambulatory monitor can help confirm high blood pressure.
 - [ ] 24-hour ambulatory blood pressure monitoring: You wear a cuff that inflates by itself for a whole day. It records your blood pressure during the day and at night.
 - [ ] Leg vein ultrasound: An ultrasound scan that checks the deep veins in your legs for blood clots.
 - [ ] Aortic CT angiogram (CTA): Contrast dye is injected into a vein and then a CT scan is done, to see whether the wall of the aorta has torn and how far the tear goes.
@@ -8514,7 +8706,7 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Head CT scan: A CT scan of the head that takes only a few minutes and quickly shows whether there is bleeding in the brain.
 - [ ] Brain MRI: A scan that uses a magnetic field to make pictures of the brain. It shows an early stroke from a blocked artery (cerebral infarction) and pressure on nerves more clearly than CT. It uses no radiation, but it takes longer and is noisy.
 - [ ] Neck (cervical spine) MRI: A scan that uses a magnetic field to check whether the discs, spinal cord or nerve roots in your neck are being pressed on.
-- [ ] Lower back (lumbar spine) MRI: A scan that uses a magnetic field to check whether a disc in your lower back is bulging out (herniated) and whether a nerve is being pressed on.
+- [ ] Lower back (lumbar spine) MRI: A scan that uses a magnetic field to check whether a disk in your lower back is bulging out (herniated) and whether a nerve is being pressed on.
 - [ ] Neck or lower back X-ray: An X-ray of the spine to look for bone spurs, narrowing of the spaces between the vertebrae, and whether the bones line up normally.
 - [ ] Joint X-ray: An X-ray of the knee, shoulder, foot or another area, to look at the space inside the joint and changes in the bones.
 - [ ] Musculoskeletal ultrasound: An ultrasound scan of tendons, fascia (the tissue around muscles) and joint spaces, to look for thickening, fluid or crystals.

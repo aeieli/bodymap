@@ -12,8 +12,8 @@
     "plain": "A tube of blood is taken to check liver function, kidney function, blood fats (lipids), electrolytes and other markers."
   },
   "blood-glucose": {
-    "name": "Blood sugar and HbA1c",
-    "plain": "Blood sugar is measured from a blood sample taken after fasting or after a sugary drink. HbA1c shows your average blood sugar over the last 2 to 3 months."
+    "name": "Blood sugar and A1C",
+    "plain": "Blood sugar is measured from a blood sample taken after fasting or after a sugary drink. A1C shows your average blood sugar over the last 2 to 3 months."
   },
   "uric-acid": {
     "name": "Blood uric acid",
@@ -81,7 +81,7 @@
   },
   "office-bp": {
     "name": "Blood pressure checks at the clinic and at home",
-    "plain": "Your blood pressure is measured several times over several days, at the clinic and at home, and the average is used to decide whether you have high blood pressure."
+    "plain": "Your provider takes repeat blood pressure readings in the office. Readings at home or on an ambulatory monitor can help confirm high blood pressure."
   },
   "ambulatory-bp": {
     "name": "24-hour ambulatory blood pressure monitoring",
@@ -157,7 +157,7 @@
   },
   "lumbar-mri": {
     "name": "Lower back (lumbar spine) MRI",
-    "plain": "A scan that uses a magnetic field to check whether a disc in your lower back is bulging out (herniated) and whether a nerve is being pressed on."
+    "plain": "A scan that uses a magnetic field to check whether a disk in your lower back is bulging out (herniated) and whether a nerve is being pressed on."
   },
   "spine-xray": {
     "name": "Neck or lower back X-ray",

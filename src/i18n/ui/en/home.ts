@@ -10,9 +10,9 @@ export const home: Dict['home'] = {
   description:
     'Tap where it hurts on a 3D body or type a symptom like dizziness. See which common conditions it may point to, which doctor to see and what tests to expect.',
   heading: { first: 'Where does it hurt?', rest: 'See what your body is telling you' },
-  lede: 'Tap a spot on the body or type a symptom. See what it may be linked to, which doctor to see and which tests are usual.',
+  lede: 'Tap a spot on the body or type a symptom. See what it may be linked to, where to get care and which tests are common.',
   search: { placeholder: 'Try: belly pain, dizziness', label: 'Type a symptom', button: 'Search' },
-  popular: 'Often looked up',
+  popular: 'Common starting points',
   viewerLabel: '3D body model. Tap a spot to see common problems there',
   regionLine: (names) => `Common causes here: ${or.format(names.map(inSentence))}`,
   regionGo: 'See possible causes →',
@@ -25,5 +25,5 @@ export const home: Dict['home'] = {
   vitalsLede: 'What does high blood pressure feel like? Can a watch catch it?',
   offReading: (label, feelings) => `${label}: ${and.format(feelings.map(inSentence))}.`,
   device: (name, direct) => `${name}: ${direct ? 'measures it directly' : 'alerts only, no number'}`,
-  emergencyHeading: 'Skip the lookup. Go to the emergency room or call emergency services now',
+  emergencyHeading: 'Get emergency care now. Call 911 or go to the emergency room',
 };

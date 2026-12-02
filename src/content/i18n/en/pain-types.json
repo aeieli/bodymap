@@ -8,11 +8,11 @@
         "then travels down"
       ]
     },
-    "definition": "Pain starts in one place and travels along the path of a nerve to somewhere farther away, as if running along a line. When a slipped (herniated) disc in the lower back presses on a nerve root, pain can run from the lower back and buttock down the back of the thigh and the calf, and even into the foot and toes. When a nerve root in the neck is pressed, pain can run from the neck and shoulder into the arm and hand.",
-    "mechanism": "When a nerve root in the spine is pressed by a bulging disc, or irritated by inflammatory substances around it, symptoms appear across the whole area that nerve supplies. That is why the pain can be far from the spot being pressed. Coughing, sneezing, sitting for a long time and bending forward often make it worse. Unlike referred pain, radiating pain also hurts at the place where it starts. A study of 169 people found that, for most of them, the pain did not strictly follow the textbook dermatome maps (maps of the skin area each nerve root supplies). Pain followed a dermatome most often when the S1 nerve root was involved.",
+    "definition": "Pain starts in one place and travels along the path of a nerve to somewhere farther away, as if running along a line. When a slipped (herniated) disk in the lower back presses on a nerve root, pain can run from the lower back and buttock down the back of the thigh and the calf, and even into the foot and toes. When a nerve root in the neck is pressed, pain can run from the neck and shoulder into the arm and hand.",
+    "mechanism": "When a nerve root in the spine is pressed by a bulging disk, or irritated by inflammatory substances around it, symptoms appear across the whole area that nerve supplies. That is why the pain can be far from the spot being pressed. Coughing, sneezing, sitting for a long time and bending forward often make it worse. Unlike referred pain, radiating pain also hurts at the place where it starts. A study of 169 people found that, for most of them, the pain did not strictly follow the textbook dermatome maps (maps of the skin area each nerve root supplies). Pain followed a dermatome most often when the S1 nerve root was involved.",
     "examples": [
-      "Sciatica (a slipped disc in the lower back pressing on a nerve root)",
-      "Slipped disc in the neck (pain runs from the neck and shoulder into the arm)",
+      "Sciatica (a slipped disk in the lower back pressing on a nerve root)",
+      "Slipped disk in the neck (pain runs from the neck and shoulder into the arm)",
       "Leg pain caused by a narrowed spinal canal (spinal stenosis)"
     ],
     "variants": [
@@ -303,7 +303,7 @@
       ]
     },
     "definition": "Pain like being jabbed with a needle. It covers a small area, comes and goes quickly, and can repeat jab after jab.",
-    "mechanism": "Sudden pain near the surface of the body is carried to the brain mainly by fast nerve fibers, so the spot is clear and the pain comes and goes quickly. When the pleura (the thin lining around the lungs) is inflamed, every breath in and every cough brings a sharp jab of pain. Sharp chest pain that lasts only a few seconds and comes and goes is rarely caused by a serious illness. But call emergency services or go to the emergency department if chest pain comes on suddenly and lasts more than 15 minutes, spreads to the arm or jaw, or comes with difficulty breathing.",
+    "mechanism": "Sudden pain near the surface of the body is carried to the brain mainly by fast nerve fibers, so the spot is clear and the pain comes and goes quickly. When the pleura (the thin lining around the lungs) is inflamed, every breath in and every cough brings a sharp jab of pain. Call for an ambulance for sudden chest pain that does not go away, spreads to your arm or jaw, or comes with trouble breathing.",
     "examples": [
       "Pleurisy (chest pain when breathing in or coughing)",
       "Viral pleurisy",
@@ -329,6 +329,10 @@
       {
         "title": "MSD Manual Consumer Version: Shingles",
         "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      },
+      {
+        "title": "Warning Signs of a Heart Attack",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
       }
     ]
   },
@@ -342,7 +346,7 @@
       ]
     },
     "definition": "A hot, stinging pain, like being burned, scalded or hurt by acid.",
-    "mechanism": "There are two common sources. One is the digestive tract. When stomach acid flows back up into the esophagus (food pipe), or when there is an ulcer in the stomach or duodenum, there is a burning pain in the upper abdomen or behind the breastbone. Eating or taking antacids often relieves it. The other is damage to a nerve itself. The damaged nerve sends abnormal pain signals on its own, so it burns even with nothing touching it, often with pins and needles.",
+    "mechanism": "There are two common sources. One is the digestive tract. When stomach acid flows back up into the esophagus (the tube from the throat to the stomach), or when there is an ulcer in the stomach or duodenum, there is a burning pain in the upper abdomen or behind the breastbone. Eating or taking antacids often relieves it. The other is damage to a nerve itself. The damaged nerve sends abnormal pain signals on its own, so it burns even with nothing touching it, often with pins and needles.",
     "examples": [
       "Acid reflux, or GERD (heartburn rising from the upper abdomen toward the throat)",
       "Stomach or duodenal ulcer, or peptic ulcer (burning pain in the upper abdomen)",
@@ -409,7 +413,7 @@
       ]
     },
     "definition": "Pain that is sharp, intense and clearly bounded, also described as cutting, like a knife. People can usually point to where it hurts.",
-    "mechanism": "Skin, the lining of the bones and the lining of the inner abdominal wall (the peritoneum) have many pain nerve endings. Sudden, intense pain is carried to the brain mainly by fast nerve fibers, so its location is clear. Abdominal pain that starts suddenly and is severe from the start should raise the possibility of a hole (perforation) in the stomach or bowel. Stomach acid or bowel contents leak into the abdomen and directly irritate the peritoneum, and the pain quickly spreads across the whole abdomen. For severe abdominal pain, call emergency services or go to the emergency department.",
+    "mechanism": "Skin, the lining of the bones and the lining of the inner abdominal wall (the peritoneum) have many pain nerve endings. Sudden, intense pain is carried to the brain mainly by fast nerve fibers, so its location is clear. Abdominal pain that starts suddenly and is severe from the start should raise the possibility of a hole (perforation) in the stomach or bowel. Stomach acid or bowel contents leak into the abdomen and directly irritate the peritoneum, and the pain quickly spreads across the whole abdomen. For severe abdominal pain, call for an ambulance or go to the emergency department.",
     "examples": [
       "Perforated stomach or duodenal ulcer (sudden severe pain in the upper abdomen that quickly spreads across the whole abdomen)",
       "A cut to the skin",
@@ -448,7 +452,7 @@
       ]
     },
     "definition": "Sudden, severe pain that feels like something inside the body is being torn apart. It is usually in the front of the chest or in the back between the shoulder blades. The classic cause is aortic dissection, a tear in the wall of the body's main artery.",
-    "mechanism": "A tear opens in the inner lining of the aorta. Blood rushes into the layers of the artery wall and splits the wall apart along the length of the vessel. As the split extends, the pain often moves with it from where it started to other places. Aortic dissection is an emergency. If you have this kind of pain, call emergency services right away.",
+    "mechanism": "A tear opens in the inner lining of the aorta. Blood rushes into the layers of the artery wall and splits the wall apart along the length of the vessel. As the split extends, the pain often moves with it from where it started to other places. Aortic dissection is an emergency. If you have this kind of pain, call for an ambulance right away.",
     "examples": [
       "Aortic dissection (sudden severe pain in the front of the chest or between the shoulder blades, which can move as the tear extends)"
     ],
@@ -538,7 +542,7 @@
       ]
     },
     "definition": "A heavy, tight pain in the chest, as if a heavy weight were pressing on it or a band were squeezing it. Some people would not call it pain at all and only feel pressure, tightness or heaviness.",
-    "mechanism": "When the coronary arteries that supply the heart become narrow, the blood and oxygen the heart needs for its work can exceed what the arteries can deliver. Heart muscle that is short of blood (ischemia) hurts in this way. Pain nerves from the heart overlap with nerves from the arm, jaw and other areas in the nerve ganglia beside the spinal cord, so the pain often spreads to the left shoulder, the inner arm, the jaw or the back. Stable angina is usually brought on by activity, lasts a few minutes and eases with rest. The pain of a heart attack is worse and lasts longer, and does not ease with rest or with nitroglycerin under the tongue. Call emergency services right away.",
+    "mechanism": "When the coronary arteries that supply the heart become narrow, the blood and oxygen the heart needs for its work can exceed what the arteries can deliver. Heart muscle that is short of blood (ischemia) hurts in this way. Pain nerves from the heart overlap with nerves from the arm, jaw and other areas in the nerve ganglia beside the spinal cord, so the pain often spreads to the left shoulder, the inner arm, the jaw or the back. Stable angina is usually brought on by activity, lasts a few minutes and eases with rest. Call for an ambulance right away for possible heart attack symptoms, such as new squeezing chest pain or pressure. Get help even if the pain comes and goes.",
     "examples": [
       "Stable angina (brought on by activity, lasts a few minutes, eases with rest)",
       "Heart attack, or acute myocardial infarction (worse and longer, does not ease with rest)"
@@ -555,6 +559,10 @@
       {
         "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Unstable Angina)",
         "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      },
+      {
+        "title": "Warning Signs of a Heart Attack",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
       }
     ]
   },
@@ -681,8 +689,8 @@
     "definition": "Pain that appears or gets worse when a nerve or tissue is stretched or pulled.",
     "mechanism": "A nerve root that is pressed on or irritated hurts when it is stretched. Doctors use stretching movements on purpose to bring this pain out. The person lies on their back and the doctor slowly lifts their straightened leg. If pain shoots down the back of the thigh to below the knee, it suggests a nerve root in the lower back is irritated. This is called the straight leg raise test. Straightening the knee while sitting can bring out similar pain.",
     "examples": [
-      "Slipped disc in the lower back (back and leg pain gets worse when the straight leg is raised)",
-      "Slipped disc in the upper part of the lower back (pain in the front of the thigh during the femoral nerve stretch test)"
+      "Slipped disk in the lower back (back and leg pain gets worse when the straight leg is raised)",
+      "Slipped disk in the upper part of the lower back (pain in the front of the thigh during the femoral nerve stretch test)"
     ],
     "sources": [
       {
@@ -796,7 +804,7 @@
       ]
     },
     "definition": "Something that would normally hurt now causes more pain than usual. The kind of sensation is the same, just amplified.",
-    "mechanism": "After tissue is injured or inflamed, inflammatory substances such as prostaglandins lower the trigger threshold of pain nerve endings. Ongoing pain signals also amplify transmission in the spinal cord. When the injured area itself becomes more sensitive, this is called primary hyperalgesia. When uninjured tissue around it also becomes more sensitive, this is called secondary hyperalgesia. Long-term use of opioid painkillers can also cause hyperalgesia.",
+    "mechanism": "After tissue is injured or inflamed, inflammatory substances such as prostaglandins lower the trigger threshold of pain nerve endings. Ongoing pain signals also amplify transmission in the spinal cord. When the injured area itself becomes more sensitive, this is called primary hyperalgesia. When uninjured tissue around it also becomes more sensitive, this is called secondary hyperalgesia. Long-term use of opioid pain relievers can also cause hyperalgesia.",
     "examples": [
       "Skin after a burn or other injury",
       "Inflamed tissue",

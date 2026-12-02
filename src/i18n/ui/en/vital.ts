@@ -13,14 +13,17 @@ export const vital: Dict['vital'] = {
   index: {
     title: 'Body readings: normal blood pressure, heart rate and SpO2',
     description:
-      'What counts as normal for blood pressure, heart rate, blood oxygen, temperature and blood sugar, how it feels when they are off, and which devices measure them.',
+      'Learn the U.S. ranges for blood pressure, pulse, blood oxygen, temperature in °F, and blood sugar in mg/dL. See how to measure them and when to get care.',
     lede: 'Does high blood pressure feel like anything? Can a watch catch it?',
     bandCount: (count) => `${count} ranges`,
     bandTitle: (label, range) => `${label}: ${range}`,
     bandHidden: (label, severity) => `${label} (${lower(severity)})`,
   },
   page: {
-    unit: (unit) => `Unit: ${unit}`,
+    unit: (unit) => {
+      const [primary, secondary] = unit.split(' / ');
+      return secondary ? `Units · ${primary} (${secondary})` : `Unit · ${primary}`;
+    },
     bands: 'Ranges, and how each one can feel',
     bandsLabel: 'Pick a range to see where on the body you feel it',
     devices: 'What measures it',
@@ -39,9 +42,9 @@ export const vital: Dict['vital'] = {
       heading: 'Check your reading',
       top: 'Top number (systolic)',
       bottom: 'Bottom number (diastolic)',
-      result: '{reading} is in: {band}',
-      split: 'The two numbers fall in different bands; the higher band counts.',
-      invalid: 'Check the numbers: whole numbers, top 60–300, bottom 30–200, the top one larger.',
+      result: 'This reading ({reading}) falls in {band}.',
+      split: 'When the two numbers differ in category, use the higher blood pressure category.',
+      invalid: 'Enter whole numbers, with 60–300 on top and 30–200 on the bottom. The top number must be larger.',
     },
   },
 };
