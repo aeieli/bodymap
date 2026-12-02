@@ -61,7 +61,7 @@ export const landing: Dict['landing'] = {
     departmentsOne: (items: readonly string[]) => `El orden habitual para ${names(items)}`,
     ctaTitle: 'Acote la búsqueda en el buscador de síntomas',
     ctaNote: 'Añada cómo se siente el dolor y qué otras molestias tiene para ver qué afección coincide mejor',
-    soonTitle: 'Consulte a un médico hoy o mañana si nota estas señales',
+    soonTitle: 'Consulte a un médico hoy o mañana si nota alguna de estas señales',
     safetySources: 'Las señales de alarma que aparecen sin un nombre de afección se refieren a causas que aún no cubrimos. Fuentes (en inglés): ',
   },
   department: {
@@ -78,8 +78,8 @@ export const landing: Dict['landing'] = {
     order: (departments: readonly string[]) => `Orden habitual de consulta: ${departments.join(' → ')}`,
     diseasesTitle: (department: string) => `${department}: afecciones comunes`,
     examsTitle: 'Pruebas comunes',
-    emergencyTitle: 'Llame a emergencias de inmediato si nota estas señales',
-    skipClinicTitle: 'Vaya directamente a urgencias si nota estas señales',
+    emergencyTitle: 'Llame a emergencias de inmediato si nota alguna de estas señales',
+    skipClinicTitle: 'Vaya directamente a urgencias si nota alguna de estas señales',
     emergencyEmpty:
       'Las fichas de estas afecciones no indican señales para llamar a emergencias de inmediato. Si los síntomas empeoran de golpe o siente que algo va mal, puede ir directamente a urgencias.',
     alongsideTitle: 'Otras especialidades que atienden estas afecciones',
