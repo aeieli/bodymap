@@ -307,13 +307,13 @@
       "Si tiene latidos rápidos o irregulares y cualquiera de las señales de alarma de arriba, llame de inmediato a emergencias. Evite conducir usted mismo a urgencias.",
       "Si cree que puede tener fibrilación auricular o que sus palpitaciones siguen reapareciendo o empeoran, consulte a un médico pronto.",
       "El tratamiento de la FA a menudo utiliza medicamentos que dificultan la formación de coágulos (anticoagulantes) para reducir el riesgo de coágulos sanguíneos y accidentes cerebrovasculares. Tómelos como le indique su médico y no los cambie usted mismo.",
-      "Las funciones ECG y FA del Apple Watch no pueden detectar un ataque cardíaco, coágulos de sangre o un derrame cerebral."
+      "Las funciones ECG y FA del Apple Watch no pueden detectar un ataque cardíaco, coágulos de sangre o un accidente cerebrovascular."
     ],
     "devices": [
       {
         "name": "Apple Watch",
         "feature": "App ECG (electrocardiograma de una sola derivación)",
-        "notes": "Apoye su brazo sobre una mesa y toque la Digital Crown con un dedo de la otra mano mientras el reloj registra el ECG durante 30 segundos. El resultado es ritmo sinusal, FA, frecuencia cardíaca alta o baja, o no concluyente; La versión 2 añade «Mala calidad de registro». La versión 2 comprueba la fibrilación auricular a una frecuencia cardíaca de 50 a 150 lpm. Necesita Series 4 o posterior o cualquier Ultra (SE no es compatible) y tener 22 años o más. No puede detectar un ataque cardíaco, coágulos de sangre, un derrame cerebral, presión arterial alta, insuficiencia cardíaca u otros problemas del ritmo cardíaco. Disponible en China continental, donde la página china de Apple lo llama \"software de alerta de FA de ECG móvil\"."
+        "notes": "Apoye su brazo sobre una mesa y toque la Digital Crown con un dedo de la otra mano mientras el reloj registra el ECG durante 30 segundos. El resultado es ritmo sinusal, FA, frecuencia cardíaca alta o baja, o no concluyente; La versión 2 añade «Mala calidad de registro». La versión 2 comprueba la fibrilación auricular a una frecuencia cardíaca de 50 a 150 lpm. Necesita Series 4 o posterior o cualquier Ultra (SE no es compatible) y tener 22 años o más. No puede detectar un ataque cardíaco, coágulos de sangre, un accidente cerebrovascular, presión arterial alta, insuficiencia cardíaca u otros problemas del ritmo cardíaco. Disponible en China continental, donde la página china de Apple lo llama \"software de alerta de FA de ECG móvil\"."
       },
       {
         "name": "Apple Watch",
@@ -363,7 +363,7 @@
         "range": "≤ 88%",
         "feelings": [
           "Labios, uñas o cara de color azul o morado.",
-          "Dificultad para respirar o dificultad para respirar.",
+          "Dificultad para respirar o falta de aire.",
           "Dolor u opresión en el pecho",
           "latido rápido"
         ]
@@ -373,7 +373,7 @@
         "range": "89%–92%",
         "feelings": [
           "Labios, uñas o cara de color azul o morado.",
-          "Dificultad para respirar o dificultad para respirar.",
+          "Dificultad para respirar o falta de aire.",
           "Dolor u opresión en el pecho",
           "latido rápido"
         ]
@@ -545,7 +545,7 @@
     "bands": [
       {
         "label": "Nivel 3 bajo de azúcar en sangre (grave)",
-        "range": "No se define por una cifra. Hay cambios en la conciencia o la conducta y la persona necesita ayuda para tratar la bajada",
+        "range": "No se define por una cifra. Hay cambios en la conciencia o la conducta y la persona necesita que alguien más la ayude a tratar la bajada de glucosa.",
         "feelings": [
           "Cambios en la conciencia",
           "Convulsiones",
@@ -689,7 +689,7 @@
         "feelings": [
           "Piel, uñas, encías, labios o piel alrededor de los ojos de color azul o gris.",
           "dolor de pecho",
-          "El pecho se contrae con cada respiración.",
+          "Con cada respiración, la piel del pecho se hunde entre las costillas o por debajo de ellas.",
           "Fiebre",
           "Respirar requiere esfuerzo",
           "Nunca antes había respirado tan rápido",
@@ -789,7 +789,7 @@
         "range": "IAH de 5 a menos de 15",
         "feelings": [
           "Ronquidos",
-          "Todavía se siente inquieto después de despertarse",
+          "Se despierta sin sentirse descansado",
           "Cansado y somnoliento durante el día."
         ]
       },
@@ -888,13 +888,13 @@
           "Sentirse muy cansado",
           "Dolor de articulaciones y espalda",
           "Ronquidos",
-          "mal humor"
+          "Ánimo bajo"
         ]
       }
     ],
     "notes": [
       "El tamaño de la cintura por sí solo puede identificar la obesidad central (grasa extra alrededor del abdomen): una cintura de 90 cm o más para los hombres, o de 85 cm o más para las mujeres. Una cintura de 85 a 90 cm en los hombres o de 80 a 85 cm en las mujeres es obesidad precentral.",
-      "Dónde medir su cintura: en el costado de su cuerpo, en la línea recta hacia abajo desde la mitad de la axila, encuentre el punto medio entre la parte inferior de la costilla más baja y la parte superior del hueso de la cadera. Mida recto alrededor de su cuerpo a esa altura.",
+      "Dónde medir su cintura: en el costado de su cuerpo, en la línea recta hacia abajo desde el centro de la axila, encuentre el punto medio entre la parte inferior de la costilla más baja y la parte superior del hueso de la cadera. Mida recto alrededor de su cuerpo a esa altura.",
       "Para las personas de 80 años o más, el rango de IMC adecuado es 22,0-26,9 (WS/T 868-2025).",
       "Los niños, adolescentes y mujeres embarazadas tienen sus propios estándares y no deben utilizar las categorías de IMC de adultos.",
       "Los límites del Servicio Nacional de Salud del Reino Unido para chinos y otros asiáticos son: un IMC de 23 a 27,4 es sobrepeso y un IMC de 27,5 o más es obesidad. Las bandas de esta página utilizan el estándar chino."

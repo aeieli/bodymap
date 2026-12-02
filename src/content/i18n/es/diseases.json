@@ -96,7 +96,7 @@
       "chest-pain": "Se siente como si un peso pesado presionara el centro del pecho; peor y más duradera que la angina, y no se alivia con reposo o nitroglicerina",
       "arm-hand-pain": "Generalmente se extiende al brazo izquierdo, a veces al derecho.",
       "face-pain": "Puede extenderse al cuello y la mandíbula.",
-      "upper-back-pain": "Puede extenderse hacia atrás",
+      "upper-back-pain": "Puede extenderse a la espalda",
       "heartburn": "Algunas personas lo sienten como una indigestión, con ardor o sensación de plenitud en el pecho."
     },
     "signs": [
@@ -111,7 +111,7 @@
       "Dolor en el pecho que se extiende a los brazos, el cuello o la mandíbula.",
       "Dificultad grave para respirar, con jadeos, sensación de asfixia o imposibilidad de hablar",
       "Labios o piel pálidos, azulados o grises",
-      "La persona se desploma, no se despierta o no responde como siempre. Si no respira con normalidad, empieza de inmediato la reanimación cardiopulmonar (RCP)",
+      "La persona se desploma, no es posible despertarla o no responde con normalidad. Si no respira con normalidad, empiece de inmediato la reanimación cardiopulmonar (RCP)",
       "Falta de aire repentina, mayor de lo habitual",
       "Dolor en el pecho con náuseas o vómitos.",
       "Dolor en el pecho con latidos que se sienten muy rápidos, muy lentos, con saltos o como aleteos"
@@ -145,7 +145,7 @@
     },
     "signs": [
       "Un latido cardíaco irregular; Su pulso se siente desigual cuando lo revisa.",
-      "Palpitaciones: su corazón late con fuerza, se acelera, se acelera o salta latidos, durante unos segundos a unos minutos.",
+      "Palpitaciones: puede sentir que el corazón late con fuerza, se acelera, aletea o se salta latidos. Pueden durar desde unos segundos hasta unos minutos.",
       "Su frecuencia cardíaca puede superar los 100 latidos por minuto.",
       "Cansancio, dificultad para hacer ejercicio, dificultad para respirar, mareos o sensación de desmayo",
       "Algunas personas tienen dolor en el pecho u opresión en el pecho; otros no notan nada en absoluto"
@@ -183,15 +183,15 @@
       "low-back-pain": "El dolor se mueve hacia el abdomen y la espalda baja a medida que el desgarro se propaga."
     },
     "signs": [
-      "Dolor intenso y repentino, a menudo descrito como desgarro o desgarro.",
+      "Dolor intenso y repentino, a menudo descrito como un desgarro o como si algo se rasgara.",
       "El dolor suele estar detrás del esternón y también puede estar en la espalda, entre los omóplatos.",
       "El dolor se mueve a medida que el desgarro se extiende y puede alcanzar el cuello, los brazos, el vientre o la zona lumbar.",
-      "Es posible que se desmaye, se sienta mareado o le falte el aire, o tenga síntomas similares a los de un derrame cerebral; un médico puede encontrar que la presión arterial difiere entre el brazo izquierdo y el derecho",
+      "Es posible que se desmaye, se sienta mareado o le falte el aire, o tenga síntomas similares a los de un accidente cerebrovascular; un médico puede encontrar que la presión arterial difiere entre el brazo izquierdo y el derecho",
       "Más común en personas con presión arterial alta (más de 2/3 de los pacientes la padecen), personas de 40 a 70 años, hombres y personas con trastornos del tejido conectivo como el síndrome de Marfan."
     ],
     "redFlags": [
       "Dolor repentino y intenso como desgarro o como un cuchillo en el pecho o la espalda.",
-      "Dolor en el pecho o la espalda con desmayos, dificultad para respirar o síntomas similares a los de un derrame cerebral, como debilidad repentina o incapacidad para mover un brazo o una pierna."
+      "Dolor en el pecho o en la espalda acompañado de cualquiera de estas señales: desmayo, dificultad para respirar o síntomas de un accidente cerebrovascular, como debilidad repentina o incapacidad para mover un brazo o una pierna."
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -212,18 +212,18 @@
   "deep-vein-thrombosis": {
     "name": "Coágulo de sangre en la pierna (trombosis venosa profunda)",
     "symptomNotes": {
-      "leg-pain": "Dolor punzante en una pierna, generalmente en la pantorrilla.",
+      "leg-pain": "Dolor pulsátil en una pierna, generalmente en la pantorrilla.",
       "leg-swelling": "Hinchazón en la misma pierna; la piel sobre el área dolorosa se vuelve roja o más oscura",
       "red-swollen-skin": "La piel sobre el área dolorida está enrojecida o más oscura y cálida, y la misma pierna se hincha."
     },
     "signs": [
-      "Dolor punzante en una pierna (rara vez en ambas), generalmente en la pantorrilla o el muslo",
+      "Dolor pulsátil en una pierna (rara vez en ambas), generalmente en la pantorrilla o el muslo",
       "Hinchazón en la misma pierna.",
       "La piel alrededor del área dolorosa se vuelve roja, azulada o más oscura (más difícil de ver en pieles oscuras) y las venas se hinchan.",
       "Es más probable si usted: tiene más de 60 años, tiene sobrepeso, fuma, está en el hospital o recientemente tuvo una estadía en el hospital o una cirugía, ha estado en cama durante más de 3 días, viajó en avión, tren o automóvil durante más de 4 horas, está embarazada o dio a luz en las últimas 6 semanas, o toma píldoras anticonceptivas o terapia de reemplazo hormonal que contengan estrógeno."
     ],
     "redFlags": [
-      "Dificultad para respirar o dolor en el pecho junto con dolor e hinchazón en las piernas: es posible que el coágulo haya llegado a los pulmones (embolia pulmonar), lo que puede poner en peligro la vida"
+      "Dolor e hinchazón en una pierna, junto con dificultad para respirar o dolor en el pecho. Es posible que el coágulo haya llegado a los pulmones (embolia pulmonar), lo que puede poner en peligro la vida."
     ],
     "seeDoctorSoon": [
       "Cree que podría tener un coágulo de sangre en la pierna"
@@ -286,7 +286,7 @@
       "cough": "A menudo produce flema amarilla o verde.",
       "wheezing": "Su respiración puede sonar sibilante",
       "chest-pain": "Dolor en el pecho al inhalar o toser.",
-      "confusion": "Las personas mayores a menudo se confunden repentinamente"
+      "confusion": "Las personas mayores suelen presentar confusión repentina"
     },
     "signs": [
       "Tos, que a menudo produce flema amarilla o verde.",
@@ -335,8 +335,8 @@
       "Generalmente comienza en la niñez, pero puede comenzar a cualquier edad."
     ],
     "redFlags": [
-      "Empeora en cualquier momento durante un ataque de asma",
-      "No mejora después de usar el máximo de dosis del inhalador de alivio para un ataque (inhalador azul de alivio: 1 inhalación cada 30 a 60 segundos, hasta 10 inhalaciones. También puede seguir el plan de acción para el asma que le dio su médico)",
+      "Durante un ataque de asma, se siente peor en cualquier momento.",
+      "El inhalador de rescate no le alivia tras usarlo según las indicaciones de su médico o de su plan de acción para el asma. Si el ataque empeora, llame al número de emergencias sin esperar a alcanzar el máximo de inhalaciones.",
       "Tiene un ataque de asma y no lleva consigo el inhalador"
     ],
     "seeDoctorSoon": [
@@ -440,12 +440,12 @@
   "peptic-ulcer": {
     "name": "Úlcera péptica (úlcera de estómago o duodenal)",
     "symptomNotes": {
-      "epigastric-pain": "Un dolor ardiente, sordo o punzante; con úlcera duodenal a menudo duele con el estómago vacío y se alivia después de comer o tomar un antiácido",
+      "epigastric-pain": "Dolor con ardor, sordo o con una sensación que roe por dentro. Si hay una úlcera duodenal, suele doler con el estómago vacío y aliviarse al comer o tomar un antiácido.",
       "poor-sleep": "El dolor puede despertarlo por la noche.",
       "gi-bleeding": "Vomitar sangre o evacuar heces negras necesita atención médica de inmediato."
     },
     "signs": [
-      "Dolor en la parte superior del vientre, justo debajo del esternón; puede arder, ser sordo o roer y, a veces, se siente como hambre",
+      "Dolor en la parte alta del abdomen, justo debajo del esternón. Puede ser ardiente, sordo o sentirse como si algo royera por dentro. A veces se parece al hambre.",
       "Una úlcera duodenal suele empezar a doler alrededor de las 10 de la mañana y puede despertarlo por la noche; La leche, los alimentos o los antiácidos lo alivian, pero el dolor vuelve 2 o 3 horas después.",
       "También puede haber indigestión, acidez de estómago, hinchazón, náuseas o vómitos.",
       "Causas comunes: infección por la bacteria H. pylori y, a menudo, tomar analgésicos como el ibuprofeno; fumar y la edad avanzada también aumentan el riesgo"
@@ -493,7 +493,7 @@
     "signs": [
       "El dolor generalmente comienza alrededor del ombligo, luego de unas horas pasa al lado inferior derecho del abdomen y empeora.",
       "Caminar, toser o presionar la parte inferior derecha del vientre hace que duela más; Subir las rodillas al pecho lo alivia un poco.",
-      "Cuando un médico presiona la parte inferior derecha del abdomen y luego lo suelta, el dolor de repente empeora mucho (sensibilidad de rebote)",
+      "Cuando un médico presiona la parte inferior derecha del abdomen y luego retira la mano, el dolor aumenta mucho de golpe (dolor de rebote)",
       "Náuseas, vómitos, pérdida de apetito, fiebre y posiblemente estreñimiento o diarrea.",
       "En mujeres embarazadas, niños y personas mayores, el dolor puede ser más leve, aparecer más lentamente o estar en un lugar inusual; las personas mayores pueden repentinamente sentirse confundidas"
     ],
@@ -530,8 +530,8 @@
       "jaundice": "A veces la piel y el blanco de los ojos se vuelven amarillos."
     },
     "signs": [
-      "Ataque de cálculos biliares: dolor intenso y constante en la mitad de la parte superior del abdomen o debajo de las costillas de la derecha, que dura más de 1/2 hora y hasta varias horas, a menudo con náuseas y vómitos.",
-      "Colecistitis aguda (vesícula biliar inflamada): dolor repentino y agudo en la parte superior derecha del abdomen que se extiende hacia el hombro derecho y no desaparece en unas pocas horas.",
+      "Ataque de cálculos biliares: dolor intenso y constante en el centro de la parte superior del abdomen o debajo de las costillas de la derecha, que dura más de 1/2 hora y hasta varias horas, a menudo con náuseas y vómitos.",
+      "Colecistitis aguda (vesícula biliar inflamada): dolor repentino y agudo en la parte superior derecha del abdomen que se extiende hacia el hombro derecho y no se alivia en unas pocas horas.",
       "El dolor empeora cuando se respira profundamente y la parte superior derecha del abdomen es muy dolorosa al tocarla.",
       "La colecistitis a menudo cursa con fiebre, sudoración y pérdida de apetito y, a veces, coloración amarillenta de la piel y la parte blanca de los ojos."
     ],
@@ -566,15 +566,15 @@
   "acute-pancreatitis": {
     "name": "Pancreatitis aguda",
     "symptomNotes": {
-      "epigastric-pain": "Dolor repentino, intenso, parecido a un cuchillo, que no desaparece; inclinarse hacia adelante o abrazar las rodillas lo mejora",
+      "epigastric-pain": "Dolor repentino, intenso, parecido a un cuchillo, que no se alivia; inclinarse hacia adelante o abrazar las rodillas lo mejora",
       "flank-pain": "El dolor puede extenderse a ambos lados del cuerpo.",
       "upper-back-pain": "El dolor puede extenderse a la espalda.",
       "luq-pain": "Dolor intenso y repentino que puede estar en un lado de la parte superior del abdomen y no cede"
     },
     "signs": [
-      "Dolor de vientre repentino y severo, como si lo cortaran con un cuchillo, que no desaparece; puede estar en el medio de la parte superior del abdomen, en un lado o en todo el abdomen",
+      "Dolor de vientre repentino y severo, como si lo cortaran con un cuchillo, que no se alivia; puede estar en el medio de la parte superior del abdomen, en un lado o en todo el abdomen",
       "El dolor puede extenderse a ambos lados del cuerpo y a la espalda.",
-      "Comer, moverse o acostarse lo empeora; inclinarse hacia adelante o abrazar las rodillas lo alivia",
+      "Comer, moverse o acostarse sin elevar el tronco empeora el dolor. Inclinarse hacia delante o abrazarse las rodillas lo alivia.",
       "Fiebre, náuseas, vómitos.",
       "Las causas más comunes son los cálculos biliares y el consumo excesivo de alcohol."
     ],
@@ -609,7 +609,7 @@
   "gerd": {
     "name": "Reflujo gastroesofágico (acidez, reflujo ácido)",
     "symptomNotes": {
-      "heartburn": "Ardor detrás del esternón y sabor amargo en la boca; peor después de comer, acostarse o inclinarse",
+      "heartburn": "Ardor detrás del esternón y sabor ácido en la boca; peor después de comer, acostarse o inclinarse",
       "cough": "Una tos que sigue regresando.",
       "sore-throat": "Una voz ronca",
       "bloating": "Eructos e hinchazón",
@@ -618,7 +618,7 @@
     },
     "signs": [
       "Una sensación de ardor en el medio del pecho, detrás del esternón (acidez de estómago)",
-      "Un sabor amargo en la boca, causado por el ácido del estómago que regresa.",
+      "Un sabor ácido en la boca, causado por el ácido del estómago que regresa.",
       "A menudo empeora después de comer, acostarse y agacharse.",
       "También puede tener tos o hipo recurrente, voz ronca, mal aliento, hinchazón o náuseas.",
       "El café, los tomates, el alcohol, el chocolate, las comidas grasas o picantes, además del sobrepeso, el tabaquismo, el embarazo, el estrés y algunos medicamentos pueden desencadenarlo o empeorarlo."
@@ -771,13 +771,13 @@
   "lumbar-disc-herniation": {
     "name": "Hernia discal lumbar (ciática)",
     "symptomNotes": {
-      "leg-pain": "Dolor agudo o ardiente en las nalgas y en la parte posterior de una pierna, que a menudo llega hasta el pie.",
+      "leg-pain": "Dolor agudo o ardiente en una nalga y por la parte posterior de la pierna del mismo lado, que a menudo llega hasta el pie.",
       "numbness": "Entumecimiento o hormigueo en la pierna o el pie",
       "weakness": "Debilidad en la pierna",
       "bladder-bowel-control": "Perder el control de la vejiga o los intestinos, o no poder vaciarlos, es una emergencia"
     },
     "signs": [
-      "El dolor suele aparecer en las nalgas y en la parte posterior de una pierna, llegando a menudo al pie y a los dedos de los pies.",
+      "El dolor suele aparecer en una nalga y por la parte posterior de la pierna del mismo lado, llegando a menudo al pie y a los dedos de los pies.",
       "El dolor que recorre la parte posterior de la pierna suele ser agudo o ardiente.",
       "Puede notar entumecimiento, hormigueo o debilidad en la pierna o el pie.",
       "Moverse, estornudar o toser puede hacer que duela más",
@@ -835,7 +835,7 @@
       "Nueva dificultad para caminar",
       "Perder el control de la vejiga o los intestinos.",
       "Manos que de repente se vuelven torpes, como no poder abrocharse los botones.",
-      "Signos de un derrame cerebral: un lado de la cara caído, incapacidad para levantar ambos brazos y mantenerlos en alto, o hablar arrastrando las palabras o confuso."
+      "Cualquiera de estas señales puede indicar un ictus: un lado de la cara se cae, un brazo no sube o se baja al intentar mantener ambos en alto, o el habla suena arrastrada o poco clara."
     ],
     "seeDoctorSoon": [
       "Dolor de cuello intenso y repentino o dolor que empeora rápidamente",
@@ -1061,7 +1061,7 @@
       "Dolor de espalda con fiebre, sensación de calor y escalofríos o malestar general",
       "Dolor de espalda que es repentino y severo, o que empeora rápidamente",
       "Pérdida de peso inexplicable, un bulto en la espalda o un cambio en la forma de la espalda.",
-      "Dolor que no desaparece con el reposo o empeora por la noche; dolor que empeora al estornudar, toser o defecar",
+      "Consulte si el dolor no se alivia con el reposo, si empeora por la noche o si aumenta al estornudar, toser o defecar.",
       "No mejora después de algunas semanas de cuidados en el hogar, o el dolor está en la parte superior de la espalda, entre los hombros, en lugar de en la parte baja de la espalda."
     ],
     "sources": [
@@ -1087,7 +1087,7 @@
     "signs": [
       "Dolor agudo en la parte delantera o lateral del pecho.",
       "Peor cuando mueve la parte superior del cuerpo, se acuesta o respira profundamente",
-      "Presionar la mitad del pecho o las costillas duele.",
+      "Duele al presionar el centro del pecho o las costillas.",
       "Puede durar desde unas pocas semanas hasta unos meses."
     ],
     "redFlags": [
@@ -1112,13 +1112,13 @@
   "migraine": {
     "name": "Migraña",
     "symptomNotes": {
-      "headache": "A menudo, un dolor punzante en un lado de la cabeza que empeora al moverse y que dura de 4 horas a 3 días; La luz y el sonido son difíciles de soportar.",
+      "headache": "A menudo, un dolor pulsátil en un lado de la cabeza que empeora al moverse y que dura de 4 horas a 3 días; La luz y el sonido son difíciles de soportar.",
       "blurred-vision": "Un ataque puede comenzar con una señal de advertencia (aura): líneas en zigzag o luces intermitentes.",
       "numbness": "El aura también puede ser entumecimiento o hormigueo.",
-      "vertigo": "Algunas personas tienen ataques giratorios relacionados con la migraña (migraña vestibular). Por lo general, no son un aura; El giro es parte del aura sólo en un tipo más raro de migraña."
+      "vertigo": "Algunas personas tienen episodios de vértigo, con sensación de que todo da vueltas, relacionados con la migraña (migraña vestibular). Por lo general, estos episodios no son un aura. El vértigo solo forma parte del aura en un tipo de migraña menos frecuente."
     },
     "signs": [
-      "Un dolor de cabeza punzante, que puede ser intenso, a menudo en un lado de la cabeza y peor al moverse.",
+      "Un dolor de cabeza pulsátil, que puede ser intenso, a menudo en un lado de la cabeza y peor al moverse.",
       "Un ataque suele durar de 4 horas a 3 días.",
       "Náuseas o vómitos y mucha sensibilidad a la luz y el sonido.",
       "Algunas personas reciben señales de advertencia (un aura) antes de un ataque: líneas en zigzag o luces intermitentes, entumecimiento o hormigueo, mareos o dificultad para hablar; el aura no suele durar más de 1 hora"
@@ -1128,7 +1128,7 @@
       "Dificultad para hablar o problemas con la memoria.",
       "Pérdida de la vista, visión borrosa o visión doble.",
       "Somnolencia o confusión",
-      "Una convulsión (ataque)",
+      "Una convulsión",
       "Fiebre alta con signos de meningitis, como rigidez en el cuello o sarpullido que no desaparece al presionar un vaso contra él.",
       "Debilidad o incapacidad para mover un brazo o una pierna, o un lado de la cara.",
       "Una lesión reciente en la cabeza"
@@ -1188,8 +1188,8 @@
     ],
     "seeDoctorSoon": [
       "Un dolor de cabeza intenso con dolor en la mandíbula al comer, visión borrosa o doble, o dolor en el cuero cabelludo.",
-      "Dolores de cabeza varias veces por semana, o fuertes dolores de cabeza, que los analgésicos y relajantes no ayudan",
-      "Dolor punzante en un lado de la cabeza o en la frente, o dolores de cabeza con náuseas, vómitos o sensibilidad a la luz y al sonido: puede ser migraña u otro tipo de dolor de cabeza."
+      "Dolores de cabeza varias veces por semana o dolores de cabeza intensos, en cualquiera de los dos casos sin alivio con analgésicos ni al relajarse.",
+      "Dolor pulsátil en un lado de la cabeza o en la frente, o dolor de cabeza acompañado de náuseas, vómitos o sensibilidad tanto a la luz como al sonido. Cualquiera de estas señales puede indicar migraña u otro tipo de dolor de cabeza."
     ],
     "sources": [
       {
@@ -1215,28 +1215,28 @@
     }
   },
   "stroke": {
-    "name": "Accidente cerebrovascular (ictus, derrame cerebral)",
+    "name": "Accidente cerebrovascular (ictus)",
     "symptomNotes": {
       "facial-droop": "Un lado de la cara cae; Es posible que la persona no pueda sonreír.",
-      "weakness": "Debilidad en un brazo o en un lado del cuerpo; la persona no puede levantar ambos brazos al mismo tiempo",
+      "weakness": "Debilidad en un brazo o en un lado del cuerpo. Al intentar levantar los dos brazos a la vez, uno no sube.",
       "numbness": "Entumecimiento en un lado del cuerpo.",
       "slurred-speech": "Habla con dificultad o dificultad para encontrar palabras",
       "blurred-vision": "Visión borrosa o pérdida de la visión en uno o ambos ojos.",
       "dizziness": "Mareos o caídas",
       "headache": "Un dolor de cabeza severo",
-      "vertigo": "Giro repentino, pérdida del equilibrio o caída",
+      "vertigo": "Sensación repentina de que todo da vueltas, pérdida del equilibrio o caída",
       "difficulty-swallowing": "La deglución puede volverse difícil y la comida o la bebida pueden tragarse de manera incorrecta."
     },
     "signs": [
       "Cara: un lado de la cara está caído y es posible que la persona no pueda sonreír.",
-      "Brazos: la persona no puede levantar ambos brazos por completo y mantenerlos allí.",
+      "Brazos: al intentar levantar los dos, uno no sube del todo o se baja.",
       "Habla: habla arrastrada o que suena confusa",
       "Otros signos: debilidad o entumecimiento en un lado del cuerpo, visión borrosa o pérdida de la vista en uno o ambos ojos, dificultad para encontrar palabras.",
       "Otras señales son confusión, pérdida de memoria, mareos o caídas, dolor intenso de cabeza, náuseas o vómitos."
     ],
     "redFlags": [
       "Un lado de la cara cae y la persona no puede sonreír.",
-      "La persona no puede levantar ambos brazos y mantenerlos ahí.",
+      "Al intentar levantar ambos brazos y mantenerlos en alto, uno no sube o se baja.",
       "Habla arrastrada o confusa",
       "Señales de un accidente cerebrovascular en cualquier momento de las últimas 24 horas. Llame a emergencias aunque ya hayan desaparecido",
       "Pérdida repentina del equilibrio o dificultad para mantenerse de pie o caminar con estabilidad"
@@ -1332,7 +1332,7 @@
     },
     "signs": [
       "El dolor es donde estaba la erupción del herpes zóster; a menudo comienza mientras la erupción está presente o poco después de que sana, y en algunas personas semanas o meses después",
-      "Dolor doloroso, ardor o agudo, que puede ser constante o ir y venir",
+      "Molestia de fondo, dolor con ardor o dolor agudo. Puede ser constante o aparecer y desaparecer.",
       "La piel es muy sensible al dolor: un ligero toque, una presión o el calor y el frío pueden doler; también puede picar o sentirse entumecido",
       "Por lo general, mejora lentamente, desde unos pocos meses hasta más de un año.",
       "Más probable si el herpes zóster era grave o la erupción cubría un área grande, y en personas mayores y personas con diabetes o un sistema inmunológico debilitado."
@@ -1359,15 +1359,15 @@
   "carpal-tunnel-syndrome": {
     "name": "Síndrome del túnel carpiano",
     "symptomNotes": {
-      "numbness": "Entumecimiento u hormigueo en el pulgar, el índice y el dedo medio, peor por la noche y que se alivia al estrechar la mano.",
+      "numbness": "Entumecimiento u hormigueo en el pulgar, el índice y el dedo medio, peor por la noche y que se alivia al sacudir la mano.",
       "arm-hand-pain": "Dolor en los dedos, la mano o el brazo.",
       "weakness": "Un pulgar débil y dificultad para agarrar",
       "poor-sleep": "Despertado por la noche por el entumecimiento"
     },
     "signs": [
       "Entumecimiento, hormigueo o hormigueo, principalmente en el pulgar, el índice, el medio y la mitad del dedo anular del lado del pulgar; También pueden doler los dedos, la mano o el brazo.",
-      "Peor por la noche: es posible que se despierte con ardor y entumecimiento, y al estrechar la mano, la sensación regresa.",
-      "Un pulgar débil y dificultad para agarrar; Con el tiempo, los músculos de la base del pulgar pueden debilitarse y agotarse.",
+      "Empeora por la noche. Puede despertarse con ardor y entumecimiento, y recuperar la sensibilidad al sacudir la mano.",
+      "Debilidad en el pulgar y dificultad para agarrar objetos. Con el tiempo, los músculos de la base del pulgar pueden debilitarse y atrofiarse (perder volumen).",
       "Es más probable si tiene sobrepeso o está embarazada, su trabajo o pasatiempos implican doblar repetidamente la muñeca o agarrarla con fuerza (como usar herramientas vibratorias), tiene artritis o diabetes, uno de sus padres, un hermano o una hermana la padece, o se ha lesionado la muñeca."
     ],
     "redFlags": [],
@@ -1392,7 +1392,7 @@
   "bppv": {
     "name": "Vértigo posicional (vértigo posicional paroxístico benigno, VPPB)",
     "symptomNotes": {
-      "vertigo": "Giros repentinos cuando se da vuelta, gira la cabeza, se agacha o mira hacia arriba, que duran de unos segundos a unos minutos cada vez."
+      "vertigo": "Sensación repentina de que todo da vueltas al darse la vuelta, girar la cabeza, agacharse o mirar hacia arriba. Dura de unos segundos a unos minutos cada vez."
     },
     "signs": [
       "Una sensación repentina de que usted o todo lo que le rodea está dando vueltas; en los casos malos no puede mantenerse firme",
@@ -1444,7 +1444,7 @@
       "La mayoría de las personas mejoran en 6 meses; algunos tardan más"
     ],
     "redFlags": [
-      "Un lado de la cara caído, incapacidad para levantar ambos brazos y mantenerlos allí, o dificultad para hablar: estos pueden ser signos de un derrame cerebral"
+      "Un lado de la cara se cae, un brazo no sube o se baja al intentar mantener ambos en alto, o el habla suena arrastrada. Cualquiera de estas señales puede indicar un ictus."
     ],
     "seeDoctorSoon": [
       "Consulte a un médico pronto si su rostro se debilita así; El tratamiento funciona mejor si comienza dentro de las 72 horas.",
@@ -1469,12 +1469,12 @@
     "name": "Diabetes tipo 2",
     "symptomNotes": {
       "frequent-urination": "Orinar más de lo habitual",
-      "itching": "Picazón alrededor de los genitales o aftas (infecciones por hongos) que siguen reapareciendo."
+      "itching": "Picazón alrededor de los genitales o candidiasis (infección por hongos) que reaparece."
     },
     "signs": [
       "Sentirse cansado todo el tiempo, orinar más de lo habitual y tener siempre sed",
       "Bajar de peso sin intentarlo",
-      "Visión borrosa, cortes y heridas que sanan lentamente, picazón alrededor del pene o la vagina, o aftas que siguen reapareciendo.",
+      "Puede haber visión borrosa, cortes y heridas que tardan en sanar, picazón alrededor del pene o la vagina, o candidiasis que reaparece.",
       "No todo el mundo presenta síntomas y pueden aparecer lentamente; se necesita una prueba de azúcar en la sangre para encontrarlo",
       "Mayor riesgo: personas de ascendencia china, sudasiática o africana mayores de 25 años, personas blancas mayores de 40 años, personas cuyos padres, hermanos o hermanas tienen diabetes tipo 2, personas con sobrepeso e inactivas, y personas con presión arterial alta."
     ],
@@ -1530,7 +1530,7 @@
     ],
     "redFlags": [
       "Fiebre, debilidad extrema e inquietud, con pulso muy rápido o latidos cardíacos irregulares (posiblemente una tormenta tiroidea)",
-      "Una persona con tiroides hiperactiva se confunde, tiene un cambio en el estado mental o cae en coma."
+      "Una persona con tiroides hiperactiva presenta confusión, tiene un cambio en su estado mental o entra en coma."
     ],
     "seeDoctorSoon": [
       "Tiene alguno de los síntomas o signos de tiroides hiperactiva mencionados anteriormente (puede ser útil anotar sus síntomas para mostrárselos al médico)."
@@ -1701,17 +1701,17 @@
     "name": "Glaucoma agudo de ángulo cerrado",
     "symptomNotes": {
       "eye-pain": "Dolor ocular intenso y repentino; el área alrededor del ojo duele al presionar",
-      "blurred-vision": "Anillos de colores del arco iris alrededor de las luces; la visión puede caer repentinamente"
+      "blurred-vision": "Anillos de colores del arco iris alrededor de las luces. La vista puede empeorar de golpe."
     },
     "signs": [
-      "Dolor ocular intenso y repentino y ojos rojos; el área alrededor del ojo duele al presionar",
-      "Visión borrosa y anillos de colores del arco iris alrededor de luces brillantes; la visión puede caer repentinamente",
+      "Dolor intenso y repentino en un ojo, con enrojecimiento. Al presionar alrededor de ese ojo, duele.",
+      "Visión borrosa y anillos de colores del arco iris alrededor de luces brillantes. La vista puede empeorar de golpe.",
       "Dolor de cabeza, náuseas y vómitos.",
       "Sin un tratamiento oportuno, un ataque agudo puede provocar una pérdida total de la visión en un plazo de 2 a 3 horas.",
       "El glaucoma crónico generalmente no causa síntomas y se detecta principalmente durante un examen ocular de rutina."
     ],
     "redFlags": [
-      "Dolor ocular repentino, ojos rojos, visión borrosa, anillos de arcoíris alrededor de las luces, dolor de cabeza o náuseas y vómitos; no conduzca hasta el hospital"
+      "Cualquiera de estas señales requiere atención urgente: dolor ocular repentino, un ojo rojo, visión borrosa, halos de colores alrededor de las luces, dolor de cabeza o náuseas con vómitos. No conduzca al hospital."
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -1746,7 +1746,7 @@
       "Sensibilidad a la luz",
       "Cambios en la visión, como ver líneas onduladas o luces intermitentes.",
       "Ojos muy rojos (uno o ambos)",
-      "Un bebé de menos de 30 días tiene los ojos rojos con secreción pegajosa"
+      "Un bebé de menos de 30 días tiene un ojo rojo con secreción pegajosa."
     ],
     "sources": [
       {
@@ -1836,7 +1836,7 @@
   "back-muscle-strain": {
     "name": "Distensión muscular de la espalda alta y media",
     "symptomNotes": {
-      "upper-back-pain": "Dolor entre los omóplatos o en la mitad de la espalda, a menudo con rigidez.",
+      "upper-back-pain": "Dolor entre los omóplatos o en el centro de la espalda, a menudo con rigidez.",
       "stiffness": "Espalda rígida con músculos tensos o espasmos."
     },
     "signs": [
@@ -1857,7 +1857,7 @@
       "Dolor de espalda que es repentino y severo, o que empeora rápidamente",
       "Dolor en la parte superior de la espalda entre los hombros: el dolor en este lugar debe ser controlado por un médico para detectar causas distintas a las musculares.",
       "Pérdida de peso inexplicable, un bulto en la espalda o un cambio en la forma de la espalda.",
-      "Dolor que no desaparece con el reposo o empeora por la noche; dolor que empeora al estornudar, toser o defecar",
+      "Consulte si el dolor no se alivia con el reposo, si empeora por la noche o si aumenta al estornudar, toser o defecar.",
       "No mejora después de algunas semanas de cuidados en el hogar, o el dolor le impide hacer las cosas cotidianas."
     ],
     "sources": [
@@ -1919,12 +1919,12 @@
   "osteoporotic-vertebral-fracture": {
     "name": "Fractura osteoporótica de columna (fractura por compresión vertebral)",
     "symptomNotes": {
-      "upper-back-pain": "Dolor en la mitad de la espalda que no mejora después de unas semanas.",
+      "upper-back-pain": "Dolor en el centro de la espalda que no mejora después de unas semanas.",
       "low-back-pain": "Dolor de espalda que no mejora después de unas semanas."
     },
     "signs": [
       "La osteoporosis vuelve los huesos frágiles, por lo que una caída o lesión menor puede romperlos; Este es a menudo el primer signo de osteoporosis.",
-      "Pequeñas roturas en los huesos de la columna pueden provocar dolor de espalda, espalda curvada o encorvada y acortamiento.",
+      "Las pequeñas fracturas de las vértebras pueden causar dolor de espalda, curvatura o encorvamiento de la espalda y pérdida de estatura.",
       "Muchas personas con osteoporosis no presentan síntomas.",
       "Es más probable en personas mayores, mujeres después de la menopausia, personas cuyos padres tenían osteoporosis, personas que toman tabletas de esteroides durante mucho tiempo, fumadores, bebedores empedernidos y personas con bajo peso o niveles bajos de calcio o vitamina D."
     ],
@@ -1935,7 +1935,7 @@
     "seeDoctorSoon": [
       "Una caída o lesión reciente y el dolor no mejora",
       "Dolor de espalda que no mejora después de algunas semanas.",
-      "Su columna se ha vuelto curvada, su postura encorvada o se ha acortado."
+      "La columna se le ha curvado, se le ha encorvado la postura o ha perdido estatura."
     ],
     "sources": [
       {
@@ -1962,7 +1962,7 @@
     },
     "signs": [
       "Dolor debido a un nervio lesionado o irritado entre las costillas, a menudo en una banda alrededor del pecho o el abdomen.",
-      "El dolor puede ser agudo, doloroso, ardiente, punzante o extendido a lo largo de la costilla; puede ser constante o ir y venir",
+      "Puede sentir un dolor agudo, una molestia de fondo, ardor, pinchazos o dolor que se extiende a lo largo de la costilla. Puede ser constante o ir y venir.",
       "Toser, estornudar, saltar y respirar lo empeoran.",
       "Causas comunes: cirugía de tórax, culebrilla, lesión, drenaje de tórax o cirugía de mama; El embarazo, un nervio atrapado, una infección o una inflamación también pueden causarlo.",
       "El dolor puede durar mucho tiempo después de que la causa original haya sanado."
@@ -1972,7 +1972,7 @@
     ],
     "seeDoctorSoon": [
       "Dolor en el pecho por primera vez: haga que un médico descarte primero problemas cardíacos y pulmonares",
-      "Un parche de sarpullido o ampollas en el lado doloroso: puede ser culebrilla y cuanto antes se vea, mejor"
+      "Una zona con sarpullido o ampollas en el lado que duele puede ser culebrilla. Cuanto antes lo valore un médico, mejor."
     ],
     "sources": [
       {
@@ -2033,7 +2033,7 @@
       "tailbone-pain": "Dolor y sensibilidad en la base de la columna, justo encima de las nalgas; peor al sentarse, sentarse o levantarse, inclinarse hacia adelante y defecar"
     },
     "signs": [
-      "El dolor suele ser sordo y doloroso, con dolores ocasionales agudos.",
+      "El dolor suele ser sordo y con una molestia de fondo, con episodios de dolor agudo.",
       "Sentarse, sentarse o ponerse de pie, inclinarse hacia adelante y defecar lo empeora; puede dificultar el sueño y la vida diaria",
       "Causas comunes: embarazo y parto, caída sobre el coxis, largos períodos de conducir o andar en bicicleta, mala postura, sobrepeso o bajo peso y una articulación demasiado floja o demasiado rígida; a veces no se encuentra la causa",
       "Puede mejorar después de algunas semanas, pero a veces dura más"
@@ -2059,7 +2059,7 @@
     "name": "Embolia pulmonar",
     "symptomNotes": {
       "shortness-of-breath": "Dificultad repentina para respirar",
-      "chest-pain": "Peor cuando respira",
+      "chest-pain": "Empeora al inspirar (al tomar aire)",
       "upper-back-pain": "Dolor de espalda superior",
       "cough": "Toser sangre",
       "palpitations": "Un latido muy rápido",
@@ -2127,7 +2127,7 @@
   "breast-pain": {
     "name": "Dolor de mama",
     "symptomNotes": {
-      "breast-pain": "Un dolor intenso, sordo o doloroso en uno o ambos senos, que a veces se extiende hasta la axila."
+      "breast-pain": "Sensación de pesadez, dolor sordo o molestia de fondo en uno o ambos senos. A veces se extiende hasta la axila."
     },
     "signs": [
       "El dolor de mama relacionado con la regla comienza hasta 2 semanas antes de la regla, empeora y desaparece cuando termina la regla; A menudo afecta a ambos senos y puede extenderse a la axila.",
@@ -2157,11 +2157,11 @@
   "subarachnoid-haemorrhage": {
     "name": "Hemorragia subaracnoidea",
     "symptomNotes": {
-      "headache": "Un dolor de cabeza repentino y extremadamente intenso que no desaparece (dolor de cabeza en trueno)",
+      "headache": "Un dolor de cabeza repentino y extremadamente intenso que no se alivia (dolor de cabeza en trueno)",
       "neck-pain": "Dolor de cuello",
       "stiffness": "Un cuello rígido",
       "confusion": "Confusión o somnolencia",
-      "facial-droop": "Un lado de la cara está débil o caído; no puedo sonreír",
+      "facial-droop": "Un lado de la cara está débil o caído. La persona no puede sonreír.",
       "slurred-speech": "Dificultad para hablar o encontrar palabras.",
       "weakness": "Debilidad en un brazo o un lado del cuerpo.",
       "blurred-vision": "Visión borrosa o pérdida de la visión en uno o ambos ojos."
@@ -2176,7 +2176,7 @@
     "redFlags": [
       "Un dolor de cabeza repentino y extremadamente doloroso que no desaparece.",
       "Un lado de la cara está débil o caído, o la persona no puede sonreír.",
-      "Debilidad o entumecimiento en un brazo o en un lado del cuerpo, o no puede levantar ambos brazos y mantenerlos en alto.",
+      "Debilidad o entumecimiento en un brazo o en un lado del cuerpo, o dificultad para levantar y mantener ambos brazos en alto porque uno no sube o se baja.",
       "Dificultad para hablar, confusión o problemas para encontrar palabras.",
       "Visión borrosa o pérdida de la visión en uno o ambos ojos."
     ],
@@ -2206,7 +2206,7 @@
       "La intoxicación alimentaria suele comenzar entre unas horas y unos días después de la comida y, en ocasiones, unas semanas después.",
       "Diarrea, náuseas o vómitos y, a veces, dolor abdominal, fiebre y malestar general.",
       "La diarrea suele desaparecer al cabo de 5 a 7 días y los vómitos al cabo de 1 o 2 días.",
-      "Beba muchos líquidos, en pequeños sorbos si se siente mal; Coma cuando pueda y evite los alimentos grasos o picantes al principio.",
+      "Beba abundantes líquidos, a sorbos pequeños si tiene náuseas. Coma cuando pueda y evite al principio los alimentos grasos o picantes.",
       "Se propaga fácilmente: lávese las manos con agua y jabón con frecuencia y no vaya al trabajo ni a la escuela hasta que no haya tenido diarrea ni vómitos durante 2 días."
     ],
     "redFlags": [
@@ -2222,7 +2222,7 @@
     ],
     "seeDoctorSoon": [
       "Sigue vomitando y no puede retener líquidos.",
-      "Diarrea con sangre o sangrado del fondo.",
+      "Diarrea con sangre o sangrado por el ano.",
       "Diarrea durante más de 7 días o vómitos durante más de 2 días.",
       "Signos de deshidratación que persisten después del uso de sobres de rehidratación oral",
       "Un niño menor de 5 años con signos de deshidratación, como menos pañales mojados",
@@ -2250,7 +2250,7 @@
   "constipation": {
     "name": "Estreñimiento",
     "symptomNotes": {
-      "constipation": "Menos de 3 deposiciones en una semana; caca seca, dura o grumosa que necesita ser colada",
+      "constipation": "Menos de 3 deposiciones por semana. Las heces pueden ser secas, duras o grumosas y requerir esfuerzo para expulsarlas.",
       "bloating": "Barriga hinchada",
       "lower-abdominal-pain": "Dolor de barriga",
       "nausea-vomiting": "Tener náuseas",
@@ -2411,7 +2411,7 @@
       "Vómitos repetidos",
       "Perder peso sin intentarlo o perder el apetito",
       "Hinchazón duradera o barriga hinchada.",
-      "Piel amarilla o blanco de los ojos.",
+      "Color amarillo en la piel o en la parte blanca de los ojos.",
       "Anemia por deficiencia de hierro",
       "Sensación de un bulto en la barriga."
     ],
@@ -2449,7 +2449,7 @@
       "Náuseas o vómitos, dolor en la parte alta del abdomen, diarrea o estreñimiento.",
       "Piel y parte blanca de los ojos amarilla, orina oscura, caca de color amarillo pálido o gris y picazón en la piel.",
       "Muchas personas, especialmente los niños, tienen síntomas leves o ninguno.",
-      "La hepatitis A se transmite a través de las heces: agua sucia, alimentos lavados o cultivados en agua sucia, alimentos manipulados por alguien con ellas o contacto cercano; Por lo general, desaparece por sí solo en un plazo de 3 a 6 meses.",
+      "La hepatitis A se transmite a través de las heces. Puede contraerse por agua contaminada, por alimentos lavados o cultivados con esa agua, por alimentos manipulados por una persona infectada o por contacto cercano. Suele resolverse por sí sola en un plazo de 3 a 6 meses.",
       "La hepatitis B se transmite a través de la sangre y los fluidos corporales: relaciones sexuales sin condón, agujas compartidas, equipo no esterilizado para tatuajes, perforaciones o tratamientos médicos, y de la madre al bebé al nacer; En los adultos, una nueva infección suele desaparecer en 1 a 3 meses y se denomina crónica si dura más de 6 meses.",
       "No beba alcohol mientras esté enfermo y consulte a un farmacéutico o médico antes de tomar analgésicos."
     ],
@@ -2504,7 +2504,7 @@
       "Confusión repentina"
     ],
     "seeDoctorSoon": [
-      "Dolor dentro o alrededor de la hernia, cuando no apareció repentina o severamente y el bulto aún vuelve a aparecer."
+      "Dolor dentro o alrededor de la hernia que no empezó de golpe ni con mucha intensidad, y el bulto todavía se puede empujar hacia dentro."
     ],
     "sources": [
       {
@@ -2535,7 +2535,7 @@
     "signs": [
       "El testículo se tuerce, provocando un dolor intenso y repentino en un testículo.",
       "Junto con el dolor de testículo puede tener náuseas, vómitos o dolor abdominal.",
-      "El dolor testicular que dura más de 1 hora o que no desaparece con el reposo debe tratarse como una posible torsión.",
+      "El dolor testicular que dura más de 1 hora o que no se alivia con el reposo debe tratarse como una posible torsión.",
       "Sin un tratamiento rápido el testículo puede perderse, así que acuda al hospital lo antes posible."
     ],
     "redFlags": [
@@ -2631,7 +2631,7 @@
       "Visión doble o pérdida de la visión en uno o ambos ojos.",
       "Síntomas parecidos a los de la gripe, cansancio, pérdida de peso sin intentarlo y mal humor.",
       "Algunas personas también presentan dolor y rigidez alrededor de los hombros, el cuello y las caderas (polimialgia reumática).",
-      "Sin un tratamiento rápido puede provocar ceguera o un derrame cerebral; Debido al riesgo para la vista, los médicos suelen comenzar a tomar esteroides antes de que se confirme el diagnóstico."
+      "Sin tratamiento rápido, puede causar ceguera o un accidente cerebrovascular. Por el riesgo para la vista, los médicos suelen iniciar el tratamiento con esteroides antes de confirmar el diagnóstico."
     ],
     "redFlags": [
       "Visión doble repentina o pérdida de la visión en uno o ambos ojos."
@@ -2721,7 +2721,7 @@
       "poor-sleep": "Acostarse sobre el lado doloroso duele y perturba el sueño."
     },
     "signs": [
-      "Dolor en la parte exterior de la cadera, que también se puede sentir en la parte exterior del muslo o en las nalgas.",
+      "Dolor en la parte exterior de la cadera, que también se puede sentir en la parte exterior del muslo o en la nalga del mismo lado.",
       "Acostarse sobre el lado dolorido, caminar, subir escaleras, pararse sobre una pierna por mucho tiempo, sentarse por mucho tiempo, levantarse de una silla o cruzar las piernas puede provocarlo.",
       "El punto dolorido duele cuando se presiona; el dolor suele ser un dolor sordo",
       "Solía llamarse bursitis trocantérea; Ahora se cree que se debe principalmente a la tensión repetida en los tendones de las nalgas que se unen al hueso externo de la cadera (tendinopatía glútea).",
@@ -2784,7 +2784,7 @@
     ],
     "redFlags": [
       "Escuchó un chasquido o un estallido cuando se lesionó y tuvo un dolor intenso y repentino en la parte posterior del talón o la pantorrilla (es posible que el tendón se haya desgarrado)",
-      "No puede caminar, ponerse de puntillas ni subir escaleras."
+      "No puede realizar alguna de estas acciones: caminar, ponerse de puntillas o subir escaleras."
     ],
     "seeDoctorSoon": [
       "Hinchazón y hematomas en la pantorrilla y el tobillo.",
@@ -2815,20 +2815,20 @@
     "name": "Quiste de Baker (quiste poplíteo)",
     "symptomNotes": {
       "knee-back-lump": "Un bulto suave detrás de la rodilla, más fácil de ver al estar de pie.",
-      "joint-pain": "Dolor y opresión en las rodillas o piernas, peor después de caminar.",
+      "joint-pain": "Dolor y tirantez en la rodilla o la pierna, que empeoran después de caminar.",
       "stiffness": "La rodilla está rígida y difícil de doblar.",
       "leg-swelling": "Si el quiste estalla, la pantorrilla puede volverse repentinamente más dolorosa e hinchada.",
       "knee-pain": "Dolor u opresión en la rodilla, con un bulto suave detrás de la rodilla"
     },
     "signs": [
       "Un bulto suave y lleno de líquido detrás de la rodilla, más fácil de ver cuando está de pie.",
-      "Dolor, opresión, rigidez o dolor en las rodillas o piernas; la rodilla es difícil de doblar y puede hacer clic; peor después de caminar",
+      "Dolor, tirantez, rigidez o molestia en la rodilla o la pierna. Puede costar doblar la rodilla y esta puede chasquear. Los síntomas empeoran después de caminar.",
       "En los adultos suele venir de otro problema de rodilla, como una lesión en la rodilla, artrosis, artritis reumatoide o gota; más común entre 35 y 70 años",
-      "Si el quiste estalla, el dolor y la hinchazón en las piernas son peores de lo habitual durante algunas semanas. Dolor e hinchazón repentinos y peores en la pantorrilla, con piel enrojecida o más oscura que se siente caliente, se parece mucho a un coágulo de sangre en la pierna (trombosis venosa profunda); Sólo un médico puede diferenciarlos.",
+      "Si el quiste se rompe, el dolor y la hinchazón de la pierna empeoran durante unas semanas. El empeoramiento repentino del dolor y la hinchazón en la pantorrilla, con piel enrojecida o más oscura y caliente al tacto, se parece mucho a un coágulo de sangre en la pierna (trombosis venosa profunda). Solo un médico puede distinguirlos.",
       "Puede desaparecer por sí solo o encogerse una vez que se trata el problema de la rodilla; la recuperación completa puede tardar meses o años"
     ],
     "redFlags": [
-      "Dificultad para respirar o dolor en el pecho junto con dolor e hinchazón en las piernas: es posible que un coágulo haya llegado a los pulmones (embolia pulmonar), lo que puede poner en peligro la vida"
+      "Dolor e hinchazón en una pierna, junto con dificultad para respirar o dolor en el pecho. Es posible que un coágulo haya llegado a los pulmones (embolia pulmonar), lo que puede poner en peligro la vida."
     ],
     "seeDoctorSoon": [
       "Dolor o hinchazón en la pierna que empeora repentinamente",
@@ -2863,7 +2863,7 @@
       "La parte posterior del muslo está sensible y aparecen hinchazón y hematomas a las pocas horas.",
       "Es difícil pararse o caminar con la pierna lesionada.",
       "Las lesiones leves mejoran en unos pocos días; los malos tardan semanas o meses, y varios meses después de la cirugía",
-      "Lo más probable es que no esté en forma, tenga los músculos cansados o se salte el calentamiento."
+      "La lesión es más probable si no está en forma, tiene los músculos cansados o se salta el calentamiento."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -2976,7 +2976,7 @@
     }
   },
   "cellulitis": {
-    "name": "Celulitis",
+    "name": "Celulitis infecciosa (infección de la piel)",
     "symptomNotes": {
       "red-swollen-skin": "Un parche de piel doloroso, caliente, hinchado y sensible, generalmente en la parte inferior de la pierna.",
       "fever": "Temperatura alta o escalofríos.",

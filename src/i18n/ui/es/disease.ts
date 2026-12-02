@@ -16,7 +16,7 @@ export const disease: Dict['disease'] = {
   signs: 'Otros datos',
   devices: 'Qué pueden mostrar los relojes y otros dispositivos',
   measuresDirectly: (devices) => `Lo mide: ${devices}`,
-  hintsOnly: (devices) => `Dan pistas para orientar la consulta: ${devices}`,
+  hintsOnly: (devices) => `Solo dan pistas, no permiten diagnosticar: ${devices}`,
   vitalBands: 'Ver los rangos de medición →',
   reading: 'Más información',
   msdConsumer: 'Manual MSD para el público general (en inglés)',

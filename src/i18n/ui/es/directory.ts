@@ -60,7 +60,7 @@ export const directory: Dict['directory'] = {
     },
     device: {
       label: 'Mediciones en casa',
-      hint: 'Un dispositivo de uso doméstico o un reloj pueden dar pistas sobre estas afecciones. Sus mediciones sirven de orientación.',
+      hint: 'Un dispositivo de uso doméstico o un reloj pueden dar pistas sobre estas afecciones. Una medición del dispositivo no equivale a un diagnóstico.',
       note: (direct: readonly string[], flags: readonly string[]) =>
         [direct.length ? `Lo mide: ${list(direct)}.` : '', flags.length ? `Solo orienta: ${list(flags)}.` : ''].filter(Boolean).join(' '),
       term: 'Ver los rangos',
