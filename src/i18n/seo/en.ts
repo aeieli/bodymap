@@ -173,7 +173,7 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
     return 'Vomiting blood or passing black stools can signal a bleeding ulcer. Get emergency care right away. Diverticulitis can cause blood in the stool.';
   }
   if (symptom.id === 'chest-pain') {
-    return 'Call 911 for sudden chest pain that does not go away or comes with trouble breathing. Chest pain can be a sign of a heart attack or another emergency.';
+    return 'If your chest hurts suddenly or the pain lasts, call 911. It can be a heart attack, aortic dissection or pulmonary embolism. See warning signs and tests.';
   }
   const causes = examples(diseases, 2);
   const leads = causes.map((cause) =>

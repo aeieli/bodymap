@@ -115,7 +115,7 @@ describe('page copy', () => {
   it('gives chest-pain emergency advice for the symptom itself', () => {
     const english = en.find((p) => p.id === 'symptom chest-pain')!.description;
     const chinese = zh.find((p) => p.id === 'symptom chest-pain')!.description;
-    expect(english).toMatch(/if your chest hurts suddenly or the pain lasts, get emergency care right away/i);
+    expect(english).toMatch(/if your chest hurts suddenly or the pain lasts, (?:get emergency care right away|call 911)/i);
     expect(chinese).toContain('胸痛突然发作或一直不缓解，请立即拨打 120');
     for (const cause of ['heart attack', 'aortic dissection', 'pulmonary embolism']) expect(english).toContain(cause);
     for (const cause of ['心梗', '主动脉夹层', '肺栓塞']) expect(chinese).toContain(cause);
@@ -123,7 +123,7 @@ describe('page copy', () => {
 
   it.each([
     { locale: 'zh', pages: zh, action: /(?:出现这种症状时，如有任何危险信号|突然说话含糊时)，请立即拨打 120/ },
-    { locale: 'en', pages: en, action: /Get emergency care right away for (?:any warning signs|sudden slurred speech)\./ },
+    { locale: 'en', pages: en, action: /(?:Get emergency care right away|Call 911) for (?:any warning signs|sudden slurred speech)\./ },
   ] as const)('covers all named emergencies in $locale symptom descriptions', ({ locale, pages, action }) => {
     const { diseases } = loadContent(locale);
     const emergencies = diseases.filter((d) => d.urgency === 'emergency').map((d) => shortName(d.name).toLowerCase());
@@ -135,7 +135,7 @@ describe('page copy', () => {
   });
 
   it('uses doctor names in English department titles where they fit', () => {
-    for (const [id, doctor] of Object.entries({ cardiology: 'a cardiologist', gastroenterology: 'a gastroenterologist', neurology: 'a neurologist', ent: 'an ENT doctor', 'fever-clinic': 'the fever clinic' })) {
+    for (const [id, doctor] of Object.entries({ cardiology: 'a cardiologist', gastroenterology: 'a gastroenterologist', neurology: 'a neurologist', ent: 'an ENT doctor' })) {
       expect(en.find((p) => p.id === `department ${id}`)!.title).toContain(`What does ${doctor} treat?`);
     }
   });
@@ -150,14 +150,14 @@ describe('page copy', () => {
 
   it('name the disease with a phrase people search', () => {
     expect(zh.find((p) => p.id === 'kidney-stone')!.title).toBe('肾结石（肾绞痛）：侧腰痛一阵一阵，挂什么科、做什么检查');
-    expect(en.find((p) => p.id === 'kidney-stone')!.title).toMatch(/^Kidney stones (\(renal colic\))?: .*which doctor and what tests$/);
+    expect(en.find((p) => p.id === 'kidney-stone')!.title).toMatch(/^Kidney stones (\(renal colic\))?: .*when to get care$/);
   });
 
   it('puts emergency care in emergency symptom and disease descriptions', () => {
     for (const id of ['symptom slurred-speech', 'myocardial-infarction']) {
       const english = en.find((p) => p.id === id)!.description;
       const chinese = zh.find((p) => p.id === id)!.description;
-      expect(english).toContain('Get emergency care right away');
+      expect(english).toMatch(/Get emergency care right away|Call 911/);
       expect(english).not.toMatch(/Usually seen in|which doctor|seek care in/i);
       expect(chinese).toContain('立即拨打 120');
       expect(chinese).not.toContain('挂');

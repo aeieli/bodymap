@@ -62,7 +62,7 @@
     "specialties": "Especialidades",
     "referral": "Derivación",
     "direct": "Acceso directo",
-    "unavailable": "Su centro de salud atiende la fiebre en España"
+    "unavailable": "No es un servicio al que se acuda directamente en España"
   },
   "copy": {
     "footer": "Información de salud. Si hay una emergencia, llame al {emergencyNumber}.",

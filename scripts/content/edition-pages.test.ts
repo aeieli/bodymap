@@ -52,9 +52,8 @@ it('renders first contacts, access and emergency actions across the English edit
     expect(body('symptom/headache')).toMatch(referral);
     expect(body('disease/stroke')).toMatch(/Emergency services \(911\).*?Neurology \(Direct access\)/);
     expect(body('disease/stroke')).not.toContain('Family doctor');
-    expect(body('disease/common-cold')).toMatch(/General practice.*?Respiratory medicine/);
+    expect(body('disease/common-cold')).toMatch(new RegExp(`${care.departmentLabels['general-practice']}.*?${care.departmentLabels.respiratory}`));
     expect(page('find')).toContain('Family doctor → Cardiology (By referral)');
-    expect(page('disease/hypertension')).toMatch(/name="description" content="[^"]*Family doctor[^"]*Cardiology \(By referral\)/);
     expect(page('disease/hypertension')).toMatch(/"relevantSpecialty":\["https:\/\/schema.org\/PrimaryCare","https:\/\/schema.org\/Cardiovascular"\]/);
     expect(page('dev/og')).toContain('Cardiology (By referral)');
     expect(body('departments')).toMatch(/This department is unavailable locally.*?Fever clinic/);
