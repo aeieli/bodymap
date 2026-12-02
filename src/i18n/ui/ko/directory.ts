@@ -43,7 +43,7 @@ export const directory: Dict['directory'] = {
     },
     department: {
       label: '진료과',
-      hint: '질환별로 동네 의원이나 병원에서 먼저 진료받을 곳을 확인하세요. 통증이 심하거나 응급 위험 신호가 있으면 즉시 119에 신고하거나 응급실로 가세요.',
+      hint: '질환별로 동네 의원이나 병원에서 먼저 진료받을 곳을 확인하세요. 갑자기 시작한 극심한 통증, 새 가슴 압박감, 심한 호흡곤란, 실신 또는 뇌졸중 신호가 있으면 즉시 119에 신고하세요. 응급 신호 없이 통증이 계속되면 의료기관에서 진료받으세요.',
       emergencyNote: '먼저 응급실에 가시면 상태에 따라 해당 전문과로 연계됩니다.',
     },
     pain: {
@@ -61,7 +61,7 @@ export const directory: Dict['directory'] = {
       label: '가정용 기기',
       hint: '가정용 측정기나 스마트워치로 단서를 얻을 수 있는 질환입니다. 기기 수치는 진단이 아닙니다.',
       note: (direct: readonly string[], flags: readonly string[]) =>
-        [direct.length ? `직접 측정: ${joinComma(direct)}.` : '', flags.length ? `알림·참고용: ${joinComma(flags)}.` : ''].filter(Boolean).join(' '),
+        [direct.length ? `직접 측정: ${joinComma(direct)}.` : '', flags.length ? `추정값·알림 등 참고용: ${joinComma(flags)}.` : ''].filter(Boolean).join(' '),
       term: '정상 범위 보기',
     },
     showAll: '전체 보기',
