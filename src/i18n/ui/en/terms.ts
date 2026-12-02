@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/en/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const terms: Dict['terms'] = {
@@ -72,31 +73,7 @@ export const terms: Dict['terms'] = {
     left: 'Other places',
     right: 'Other places',
   },
-  departments: {
-    emergency: 'Emergency department',
-    'fever-clinic': 'Fever clinic',
-    'general-practice': 'General practice',
-    cardiology: 'Cardiology',
-    respiratory: 'Respiratory medicine',
-    gastroenterology: 'Gastroenterology',
-    neurology: 'Neurology',
-    endocrinology: 'Endocrinology',
-    nephrology: 'Nephrology (kidneys)',
-    hematology: 'Hematology (blood)',
-    rheumatology: 'Rheumatology',
-    'general-surgery': 'General surgery',
-    'hepatobiliary-surgery': 'Liver and gallbladder surgery',
-    'vascular-surgery': 'Vascular surgery',
-    urology: 'Urology',
-    orthopedics: 'Orthopedics',
-    'spine-surgery': 'Spine surgery',
-    'pain-management': 'Pain clinic',
-    rehabilitation: 'Rehabilitation',
-    dermatology: 'Dermatology (skin)',
-    gynecology: 'Gynecology',
-    ophthalmology: 'Ophthalmology (eyes)',
-    ent: 'Ear, nose and throat (ENT)',
-  },
+  departments: care.departmentLabels,
   chapters: {
     'heart-vessels': 'Heart and blood vessels',
     'lungs-airways': 'Lungs and airways',
@@ -137,11 +114,7 @@ export const terms: Dict['terms'] = {
     high: 'High',
     critical: 'Dangerous',
   },
-  urgency: {
-    emergency: 'May need emergency care now',
-    soon: 'See a doctor soon',
-    routine: 'Book a normal appointment',
-  },
+  urgency: care.urgency,
   urgencyGroup: {
     emergency: 'May need emergency care now',
     soon: 'See a doctor within a day or two',

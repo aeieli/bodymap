@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/de/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 const list = new Intl.ListFormat('de');
@@ -13,7 +14,7 @@ export const directory: Dict['directory'] = {
   departments: {
     title: (n: number) => `${n} medizinische Fachabteilungen und was sie behandeln`,
     description: (n: number) => `Welche Fachabteilung ist zuständig? ${n} Fachabteilungen mit typischen Erkrankungen, Symptomen und Untersuchungen sowie Hinweisen für die Notaufnahme.`,
-    lede: 'Die Liste der Fachabteilungen und Fachrichtungen orientiert sich am Aufbau der Ambulanzen auf dem chinesischen Festland. Häufig kommen mehrere Fachabteilungen infrage. Auf jeder Seite steht, ob die Fachabteilung erste Wahl oder eine weitere Anlaufstelle ist.',
+    lede: care.copy.directoryIntro,
     hint: (shown: readonly string[], total: number) => `${total === 1 ? '1 Erkrankung' : `${total} Erkrankungen`}: ${shown.join(', ')}${total > shown.length ? ' und weitere' : ''}`,
   },
   exams: {
@@ -47,7 +48,7 @@ export const directory: Dict['directory'] = {
     urgency: {
       label: 'Dringlichkeit',
       hint: 'Dieselbe Erkrankung kann leicht oder schwer verlaufen. Je nach Verlauf ist eine andere Anlaufstelle zuständig. Achten Sie auf die Warnzeichen auf der jeweiligen Seite.',
-      emergencyNote: 'Rufen Sie bei Notfallzeichen 112 an oder gehen Sie direkt in die Notaufnahme.',
+      emergencyNote: `Rufen Sie bei Notfallzeichen ${care.emergencyNumber} an oder gehen Sie direkt in die Notaufnahme.`,
     },
     device: {
       label: 'Messungen zu Hause',

@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/ko/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 import { joinComma } from './josa';
 
@@ -15,7 +16,7 @@ export const directory: Dict['directory'] = {
     title: (n: number) => `병원 진료과 ${n}곳: 각 과에서 보는 흔한 질환`,
     description: (n: number) =>
       `어느 진료과에 가야 할지 모르겠다면 확인해 보세요. 병원 진료과 ${n}곳에서 다루는 흔한 질환, 주요 증상, 검사, 바로 응급실에 가야 하는 경우를 정리했습니다.`,
-    lede: '병원 진료과 목록입니다. 외래 분류는 중국 본토 병원의 체계를 바탕으로 하며 한국에서 널리 쓰이는 진료과 명칭으로 옮겼습니다. 한 질환도 여러 진료과에서 볼 수 있으며, 각 진료과 페이지에서 우선 방문 과인지 대안인지 안내합니다.',
+    lede: care.copy.directoryIntro,
     hint: (shown: readonly string[], total: number) =>
       `질환 ${total}개: ${joinComma(shown)}${total > shown.length ? ' 등' : ''}`,
   },
@@ -54,7 +55,7 @@ export const directory: Dict['directory'] = {
     urgency: {
       label: '응급도',
       hint: '같은 질환도 가볍게 지나가거나 위중할 수 있어 방문할 곳이 달라집니다. 각 질환 페이지의 응급 위험 신호를 기준으로 판단하세요.',
-      emergencyNote: '응급 위험 신호가 있다면 즉시 119에 신고하거나 응급실로 가세요.',
+      emergencyNote: `응급 위험 신호가 있다면 즉시 ${care.emergencyNumber}에 신고하거나 응급실로 가세요.`,
     },
     device: {
       label: '가정용 기기',

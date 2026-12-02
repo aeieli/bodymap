@@ -1,0 +1,67 @@
+{
+  "country": "España",
+  "emergencyNumber": "112",
+  "guidance": "Orientación para {country}",
+  "services": {
+    "family-doctor": {
+      "label": "Médico de familia",
+      "department": "general-practice"
+    },
+    "pharmacist": {
+      "label": "Farmacéutico"
+    },
+    "ambulance": {
+      "label": "Emergencias",
+      "department": "emergency",
+      "number": "emergency"
+    }
+  },
+  "departmentLabels": {
+    "emergency": "Urgencias",
+    "fever-clinic": "Consulta para pacientes con fiebre",
+    "general-practice": "Medicina general",
+    "cardiology": "Cardiología",
+    "respiratory": "Neumología",
+    "gastroenterology": "Gastroenterología",
+    "neurology": "Neurología",
+    "endocrinology": "Endocrinología",
+    "nephrology": "Nefrología (riñones)",
+    "hematology": "Hematología (sangre)",
+    "rheumatology": "Reumatología",
+    "general-surgery": "Cirugía general",
+    "hepatobiliary-surgery": "Cirugía de hígado y vesícula biliar",
+    "vascular-surgery": "Cirugía vascular",
+    "urology": "Urología",
+    "orthopedics": "Traumatología y ortopedia",
+    "spine-surgery": "Cirugía de columna",
+    "pain-management": "Clínica del dolor",
+    "rehabilitation": "Rehabilitación",
+    "dermatology": "Dermatología (piel)",
+    "gynecology": "Ginecología",
+    "ophthalmology": "Oftalmología (ojos)",
+    "ent": "Otorrinolaringología (oído, nariz y garganta)"
+  },
+  "unavailableDepartments": [],
+  "labels": {
+    "start": "A quién acudir primero",
+    "specialties": "Especialidades implicadas",
+    "referral": "Con derivación",
+    "direct": "Acceso directo",
+    "unavailable": "Este servicio no existe en el país"
+  },
+  "copy": {
+    "footer": "Información de salud, sin fines de diagnóstico. Si nota señales de alarma, llame de inmediato a emergencias ({emergencyNumber} en España, 911 en México y gran parte de América Latina).",
+    "urgentAction": "Vaya a urgencias de inmediato o llame a emergencias ({emergencyNumber} en España, 911 en México y gran parte de América Latina).",
+    "directoryIntro": "La lista refleja cómo se organizan las consultas externas en los hospitales de China continental. Varias especialidades pueden atender el mismo problema. Cada ficha indica si es la primera opción o una alternativa.",
+    "organization": {
+      "lead": "Seguimos la organización de los hospitales de China continental. ",
+      "text": "Las especialidades siguen la organización de las consultas externas de los hospitales de China continental y aparecen en el orden en que se suele acudir a ellas. Las pruebas también aparecen en el orden habitual. Cada ficha indica si puede hacer falta atención urgente de inmediato, una consulta en 1 o 2 días o una cita de rutina."
+    },
+    "routeHelp": "Las fichas de las enfermedades explican cuándo consultar, a quién acudir primero y qué especialistas pueden intervenir."
+  },
+  "urgency": {
+    "emergency": "Puede requerir atención urgente inmediata",
+    "soon": "Consulte pronto a un médico",
+    "routine": "Pida una cita de rutina"
+  }
+}

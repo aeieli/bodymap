@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/zh/care.json' with { type: 'json' };
 // The four-step finder at /find/. `client` reaches the page script as JSON: plain strings and {slot} templates only.
 export const finder = {
   title: '按症状查病：哪里痛、怎么痛，可能是什么病',
@@ -37,7 +38,7 @@ export const finder = {
   results: {
     heading: '可能和这些有关',
     order: '按和你的描述的符合程度排序 · 仅供了解，不是诊断',
-    alarm: '如果痛得剧烈、持续不缓解，或者出冷汗、晕倒、呼吸困难，不用往下看，直接去急诊或拨打 120。',
+    alarm: `如果痛得剧烈、持续不缓解，或者出冷汗、晕倒、呼吸困难，不用往下看，直接去急诊或拨打 ${care.emergencyNumber}。`,
     restartRegion: '从部位重新选',
     departments: '挂号科室',
     exams: '常做检查',
@@ -72,7 +73,7 @@ export const finder = {
     urgentArea: { head: '头和脖子', chest: '胸口', back: '背和腰', belly: '肚子' },
     urgentAt: '{area}突然开始、7 分以上的痛，可能是下面这些病，需要尽快排除：',
     urgentAnywhere: '突然开始、7 分以上的痛，可能是下面这些病，需要尽快排除：',
-    urgentAction: '现在就去医院急诊，或拨打 120。',
+    urgentAction: care.copy.urgentAction.replace('{emergencyNumber}', care.emergencyNumber),
     /** Added to the notice on the question step. */
     urgentNoWait: '不用先做完这里的步骤。',
     painJoin: '；',

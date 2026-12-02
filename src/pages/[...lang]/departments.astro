@@ -13,25 +13,30 @@ export const getStaticPaths = () => langParams();
 
 const { locale } = Astro.props as { locale: Locale };
 
-const { index } = loadContent(locale);
+const { index, care } = loadContent(locale);
 const { terms, site, directory } = ui(locale);
 const t = directory.departments;
 const crumbs = [{ name: site.links.departments, path: '/departments/' }];
-const entries = DEPARTMENT_IDS.map((id) => {
+const available = DEPARTMENT_IDS.filter((id) => !care.unavailableDepartments.includes(id));
+const entries = available.map((id) => {
   const diseases = byUrgency(index.byDepartment.get(id) ?? [], locale);
   const shown = diseases.slice(0, 3).map((d) => shortName(d.name));
-  return { href: `/department/${id}/`, label: terms.departments[id], hint: t.hint(shown, diseases.length) };
+  const routes = diseases.some((d) => d.care.distinctRoles) ? diseases.slice(0, 3).map((d) => `${shortName(d.name)} · ${d.care.steps.map((s) => s.label).join(' → ')}`).join(' / ') : undefined;
+  return { href: `/department/${id}/`, label: terms.departments[id], hint: routes ?? t.hint(shown, diseases.length) };
 });
 ---
 
 <Layout
-  title={t.title(DEPARTMENT_IDS.length)}
-  description={t.description(DEPARTMENT_IDS.length)}
+  title={t.title(available.length)}
+  description={t.description(available.length)}
   current="disease"
   crumbs={crumbs}
   schema={{ type: 'CollectionPage' }}
 >
   <IndexPage crumbs={crumbs} heading={site.links.departments} lede={t.lede}>
     <IndexGroup entries={entries} />
+    {care.unavailableDepartments.length > 0 && <IndexGroup title={care.labels.unavailable} entries={care.unavailableDepartments.map((id) => ({
+      href: `/department/${id}/`, label: care.departmentLabels[id], hint: care.labels.unavailable,
+    }))} />}
   </IndexPage>
 </Layout>

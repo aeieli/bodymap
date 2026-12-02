@@ -12,14 +12,14 @@ export const getStaticPaths = () => langParams();
 
 const { locale } = Astro.props as { locale: Locale };
 
-const { diseases, symptoms, exams, painTypes, vitals } = loadContent(locale);
+const { diseases, symptoms, exams, painTypes, vitals, care } = loadContent(locale);
 const { site, about: t, credits } = ui(locale);
 const crumbs = [{ name: site.links.about, path: '/about/' }];
 const reviewed = REVIEWS.size;
 const counts = {
   diseases: diseases.length,
   symptoms: symptoms.length,
-  departments: DEPARTMENT_IDS.length,
+  departments: DEPARTMENT_IDS.filter((id) => !care.unavailableDepartments.includes(id)).length,
   exams: exams.length,
   painTypes: painTypes.length,
   vitals: vitals.length,

@@ -5,7 +5,8 @@ import painTypesJson from '../content/pain-types.json';
 import symptomsJson from '../content/symptoms.json';
 import vitalsJson from '../content/vitals.json';
 import { CHAPTER_IDS } from './chapters';
-import { DEPARTMENT_IDS } from './departments';
+import zhCare from '../content/i18n/zh/care.json';
+import { CareProfileSchema, CareRouteSchema, resolveCare, type CareProfile } from './care';
 import { LANCINATE_FLASH_SEC } from './evaluate';
 import { confusableWith, PAIN_GROUPS } from './pain-groups';
 import { patternRegions } from './pattern-regions';
@@ -16,7 +17,6 @@ import {
   PAIN_LEVEL_MAX,
   REGION_IDS,
   SYMPTOM_GROUPS,
-  URGENCIES,
   type Disease,
   type DiseasePain,
   type Exam,
@@ -38,7 +38,7 @@ export const ChapterIdSchema = z.enum(CHAPTER_IDS, {
   error: (issue) => `Unknown chapter id ${JSON.stringify(issue.input)}`,
 });
 
-const SourceSchema = z.object({
+const SourceSchema = z.strictObject({
   title: text,
   url: z.url({ protocol: /^https$/ }),
 });
@@ -110,10 +110,6 @@ function msdUrl(edition: 'home' | 'professional') {
   return z.url({ protocol: /^https$/ }).startsWith(prefix, { error: `MSD link must start with ${prefix}` }).nullable();
 }
 
-export const DepartmentIdSchema = z.enum(DEPARTMENT_IDS, {
-  error: (issue) => `Unknown department id ${JSON.stringify(issue.input)}`,
-});
-
 export const SymptomSchema: z.ZodType<Symptom> = z.object({
   id,
   name: text,
@@ -153,8 +149,8 @@ const PainCourseShape = {
 
 export const DiseasePainSchema: z.ZodType<DiseasePain> = z.object({ painType: id, pattern: PatternSchema, ...PainCourseShape });
 
-export const DiseaseSchema: z.ZodType<Disease> = z
-  .object({
+const diseaseSchema = (profile: CareProfile) => z
+  .strictObject({
     id,
     name: text,
     en: text,
@@ -162,14 +158,14 @@ export const DiseaseSchema: z.ZodType<Disease> = z
     chapter: ChapterIdSchema,
     sex: z.enum(SEXES).optional(),
     regions: z.array(RegionIdSchema).min(1),
-    symptoms: z.array(z.object({ symptom: id, note: text.optional() })).min(1),
+    symptoms: z.array(z.strictObject({ symptom: id })).min(1),
+    symptomNotes: z.record(id, text),
     signs: z.array(text),
     pain: z.array(DiseasePainSchema),
     course: z.object(PainCourseShape).optional(),
     vitals: z.array(id),
-    urgency: z.enum(URGENCIES),
-    departments: z.array(DepartmentIdSchema).min(1),
-    exams: z.array(id).min(1),
+    careRoute: CareRouteSchema,
+    exams: z.array(id),
     redFlags: z.array(text),
     seeDoctorSoon: z.array(text),
     sources: z.array(SourceSchema).min(1),
@@ -177,15 +173,10 @@ export const DiseaseSchema: z.ZodType<Disease> = z
     review: z.array(text),
   })
   .superRefine((disease, ctx) => {
-    const emergencyFirst = disease.departments[0] === 'emergency';
-    if (emergencyFirst !== (disease.urgency === 'emergency')) {
-      ctx.addIssue({
-        code: 'custom',
-        path: ['departments', 0],
-        message: `urgency "${disease.urgency}" ${emergencyFirst ? 'must not' : 'must'} send people to the emergency department first`,
-      });
+    for (const key of Object.keys(disease.symptomNotes)) {
+      if (!disease.symptoms.some((s) => s.symptom === key)) ctx.addIssue({ code: 'custom', path: ['symptomNotes', key], message: 'Unknown linked symptom' });
     }
-    if (disease.urgency === 'emergency' && disease.redFlags.length === 0) {
+    if (disease.careRoute.urgency === 'emergency' && disease.redFlags.length === 0) {
       ctx.addIssue({ code: 'custom', path: ['redFlags'], message: 'an emergency disease needs red flags' });
     }
     if (disease.pain.length === 0 && !disease.course) {
@@ -202,21 +193,45 @@ export const DiseaseSchema: z.ZodType<Disease> = z
         }
       }
     });
+  })
+  .transform(({ symptomNotes, ...disease }, ctx): Disease => {
+    try {
+      return { ...disease, symptoms: disease.symptoms.map(({ symptom }) => ({ symptom, note: symptomNotes[symptom] })), ...resolveCare(disease.careRoute, profile) };
+    } catch (error) {
+      ctx.addIssue({ code: 'custom', path: ['careRoute'], message: String(error) });
+      return z.NEVER;
+    }
   });
 
-export const VitalSchema: z.ZodType<Vital> = z.object({
+const pressureLimits = z.strictObject({ min: z.number().optional(), below: z.number().optional() })
+  .refine(({ min, below }) => min !== undefined || below !== undefined, 'Provide a lower or upper limit')
+  .refine(({ min, below }) => min === undefined || below === undefined || min < below, 'Empty pressure interval');
+
+const bpThreshold = z.strictObject({
+  band: id,
+  match: z.enum(['any', 'all']),
+  systolic: pressureLimits.optional(),
+  diastolic: pressureLimits.optional(),
+  showSplit: z.boolean().optional(),
+}).refine((t) => t.systolic !== undefined || t.diastolic !== undefined, 'A BP threshold needs at least one limit');
+
+export const VitalSchema = z.strictObject({
   id,
   name: text,
   en: text,
   unit: text,
+  secondaryUnit: text.optional(),
+  seo: z.strictObject({ title: text.optional(), lead: text.optional(), description: text.optional() }).optional(),
+  bpRule: z.strictObject({ defaultBand: id, thresholds: z.array(bpThreshold) }).optional(),
   standard: text,
   bands: z
     .array(
-      z.object({
+      z.strictObject({
+        id,
         label: text,
         range: text,
         severity: z.enum(['low', 'normal', 'elevated', 'high', 'critical']),
-        usual: z.literal(true).optional(),
+        usual: z.boolean().optional(),
         feelings: z.array(text),
         regions: z.array(RegionIdSchema),
       }),
@@ -224,13 +239,25 @@ export const VitalSchema: z.ZodType<Vital> = z.object({
     .min(1),
   notes: z.array(text),
   devices: z.array(
-    z.object({ name: text, feature: text, measuresDirectly: z.boolean(), notes: text }),
+    z.strictObject({ name: text, feature: text, measuresDirectly: z.boolean(), notes: text }),
   ),
   sources: z.array(SourceSchema).min(1),
   review: z.array(text),
+}).superRefine((v, ctx) => {
+  reportDuplicateIds(v.bands, 'bands', ctx);
+  if ((v.id === 'blood-pressure') !== Boolean(v.bpRule)) {
+    ctx.addIssue({ code: 'custom', path: ['bpRule'], message: 'Only blood-pressure must have a BP rule' });
+  }
+  if (v.bpRule) {
+    const ids = new Set(v.bands.map((b) => b.id));
+    for (const ref of [v.bpRule.defaultBand, ...v.bpRule.thresholds.map((t) => t.band)]) {
+      if (ref && !ids.has(ref)) ctx.addIssue({ code: 'custom', path: ['bpRule'], message: `Unknown band id "${ref}"` });
+    }
+  }
 });
 
 export interface Content {
+  care: CareProfile;
   painTypes: readonly PainType[];
   symptoms: readonly Symptom[];
   exams: readonly Exam[];
@@ -248,12 +275,12 @@ function reportDuplicateIds(items: readonly { id: string }[], collection: string
   });
 }
 
-export const ContentSchema: z.ZodType<Content> = z
+const contentSchema = (profile: CareProfile) => z
   .object({
     painTypes: z.array(PainTypeSchema),
     symptoms: z.array(SymptomSchema),
     exams: z.array(ExamSchema),
-    diseases: z.array(DiseaseSchema),
+    diseases: z.array(diseaseSchema(profile)),
     vitals: z.array(VitalSchema),
   })
   .superRefine((content, ctx) => {
@@ -338,10 +365,10 @@ export const ContentSchema: z.ZodType<Content> = z
     });
   });
 
-export function parseContent(raw: unknown): Content {
-  const result = ContentSchema.safeParse(raw);
+export function parseContent(raw: unknown, care = CareProfileSchema.parse(zhCare)): Content {
+  const result = contentSchema(care).safeParse(raw);
   if (!result.success) throw new Error(`Invalid bodymap content:\n${z.prettifyError(result.error)}`);
-  return result.data;
+  return { ...result.data, care };
 }
 
 let base: Content | undefined;

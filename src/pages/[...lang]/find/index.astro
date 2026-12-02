@@ -10,6 +10,7 @@ import { REGIONS } from '../../../domain/regions';
 import { DURATIONS, ONSETS, PAIN_LEVEL_MAX } from '../../../domain/types';
 import { loadContent } from '../../../i18n/content';
 import { loadClipManifest } from '../../../lib/clips';
+import { finderCare } from '../../../lib/care';
 import { shortName } from '../../../lib/names';
 import { posterPoint } from '../../../lib/poster';
 
@@ -20,7 +21,7 @@ const { locale } = Astro.props as { locale: Locale };
 const t = ui(locale);
 const f = t.finder;
 const to = (path: string) => localePath(locale, path);
-const { diseases, painTypes, symptoms, exams, index } = loadContent(locale);
+const { diseases, painTypes, symptoms, exams, index, care } = loadContent(locale);
 const manifest = loadClipManifest();
 const pickable = painTypes.filter((p) => p.pickable !== undefined).sort((a, b) => a.pickable! - b.pickable!);
 const painById = new Map(painTypes.map((p) => [p.id, p]));
@@ -55,8 +56,9 @@ const finderData = {
   painTypes: Object.fromEntries(pickable.map((p) => [p.id, f.painCard(p.plain.card)])),
   symptoms: Object.fromEntries(symptomOrder.map((s) => [s.id, s.name])),
   symptomOrder: symptomOrder.map((s) => s.id),
-  departments: Object.fromEntries(diseases.map((d) => [d.id, d.departments.slice(0, 2).map((dep) => t.terms.departments[dep]).join(' · ')])),
+  departments: Object.fromEntries(diseases.map((d) => [d.id, finderCare(d)])),
   urgency: t.terms.urgency,
+  ...(diseases.some((d) => d.careRoute.timeframe) ? { timeframes: Object.fromEntries(diseases.filter((d) => d.careRoute.timeframe).map((d) => [d.id, d.care.timeframe])) } : {}),
   painLevel: t.terms.painLevel,
   duration: t.terms.duration,
   facingHeading: t.terms.facingHeading,
@@ -73,7 +75,7 @@ const results = diseases.map((disease) => {
   return {
     disease,
     why: f.why(disease.signs.slice(0, 2)),
-    departments: disease.departments.slice(0, 2).map((d) => t.terms.departments[d]).join(' · '),
+    departments: finderCare(disease),
     exams: f.exams(disease.exams.slice(0, 3).map((id) => examById.get(id)!.name)),
     painTags,
     symptomTags,
@@ -422,7 +424,7 @@ const posters = manifest?.body ?? null;
                   <div class="result-title">
                     <h3>{shortName(disease.name)}</h3>
                     <span class="pill" data-urgency={disease.urgency}>
-                      {t.terms.urgency[disease.urgency]}
+                      {disease.care.timeframe}
                     </span>
                   </div>
                   <span class="match" data-match />
@@ -434,7 +436,7 @@ const posters = manifest?.body ?? null;
                       <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M4 20V9l8-5 8 5v11H4z M10 20v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
                       </svg>
-                      {f.results.departments}
+                      {disease.care.distinctRoles ? care.labels.start : f.results.departments}
                     </span>
                     <span class="fact-dept">{departments}</span>
                   </div>

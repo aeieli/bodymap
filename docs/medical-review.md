@@ -35,7 +35,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：心血管内科
 - [ ] 常做检查（常先做的在前）：诊室和家庭血压测量、24 小时动态血压、心电图、血生化、尿常规
 
@@ -89,7 +89,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：心血管内科
 - [ ] 常做检查（常先做的在前）：心电图、运动负荷试验、心脏超声、冠状动脉 CTA、冠状动脉造影
 
@@ -148,7 +148,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：立即（拨打 120 或去急诊）
+- [ ] 紧急程度：可能要立即急诊
 - [ ] 挂号科室（按先后）：急诊科、心血管内科
 - [ ] 常做检查（常先做的在前）：心电图、肌钙蛋白、心脏超声、冠状动脉造影
 
@@ -195,7 +195,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：心血管内科
 - [ ] 常做检查（常先做的在前）：心电图、24 小时动态心电图、心脏超声、甲状腺功能
 
@@ -244,7 +244,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：立即（拨打 120 或去急诊）
+- [ ] 紧急程度：可能要立即急诊
 - [ ] 挂号科室（按先后）：急诊科、血管外科
 - [ ] 常做检查（常先做的在前）：心电图、胸片、主动脉 CTA、心脏超声
 
@@ -283,7 +283,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：血管外科
 - [ ] 常做检查（常先做的在前）：D-二聚体、下肢静脉超声
 
@@ -331,7 +331,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：风湿免疫科、眼科、神经内科
 - [ ] 常做检查（常先做的在前）：血沉和 C 反应蛋白、颞动脉超声、颞动脉活检
 
@@ -378,7 +378,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：全科医学科、呼吸内科、发热门诊
 - [ ] 常做检查（常先做的在前）：医生查体
 
@@ -427,7 +427,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：呼吸内科、发热门诊
 - [ ] 常做检查（常先做的在前）：医生查体、胸片、血常规、胸部 CT
 
@@ -475,7 +475,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：呼吸内科
 - [ ] 常做检查（常先做的在前）：肺功能检查、呼出气一氧化氮
 
@@ -518,7 +518,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：呼吸内科
 - [ ] 常做检查（常先做的在前）：肺功能检查、胸片、胸部 CT
 
@@ -566,7 +566,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：立即（拨打 120 或去急诊）
+- [ ] 紧急程度：可能要立即急诊
 - [ ] 挂号科室（按先后）：急诊科、呼吸内科
 - [ ] 常做检查（常先做的在前）：D-二聚体、肺动脉 CTA、心电图、胸片、下肢静脉超声
 
@@ -612,7 +612,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：消化内科
 - [ ] 常做检查（常先做的在前）：幽门螺杆菌呼气试验、胃镜
 
@@ -665,7 +665,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：消化内科
 - [ ] 常做检查（常先做的在前）：胃镜、幽门螺杆菌呼气试验
 
@@ -722,7 +722,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：立即（拨打 120 或去急诊）
+- [ ] 紧急程度：可能要立即急诊
 - [ ] 挂号科室（按先后）：急诊科、普外科
 - [ ] 常做检查（常先做的在前）：医生查体、腹部超声、腹部 CT、血常规
 
@@ -769,7 +769,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：消化内科
 - [ ] 常做检查（常先做的在前）：胃镜、24 小时食管 pH 监测
 
@@ -817,7 +817,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：消化内科
 - [ ] 常做检查（常先做的在前）：医生查体、血常规、大便常规和潜血、肠镜
 
@@ -863,7 +863,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：消化内科、全科医学科
 - [ ] 常做检查（常先做的在前）：医生查体、大便常规和潜血、血常规
 
@@ -923,7 +923,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：消化内科、全科医学科
 - [ ] 常做检查（常先做的在前）：医生查体、大便常规和潜血、肠镜
 
@@ -975,7 +975,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：消化内科、普外科、急诊科
 - [ ] 常做检查（常先做的在前）：血常规、腹部 CT、大便常规和潜血、肠镜
 
@@ -1025,7 +1025,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：消化内科
 - [ ] 常做检查（常先做的在前）：幽门螺杆菌呼气试验、胃镜
 
@@ -1081,7 +1081,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：普外科
 - [ ] 常做检查（常先做的在前）：医生查体
 
@@ -1138,7 +1138,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：立即（拨打 120 或去急诊）
+- [ ] 紧急程度：可能要立即急诊
 - [ ] 挂号科室（按先后）：急诊科、肝胆外科、消化内科
 - [ ] 常做检查（常先做的在前）：腹部超声、血常规、血生化、腹部 CT
 
@@ -1191,7 +1191,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：立即（拨打 120 或去急诊）
+- [ ] 紧急程度：可能要立即急诊
 - [ ] 挂号科室（按先后）：急诊科、消化内科、肝胆外科
 - [ ] 常做检查（常先做的在前）：血淀粉酶和脂肪酶、腹部超声、腹部 CT、血常规、血生化
 
@@ -1241,7 +1241,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：消化内科、全科医学科
 - [ ] 常做检查（常先做的在前）：血生化、肝炎病毒标志物、腹部超声
 
@@ -1303,7 +1303,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：泌尿外科、急诊科、肾内科
 - [ ] 常做检查（常先做的在前）：尿常规、泌尿系超声、泌尿系 CT 平扫
 
@@ -1348,7 +1348,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：泌尿外科、肾内科
 - [ ] 常做检查（常先做的在前）：尿常规、尿培养、泌尿系超声
 
@@ -1395,7 +1395,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：立即（拨打 120 或去急诊）
+- [ ] 紧急程度：可能要立即急诊
 - [ ] 挂号科室（按先后）：急诊科、泌尿外科
 - [ ] 常做检查（常先做的在前）：医生查体、阴囊超声
 
@@ -1446,7 +1446,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、脊柱外科、疼痛科
 - [ ] 常做检查（常先做的在前）：医生查体、腰椎 MRI、肌电图和神经传导检查
 
@@ -1501,7 +1501,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、脊柱外科、康复医学科
 - [ ] 常做检查（常先做的在前）：医生查体、颈椎或腰椎 X 光片、颈椎 MRI
 
@@ -1547,7 +1547,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、康复医学科、疼痛科
 - [ ] 常做检查（常先做的在前）：医生查体、关节 X 光片、肌骨超声
 
@@ -1587,7 +1587,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、风湿免疫科、康复医学科
 - [ ] 常做检查（常先做的在前）：医生查体、关节 X 光片
 
@@ -1633,7 +1633,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：风湿免疫科、内分泌科
 - [ ] 常做检查（常先做的在前）：血尿酸、关节穿刺抽液、肌骨超声、关节 X 光片
 
@@ -1675,7 +1675,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、康复医学科
 - [ ] 常做检查（常先做的在前）：医生查体、关节 X 光片
 
@@ -1713,7 +1713,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、康复医学科、疼痛科
 - [ ] 常做检查（常先做的在前）：医生查体
 
@@ -1749,7 +1749,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、康复医学科、疼痛科
 - [ ] 常做检查（常先做的在前）：医生查体
 
@@ -1798,7 +1798,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：全科医学科、心血管内科、骨科
 - [ ] 常做检查（常先做的在前）：医生查体、心电图、胸片
 
@@ -1838,7 +1838,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、康复医学科、疼痛科
 - [ ] 常做检查（常先做的在前）：医生查体
 
@@ -1896,7 +1896,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：风湿免疫科、骨科
 - [ ] 常做检查（常先做的在前）：医生查体、血沉和 C 反应蛋白、HLA-B27 基因检测、关节 X 光片、骶髂关节 MRI
 
@@ -1934,7 +1934,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：骨科、脊柱外科、内分泌科
 - [ ] 常做检查（常先做的在前）：颈椎或腰椎 X 光片、骨密度检查（双能 X 线）
 
@@ -1977,7 +1977,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、康复医学科、疼痛科
 - [ ] 常做检查（常先做的在前）：医生查体
 
@@ -2021,7 +2021,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、疼痛科、康复医学科
 - [ ] 常做检查（常先做的在前）：医生查体
 
@@ -2066,7 +2066,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、风湿免疫科、康复医学科
 - [ ] 常做检查（常先做的在前）：医生查体、关节 X 光片
 
@@ -2118,7 +2118,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、康复医学科、疼痛科
 - [ ] 常做检查（常先做的在前）：医生查体、肌骨超声
 
@@ -2169,7 +2169,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、康复医学科
 - [ ] 常做检查（常先做的在前）：医生查体、肌骨超声
 
@@ -2217,7 +2217,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、风湿免疫科
 - [ ] 常做检查（常先做的在前）：医生查体、肌骨超声、下肢静脉超声、关节 MRI
 
@@ -2260,7 +2260,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、康复医学科
 - [ ] 常做检查（常先做的在前）：医生查体、肌骨超声
 
@@ -2299,7 +2299,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、康复医学科
 - [ ] 常做检查（常先做的在前）：医生查体
 
@@ -2342,7 +2342,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、康复医学科、疼痛科
 - [ ] 常做检查（常先做的在前）：医生查体
 
@@ -2386,7 +2386,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：神经内科
 - [ ] 常做检查（常先做的在前）：医生查体、头颅 MRI
 
@@ -2441,7 +2441,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：神经内科
 - [ ] 常做检查（常先做的在前）：医生查体
 
@@ -2501,7 +2501,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：立即（拨打 120 或去急诊）
+- [ ] 紧急程度：可能要立即急诊
 - [ ] 挂号科室（按先后）：急诊科、神经内科
 - [ ] 常做检查（常先做的在前）：头颅 CT、头颅 MRI、血糖和糖化血红蛋白、心电图
 
@@ -2541,7 +2541,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：神经内科、疼痛科
 - [ ] 常做检查（常先做的在前）：医生查体、头颅 MRI
 
@@ -2580,7 +2580,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：皮肤科、疼痛科
 - [ ] 常做检查（常先做的在前）：医生查体
 
@@ -2621,7 +2621,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：疼痛科、皮肤科
 - [ ] 常做检查（常先做的在前）：医生查体
 
@@ -2661,7 +2661,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：骨科、神经内科
 - [ ] 常做检查（常先做的在前）：医生查体、肌电图和神经传导检查、肌骨超声
 
@@ -2700,7 +2700,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：神经内科、耳鼻喉科
 - [ ] 常做检查（常先做的在前）：医生查体、头颅 MRI
 
@@ -2747,7 +2747,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：神经内科、疼痛科
 - [ ] 常做检查（常先做的在前）：医生查体、心电图
 
@@ -2795,7 +2795,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：立即（拨打 120 或去急诊）
+- [ ] 紧急程度：可能要立即急诊
 - [ ] 挂号科室（按先后）：急诊科、神经内科
 - [ ] 常做检查（常先做的在前）：头颅 CT、腰椎穿刺、头颈部 CTA
 
@@ -2839,7 +2839,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：神经内科
 - [ ] 常做检查（常先做的在前）：医生查体、头颅 MRI
 
@@ -2886,7 +2886,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：神经内科、疼痛科
 - [ ] 常做检查（常先做的在前）：医生查体
 
@@ -2925,7 +2925,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：内分泌科
 - [ ] 常做检查（常先做的在前）：血糖和糖化血红蛋白
 
@@ -2975,7 +2975,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：内分泌科
 - [ ] 常做检查（常先做的在前）：甲状腺功能、甲状腺超声、甲状腺摄碘率或核素扫描
 
@@ -3019,7 +3019,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：血液科、消化内科
 - [ ] 常做检查（常先做的在前）：血常规、铁蛋白和血清铁、大便常规和潜血、胃镜、肠镜
 
@@ -3066,7 +3066,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：立即（拨打 120 或去急诊）
+- [ ] 紧急程度：可能要立即急诊
 - [ ] 挂号科室（按先后）：急诊科、普外科
 - [ ] 常做检查（常先做的在前）：腹部超声、腹部 CT、血常规
 
@@ -3108,7 +3108,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：耳鼻喉科、神经内科
 - [ ] 常做检查（常先做的在前）：变位试验
 
@@ -3156,7 +3156,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：耳鼻喉科
 - [ ] 常做检查（常先做的在前）：耳镜检查
 
@@ -3206,7 +3206,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：耳鼻喉科、全科医学科、发热门诊
 - [ ] 常做检查（常先做的在前）：医生查体、咽拭子检测
 
@@ -3255,7 +3255,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：耳鼻喉科
 - [ ] 常做检查（常先做的在前）：医生查体、鼻内镜、鼻窦 CT
 
@@ -3303,7 +3303,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：立即（拨打 120 或去急诊）
+- [ ] 紧急程度：可能要立即急诊
 - [ ] 挂号科室（按先后）：急诊科、眼科
 - [ ] 常做检查（常先做的在前）：眼压测量、裂隙灯检查、房角镜检查
 
@@ -3338,7 +3338,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：眼科
 - [ ] 常做检查（常先做的在前）：医生查体、裂隙灯检查
 
@@ -3383,7 +3383,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：皮肤科、普外科
 - [ ] 常做检查（常先做的在前）：医生查体、血常规
 
@@ -3435,7 +3435,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：妇科
 - [ ] 常做检查（常先做的在前）：医生查体、妇科超声
 
@@ -3480,7 +3480,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：尽快（一两天内）
+- [ ] 紧急程度：尽快就医
 - [ ] 挂号科室（按先后）：普外科
 - [ ] 常做检查（常先做的在前）：医生查体、乳腺超声
 
@@ -3520,7 +3520,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：普外科
 - [ ] 常做检查（常先做的在前）：医生查体、乳腺超声
 
@@ -3567,7 +3567,7 @@
 
 **就诊**
 
-- [ ] 紧急程度：普通门诊
+- [ ] 紧急程度：门诊就医
 - [ ] 挂号科室（按先后）：呼吸内科、耳鼻喉科
 - [ ] 常做检查（常先做的在前）：睡眠呼吸监测
 
@@ -4266,6 +4266,10 @@
 ### 血压（`blood-pressure`）
 
 分段依据：分段依据：《中国高血压防治指南（2024 年修订版）》的诊室血压分级；低血压一档用美国心脏协会的常用界值，高血压急症按中国指南和美国心脏协会的共同说法。
+**血压判定规则**
+
+- [ ] {"defaultBand":"normal","thresholds":[{"band":"grade-3","match":"any","systolic":{"min":180},"diastolic":{"min":110},"showSplit":true},{"band":"grade-2","match":"any","systolic":{"min":160},"diastolic":{"min":100},"showSplit":true},{"band":"grade-1","match":"any","systolic":{"min":140},"diastolic":{"min":90},"showSplit":true},{"band":"high-normal","match":"any","systolic":{"min":120},"diastolic":{"min":80},"showSplit":true},{"band":"low","match":"any","systolic":{"below":90},"diastolic":{"below":60}}]}
+
 
 **分段与感受**
 
@@ -4575,9 +4579,22 @@
 
 ## English text (awaiting clinician review)
 
-The English pages show the text below, written from the Chinese above and the English sources each record lists. No clinician has reviewed it yet. Check each item against the Chinese item in the same place and against the sources; write corrections after the item. Translator notes on uncertain terms are in `docs/i18n.md`.
+The English pages show the text below, written from the Chinese above and the English sources each record lists. No clinician has reviewed it yet. Check country guidance against the sources for the US edition and shared concepts against the Chinese; write corrections after the item. Translator notes on uncertain terms are in `docs/i18n.md`.
 
 ### High blood pressure (hypertension) (`hypertension`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Cardiology
+
+**Tests in order**
+
+- [ ] Blood pressure checks at the clinic and at home
+- [ ] 24-hour ambulatory blood pressure monitoring
+- [ ] ECG (electrocardiogram)
+- [ ] Blood chemistry panel
+- [ ] Urinalysis (urine test)
 
 **Symptom notes**
 
@@ -4610,6 +4627,19 @@ The English pages show the text below, written from the Chinese above and the En
 - American Heart Association: Hypertensive crisis, when you should call 911 for high blood pressure: https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/hypertensive-crisis-when-you-should-call-911-for-high-blood-pressure
 
 ### Angina from coronary heart disease (`angina`)
+
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Cardiology
+
+**Tests in order**
+
+- [ ] ECG (electrocardiogram)
+- [ ] Exercise stress test
+- [ ] Echocardiogram (heart ultrasound)
+- [ ] Coronary CT angiogram (CTA)
+- [ ] Coronary angiogram
 
 **Symptom notes**
 
@@ -4649,6 +4679,18 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Heart attack (acute myocardial infarction) (`myocardial-infarction`)
 
+**Care**
+
+- [ ] May need emergency care now
+- [ ] Emergency department → Cardiology
+
+**Tests in order**
+
+- [ ] ECG (electrocardiogram)
+- [ ] Troponin
+- [ ] Echocardiogram (heart ultrasound)
+- [ ] Coronary angiogram
+
 **Symptom notes**
 
 - [ ] Chest pain: Feels like a heavy weight pressing on the center of the chest; worse and longer-lasting than angina, and not relieved by rest or nitroglycerin
@@ -4684,6 +4726,18 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Atrial fibrillation (AFib) (`atrial-fibrillation`)
 
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Cardiology
+
+**Tests in order**
+
+- [ ] ECG (electrocardiogram)
+- [ ] Holter monitor (24-hour ECG)
+- [ ] Echocardiogram (heart ultrasound)
+- [ ] Thyroid function tests
+
 **Symptom notes**
 
 - [ ] Heart palpitations: An irregular heartbeat, often more than 100 beats per minute
@@ -4717,6 +4771,18 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Aortic dissection (`aortic-dissection`)
 
+**Care**
+
+- [ ] May need emergency care now
+- [ ] Emergency department → Vascular surgery
+
+**Tests in order**
+
+- [ ] ECG (electrocardiogram)
+- [ ] Chest X-ray
+- [ ] Aortic CT angiogram (CTA)
+- [ ] Echocardiogram (heart ultrasound)
+
 **Symptom notes**
 
 - [ ] Chest pain: Sudden, severe tearing pain, usually behind the breastbone
@@ -4742,6 +4808,16 @@ The English pages show the text below, written from the Chinese above and the En
 - MedlinePlus: Aortic dissection: https://medlineplus.gov/ency/article/000181.htm
 
 ### Blood clot in the leg (deep vein thrombosis) (`deep-vein-thrombosis`)
+
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Vascular surgery
+
+**Tests in order**
+
+- [ ] D-dimer
+- [ ] Leg vein ultrasound
 
 **Symptom notes**
 
@@ -4771,6 +4847,15 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Common cold (upper respiratory tract infection) (`common-cold`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] General practice → Respiratory medicine → Fever clinic
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+
 **Symptom notes**
 
 - [ ] Sore throat: Sore throat, and your voice may go hoarse
@@ -4799,6 +4884,18 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Common Cold (Upper Respiratory Infection): https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold
 
 ### Pneumonia (`pneumonia`)
+
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Respiratory medicine → Fever clinic
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Chest X-ray
+- [ ] Complete blood count (CBC)
+- [ ] Chest CT scan
 
 **Symptom notes**
 
@@ -4837,6 +4934,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Asthma (`asthma`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Respiratory medicine
+
+**Tests in order**
+
+- [ ] Lung function test (spirometry)
+- [ ] FeNO test (exhaled nitric oxide)
+
 **Symptom notes**
 
 - [ ] Wheezing: Comes and goes, and may be worse at night and early in the morning
@@ -4866,6 +4973,17 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Asthma: https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma
 
 ### Chronic obstructive pulmonary disease (COPD) (`copd`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Respiratory medicine
+
+**Tests in order**
+
+- [ ] Lung function test (spirometry)
+- [ ] Chest X-ray
+- [ ] Chest CT scan
 
 **Symptom notes**
 
@@ -4898,6 +5016,16 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Chronic Obstructive Pulmonary Disease: https://www.msdmanuals.com/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd
 
 ### Gastritis (`gastritis`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Gastroenterology
+
+**Tests in order**
+
+- [ ] H. pylori breath test
+- [ ] Gastroscopy (upper endoscopy)
 
 **Symptom notes**
 
@@ -4932,6 +5060,16 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Gastritis: https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/gastritis
 
 ### Peptic ulcer (stomach or duodenal ulcer) (`peptic-ulcer`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Gastroenterology
+
+**Tests in order**
+
+- [ ] Gastroscopy (upper endoscopy)
+- [ ] H. pylori breath test
 
 **Symptom notes**
 
@@ -4971,6 +5109,18 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Acute appendicitis (`appendicitis`)
 
+**Care**
+
+- [ ] May need emergency care now
+- [ ] Emergency department → General surgery
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Abdominal ultrasound
+- [ ] Abdominal CT scan
+- [ ] Complete blood count (CBC)
+
 **Symptom notes**
 
 - [ ] Pain around the belly button: The pain often starts around the belly button
@@ -5001,6 +5151,18 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Appendicitis: https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis
 
 ### Gallstones and acute cholecystitis (`gallstones-cholecystitis`)
+
+**Care**
+
+- [ ] May need emergency care now
+- [ ] Emergency department → Liver and gallbladder surgery → Gastroenterology
+
+**Tests in order**
+
+- [ ] Abdominal ultrasound
+- [ ] Complete blood count (CBC)
+- [ ] Blood chemistry panel
+- [ ] Abdominal CT scan
 
 **Symptom notes**
 
@@ -5036,6 +5198,19 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Acute pancreatitis (`acute-pancreatitis`)
 
+**Care**
+
+- [ ] May need emergency care now
+- [ ] Emergency department → Gastroenterology → Liver and gallbladder surgery
+
+**Tests in order**
+
+- [ ] Blood amylase and lipase
+- [ ] Abdominal ultrasound
+- [ ] Abdominal CT scan
+- [ ] Complete blood count (CBC)
+- [ ] Blood chemistry panel
+
 **Symptom notes**
 
 - [ ] Stomach ache (upper abdominal pain): Sudden, severe, knife-like pain that does not ease; leaning forward or hugging your knees makes it better
@@ -5068,6 +5243,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Gastroesophageal reflux disease (heartburn, acid reflux) (`gerd`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Gastroenterology
+
+**Tests in order**
+
+- [ ] Gastroscopy (upper endoscopy)
+- [ ] 24-hour esophageal pH monitoring
+
 **Symptom notes**
 
 - [ ] Heartburn and acid reflux: Burning behind the breastbone and a sour taste in the mouth; worse after eating, lying down or bending over
@@ -5099,6 +5284,18 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Irritable bowel syndrome (`ibs`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Gastroenterology
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Complete blood count (CBC)
+- [ ] Stool test and fecal occult blood test
+- [ ] Colonoscopy
+
 **Symptom notes**
 
 - [ ] Lower abdominal pain: Usually in the lower belly; worse after eating and better after a bowel movement
@@ -5126,6 +5323,17 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Irritable Bowel Syndrome: https://www.msdmanuals.com/home/digestive-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs
 
 ### Kidney stones (renal colic) (`kidney-stone`)
+
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Urology → Emergency department → Nephrology (kidneys)
+
+**Tests in order**
+
+- [ ] Urinalysis (urine test)
+- [ ] Kidney and bladder ultrasound
+- [ ] Urinary tract CT without contrast
 
 **Symptom notes**
 
@@ -5160,6 +5368,17 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Urinary tract infection (cystitis, pyelonephritis) (`uti`)
 
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Urology → Nephrology (kidneys)
+
+**Tests in order**
+
+- [ ] Urinalysis (urine test)
+- [ ] Urine culture
+- [ ] Kidney and bladder ultrasound
+
 **Symptom notes**
 
 - [ ] Painful urination: Pain or burning when you pee
@@ -5193,6 +5412,17 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Bladder Infection: https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/bladder-infection
 
 ### Slipped disc in the lower back (sciatica) (`lumbar-disc-herniation`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Spine surgery → Pain clinic
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Lower back (lumbar spine) MRI
+- [ ] EMG and nerve conduction studies
 
 **Symptom notes**
 
@@ -5233,6 +5463,17 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Cervical spondylosis (`cervical-spondylosis`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Spine surgery → Rehabilitation
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Neck or lower back X-ray
+- [ ] Neck (cervical spine) MRI
+
 **Symptom notes**
 
 - [ ] Neck pain: Neck and shoulder pain or stiffness that comes and goes
@@ -5270,6 +5511,17 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Frozen shoulder (adhesive capsulitis) (`frozen-shoulder`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Rehabilitation → Pain clinic
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Joint X-ray
+- [ ] Musculoskeletal ultrasound
+
 **Symptom notes**
 
 - [ ] Shoulder pain: May be worse at night
@@ -5293,6 +5545,16 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Frozen shoulder: https://www.nhs.uk/conditions/frozen-shoulder/
 
 ### Knee osteoarthritis (`knee-osteoarthritis`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Rheumatology → Rehabilitation
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Joint X-ray
 
 **Symptom notes**
 
@@ -5325,6 +5587,18 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Osteoarthritis of the Knee: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa
 
 ### Gout (`gout`)
+
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Rheumatology → Endocrinology
+
+**Tests in order**
+
+- [ ] Blood uric acid
+- [ ] Joint aspiration (draining joint fluid)
+- [ ] Musculoskeletal ultrasound
+- [ ] Joint X-ray
 
 **Symptom notes**
 
@@ -5359,6 +5633,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Plantar fasciitis (`plantar-fasciitis`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Rehabilitation
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Joint X-ray
+
 **Symptom notes**
 
 - [ ] Foot pain: Pain in the heel and arch, worst when you first get out of bed in the morning or start walking after rest
@@ -5384,6 +5668,15 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Tennis elbow (lateral epicondylitis) (`tennis-elbow`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Rehabilitation → Pain clinic
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+
 **Symptom notes**
 
 - [ ] Arm or hand pain: Pain on the outside of the elbow, worse when lifting, gripping or twisting the wrist
@@ -5407,6 +5700,15 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Tennis Elbow (Lateral Epicondylitis): https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/lateral-epicondylitis
 
 ### Low back strain and non-specific low back pain (`low-back-strain`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Rehabilitation → Pain clinic
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
 
 **Symptom notes**
 
@@ -5442,6 +5744,17 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Costochondritis (`costochondritis`)
 
+**Care**
+
+- [ ] See a doctor soon
+- [ ] General practice → Cardiology → Orthopedics
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] ECG (electrocardiogram)
+- [ ] Chest X-ray
+
 **Symptom notes**
 
 - [ ] Chest pain: Sharp pain at the front or side of the chest; pressing beside the breastbone or on the ribs hurts, and it is worse with deep breaths and upper-body movement
@@ -5468,6 +5781,16 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Costochondritis: https://www.nhs.uk/conditions/costochondritis/
 
 ### Migraine (`migraine`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Neurology
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Brain MRI
 
 **Symptom notes**
 
@@ -5510,6 +5833,15 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Tension-type headache (`tension-headache`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Neurology
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+
 **Symptom notes**
 
 - [ ] Headache: Pain on both sides of the head, like a tight band around it; worse when the scalp is touched
@@ -5550,6 +5882,18 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Stroke (`stroke`)
 
+**Care**
+
+- [ ] May need emergency care now
+- [ ] Emergency department → Neurology
+
+**Tests in order**
+
+- [ ] Head CT scan
+- [ ] Brain MRI
+- [ ] Blood sugar and HbA1c
+- [ ] ECG (electrocardiogram)
+
 **Symptom notes**
 
 - [ ] Face drooping on one side: One side of the face droops; the person may not be able to smile
@@ -5586,6 +5930,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Trigeminal neuralgia (`trigeminal-neuralgia`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Neurology → Pain clinic
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Brain MRI
+
 **Symptom notes**
 
 - [ ] Face pain: Sudden, severe pain like an electric shock in the lower half of one side of the face, lasting a few seconds to 2 minutes; washing your face, eating, brushing your teeth or a breeze can set it off
@@ -5607,6 +5961,15 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Trigeminal Neuralgia: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/trigeminal-neuralgia
 
 ### Shingles (herpes zoster) (`herpes-zoster`)
+
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Dermatology (skin) → Pain clinic
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
 
 **Symptom notes**
 
@@ -5633,6 +5996,15 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Nerve pain after shingles (postherpetic neuralgia) (`postherpetic-neuralgia`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Pain clinic → Dermatology (skin)
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+
 **Symptom notes**
 
 - [ ] Painful band of skin on one side: Aching, burning or sharp pain where the rash was; even a light touch hurts
@@ -5656,6 +6028,17 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Postherpetic Neuralgia: https://www.msdmanuals.com/home/infections/herpesvirus-infections/postherpetic-neuralgia
 
 ### Carpal tunnel syndrome (`carpal-tunnel-syndrome`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Neurology
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] EMG and nerve conduction studies
+- [ ] Musculoskeletal ultrasound
 
 **Symptom notes**
 
@@ -5681,6 +6064,15 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Carpal Tunnel Syndrome: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome
 
 ### Positional vertigo (BPPV, benign paroxysmal positional vertigo) (`bppv`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Ear, nose and throat (ENT) → Neurology
+
+**Tests in order**
+
+- [ ] Positional test (Dix-Hallpike test)
 
 **Symptom notes**
 
@@ -5715,6 +6107,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Bell's palsy (facial neuritis) (`bells-palsy`)
 
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Neurology → Ear, nose and throat (ENT)
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Brain MRI
+
 **Symptom notes**
 
 - [ ] Face drooping on one side: One side of the face becomes weak or unable to move within a few days; the eye is hard to close
@@ -5745,6 +6147,15 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Bell Palsy: https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy
 
 ### Type 2 diabetes (`type-2-diabetes`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Endocrinology
+
+**Tests in order**
+
+- [ ] Blood sugar and HbA1c
 
 **Symptom notes**
 
@@ -5778,6 +6189,17 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Type 2 Diabetes: https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus
 
 ### Overactive thyroid (hyperthyroidism) (`hyperthyroidism`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Endocrinology
+
+**Tests in order**
+
+- [ ] Thyroid function tests
+- [ ] Thyroid ultrasound
+- [ ] Radioactive iodine uptake test or thyroid scan
 
 **Symptom notes**
 
@@ -5813,6 +6235,19 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Iron deficiency anemia (`iron-deficiency-anaemia`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Hematology (blood) → Gastroenterology
+
+**Tests in order**
+
+- [ ] Complete blood count (CBC)
+- [ ] Ferritin and serum iron
+- [ ] Stool test and fecal occult blood test
+- [ ] Gastroscopy (upper endoscopy)
+- [ ] Colonoscopy
+
 **Signs**
 
 - [ ] Tiredness, lack of energy, shortness of breath and palpitations
@@ -5830,6 +6265,15 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Iron Deficiency Anemia: https://www.msdmanuals.com/home/blood-disorders/anemia/iron-deficiency-anemia
 
 ### Middle ear infection (acute otitis media) (`acute-otitis-media`)
+
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Ear, nose and throat (ENT)
+
+**Tests in order**
+
+- [ ] Ear exam (otoscopy)
 
 **Symptom notes**
 
@@ -5863,6 +6307,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Acute tonsillitis (`tonsillitis`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Ear, nose and throat (ENT) → General practice → Fever clinic
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Throat swab
+
 **Symptom notes**
 
 - [ ] Sore throat: Red, swollen tonsils, possibly with spots of pus or white patches
@@ -5894,6 +6348,17 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Acute Tonsillitis: https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection
 
 ### Sinusitis (`sinusitis`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Ear, nose and throat (ENT)
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Nasal endoscopy
+- [ ] Sinus CT scan
 
 **Symptom notes**
 
@@ -5927,6 +6392,17 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Acute angle-closure glaucoma (`acute-angle-closure-glaucoma`)
 
+**Care**
+
+- [ ] May need emergency care now
+- [ ] Emergency department → Ophthalmology (eyes)
+
+**Tests in order**
+
+- [ ] Eye pressure test (tonometry)
+- [ ] Slit-lamp exam
+- [ ] Gonioscopy
+
 **Symptom notes**
 
 - [ ] Eye pain: Sudden severe eye pain; the area around the eye hurts to press
@@ -5950,6 +6426,16 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Glaucoma: https://www.msdmanuals.com/home/eye-disorders/glaucoma/glaucoma
 
 ### Pink eye (conjunctivitis) (`conjunctivitis`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Ophthalmology (eyes)
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Slit-lamp exam
 
 **Symptom notes**
 
@@ -5976,6 +6462,16 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Conjunctivitis (Pink Eye): https://www.msdmanuals.com/home/eye-disorders/conjunctival-and-scleral-disorders/infectious-conjunctivitis
 
 ### Period pain (dysmenorrhea) (`dysmenorrhea`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Gynecology
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Pelvic ultrasound
 
 **Symptom notes**
 
@@ -6005,6 +6501,15 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Obstructive sleep apnea (`obstructive-sleep-apnoea`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Respiratory medicine → Ear, nose and throat (ENT)
+
+**Tests in order**
+
+- [ ] Sleep study
+
 **Symptom notes**
 
 - [ ] Snoring and pauses in breathing during sleep: Very loud snoring; breathing stops and starts during sleep, with gasping or waking up choking
@@ -6030,6 +6535,15 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Sleep Apnea: https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea
 
 ### Upper and middle back muscle strain (`back-muscle-strain`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Rehabilitation → Pain clinic
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
 
 **Symptom notes**
 
@@ -6066,6 +6580,19 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Ankylosing spondylitis (axial spondyloarthritis) (`ankylosing-spondylitis`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Rheumatology → Orthopedics
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] ESR and C-reactive protein
+- [ ] HLA-B27 gene test
+- [ ] Joint X-ray
+- [ ] Sacroiliac joint MRI
+
 **Symptom notes**
 
 - [ ] Lower back pain: Worse in the morning and at night and may wake you; eases with exercise, not with rest
@@ -6100,6 +6627,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Osteoporotic spinal fracture (vertebral compression fracture) (`osteoporotic-vertebral-fracture`)
 
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Orthopedics → Spine surgery → Endocrinology
+
+**Tests in order**
+
+- [ ] Neck or lower back X-ray
+- [ ] Bone density scan (DEXA)
+
 **Symptom notes**
 
 - [ ] Upper back pain: Pain in the middle of the back that does not improve after a few weeks
@@ -6129,6 +6666,16 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Back pain: https://www.nhs.uk/conditions/back-pain/
 
 ### Intercostal neuralgia (`intercostal-neuralgia`)
+
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Neurology → Pain clinic
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] ECG (electrocardiogram)
 
 **Symptom notes**
 
@@ -6160,6 +6707,15 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Pulmonary embolism: https://www.nhs.uk/conditions/pulmonary-embolism/
 
 ### Acute stiff neck (acute torticollis) (`torticollis`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Rehabilitation → Pain clinic
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
 
 **Symptom notes**
 
@@ -6193,6 +6749,15 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Tailbone pain (coccydynia) (`coccydynia`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Pain clinic → Rehabilitation
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+
 **Symptom notes**
 
 - [ ] Tailbone pain: Pain and tenderness at the base of the spine, just above the buttocks; worse when sitting, sitting down or standing up, bending forward and pooing
@@ -6215,6 +6780,19 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Tailbone (coccyx) pain: https://www.nhs.uk/conditions/tailbone-coccyx-pain/
 
 ### Pulmonary embolism (`pulmonary-embolism`)
+
+**Care**
+
+- [ ] May need emergency care now
+- [ ] Emergency department → Respiratory medicine
+
+**Tests in order**
+
+- [ ] D-dimer
+- [ ] CT pulmonary angiogram (CTPA)
+- [ ] ECG (electrocardiogram)
+- [ ] Chest X-ray
+- [ ] Leg vein ultrasound
 
 **Symptom notes**
 
@@ -6248,6 +6826,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Mastitis (`mastitis`)
 
+**Care**
+
+- [ ] See a doctor soon
+- [ ] General surgery
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Breast ultrasound
+
 **Symptom notes**
 
 - [ ] Breast pain: A red, swollen, hot and painful area on one breast, sometimes a wedge-shaped lump; the pain may burn
@@ -6277,6 +6865,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Breast pain (`breast-pain`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] General surgery
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Breast ultrasound
+
 **Symptom notes**
 
 - [ ] Breast pain: A heavy, dull or aching pain in one or both breasts, sometimes spreading to the armpit
@@ -6301,6 +6899,17 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Breast pain: https://www.nhs.uk/conditions/breast-pain/
 
 ### Subarachnoid haemorrhage (`subarachnoid-haemorrhage`)
+
+**Care**
+
+- [ ] May need emergency care now
+- [ ] Emergency department → Neurology
+
+**Tests in order**
+
+- [ ] Head CT scan
+- [ ] Lumbar puncture
+- [ ] CT angiogram of the head and neck
 
 **Symptom notes**
 
@@ -6334,6 +6943,17 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Subarachnoid haemorrhage: https://www.nhs.uk/conditions/subarachnoid-haemorrhage/
 
 ### Gastroenteritis (stomach bug) (`gastroenteritis`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Gastroenterology → General practice
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Stool test and fecal occult blood test
+- [ ] Complete blood count (CBC)
 
 **Symptom notes**
 
@@ -6381,6 +7001,17 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Constipation (`constipation`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Gastroenterology → General practice
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Stool test and fecal occult blood test
+- [ ] Colonoscopy
+
 **Symptom notes**
 
 - [ ] Constipation: Fewer than 3 poos in a week; poo that is dry, hard or lumpy and needs straining
@@ -6417,6 +7048,18 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Constipation in Adults: https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults
 
 ### Diverticulitis (`diverticulitis`)
+
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Gastroenterology → General surgery → Emergency department
+
+**Tests in order**
+
+- [ ] Complete blood count (CBC)
+- [ ] Abdominal CT scan
+- [ ] Stool test and fecal occult blood test
+- [ ] Colonoscopy
 
 **Symptom notes**
 
@@ -6456,6 +7099,17 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Ruptured spleen (`ruptured-spleen`)
 
+**Care**
+
+- [ ] May need emergency care now
+- [ ] Emergency department → General surgery
+
+**Tests in order**
+
+- [ ] Abdominal ultrasound
+- [ ] Abdominal CT scan
+- [ ] Complete blood count (CBC)
+
 **Symptom notes**
 
 - [ ] Upper left belly pain: Pain behind the left ribs that hurts more when pressed
@@ -6490,6 +7144,16 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Spleen Injury: https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury
 
 ### Functional dyspepsia (indigestion) (`functional-dyspepsia`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Gastroenterology
+
+**Tests in order**
+
+- [ ] H. pylori breath test
+- [ ] Gastroscopy (upper endoscopy)
 
 **Symptom notes**
 
@@ -6534,6 +7198,17 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Acute viral hepatitis (`acute-hepatitis`)
 
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Gastroenterology → General practice
+
+**Tests in order**
+
+- [ ] Blood chemistry panel
+- [ ] Hepatitis virus blood tests
+- [ ] Abdominal ultrasound
+
 **Symptom notes**
 
 - [ ] Yellow skin or eyes (jaundice): Yellow skin and whites of the eyes
@@ -6568,6 +7243,15 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Overview of Acute Viral Hepatitis: https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis
 
 ### Inguinal hernia (`inguinal-hernia`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] General surgery
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
 
 **Symptom notes**
 
@@ -6605,6 +7289,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Testicular torsion (`testicular-torsion`)
 
+**Care**
+
+- [ ] May need emergency care now
+- [ ] Emergency department → Urology
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Scrotal ultrasound
+
 **Symptom notes**
 
 - [ ] Testicle pain: Sudden, severe pain in one testicle
@@ -6636,6 +7330,16 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Testicular Torsion: https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion
 
 ### Cluster headache (`cluster-headache`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Neurology
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Brain MRI
 
 **Symptom notes**
 
@@ -6679,6 +7383,17 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Giant cell arteritis (temporal arteritis) (`giant-cell-arteritis`)
 
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Rheumatology → Ophthalmology (eyes) → Neurology
+
+**Tests in order**
+
+- [ ] ESR and C-reactive protein
+- [ ] Temporal artery ultrasound
+- [ ] Temporal artery biopsy
+
 **Symptom notes**
 
 - [ ] Headache: Frequent, severe headaches; the temples or scalp are tender to touch
@@ -6713,6 +7428,16 @@ The English pages show the text below, written from the Chinese above and the En
 - MSD Manual Consumer Version: Giant Cell Arteritis: https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis
 
 ### Hip osteoarthritis (`hip-osteoarthritis`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Rheumatology → Rehabilitation
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Joint X-ray
 
 **Symptom notes**
 
@@ -6755,6 +7480,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Greater trochanteric pain syndrome (outer hip pain) (`greater-trochanteric-pain`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Rehabilitation → Pain clinic
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Musculoskeletal ultrasound
+
 **Symptom notes**
 
 - [ ] Hip pain: Pain on the outside of the hip, worse when lying on that side, climbing stairs, or after standing or sitting for long
@@ -6792,6 +7527,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Achilles tendinopathy (`achilles-tendinopathy`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Rehabilitation
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Musculoskeletal ultrasound
+
 **Symptom notes**
 
 - [ ] Foot pain: Pain at the back of the heel, worst on the first steps out of bed or after sitting
@@ -6828,6 +7573,18 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Baker's cyst (popliteal cyst) (`bakers-cyst`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Rheumatology
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Musculoskeletal ultrasound
+- [ ] Leg vein ultrasound
+- [ ] Joint MRI
+
 **Symptom notes**
 
 - [ ] Lump behind the knee: A soft lump behind the knee, easier to see when standing
@@ -6863,6 +7620,16 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Hamstring injury (`hamstring-injury`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Rehabilitation
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Musculoskeletal ultrasound
+
 **Symptom notes**
 
 - [ ] Leg pain: Sudden sharp pain at the back of the thigh during exercise
@@ -6892,6 +7659,15 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Shin splints (medial tibial stress syndrome) (`shin-splints`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Rehabilitation
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+
 **Symptom notes**
 
 - [ ] Leg pain: Pain along the front of the lower leg that is tender to touch, usually after running or similar exercise
@@ -6916,6 +7692,15 @@ The English pages show the text below, written from the Chinese above and the En
 
 ### Meralgia paraesthetica (trapped thigh nerve) (`meralgia-paraesthetica`)
 
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Neurology → Pain clinic
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+
 **Symptom notes**
 
 - [ ] Leg pain: A patch of numb, tingling, painful skin on the outer thigh, with edges you can trace with a finger
@@ -6933,6 +7718,15 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS Borders Right Decisions: Meralgia paraesthetica: https://rightdecisions.scot.nhs.uk/borders-ref-help-toolkit/neurology/nerve-entrapment-syndromes/meralgia-paraesthetica
 
 ### Repetitive strain injury (RSI) (`repetitive-strain-injury`)
+
+**Care**
+
+- [ ] Book a normal appointment
+- [ ] Orthopedics → Rehabilitation → Pain clinic
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
 
 **Symptom notes**
 
@@ -6957,6 +7751,16 @@ The English pages show the text below, written from the Chinese above and the En
 - NHS: Repetitive strain injury (RSI): https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/
 
 ### Cellulitis (`cellulitis`)
+
+**Care**
+
+- [ ] See a doctor soon
+- [ ] Dermatology (skin) → General surgery
+
+**Tests in order**
+
+- [ ] Physical exam by a doctor
+- [ ] Complete blood count (CBC)
 
 **Symptom notes**
 
@@ -7195,6 +7999,25 @@ Unit: mmHg. Standard: Bands follow the office blood pressure grades in China's 2
 - [ ] Grade 3 high blood pressure (severe): Systolic ≥ 180 and/or diastolic ≥ 110. Feels like: You may feel nothing, Headache, Tight chest, Nosebleed, Restlessness or agitation
 - [ ] Hypertensive emergency: A sudden, marked rise in blood pressure (usually systolic > 180 and/or diastolic > 120) together with the symptoms below. Feels like: Headache, Chest pain, Back pain, Shortness of breath, Numbness or weakness, Changes in vision, Difficulty speaking, Nausea and vomiting, Confusion or seizures
 
+**BP rule**
+
+- [ ] {"defaultBand":"normal","thresholds":[{"band":"grade-3","match":"any","systolic":{"min":180},"diastolic":{"min":110},"showSplit":true},{"band":"grade-2","match":"any","systolic":{"min":160},"diastolic":{"min":100},"showSplit":true},{"band":"grade-1","match":"any","systolic":{"min":140},"diastolic":{"min":90},"showSplit":true},{"band":"high-normal","match":"any","systolic":{"min":120},"diastolic":{"min":80},"showSplit":true},{"band":"low","match":"any","systolic":{"below":90},"diastolic":{"below":60}}]}
+
+**Sources**
+
+- Guidelines for the Prevention and Treatment of Hypertension in China (2024 Revision) (Chinese Journal of Hypertension 2024;32(7), slide version of the guideline): https://umed.oss-cn-hangzhou.aliyuncs.com/other/guideline_2024.pdf
+- Xinhua: Guidelines for the Prevention and Treatment of Hypertension in China (2024 Revision) officially released: https://www.news.cn/health/20240812/32ac2d4a596d4efa91f468040022103d/c.html
+- American Heart Association: Understanding Blood Pressure Readings: https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings
+- American Heart Association: Low Blood Pressure - When Blood Pressure Is Too Low: https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/low-blood-pressure-when-blood-pressure-is-too-low
+- MSD Manual Professional Edition: Orthostatic Hypotension: https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/orthostatic-hypotension
+- MSD Manual Consumer Version: High Blood Pressure: https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure
+- NHS: High blood pressure (hypertension): https://www.nhs.uk/conditions/high-blood-pressure/
+- Apple Support: Hypertension notifications on Apple Watch: https://support.apple.com/117296
+- Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
+- Apple (mainland China): Compare Apple Watch models: https://www.apple.com.cn/watch/compare/
+- Huawei: HUAWEI WATCH D2 wrist blood pressure monitor: https://consumer.huawei.com/cn/wearables/watch-d2/
+- Samsung US Support: Galaxy Watch blood pressure measurement: https://www.samsung.com/us/support/answer/ANS10010530/
+
 **Notes**
 
 - [ ] How China's guideline diagnoses high blood pressure: without blood pressure medicine, office readings of 140/90 or higher on 3 different days; or an average home reading of 135/85 or higher over 5–7 days in a row; or a 24-hour ambulatory average of 130/80 or higher (daytime 135/85 or higher, nighttime 120/70 or higher). Any of the three methods can be the basis for a diagnosis.
@@ -7228,6 +8051,14 @@ Unit: bpm. Standard: Bands follow the adult resting heart rate range from Medlin
 - [ ] Normal resting heart rate (adults): 60–100 at rest. Feels like: Usually nothing you can feel
 - [ ] Fast resting heart rate: Over 100 at rest. Feels like: A very fast heartbeat, which may come in bursts, A fluttering or pounding feeling in the chest, A strong pulse you can notice in the neck, Feeling weak or tired, Chest discomfort, Difficulty breathing, Dizziness, Sweating, Fainting or nearly fainting, Nausea
 
+**Sources**
+
+- MedlinePlus: Pulse: https://medlineplus.gov/ency/article/003399.htm
+- American Heart Association: Tachycardia - Fast Heart Rate: https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate
+- American Heart Association: Bradycardia - Slow Heart Rate: https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/bradycardia--slow-heart-rate
+- Apple Support: Heart health notifications on your Apple Watch: https://support.apple.com/en-us/120276
+- MedlinePlus: Pulse Oximetry: https://medlineplus.gov/lab-tests/pulse-oximetry/
+
 **Notes**
 
 - [ ] Rest for at least 10 minutes before you check your resting heart rate.
@@ -7252,6 +8083,15 @@ Unit: Rhythm result (sinus rhythm / AFib / inconclusive). Standard: Bands use th
 - [ ] Sinus rhythm (normal rhythm): Regular heartbeat, heart rate 50–100 bpm. Feels like: Usually nothing you can feel
 - [ ] Atrial fibrillation (AFib): Irregular heartbeat; the ECG app reports AFib. Feels like: Some people feel nothing at all, An irregular pulse, Sudden palpitations: a fast, fluttering or skipping heartbeat that lasts a few seconds to a few minutes, Heart rate over 100 bpm, Tiredness, finding exercise hard, Chest pain or tightness, Shortness of breath, Dizziness or feeling faint
 - [ ] AFib with emergency symptoms: A fast or irregular heartbeat together with any of the symptoms below. Feels like: Chest pain, Shortness of breath, Sweating, Nausea or vomiting, Fainting or dizziness, Severe headache, Weakness or numbness on one side of the body, Blurred vision or loss of vision, Confusion or difficulty speaking
+
+**Sources**
+
+- NHS: Atrial fibrillation: https://www.nhs.uk/conditions/atrial-fibrillation/
+- Apple Support: Take an ECG with the ECG app on Apple Watch: https://support.apple.com/en-us/120278
+- Apple Support: Heart health notifications on your Apple Watch: https://support.apple.com/en-us/120276
+- Apple Support: Track your AFib History with Apple Watch: https://support.apple.com/en-us/108375
+- Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
+- Apple (mainland China): Compare Apple Watch models: https://www.apple.com.cn/watch/compare/
 
 **Notes**
 
@@ -7278,6 +8118,13 @@ Unit: %. Standard: Bands follow the MedlinePlus pulse oximetry page (US National
 - [ ] Below the normal range: 93%–94%. Feels like: nothing
 - [ ] Normal: 95%–100%. Feels like: Usually nothing you can feel
 
+**Sources**
+
+- MedlinePlus: Pulse Oximetry: https://medlineplus.gov/lab-tests/pulse-oximetry/
+- Apple Support: How to use the Blood Oxygen app on Apple Watch: https://support.apple.com/en-us/120358
+- Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
+- Apple (mainland China): Compare Apple Watch models: https://www.apple.com.cn/watch/compare/
+
 **Notes**
 
 - [ ] For people with a lung condition such as COPD or pneumonia, or who live at high altitude, a level slightly below 95% may be acceptable. Go by the target your doctor gives you.
@@ -7301,6 +8148,15 @@ Unit: °C. Standard: Bands follow the fever grades by mouth (oral) temperature i
 - [ ] Moderate fever: Oral 38.1–39.0. Feels like: Your chest or back feels hotter than usual to touch, Feeling hot and cold, or shivering, Sweating, Hot, flushed skin
 - [ ] High fever: Oral 39.1–41.0. Feels like: Your chest or back feels hotter than usual to touch, Feeling hot and cold, or shivering, Sweating, Hot, flushed skin
 - [ ] Very high fever (hyperpyrexia): Oral > 41.0. Feels like: Your chest or back feels hotter than usual to touch, Hot, flushed skin
+
+**Sources**
+
+- Diagnostics (ed. Zhan Huakui): Fever (Zhangyue e-book): https://s.zhangyue.com/read?bid=13013882&cid=36
+- NHS: Hypothermia: https://www.nhs.uk/conditions/hypothermia/
+- NHS: High temperature (fever) in adults: https://www.nhs.uk/symptoms/fever-in-adults/
+- Apple Support: Track your nightly wrist temperature changes with Apple Watch: https://support.apple.com/en-us/102674
+- Apple Support: Track your overnight and daytime vitals with Apple Watch: https://support.apple.com/120142
+- Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
 
 **Notes**
 
@@ -7330,6 +8186,11 @@ Unit: mmol/L. Standard: Bands follow the Chinese Medical Association's Guideline
 - [ ] Diabetes: Fasting ≥ 7.0; or ≥ 11.1 two hours after a glucose drink; or a random reading ≥ 11.1 with typical symptoms. Feels like: Very thirsty, drinking a lot, Peeing a lot, Eating a lot, Losing weight for no clear reason, Blurred vision
 - [ ] High blood sugar crisis (diabetic ketoacidosis, hyperosmolar state): Markedly raised blood sugar (≥ 33.3 in the hyperosmolar state; in ketoacidosis, blood sugar is often ≥ 11.1 with raised ketones). Feels like: Poor appetite, Nausea and vomiting, Belly pain, Headache, Restlessness or irritability, Drowsiness, Deep, heavy breathing, with breath that smells of rotten apples, In severe cases, peeing less, dry skin and reduced consciousness
 
+**Sources**
+
+- Chinese Diabetes Society, Chinese Medical Association: Guideline for the Prevention and Treatment of Diabetes in China (2024 Edition) (Chinese Journal of Diabetes Mellitus 2025;17(1):16-139): https://files.sciconf.cn/master/50/33230/202501/20250120111901_47273.pdf
+- FDA: Do Not Use Smartwatches or Smart Rings to Measure Blood Glucose Levels (Safety Communication, 2024-02-21): https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication
+
 **Notes**
 
 - [ ] For people with diabetes who take glucose-lowering medicine, blood sugar below 3.9 counts as low blood sugar. The lower it goes and the faster it falls, the stronger the symptoms.
@@ -7357,6 +8218,13 @@ Unit: breaths per minute. Standard: Bands follow the adult resting breathing rat
 - [ ] Breathing too fast: Over 20 at rest. Feels like: Fast, shallow breathing
 - [ ] Fast breathing with danger signs: Fast breathing together with any of the following. Feels like: Blue or gray skin, nails, gums, lips or skin around the eyes, Chest pain, The chest pulls in with each breath, Fever, Breathing takes effort, You have never breathed this fast before, Symptoms getting worse
 
+**Sources**
+
+- MedlinePlus: Rapid shallow breathing: https://medlineplus.gov/ency/article/007198.htm
+- Cleveland Clinic: Bradypnea: https://my.clevelandclinic.org/health/symptoms/24832-bradypnea
+- Apple Support: Track your sleep with Apple Watch: https://support.apple.com/guide/watch/track-your-sleep-apd830528336/26/watchos/26
+- Apple Support: Track your overnight and daytime vitals with Apple Watch: https://support.apple.com/120142
+
 **Notes**
 
 - [ ] Fast, shallow breathing is common with asthma, pneumonia, COPD, heart failure, a blood clot in the lung (pulmonary embolism), and anxiety or panic. In diabetic ketoacidosis, breathing is fast and deep.
@@ -7376,6 +8244,11 @@ Unit: milliseconds (ms). Standard: No cutoffs for the population: HRV differs fr
 **Bands**
 
 - [ ] Compare with your own baseline: There is no single normal value; look at your own trend over time. Feels like: You cannot feel HRV itself
+
+**Sources**
+
+- Cleveland Clinic: Heart Rate Variability (HRV): https://my.clevelandclinic.org/health/symptoms/21773-heart-rate-variability-hrv
+- Apple Support: Track your overnight and daytime vitals with Apple Watch: https://support.apple.com/120142
 
 **Notes**
 
@@ -7400,6 +8273,13 @@ Unit: AHI, events per hour (how many times per hour of sleep your breathing stop
 - [ ] Moderate: AHI 15–30. Feels like: Loud snoring, Waking up choking or gasping, or a bed partner sees your breathing stop, Trouble staying asleep, Sleepy during the day, trouble concentrating, Sore throat, dry mouth or headache in the morning
 - [ ] Severe: AHI > 30. Feels like: Loud snoring, Waking up choking or gasping, or a bed partner sees your breathing stop, Trouble staying asleep, Sleepy during the day, trouble concentrating, Sore throat, dry mouth or headache in the morning
 
+**Sources**
+
+- MSD Manual Professional Version: Obstructive Sleep Apnea: https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea
+- Apple Support: Sleep apnoea notifications on Apple Watch: https://support.apple.com/en-gb/120031
+- Apple: watchOS Feature Availability: https://www.apple.com/watchos/feature-availability/
+- Apple (mainland China): Compare Apple Watch models: https://www.apple.com.cn/watch/compare/
+
 **Notes**
 
 - [ ] For someone with symptoms, an AHI of 5 or more is enough for a diagnosis. For someone without symptoms, the AHI must be 15 or more.
@@ -7422,6 +8302,11 @@ Unit: kg; BMI = weight (kg) ÷ height (m)². Standard: Bands follow the BMI cate
 - [ ] Normal weight: 18.5 ≤ BMI < 24.0. Feels like: Usually nothing you can feel
 - [ ] Overweight: 24.0 ≤ BMI < 28.0. Feels like: nothing
 - [ ] Obesity: BMI ≥ 28.0. Feels like: Shortness of breath, Difficulty moving around, Feeling very tired, Joint and back pain, Snoring, Low mood
+
+**Sources**
+
+- National Health Commission health standards site: standards on healthy weight management (including WS/T 428-2013 Criteria of Weight for Adults): https://wsbz.nhc.gov.cn/wsbzw/upload/news/0c786e8e45394fdb9e471f02bf48cbcc.pdf
+- NHS: Obesity: https://www.nhs.uk/conditions/obesity/
 
 **Notes**
 

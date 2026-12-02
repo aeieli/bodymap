@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/ko/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 import { joinComma } from './josa';
 
@@ -21,5 +22,5 @@ export const home: Dict['home'] = {
   vitalsLede: '혈압이 높으면 어떤 느낌이 들까요? 스마트워치로 알 수 있을까요?',
   offReading: (label, feelings) => `${label}: ${joinComma(feelings)}.`,
   device: (name, direct) => `${name}: ${direct ? '직접 측정 가능' : '알림만 제공(수치 표시 없음)'}`,
-  emergencyHeading: '찾아보지 말고 지금 바로 응급실에 가거나 119에 신고하세요',
+  emergencyHeading: `찾아보지 말고 지금 바로 응급실에 가거나 ${care.emergencyNumber}에 신고하세요`,
 };

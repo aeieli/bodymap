@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { COLLECTIONS, overlayFiles } from './content';
+import { COLLECTIONS, overlayFiles, type Collection } from './content';
 import { CONTENT_SOURCE_LOCALE, ENABLED_LOCALES, type Locale } from './locales';
 import exceptions from './medical-number-allowlist.json';
 
@@ -43,8 +43,21 @@ function withoutAll(want: readonly string[], have: readonly string[]): string[] 
   });
 }
 
+// Only these fields translate shared concepts. Country guidance, sources and search aliases are independent.
+const sharedFields: Record<Collection, readonly string[]> = {
+  diseases: ['name'],
+  symptoms: ['name'],
+  exams: ['name', 'plain'],
+  'pain-types': ['name', 'plain', 'definition', 'mechanism', 'variants'],
+  vitals: [],
+};
+function sharedText(collection: Collection, entry: unknown) {
+  const record = entry as Record<string, unknown>;
+  return new Map(sharedFields[collection].flatMap((key) => [...textFields(record?.[key], key)]));
+}
+
 // A translation may write a number the English spells out ("two weeks" -> "2週間"); it may not drop one.
-it('preserves the English medical numbers in each translated field and list item', () => {
+it('preserves the English medical numbers in shared translated fields', () => {
   const english = overlayFiles(referenceLocale);
   const differences: string[] = [];
   const translations = ENABLED_LOCALES.filter((code) => code !== CONTENT_SOURCE_LOCALE && code !== referenceLocale);
@@ -53,8 +66,8 @@ it('preserves the English medical numbers in each translated field and list item
     for (const collection of COLLECTIONS) {
       const ids = new Set([...Object.keys(english[collection]), ...Object.keys(translated[collection])]);
       for (const id of ids) {
-        const originalFields = new Map(textFields(english[collection][id]));
-        const translatedFields = new Map(textFields(translated[collection][id]));
+        const originalFields = sharedText(collection, english[collection][id]);
+        const translatedFields = sharedText(collection, translated[collection][id]);
         const fields = new Set([...originalFields.keys(), ...translatedFields.keys()]);
         for (const field of fields) {
           const expected = numbers(originalFields.get(field) ?? '');

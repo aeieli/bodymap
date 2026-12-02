@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/de/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 import type { AboutCounts } from '../zh/about';
 
@@ -24,10 +25,7 @@ export const about: Dict['about'] = {
         lead: 'Wir schreiben in eigenen Worten. ',
         text: 'Wir formulieren die Inhalte in Alltagssprache und ergänzen Fachbegriffe erst danach. Ein Skript vergleicht unsere chinesischen Texte Satz für Satz mit den dort verlinkten chinesischsprachigen Quellen. Wenn 16 oder mehr Zeichen am Stück übereinstimmen, markieren und überarbeiten wir den Satz.',
       },
-      {
-        lead: 'Die Gliederung orientiert sich an Krankenhäusern auf dem chinesischen Festland. ',
-        text: 'Bei den Fachabteilungen folgen wir dem Aufbau der dortigen Ambulanzen. Die Liste zeigt, wohin man sich zuerst wenden kann. Untersuchungen stehen in der Reihenfolge, in der sie üblicherweise stattfinden. Bei jeder Erkrankung steht, wie dringend sie ist: möglicherweise sofortige Notfallhilfe, ärztliche Abklärung heute oder morgen oder ein regulärer Termin.',
-      },
+      care.copy.organization,
       {
         lead: 'Die Seiten zu Symptomen, Fachabteilungen und Untersuchungen beruhen auf den Erkrankungsseiten. ',
         text: 'Seiten wie „Was kann Brustschmerzen verursachen?“ fassen Erkrankungen, Fachabteilungen, Untersuchungen und Notfallzeichen aus den Erkrankungsseiten zusammen. Zu jedem Punkt steht, auf welche Erkrankung er sich bezieht. Die Texte dort werden aus diesen Angaben zusammengestellt.',
@@ -49,7 +47,7 @@ export const about: Dict['about'] = {
     items: [
       'Diese Website hilft Ihnen, häufige Erkrankungen allgemein zu verstehen. Nutzen Sie sie nicht zur Selbstdiagnose. Sie ersetzt keine ärztliche Untersuchung.',
       'Dasselbe Symptom kann viele Ursachen haben. Die Website behandelt nur einige häufige Erkrankungen. Auch andere Erkrankungen kommen infrage.',
-      'Bei Notfallzeichen oder wenn Sie das Gefühl haben, dass es ernst ist, rufen Sie sofort 112 an oder gehen Sie direkt in die nächste Notaufnahme. Suchen Sie vorher nicht erst im Internet.',
+      `Bei Notfallzeichen oder wenn Sie das Gefühl haben, dass es ernst ist, rufen Sie sofort ${care.emergencyNumber} an oder gehen Sie direkt in die nächste Notaufnahme. Suchen Sie vorher nicht erst im Internet.`,
       'Halten Sie sich bei Medikamenten, Untersuchungen und Behandlungen an ärztlichen Rat. Messwerte von Blutdruckmessgeräten für zu Hause, Pulsoximetern und Smartwatches dienen nur zur Orientierung.',
     ],
   },

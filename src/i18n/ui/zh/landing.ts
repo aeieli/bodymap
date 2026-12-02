@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/zh/care.json' with { type: 'json' };
 // The symptom, department and exam pages, and the parts they share. Lists of names arrive as arrays, so each language
 // joins them its own way.
 const list = (items: readonly string[]) => items.join('、');
@@ -52,7 +53,7 @@ export const landing = {
     nearbyIntro: (symptom: string) => `这些病除了${symptom}，还常有下面这些情况，出现得多的在前。`,
     emergencyTitle: '什么时候要马上去急诊',
     emergencyEmpty: (symptom: string) =>
-      `本站收录的这几种病没有列出要立刻拨打 120 的信号。如果${symptom}突然变得很重，或者你觉得不对劲，仍然可以直接去急诊。`,
+      `本站收录的这几种病没有列出要立刻拨打 ${care.emergencyNumber} 的信号。如果${symptom}突然变得很重，或者你觉得不对劲，仍然可以直接去急诊。`,
     departmentsTitle: '挂什么科',
     departmentsMany: '按能看这些病的多少排',
     departmentsOne: (names: readonly string[]) => `${list(names)}通常按这个顺序挂号`,
@@ -75,9 +76,9 @@ export const landing = {
     order: (departments: readonly string[]) => `挂号顺序：${departments.join(' → ')}`,
     diseasesTitle: (department: string) => `${department}常看的病`,
     examsTitle: '常做的检查',
-    emergencyTitle: '出现这些，马上拨打 120',
+    emergencyTitle: `出现这些，马上拨打 ${care.emergencyNumber}`,
     skipClinicTitle: '出现这些，别等门诊，直接去急诊',
-    emergencyEmpty: '这些病在本站没有列出要立刻拨打 120 的信号。症状突然加重，或者你觉得不对劲，仍然可以直接去急诊。',
+    emergencyEmpty: `这些病在本站没有列出要立刻拨打 ${care.emergencyNumber} 的信号。症状突然加重，或者你觉得不对劲，仍然可以直接去急诊。`,
     alongsideTitle: '这些病也常在这些科看',
     emergencyLink: '急诊科看什么病',
   },

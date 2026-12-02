@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/fr/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const finder: Dict['finder'] = {
@@ -68,7 +69,7 @@ export const finder: Dict['finder'] = {
     urgentArea: { head: 'la tête ou le cou', chest: 'la poitrine', back: 'le dos', belly: 'le ventre' },
     urgentAt: 'Une douleur soudaine de 7 ou plus, ressentie dans {area}, peut avoir les causes suivantes, à écarter rapidement :',
     urgentAnywhere: 'Une douleur soudaine de 7 ou plus peut avoir les causes suivantes, à écarter rapidement :',
-    urgentAction: 'Allez aux urgences maintenant ou appelez les secours (15 ou 112 en France, 112 en Belgique, 144 en Suisse, 911 au Canada).',
+    urgentAction: care.copy.urgentAction.replace('{emergencyNumber}', care.emergencyNumber),
     urgentNoWait: 'Vous pouvez agir sans terminer ces étapes.',
     painJoin: ' · ',
     symptomJoin: ', ',

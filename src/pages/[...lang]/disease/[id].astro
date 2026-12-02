@@ -24,7 +24,7 @@ interface Props {
 }
 
 const { disease, locale } = Astro.props;
-const { painTypes, symptoms, exams, vitals, diseases } = loadContent(locale);
+const { painTypes, symptoms, exams, vitals, diseases, care } = loadContent(locale);
 const painById = new Map(painTypes.map((p) => [p.id, p]));
 const symptomById = new Map(symptoms.map((s) => [s.id, s]));
 const examById = new Map(exams.map((e) => [e.id, e]));
@@ -60,6 +60,11 @@ const related = diseases
   .sort((a, b) => b.shared - a.shared)
   .slice(0, 3)
   .map((x) => x.d);
+const [start, ...following] = disease.care.steps;
+const careGroups = disease.care.distinctRoles ? [
+  { label: care.labels.start, steps: [start!] },
+  ...(following.length ? [{ label: care.labels.specialties, steps: following }] : []),
+] : [{ label: c.departments, steps: disease.care.steps }];
 const departmentClass = (id: string) => (id === 'emergency' ? 'dept emergency' : 'dept');
 const crumbs = [
   { name: t.terms.nav.disease, path: '/diseases/' },
@@ -87,7 +92,7 @@ const about = medicalCondition(
         {sub && <p class="sub">{sub}</p>}
       </div>
       <div class="chips">
-        <span class="pill big" data-urgency={disease.urgency}>{t.terms.urgency[disease.urgency]}</span>
+        <span class="pill big" data-urgency={disease.urgency}>{disease.care.timeframe}</span>
       </div>
     </div>
   </div>
@@ -130,18 +135,19 @@ const about = medicalCondition(
     <aside class="side">
       <div class="panel">
         <h2>{c.hospital}</h2>
-        <div class="side-block">
-          <span class="side-label">{c.departments}</span>
-          <div class="depts">
-            {
-              disease.departments.map((d, i) => (
-                <a class={departmentClass(d)} href={localePath(locale, `/department/${d}/`)}>
-                  {d === 'emergency' && i > 0 ? c.severePain(t.terms.departments[d]) : t.terms.departments[d]}
+        <span class="side-label">{care.guidance.replace('{country}', care.country)}</span>
+        {careGroups.map((group) => (
+          <div class="side-block">
+            <span class="side-label">{group.label}</span>
+            <div class="depts">
+              {group.steps.map((step) => step.department ? (
+                <a class={departmentClass(step.department)} href={localePath(locale, `/department/${step.department}/`)}>
+                  {step.department === 'emergency' && disease.urgency !== 'emergency' ? c.severePain(step.label) : step.label}
                 </a>
-              ))
-            }
+              ) : <span class="dept">{step.label}</span>)}
+            </div>
           </div>
-        </div>
+        ))}
         <div class="side-block">
           <span class="side-label">{c.exams}</span>
           <ol class="exams">

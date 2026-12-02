@@ -1,0 +1,67 @@
+{
+  "country": "United States",
+  "emergencyNumber": "911",
+  "guidance": "Guidance for the {country}",
+  "services": {
+    "family-doctor": {
+      "label": "Family doctor",
+      "department": "general-practice"
+    },
+    "pharmacist": {
+      "label": "Pharmacist"
+    },
+    "ambulance": {
+      "label": "Emergency services",
+      "department": "emergency",
+      "number": "emergency"
+    }
+  },
+  "departmentLabels": {
+    "emergency": "Emergency department",
+    "fever-clinic": "Fever clinic",
+    "general-practice": "General practice",
+    "cardiology": "Cardiology",
+    "respiratory": "Respiratory medicine",
+    "gastroenterology": "Gastroenterology",
+    "neurology": "Neurology",
+    "endocrinology": "Endocrinology",
+    "nephrology": "Nephrology (kidneys)",
+    "hematology": "Hematology (blood)",
+    "rheumatology": "Rheumatology",
+    "general-surgery": "General surgery",
+    "hepatobiliary-surgery": "Liver and gallbladder surgery",
+    "vascular-surgery": "Vascular surgery",
+    "urology": "Urology",
+    "orthopedics": "Orthopedics",
+    "spine-surgery": "Spine surgery",
+    "pain-management": "Pain clinic",
+    "rehabilitation": "Rehabilitation",
+    "dermatology": "Dermatology (skin)",
+    "gynecology": "Gynecology",
+    "ophthalmology": "Ophthalmology (eyes)",
+    "ent": "Ear, nose and throat (ENT)"
+  },
+  "unavailableDepartments": [],
+  "labels": {
+    "start": "Where to start",
+    "specialties": "Specialties involved",
+    "referral": "By referral",
+    "direct": "Direct access",
+    "unavailable": "This department is unavailable locally"
+  },
+  "copy": {
+    "footer": "Health information only, not a diagnosis. If you see emergency warning signs, call emergency services ({emergencyNumber} in the US, 999 in the UK, 112 in the EU).",
+    "urgentAction": "Go to an emergency department now, or call emergency services ({emergencyNumber} in the US, 999 in the UK, 112 in the EU).",
+    "directoryIntro": "These are hospital departments and specialties. The list follows how hospitals in mainland China organize their outpatient clinics. A condition can often be seen in several departments, and each department page says whether it is the first choice or another option.",
+    "organization": {
+      "lead": "We organize it the way hospitals in mainland China work. ",
+      "text": "The departments follow how hospitals in mainland China organize their outpatient clinics, listed in the order to try them. Usual tests are listed in the order doctors usually do them. Each condition is marked with how urgent it is: may need emergency care now, see a doctor within a day or two, or a routine appointment."
+    },
+    "routeHelp": "Condition pages explain when to seek care, who to contact first, and which specialists may be involved."
+  },
+  "urgency": {
+    "emergency": "May need emergency care now",
+    "soon": "See a doctor soon",
+    "routine": "Book a normal appointment"
+  }
+}

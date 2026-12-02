@@ -38,7 +38,21 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure",
       "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/hypertension/hypertension"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "cardiology"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "office-bp",
+      "ambulatory-bp",
+      "ecg",
+      "blood-biochemistry",
+      "urine-routine"
+    ]
   },
   "angina": {
     "name": "Brustenge bei koronarer Herzkrankheit (Angina pectoris)",
@@ -88,7 +102,21 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina",
       "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/stable-angina"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "cardiology"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "ecg",
+      "exercise-ecg",
+      "echocardiography",
+      "coronary-cta",
+      "coronary-angiography"
+    ]
   },
   "myocardial-infarction": {
     "name": "Herzinfarkt (akuter Myokardinfarkt)",
@@ -134,7 +162,25 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction",
       "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/acute-myocardial-infarction-mi"
-    }
+    },
+    "careRoute": {
+      "urgency": "emergency",
+      "first": {
+        "department": "emergency"
+      },
+      "specialties": [
+        {
+          "department": "cardiology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "ecg",
+      "troponin",
+      "echocardiography",
+      "coronary-angiography"
+    ]
   },
   "atrial-fibrillation": {
     "name": "Vorhofflimmern",
@@ -173,7 +219,20 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/atrial-fibrillation-and-atrial-flutter",
       "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-fibrillation"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "cardiology"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "ecg",
+      "holter",
+      "echocardiography",
+      "thyroid-function"
+    ]
   },
   "aortic-dissection": {
     "name": "Einriss der Hauptschlagader (Aortendissektion)",
@@ -207,7 +266,25 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection",
       "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
-    }
+    },
+    "careRoute": {
+      "urgency": "emergency",
+      "first": {
+        "department": "emergency"
+      },
+      "specialties": [
+        {
+          "department": "vascular-surgery",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "ecg",
+      "chest-xray",
+      "aortic-cta",
+      "echocardiography"
+    ]
   },
   "deep-vein-thrombosis": {
     "name": "Blutgerinnsel im Bein (tiefe Venenthrombose)",
@@ -241,7 +318,18 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt",
       "professional": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "vascular-surgery"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "d-dimer",
+      "leg-vein-ultrasound"
+    ]
   },
   "common-cold": {
     "name": "Erkältung (Infekt der oberen Atemwege)",
@@ -278,7 +366,26 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold",
       "professional": "https://www.msdmanuals.com/professional/infectious-diseases/respiratory-viruses/common-cold"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "general-practice"
+      },
+      "specialties": [
+        {
+          "department": "respiratory",
+          "access": "direct"
+        },
+        {
+          "department": "fever-clinic",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam"
+    ]
   },
   "pneumonia": {
     "name": "Lungenentzündung",
@@ -321,7 +428,25 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pneumonia/overview-of-pneumonia",
       "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/overview-of-pneumonia"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "respiratory"
+      },
+      "specialties": [
+        {
+          "department": "fever-clinic",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "chest-xray",
+      "blood-routine",
+      "chest-ct"
+    ]
   },
   "asthma": {
     "name": "Asthma",
@@ -357,7 +482,18 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/asthma/asthma",
       "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "respiratory"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "spirometry",
+      "feno"
+    ]
   },
   "copd": {
     "name": "Chronisch obstruktive Lungenerkrankung (COPD)",
@@ -395,7 +531,19 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/chronic-obstructive-pulmonary-disease-copd/chronic-obstructive-pulmonary-disease-copd",
       "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "respiratory"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "spirometry",
+      "chest-xray",
+      "chest-ct"
+    ]
   },
   "gastritis": {
     "name": "Magenschleimhautentzündung (Gastritis)",
@@ -435,7 +583,18 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/gastritis",
       "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/overview-of-gastritis"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "gastroenterology"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "h-pylori-breath-test",
+      "gastroscopy"
+    ]
   },
   "peptic-ulcer": {
     "name": "Magen- oder Zwölffingerdarmgeschwür (peptisches Ulkus)",
@@ -479,7 +638,18 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease",
       "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "gastroenterology"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "gastroscopy",
+      "h-pylori-breath-test"
+    ]
   },
   "appendicitis": {
     "name": "Akute Blinddarmentzündung (Appendizitis)",
@@ -518,7 +688,25 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/appendicitis",
       "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
-    }
+    },
+    "careRoute": {
+      "urgency": "emergency",
+      "first": {
+        "department": "emergency"
+      },
+      "specialties": [
+        {
+          "department": "general-surgery",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "abdominal-ultrasound",
+      "abdominal-ct",
+      "blood-routine"
+    ]
   },
   "gallstones-cholecystitis": {
     "name": "Gallensteine und akute Gallenblasenentzündung",
@@ -561,7 +749,29 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones",
       "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/cholelithiasis"
-    }
+    },
+    "careRoute": {
+      "urgency": "emergency",
+      "first": {
+        "department": "emergency"
+      },
+      "specialties": [
+        {
+          "department": "hepatobiliary-surgery",
+          "access": "direct"
+        },
+        {
+          "department": "gastroenterology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "abdominal-ultrasound",
+      "blood-routine",
+      "blood-biochemistry",
+      "abdominal-ct"
+    ]
   },
   "acute-pancreatitis": {
     "name": "Akute Bauchspeicheldrüsenentzündung (Pankreatitis)",
@@ -604,7 +814,30 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/digestive-disorders/pancreatitis/acute-pancreatitis",
       "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/pancreatitis/acute-pancreatitis"
-    }
+    },
+    "careRoute": {
+      "urgency": "emergency",
+      "first": {
+        "department": "emergency"
+      },
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "direct"
+        },
+        {
+          "department": "hepatobiliary-surgery",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "amylase-lipase",
+      "abdominal-ultrasound",
+      "abdominal-ct",
+      "blood-routine",
+      "blood-biochemistry"
+    ]
   },
   "gerd": {
     "name": "Gastroösophageale Refluxkrankheit (Sodbrennen, saures Aufstoßen)",
@@ -643,7 +876,18 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/digestive-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd",
       "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "gastroenterology"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "gastroscopy",
+      "ph-monitoring"
+    ]
   },
   "ibs": {
     "name": "Reizdarmsyndrom",
@@ -679,7 +923,20 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/digestive-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs",
       "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "gastroenterology"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "physical-exam",
+      "blood-routine",
+      "stool-test",
+      "colonoscopy"
+    ]
   },
   "kidney-stone": {
     "name": "Nierensteine (Nierenkolik)",
@@ -726,7 +983,28 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/urinary-tract-disorders/stones-in-the-urinary-tract/stones-in-the-urinary-tract",
       "professional": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "urology"
+      },
+      "specialties": [
+        {
+          "department": "emergency",
+          "access": "direct"
+        },
+        {
+          "department": "nephrology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "urine-routine",
+      "urinary-ultrasound",
+      "urinary-ct"
+    ]
   },
   "uti": {
     "name": "Harnwegsinfekt (Harnwegsinfektion, Blasenentzündung, Nierenbeckenentzündung)",
@@ -766,7 +1044,24 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/overview-of-urinary-tract-infections-utis",
       "professional": "https://www.msdmanuals.com/professional/infectious-diseases/urinary-tract-infections/introduction-to-urinary-tract-infections"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "urology"
+      },
+      "specialties": [
+        {
+          "department": "nephrology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "urine-routine",
+      "urine-culture",
+      "urinary-ultrasound"
+    ]
   },
   "lumbar-disc-herniation": {
     "name": "Bandscheibenvorfall im unteren Rücken (Ischias)",
@@ -814,7 +1109,28 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/herniated-disc",
       "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "spine-surgery",
+          "access": "direct"
+        },
+        {
+          "department": "pain-management",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "lumbar-mri",
+      "emg"
+    ]
   },
   "cervical-spondylosis": {
     "name": "Zervikale Spondylose",
@@ -857,7 +1173,28 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/spinal-cord-disorders/cervical-spondylosis",
       "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/spinal-cord-disorders/cervical-spondylosis-and-spondylotic-cervical-myelopathy"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "spine-surgery",
+          "access": "direct"
+        },
+        {
+          "department": "rehabilitation",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "spine-xray",
+      "cervical-mri"
+    ]
   },
   "frozen-shoulder": {
     "name": "Schultersteife (Frozen Shoulder, adhäsive Kapsulitis)",
@@ -886,7 +1223,28 @@
     "msd": {
       "consumer": null,
       "professional": null
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "rehabilitation",
+          "access": "direct"
+        },
+        {
+          "department": "pain-management",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "joint-xray",
+      "msk-ultrasound"
+    ]
   },
   "knee-osteoarthritis": {
     "name": "Kniearthrose",
@@ -930,7 +1288,27 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa",
       "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "rheumatology",
+          "access": "direct"
+        },
+        {
+          "department": "rehabilitation",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "joint-xray"
+    ]
   },
   "gout": {
     "name": "Gicht",
@@ -972,7 +1350,25 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/gout-and-calcium-pyrophosphate-arthritis/gout",
       "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/crystal-induced-arthritides/gout"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "rheumatology"
+      },
+      "specialties": [
+        {
+          "department": "endocrinology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "uric-acid",
+      "joint-aspiration",
+      "msk-ultrasound",
+      "joint-xray"
+    ]
   },
   "plantar-fasciitis": {
     "name": "Entzündung der Sehnenplatte an der Fußsohle (Plantarfasziitis)",
@@ -1005,7 +1401,23 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/plantar-fasciitis",
       "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/plantar-fasciitis"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "rehabilitation",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "joint-xray"
+    ]
   },
   "tennis-elbow": {
     "name": "Tennisarm (laterale Epicondylitis)",
@@ -1037,7 +1449,26 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/lateral-epicondylitis",
       "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/lateral-epicondylitis"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "rehabilitation",
+          "access": "direct"
+        },
+        {
+          "department": "pain-management",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam"
+    ]
   },
   "low-back-strain": {
     "name": "Zerrung im unteren Rücken und unspezifische Kreuzschmerzen",
@@ -1077,7 +1508,26 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain",
       "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/overview-of-neck-and-back-pain"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "rehabilitation",
+          "access": "direct"
+        },
+        {
+          "department": "pain-management",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam"
+    ]
   },
   "costochondritis": {
     "name": "Entzündung am Rippenknorpel (Kostochondritis)",
@@ -1107,7 +1557,28 @@
     "msd": {
       "consumer": null,
       "professional": null
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "general-practice"
+      },
+      "specialties": [
+        {
+          "department": "cardiology",
+          "access": "direct"
+        },
+        {
+          "department": "orthopedics",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "ecg",
+      "chest-xray"
+    ]
   },
   "migraine": {
     "name": "Migräne",
@@ -1160,7 +1631,18 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/migraines",
       "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/migraine"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "neurology"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "physical-exam",
+      "head-mri"
+    ]
   },
   "tension-headache": {
     "name": "Spannungskopfschmerzen",
@@ -1212,7 +1694,17 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/tension-type-headaches",
       "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/tension-type-headache"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "neurology"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "physical-exam"
+    ]
   },
   "stroke": {
     "name": "Schlaganfall",
@@ -1259,7 +1751,25 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/overview-of-stroke",
       "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke"
-    }
+    },
+    "careRoute": {
+      "urgency": "emergency",
+      "first": {
+        "department": "emergency"
+      },
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "head-ct",
+      "head-mri",
+      "blood-glucose",
+      "ecg"
+    ]
   },
   "trigeminal-neuralgia": {
     "name": "Trigeminusneuralgie",
@@ -1289,7 +1799,23 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/trigeminal-neuralgia",
       "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/trigeminal-neuralgia"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "neurology"
+      },
+      "specialties": [
+        {
+          "department": "pain-management",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "head-mri"
+    ]
   },
   "herpes-zoster": {
     "name": "Gürtelrose (Herpes zoster)",
@@ -1322,7 +1848,22 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles",
       "professional": "https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/herpes-zoster"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "dermatology"
+      },
+      "specialties": [
+        {
+          "department": "pain-management",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam"
+    ]
   },
   "postherpetic-neuralgia": {
     "name": "Nervenschmerzen nach Gürtelrose (postherpetische Neuralgie)",
@@ -1354,7 +1895,22 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/postherpetic-neuralgia",
       "professional": "https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/herpes-zoster"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "pain-management"
+      },
+      "specialties": [
+        {
+          "department": "dermatology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam"
+    ]
   },
   "carpal-tunnel-syndrome": {
     "name": "Karpaltunnelsyndrom",
@@ -1387,7 +1943,24 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/hand-disorders/carpal-tunnel-syndrome",
       "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/carpal-tunnel-syndrome"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "emg",
+      "msk-ultrasound"
+    ]
   },
   "bppv": {
     "name": "Gutartiger Lagerungsschwindel (benigner paroxysmaler Lagerungsschwindel, BPLS)",
@@ -1426,7 +1999,22 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo",
       "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "ent"
+      },
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "positional-test"
+    ]
   },
   "bells-palsy": {
     "name": "Gesichtslähmung (Bell-Lähmung, Fazialisneuritis)",
@@ -1463,7 +2051,23 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/cranial-nerve-disorders/bell-palsy",
       "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "neurology"
+      },
+      "specialties": [
+        {
+          "department": "ent",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "head-mri"
+    ]
   },
   "type-2-diabetes": {
     "name": "Typ-2-Diabetes",
@@ -1508,7 +2112,17 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus",
       "professional": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/type-2-diabetes-mellitus"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "endocrinology"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "blood-glucose"
+    ]
   },
   "hyperthyroidism": {
     "name": "Schilddrüsenüberfunktion (Hyperthyreose)",
@@ -1548,7 +2162,19 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/thyroid-gland-disorders/hyperthyroidism",
       "professional": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hyperthyroidism"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "endocrinology"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "thyroid-function",
+      "thyroid-ultrasound",
+      "thyroid-uptake"
+    ]
   },
   "iron-deficiency-anaemia": {
     "name": "Blutarmut durch Eisenmangel (Eisenmangelanämie)",
@@ -1576,7 +2202,26 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/blood-disorders/anemia/iron-deficiency-anemia",
       "professional": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "hematology"
+      },
+      "specialties": [
+        {
+          "department": "gastroenterology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "blood-routine",
+      "iron-studies",
+      "stool-test",
+      "gastroscopy",
+      "colonoscopy"
+    ]
   },
   "acute-otitis-media": {
     "name": "Akute Mittelohrentzündung (Otitis media)",
@@ -1619,7 +2264,17 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute",
       "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/middle-ear-and-tympanic-membrane-disorders/otitis-media-acute"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "ent"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "otoscopy"
+    ]
   },
   "tonsillitis": {
     "name": "Akute Mandelentzündung (Tonsillitis)",
@@ -1657,7 +2312,27 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/mouth-and-throat-disorders/throat-infection",
       "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/tonsillopharyngitis"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "ent"
+      },
+      "specialties": [
+        {
+          "department": "general-practice",
+          "access": "direct"
+        },
+        {
+          "department": "fever-clinic",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "throat-swab"
+    ]
   },
   "sinusitis": {
     "name": "Nasennebenhöhlenentzündung (Sinusitis)",
@@ -1695,7 +2370,19 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/sinusitis",
       "professional": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/nose-and-paranasal-sinus-disorders/sinusitis"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "ent"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "physical-exam",
+      "nasal-endoscopy",
+      "sinus-ct"
+    ]
   },
   "acute-angle-closure-glaucoma": {
     "name": "Akuter Glaukomanfall (Winkelblockglaukom)",
@@ -1727,7 +2414,24 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/eye-disorders/glaucoma/glaucoma",
       "professional": "https://www.msdmanuals.com/professional/eye-disorders/glaucoma/angle-closure-glaucoma"
-    }
+    },
+    "careRoute": {
+      "urgency": "emergency",
+      "first": {
+        "department": "emergency"
+      },
+      "specialties": [
+        {
+          "department": "ophthalmology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "eye-pressure",
+      "slit-lamp",
+      "gonioscopy"
+    ]
   },
   "conjunctivitis": {
     "name": "Bindehautentzündung (Konjunktivitis)",
@@ -1761,7 +2465,18 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/eye-disorders/conjunctival-and-scleral-disorders/infectious-conjunctivitis",
       "professional": "https://www.msdmanuals.com/professional/eye-disorders/conjunctival-and-scleral-disorders/overview-of-conjunctivitis"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "ophthalmology"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "physical-exam",
+      "slit-lamp"
+    ]
   },
   "dysmenorrhea": {
     "name": "Regelschmerzen (Dysmenorrhö)",
@@ -1797,7 +2512,18 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-uterine-bleeding/menstrual-cramps",
       "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "gynecology"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "physical-exam",
+      "pelvic-ultrasound"
+    ]
   },
   "obstructive-sleep-apnoea": {
     "name": "Obstruktive Schlafapnoe",
@@ -1831,7 +2557,22 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/sleep-apnea/sleep-apnea",
       "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea-osa"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "respiratory"
+      },
+      "specialties": [
+        {
+          "department": "ent",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "sleep-study"
+    ]
   },
   "back-muscle-strain": {
     "name": "Muskelzerrung im oberen und mittleren Rücken",
@@ -1869,7 +2610,26 @@
     "msd": {
       "consumer": null,
       "professional": null
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "rehabilitation",
+          "access": "direct"
+        },
+        {
+          "department": "pain-management",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam"
+    ]
   },
   "ankylosing-spondylitis": {
     "name": "Morbus Bechterew (ankylosierende Spondylitis, axiale Spondyloarthritis)",
@@ -1914,7 +2674,26 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/ankylosing-spondylitis",
       "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/ankylosing-spondylitis"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "rheumatology"
+      },
+      "specialties": [
+        {
+          "department": "orthopedics",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "esr-crp",
+      "hla-b27",
+      "joint-xray",
+      "sacroiliac-mri"
+    ]
   },
   "osteoporotic-vertebral-fracture": {
     "name": "Wirbelbruch bei Osteoporose (Wirbelkompressionsfraktur)",
@@ -1950,7 +2729,27 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/fractures/compression-fractures-of-the-spine",
       "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/vertebral-compression-fractures"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "spine-surgery",
+          "access": "direct"
+        },
+        {
+          "department": "endocrinology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "spine-xray",
+      "bone-density-scan"
+    ]
   },
   "intercostal-neuralgia": {
     "name": "Nervenschmerzen zwischen den Rippen (Interkostalneuralgie)",
@@ -1987,7 +2786,23 @@
     "msd": {
       "consumer": null,
       "professional": null
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "neurology"
+      },
+      "specialties": [
+        {
+          "department": "pain-management",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "ecg"
+    ]
   },
   "torticollis": {
     "name": "Akuter steifer Nacken (akuter Schiefhals, Torticollis)",
@@ -2025,7 +2840,26 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/neck-pain",
       "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/overview-of-neck-and-back-pain"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "rehabilitation",
+          "access": "direct"
+        },
+        {
+          "department": "pain-management",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam"
+    ]
   },
   "coccydynia": {
     "name": "Steißbeinschmerzen (Kokzygodynie)",
@@ -2053,7 +2887,26 @@
     "msd": {
       "consumer": null,
       "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/coccyx-disorders/coccygeal-area-pain"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "pain-management",
+          "access": "direct"
+        },
+        {
+          "department": "rehabilitation",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam"
+    ]
   },
   "pulmonary-embolism": {
     "name": "Lungenembolie",
@@ -2088,7 +2941,26 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pulmonary-embolism/pulmonary-embolism-pe",
       "professional": "https://www.msdmanuals.com/professional/pulmonary-disorders/pulmonary-embolism/pulmonary-embolism-pe"
-    }
+    },
+    "careRoute": {
+      "urgency": "emergency",
+      "first": {
+        "department": "emergency"
+      },
+      "specialties": [
+        {
+          "department": "respiratory",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "d-dimer",
+      "ctpa",
+      "ecg",
+      "chest-xray",
+      "leg-vein-ultrasound"
+    ]
   },
   "mastitis": {
     "name": "Brustdrüsenentzündung (Mastitis)",
@@ -2122,7 +2994,18 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/postpartum-care/mastitis",
       "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/mastitis"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "general-surgery"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "physical-exam",
+      "breast-ultrasound"
+    ]
   },
   "breast-pain": {
     "name": "Schmerzen in der Brustdrüse",
@@ -2152,7 +3035,18 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/women-s-health-issues/breast-disorders/breast-pain",
       "professional": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/breast-disorders/mastalgia-breast-pain"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "general-surgery"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "physical-exam",
+      "breast-ultrasound"
+    ]
   },
   "subarachnoid-haemorrhage": {
     "name": "Subarachnoidalblutung",
@@ -2190,7 +3084,24 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/stroke/subarachnoid-hemorrhage",
       "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/stroke/subarachnoid-hemorrhage"
-    }
+    },
+    "careRoute": {
+      "urgency": "emergency",
+      "first": {
+        "department": "emergency"
+      },
+      "specialties": [
+        {
+          "department": "neurology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "head-ct",
+      "lumbar-puncture",
+      "head-cta"
+    ]
   },
   "gastroenteritis": {
     "name": "Magen-Darm-Infekt (Gastroenteritis)",
@@ -2245,7 +3156,24 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis",
       "professional": null
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "gastroenterology"
+      },
+      "specialties": [
+        {
+          "department": "general-practice",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "stool-test",
+      "blood-routine"
+    ]
   },
   "constipation": {
     "name": "Verstopfung",
@@ -2290,7 +3218,24 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults",
       "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/constipation"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "gastroenterology"
+      },
+      "specialties": [
+        {
+          "department": "general-practice",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "stool-test",
+      "colonoscopy"
+    ]
   },
   "diverticulitis": {
     "name": "Divertikulitis",
@@ -2334,7 +3279,29 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/digestive-disorders/diverticular-disease/diverticulitis",
       "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/diverticular-disease/colonic-diverticulitis"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "gastroenterology"
+      },
+      "specialties": [
+        {
+          "department": "general-surgery",
+          "access": "direct"
+        },
+        {
+          "department": "emergency",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "blood-routine",
+      "abdominal-ct",
+      "stool-test",
+      "colonoscopy"
+    ]
   },
   "ruptured-spleen": {
     "name": "Milzriss (Milzruptur)",
@@ -2380,7 +3347,24 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/abdominal-injuries/spleen-injury",
       "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/abdominal-trauma/splenic-injury"
-    }
+    },
+    "careRoute": {
+      "urgency": "emergency",
+      "first": {
+        "department": "emergency"
+      },
+      "specialties": [
+        {
+          "department": "general-surgery",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "abdominal-ultrasound",
+      "abdominal-ct",
+      "blood-routine"
+    ]
   },
   "functional-dyspepsia": {
     "name": "Reizmagen (funktionelle Dyspepsie)",
@@ -2432,7 +3416,18 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/indigestion",
       "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/dyspepsia"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "gastroenterology"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "h-pylori-breath-test",
+      "gastroscopy"
+    ]
   },
   "acute-hepatitis": {
     "name": "Akute Leberentzündung durch Viren (Virushepatitis)",
@@ -2478,7 +3473,24 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis",
       "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-acute-viral-hepatitis"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "gastroenterology"
+      },
+      "specialties": [
+        {
+          "department": "general-practice",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "blood-biochemistry",
+      "hepatitis-serology",
+      "abdominal-ultrasound"
+    ]
   },
   "inguinal-hernia": {
     "name": "Leistenbruch",
@@ -2523,7 +3535,17 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/inguinal-hernia",
       "professional": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/inguinal-hernia"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "general-surgery"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "physical-exam"
+    ]
   },
   "testicular-torsion": {
     "name": "Hodenverdrehung (Hodentorsion)",
@@ -2561,7 +3583,23 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion",
       "professional": "https://www.msdmanuals.com/professional/genitourinary-disorders/penile-and-scrotal-disorders/testicular-torsion"
-    }
+    },
+    "careRoute": {
+      "urgency": "emergency",
+      "first": {
+        "department": "emergency"
+      },
+      "specialties": [
+        {
+          "department": "urology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "scrotal-ultrasound"
+    ]
   },
   "cluster-headache": {
     "name": "Clusterkopfschmerz",
@@ -2612,7 +3650,18 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/headaches/cluster-headaches",
       "professional": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/cluster-headache"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "neurology"
+      },
+      "specialties": []
+    },
+    "exams": [
+      "physical-exam",
+      "head-mri"
+    ]
   },
   "giant-cell-arteritis": {
     "name": "Riesenzellarteriitis (Arteriitis temporalis)",
@@ -2656,7 +3705,28 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/vasculitic-disorders/giant-cell-arteritis",
       "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/giant-cell-arteritis"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "rheumatology"
+      },
+      "specialties": [
+        {
+          "department": "ophthalmology",
+          "access": "direct"
+        },
+        {
+          "department": "neurology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "esr-crp",
+      "temporal-artery-ultrasound",
+      "temporal-artery-biopsy"
+    ]
   },
   "hip-osteoarthritis": {
     "name": "Hüftarthrose",
@@ -2712,7 +3782,27 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/joint-disorders/osteoarthritis-oa",
       "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/osteoarthritis-oa"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "rheumatology",
+          "access": "direct"
+        },
+        {
+          "department": "rehabilitation",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "joint-xray"
+    ]
   },
   "greater-trochanteric-pain": {
     "name": "Schmerzen an der Hüftaußenseite (trochanteres Schmerzsyndrom)",
@@ -2764,7 +3854,27 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/bursitis",
       "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/bursa-muscle-and-tendon-disorders/bursitis"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "rehabilitation",
+          "access": "direct"
+        },
+        {
+          "department": "pain-management",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "msk-ultrasound"
+    ]
   },
   "achilles-tendinopathy": {
     "name": "Achillessehnenbeschwerden (Achillessehnentendinopathie)",
@@ -2809,7 +3919,23 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/foot-and-ankle-problems/achilles-tendinopathy",
       "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/foot-and-ankle-disorders/achilles-tendinopathy"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "rehabilitation",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "msk-ultrasound"
+    ]
   },
   "bakers-cyst": {
     "name": "Baker-Zyste (Kniekehlenzyste)",
@@ -2850,7 +3976,25 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/muscle-bursa-and-tendon-disorders/baker-cysts",
       "professional": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/bursa-muscle-and-tendon-disorders/popliteal-cysts"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "rheumatology",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "msk-ultrasound",
+      "leg-vein-ultrasound",
+      "joint-mri"
+    ]
   },
   "hamstring-injury": {
     "name": "Verletzung der hinteren Oberschenkelmuskeln",
@@ -2887,7 +4031,23 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/hamstring-injury",
       "professional": null
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "rehabilitation",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "msk-ultrasound"
+    ]
   },
   "shin-splints": {
     "name": "Schienbeinkantensyndrom (mediales tibiales Stresssyndrom)",
@@ -2919,7 +4079,22 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/injuries-and-poisoning/sports-injuries/shin-splints",
       "professional": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/shin-splints"
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "rehabilitation",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam"
+    ]
   },
   "meralgia-paraesthetica": {
     "name": "Meralgia paraesthetica (eingeklemmter Oberschenkelnerv)",
@@ -2944,7 +4119,22 @@
     "msd": {
       "consumer": null,
       "professional": null
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "neurology"
+      },
+      "specialties": [
+        {
+          "department": "pain-management",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam"
+    ]
   },
   "repetitive-strain-injury": {
     "name": "Beschwerden durch wiederholte Belastung (RSI-Syndrom)",
@@ -2973,7 +4163,26 @@
     "msd": {
       "consumer": null,
       "professional": null
-    }
+    },
+    "careRoute": {
+      "urgency": "routine",
+      "first": {
+        "department": "orthopedics"
+      },
+      "specialties": [
+        {
+          "department": "rehabilitation",
+          "access": "direct"
+        },
+        {
+          "department": "pain-management",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam"
+    ]
   },
   "cellulitis": {
     "name": "Bakterielle Hautentzündung (Phlegmone)",
@@ -3016,6 +4225,22 @@
     "msd": {
       "consumer": "https://www.msdmanuals.com/home/infections/bacterial-skin-infections/cellulitis",
       "professional": "https://www.msdmanuals.com/professional/infectious-diseases/bacterial-skin-infections/cellulitis"
-    }
+    },
+    "careRoute": {
+      "urgency": "soon",
+      "first": {
+        "department": "dermatology"
+      },
+      "specialties": [
+        {
+          "department": "general-surgery",
+          "access": "direct"
+        }
+      ]
+    },
+    "exams": [
+      "physical-exam",
+      "blood-routine"
+    ]
   }
 }

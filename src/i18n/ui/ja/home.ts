@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/ja/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const home: Dict['home'] = {
@@ -20,5 +21,5 @@ export const home: Dict['home'] = {
   vitalsLede: '血圧が高くても自覚症状がないことはある？スマートウォッチで気づける？',
   offReading: (label, feelings) => `${label}：${feelings.join('、')}。`,
   device: (name, direct) => `${name}：${direct ? '数値を直接測定' : '参考情報のみ'}`,
-  emergencyHeading: '調べる前に、今すぐ救急受診または119番（救急車）が必要なサイン',
+  emergencyHeading: `調べる前に、今すぐ救急受診または${care.emergencyNumber}番（救急車）が必要なサイン`,
 };

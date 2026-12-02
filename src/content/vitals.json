@@ -7,6 +7,7 @@
     "standard": "分段依据：《中国高血压防治指南（2024 年修订版）》的诊室血压分级；低血压一档用美国心脏协会的常用界值，高血压急症按中国指南和美国心脏协会的共同说法。",
     "bands": [
       {
+        "id": "low",
         "label": "低血压",
         "range": "收缩压 < 90 或舒张压 < 60",
         "severity": "low",
@@ -31,6 +32,7 @@
         ]
       },
       {
+        "id": "normal",
         "label": "正常血压",
         "range": "收缩压 < 120 且舒张压 < 80",
         "severity": "normal",
@@ -40,6 +42,7 @@
         "regions": []
       },
       {
+        "id": "high-normal",
         "label": "正常高值",
         "range": "收缩压 120–139 和/或舒张压 80–89",
         "severity": "elevated",
@@ -49,6 +52,7 @@
         "regions": []
       },
       {
+        "id": "grade-1",
         "label": "1 级高血压（轻度）",
         "range": "收缩压 140–159 和/或舒张压 90–99",
         "severity": "high",
@@ -63,6 +67,7 @@
         ]
       },
       {
+        "id": "grade-2",
         "label": "2 级高血压（中度）",
         "range": "收缩压 160–179 和/或舒张压 100–109",
         "severity": "high",
@@ -77,6 +82,7 @@
         ]
       },
       {
+        "id": "grade-3",
         "label": "3 级高血压（重度）",
         "range": "收缩压 ≥ 180 和/或舒张压 ≥ 110",
         "severity": "high",
@@ -94,6 +100,7 @@
         ]
       },
       {
+        "id": "emergency",
         "label": "高血压急症",
         "range": "血压突然明显升高（通常收缩压 > 180 和/或舒张压 > 120），并出现下面这些症状",
         "severity": "critical",
@@ -218,7 +225,66 @@
       "已删除：华为 WATCH D2『准确性数据主要来自厂商』一句（未打开准确性资料）；Apple 高血压通知『2025 年 9 月获 FDA 510(k)』（未查 FDA 数据库）；『Apple 健康 App 血压记录』单独一条（并入高血压通知说明）。",
       "Apple 高血压通知：支持页写明 Series 12 和 Ultra 4 在部分地区仍在等待监管批准，但没有写『不给出血压数值』；『不测血压』是根据支持页只描述通知、不描述读数得出的。",
       "regions 映射（低血压的颈背痛 -> neck、upper-back；心慌 -> chest-center；鼻出血 -> face-jaw）为编辑归类。"
-    ]
+    ],
+    "bpRule": {
+      "defaultBand": "normal",
+      "thresholds": [
+        {
+          "band": "grade-3",
+          "match": "any",
+          "systolic": {
+            "min": 180
+          },
+          "diastolic": {
+            "min": 110
+          },
+          "showSplit": true
+        },
+        {
+          "band": "grade-2",
+          "match": "any",
+          "systolic": {
+            "min": 160
+          },
+          "diastolic": {
+            "min": 100
+          },
+          "showSplit": true
+        },
+        {
+          "band": "grade-1",
+          "match": "any",
+          "systolic": {
+            "min": 140
+          },
+          "diastolic": {
+            "min": 90
+          },
+          "showSplit": true
+        },
+        {
+          "band": "high-normal",
+          "match": "any",
+          "systolic": {
+            "min": 120
+          },
+          "diastolic": {
+            "min": 80
+          },
+          "showSplit": true
+        },
+        {
+          "band": "low",
+          "match": "any",
+          "systolic": {
+            "below": 90
+          },
+          "diastolic": {
+            "below": 60
+          }
+        }
+      ]
+    }
   },
   {
     "id": "heart-rate",
@@ -228,6 +294,7 @@
     "standard": "分段依据：美国国家医学图书馆 MedlinePlus 的成人静息心率范围（60–100 次/分，训练有素的运动员 40–60 次/分），快慢的界值与美国心脏协会一致。",
     "bands": [
       {
+        "id": "slow",
         "label": "静息心率偏慢（非运动员）",
         "range": "静息时 < 60",
         "severity": "low",
@@ -247,6 +314,7 @@
         ]
       },
       {
+        "id": "athlete",
         "label": "训练有素的运动员",
         "range": "静息 40–60",
         "severity": "normal",
@@ -256,6 +324,7 @@
         "regions": []
       },
       {
+        "id": "normal",
         "label": "成人正常静息心率",
         "range": "静息 60–100",
         "severity": "normal",
@@ -269,6 +338,7 @@
         ]
       },
       {
+        "id": "fast",
         "label": "静息心率偏快",
         "range": "静息时 > 100",
         "severity": "elevated",
@@ -360,6 +430,7 @@
     "standard": "分段依据：Apple Watch 心电图 App 的结果分类（窦性心律、房颤）和 NHS 房颤页的症状与急救提示。",
     "bands": [
       {
+        "id": "sinus",
         "label": "窦性心律",
         "range": "心跳规整，心率 50–100 次/分",
         "severity": "normal",
@@ -369,6 +440,7 @@
         "regions": []
       },
       {
+        "id": "afib",
         "label": "心房颤动（房颤）",
         "range": "心跳不规律；心电图 App 判为房颤",
         "severity": "high",
@@ -391,6 +463,7 @@
         ]
       },
       {
+        "id": "emergency",
         "label": "房颤伴急症症状",
         "range": "心跳快或不规律，同时出现下面任一症状",
         "severity": "critical",
@@ -484,6 +557,7 @@
     "standard": "分段依据：美国国家医学图书馆 MedlinePlus 脉搏血氧检测页（正常 95%–100%，≤ 92% 联系医生，≤ 88% 立即就医）。",
     "bands": [
       {
+        "id": "emergency",
         "label": "需要立即就医",
         "range": "≤ 88%",
         "severity": "critical",
@@ -502,6 +576,7 @@
         ]
       },
       {
+        "id": "low",
         "label": "偏低，联系医生",
         "range": "89%–92%",
         "severity": "low",
@@ -520,6 +595,7 @@
         ]
       },
       {
+        "id": "below-normal",
         "label": "低于正常范围",
         "range": "93%–94%",
         "severity": "low",
@@ -527,6 +603,7 @@
         "regions": []
       },
       {
+        "id": "normal",
         "label": "正常",
         "range": "95%–100%",
         "severity": "normal",
@@ -590,6 +667,7 @@
     "standard": "分段依据：《诊断学》教材以口腔温度划分的发热分度；低体温一档用 NHS 的界值（体温低于 35℃）。",
     "bands": [
       {
+        "id": "hypothermia",
         "label": "低体温",
         "range": "体温 < 35.0",
         "severity": "critical",
@@ -607,6 +685,7 @@
         ]
       },
       {
+        "id": "normal",
         "label": "正常（口温）",
         "range": "36.3–37.2",
         "severity": "normal",
@@ -616,6 +695,7 @@
         "regions": []
       },
       {
+        "id": "low-fever",
         "label": "低热",
         "range": "口温 37.3–38.0",
         "severity": "elevated",
@@ -628,6 +708,7 @@
         ]
       },
       {
+        "id": "moderate-fever",
         "label": "中等度热",
         "range": "口温 38.1–39.0",
         "severity": "high",
@@ -644,6 +725,7 @@
         ]
       },
       {
+        "id": "high-fever",
         "label": "高热",
         "range": "口温 39.1–41.0",
         "severity": "high",
@@ -660,6 +742,7 @@
         ]
       },
       {
+        "id": "hyperpyrexia",
         "label": "超高热",
         "range": "口温 > 41.0",
         "severity": "critical",
@@ -742,6 +825,7 @@
     "standard": "分段依据：中华医学会《中国糖尿病防治指南（2024 版）》的糖代谢状态分类（采用 WHO 1999 标准）、糖尿病诊断标准和低血糖分级，数值为静脉血浆葡萄糖。",
     "bands": [
       {
+        "id": "low-level-3",
         "label": "3 级低血糖（严重）",
         "range": "不看具体数值：出现意识或行为改变，需要别人帮助处理",
         "severity": "critical",
@@ -756,6 +840,7 @@
         ]
       },
       {
+        "id": "low-level-2",
         "label": "2 级低血糖",
         "range": "< 3.0",
         "severity": "low",
@@ -776,6 +861,7 @@
         ]
       },
       {
+        "id": "low-level-1",
         "label": "1 级低血糖（用降糖药的糖尿病患者）",
         "range": "3.0–3.9（不含 3.9）",
         "severity": "low",
@@ -797,6 +883,7 @@
         ]
       },
       {
+        "id": "normal",
         "label": "正常空腹血糖",
         "range": "空腹 3.9–6.1（不含 6.1），且糖负荷后 2 小时 < 7.8",
         "severity": "normal",
@@ -806,6 +893,7 @@
         "regions": []
       },
       {
+        "id": "impaired",
         "label": "空腹血糖受损（糖尿病前期）",
         "range": "空腹 6.1–7.0（不含 7.0），且糖负荷后 2 小时 < 7.8",
         "severity": "elevated",
@@ -813,6 +901,7 @@
         "regions": []
       },
       {
+        "id": "diabetes",
         "label": "糖尿病",
         "range": "空腹 ≥ 7.0；或糖负荷后 2 小时 ≥ 11.1；或有典型症状时随机血糖 ≥ 11.1",
         "severity": "high",
@@ -831,6 +920,7 @@
         ]
       },
       {
+        "id": "crisis",
         "label": "高血糖危象（酮症酸中毒、高渗状态）",
         "range": "血糖明显升高（高渗状态 ≥ 33.3；酮症酸中毒时血糖常 ≥ 11.1 并有酮体升高）",
         "severity": "critical",
@@ -912,6 +1002,7 @@
     "standard": "分段依据：美国国家医学图书馆 MedlinePlus 的成人静息呼吸频率（12–20 次/分）。",
     "bands": [
       {
+        "id": "slow",
         "label": "呼吸过慢",
         "range": "静息时 < 12",
         "severity": "low",
@@ -931,6 +1022,7 @@
         ]
       },
       {
+        "id": "normal",
         "label": "正常",
         "range": "静息 12–20",
         "severity": "normal",
@@ -940,6 +1032,7 @@
         "regions": []
       },
       {
+        "id": "fast",
         "label": "呼吸过快",
         "range": "静息时 > 20",
         "severity": "elevated",
@@ -953,6 +1046,7 @@
         ]
       },
       {
+        "id": "danger-signs",
         "label": "呼吸过快伴危险信号",
         "range": "呼吸快，同时出现下面任一情况",
         "severity": "critical",
@@ -1032,6 +1126,7 @@
     "standard": "不分人群界值：HRV 因人而异，并随年龄下降，按克利夫兰医学中心的说明只和自己过去的数值比较。",
     "bands": [
       {
+        "id": "baseline",
         "label": "和自己的基线比较",
         "range": "没有统一的正常值；看自己一段时间的趋势",
         "severity": "normal",
@@ -1083,6 +1178,7 @@
     "standard": "分段依据：默沙东诊疗手册专业版的阻塞性睡眠呼吸暂停严重程度分级（AHI）。",
     "bands": [
       {
+        "id": "below-diagnosis",
         "label": "未达到诊断标准",
         "range": "AHI < 5",
         "severity": "normal",
@@ -1092,6 +1188,7 @@
         "regions": []
       },
       {
+        "id": "mild",
         "label": "轻度",
         "range": "AHI 5–15（不含 15）",
         "severity": "elevated",
@@ -1107,6 +1204,7 @@
         ]
       },
       {
+        "id": "moderate",
         "label": "中度",
         "range": "AHI 15–30",
         "severity": "high",
@@ -1125,6 +1223,7 @@
         ]
       },
       {
+        "id": "severe",
         "label": "重度",
         "range": "AHI > 30",
         "severity": "high",
@@ -1204,6 +1303,7 @@
     "standard": "分段依据：国家卫生行业标准 WS/T 428—2013《成人体重判定》的 BMI 分类。",
     "bands": [
       {
+        "id": "underweight",
         "label": "低体重",
         "range": "BMI < 18.5",
         "severity": "low",
@@ -1211,6 +1311,7 @@
         "regions": []
       },
       {
+        "id": "normal",
         "label": "正常体重",
         "range": "18.5 ≤ BMI < 24.0",
         "severity": "normal",
@@ -1220,6 +1321,7 @@
         "regions": []
       },
       {
+        "id": "overweight",
         "label": "超重",
         "range": "24.0 ≤ BMI < 28.0",
         "severity": "elevated",
@@ -1227,6 +1329,7 @@
         "regions": []
       },
       {
+        "id": "obesity",
         "label": "肥胖",
         "range": "BMI ≥ 28.0",
         "severity": "high",

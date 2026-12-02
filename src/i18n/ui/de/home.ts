@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/de/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 const and = new Intl.ListFormat('de', { type: 'conjunction' });
@@ -22,5 +23,5 @@ export const home: Dict['home'] = {
   vitalsLede: 'Spürt man hohen Blutdruck? Kann eine Smartwatch ihn erkennen?',
   offReading: (label, feelings) => `${label}: ${and.format(feelings)}.`,
   device: (name, direct) => `${name}: ${direct ? 'misst den Wert direkt' : 'gibt nur Hinweise, ohne Messwert'}`,
-  emergencyHeading: 'Wenn Sie eines dieser Anzeichen bemerken, gehen Sie sofort in die Notaufnahme oder rufen Sie 112 an. Schlagen Sie vorher nicht erst nach.',
+  emergencyHeading: `Wenn Sie eines dieser Anzeichen bemerken, gehen Sie sofort in die Notaufnahme oder rufen Sie ${care.emergencyNumber} an. Schlagen Sie vorher nicht erst nach.`,
 };

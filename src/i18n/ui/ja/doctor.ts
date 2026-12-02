@@ -1,10 +1,11 @@
+import care from '../../../content/i18n/ja/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const doctor: Dict['doctor'] = {
   emergencyTitle: '今すぐ救急受診が必要なサイン',
   soonTitle: '今日から明日にかけて受診すべきサイン',
   emergencyEmpty:
-    'ここで挙げている病気には、ただちに119番（救急車）を呼ぶべき特定のサインは記載されていません。ただし、急に大きく悪化した場合や、何かいつもと違うと感じる場合は、救急外来を直接受診できます。',
+    `ここで挙げている病気には、ただちに${care.emergencyNumber}番（救急車）を呼ぶべき特定のサインは記載されていません。ただし、急に大きく悪化した場合や、何かいつもと違うと感じる場合は、救急外来を直接受診できます。`,
   general: {
     note: 'この痛みが主な特徴となる病気は、本サイトではまだ扱っていません。以下はあらゆる痛みに共通する受診の目安です。',
     emergency: [

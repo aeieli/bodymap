@@ -114,31 +114,12 @@ function painDescription(pain: PainType, diseases: readonly string[]): string {
   ], ['Compárelo con otros tipos de dolor.']);
 }
 
-const vitalTopics: Partial<Record<string, { title: string; lead: string }>> = {
-  'blood-pressure': {
-    title: 'Presión arterial: valores normales, altos y bajos',
-    lead: 'Consulte qué valores de presión arterial se consideran normales, altos o bajos.',
-  },
-  'heart-rhythm': {
-    title: 'Ritmo cardíaco irregular y fibrilación auricular',
-    lead: 'Descubra cómo se siente la fibrilación auricular y qué dispositivos ayudan a detectar un ritmo irregular.',
-  },
-  'sleep-breathing': {
-    title: 'Apnea del sueño: ¿qué significan los grados de gravedad?',
-    lead: 'Descubra cómo se mide la gravedad de la apnea del sueño y qué síntomas pueden aparecer de noche o durante el día.',
-  },
-  'body-weight': {
-    title: 'Peso corporal e IMC: valores y qué significan',
-    lead: 'Descubra cómo se definen los rangos de IMC y qué aportan las medidas de peso y cintura.',
-  },
-};
-
 function vitalTitle(vital: Vital): string {
-  return vitalTopics[vital.id]?.title ?? title(`${vital.name}: valores normales`, `${shortName(vital.name)}: valores normales`);
+  return vital.seo?.title ?? title(`${vital.name}: valores normales`, `${shortName(vital.name)}: valores normales`);
 }
 
 function vitalDescription(vital: Vital): string {
-  const lead = vitalTopics[vital.id]?.lead ?? `${shortName(vital.name)}: valores normales y síntomas que pueden aparecer si la lectura es alta o baja.`;
+  const lead = vital.seo?.lead ?? `${shortName(vital.name)}: valores normales y síntomas que pueden aparecer si la lectura es alta o baja.`;
   const devices = [...new Set(vital.devices.filter((device) => device.measuresDirectly).map((device) => device.name))];
   return describe([lead, `${shortName(vital.name)}: descubra cómo se mide, qué significan los resultados y qué valores requieren atención médica.`],
     examples(devices, 2, alternatives).map((devices) => `Opciones para medir: ${devices}.`),

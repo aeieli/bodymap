@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest';
+import { guideForLocale } from '../client/blood-pressure-guide';
+import { ENABLED_LOCALES } from '../i18n/locales';
 import { loadContent } from '../i18n/content';
 import { gradeBloodPressure, parseBloodPressure, readingOf } from './blood-pressure';
 
@@ -43,22 +45,17 @@ describe('readingOf', () => {
 });
 
 describe('gradeBloodPressure', () => {
-  it('grades by the Chinese 2024 guideline bands', () => {
-    expect(gradeBloodPressure({ systolic: 85, diastolic: 55 })).toMatchObject({ band: 0 });
-    expect(gradeBloodPressure({ systolic: 115, diastolic: 75 })).toMatchObject({ band: 1, split: false });
-    expect(gradeBloodPressure({ systolic: 125, diastolic: 75 })).toMatchObject({ band: 2 });
-    expect(gradeBloodPressure({ systolic: 150, diastolic: 95 })).toMatchObject({ band: 3, split: false });
-    expect(gradeBloodPressure({ systolic: 165, diastolic: 95 })).toMatchObject({ band: 4, split: true });
-    expect(gradeBloodPressure({ systolic: 182, diastolic: 112 })).toMatchObject({ band: 5 });
+  const rule = loadContent('zh').vitals.find((v) => v.id === 'blood-pressure')!.bpRule!;
+  const grade = (systolic: number, diastolic: number) => gradeBloodPressure({ systolic, diastolic }, rule);
+  it.each(ENABLED_LOCALES)('bundles the rule and band ids displayed by %s', (locale) => {
+    const bp = loadContent(locale).vitals.find((v) => v.id === 'blood-pressure')!;
+    expect(guideForLocale(locale)).toEqual({ rule: bp.bpRule, bandIds: bp.bands.map((b) => b.id) });
   });
-
-  it('uses the higher band when the two numbers disagree, even with a low bottom number', () => {
-    expect(gradeBloodPressure({ systolic: 150, diastolic: 55 })).toEqual({ band: 3, split: true });
-    expect(gradeBloodPressure({ systolic: 135, diastolic: 101 })).toEqual({ band: 4, split: true });
-  });
-
-  it('matches the order of the blood pressure bands in the content', () => {
-    const bands = loadContent('zh').vitals.find((v) => v.id === 'blood-pressure')!.bands;
-    expect(bands.map((b) => b.severity)).toEqual(['low', 'normal', 'elevated', 'high', 'high', 'high', 'critical']);
+  it.each([
+    [85, 55, 'low', false], [115, 75, 'normal', false], [120, 80, 'high-normal', false],
+    [150, 95, 'grade-1', false], [165, 95, 'grade-2', true], [180, 110, 'grade-3', false],
+    [150, 55, 'grade-1', true], [135, 101, 'grade-2', true], [119, 59, 'low', false],
+  ] as const)('grades %i/%i under the Chinese rule', (top, bottom, band, split) => {
+    expect(grade(top, bottom)).toEqual({ band, split });
   });
 });

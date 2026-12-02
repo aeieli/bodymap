@@ -1,9 +1,10 @@
+import care from '../../../content/i18n/zh/care.json' with { type: 'json' };
 // The when-to-see-a-doctor block on exam and pain pages. The general signs stand in when the site has no disease for a
 // pain term; scripts/content/medical-review.mjs lists them for the clinician review.
 export const doctor = {
   emergencyTitle: '什么时候要马上去急诊',
   soonTitle: '出现这些，当天或第二天看医生',
-  emergencyEmpty: '这些病在本站没有列出要立刻拨打 120 的信号。症状突然加重，或者你觉得不对劲，仍然可以直接去急诊。',
+  emergencyEmpty: `这些病在本站没有列出要立刻拨打 ${care.emergencyNumber} 的信号。症状突然加重，或者你觉得不对劲，仍然可以直接去急诊。`,
   general: {
     note: '本站还没有收录以这种痛为主要表现的病。下面这些信号对任何疼痛都适用。',
     emergency: [

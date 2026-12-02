@@ -1,3 +1,4 @@
+import careProfile from '../../content/i18n/de/care.json' with { type: 'json' };
 import type { DepartmentId } from '../../domain/departments';
 import type { Disease, Exam, PainType, Symptom, Vital } from '../../domain/types';
 import { shortName } from '../../lib/names';
@@ -90,38 +91,15 @@ function painDescription(pain: PainType, diseaseNames: readonly string[]): strin
   );
 }
 
-const VITAL_TOPICS: Partial<Record<string, { title: string; lead: string }>> = {
-  'blood-pressure': {
-    title: 'Blutdruck: Welche Werte sind normal?',
-    lead: 'Welche Blutdruckwerte sind normal, zu hoch oder zu niedrig?',
-  },
-  'heart-rhythm': {
-    title: 'Herzrhythmus: Wie erkennt man Vorhofflimmern?',
-    lead: 'Wie fühlt sich Vorhofflimmern an? Erfahren Sie, wie Geräte einen unregelmäßigen Herzrhythmus erkennen können.',
-  },
-  'sleep-breathing': {
-    title: 'Schlafapnoe: Was bedeuten die Schweregrade?',
-    lead: 'Wie wird der Schweregrad einer Schlafapnoe gemessen? Erfahren Sie, welche Beschwerden nachts und tagsüber auftreten können.',
-  },
-  'body-weight': {
-    title: 'Körpergewicht und BMI: Was sagen die Werte aus?',
-    lead: 'Wie werden die BMI-Bereiche eingeteilt? So helfen Körpergewicht und Taillenumfang, den Wert besser einzuordnen.',
-  },
-  hrv: {
-    title: 'Herzfrequenzvariabilität (HRV): Was bedeutet der Wert?',
-    lead: 'Die Herzfrequenzvariabilität (HRV) zeigt, wie sich der Abstand zwischen Herzschlägen verändert. Vergleichen Sie Ihre eigenen Messwerte.',
-  },
-};
-
 function vitalTitle(vital: Vital): string {
-  return VITAL_TOPICS[vital.id]?.title ?? `${nameOf(vital)}: Welche Werte sind normal?`;
+  return vital.seo?.title ?? `${nameOf(vital)}: Welche Werte sind normal?`;
 }
 
 function vitalDescription(vital: Vital): string {
   const devices = [...new Set(vital.devices.filter((device) => device.measuresDirectly).map((device) => device.name))].slice(0, 2);
   const tools = fewer(devices, or).map((device) => `Messmöglichkeiten: ${device}.`);
   return describe(
-    [VITAL_TOPICS[vital.id]?.lead ?? `${nameOf(vital)}: Welche Werte sind normal und wie können sich Abweichungen anfühlen?`],
+    [vital.seo?.lead ?? `${nameOf(vital)}: Welche Werte sind normal und wie können sich Abweichungen anfühlen?`],
     tools,
     ['Hier steht, welche Messwerte Sie ärztlich abklären lassen sollten.', 'Erfahren Sie, wann ärztlicher Rat nötig ist.'],
     ['Mit Tipps zum Messen und zur Einordnung.'],
@@ -173,7 +151,7 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
     const action = symptom.id === 'slurred-speech'
       ? 'Holen Sie bei plötzlich verwaschener Sprache sofort Notfallhilfe.'
       : diseases[1]?.urgency === 'emergency'
-        ? 'Bei Notfallzeichen sofort 112 wählen.'
+        ? `Bei Notfallzeichen sofort ${careProfile.emergencyNumber} wählen.`
         : `Holen Sie bei Verdacht auf ${names[0]} sofort Notfallhilfe.`;
     return describe(leads.map((lead) => `${lead} ${action}`),
       ['Hier stehen die Warnzeichen und üblichen Untersuchungen.', 'Hier stehen die Warnzeichen.']);
@@ -222,7 +200,7 @@ function departmentDescription(id: DepartmentId, diseases: readonly Disease[], s
     [...fewer(conditions).map((condition) => `${name} – Beispiele für behandelte Erkrankungen: ${condition}.`), `${name}: Welche Erkrankungen werden dort behandelt?`],
     fewer(signs).map((sign) => `Häufige Symptome: ${sign}.`),
     fewer(tests).map((test) => `Übliche Untersuchungen: ${test}.`),
-    [id === 'emergency' ? 'Erfahren Sie, wann Sie 112 wählen sollten.' : 'Erfahren Sie, wann Sie direkt in die Notaufnahme sollten.', 'Erfahren Sie, wann Sie dort Hilfe finden.'],
+    [id === 'emergency' ? `Erfahren Sie, wann Sie ${careProfile.emergencyNumber} wählen sollten.` : 'Erfahren Sie, wann Sie direkt in die Notaufnahme sollten.', 'Erfahren Sie, wann Sie dort Hilfe finden.'],
     ['Hier finden Sie typische Beschwerden und Untersuchungen.'],
   );
 }

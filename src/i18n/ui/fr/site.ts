@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/fr/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 const date = new Intl.DateTimeFormat('fr', { dateStyle: 'long', timeZone: 'UTC' });
@@ -29,7 +30,7 @@ export const site: Dict['site'] = {
     credits: 'Sources',
   },
   footer: {
-    note: 'Ces informations de santé ne permettent pas de poser un diagnostic. En cas de signe d’urgence, appelez les secours : 15 ou 112 en France, 112 en Belgique, 144 en Suisse, 911 au Canada.',
+    note: care.copy.footer.replace('{emergencyNumber}', care.emergencyNumber),
     nav: 'Navigation de pied de page',
   },
   tabs: { label: 'Navigation en bas de page', home: 'Accueil', symptom: 'Symptômes', disease: 'Maladies', pain: 'Douleurs', vital: 'Mesures' },

@@ -42,7 +42,8 @@ const MedicalCondition = z.strictObject({
   url: siteUrl,
   code: z.strictObject({ '@type': typed('MedicalCode'), code: z.string().regex(/^[0-9A-Z]{2}[0-9A-Z.]+$/), codingSystem: typed('ICD-11') }).optional(),
   signOrSymptom: z.array(refTo('MedicalSymptom')).min(1),
-  typicalTest: z.array(refTo('MedicalTest')).min(1),
+  typicalTest: z.array(refTo('MedicalTest')),
+  description: name.optional(),
   relevantSpecialty: z.array(specialty).min(1).optional(),
 });
 
@@ -50,6 +51,7 @@ const MedicalSymptom = z.strictObject({
   '@type': typed('MedicalSymptom'),
   name,
   alternateName: z.array(name),
+  description: name.optional(),
   url: siteUrl,
   associatedAnatomy: z.array(z.strictObject({ '@type': typed('AnatomicalStructure'), name })).min(1).optional(),
   relevantSpecialty: z.array(specialty).min(1).optional(),
@@ -60,7 +62,7 @@ const MedicalTest = z.strictObject({
   name,
   description: name,
   url: siteUrl,
-  usedToDiagnose: z.array(refTo('MedicalCondition')).min(1),
+  usedToDiagnose: z.array(refTo('MedicalCondition')),
   relevantSpecialty: z.array(specialty).min(1).optional(),
 });
 

@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/ja/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const disease: Dict['disease'] = {
@@ -23,7 +24,7 @@ export const disease: Dict['disease'] = {
   departments: '受診する診療科',
   severePain: (department) => `強い痛みがあるとき · ${department}`,
   exams: 'よく行われる検査',
-  redFlags: '次のサインのどれか一つでもあれば、今すぐ119番（救急車）または救急外来へ',
+  redFlags: `次のサインのどれか一つでもあれば、今すぐ${care.emergencyNumber}番（救急車）または救急外来へ`,
   seeDoctorSoon: '次のサインのどれか一つでもあれば、今日から明日にかけて受診を',
   related: '同じ部位のほかの病気',
 };

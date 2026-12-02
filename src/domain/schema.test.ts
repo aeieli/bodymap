@@ -30,7 +30,8 @@ const disease = {
   en: 'Lumbar disc herniation',
   chapter: 'bones-joints-muscles',
   regions: ['lower-back', 'thigh-back'],
-  symptoms: [{ symptom: 'leg-pain', note: '腿痛重于腰痛' }] as { symptom: string; note?: string }[],
+  symptomNotes: { 'leg-pain': '腿痛重于腰痛' },
+  symptoms: [{ symptom: 'leg-pain' }] as { symptom: string; note?: string }[],
   signs: ['久坐后加重'],
   pain: [{ painType: 'radiating-pain', pattern: { kind: 'radiate', path: ['lower-back', 'thigh-back'], travelSec: 2 }, ...course }] as {
     painType: string;
@@ -40,8 +41,7 @@ const disease = {
     duration?: string[];
   }[],
   vitals: ['heart-rate'],
-  urgency: 'routine',
-  departments: ['orthopedics'] as string[],
+  careRoute: { urgency: 'routine', first: { department: 'orthopedics' }, specialties: [] as { department: string; access: string }[] },
   exams: ['lumbar-mri'],
   redFlags: ['会阴部发麻'],
   seeDoctorSoon: ['疼痛六周不缓解'],
@@ -61,7 +61,7 @@ const vital = {
   standard: '《诊断学》成人静息心率',
   notes: [],
   review: [],
-  bands: [{ label: '正常', range: '60–100', severity: 'normal', feelings: [], regions: ['wrist-hand-l'] }],
+  bands: [{ id: 'normal', label: '正常', range: '60–100', severity: 'normal', feelings: [], regions: ['wrist-hand-l'] }],
   devices: [{ name: 'Apple Watch', feature: '心率', measuresDirectly: true, notes: '光学传感器' }],
   sources: [{ title: 'MedlinePlus: Pulse', url: 'https://medlineplus.gov/ency/article/003399.htm' }],
 };
@@ -164,19 +164,19 @@ describe('parseContent', () => {
     symptomRaw.diseases[0]!.symptoms.push({ symptom: 'hiccups' });
     expect(failure(symptomRaw)).toMatch(/Unknown symptom id "hiccups"[\s\S]*diseases\[0\]\.symptoms\[1\]\.symptom/);
     const departmentRaw = fixture();
-    departmentRaw.diseases[0]!.departments.push('psychiatry');
-    expect(failure(departmentRaw)).toMatch(/Unknown department id "psychiatry"[\s\S]*diseases\[0\]\.departments\[1\]/);
+    departmentRaw.diseases[0]!.careRoute.specialties.push({ department: 'psychiatry', access: 'direct' });
+    expect(failure(departmentRaw)).toMatch(/Unknown department id "psychiatry"[\s\S]*diseases\[0\]\.careRoute\.specialties\[0\]\.department/);
     const examRaw = fixture();
     examRaw.diseases[0]!.exams.push('pet-ct');
     expect(failure(examRaw)).toMatch(/Unknown exam id "pet-ct"[\s\S]*diseases\[0\]\.exams\[1\]/);
   });
 
-  it('rejects a disease without a symptom, a department or an exam', () => {
-    for (const field of ['symptoms', 'departments', 'exams'] as const) {
-      const raw = fixture();
-      raw.diseases[0]![field] = [];
-      expect(failure(raw)).toContain(`diseases[0].${field}`);
-    }
+  it('requires linked symptoms and accepts a route with no initial exam', () => {
+    const raw = fixture();
+    raw.diseases[0]!.exams = [];
+    expect(failure(raw)).toBe('');
+    raw.diseases[0]!.symptoms = [];
+    expect(failure(raw)).toContain('diseases[0].symptoms');
   });
 
   it('rejects a symptom that no disease uses', () => {
@@ -295,21 +295,21 @@ describe('parseContent', () => {
 
   it('sends people to the emergency department first exactly when urgency is emergency', () => {
     const emergencyLast = fixture();
-    emergencyLast.diseases[0]!.urgency = 'emergency';
-    emergencyLast.diseases[0]!.departments = ['orthopedics', 'emergency'];
+    emergencyLast.diseases[0]!.careRoute.urgency = 'emergency';
+    emergencyLast.diseases[0]!.careRoute.specialties = [{ department: 'emergency', access: 'direct' }];
     expect(failure(emergencyLast)).toMatch(/urgency "emergency" must send people to the emergency department first/);
     const routineFirst = fixture();
-    routineFirst.diseases[0]!.departments = ['emergency', 'orthopedics'];
+    routineFirst.diseases[0]!.careRoute.first.department = 'emergency';
     expect(failure(routineFirst)).toMatch(/urgency "routine" must not send people/);
     const secondStop = fixture();
-    secondStop.diseases[0]!.departments = ['orthopedics', 'emergency'];
+    secondStop.diseases[0]!.careRoute.specialties = [{ department: 'emergency', access: 'direct' }];
     expect(failure(secondStop)).toBe('');
   });
 
   it('rejects an emergency disease without red flags', () => {
     const raw = fixture();
-    raw.diseases[0]!.urgency = 'emergency';
-    raw.diseases[0]!.departments = ['emergency'];
+    raw.diseases[0]!.careRoute.urgency = 'emergency';
+    raw.diseases[0]!.careRoute.first.department = 'emergency';
     raw.diseases[0]!.redFlags = [];
     expect(failure(raw)).toMatch(/an emergency disease needs red flags[\s\S]*diseases\[0\]\.redFlags/);
   });
@@ -367,8 +367,8 @@ describe('loadContent', () => {
     expect(empty).toEqual([]);
   });
 
-  it('sends at least one disease to every registered department', () => {
-    const unused = DEPARTMENT_IDS.filter((id) => !content.diseases.some((d) => d.departments.includes(id)));
+  it('sends at least one disease to every locally available department', () => {
+    const unused = DEPARTMENT_IDS.filter((id) => !content.care.unavailableDepartments.includes(id) && !content.diseases.some((d) => d.departments.includes(id)));
     expect(unused).toEqual([]);
   });
 

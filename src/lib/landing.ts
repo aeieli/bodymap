@@ -1,3 +1,4 @@
+import { careDetails } from './care';
 import type { ContentIndex } from '../domain/content-index';
 import { DEPARTMENT_IDS, type DepartmentId } from '../domain/departments';
 import type { Content } from '../domain/schema';
@@ -19,7 +20,7 @@ export interface Attributed {
   diseases: readonly Disease[];
 }
 
-type Indexed = Pick<Content, 'symptoms' | 'exams' | 'diseases' | 'painTypes'> & { index: ContentIndex };
+type Indexed = Pick<Content, 'care' | 'symptoms' | 'exams' | 'diseases' | 'painTypes'> & { index: ContentIndex };
 
 const URGENCY_RANK = new Map(URGENCIES.map((u, i) => [u, i]));
 
@@ -133,14 +134,14 @@ export type DepartmentRole = 'first' | 'after-emergency' | 'alternative' | 'when
 
 export function departmentRole(disease: Disease, id: DepartmentId): DepartmentRole {
   const i = disease.departments.indexOf(id);
-  if (i === 0) return 'first';
+  if (disease.care.steps[0]?.department === id) return 'first';
   if (id === 'emergency') return 'when-severe';
-  if (i === 1 && disease.departments[0] === 'emergency') return 'after-emergency';
+  if (i === 1 && disease.urgency === 'emergency') return 'after-emergency';
   return 'alternative';
 }
 
 export interface DepartmentLanding {
-  diseases: { disease: Disease; role: DepartmentRole }[];
+  diseases: { disease: Disease; role: DepartmentRole; routeDetails?: string[] }[];
   symptoms: Tally<Symptom>[];
   exams: Tally<Exam>[];
   emergency: Attributed[];
@@ -151,7 +152,11 @@ export interface DepartmentLanding {
 export function departmentLanding(id: DepartmentId, content: Indexed, locale: Locale): DepartmentLanding {
   const diseases = byUrgency(content.index.byDepartment.get(id) ?? [], locale);
   return {
-    diseases: diseases.map((disease) => ({ disease, role: departmentRole(disease, id) })),
+    diseases: diseases.map((disease) => ({
+      disease,
+      role: departmentRole(disease, id),
+      routeDetails: disease.care.distinctRoles ? careDetails(disease, content.care) : undefined,
+    })),
     symptoms: tally(diseases, (d) => d.symptoms.map((s) => s.symptom), content.symptoms),
     exams: tally(diseases, (d) => d.exams, content.exams),
     emergency: mergeSigns(diseases, (d) => d.redFlags),

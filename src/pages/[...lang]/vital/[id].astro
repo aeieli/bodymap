@@ -21,7 +21,7 @@ interface Props {
 }
 
 const { vital, locale } = Astro.props;
-const { diseases } = loadContent(locale);
+const { diseases, care } = loadContent(locale);
 const t = ui(locale);
 const p = t.vital.page;
 const related = diseases.filter((d) => d.vitals.includes(vital.id));
@@ -42,7 +42,7 @@ const bands = vital.bands.map((b) => ({
     <header class="head">
       <nav aria-label={t.site.crumbs} class="crumbs"><a href={localePath(locale, '/vitals/')}>{t.terms.nav.vital}</a><span aria-hidden="true">/</span><span>{vital.name}</span></nav>
       <h1>{vital.name} {LOCALES[locale].showEnglishMedicalName && <span class="en">{vital.en}</span>}</h1>
-      <p class="unit">{p.unit(vital.unit)}</p>
+      <p class="unit">{p.unit([vital.unit, vital.secondaryUnit].filter(Boolean).join(' / '))}</p>
     </header>
 
     <div class="main-col">
@@ -85,7 +85,7 @@ const bands = vital.bands.map((b) => ({
         </div>
       </section>
 
-      <section>
+      {vital.devices.length > 0 && <section>
         <h2>{p.devices}</h2>
         <div class="table-wrap">
           <table>
@@ -113,7 +113,7 @@ const bands = vital.bands.map((b) => ({
             </tbody>
           </table>
         </div>
-      </section>
+      </section>}
 
       {
         vital.notes.length > 0 && (
@@ -141,7 +141,7 @@ const bands = vital.bands.map((b) => ({
         )
       }
 
-      <p class="standard">{vital.standard}</p>
+      <p class="standard">{vital.standard} <span>{care.guidance.replace('{country}', care.country)}</span></p>
       <SourcesLine sources={vital.sources} anchor={`vital-${vital.id}`} />
       <PageTrust />
     </div>
@@ -157,8 +157,9 @@ const bands = vital.bands.map((b) => ({
 <script>
   import { whenViewer } from '../../../client/viewer-ready';
   import type { RegionId } from '../../../domain/types';
-  import { fill } from '../../../i18n/format';
-  import { gradeBloodPressure, parseBloodPressure, readingOf } from '../../../lib/blood-pressure';
+  import { guideForLocale } from '../../../client/blood-pressure-guide';
+  import { pageLocale } from '../../../client/locale';
+  import { mountBloodPressureForm } from '../../../client/blood-pressure-form';
 
   const { bands, start } = JSON.parse(document.getElementById('vital-bands')!.textContent!) as {
     bands: { regions: RegionId[]; where: string }[];
@@ -196,51 +197,10 @@ const bands = vital.bands.map((b) => ({
   // Blood pressure: two typed numbers pick their band, so nobody has to compare them against the list by hand.
   const check = document.querySelector<HTMLFormElement>('[data-check]');
   if (check) {
-    const text = JSON.parse(check.querySelector('[data-check-strings]')!.textContent!) as {
-      result: string;
-      split: string;
-      invalid: string;
-      bands: string[];
-    };
-    const top = check.querySelector<HTMLInputElement>('[data-top]')!;
-    const bottom = check.querySelector<HTMLInputElement>('[data-bottom]')!;
-    const result = check.querySelector<HTMLElement>('[data-check-result]')!;
-    // While a number is still being typed (the 9 on the way to 95, or a box cleared to retype it) it is not wrong yet:
-    // the line keeps its last answer, and says the reading is invalid only once the field is left. It goes when both
-    // boxes are empty.
-    const update = (committed: boolean) => {
-      if (!top.value && !bottom.value) {
-        result.hidden = true;
-        return;
-      }
-      if (!top.value || !bottom.value) return;
-      const typed = readingOf(Number(top.value), Number(bottom.value));
-      if (!typed) {
-        if (!committed) return;
-        result.textContent = text.invalid;
-        result.dataset.invalid = 'true';
-        result.hidden = false;
-        return;
-      }
-      const { band, split } = gradeBloodPressure(typed);
-      result.textContent = `${fill(text.result, { reading: `${typed.systolic}/${typed.diastolic}`, band: text.bands[band]! })}${split ? ` ${text.split}` : ''}`;
-      result.dataset.invalid = 'false';
-      result.hidden = false;
-      current = band;
+    mountBloodPressureForm(check, location.search, guideForLocale(pageLocale), (index) => {
+      current = index;
       void show();
-    };
-    check.addEventListener('submit', (event) => event.preventDefault());
-    for (const field of [top, bottom]) {
-      field.addEventListener('input', () => update(false));
-      field.addEventListener('change', () => update(true));
-    }
-    // A reading typed into the site search arrives as ?reading=150/95.
-    const arrived = parseBloodPressure(new URLSearchParams(location.search).get('reading') ?? '');
-    if (arrived) {
-      top.value = String(arrived.systolic);
-      bottom.value = String(arrived.diastolic);
-      update(true);
-    }
+    });
   }
 </script>
 

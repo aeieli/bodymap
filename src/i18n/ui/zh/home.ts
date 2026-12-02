@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/zh/care.json' with { type: 'json' };
 // The home page. Section titles that name a way in (按部位, 疼痛词典, 身体数值) come from terms.nav.
 export const home = {
   title: '哪里痛查什么病：点人体查症状、科室和检查',
@@ -22,5 +23,5 @@ export const home = {
   /** A reading outside the normal range and what it can feel like. */
   offReading: (label: string, feelings: readonly string[]) => `${label}：${feelings.join('、')}。`,
   device: (name: string, direct: boolean) => `${name}：${direct ? '直接测' : '只提示，不出数值'}`,
-  emergencyHeading: '这些情况别查了，直接去急诊或拨打 120',
+  emergencyHeading: `这些情况别查了，直接去急诊或拨打 ${care.emergencyNumber}`,
 };

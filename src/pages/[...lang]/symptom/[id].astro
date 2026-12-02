@@ -18,6 +18,7 @@ import { PICKABLE_REGIONS } from '../../../domain/region-pick';
 import { loadContent } from '../../../i18n/content';
 import type { Disease, Symptom } from '../../../domain/types';
 import { symptomLanding, symptomNote } from '../../../lib/landing';
+import { careDetails } from '../../../lib/care';
 import { shortName } from '../../../lib/names';
 import { ogImage } from '../../../lib/og';
 import { seo } from '../../../lib/seo';
@@ -58,10 +59,11 @@ const answer =
   (diseases.length === 1 ? t.answerOne(symptom.name, names(diseases)) : t.answerMany(symptom.name, names(diseases.slice(0, 3)), diseases.length)) +
   (urgent.length ? t.answerUrgent(names(urgent)) : '');
 
+const hasServices = diseases.some((d) => d.care.distinctRoles);
 const rows = diseases.map((d) => ({
   disease: d,
   note: symptomNote(d, symptom.id),
-  details: [t.departments(d.departments.map((id) => terms.departments[id])), t.exams(d.exams.slice(0, 3).map((id) => examById.get(id)!.name))],
+  details: [...(d.care.distinctRoles ? careDetails(d, content.care) : [t.departments(d.care.steps.map((s) => s.label))]), t.exams(d.exams.slice(0, 3).map((id) => examById.get(id)!.name))],
 }));
 
 const usedFor = (examId: string) => diseases.filter((d) => d.exams.includes(examId));
@@ -70,7 +72,11 @@ const examItems = page.exams.map(({ item }) => ({
   label: item.name,
   meta: t.examMeta(names(usedFor(item.id)), item.plain),
 }));
-const departmentItems = page.departments.map(({ item, count }) => ({
+const specialtyIds = new Set(diseases.flatMap((d) => [
+  ...('department' in d.careRoute.first ? [d.careRoute.first.department] : []),
+  ...d.careRoute.specialties.map((s) => s.department),
+]));
+const departmentItems = page.departments.filter(({ item }) => specialtyIds.has(item.id)).map(({ item, count }) => ({
   href: `/department/${item.id}/`,
   label: terms.departments[item.id],
   meta: landing.labels(names(diseases.filter((d) => d.departments.includes(item.id)))),
@@ -92,7 +98,7 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
   current="symptom"
   type="article"
   crumbs={crumbs}
-  schema={{ type: 'MedicalWebPage', about: medicalSymptom(symptom, departmentIds, locale) }}
+  schema={{ type: 'MedicalWebPage', about: medicalSymptom(symptom, departmentIds, locale, diseases) }}
   ogImage={ogImage('symptom', symptom.id)}
 >
   <LandingShell crumbs={crumbs} heading={heading} asideFirst>
@@ -169,7 +175,10 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
         credit={diseases.length > 1}
         empty={t.emergencyEmpty(symptom.name)}
       />
-      <Panel title={t.departmentsTitle} note={diseases.length > 1 ? t.departmentsMany : t.departmentsOne(names(diseases))}>
+      {hasServices && <Panel title={content.care.labels.start}>
+        <LinkList items={diseases.map((d) => ({ href: `/disease/${d.id}/`, label: shortName(d.name), meta: careDetails(d, content.care).join(' · ') }))} />
+      </Panel>}
+      <Panel title={hasServices ? content.care.labels.specialties : t.departmentsTitle} note={hasServices ? undefined : diseases.length > 1 ? t.departmentsMany : t.departmentsOne(names(diseases))}>
         <LinkList items={departmentItems} ordered />
       </Panel>
       <a class="cta" href={finder}>

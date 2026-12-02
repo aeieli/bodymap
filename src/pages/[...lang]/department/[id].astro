@@ -31,6 +31,7 @@ const diseases = page.diseases.map((x) => x.disease);
 const { terms, landing, site } = ui(locale);
 const t = landing.department;
 const name = terms.departments[id];
+const unavailable = content.care.unavailableDepartments.includes(id);
 const total = content.diseases.length;
 const symptomById = new Map(content.symptoms.map((s) => [s.id, s]));
 const names = (list: readonly Disease[]) => list.map((d) => shortName(d.name));
@@ -42,13 +43,13 @@ const crumbs = [
 ];
 
 const firsts = page.diseases.filter((x) => x.role === 'first').length;
-const lede = diseases.length === 1 ? t.ledeOne(total, names(diseases), name) : t.ledeMany(total, diseases.length, firsts, name);
+const lede = unavailable ? content.care.labels.unavailable : diseases.length === 1 ? t.ledeOne(total, names(diseases), name) : t.ledeMany(total, diseases.length, firsts, name);
 
-const rows = page.diseases.map(({ disease, role }) => ({
+const rows = page.diseases.map(({ disease, role, routeDetails }) => ({
   disease,
-  tag: t.role[role],
+  tag: disease.careRoute.specialties.find((s) => s.department === id)?.access === 'referral' ? content.care.labels.referral : t.role[role],
   note: landing.labels(disease.symptoms.slice(0, 4).map((s) => symptomById.get(s.symptom)!.name)),
-  details: [t.order(disease.departments.map((d) => terms.departments[d]))],
+  details: routeDetails ?? [t.order(disease.care.steps.map((s) => s.label))],
 }));
 
 const usedFor = (examId: string) => diseases.filter((d) => d.exams.includes(examId));
@@ -72,6 +73,7 @@ const alongside = page.alongside.map(({ item, count }) => ({
   <LandingShell crumbs={crumbs} heading={seo(locale).departmentHeading(id)}>
     <p class="lede" slot="lede">{lede}</p>
 
+    {diseases.length > 0 && <>
     <Block title={t.diseasesTitle(name)}>
       <DiseaseRows rows={rows} />
     </Block>
@@ -84,12 +86,15 @@ const alongside = page.alongside.map(({ item, count }) => ({
       <LinkList items={examItems} />
     </Block>
 
+    </>}
+
     <div class="footnotes" data-foot>
-      <DerivedSources diseases={diseases} />
+      {diseases.length > 0 && <DerivedSources diseases={diseases} />}
       <PageTrust />
     </div>
 
     <Fragment slot="aside">
+      {diseases.length > 0 && <>
       <SignList
         tone="emergency"
         title={isEmergency ? t.emergencyTitle : t.skipClinicTitle}
@@ -111,6 +116,7 @@ const alongside = page.alongside.map(({ item, count }) => ({
           </a>
         )
       }
+      </>}
     </Fragment>
   </LandingShell>
 </Layout>

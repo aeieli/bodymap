@@ -150,7 +150,7 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
                 <div class="items">
                   {group.items.map((d) => (
                     <a class="item" href={localePath(locale, `/disease/${d.id}/`)} data-terms={searchTerms(d)} data-sex={d.sex}>
-                      {shortName(d.name)}
+                      {shortName(d.name)}{tab.id === 'department' && d.care.distinctRoles && ` · ${d.care.steps.map((s) => s.label).join(' → ')}`}
                     </a>
                   ))}
                 </div>

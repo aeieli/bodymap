@@ -126,36 +126,18 @@ function painDescription(painType: PainType, diseaseNames: readonly string[]): s
   );
 }
 
-const VITAL_TOPICS: Partial<Record<string, { title: string; lead: string }>> = {
-  'blood-pressure': {
-    title: 'Blood pressure: normal ranges',
-    lead: 'See which blood pressure readings are normal, high or low.',
-  },
-  'heart-rhythm': {
-    title: 'Heart rhythm and atrial fibrillation: what to look for',
-    lead: 'Learn what atrial fibrillation can feel like and how devices can help detect an irregular heart rhythm.',
-  },
-  'sleep-breathing': {
-    title: 'Sleep apnea: what do the severity levels mean?',
-    lead: 'Learn how sleep apnea severity is measured and which symptoms can appear during the night or during the day.',
-  },
-  'body-weight': {
-    title: 'Body weight and BMI: ranges and what they mean',
-    lead: 'Learn how BMI ranges are defined and how weight and waist measurements can help put them in context.',
-  },
-};
-
 function vitalTitle(vital: Vital): string {
-  return VITAL_TOPICS[vital.id]?.title ?? `${vital.name}: normal ranges`;
+  return vital.seo?.title ?? `${vital.name}: normal ranges`;
 }
 
 function vitalDescription(vital: Vital): string {
-  const lead = VITAL_TOPICS[vital.id]?.lead
+  const lead = vital.seo?.lead
     ?? `See the normal range for ${lower(shortName(vital.name))} and what symptoms can come with highs or lows.`;
   const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly).map((d) => lower(d.name)))].slice(0, 2);
   const tools = devices.map((_, i) => `Measurement options include ${examplesList(devices.slice(i))}.`);
   return describe([lead, `See how ${lower(vital.name)} is measured and what the results mean.`], tools,
-    ['See which readings need medical attention.']);
+    ['See which readings need medical attention.'],
+    vital.devices.length ? [] : ['The guide names the units and explains the ranges.']);
 }
 
 function symptomHeading(symptom: Symptom): string {

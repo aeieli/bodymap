@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/de/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 const date = new Intl.DateTimeFormat('de', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -30,7 +31,7 @@ export const site: Dict['site'] = {
     credits: 'Quellen',
   },
   footer: {
-    note: 'Diese Gesundheitsinfos ersetzen keine Diagnose. Wählen Sie bei Notfallzeichen sofort 112.',
+    note: care.copy.footer.replace('{emergencyNumber}', care.emergencyNumber),
     nav: 'Navigation am Seitenende',
   },
   tabs: { label: 'Navigation am unteren Bildschirmrand', home: 'Start', symptom: 'Symptome', disease: 'Erkrankungen', pain: 'Schmerzen', vital: 'Messwerte' },

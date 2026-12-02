@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/zh/care.json' with { type: 'json' };
 // The chrome every page shares: header, menu, footer, tab bar, search, credits, trust line, sources, 404.
 export const site = {
   description: '身体信号图鉴是 Safafish 的互动健康科普网站，用三维人体解释症状、疼痛和常见检查。',
@@ -28,7 +29,7 @@ export const site = {
     credits: '内容来源',
   },
   footer: {
-    note: '本站为医学科普，不能代替医生诊断。出现急症信号请拨打 120。',
+    note: care.copy.footer.replace('{emergencyNumber}', care.emergencyNumber),
     nav: '页脚导航',
   },
   tabs: { label: '底部导航', home: '首页', symptom: '症状', disease: '疾病', pain: '词典', vital: '数值' },

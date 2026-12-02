@@ -1,0 +1,67 @@
+{
+  "country": "대한민국",
+  "emergencyNumber": "119",
+  "guidance": "{country} 기준 안내",
+  "services": {
+    "family-doctor": {
+      "label": "주치의",
+      "department": "general-practice"
+    },
+    "pharmacist": {
+      "label": "약사"
+    },
+    "ambulance": {
+      "label": "응급 구조",
+      "department": "emergency",
+      "number": "emergency"
+    }
+  },
+  "departmentLabels": {
+    "emergency": "응급실",
+    "fever-clinic": "발열 클리닉",
+    "general-practice": "가정의학과",
+    "cardiology": "순환기내과",
+    "respiratory": "호흡기내과",
+    "gastroenterology": "소화기내과",
+    "neurology": "신경과",
+    "endocrinology": "내분비내과",
+    "nephrology": "신장내과",
+    "hematology": "혈액내과",
+    "rheumatology": "류마티스내과",
+    "general-surgery": "일반외과",
+    "hepatobiliary-surgery": "간담췌외과",
+    "vascular-surgery": "혈관외과",
+    "urology": "비뇨의학과",
+    "orthopedics": "정형외과",
+    "spine-surgery": "척추외과",
+    "pain-management": "마취통증의학과",
+    "rehabilitation": "재활의학과",
+    "dermatology": "피부과",
+    "gynecology": "산부인과",
+    "ophthalmology": "안과",
+    "ent": "이비인후과"
+  },
+  "unavailableDepartments": [],
+  "labels": {
+    "start": "먼저 연락할 곳",
+    "specialties": "관련 진료과",
+    "referral": "의뢰 후 진료",
+    "direct": "직접 진료",
+    "unavailable": "국내에는 이 진료과가 없습니다"
+  },
+  "copy": {
+    "footer": "이 사이트는 진단이 아닌 건강 정보입니다. 응급 위험 신호가 보이면 즉시 {emergencyNumber}에 신고하세요.",
+    "urgentAction": "지금 바로 응급실에 가거나 {emergencyNumber}에 신고하세요.",
+    "directoryIntro": "병원 진료과 목록입니다. 외래 분류는 중국 본토 병원의 체계를 바탕으로 하며 한국에서 널리 쓰이는 진료과 명칭으로 옮겼습니다. 한 질환도 여러 진료과에서 볼 수 있으며, 각 진료과 페이지에서 우선 방문 과인지 대안인지 안내합니다.",
+    "organization": {
+      "lead": "중국 본토 병원의 외래 진료과 체계를 기준으로 정리했습니다. ",
+      "text": "진료과 목록은 중국 본토 병원의 외래 분류를 따르며, 먼저 방문해 볼 순서대로 나열했습니다. 주요 검사도 보통 먼저 시행하는 순서로 적었습니다. 각 질환에는 즉시 응급 진료 필요 가능, 1~2일 안에 진료, 일반 외래 진료의 세 단계로 응급도를 표시합니다."
+    },
+    "routeHelp": "각 질환 안내에서 증상에 따라 언제 진료를 받아야 하는지, 먼저 누구에게 연락해야 하는지, 어떤 진료과가 관여하는지 확인할 수 있습니다."
+  },
+  "urgency": {
+    "emergency": "즉시 응급 진료 필요 가능",
+    "soon": "가급적 빨리 진료",
+    "routine": "일반 외래 진료"
+  }
+}

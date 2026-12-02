@@ -70,9 +70,10 @@ const emergencySigns = [
   ['aortic-dissection', 0],
   ['copd', 0],
 ] as const;
-const signs = emergencySigns.map(([id, i]) => {
+const signs = emergencySigns.flatMap(([id, i]) => {
   const disease = byId(diseases, id);
-  return { text: withoutAside(disease.redFlags[i]!), disease };
+  const flag = disease.redFlags[i];
+  return flag ? [{ text: withoutAside(flag), disease }] : [];
 });
 
 ---

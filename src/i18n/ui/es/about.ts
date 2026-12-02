@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/es/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 import type { AboutCounts } from '../zh/about';
 
@@ -28,10 +29,7 @@ export const about: Dict['about'] = {
         lead: 'Escribimos con nuestras propias palabras. ',
         text: 'Reescribimos el texto de las fuentes con palabras cotidianas y sólo después añadimos términos médicos como detalle adicional. Un programa compara el texto en chino, frase por frase, con las fuentes en chino que cita. Si una frase coincide en 16 caracteres seguidos o más, la detectamos y la reescribimos.',
       },
-      {
-        lead: 'Seguimos la organización de los hospitales de China continental. ',
-        text: 'Las especialidades siguen la organización de las consultas externas de los hospitales de China continental y aparecen en el orden en que se suele acudir a ellas. Las pruebas también aparecen en el orden habitual. Cada ficha indica si puede hacer falta atención urgente de inmediato, una consulta en 1 o 2 días o una cita de rutina.',
-      },
+      care.copy.organization,
       {
         lead: 'Las páginas de síntomas, departamentos y pruebas se basan en las fichas de afecciones. ',
         text: 'Las páginas de síntomas, como la de dolor de pecho, reúnen las afecciones, especialidades, pruebas y señales de alarma de las fichas. Cada dato identifica la ficha de origen.',

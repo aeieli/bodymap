@@ -77,27 +77,8 @@ function painDescription(pain: PainType, diseaseNames: readonly string[]): strin
   );
 }
 
-const VITAL_TOPICS: Partial<Record<string, { title: string; lead: string }>> = {
-  'blood-pressure': {
-    title: 'Tension artérielle : quelles valeurs sont normales ?',
-    lead: 'Découvrez quelles valeurs de tension sont normales, trop élevées ou trop basses.',
-  },
-  'heart-rhythm': {
-    title: 'Rythme cardiaque et fibrillation auriculaire : les signes',
-    lead: 'Découvrez les signes de fibrillation auriculaire et comment certains appareils aident à repérer un rythme cardiaque irrégulier.',
-  },
-  'sleep-breathing': {
-    title: 'Apnée du sommeil : que signifient les degrés de gravité ?',
-    lead: 'Voyez comment on mesure la gravité de l’apnée du sommeil et quels signes peuvent apparaître la nuit ou le jour.',
-  },
-  'body-weight': {
-    title: 'Poids et IMC : quelles valeurs et que signifient-elles ?',
-    lead: 'Voyez comment on définit les seuils de l’IMC et comment le poids et le tour de taille aident à interpréter ces valeurs.',
-  },
-};
-
 function vitalTitle(vital: Vital): string {
-  return VITAL_TOPICS[vital.id]?.title ?? fit(
+  return vital.seo?.title ?? fit(
     `${shortName(vital.name)} : quelles valeurs sont normales ?`,
     `${shortName(vital.name)} : valeurs normales`,
     vital.name,
@@ -106,7 +87,7 @@ function vitalTitle(vital: Vital): string {
 
 function vitalDescription(vital: Vital): string {
   const name = shortName(vital.name);
-  const lead = VITAL_TOPICS[vital.id]?.lead ?? `${name} : quelles valeurs sont normales et que peut-on ressentir si elles sont trop hautes ou trop basses ?`;
+  const lead = vital.seo?.lead ?? `${name} : quelles valeurs sont normales et que peut-on ressentir si elles sont trop hautes ou trop basses ?`;
   const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly).map((d) => label(d.name)))];
   return describe(
     [lead, `${name} : comment prendre cette mesure et interpréter le résultat ?`],

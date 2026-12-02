@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/es/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const terms: Dict['terms'] = {
@@ -72,31 +73,7 @@ export const terms: Dict['terms'] = {
     left: 'Otros lugares',
     right: 'Otros lugares',
   },
-  departments: {
-    emergency: 'Urgencias',
-    'fever-clinic': 'Consulta para pacientes con fiebre',
-    'general-practice': 'Medicina general',
-    cardiology: 'Cardiología',
-    respiratory: 'Neumología',
-    gastroenterology: 'Gastroenterología',
-    neurology: 'Neurología',
-    endocrinology: 'Endocrinología',
-    nephrology: 'Nefrología (riñones)',
-    hematology: 'Hematología (sangre)',
-    rheumatology: 'Reumatología',
-    'general-surgery': 'Cirugía general',
-    'hepatobiliary-surgery': 'Cirugía de hígado y vesícula biliar',
-    'vascular-surgery': 'Cirugía vascular',
-    urology: 'Urología',
-    orthopedics: 'Traumatología y ortopedia',
-    'spine-surgery': 'Cirugía de columna',
-    'pain-management': 'Clínica del dolor',
-    rehabilitation: 'Rehabilitación',
-    dermatology: 'Dermatología (piel)',
-    gynecology: 'Ginecología',
-    ophthalmology: 'Oftalmología (ojos)',
-    ent: 'Otorrinolaringología (oído, nariz y garganta)',
-  },
+  departments: care.departmentLabels,
   chapters: {
     'heart-vessels': 'Corazón y vasos sanguíneos',
     'lungs-airways': 'Pulmones y vías respiratorias',
@@ -137,11 +114,7 @@ export const terms: Dict['terms'] = {
     high: 'Alto',
     critical: 'Peligroso',
   },
-  urgency: {
-    emergency: 'Puede requerir atención urgente inmediata',
-    soon: 'Consulte pronto a un médico',
-    routine: 'Pida una cita de rutina',
-  },
+  urgency: care.urgency,
   urgencyGroup: {
     emergency: 'Puede requerir atención urgente inmediata',
     soon: 'Consulte a un médico en 1 o 2 días',

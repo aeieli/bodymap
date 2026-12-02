@@ -1,6 +1,10 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { SearchEntry } from '../domain/search';
 import { STEPS } from '../domain/finder-flow';
+import { loadBaseContent } from '../domain/schema';
+import { localize, overlayFiles } from '../i18n/content';
+import { gradeBloodPressure } from '../lib/blood-pressure';
+import { mountBloodPressureForm } from './blood-pressure-form';
 import { ui } from '../i18n/ui';
 
 // Start with the elements the scripts wire up. Events use Node's EventTarget.
@@ -8,6 +12,7 @@ class ElementStub extends EventTarget {
   attributes = new Map<string, string>();
   children: ElementStub[] = [];
   dataset: Record<string, string> = {};
+  href = '';
   id = '';
   hidden = true;
   textContent = '';
@@ -35,12 +40,23 @@ class ElementStub extends EventTarget {
   querySelectorAll() { return []; }
 }
 
+// Deliberately fictional local bands. Reversing display order also catches accidental index matching.
+const base = loadBaseContent();
+const overlay = structuredClone(overlayFiles('en'));
+const record = overlay.vitals['blood-pressure'] as Record<string, unknown>;
+record.bands = ['upper', 'baseline'].map((id) => ({
+  id, label: `Fixture ${id}`, range: id, severity: 'normal', feelings: [], regions: [],
+}));
+record.bpRule = { defaultBand: 'baseline', thresholds: [{ band: 'upper', match: 'any', systolic: { min: 130 }, diastolic: { min: 85 } }] };
+record.devices = [];
+const local = localize(base, 'en', overlay).vitals.find((v) => v.id === 'blood-pressure')!;
+const guide = { rule: local.bpRule!, bandIds: local.bands.map((b) => b.id) };
 const strings = {
   indexUrl: '/search-index/en.json',
   kinds: ui('en').site.search.kinds,
   empty: ui('en').site.search.empty,
   unavailable: ui('en').site.search.unavailable,
-  bloodPressure: { label: '{reading} · {band}', kind: 'Reading', bands: [], href: '/vital/blood-pressure/' },
+  bloodPressure: { label: '{reading} · {band}', kind: 'Reading', bands: local.bands.map((b) => b.label), href: '/vital/blood-pressure/' },
 };
 const entries = [
   { id: 'chest-pain', kind: 'symptom', label: 'Chest pain', hint: '', href: '/find/?s=chest-pain', terms: ['chestpain'] },
@@ -62,6 +78,7 @@ beforeEach(() => {
   vi.stubGlobal('fetch', fetchIndex);
   vi.stubGlobal('location', { assign, replace, href: 'https://bodymap.test/', search: '' });
   vi.stubGlobal('document', {
+    documentElement: { lang: 'en' },
     getElementById: (id: string) => id === 'search-strings' ? { textContent: JSON.stringify(strings) } : null,
     querySelectorAll: () => [],
     createElement: () => new ElementStub(),
@@ -81,7 +98,7 @@ async function searchBox() {
   root.append(input, list);
   root.querySelector = vi.fn((selector?: string) => selector === 'input' ? input : list);
   const { mountSearch } = await import('./search-box');
-  mountSearch(root as unknown as HTMLElement);
+  mountSearch(root as unknown as HTMLElement, guide);
   return {
     input, list,
     type(value: string) {
@@ -104,6 +121,33 @@ async function searchBox() {
 }
 
 describe('site search', () => {
+  it.each([[130, 85], [118, 85]])('agrees with the reading form and finder for %i/%i', async (top, bottom) => {
+    const pair = `${top}/${bottom}`;
+    const zh = base.vitals.find((v) => v.id === 'blood-pressure')!;
+    expect(zh.bands.length).not.toBe(local.bands.length);
+    expect(gradeBloodPressure({ systolic: top, diastolic: bottom }, zh.bpRule!).band).toBe('high-normal');
+    const box = await searchBox();
+    box.type(pair);
+    const link = box.list.children[0]!.children[0]!;
+    expect(link.children[0]!.children[0]!.textContent).toBe(`${pair} · Fixture upper`);
+    const { finderSearchTarget } = await import('./finder-search');
+    expect(await finderSearchTarget(new URLSearchParams({ q: pair }), (path) => path)).toBe(link.href);
+
+    const form = new ElementStub();
+    const fields = Object.fromEntries(['top', 'bottom', 'check-result', 'check-strings'].map((key) => [`[data-${key}]`, new ElementStub()]));
+    fields['[data-check-strings]']!.textContent = JSON.stringify({ ...ui('en').vital.page.check, bands: strings.bloodPressure.bands });
+    form.querySelector = (key) => fields[key!]!;
+    const select = vi.fn();
+    mountBloodPressureForm(form as unknown as HTMLFormElement, new URL(link.href, 'https://bodymap.test').search, guide, select);
+    expect(guide.bandIds[select.mock.lastCall![0]]).toBe('upper');
+    expect(fields['[data-check-result]']!.textContent).toContain('Fixture upper');
+    fields['[data-top]']!.value = '115';
+    fields['[data-bottom]']!.value = '74';
+    fields['[data-bottom]']!.dispatchEvent(new Event('input'));
+    expect(guide.bandIds[select.mock.lastCall![0]]).toBe('baseline');
+    expect(fields['[data-check-result]']!.textContent).toContain('Fixture baseline');
+  });
+
   it('answers blood pressure locally and clears the previous hit before a failing text lookup', async () => {
     const box = await searchBox();
     box.type('150/95');

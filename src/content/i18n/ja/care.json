@@ -1,0 +1,67 @@
+{
+  "country": "日本",
+  "emergencyNumber": "119",
+  "guidance": "{country}向けの案内",
+  "services": {
+    "family-doctor": {
+      "label": "かかりつけ医",
+      "department": "general-practice"
+    },
+    "pharmacist": {
+      "label": "薬剤師"
+    },
+    "ambulance": {
+      "label": "救急要請",
+      "department": "emergency",
+      "number": "emergency"
+    }
+  },
+  "departmentLabels": {
+    "emergency": "救急科",
+    "fever-clinic": "発熱外来",
+    "general-practice": "総合診療科",
+    "cardiology": "循環器内科",
+    "respiratory": "呼吸器内科",
+    "gastroenterology": "消化器内科",
+    "neurology": "脳神経内科",
+    "endocrinology": "内分泌内科",
+    "nephrology": "腎臓内科",
+    "hematology": "血液内科",
+    "rheumatology": "リウマチ科",
+    "general-surgery": "一般外科",
+    "hepatobiliary-surgery": "肝胆膵外科",
+    "vascular-surgery": "血管外科",
+    "urology": "泌尿器科",
+    "orthopedics": "整形外科",
+    "spine-surgery": "脊椎外科",
+    "pain-management": "ペインクリニック",
+    "rehabilitation": "リハビリテーション科",
+    "dermatology": "皮膚科",
+    "gynecology": "婦人科",
+    "ophthalmology": "眼科",
+    "ent": "耳鼻咽喉科"
+  },
+  "unavailableDepartments": [],
+  "labels": {
+    "start": "最初の相談先",
+    "specialties": "関係する診療科",
+    "referral": "紹介受診",
+    "direct": "直接受診",
+    "unavailable": "国内にはこの診療科はありません"
+  },
+  "copy": {
+    "footer": "本サイトは一般的な健康情報であり、医師の診断に代わるものではありません。緊急サインがある場合は、すぐに{emergencyNumber}番（救急車）へ連絡してください。",
+    "urgentAction": "今すぐ救急外来を受診するか、{emergencyNumber}番（救急車）に連絡してください。",
+    "directoryIntro": "病院の診療科ごとに整理しています。診療科の並びは中国本土の病院外来体制をもとにしつつ、日本の医療機関で一般的な科名をあてています。1つの病気でも複数の科で診られることが多く、各ページで最初に検討する科か別の選択肢かを示しています。",
+    "organization": {
+      "lead": "診療科の構成について。",
+      "text": "診療科の分類と受診の順番は中国本土の病院の外来体制をもとに整理しており、日本語版では日本の医療機関で一般的な診療科名をあてています。検査は通常行われる順に並べ、緊急度は「今すぐ救急受診が必要な場合がある」「1〜2日以内に受診する」「通常外来での受診・継続管理」の3段階で示しています。"
+    },
+    "routeHelp": "各病気のページでは、症状に応じていつ受診するか、最初にどこへ相談するか、どの診療科が関わるかを案内しています。"
+  },
+  "urgency": {
+    "emergency": "今すぐ救急受診が必要かも",
+    "soon": "早めに受診",
+    "routine": "通常の受診で相談"
+  }
+}

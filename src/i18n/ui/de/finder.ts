@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/de/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const finder: Dict['finder'] = {
@@ -42,7 +43,7 @@ export const finder: Dict['finder'] = {
     heading: 'Das könnte mit Ihren Beschwerden zusammenhängen',
     order: 'Nach Übereinstimmung mit Ihrer Auswahl sortiert. Das Ergebnis ersetzt keine Diagnose',
     alarm:
-      'Wenn die Schmerzen stark sind oder nicht nachlassen, Ihnen kalter Schweiß ausbricht, Sie ohnmächtig werden oder schwer Luft bekommen, gehen Sie sofort in die Notaufnahme oder rufen Sie 112 an. Lesen Sie hier nicht erst weiter.',
+      `Wenn die Schmerzen stark sind oder nicht nachlassen, Ihnen kalter Schweiß ausbricht, Sie ohnmächtig werden oder schwer Luft bekommen, gehen Sie sofort in die Notaufnahme oder rufen Sie ${care.emergencyNumber} an. Lesen Sie hier nicht erst weiter.`,
     restartRegion: 'Wieder mit einer Körperstelle beginnen',
     departments: 'Fachabteilung',
     exams: 'Übliche Untersuchungen',
@@ -70,7 +71,7 @@ export const finder: Dict['finder'] = {
     urgentArea: { head: 'am Kopf oder Hals', chest: 'im Brustkorb', back: 'im Rücken', belly: 'im Bauch' },
     urgentAt: 'Plötzliche Schmerzen {area} ab einer Stärke von 7 können auf diese Erkrankungen hinweisen. Sie müssen rasch ausgeschlossen werden.',
     urgentAnywhere: 'Plötzliche Schmerzen ab einer Stärke von 7 können auf diese Erkrankungen hinweisen. Sie müssen rasch ausgeschlossen werden.',
-    urgentAction: 'Gehen Sie sofort in die Notaufnahme oder rufen Sie 112 an.',
+    urgentAction: care.copy.urgentAction.replace('{emergencyNumber}', care.emergencyNumber),
     urgentNoWait: 'Sie müssen den Symptom-Check vorher nicht abschließen.',
     painJoin: '; ',
     symptomJoin: ', ',

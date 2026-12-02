@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/es/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 const formatter = new Intl.ListFormat('es');
@@ -17,7 +18,7 @@ export const directory: Dict['directory'] = {
     title: (n: number) => `${n} especialidades médicas y qué atiende cada una`,
     description: (n: number) =>
       `Descubra qué atienden estas ${n} especialidades médicas, qué síntomas y pruebas son habituales y cuándo debe ir directamente a urgencias.`,
-    lede: 'La lista refleja cómo se organizan las consultas externas en los hospitales de China continental. Varias especialidades pueden atender el mismo problema. Cada ficha indica si es la primera opción o una alternativa.',
+    lede: care.copy.directoryIntro,
     hint: (shown: readonly string[], total: number) =>
       `${total === 1 ? '1 afección' : `${total} afecciones`}: ${shown.join(', ')}${total > shown.length ? ' y más' : ''}`,
   },

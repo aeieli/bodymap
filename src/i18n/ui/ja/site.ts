@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/ja/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const site: Dict['site'] = {
@@ -27,7 +28,7 @@ export const site: Dict['site'] = {
     credits: '出典・ライセンス',
   },
   footer: {
-    note: '本サイトは一般的な健康情報であり、医師の診断に代わるものではありません。緊急サインがある場合は、すぐに119番（救急車）へ連絡してください。',
+    note: care.copy.footer.replace('{emergencyNumber}', care.emergencyNumber),
     nav: 'フッターナビゲーション',
   },
   tabs: { label: '下部ナビゲーション', home: 'ホーム', symptom: '症状', disease: '病気', pain: '痛み', vital: '数値' },

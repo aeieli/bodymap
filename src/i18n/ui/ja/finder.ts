@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/ja/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const finder: Dict['finder'] = {
@@ -42,7 +43,7 @@ export const finder: Dict['finder'] = {
     heading: '関係する可能性がある病気',
     order: '選んだ内容に近い順に表示 · 一般的な健康情報であり、診断ではありません',
     alarm:
-      '痛みが激しい、痛みが治まらない、冷や汗が出る、気を失う、息が苦しい。このうち一つでも当てはまる場合は、調べるのをやめ、今すぐ119番に電話するか救急外来を受診してください。',
+      `痛みが激しい、痛みが治まらない、冷や汗が出る、気を失う、息が苦しい。このうち一つでも当てはまる場合は、調べるのをやめ、今すぐ${care.emergencyNumber}番に電話するか救急外来を受診してください。`,
     restartRegion: '人体図からやり直す',
     departments: '診療科',
     exams: '主な検査',
@@ -70,7 +71,7 @@ export const finder: Dict['finder'] = {
     urgentArea: { head: '頭や首', chest: '胸', back: '背中', belly: 'お腹' },
     urgentAt: '{area}に突然起きた7以上の強い痛みは、急いで除外すべき次の病気が原因のことがあります：',
     urgentAnywhere: '突然起きた7以上の強い痛みは、急いで除外すべき次の病気が原因のことがあります：',
-    urgentAction: '今すぐ救急外来を受診するか、119番（救急車）に連絡してください。',
+    urgentAction: care.copy.urgentAction.replace('{emergencyNumber}', care.emergencyNumber),
     urgentNoWait: 'このチェックを最後まで続ける必要はありません。',
     painJoin: '・',
     symptomJoin: '、',

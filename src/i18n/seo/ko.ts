@@ -1,3 +1,4 @@
+import careProfile from '../../content/i18n/ko/care.json' with { type: 'json' };
 import type { DepartmentId } from '../../domain/departments';
 import type { Disease, Exam, PainType, Symptom, Vital } from '../../domain/types';
 import { shortName } from '../../lib/names';
@@ -61,8 +62,8 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   const facts = disease.signs.map((sign) => sentence(firstSentence(sign))).filter((fact) => len(fact) >= 18);
   const emergency = disease.urgency === 'emergency';
   const emergencyAction = disease.id === 'subarachnoid-haemorrhage'
-    ? '지주막하 출혈을 포함한 뇌졸중이 의심되면 즉시 119에 신고하세요.'
-    : `${iGa(name)} 의심되면 즉시 119에 신고하세요.`;
+    ? `지주막하 출혈을 포함한 뇌졸중이 의심되면 즉시 ${careProfile.emergencyNumber}에 신고하세요.`
+    : `${iGa(name)} 의심되면 즉시 ${careProfile.emergencyNumber}에 신고하세요.`;
   const symptomLeads = distinctSigns.length
     ? distinctSigns.map((_, i) => `${eunNeun(name)} ${joinComma(distinctSigns.slice(0, distinctSigns.length - i))} 등을 일으킬 수 있습니다.`)
     : [`${name}의 주요 증상과 병원 진료·검사 방법을 알기 쉽게 정리했습니다.`];
@@ -73,7 +74,7 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   return describe(
     leads,
     ...(emergency ? [facts, tests] : [tests, facts, care]),
-    [disease.redFlags.length ? '즉시 119에 신고할 응급 위험 신호를 안내합니다.' : '곧 병원에 가야 하는 증상을 안내합니다.'],
+    [disease.redFlags.length ? `즉시 ${careProfile.emergencyNumber}에 신고할 응급 위험 신호를 안내합니다.` : '곧 병원에 가야 하는 증상을 안내합니다.'],
     ['3D 인체에서 증상이 나타나는 부위도 확인할 수 있습니다.'],
   );
 }
@@ -111,44 +112,15 @@ function painDescription(painType: PainType, diseaseNames: readonly string[]): s
   );
 }
 
-const VITAL_TOPICS: Partial<Record<string, { title: string; lead: string }>> = {
-  'blood-pressure': {
-    title: '혈압 정상 범위: 저혈압·고혈압 기준과 측정법',
-    lead: '혈압 수치별 정상·주의·고혈압·저혈압 기준과 증상을 확인해 보세요.',
-  },
-  'heart-rhythm': {
-    title: '심장 리듬과 심방세동: 증상과 측정 방법',
-    lead: '심방세동 때 느낄 수 있는 증상과 스마트워치가 불규칙한 심장 박동의 단서를 알려 주는 방식을 알아보세요. 즉시 응급 진료가 필요한 증상도 안내합니다.',
-  },
-  'sleep-breathing': {
-    title: '수면 무호흡증 단계: AHI 기준과 증상',
-    lead: '수면 무호흡증의 중증도 기준(AHI)과 밤낮으로 나타나는 증상을 알아보세요.',
-  },
-  'body-weight': {
-    title: '체중과 BMI 정상 범위: 비만 기준과 측정법',
-    lead: '중국 성인 기준의 BMI 구간과 허리둘레 기준을 알아보세요. 체중과 허리둘레를 재는 방법과 두 측정값을 BMI와 함께 해석하는 방법을 안내합니다.',
-  },
-  hrv: {
-    title: '심박변이도(HRV)는 어떻게 해석하나요?',
-    lead: '심박변이도는 사람마다 달라 모두에게 적용되는 정상 범위가 없습니다. 자신의 평소 기록과 비교하는 방법과 손목 기기 측정의 한계를 알아보세요.',
-  },
-};
-
 function vitalTitle(vital: Vital): string {
-  if (VITAL_TOPICS[vital.id]) return VITAL_TOPICS[vital.id]!.title;
+  if (vital.seo?.title) return vital.seo.title;
   const base = shortName(vital.name);
   return fits([`${vital.name} 정상 범위와 측정 방법`, `${base} 정상 범위와 측정 방법`, `${base} 정상 범위`], base);
 }
 
 function vitalDescription(vital: Vital): string {
-  if (vital.id === 'hrv' || vital.id === 'heart-rhythm' || vital.id === 'body-weight') {
-    return VITAL_TOPICS[vital.id]!.lead;
-  }
-  if (vital.id === 'spo2') {
-    return '산소포화도가 낮을 때 나타날 수 있는 증상과 진료가 필요한 기준을 알아보세요. 손가락 측정기의 오차를 설명합니다. 스마트워치 혈중 산소 기능은 일반 건강 관리용입니다.';
-  }
   const base = shortName(vital.name);
-  const lead = VITAL_TOPICS[vital.id]?.lead
+  const lead = vital.seo?.lead
     ?? `${base}의 정상 범위와 수치가 높거나 낮을 때 나타나는 증상을 알아보세요.`;
   const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly).map((d) => shortName(d.name)))].slice(0, 2);
   const tools = devices.map((_, i) => `직접 측정 기기는 ${joinComma(devices.slice(i))} 등입니다.`);
@@ -181,10 +153,10 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
     return '혈뇨는 신장 결석, 진한 갈색 소변은 급성 간염, 탁한 소변은 요로 감염과 관련될 수 있습니다. 각 질환의 동반 증상과 주요 검사를 안내합니다.';
   }
   if (symptom.id === 'gi-bleeding') {
-    return '피를 토하거나 검은 변을 보면 궤양 출혈일 수 있어 즉시 119에 신고하거나 응급실로 가세요. 게실염도 혈변을 일으킬 수 있으며 관련 검사를 안내합니다.';
+    return `피를 토하거나 검은 변을 보면 궤양 출혈일 수 있어 즉시 ${careProfile.emergencyNumber}에 신고하거나 응급실로 가세요. 게실염도 혈변을 일으킬 수 있으며 관련 검사를 안내합니다.`;
   }
   if (symptom.id === 'chest-pain') {
-    return '가슴이 갑자기 아프거나 통증이 이어지면 즉시 119에 신고하세요. 가슴 통증은 심근경색, 대동맥 박리, 폐색전증의 신호일 수 있어 주의가 필요합니다.';
+    return `가슴이 갑자기 아프거나 통증이 이어지면 즉시 ${careProfile.emergencyNumber}에 신고하세요. 가슴 통증은 심근경색, 대동맥 박리, 폐색전증의 신호일 수 있어 주의가 필요합니다.`;
   }
   const name = shortName(symptom.name);
   const causes = examples(diseases, 2);
@@ -194,10 +166,10 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
       : `${eunNeun(name)} ${gwaWa(cause)} 관련될 수 있습니다.`);
   if (diseases[0]?.urgency === 'emergency') {
     const action = symptom.id === 'slurred-speech'
-      ? '갑자기 말이 어눌해지면 즉시 119에 신고하세요.'
+      ? `갑자기 말이 어눌해지면 즉시 ${careProfile.emergencyNumber}에 신고하세요.`
       : diseases[1]?.urgency === 'emergency'
-      ? '위험 신호가 있으면 즉시 119에 신고하세요.'
-      : `${iGa(conditionName(diseases[0]!))} 의심되면 즉시 119에 신고하세요.`;
+      ? `위험 신호가 있으면 즉시 ${careProfile.emergencyNumber}에 신고하세요.`
+      : `${iGa(conditionName(diseases[0]!))} 의심되면 즉시 ${careProfile.emergencyNumber}에 신고하세요.`;
     return describe(
       leads.map((lead) => `${lead} ${action}`),
       ['응급 위험 신호와 병원에서 시행하는 주요 검사를 확인하세요.'],
@@ -242,7 +214,7 @@ function departmentDescription(id: DepartmentId, diseases: readonly Disease[], s
         : `${name}에서는 ${conditions} 등을 진료합니다.`),
     [`주요 증상은 ${joinComma(signs)} 등입니다.`, `${signs[0]} 같은 증상을 다룹니다.`],
     [`주요 검사는 ${joinComma(tests)} 등입니다.`, `${tests[0]} 등의 검사를 시행합니다.`],
-    [id === 'emergency' ? '즉시 119에 신고해야 하는 위험 신호를 안내합니다.' : '외래를 기다리지 말고 바로 응급실에 가야 할 신호를 안내합니다.', '진료가 필요한 시기를 확인하세요.'],
+    [id === 'emergency' ? `즉시 ${careProfile.emergencyNumber}에 신고해야 하는 위험 신호를 안내합니다.` : '외래를 기다리지 말고 바로 응급실에 가야 할 신호를 안내합니다.', '진료가 필요한 시기를 확인하세요.'],
   );
 }
 

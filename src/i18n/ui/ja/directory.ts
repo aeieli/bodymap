@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/ja/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const directory: Dict['directory'] = {
@@ -15,7 +16,7 @@ export const directory: Dict['directory'] = {
     title: (n: number) => `診療科一覧：${n}科で診る病気と受診の目安`,
     description: (n: number) =>
       `何科を受診すればよいか迷ったときに。${n}の診療科ごとに、主に診る病気、よくある症状、代表的な検査、外来を待たず救急外来へ行くべきサインをまとめました。`,
-    lede: '病院の診療科ごとに整理しています。診療科の並びは中国本土の病院外来体制をもとにしつつ、日本の医療機関で一般的な科名をあてています。1つの病気でも複数の科で診られることが多く、各ページで最初に検討する科か別の選択肢かを示しています。',
+    lede: care.copy.directoryIntro,
     hint: (shown: readonly string[], total: number) =>
       `${total}種類の病気：${shown.join('、')}${total > shown.length ? ' など' : ''}`,
   },
@@ -54,7 +55,7 @@ export const directory: Dict['directory'] = {
     urgency: {
       label: '緊急度',
       hint: '同じ病気でも軽症から重症まで幅があり、受診先も変わります。各病気ページの緊急サインを目安にしてください。',
-      emergencyNote: '緊急サインがある場合は、119番（救急車）に連絡するか、すぐに救急外来を受診してください。',
+      emergencyNote: `緊急サインがある場合は、${care.emergencyNumber}番（救急車）に連絡するか、すぐに救急外来を受診してください。`,
     },
     device: {
       label: '家庭で測れるもの',

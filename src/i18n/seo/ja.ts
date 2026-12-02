@@ -1,3 +1,4 @@
+import careProfile from '../../content/i18n/ja/care.json' with { type: 'json' };
 import type { DepartmentId } from '../../domain/departments';
 import type { Disease, Exam, PainType, Symptom, Vital } from '../../domain/types';
 import { shortName } from '../../lib/names';
@@ -50,8 +51,8 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   const facts = disease.signs.map(firstSentence).filter((f) => len(f) >= 14);
   const emergency = disease.urgency === 'emergency';
   const emergencyAction = disease.id === 'subarachnoid-haemorrhage'
-    ? '脳卒中（くも膜下出血を含む）が疑われるときは今すぐ119番（救急車）へ。'
-    : `${name}が疑われるときは今すぐ119番（救急車）へ連絡してください。`;
+    ? `脳卒中（くも膜下出血を含む）が疑われるときは今すぐ${careProfile.emergencyNumber}番（救急車）へ。`
+    : `${name}が疑われるときは今すぐ${careProfile.emergencyNumber}番（救急車）へ連絡してください。`;
   const baseLeads = distinctSigns.length
     ? [
         `${name}では${distinctSigns.join('、')}などがみられます。`,
@@ -94,53 +95,14 @@ function painDescription(painType: PainType, diseaseNames: readonly string[]): s
   );
 }
 
-const VITAL_TOPICS: Partial<Record<string, { title: string; lead: string }>> = {
-  'blood-pressure': {
-    title: '血圧の正常範囲と高血圧・低血圧の目安',
-    lead: '中国のガイドラインを中心に血圧の区分を紹介します。血圧が高くても、自覚症状がないことはよくあります。家庭で測るときの注意点や、測定値の見方も解説します。',
-  },
-  'heart-rhythm': {
-    title: '心拍リズムと心房細動：症状と測定方法',
-    lead: '脈が不規則になる心房細動について、伴うことがある症状や受診の目安、スマートウォッチで脈の乱れに気づく方法、機器の測定で分かることを紹介します。',
-  },
-  'sleep-breathing': {
-    title: '睡眠時無呼吸の重症度（AHI）の目安',
-    lead: '睡眠時無呼吸の重症度がAHIでどう決まるか、夜間や日中にみられることがある症状と検査方法をまとめました。睡眠中の無呼吸や低呼吸をどのように数えるかも解説します。',
-  },
-  'body-weight': {
-    title: '中国の基準で見るBMIの区分と腹囲',
-    lead: '中国の基準で成人のBMIの区分を紹介します。腹囲の測り方と、お腹の周りに脂肪がたまりすぎていないかを腹囲で判断する目安も解説します。体重と身長からBMIを求める計算式も掲載しています。',
-  },
-  hrv: {
-    title: '心拍変動（HRV）を普段の値と比べるには',
-    lead: '心拍変動（HRV）には全員に共通する正常値はなく、変化そのものは体で感じられません。自分の過去の値との比べ方や、機器で測った値の見方を解説します。',
-  },
-  spo2: {
-    title: '血中酸素（SpO₂）の正常範囲と低い値の目安',
-    lead: '血中酸素（SpO₂）の正常範囲と、数値が低いときに起こることがある症状を解説します。指先などでの測り方や、測定値をもとに医療機関へ相談する目安も紹介します。',
-  },
-  'blood-glucose': {
-    title: '血糖値（mmol/L）の範囲と測り方',
-    lead: '血糖値の区分はmmol/Lで示しています。指先の血液で測る血糖測定器と、皮下の間質液中のグルコースを測る持続グルコース測定器（CGM）の違いを紹介します。',
-  },
-  'heart-rate': {
-    title: '安静時の心拍数の正常範囲と受診の目安',
-    lead: '安静時の心拍数の正常範囲と、脈が速いときや遅いときに伴うことがある症状を解説します。心拍数の測り方や、数値と症状をあわせて見る受診の目安も紹介します。',
-  },
-  'respiratory-rate': {
-    title: '安静時の呼吸数の正常範囲と受診の目安',
-    lead: '安静時の呼吸数の目安と、呼吸が速いときや遅いときに伴うことがある症状を解説します。呼吸数の数え方と、数値と症状をあわせて見る受診の目安も紹介します。',
-  },
-};
-
 function vitalTitle(vital: Vital): string {
-  if (VITAL_TOPICS[vital.id]) return VITAL_TOPICS[vital.id]!.title;
+  if (vital.seo?.title) return vital.seo.title;
   const base = shortName(vital.name);
   return fits([`${vital.name}の正常範囲と目安`, `${base}の正常範囲と目安`], base);
 }
 
 function vitalDescription(vital: Vital): string {
-  if (VITAL_TOPICS[vital.id]) return VITAL_TOPICS[vital.id]!.lead;
+  if (vital.seo?.lead) return vital.seo.lead;
   const lead = `${vital.name}の正常範囲と、異常値に伴うことがある症状をまとめました。`;
   const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly).map((d) => d.name))].slice(0, 2);
   const tools = devices.length
@@ -186,10 +148,10 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
     return '血尿は腎結石、濃い茶色の尿は急性ウイルス性肝炎、尿の濁りは尿路感染症などでみられます。伴いやすい症状や受診する診療科、主な検査をまとめています。';
   }
   if (symptom.id === 'gi-bleeding') {
-    return '吐血や黒いタール状の便は、胃潰瘍や十二指腸潰瘍からの出血のサインであることがあります。今すぐ119番に電話するか救急外来を受診してください。憩室炎でも血便が出ることがあります。';
+    return `吐血や黒いタール状の便は、胃潰瘍や十二指腸潰瘍からの出血のサインであることがあります。今すぐ${careProfile.emergencyNumber}番に電話するか救急外来を受診してください。憩室炎でも血便が出ることがあります。`;
   }
   if (symptom.id === 'chest-pain') {
-    return '胸が突然痛む、または痛みが続くときは今すぐ119番（救急車）へ。胸の痛みは心筋梗塞、大動脈解離、肺塞栓症のサインのことがあります。緊急サインと主な検査を確認できます。';
+    return `胸が突然痛む、または痛みが続くときは今すぐ${careProfile.emergencyNumber}番（救急車）へ。胸の痛みは心筋梗塞、大動脈解離、肺塞栓症のサインのことがあります。緊急サインと主な検査を確認できます。`;
   }
   const label = shortName(symptom.name);
   const firstDisease = shortName(diseases[0]!.name);
@@ -206,12 +168,12 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
     : `${label}は${names(diseases, 2)}などでみられることがあります。`;
   if (diseases[0]?.urgency === 'emergency') {
     const action = symptom.id === 'slurred-speech'
-      ? '突然ろれつが回らなくなったときは今すぐ119番（救急車）へ。'
+      ? `突然ろれつが回らなくなったときは今すぐ${careProfile.emergencyNumber}番（救急車）へ。`
       : symptom.id === 'facial-droop'
-      ? '顔の片側が急に下がったり動かしにくくなったりしたら、それだけでも今すぐ119番へ。'
+      ? `顔の片側が急に下がったり動かしにくくなったりしたら、それだけでも今すぐ${careProfile.emergencyNumber}番へ。`
       : diseases.slice(0, 3).filter((d) => d.urgency === 'emergency').length > 1
-      ? '今の症状も含め、緊急サインが一つでもあれば今すぐ119番へ。'
-      : `${firstDisease}が疑われるときは今すぐ119番（救急車）へ。`;
+      ? `今の症状も含め、緊急サインが一つでもあれば今すぐ${careProfile.emergencyNumber}番へ。`
+      : `${firstDisease}が疑われるときは今すぐ${careProfile.emergencyNumber}番（救急車）へ。`;
     return describe(
       [`${action}${cause}`, `${action}${shortCause}`],
       ['救急受診が必要な危険サインと主な検査をまとめています。'],
@@ -222,7 +184,7 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
   return describe(
     [cause, shortCause],
     visit ? [`主な受診科の目安は${visit}です。`] : [],
-    [diseases.some((d) => d.redFlags.length) ? '119番が必要な緊急サインと主な検査も確認できます。' : '早めに受診すべきサインと主な検査も確認できます。'],
+    [diseases.some((d) => d.redFlags.length) ? `${careProfile.emergencyNumber}番が必要な緊急サインと主な検査も確認できます。` : '早めに受診すべきサインと主な検査も確認できます。'],
     ['3D人体図で症状が出やすい部位も示しています。'],
   );
 }
@@ -254,7 +216,7 @@ function departmentDescription(id: DepartmentId, diseases: readonly Disease[], s
     [what, whatShort],
     [`よくある症状は${symNames}など、主な検査は${examNames}などです。`, `主な症状は${symNames}などです。`],
     diseases.some((d) => d.redFlags.length)
-      ? [id === 'emergency' ? '今すぐ119番（救急車）が必要なサインもまとめています。' : '外来を待たず救急外来へ行くべきサインもまとめています。']
+      ? [id === 'emergency' ? `今すぐ${careProfile.emergencyNumber}番（救急車）が必要なサインもまとめています。` : '外来を待たず救急外来へ行くべきサインもまとめています。']
       : [],
     ['各病気の詳しい症状や受診の目安を確認できます。'],
   );

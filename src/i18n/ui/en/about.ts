@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/en/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 import type { AboutCounts } from '../zh/about';
 
@@ -28,10 +29,7 @@ export const about: Dict['about'] = {
         lead: 'We write in our own words. ',
         text: 'We rewrite the text from the sources in everyday words and add medical terms only afterwards, as extra detail. A script compares our Chinese text sentence by sentence with the Chinese-language sources it cites, and any sentence that shares 16 or more characters in a row with a source is flagged and rewritten.',
       },
-      {
-        lead: 'We organize it the way hospitals in mainland China work. ',
-        text: 'The departments follow how hospitals in mainland China organize their outpatient clinics, listed in the order to try them. Usual tests are listed in the order doctors usually do them. Each condition is marked with how urgent it is: may need emergency care now, see a doctor within a day or two, or a routine appointment.',
-      },
+      care.copy.organization,
       {
         lead: 'Symptom, department and test pages are built from the condition pages. ',
         text: 'Pages such as "What causes chest pain?" list conditions, departments, tests and emergency signs taken from our condition pages, and say which condition each item comes from. Nothing on them is written separately.',

@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/de/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 const list = new Intl.ListFormat('de');
@@ -25,7 +26,7 @@ export const disease: Dict['disease'] = {
   departments: 'Fachabteilungen',
   severePain: (department) => `Bei starken Schmerzen: ${department}`,
   exams: 'Übliche Untersuchungen',
-  redFlags: 'Rufen Sie sofort 112 an oder gehen Sie in die Notaufnahme, wenn Sie mindestens eines dieser Anzeichen bemerken',
+  redFlags: `Rufen Sie sofort ${care.emergencyNumber} an oder gehen Sie in die Notaufnahme, wenn Sie mindestens eines dieser Anzeichen bemerken`,
   seeDoctorSoon: 'Lassen Sie sich heute oder morgen ärztlich untersuchen, wenn Sie mindestens eines dieser Anzeichen bemerken',
   related: 'Andere Erkrankungen an dieser Körperstelle',
 };

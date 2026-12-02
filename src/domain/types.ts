@@ -1,3 +1,4 @@
+import type { CareRoute, resolveCare } from './care';
 import type { ChapterId } from './chapters';
 import type { DepartmentId } from './departments';
 import type { Sex } from './sex';
@@ -178,6 +179,8 @@ export interface Disease {
   // but not what kind of pain), so level, onset and duration answers still reorder it.
   course?: PainCourse;
   vitals: readonly string[];
+  careRoute: CareRoute;
+  care: ReturnType<typeof resolveCare>['care'];
   urgency: Urgency;
   // Outpatient departments in the order to try; 'emergency' first exactly when urgency is 'emergency'.
   departments: readonly DepartmentId[];
@@ -200,13 +203,31 @@ export interface DeviceSupport {
 }
 
 export interface VitalBand {
+  id: string;
   label: string;
   range: string;
   severity: 'low' | 'normal' | 'elevated' | 'high' | 'critical';
   // Marks the band most people mean by normal when a reading has several normal bands (heart rate: athletes, adults).
-  usual?: true;
+  usual?: boolean;
   feelings: readonly string[];
   regions: readonly RegionId[];
+}
+
+export interface PressureLimits {
+  min?: number; // Inclusive.
+  below?: number; // Exclusive.
+}
+
+export interface BloodPressureRule {
+  defaultBand: string;
+  /** First matching row wins. Unspecified axes are ignored. */
+  thresholds: readonly {
+    band: string;
+    match: 'any' | 'all';
+    systolic?: PressureLimits;
+    diastolic?: PressureLimits;
+    showSplit?: boolean;
+  }[];
 }
 
 export interface Vital {
@@ -214,6 +235,9 @@ export interface Vital {
   name: string;
   en: string;
   unit: string;
+  secondaryUnit?: string;
+  bpRule?: BloodPressureRule;
+  seo?: { title?: string; lead?: string; description?: string };
   // The one scale `bands` follow; other scales go in `notes` so bands never mix standards.
   standard: string;
   bands: readonly VitalBand[];

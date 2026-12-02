@@ -1,5 +1,5 @@
+import care from '../../../content/i18n/zh/care.json' with { type: 'json' };
 import type { ChapterId } from '../../../domain/chapters';
-import type { DepartmentId } from '../../../domain/departments';
 import type { Facing, RegionGroupId } from '../../../domain/finder-regions';
 import type { PainGroupId } from '../../../domain/pain-groups';
 import type { PainLevelBand } from '../../../domain/pain-course';
@@ -80,31 +80,7 @@ export const terms = {
     left: '其他部位',
     right: '其他部位',
   } satisfies Record<Facing, string> as Record<Facing, string>,
-  departments: {
-    emergency: '急诊科',
-    'fever-clinic': '发热门诊',
-    'general-practice': '全科医学科',
-    cardiology: '心血管内科',
-    respiratory: '呼吸内科',
-    gastroenterology: '消化内科',
-    neurology: '神经内科',
-    endocrinology: '内分泌科',
-    nephrology: '肾内科',
-    hematology: '血液科',
-    rheumatology: '风湿免疫科',
-    'general-surgery': '普外科',
-    'hepatobiliary-surgery': '肝胆外科',
-    'vascular-surgery': '血管外科',
-    urology: '泌尿外科',
-    orthopedics: '骨科',
-    'spine-surgery': '脊柱外科',
-    'pain-management': '疼痛科',
-    rehabilitation: '康复医学科',
-    dermatology: '皮肤科',
-    gynecology: '妇科',
-    ophthalmology: '眼科',
-    ent: '耳鼻喉科',
-  } satisfies Record<DepartmentId, string> as Record<DepartmentId, string>,
+  departments: care.departmentLabels,
   chapters: {
     'heart-vessels': '心脏和血管',
     'lungs-airways': '肺和气道',
@@ -146,11 +122,7 @@ export const terms = {
     critical: '危险',
   } satisfies Record<VitalBand['severity'], string> as Record<VitalBand['severity'], string>,
   /** How each urgency reads in lookup flows: what to do, in everyday words. */
-  urgency: {
-    emergency: '可能要立即急诊',
-    soon: '尽快就医',
-    routine: '门诊就医',
-  } satisfies Record<Urgency, string> as Record<Urgency, string>,
+  urgency: care.urgency,
   /** Directory headings for the same three levels. */
   urgencyGroup: {
     emergency: '可能需要立即急诊',

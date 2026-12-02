@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/de/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const terms: Dict['terms'] = {
@@ -72,31 +73,7 @@ export const terms: Dict['terms'] = {
     left: 'Andere Körperstellen',
     right: 'Andere Körperstellen',
   },
-  departments: {
-    emergency: 'Notaufnahme',
-    'fever-clinic': 'Fieberambulanz',
-    'general-practice': 'Allgemeinmedizin',
-    cardiology: 'Kardiologie',
-    respiratory: 'Lungenheilkunde (Pneumologie)',
-    gastroenterology: 'Gastroenterologie',
-    neurology: 'Neurologie',
-    endocrinology: 'Endokrinologie',
-    nephrology: 'Nephrologie (Nieren)',
-    hematology: 'Hämatologie (Blut)',
-    rheumatology: 'Rheumatologie',
-    'general-surgery': 'Allgemeinchirurgie',
-    'hepatobiliary-surgery': 'Leber- und Gallenchirurgie',
-    'vascular-surgery': 'Gefäßchirurgie',
-    urology: 'Urologie',
-    orthopedics: 'Orthopädie',
-    'spine-surgery': 'Wirbelsäulenchirurgie',
-    'pain-management': 'Schmerzambulanz',
-    rehabilitation: 'Rehabilitation',
-    dermatology: 'Dermatologie (Haut)',
-    gynecology: 'Gynäkologie',
-    ophthalmology: 'Augenheilkunde',
-    ent: 'Hals-Nasen-Ohren-Heilkunde (HNO)',
-  },
+  departments: care.departmentLabels,
   chapters: {
     'heart-vessels': 'Herz und Blutgefäße',
     'lungs-airways': 'Lunge und Atemwege',
@@ -137,11 +114,7 @@ export const terms: Dict['terms'] = {
     high: 'Hoch',
     critical: 'Gefährlich',
   },
-  urgency: {
-    emergency: 'Möglicherweise sofortige Notfallhilfe nötig',
-    soon: 'Zeitnah ärztlich abklären',
-    routine: 'Regulären Arzttermin vereinbaren',
-  },
+  urgency: care.urgency,
   urgencyGroup: {
     emergency: 'Möglicherweise sofortige Notfallhilfe nötig',
     soon: 'Heute oder morgen ärztlich abklären',

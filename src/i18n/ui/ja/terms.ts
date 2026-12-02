@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/ja/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const terms: Dict['terms'] = {
@@ -72,31 +73,7 @@ export const terms: Dict['terms'] = {
     left: 'その他の部位',
     right: 'その他の部位',
   },
-  departments: {
-    emergency: '救急科',
-    'fever-clinic': '発熱外来',
-    'general-practice': '総合診療科',
-    cardiology: '循環器内科',
-    respiratory: '呼吸器内科',
-    gastroenterology: '消化器内科',
-    neurology: '脳神経内科',
-    endocrinology: '内分泌内科',
-    nephrology: '腎臓内科',
-    hematology: '血液内科',
-    rheumatology: 'リウマチ科',
-    'general-surgery': '一般外科',
-    'hepatobiliary-surgery': '肝胆膵外科',
-    'vascular-surgery': '血管外科',
-    urology: '泌尿器科',
-    orthopedics: '整形外科',
-    'spine-surgery': '脊椎外科',
-    'pain-management': 'ペインクリニック',
-    rehabilitation: 'リハビリテーション科',
-    dermatology: '皮膚科',
-    gynecology: '婦人科',
-    ophthalmology: '眼科',
-    ent: '耳鼻咽喉科',
-  },
+  departments: care.departmentLabels,
   chapters: {
     'heart-vessels': '心臓と血管',
     'lungs-airways': '肺と気道',
@@ -137,11 +114,7 @@ export const terms: Dict['terms'] = {
     high: '高い',
     critical: '危険',
   },
-  urgency: {
-    emergency: '今すぐ救急受診が必要かも',
-    soon: '早めに受診',
-    routine: '通常の受診で相談',
-  },
+  urgency: care.urgency,
   urgencyGroup: {
     emergency: '今すぐ救急受診が必要な場合がある',
     soon: '1〜2日以内に受診する',

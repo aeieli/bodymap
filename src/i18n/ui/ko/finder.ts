@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/ko/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const finder: Dict['finder'] = {
@@ -42,7 +43,7 @@ export const finder: Dict['finder'] = {
     heading: '관련될 수 있는 질환',
     order: '선택한 내용과 일치하는 순으로 정렬 · 진단이 아닌 참고 정보입니다',
     alarm:
-      '통증이 심하거나 가라앉지 않으면 더 찾아보지 말고 즉시 응급실에 가거나 119에 신고하세요. 통증이 없어도 식은땀이 나거나, 실신하거나, 숨쉬기 어려우면 즉시 같은 조치를 취하세요.',
+      `통증이 심하거나 가라앉지 않으면 더 찾아보지 말고 즉시 응급실에 가거나 ${care.emergencyNumber}에 신고하세요. 통증이 없어도 식은땀이 나거나, 실신하거나, 숨쉬기 어려우면 즉시 같은 조치를 취하세요.`,
     restartRegion: '인체에서 다시 고르기',
     departments: '진료과',
     exams: '주요 검사',
@@ -70,7 +71,7 @@ export const finder: Dict['finder'] = {
     urgentArea: { head: '머리·목', chest: '가슴', back: '등·허리·옆구리', belly: '배' },
     urgentAt: '{area}에 7점 이상의 갑작스러운 통증이 생겼다면 아래 질환을 서둘러 감별해야 합니다:',
     urgentAnywhere: '7점 이상의 갑작스러운 통증이 생겼다면 아래 질환을 서둘러 감별해야 합니다:',
-    urgentAction: '지금 바로 응급실에 가거나 119에 신고하세요.',
+    urgentAction: care.copy.urgentAction.replace('{emergencyNumber}', care.emergencyNumber),
     urgentNoWait: '이 단계를 끝까지 입력하지 않으셔도 됩니다.',
     painJoin: ' · ',
     symptomJoin: ', ',

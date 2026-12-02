@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/en/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 const list = (items: readonly string[]) => (items.length <= 1 ? (items[0] ?? '') : `${items.slice(0, -1).join(', ')} and ${items.at(-1)}`);
@@ -16,7 +17,7 @@ export const directory: Dict['directory'] = {
     title: (n: number) => `${n} hospital departments and the conditions each one sees`,
     description: (n: number) =>
       `Not sure which department to see? ${n} hospital departments: the conditions each one sees, their symptoms, usual tests and when to skip the clinic for the ER.`,
-    lede: 'These are hospital departments and specialties. The list follows how hospitals in mainland China organize their outpatient clinics. A condition can often be seen in several departments, and each department page says whether it is the first choice or another option.',
+    lede: care.copy.directoryIntro,
     hint: (shown: readonly string[], total: number) =>
       `${total === 1 ? '1 condition' : `${total} conditions`}: ${shown.join(', ')}${total > shown.length ? ' and more' : ''}`,
   },

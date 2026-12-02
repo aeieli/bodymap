@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/fr/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const about: Dict['about'] = {
@@ -23,10 +24,7 @@ export const about: Dict['about'] = {
         lead: 'Nous écrivons avec nos propres mots. ',
         text: 'Nous reformulons les sources en langage courant et ajoutons ensuite les termes médicaux pour préciser le sens. Un programme compare chaque phrase en chinois à ses sources chinoises. Quand 16 caractères ou plus se suivent à l’identique, nous réécrivons la phrase.',
       },
-      {
-        lead: 'Nous suivons l’organisation des hôpitaux de Chine continentale. ',
-        text: 'Les services correspondent aux consultations hospitalières de Chine continentale, dans l’ordre où les consulter. Les examens sont présentés dans leur ordre habituel. Chaque maladie indique le délai de prise en charge : urgence possible, consultation aujourd’hui ou demain, ou rendez-vous ordinaire.',
-      },
+      care.copy.organization,
       {
         lead: 'Les fiches de symptômes, de services et d’examens reprennent les fiches de maladies. ',
         text: 'Une page comme « Quelles sont les causes d’une douleur à la poitrine ? » tire ses maladies, ses services, ses examens et ses signes d’urgence des fiches de maladies et indique de quelle fiche vient chaque élément. Aucun de ces éléments n’est rédigé à part.',

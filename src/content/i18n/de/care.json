@@ -1,0 +1,67 @@
+{
+  "country": "Deutschland",
+  "emergencyNumber": "112",
+  "guidance": "Empfehlungen für {country}",
+  "services": {
+    "family-doctor": {
+      "label": "Hausarztpraxis",
+      "department": "general-practice"
+    },
+    "pharmacist": {
+      "label": "Apotheke"
+    },
+    "ambulance": {
+      "label": "Rettungsdienst",
+      "department": "emergency",
+      "number": "emergency"
+    }
+  },
+  "departmentLabels": {
+    "emergency": "Notaufnahme",
+    "fever-clinic": "Fieberambulanz",
+    "general-practice": "Allgemeinmedizin",
+    "cardiology": "Kardiologie",
+    "respiratory": "Lungenheilkunde (Pneumologie)",
+    "gastroenterology": "Gastroenterologie",
+    "neurology": "Neurologie",
+    "endocrinology": "Endokrinologie",
+    "nephrology": "Nephrologie (Nieren)",
+    "hematology": "Hämatologie (Blut)",
+    "rheumatology": "Rheumatologie",
+    "general-surgery": "Allgemeinchirurgie",
+    "hepatobiliary-surgery": "Leber- und Gallenchirurgie",
+    "vascular-surgery": "Gefäßchirurgie",
+    "urology": "Urologie",
+    "orthopedics": "Orthopädie",
+    "spine-surgery": "Wirbelsäulenchirurgie",
+    "pain-management": "Schmerzambulanz",
+    "rehabilitation": "Rehabilitation",
+    "dermatology": "Dermatologie (Haut)",
+    "gynecology": "Gynäkologie",
+    "ophthalmology": "Augenheilkunde",
+    "ent": "Hals-Nasen-Ohren-Heilkunde (HNO)"
+  },
+  "unavailableDepartments": [],
+  "labels": {
+    "start": "Erste Anlaufstelle",
+    "specialties": "Beteiligte Fachrichtungen",
+    "referral": "Mit Überweisung",
+    "direct": "Direktzugang",
+    "unavailable": "Diese Abteilung gibt es hier nicht"
+  },
+  "copy": {
+    "footer": "Diese Gesundheitsinfos ersetzen keine Diagnose. Wählen Sie bei Notfallzeichen sofort {emergencyNumber}.",
+    "urgentAction": "Gehen Sie sofort in die Notaufnahme oder rufen Sie {emergencyNumber} an.",
+    "directoryIntro": "Die Liste der Fachabteilungen und Fachrichtungen orientiert sich am Aufbau der Ambulanzen auf dem chinesischen Festland. Häufig kommen mehrere Fachabteilungen infrage. Auf jeder Seite steht, ob die Fachabteilung erste Wahl oder eine weitere Anlaufstelle ist.",
+    "organization": {
+      "lead": "Die Gliederung orientiert sich an Krankenhäusern auf dem chinesischen Festland. ",
+      "text": "Bei den Fachabteilungen folgen wir dem Aufbau der dortigen Ambulanzen. Die Liste zeigt, wohin man sich zuerst wenden kann. Untersuchungen stehen in der Reihenfolge, in der sie üblicherweise stattfinden. Bei jeder Erkrankung steht, wie dringend sie ist: möglicherweise sofortige Notfallhilfe, ärztliche Abklärung heute oder morgen oder ein regulärer Termin."
+    },
+    "routeHelp": "Auf den Krankheitsseiten steht, wie schnell Sie Hilfe brauchen, an wen Sie sich zuerst wenden können und welche Fachrichtungen beteiligt sind."
+  },
+  "urgency": {
+    "emergency": "Möglicherweise sofortige Notfallhilfe nötig",
+    "soon": "Zeitnah ärztlich abklären",
+    "routine": "Regulären Arzttermin vereinbaren"
+  }
+}

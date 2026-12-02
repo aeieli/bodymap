@@ -9,6 +9,7 @@ import { CONTENT_SOURCE_LOCALE, ENABLED_LOCALES, LOCALES, type LocaleInfo } from
 import { fill } from '../../i18n/format';
 import { ui } from '../../i18n/ui';
 import type { Pattern, RegionId } from '../../domain/types';
+import { careDetails, routesFor } from '../../lib/care';
 import { symptomLanding } from '../../lib/landing';
 import { inSentence, shortName } from '../../lib/names';
 import { ogCardKey } from '../../lib/og';
@@ -57,9 +58,9 @@ for (const locale of ENABLED_LOCALES) {
       title: [shortName(d.name)],
       lines: [
         fill(og.commonSymptoms, { names: symptoms }),
-        fill(og.specialties, { names: d.departments.map((id) => label(terms.departments[id])).join(' → ') }),
+        d.care.distinctRoles ? careDetails(d, content.care).join(' · ') : fill(og.specialties, { names: d.care.steps.map((s) => label(s.label)).join(' → ') }),
       ],
-      urgent: d.urgency === 'emergency' ? terms.urgency.emergency : null,
+      urgent: d.urgency === 'emergency' ? d.care.timeframe : null,
       regions: pattern ? patternRegions(pattern) : [...d.regions],
       pattern,
       t: pattern ? clipPlan(pattern, REGIONS).posterSec : 0,
@@ -67,6 +68,7 @@ for (const locale of ENABLED_LOCALES) {
   }
   for (const s of content.symptoms) {
     const page = symptomLanding(s, content, locale);
+    const firstRoute = page.diseases.some((d) => d.care.distinctRoles) ? routesFor(page.diseases)[0] : undefined;
     const causes = join(page.diseases.map((d) => shortName(d.name)), 3);
     const heading = seo(locale).symptomHeading(s);
     const title = style.titleLayout === 'segmented' && heading.startsWith(s.name)
@@ -77,7 +79,7 @@ for (const locale of ENABLED_LOCALES) {
       title,
       lines: [
         fill(og.possibleCauses, { names: causes }),
-        fill(og.specialties, { names: join(page.departments.map(({ item }) => terms.departments[item.id]), 2) }),
+        firstRoute ? [shortName(firstRoute.name), ...careDetails(firstRoute, content.care)].join(' · ') : fill(og.specialties, { names: join(page.departments.map(({ item }) => terms.departments[item.id]), 2) }),
       ],
       urgent: page.diseases.some((d) => d.urgency === 'emergency') ? og.symptomEmergency : null,
       regions: [...s.regions],

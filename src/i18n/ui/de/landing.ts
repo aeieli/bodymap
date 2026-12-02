@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/de/care.json' with { type: 'json' };
 import { shortName } from '../../../lib/names';
 import type { Dict } from '../types';
 
@@ -71,7 +72,7 @@ export const landing: Dict['landing'] = {
     order: (departments) => `Übliche Reihenfolge: ${departments.join(' → ')}`,
     diseasesTitle: (department) => `${department}: häufige Erkrankungen`,
     examsTitle: 'Häufige Untersuchungen',
-    emergencyTitle: 'Rufen Sie sofort 112 an, wenn Sie mindestens eines dieser Anzeichen bemerken',
+    emergencyTitle: `Rufen Sie sofort ${care.emergencyNumber} an, wenn Sie mindestens eines dieser Anzeichen bemerken`,
     skipClinicTitle: 'Gehen Sie direkt in die Notaufnahme, wenn Sie mindestens eines dieser Anzeichen bemerken',
     emergencyEmpty: 'Für diese Erkrankungen sind hier keine Anzeichen aufgeführt, die einen sofortigen Notruf erfordern. Wenn sich die Beschwerden plötzlich verschlimmern oder etwas nicht stimmt, können Sie trotzdem direkt in die Notaufnahme gehen.',
     alongsideTitle: 'Weitere Fachabteilungen für diese Erkrankungen',

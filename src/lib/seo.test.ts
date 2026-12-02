@@ -56,6 +56,20 @@ describe.each(ENABLED_LOCALES)('%s page titles and descriptions', (locale) => {
   });
 });
 
+it('can describe readings with no local devices and diseases with no initial exam or local signs', () => {
+  for (const locale of ENABLED_LOCALES) {
+    const content = loadContent(locale);
+    const copy = seo(locale);
+    const symptoms = new Map(content.symptoms.map((s) => [s.id, s]));
+    const exams = new Map(content.exams.map((e) => [e.id, e]));
+    const pains = new Map(content.painTypes.map((p) => [p.id, p]));
+    for (const vital of content.vitals) expect(copy.vitalDescription({ ...vital, devices: [] })).toBeTruthy();
+    for (const d of content.diseases) {
+      expect(copy.diseaseDescription({ ...d, exams: [], signs: [] }, symptoms, exams, pains)).not.toContain('undefined');
+    }
+  }
+});
+
 describe('page copy', () => {
   const zh = pagesFor('zh');
   const en = pagesFor('en');
@@ -150,13 +164,17 @@ describe('page copy', () => {
     }
   });
 
-  it('keeps the everyday Chinese pain title and direct-measurement devices', () => {
+  it('keeps the everyday Chinese pain title and selects locally listed direct-measurement devices', () => {
     expect(zh.find((p) => p.id === 'colic')!.title).toBe('绞痛是什么感觉：一阵一阵，紧了又松');
-    expect(en.find((p) => p.id === 'heart-rhythm')!.description).toContain('Apple Watch');
-    for (const pages of [zh, en]) {
-      const pressure = pages.find((p) => p.id === 'blood-pressure')!.description;
-      expect(pressure).toContain('WATCH D2');
-      expect(pressure).not.toContain('Apple Watch');
+    for (const locale of ['zh', 'en'] as const) {
+      const bp = loadContent(locale).vitals.find((v) => v.id === 'blood-pressure')!;
+      const devices = [
+        { name: 'DEMO', measuresDirectly: true, feature: 'Reading', notes: 'Fixture' },
+        { name: 'HINT', measuresDirectly: false, feature: 'Alert', notes: 'Fixture' },
+      ];
+      const description = seo(locale).vitalDescription({ ...bp, seo: undefined, devices });
+      expect(description).toContain('DEMO');
+      expect(description).not.toContain('HINT');
     }
   });
 

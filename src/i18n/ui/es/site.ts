@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/es/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 const MONTHS = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
@@ -29,7 +30,7 @@ export const site: Dict['site'] = {
     credits: 'Fuentes',
   },
   footer: {
-    note: 'Información de salud, sin fines de diagnóstico. Si nota señales de alarma, llame de inmediato a emergencias (112 en España, 911 en México y gran parte de América Latina).',
+    note: care.copy.footer.replace('{emergencyNumber}', care.emergencyNumber),
     nav: 'Navegación del pie de página',
   },
   tabs: { label: 'Navegación inferior', home: 'Inicio', symptom: 'Síntomas', disease: 'Afecciones', pain: 'Dolor', vital: 'Mediciones' },

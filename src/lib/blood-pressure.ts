@@ -1,3 +1,5 @@
+import type { BloodPressureRule, PressureLimits } from '../domain/types';
+
 export interface BloodPressure {
   systolic: number;
   diastolic: number;
@@ -23,19 +25,32 @@ export function parseBloodPressure(text: string): BloodPressure | null {
   return readingOf(Math.max(a, b), Math.min(a, b));
 }
 
-const SYSTOLIC_FLOORS = [120, 140, 160, 180] as const;
-const DIASTOLIC_FLOORS = [80, 90, 100, 110] as const;
-const level = (value: number, floors: readonly number[]) => 1 + floors.filter((floor) => value >= floor).length;
+function within(value: number, { min, below }: PressureLimits): boolean {
+  return (min === undefined || value >= min) && (below === undefined || value < below);
+}
 
-/**
- * The index of the blood pressure band a reading falls in, by the Chinese 2024 guideline the page uses: 0 low, 1 normal,
- * 2 high-normal, 3 to 5 grade 1 to 3. The higher of the two numbers' bands counts; `split` says they disagreed. The
- * emergency band needs symptoms as well as numbers, so a reading alone never lands there.
- */
-export function gradeBloodPressure({ systolic, diastolic }: BloodPressure): { band: number; split: boolean } {
-  const top = level(systolic, SYSTOLIC_FLOORS);
-  const bottom = level(diastolic, DIASTOLIC_FLOORS);
-  const band = Math.max(top, bottom);
-  if (band === 1 && (systolic < 90 || diastolic < 60)) return { band: 0, split: false };
-  return { band, split: top !== bottom };
+/** Evaluate the edition’s predicates in priority order, independently of the order of the displayed bands. */
+export function gradeBloodPressure({ systolic, diastolic }: BloodPressure, rule: BloodPressureRule) {
+  for (const row of rule.thresholds) {
+    const matches: boolean[] = [];
+    if (row.systolic) matches.push(within(systolic, row.systolic));
+    if (row.diastolic) matches.push(within(diastolic, row.diastolic));
+    const all = matches.every(Boolean);
+    if (row.match === 'all' ? all : matches.some(Boolean)) {
+      return { band: row.band, split: Boolean(row.showSplit) && !all };
+    }
+  }
+  return { band: rule.defaultBand, split: false };
+}
+
+export interface BloodPressureGuide {
+  rule: BloodPressureRule;
+  bandIds: readonly string[];
+}
+
+/** Search and the reading form resolve the band id against this edition's displayed labels. */
+export function interpretReading(reading: BloodPressure, guide: BloodPressureGuide, labels: readonly string[]) {
+  const { band, split } = gradeBloodPressure(reading, guide.rule);
+  const index = guide.bandIds.indexOf(band);
+  return { band, split, index, label: labels[index]! };
 }

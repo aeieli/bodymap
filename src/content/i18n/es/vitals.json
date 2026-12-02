@@ -1,12 +1,15 @@
 {
   "blood-pressure": {
     "name": "Presión arterial",
+    "en": "Blood pressure",
     "unit": "mmHg",
     "standard": "Los rangos siguen los grados de presión arterial medidos en consulta de la guía china de hipertensión de 2024 (Guía para la prevención y el tratamiento de la hipertensión en China, revisión de 2024). Para la presión baja se usa el límite que suele usar la Asociación Estadounidense del Corazón. La emergencia hipertensiva sigue las indicaciones de ambas fuentes.",
     "bands": [
       {
+        "id": "low",
         "label": "Presión arterial baja",
         "range": "Sistólica < 90 o diastólica < 60",
+        "severity": "low",
         "feelings": [
           "Mareos",
           "Náuseas",
@@ -17,52 +20,89 @@
           "Un corazón acelerado o palpitante (palpitaciones)",
           "Dolor de cuello o espalda",
           "Confusión"
+        ],
+        "regions": [
+          "head",
+          "eye",
+          "neck",
+          "upper-back",
+          "chest-center",
+          "whole-body"
         ]
       },
       {
+        "id": "normal",
         "label": "Presión arterial normal",
         "range": "Sistólica < 120 y diastólica < 80",
+        "severity": "normal",
         "feelings": [
           "Normalmente nada que pueda sentir"
-        ]
+        ],
+        "regions": []
       },
       {
+        "id": "high-normal",
         "label": "Alta normalidad",
         "range": "Sistólica 120–139 y/o diastólica 80–89",
+        "severity": "elevated",
         "feelings": [
           "Normalmente nada que pueda sentir"
-        ]
+        ],
+        "regions": []
       },
       {
+        "id": "grade-1",
         "label": "Presión arterial alta de grado 1 (leve)",
         "range": "Sistólica 140–159 y/o diastólica 90–99",
+        "severity": "high",
         "feelings": [
           "Normalmente nada que pueda sentir",
           "Algunas personas tienen dolores de cabeza, visión borrosa o dolor en el pecho."
+        ],
+        "regions": [
+          "head",
+          "eye",
+          "chest-center"
         ]
       },
       {
+        "id": "grade-2",
         "label": "Presión arterial alta de grado 2 (moderada)",
         "range": "Sistólica 160–179 y/o diastólica 100–109",
+        "severity": "high",
         "feelings": [
           "Normalmente nada que pueda sentir",
           "Algunas personas tienen dolores de cabeza, visión borrosa o dolor en el pecho."
+        ],
+        "regions": [
+          "head",
+          "eye",
+          "chest-center"
         ]
       },
       {
+        "id": "grade-3",
         "label": "Presión arterial alta de grado 3 (grave)",
         "range": "Sistólica ≥ 180 y/o diastólica ≥ 110",
+        "severity": "high",
         "feelings": [
           "Puede que no sienta nada",
           "dolor de cabeza",
           "pecho apretado",
           "hemorragia nasal",
           "Inquietud o agitación"
+        ],
+        "regions": [
+          "head",
+          "chest-center",
+          "face-jaw"
         ]
       },
       {
+        "id": "emergency",
         "label": "Emergencia hipertensiva",
         "range": "Subida repentina y marcada de la presión arterial (por lo general, sistólica > 180 y/o diastólica > 120) junto con los síntomas de abajo",
+        "severity": "critical",
         "feelings": [
           "dolor de cabeza",
           "dolor de pecho",
@@ -73,9 +113,75 @@
           "dificultad para hablar",
           "Náuseas y vómitos",
           "Confusión o convulsiones"
+        ],
+        "regions": [
+          "head",
+          "chest-center",
+          "upper-back",
+          "eye",
+          "whole-body"
         ]
       }
     ],
+    "bpRule": {
+      "defaultBand": "normal",
+      "thresholds": [
+        {
+          "band": "grade-3",
+          "match": "any",
+          "systolic": {
+            "min": 180
+          },
+          "diastolic": {
+            "min": 110
+          },
+          "showSplit": true
+        },
+        {
+          "band": "grade-2",
+          "match": "any",
+          "systolic": {
+            "min": 160
+          },
+          "diastolic": {
+            "min": 100
+          },
+          "showSplit": true
+        },
+        {
+          "band": "grade-1",
+          "match": "any",
+          "systolic": {
+            "min": 140
+          },
+          "diastolic": {
+            "min": 90
+          },
+          "showSplit": true
+        },
+        {
+          "band": "high-normal",
+          "match": "any",
+          "systolic": {
+            "min": 120
+          },
+          "diastolic": {
+            "min": 80
+          },
+          "showSplit": true
+        },
+        {
+          "band": "low",
+          "match": "any",
+          "systolic": {
+            "below": 90
+          },
+          "diastolic": {
+            "below": 60
+          }
+        }
+      ]
+    },
     "notes": [
       "Cómo se diagnostica la presión alta según la guía china cuando no se toman medicamentos para la presión: 140/90 o más en consulta en 3 días diferentes, un promedio en casa de 135/85 o más durante 5 a 7 días seguidos, o un promedio ambulatorio de 24 horas de 130/80 o más (135/85 o más de día, 120/70 o más de noche). Cualquiera de estos 3 métodos puede servir de base para el diagnóstico.",
       "Si la sistólica y la diastólica quedan en grados diferentes, cuente el más alto.",
@@ -94,21 +200,25 @@
       {
         "name": "Tensiómetro electrónico de brazo",
         "feature": "Mide la presión sistólica, la presión diastólica y la frecuencia del pulso.",
+        "measuresDirectly": true,
         "notes": "La directriz de China recomienda un monitor electrónico para la parte superior del brazo validado en cuanto a precisión, para lecturas en la clínica y en el hogar."
       },
       {
         "name": "HUAWEI WATCH D2",
         "feature": "Un manguito inflable integrado en la correa mide la presión arterial en la muñeca, en una sola toma o a horas programadas durante 24 horas.",
+        "measuresDirectly": true,
         "notes": "Registrado en China como dispositivo médico Clase II (registro Guangdong 20242071034), para personas mayores de 18 años, midiendo en reposo. Mantenga la postura estándar y quédese quieto mientras mide. Una circunferencia de la muñeca fuera de 13,0 a 21,0 cm puede afectar la precisión. Las personas con latidos cardíacos irregulares (arritmia), arterias endurecidas (arteriosclerosis), diabetes, enfermedad renal o afecciones similares deben consultar a un médico antes de usarlo."
       },
       {
         "name": "Samsung Galaxy Watch (función de presión arterial Samsung Health Monitor)",
         "feature": "Mide la presión arterial con el reloj. Las mediciones dependen de la calibración con un tensiómetro de brazo.",
+        "measuresDirectly": false,
         "notes": "Calibrelo con un brazalete en la parte superior del brazo cuando lo use por primera vez y cada 28 días después, tomando 3 lecturas del brazalete en 30 minutos e ingresándolas en la aplicación. Necesita un teléfono con Android 12 o posterior. Samsung afirma que no está diseñado para diagnosticar enfermedades."
       },
       {
         "name": "Apple Watch",
         "feature": "Notificaciones de Hipertensión",
+        "measuresDirectly": false,
         "notes": "No mide la presión arterial. Utiliza datos del sensor cardíaco óptico para buscar signos de presión arterial alta prolongada durante períodos de 30 días y envía una notificación cuando los encuentra. Después de una notificación, le solicita que registre las lecturas con un monitor de presión arterial de terceros durante 7 días y luego hable con un médico. Necesita Series 9, Ultra 2 o un modelo más nuevo (SE no es compatible) y usuarios mayores de 22 años, que no hayan sido diagnosticados con presión arterial alta y que no estén embarazadas. No todas las personas con presión arterial alta recibirán una notificación. La función no está disponible en China continental: la página de disponibilidad de funciones de Apple no incluye China continental y la página de comparación de modelos de China continental no incluye la función (consultada en diciembre de 2026)."
       }
     ],
@@ -161,16 +271,35 @@
         "title": "Samsung US Support: Galaxy Watch blood pressure measurement",
         "url": "https://www.samsung.com/us/support/answer/ANS10010530/"
       }
-    ]
+    ],
+    "review": [
+      "中国指南阈值核对的是指南幻灯版（第 38 页分级表、诊断标准页、要点 3A 测量步骤、第 11 章高血压急症定义），托管在第三方 OSS 链接上；《中华高血压杂志》全文未打开。请确认幻灯版与期刊正文一致。",
+      "bands『低血压 < 90/60』来自美国心脏协会，中国指南幻灯版未见低血压数值界值。",
+      "bands『3 级高血压』的感受（头痛、胸闷、鼻出血、烦躁不安）取自中国指南对『高血压亚急症』的描述（血压显著升高但无靶器官损害），把它放在 3 级是编辑归类，请确认。",
+      "bands『1、2 级高血压』的『少数人有头痛、视物模糊或胸痛』来自 NHS，属编辑归类到这两级。",
+      "bands『高血压急症』的症状合并了美国心脏协会的列表和中国指南『可疑高血压急症评价表』中的头痛、恶心呕吐、胸/背痛；原调研写的『一侧肢体麻木或无力』『剧烈头痛』『意识模糊』在已打开的来源中没有逐字出现，改成了『麻木或无力』『头痛』，删去了『意识模糊』。",
+      "已删除：原调研家庭血压『早晚各测，每次 2–3 遍，连续 7 天，去掉第 1 天取后 6 天平均』的方案，幻灯版只写『连续 5–7 天』，未见具体方案。",
+      "已删除：三星手表『光学传感器（PPG）推算血压』的原理说明和『2026 年 3 月 31 日起在美国推出』，三星支持页未写原理和上市日期；该页一处还写美国不能用此功能监测血压，与正文矛盾，在国内是否提供也未核实。measuresDirectly 设为 false 是基于『需袖带校准』的编辑判断。",
+      "已删除：华为 WATCH D2『准确性数据主要来自厂商』一句（未打开准确性资料）；Apple 高血压通知『2025 年 9 月获 FDA 510(k)』（未查 FDA 数据库）；『Apple 健康 App 血压记录』单独一条（并入高血压通知说明）。",
+      "Apple 高血压通知：支持页写明 Series 12 和 Ultra 4 在部分地区仍在等待监管批准，但没有写『不给出血压数值』；『不测血压』是根据支持页只描述通知、不描述读数得出的。",
+      "regions 映射（低血压的颈背痛 -> neck、upper-back；心慌 -> chest-center；鼻出血 -> face-jaw）为编辑归类。"
+    ],
+    "seo": {
+      "title": "Presión arterial: valores normales, altos y bajos",
+      "lead": "Consulte qué valores de presión arterial se consideran normales, altos o bajos."
+    }
   },
   "heart-rate": {
     "name": "Frecuencia cardiaca",
+    "en": "Heart rate",
     "unit": "latidos por minuto (lpm)",
     "standard": "Las bandas siguen el rango de frecuencia cardíaca en reposo para adultos de MedlinePlus (Biblioteca Nacional de Medicina de EE. UU.): 60 a 100 latidos por minuto y 40 a 60 para atletas bien entrenados. Los límites para rápido y lento coinciden con los de la Asociación Estadounidense del Corazón.",
     "bands": [
       {
+        "id": "slow",
         "label": "Frecuencia cardíaca lenta en reposo (no deportistas)",
         "range": "Menos de 60 en reposo",
+        "severity": "low",
         "feelings": [
           "Sentirse débil o cansado",
           "Mareos",
@@ -179,25 +308,42 @@
           "Falta de aire",
           "Cansarse fácilmente durante el ejercicio.",
           "dolor de pecho"
+        ],
+        "regions": [
+          "head",
+          "chest-center",
+          "whole-body"
         ]
       },
       {
+        "id": "athlete",
         "label": "Atletas bien entrenados",
         "range": "40–60 en reposo",
+        "severity": "normal",
         "feelings": [
           "Normalmente nada que pueda sentir"
-        ]
+        ],
+        "regions": []
       },
       {
+        "id": "normal",
         "label": "Frecuencia cardíaca normal en reposo (adultos)",
         "range": "60–100 en reposo",
+        "severity": "normal",
+        "usual": true,
         "feelings": [
           "Normalmente nada que pueda sentir"
+        ],
+        "regions": [
+          "wrist-hand-l",
+          "throat"
         ]
       },
       {
+        "id": "fast",
         "label": "Frecuencia cardíaca rápida en reposo",
         "range": "Más de 100 en reposo",
+        "severity": "elevated",
         "feelings": [
           "Un latido cardíaco muy rápido, que puede aparecer en ráfagas.",
           "Una sensación de aleteo o palpitaciones en el pecho.",
@@ -209,6 +355,13 @@
           "sudoración",
           "Desmayo o casi desmayo",
           "Náuseas"
+        ],
+        "regions": [
+          "chest-center",
+          "chest-l",
+          "throat",
+          "head",
+          "whole-body"
         ]
       }
     ],
@@ -224,16 +377,19 @@
       {
         "name": "Tomar el pulso con los dedos",
         "feature": "Cuenta los latidos en la cara de la muñeca del lado del pulgar o a un lado del cuello.",
+        "measuresDirectly": true,
         "notes": "Siéntese en silencio primero durante 10 minutos, luego cuente durante 1 minuto completo, o cuente durante 30 segundos y multiplique por 2. Cuando use el cuello, presione solo un lado a la vez."
       },
       {
         "name": "Apple Watch",
         "feature": "App Frecuencia Cardiaca y avisos de frecuencia alta o baja",
+        "measuresDirectly": true,
         "notes": "Puede establecer sus propios umbrales de frecuencia cardíaca alto y bajo, y el reloj le avisará cuando su frecuencia cardíaca se mantenga por encima o por debajo de ellos. Necesita Serie 1 o un modelo más nuevo y tener 13 años o más. No recibirá estas alertas mientras el modo de bajo consumo esté activado. Apple Watch no puede detectar un ataque cardíaco."
       },
       {
         "name": "Oxímetro de pulso de dedo",
         "feature": "Muestra su pulso mientras mide el oxígeno en sangre.",
+        "measuresDirectly": true,
         "notes": "El número que muestra es el recuento de latidos del pulso."
       }
     ],
@@ -258,23 +414,37 @@
         "title": "MedlinePlus: Pulse Oximetry",
         "url": "https://medlineplus.gov/lab-tests/pulse-oximetry/"
       }
+    ],
+    "review": [
+      "bands 中运动员 40–60 和非运动员 < 60 两档有重叠，按来源原样保留；美国心脏协会说运动员『有时』低于 60，没有说一定没有问题。",
+      "bands『静息心率偏快』的感受来自美国心脏协会对室上性和室性心动过速的症状列表，没有区分类型；『偏慢』的感受来自美国心脏协会心动过缓页。",
+      "已删除：原调研『< 40 次/分或伴症状时需就医』的分档（未找到来源）；Apple 高/低心率通知『静止至少 10 分钟后』的触发条件和 120/40 次/分示例阈值（本次打开的 Apple 支持页未写）。",
+      "已删除：『其他智能手表/手环（华为、小米、Garmin、Fitbit）』一条和『剧烈运动、佩戴松动、纹身、低温时误差增大』的说法，未打开来源。",
+      "已删除：『上臂式电子血压计测压时显示脉率』一条和指夹式血氧仪『房颤时脉率可能低于真实心率（脉搏短绌）』，未找到来源。",
+      "regions 映射（正常心率的摸脉位置 wrist-hand-l、throat；心慌 -> chest-center、chest-l；颈部搏动 -> throat）为编辑归类。"
     ]
   },
   "heart-rhythm": {
     "name": "Ritmo cardíaco (fibrilación auricular)",
+    "en": "Heart rhythm (atrial fibrillation)",
     "unit": "Resultado del ritmo (ritmo sinusal / FA / no concluyente)",
     "standard": "Los rangos siguen los resultados de la app ECG del Apple Watch (ritmo sinusal y fibrilación auricular), y los síntomas y las indicaciones de urgencia de la ficha del NHS sobre fibrilación auricular.",
     "bands": [
       {
+        "id": "sinus",
         "label": "Ritmo sinusal (ritmo normal)",
         "range": "Latidos regulares a 50–100 lpm",
+        "severity": "normal",
         "feelings": [
           "Normalmente nada que pueda sentir"
-        ]
+        ],
+        "regions": []
       },
       {
+        "id": "afib",
         "label": "Fibrilación auricular (FA)",
         "range": "Latidos irregulares. La app ECG indica fibrilación auricular (FA)",
+        "severity": "high",
         "feelings": [
           "Algunas personas no sienten nada en absoluto",
           "Un pulso irregular",
@@ -284,11 +454,20 @@
           "Dolor u opresión en el pecho",
           "Falta de aire",
           "Mareos o sensación de desmayo"
+        ],
+        "regions": [
+          "chest-center",
+          "chest-l",
+          "wrist-hand-l",
+          "head",
+          "whole-body"
         ]
       },
       {
+        "id": "emergency",
         "label": "FA con síntomas de emergencia",
         "range": "Latidos rápidos o irregulares junto con cualquiera de los síntomas de abajo",
+        "severity": "critical",
         "feelings": [
           "dolor de pecho",
           "Falta de aire",
@@ -299,6 +478,13 @@
           "Debilidad o entumecimiento en un lado del cuerpo.",
           "Visión borrosa o pérdida de visión.",
           "Confusión o dificultad para hablar."
+        ],
+        "regions": [
+          "chest-center",
+          "head",
+          "eye",
+          "face-jaw",
+          "whole-body"
         ]
       }
     ],
@@ -313,16 +499,19 @@
       {
         "name": "Apple Watch",
         "feature": "App ECG (electrocardiograma de una sola derivación)",
+        "measuresDirectly": true,
         "notes": "Apoye su brazo sobre una mesa y toque la Digital Crown con un dedo de la otra mano mientras el reloj registra el ECG durante 30 segundos. El resultado es ritmo sinusal, FA, frecuencia cardíaca alta o baja, o no concluyente; La versión 2 añade «Mala calidad de registro». La versión 2 comprueba la fibrilación auricular a una frecuencia cardíaca de 50 a 150 lpm. Necesita Series 4 o posterior o cualquier Ultra (SE no es compatible) y tener 22 años o más. No puede detectar un ataque cardíaco, coágulos de sangre, un accidente cerebrovascular, presión arterial alta, insuficiencia cardíaca u otros problemas del ritmo cardíaco. Disponible en China continental, donde la página china de Apple lo llama \"software de alerta de FA de ECG móvil\"."
       },
       {
         "name": "Apple Watch",
         "feature": "Notificaciones de ritmo irregular",
+        "measuresDirectly": false,
         "notes": "Utiliza el sensor óptico para comprobar su ritmo cardíaco de vez en cuando mientras está quieto y sugiere una posible fibrilación auricular solo después de haber encontrado un ritmo irregular varias veces. No realiza un seguimiento continuo y es posible que las personas con FA no reciban una alerta. No apto para personas menores de 22 años ni para personas ya diagnosticadas con FA. Disponible en China continental."
       },
       {
         "name": "Apple Watch",
         "feature": "Historial de fibrilación auricular",
+        "measuresDirectly": false,
         "notes": "Para personas de 22 años o más a las que se les haya diagnosticado FA. Todos los lunes muestra la proporción de tiempo durante la semana pasada en que su ritmo cardíaco mostró signos de FA; el valor más bajo que muestra es '2% o menos'. Para obtener una estimación cada semana, use el reloj al menos 12 horas al día, 5 días a la semana. No le avisa mientras se produce un episodio de FA. Disponible en China continental."
       }
     ],
@@ -351,44 +540,81 @@
         "title": "Apple (mainland China): Compare Apple Watch models",
         "url": "https://www.apple.com.cn/watch/compare/"
       }
-    ]
+    ],
+    "review": [
+      "bands 用的是 Apple 心电图 App 的分类和 NHS 症状，不是医学指南的分级；『窦性心律 50–100 次/分』取自 Apple 对结果的说明。",
+      "bands『房颤伴急症症状』整体取自 NHS 的拨打急救条件；原调研的『房颤并发脑卒中』一档改为这一档，删去了『一侧面部下垂』（NHS 该页未列）。",
+      "已删除：心电图 App 和心律不齐通知『FDA 2018 年 De Novo 许可』（未查 FDA 数据库）。",
+      "已删除：『其他品牌手表 ECG/PPG 房颤提示（华为、Samsung、Fitbit、Withings）』和『带房颤筛查的上臂式血压计』两条，未打开来源。",
+      "已删除：『心电图上 P 波消失』等心电图定义，未打开来源。",
+      "regions 映射（脉搏不规律 -> wrist-hand-l；一侧无力麻木 -> whole-body；视物模糊 -> eye）为编辑归类。"
+    ],
+    "seo": {
+      "title": "Ritmo cardíaco irregular y fibrilación auricular",
+      "lead": "Descubra cómo se siente la fibrilación auricular y qué dispositivos ayudan a detectar un ritmo irregular."
+    }
   },
   "spo2": {
     "name": "Oxígeno en sangre (SpO2)",
+    "en": "Oxygen saturation (SpO2)",
     "unit": "%",
     "standard": "Las bandas siguen la página de oximetría de pulso MedlinePlus (Biblioteca Nacional de Medicina de EE. UU.): lo normal es del 95% al 100%, comuníquese con un médico al 92% o menos y obtenga ayuda médica de inmediato al 88% o menos.",
     "bands": [
       {
+        "id": "emergency",
         "label": "Obtenga ayuda médica ahora",
         "range": "≤ 88%",
+        "severity": "critical",
         "feelings": [
           "Labios, uñas o cara de color azul o morado.",
           "Dificultad para respirar o falta de aire.",
           "Dolor u opresión en el pecho",
           "latido rápido"
+        ],
+        "regions": [
+          "face-jaw",
+          "wrist-hand-l",
+          "wrist-hand-r",
+          "chest-center",
+          "chest-l"
         ]
       },
       {
+        "id": "low",
         "label": "Bajo, contacte a un médico",
         "range": "89%–92%",
+        "severity": "low",
         "feelings": [
           "Labios, uñas o cara de color azul o morado.",
           "Dificultad para respirar o falta de aire.",
           "Dolor u opresión en el pecho",
           "latido rápido"
+        ],
+        "regions": [
+          "face-jaw",
+          "wrist-hand-l",
+          "wrist-hand-r",
+          "chest-center",
+          "chest-l"
         ]
       },
       {
+        "id": "below-normal",
         "label": "Por debajo del rango normal",
         "range": "93%–94%",
-        "feelings": []
+        "severity": "low",
+        "feelings": [],
+        "regions": []
       },
       {
+        "id": "normal",
         "label": "Normales",
         "range": "95%–100%",
+        "severity": "normal",
         "feelings": [
           "Normalmente nada que pueda sentir"
-        ]
+        ],
+        "regions": []
       }
     ],
     "notes": [
@@ -400,11 +626,13 @@
       {
         "name": "Oxímetro de pulso de dedo",
         "feature": "Mide el oxígeno en sangre y muestra su pulso al mismo tiempo.",
+        "measuresDirectly": true,
         "notes": "Las lecturas pueden variar entre un 2% y un 4%. El esmalte de uñas, las uñas artificiales, la piel más oscura, las manos frías y la mala circulación afectan el resultado."
       },
       {
         "name": "Apple Watch",
         "feature": "App Oxígeno en Sangre",
+        "measuresDirectly": true,
         "notes": "Necesita Serie 6 o posterior o cualquier Ultra (SE no es compatible) y tener 18 años o más. Para medir, apoye la muñeca con la pantalla hacia arriba y manténgala quieta durante unos 15 segundos. También mide en segundo plano mientras está quieto. Es posible que no obtenga una lectura cuando hay poco flujo sanguíneo en la piel (por ejemplo, en climas fríos), con algunos tatuajes, cuando se mueve o cuando su frecuencia cardíaca en reposo es superior a 150 lpm. Apple afirma que es sólo para el bienestar general, no para uso médico o autodiagnóstico. En los relojes comprados en EE. UU. después del 18 de enero de 2024 cuyo número de pieza termina en LW/A o LS/A, el oxígeno en sangre se calcula en el iPhone y se muestra solo en la aplicación iPhone Health. Disponible en China continental."
       }
     ],
@@ -425,65 +653,108 @@
         "title": "Apple (mainland China): Compare Apple Watch models",
         "url": "https://www.apple.com.cn/watch/compare/"
       }
+    ],
+    "review": [
+      "bands『93%–94% 低于正常范围』是根据 MedlinePlus『正常 95%–100%』推出来的，来源没有给这一档单独的处理建议，feelings 留空；请医生决定是否补充处理建议。",
+      "已删除：原调研『91%–94% 偏低』分档、『≤ 90% 低氧血症』和『< 85% 严重低氧』分档（WHO 手册未打开，91–94 与 < 85 无统一出处），改用 MedlinePlus 的 92% 和 88% 两个处理界值。",
+      "已删除：低氧感受中的『头痛』『烦躁或意识模糊』『嗜睡』，MedlinePlus 只列了发绀、气短、胸痛胸闷、心跳快。",
+      "已删除：『其他智能手表/戒指，反射式 PPG，准确性低于指夹式』一条，未打开来源。",
+      "Apple 血氧 App measuresDirectly 设为 true（光学测量血氧本身），但 Apple 声明非医疗用途；请确认这样标注是否合适。",
+      "regions 映射（发绀 -> face-jaw、wrist-hand；胸闷心跳快 -> chest-center、chest-l）为编辑归类。"
     ]
   },
   "body-temperature": {
     "name": "Temperatura corporal",
+    "en": "Body temperature",
     "unit": "°C",
     "standard": "Las bandas siguen los grados de fiebre mediante la temperatura oral en el libro de texto médico chino Diagnóstico. La banda de temperatura corporal baja utiliza el límite del NHS (temperatura corporal inferior a 35 °C).",
     "bands": [
       {
+        "id": "hypothermia",
         "label": "Baja temperatura corporal (hipotermia)",
         "range": "Temperatura corporal < 35.0",
+        "severity": "critical",
         "feelings": [
           "Temblando",
           "Piel pálida, fría y seca.",
           "Labios o piel azul o gris.",
           "cansancio",
           "En casos graves, dificultad para hablar, respiración lenta y confusión."
+        ],
+        "regions": [
+          "whole-body",
+          "face-jaw",
+          "head"
         ]
       },
       {
+        "id": "normal",
         "label": "Normales (orales)",
         "range": "36.3–37.2",
+        "severity": "normal",
         "feelings": [
           "Normalmente nada que pueda sentir"
-        ]
+        ],
+        "regions": []
       },
       {
+        "id": "low-fever",
         "label": "Fiebre baja",
         "range": "En la boca: 37.3–38.0",
+        "severity": "elevated",
         "feelings": [
           "Sensación de calor o frío",
           "Temblando"
+        ],
+        "regions": [
+          "whole-body"
         ]
       },
       {
+        "id": "moderate-fever",
         "label": "Fiebre moderada",
         "range": "En la boca: 38.1–39.0",
+        "severity": "high",
         "feelings": [
           "Su pecho o espalda se sienten más calientes de lo habitual al tocarlos.",
           "Sensación de calor y frío o escalofríos",
           "sudoración",
           "Piel caliente y enrojecida"
+        ],
+        "regions": [
+          "whole-body",
+          "chest-center",
+          "upper-back"
         ]
       },
       {
+        "id": "high-fever",
         "label": "Fiebre alta",
         "range": "En la boca: 39.1–41.0",
+        "severity": "high",
         "feelings": [
           "Su pecho o espalda se sienten más calientes de lo habitual al tocarlos.",
           "Sensación de calor y frío o escalofríos",
           "sudoración",
           "Piel caliente y enrojecida"
+        ],
+        "regions": [
+          "whole-body",
+          "chest-center",
+          "upper-back"
         ]
       },
       {
+        "id": "hyperpyrexia",
         "label": "Fiebre muy alta (hiperpirexia)",
         "range": "En la boca: > 41.0",
+        "severity": "critical",
         "feelings": [
           "Su pecho o espalda se sienten más calientes de lo habitual al tocarlos.",
           "Piel caliente y enrojecida"
+        ],
+        "regions": [
+          "whole-body"
         ]
       }
     ],
@@ -498,16 +769,19 @@
       {
         "name": "Termómetro",
         "feature": "Mide la temperatura en la boca, debajo del brazo o en el recto.",
+        "measuresDirectly": true,
         "notes": "Los valores normales difieren según el sitio, así que compare el resultado con el lugar donde midió."
       },
       {
         "name": "Apple Watch",
         "feature": "Temperatura de la muñeca",
+        "measuresDirectly": false,
         "notes": "Mide la temperatura de la muñeca mientras duerme. Se necesitan aproximadamente 5 noches para establecer su línea base personal, y después de eso solo muestra los cambios desde la línea base, no una lectura de temperatura. No es un termómetro, no puede tomar una lectura cuando lo desee y no es un dispositivo médico. Necesita Serie 8 o posterior, cualquier Ultra o SE 3 y mayores de 14 años."
       },
       {
         "name": "Apple Watch",
         "feature": "App Constantes Vitales",
+        "measuresDirectly": false,
         "notes": "Reúne la frecuencia cardíaca nocturna, la frecuencia respiratoria, el oxígeno en sangre, la temperatura de la muñeca y la duración del sueño. Después de dormir con el reloj durante 7 días para establecer su rango típico, le avisará a la mañana siguiente cuando varias medidas estén fuera de ese rango. Las Series 12 y Ultra 4 añaden frecuencia cardíaca en reposo y VFC durante el día. Apple afirma que no es para uso médico. La página de disponibilidad de funciones de Apple dice que la función está disponible en todo el mundo."
       }
     ],
@@ -536,25 +810,42 @@
         "title": "Apple: watchOS Feature Availability",
         "url": "https://www.apple.com/watchos/feature-availability/"
       }
+    ],
+    "review": [
+      "发热分度来源是掌阅上的《诊断学》（詹华奎 主编）电子书章节，页面未显示版次和出版社；原调研引用的人卫第 9 版《诊断学》原文未取得。两者数值一致，请确认引用哪本教材。",
+      "bands『低体温 < 35℃』来自 NHS，指的是体温而非口温，和其余各档的口温口径不同；severity 设为 critical 是因为 NHS 建议怀疑低体温时直接去急诊。",
+      "bands 发热各档的感受来自 NHS 对 38℃ 及以上发烧的描述，分配到中等度热、高热、超高热是编辑归类；低热一档用的是 NHS『低于 38℃ 也可能发烧』那句。",
+      "已删除：原调研各档的『乏力』『头痛』『全身肌肉酸痛』『口干』『心跳加快』『呼吸加快』『烦躁』『儿童热性惊厥』，以及超高热的『谵妄、意识障碍、抽搐』，已打开的来源未列。超高热 severity 设为 critical 属编辑判断，请医生确认并考虑补回神经系统症状。",
+      "已删除：『额温、耳温受环境与操作影响较大』和『智能戒指（如 Oura）夜间皮肤温度偏差』，未打开来源。",
+      "苹果功能可用性页面未单独列出手腕温度；国行比较页列有『手腕温度感应』。"
     ]
   },
   "blood-glucose": {
     "name": "Azúcar en sangre (glucemia)",
+    "en": "Blood glucose",
     "unit": "mmol/L",
     "standard": "Los rangos siguen la guía para la prevención y el tratamiento de la diabetes en China de la Asociación Médica China (edición de 2024). Incluyen las categorías de glucemia, que siguen los criterios de la OMS de 1999, los criterios de diagnóstico de diabetes y los niveles de glucosa baja. Los valores son de glucosa plasmática en sangre de una vena.",
     "bands": [
       {
+        "id": "low-level-3",
         "label": "Nivel 3 bajo de azúcar en sangre (grave)",
         "range": "No se define por una cifra. Hay cambios en la conciencia o la conducta y la persona necesita que alguien más la ayude a tratar la bajada de glucosa.",
+        "severity": "critical",
         "feelings": [
           "Cambios en la conciencia",
           "Convulsiones",
           "coma"
+        ],
+        "regions": [
+          "head",
+          "whole-body"
         ]
       },
       {
+        "id": "low-level-2",
         "label": "Nivel 2 bajo de azúcar en sangre",
         "range": "< 3.0",
+        "severity": "low",
         "feelings": [
           "Un corazón palpitante o acelerado (palpitaciones)",
           "sudoración",
@@ -562,11 +853,20 @@
           "Mareos",
           "Cambios en la conciencia",
           "Pensamiento y juicio más lentos"
+        ],
+        "regions": [
+          "head",
+          "chest-center",
+          "wrist-hand-l",
+          "wrist-hand-r",
+          "whole-body"
         ]
       },
       {
+        "id": "low-level-1",
         "label": "Nivel 1 bajo de azúcar en sangre (personas con diabetes que toman medicamentos para reducir la glucosa)",
         "range": "De 3.0 a menos de 3.9",
+        "severity": "low",
         "feelings": [
           "Un corazón palpitante o acelerado (palpitaciones)",
           "Ansiedad",
@@ -574,34 +874,58 @@
           "Mareos",
           "manos temblorosas",
           "hambre"
+        ],
+        "regions": [
+          "chest-center",
+          "wrist-hand-l",
+          "wrist-hand-r",
+          "epigastrium",
+          "head",
+          "whole-body"
         ]
       },
       {
+        "id": "normal",
         "label": "Azúcar normal en sangre en ayunas",
         "range": "En ayunas, de 3.9 a menos de 6.1, y menos de 7.8 a las 2 horas de tomar una bebida con glucosa",
+        "severity": "normal",
         "feelings": [
           "Normalmente nada que pueda sentir"
-        ]
+        ],
+        "regions": []
       },
       {
+        "id": "impaired",
         "label": "Glucosa alterada en ayunas (prediabetes)",
         "range": "En ayunas, de 6.1 a menos de 7.0, y menos de 7.8 a las 2 horas de tomar una bebida con glucosa",
-        "feelings": []
+        "severity": "elevated",
+        "feelings": [],
+        "regions": []
       },
       {
+        "id": "diabetes",
         "label": "Diabetes",
         "range": "En ayunas ≥ 7.0, o ≥ 11.1 a las 2 horas de tomar una bebida con glucosa, o una medición a cualquier hora ≥ 11.1 con síntomas típicos",
+        "severity": "high",
         "feelings": [
           "Mucha sed, bebiendo mucho.",
           "orinar mucho",
           "comiendo mucho",
           "Perder peso sin motivo claro",
           "Visión borrosa"
+        ],
+        "regions": [
+          "throat",
+          "suprapubic",
+          "eye",
+          "whole-body"
         ]
       },
       {
+        "id": "crisis",
         "label": "Crisis de niveles altos de azúcar en sangre (cetoacidosis diabética, estado hiperosmolar)",
         "range": "Azúcar en sangre muy alta (≥ 33.3 en el estado hiperosmolar. En la cetoacidosis suele ser ≥ 11.1 con cetonas elevadas)",
+        "severity": "critical",
         "feelings": [
           "poco apetito",
           "Náuseas y vómitos",
@@ -611,6 +935,13 @@
           "somnolencia",
           "Respiración profunda y pesada, con aliento que huele a manzanas podridas.",
           "En casos graves, orinar menos, piel seca y conciencia reducida."
+        ],
+        "regions": [
+          "epigastrium",
+          "periumbilical",
+          "head",
+          "chest-center",
+          "whole-body"
         ]
       }
     ],
@@ -627,16 +958,19 @@
       {
         "name": "Medidor de glucosa en sangre mediante pinchazo en el dedo",
         "feature": "Mide el azúcar en sangre en una gota de sangre capilar, para que pueda comprobarlo usted mismo",
+        "measuresDirectly": true,
         "notes": "La directriz china aconseja a todas las personas con diabetes que controlen su propio nivel de azúcar en sangre."
       },
       {
         "name": "Monitor continuo de glucosa (MCG)",
         "feature": "Un sensor mide continuamente la glucosa en el líquido debajo de la piel (líquido intersticial)",
+        "measuresDirectly": true,
         "notes": "Proporciona una imagen más completa de cómo cambia el azúcar en sangre, llenando el vacío dejado por la HbA1c, que no puede mostrar las variaciones de azúcar en sangre."
       },
       {
         "name": "Apple Watch y otros relojes inteligentes y anillos inteligentes",
         "feature": "No se puede medir el azúcar en la sangre",
+        "measuresDirectly": false,
         "notes": "El 21 de febrero de 2024, la FDA de EE. UU. advirtió que no había aprobado ningún reloj o anillo que pretendiera medir o estimar el azúcar en sangre sin perforar la piel, y recomendó a la gente que no los comprara ni los usara. Un reloj que muestra datos de un dispositivo aprobado, como un MCG, es un asunto diferente."
       }
     ],
@@ -649,16 +983,30 @@
         "title": "FDA: Do Not Use Smartwatches or Smart Rings to Measure Blood Glucose Levels (Safety Communication, 2024-02-21)",
         "url": "https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication"
       }
+    ],
+    "review": [
+      "中国糖尿病指南全文 PDF 托管在 files.sciconf.cn，已打开并核对表 2（糖代谢状态分类）、表 3（诊断标准）、低血糖分级表、DKA 和 HHS 诊断标准。",
+      "bands 低血糖各级的感受：指南只把症状分成交感神经兴奋（心悸、焦虑、出汗、头晕、手抖、饥饿感）和中枢神经症状（神志改变、认知障碍、抽搐、昏迷），没有按级别对应；按级别分配是编辑归类。",
+      "bands『高血糖危象』的界值：高渗状态 ≥ 33.3 是指南诊断标准之一；酮症酸中毒的诊断还需要血酮/尿酮和血 pH 或碳酸氢根，这里只写了血糖部分。原调研写的『酮症酸中毒血糖常 > 13.9』已改为指南的 ≥ 11.1。",
+      "已删除：『非糖尿病者低血糖诊断线 < 2.8』，来源只有澎湃号转载的公众号文章，本次打开的 2024 版指南中没找到这一界值。请医生确认是否补回。",
+      "已删除：『mg/dL = mmol/L × 18』的换算和 ADA 低血糖分级的 mg/dL 数值（ADA 资料本次未打开；指南分级与 ADA 一致）。",
+      "已删除：低血糖『夜间噩梦、晨起头痛』『面色苍白』和糖尿病『多数早期无感觉』，未在已打开来源中找到。",
+      "已删除：CGM 品牌名（Dexcom、FreeStyle Libre、硅基动感、三诺）和『组织间液比血糖滞后几分钟』，未打开来源。",
+      "空腹血糖受损一档 feelings 留空：来源未描述感受。",
+      "regions 映射（口渴 -> throat；尿多 -> suprapubic；饥饿 -> epigastrium；呼吸深大 -> chest-center）为编辑归类。"
     ]
   },
   "respiratory-rate": {
     "name": "Ritmo de la respiración (frecuencia respiratoria)",
+    "en": "Respiratory rate",
     "unit": "respiraciones por minuto",
     "standard": "Las bandas siguen la frecuencia respiratoria en reposo de un adulto de MedlinePlus (Biblioteca Nacional de Medicina de EE. UU.): 12 a 20 respiraciones por minuto.",
     "bands": [
       {
+        "id": "slow",
         "label": "Respirar demasiado lento",
         "range": "Menos de 12 en reposo",
+        "severity": "low",
         "feelings": [
           "Mareos",
           "cansancio extremo",
@@ -667,25 +1015,42 @@
           "debilidad",
           "dolor de pecho",
           "Confusión"
+        ],
+        "regions": [
+          "head",
+          "chest-center",
+          "whole-body"
         ]
       },
       {
+        "id": "normal",
         "label": "Normales",
         "range": "12–20 en reposo",
+        "severity": "normal",
         "feelings": [
           "Normalmente nada que pueda sentir"
-        ]
+        ],
+        "regions": []
       },
       {
+        "id": "fast",
         "label": "Respirar demasiado rápido",
         "range": "Más de 20 en reposo",
+        "severity": "elevated",
         "feelings": [
           "Respiración rápida y superficial"
+        ],
+        "regions": [
+          "chest-center",
+          "chest-l",
+          "chest-r"
         ]
       },
       {
+        "id": "danger-signs",
         "label": "Respiración rápida con señales de peligro",
         "range": "Respiración rápida junto con cualquiera de los siguientes síntomas",
+        "severity": "critical",
         "feelings": [
           "Piel, uñas, encías, labios o piel alrededor de los ojos de color azul o gris.",
           "dolor de pecho",
@@ -694,6 +1059,15 @@
           "Respirar requiere esfuerzo",
           "Nunca antes había respirado tan rápido",
           "Los síntomas empeoran"
+        ],
+        "regions": [
+          "chest-center",
+          "chest-l",
+          "chest-r",
+          "face-jaw",
+          "wrist-hand-l",
+          "wrist-hand-r",
+          "whole-body"
         ]
       }
     ],
@@ -707,11 +1081,13 @@
       {
         "name": "Apple Watch",
         "feature": "Frecuencia respiratoria durante el sueño",
+        "measuresDirectly": true,
         "notes": "Registra su frecuencia respiratoria mientras duerme usando el reloj. Puede ver el rango durante el sueño en Respiratorio en la aplicación Salud del iPhone. Apple afirma que no es para uso médico."
       },
       {
         "name": "Apple Watch",
         "feature": "App Constantes Vitales",
+        "measuresDirectly": false,
         "notes": "Compara su frecuencia respiratoria nocturna, junto con la frecuencia cardíaca, el oxígeno en sangre, la temperatura de la muñeca y otras medidas, con su rango típico, y le avisa a la mañana siguiente cuando varias quedan fuera de él. Apple afirma que no es para uso médico."
       }
     ],
@@ -732,19 +1108,32 @@
         "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
         "url": "https://support.apple.com/120142"
       }
+    ],
+    "review": [
+      "bands『呼吸过慢 < 12』：MedlinePlus 只给了正常范围 12–20；克利夫兰医学中心说低于正常范围（如 18–50 岁低于 12）可能是呼吸过慢，但它把呼吸过慢定义为『相对年龄和活动水平异常地慢』，没有固定界值。",
+      "bands『呼吸过快伴危险信号』取自 MedlinePlus 的拨打急救条件。",
+      "已删除：原调研『> 24–30 次/分常提示病情较重』（早期预警评分切点，未找到来源）和呼吸过速感受中的『说话断续』『颈部辅助呼吸肌用力』。",
+      "已删除：Apple 呼吸频率『通过加速度计估计』（Apple 页面未写原理）和支持机型列表（未在已打开页面核对）；『其他手表、戒指、床垫式睡眠监测』一条，未打开来源。",
+      "已删除：『常见于镇静药、颅内压增高』，克利夫兰页面未列镇静药；改为该页列出的病因。",
+      "Apple 呼吸频率 measuresDirectly 设为 true 是编辑判断（它记录的是呼吸次数本身，但原理未公开）。",
+      "regions 映射为编辑归类。"
     ]
   },
   "hrv": {
     "name": "Variabilidad de la frecuencia cardíaca (VFC)",
+    "en": "Heart rate variability (HRV)",
     "unit": "milisegundos (ms)",
     "standard": "No hay límites para la población: la VFC difiere de persona a persona y disminuye con la edad. Siguiendo la explicación de la Clínica Cleveland, compárelo sólo con sus propios valores pasados.",
     "bands": [
       {
+        "id": "baseline",
         "label": "Compare con su propia línea de base",
         "range": "No hay un valor normal único. Fíjese en cómo cambian sus valores con el tiempo",
+        "severity": "normal",
         "feelings": [
           "No puede sentir la VFC en sí"
-        ]
+        ],
+        "regions": []
       }
     ],
     "notes": [
@@ -758,6 +1147,7 @@
       {
         "name": "Apple Watch",
         "feature": "VFC en la app Constantes Vitales",
+        "measuresDirectly": true,
         "notes": "En Series 12 y Ultra 4, la app Constantes Vitales muestra la VFC tanto durante la noche como durante el día y la compara con su rango típico. Apple afirma que no es para uso médico."
       }
     ],
@@ -770,49 +1160,84 @@
         "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
         "url": "https://support.apple.com/120142"
       }
+    ],
+    "review": [
+      "克利夫兰医学中心页面给出了 24 小时记录的心跳间期标准差（SDNN）参考值：< 50 ms 不健康，50–100 ms 受损，> 100 ms 健康。手表的短时读数与 24 小时记录不同，本条未采用这组数值；请医生判断是否以说明形式补充。",
+      "已删除：unit 中『Apple 使用 SDNN，多数其他品牌使用 RMSSD』，已打开的 Apple 页面未写算法。",
+      "已删除：『Garmin、华为、Oura、WHOOP 等用 HRV 推算压力或恢复分数』一条，未打开来源。",
+      "已删除：『常与饮酒、生病初期同时出现』，克利夫兰页面未提饮酒和生病。",
+      "Apple HRV measuresDirectly 设为 true 是编辑判断；克利夫兰页面说腕戴设备通常不够灵敏。",
+      "单一 band 的 severity 设为 normal 只表示『比较方法』，不代表任何读数正常。"
     ]
   },
   "sleep-breathing": {
     "name": "Apnea del sueño",
+    "en": "Sleep apnea (AHI)",
     "unit": "IAH, episodios por hora (cuántas veces por hora de sueño deja de respirar o respira muy superficialmente)",
     "standard": "Los rangos siguen los grados de gravedad de la apnea obstructiva del sueño según el índice de apnea e hipopnea (IAH) del Manual MSD para profesionales.",
     "bands": [
       {
+        "id": "below-diagnosis",
         "label": "Por debajo del nivel para un diagnóstico",
         "range": "IAH < 5",
+        "severity": "normal",
         "feelings": [
           "Normalmente nada que pueda sentir"
-        ]
+        ],
+        "regions": []
       },
       {
+        "id": "mild",
         "label": "Leve",
         "range": "IAH de 5 a menos de 15",
+        "severity": "elevated",
         "feelings": [
           "Ronquidos",
           "Se despierta sin sentirse descansado",
           "Cansado y somnoliento durante el día."
+        ],
+        "regions": [
+          "throat",
+          "head",
+          "whole-body"
         ]
       },
       {
+        "id": "moderate",
         "label": "Moderado",
         "range": "IAH 15–30",
+        "severity": "high",
         "feelings": [
           "ronquidos fuertes",
           "Despertarse ahogándose o jadeando, o un compañero de cama ve que su respiración se detiene",
           "Problemas para permanecer dormido",
           "Somnolencia durante el día, dificultad para concentrarse.",
           "Dolor de garganta, boca seca o dolor de cabeza por la mañana."
+        ],
+        "regions": [
+          "throat",
+          "chest-center",
+          "head",
+          "whole-body"
         ]
       },
       {
+        "id": "severe",
         "label": "Severo",
         "range": "IAH > 30",
+        "severity": "high",
         "feelings": [
           "ronquidos fuertes",
           "Despertarse ahogándose o jadeando, o un compañero de cama ve que su respiración se detiene",
           "Problemas para permanecer dormido",
           "Somnolencia durante el día, dificultad para concentrarse.",
           "Dolor de garganta, boca seca o dolor de cabeza por la mañana."
+        ],
+        "regions": [
+          "throat",
+          "chest-center",
+          "head",
+          "whole-body"
         ]
       }
     ],
@@ -825,16 +1250,19 @@
       {
         "name": "Estudio del sueño nocturno (polisomnografía, PSG)",
         "feature": "Monitoreo nocturno en un centro del sueño para confirmar el diagnóstico y evaluar su gravedad.",
+        "measuresDirectly": true,
         "notes": "La prueba más completa, pero más complicada y más cara."
       },
       {
         "name": "Prueba casera de apnea del sueño",
         "feature": "Un dispositivo portátil registra la frecuencia cardíaca, el oxígeno en sangre, el esfuerzo respiratorio, la posición del cuerpo y el flujo de aire por la nariz.",
+        "measuresDirectly": true,
         "notes": "Conveniente y de bajo costo, pero realmente no puede medir el sueño. Si tiene síntomas y el resultado es negativo, también necesita una polisomnografía."
       },
       {
         "name": "Apple Watch",
         "feature": "Notificaciones de apnea del sueño",
+        "measuresDirectly": false,
         "notes": "Utiliza el acelerómetro para detectar alteraciones respiratorias durante el sueño y marca cada noche como \"elevada\" o \"no elevada\". Analiza los datos cada 30 días y sugiere una posible apnea del sueño de moderada a grave cuando siguen apareciendo noches elevadas. Es necesario dormir con el reloj puesto al menos 10 noches cada 30 días. No calcula un IAH y no puede diagnosticar. Necesita Serie 9, Ultra 2 o un modelo más nuevo, o SE 3; para personas de 18 años o más que no han sido diagnosticadas. No recibir una notificación no significa que no tenga apnea del sueño. Disponible en China continental, donde la página china de Apple lo llama 'alertas de apnea del sueño'."
       }
     ],
@@ -855,33 +1283,58 @@
         "title": "Apple (mainland China): Compare Apple Watch models",
         "url": "https://www.apple.com.cn/watch/compare/"
       }
-    ]
+    ],
+    "review": [
+      "AHI 分级原调研引用 AASM（未打开），现改为默沙东专业版；默沙东写法为轻度 ≥ 5 且 < 15、中度 ≥ 15 且 ≤ 30、重度 > 30，本条按此写。中国成人 OSA 指南未打开。",
+      "bands 各级感受：默沙东列的是 OSA 的一般症状，没有按严重程度对应；轻、中、重各档的分配是编辑归类。『AHI < 5 未达到诊断标准』是由诊断界值推出的。",
+      "重度 severity 设为 high 而非 critical：重度 OSA 本身不属于急症，属编辑判断。",
+      "已删除：『夜尿增多』『开车开会时也会睡着』『夜间血氧反复下降』『晨起血压高』『心悸』，默沙东该页未列。",
+      "已删除：Apple 通知『30 天内至少 10 晚升高时通知』的说法，Apple 页面实际写的是每 30 天至少戴表睡 10 晚，以及『持续』升高时通知；已按 Apple 原文改写。",
+      "已删除：『Samsung Galaxy Watch 睡眠呼吸暂停功能，2024 年获 FDA De Novo 授权』（来自记忆，未核实）；Apple 通知『FDA 2024 年 9 月许可』（未查 FDA 数据库）；『夜间连续记录型指夹血氧仪（ODI）』一条（未找到来源）。",
+      "regions 映射为编辑归类。"
+    ],
+    "seo": {
+      "title": "Apnea del sueño: ¿qué significan los grados de gravedad?",
+      "lead": "Descubra cómo se mide la gravedad de la apnea del sueño y qué síntomas pueden aparecer de noche o durante el día."
+    }
   },
   "body-weight": {
     "name": "Peso corporal e IMC",
+    "en": "Body weight and BMI",
     "unit": "kg; IMC = peso (kg) ÷ estatura (m)²",
     "standard": "Las bandas siguen las categorías de IMC del estándar de salud nacional de China WS/T 428-2013, Criterios de peso para adultos.",
     "bands": [
       {
+        "id": "underweight",
         "label": "Bajo peso",
         "range": "IMC < 18.5",
-        "feelings": []
+        "severity": "low",
+        "feelings": [],
+        "regions": []
       },
       {
+        "id": "normal",
         "label": "Peso normal",
         "range": "18.5 ≤ IMC < 24.0",
+        "severity": "normal",
         "feelings": [
           "Normalmente nada que pueda sentir"
-        ]
+        ],
+        "regions": []
       },
       {
+        "id": "overweight",
         "label": "Sobrepeso",
         "range": "24.0 ≤ IMC < 28.0",
-        "feelings": []
+        "severity": "elevated",
+        "feelings": [],
+        "regions": []
       },
       {
+        "id": "obesity",
         "label": "Obesidad",
         "range": "IMC ≥ 28.0",
+        "severity": "high",
         "feelings": [
           "Falta de aire",
           "Dificultad para moverse",
@@ -889,6 +1342,13 @@
           "Dolor de articulaciones y espalda",
           "Ronquidos",
           "Ánimo bajo"
+        ],
+        "regions": [
+          "chest-center",
+          "knee",
+          "lower-back",
+          "throat",
+          "whole-body"
         ]
       }
     ],
@@ -903,11 +1363,13 @@
       {
         "name": "Báscula",
         "feature": "Mide el peso corporal",
+        "measuresDirectly": true,
         "notes": "Divida su peso por su altura en metros al cuadrado para obtener su IMC."
       },
       {
         "name": "Cinta métrica",
         "feature": "Mide el tamaño de la cintura",
+        "measuresDirectly": true,
         "notes": "Mida recto alrededor de su cintura en la posición descrita anteriormente."
       }
     ],
@@ -920,6 +1382,17 @@
         "title": "NHS: Obesity",
         "url": "https://www.nhs.uk/conditions/obesity/"
       }
-    ]
+    ],
+    "review": [
+      "BMI 和腰围界值核对的是国家卫生健康委卫生标准网的科普海报（2025 年世界标准日），海报注明参考 WS/T 428—2013；标准原文未打开。",
+      "bands『肥胖』的感受来自 NHS 肥胖页，原调研的『长期可致膝痛、腰痛、打鼾、活动后气短』大体一致；把『关节痛』映射到 knee 是编辑归类。",
+      "bands『低体重』『超重』feelings 留空：已删除原调研低体重的『乏力、怕冷、易疲劳』，未找到来源；超重没有来源描述感受。",
+      "已删除：『智能体脂秤（生物电阻抗估计体脂率，受饮水、进食、出汗影响大）』和『带电极的智能秤（如 Withings Body Scan）』两条，未打开可靠来源。",
+      "原调研写『超重 24.0–27.9』，标准写法是 24.0 ≤ BMI < 28.0，已按标准写法。"
+    ],
+    "seo": {
+      "title": "Peso corporal e IMC: valores y qué significan",
+      "lead": "Descubra cómo se definen los rangos de IMC y qué aportan las medidas de peso y cintura."
+    }
   }
 }

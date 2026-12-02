@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/ko/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 import { joinComma } from './josa';
 
@@ -24,7 +25,7 @@ export const disease: Dict['disease'] = {
   departments: '진료과',
   severePain: (department) => `통증이 심할 때 · ${department}`,
   exams: '보통 시행하는 검사',
-  redFlags: '아래 중 하나라도 있으면 지금 바로 119에 신고하거나 응급실로 가세요',
+  redFlags: `아래 중 하나라도 있으면 지금 바로 ${care.emergencyNumber}에 신고하거나 응급실로 가세요`,
   seeDoctorSoon: '아래 중 하나라도 있으면 오늘이나 내일 안에 진료를 받으세요',
   related: '같은 부위의 다른 질환',
 };

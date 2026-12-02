@@ -1,0 +1,67 @@
+{
+  "country": "中国大陆",
+  "emergencyNumber": "120",
+  "guidance": "适用地区：{country}",
+  "services": {
+    "family-doctor": {
+      "label": "家庭医生",
+      "department": "general-practice"
+    },
+    "pharmacist": {
+      "label": "药师"
+    },
+    "ambulance": {
+      "label": "紧急救援",
+      "department": "emergency",
+      "number": "emergency"
+    }
+  },
+  "departmentLabels": {
+    "emergency": "急诊科",
+    "fever-clinic": "发热门诊",
+    "general-practice": "全科医学科",
+    "cardiology": "心血管内科",
+    "respiratory": "呼吸内科",
+    "gastroenterology": "消化内科",
+    "neurology": "神经内科",
+    "endocrinology": "内分泌科",
+    "nephrology": "肾内科",
+    "hematology": "血液科",
+    "rheumatology": "风湿免疫科",
+    "general-surgery": "普外科",
+    "hepatobiliary-surgery": "肝胆外科",
+    "vascular-surgery": "血管外科",
+    "urology": "泌尿外科",
+    "orthopedics": "骨科",
+    "spine-surgery": "脊柱外科",
+    "pain-management": "疼痛科",
+    "rehabilitation": "康复医学科",
+    "dermatology": "皮肤科",
+    "gynecology": "妇科",
+    "ophthalmology": "眼科",
+    "ent": "耳鼻喉科"
+  },
+  "unavailableDepartments": [],
+  "labels": {
+    "start": "首诊",
+    "specialties": "涉及科室",
+    "referral": "转诊",
+    "direct": "直接就诊",
+    "unavailable": "本地没有此科室"
+  },
+  "copy": {
+    "footer": "本站为医学科普，不能代替医生诊断。出现急症信号请拨打 {emergencyNumber}。",
+    "urgentAction": "现在就去医院急诊，或拨打 {emergencyNumber}。",
+    "directoryIntro": "按国内医院挂号时的科室名称排列。一种病常有几个科能看，每个科的页面都写清它是首选还是也可以挂。",
+    "organization": {
+      "lead": "按国内的就医习惯整理。",
+      "text": "挂号科室用国内医院挂号时的名称，按先挂哪个科排列；常做的检查按医生通常的先后排列；每种病标出紧急程度：可能要立即急诊、一两天内看医生、普通门诊。"
+    },
+    "routeHelp": "疾病页面说明出现哪些症状时需要尽快就医、先联系哪项服务，以及后续可能涉及哪些专科。读者还可以查看相关症状和常做的检查。"
+  },
+  "urgency": {
+    "emergency": "可能要立即急诊",
+    "soon": "尽快就医",
+    "routine": "门诊就医"
+  }
+}

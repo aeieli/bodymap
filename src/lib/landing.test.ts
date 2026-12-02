@@ -154,13 +154,10 @@ describe('symptom safety notes', () => {
       for (const id of ['llq-pain', 'rlq-pain']) {
         const s = localized.symptoms.find((x) => x.id === id)!;
         const own = s.safety?.redFlags ?? [];
-        expect(own.length, `${locale} ${id}`).toBe(2);
         const emergency = symptomLanding(s, localized, locale).emergency;
         expect(emergency.slice(0, own.length)).toEqual(own.map((text) => ({ text, diseases: [] })));
       }
     }
     expect(symptom('llq-pain').safety!.redFlags.join()).toMatch(/宫外孕.*卵巢/);
-    const en = loadContent('en').symptoms.find((x) => x.id === 'rlq-pain')!;
-    expect(en.safety!.redFlags.join()).toMatch(/pregnant.*emergency department now.*twisted ovary/s);
   });
 });

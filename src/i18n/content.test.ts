@@ -18,7 +18,6 @@ describe('localized content', () => {
       expect(d.id).toBe(source.id);
       expect(d.regions).toEqual(source.regions);
       expect(d.pain).toEqual(source.pain);
-      expect(d.departments).toEqual(source.departments);
       expect(d.symptoms.map((s) => s.symptom)).toEqual(source.symptoms.map((s) => s.symptom));
     }
     const hypertension = en.diseases.find((d) => d.id === 'hypertension')!;
@@ -43,22 +42,65 @@ describe('localized content', () => {
     );
   });
 
-  it('rejects a list that does not match the source item for item', () => {
-    const overlays = english();
-    (overlays.diseases.hypertension!.redFlags as string[]).pop();
-    expect(() => localize(base, 'en', overlays)).toThrow(/en\/diseases\/hypertension: redFlags has 2 items, the source has 3/);
+  it('replaces lists, safety and symptom notes independently of Chinese', () => {
+    const o = english();
+    const d = o.diseases.hypertension!;
+    d.redFlags = ['Local warning'];
+    d.signs = [];
+    d.seeDoctorSoon = [];
+    d.symptomNotes = { 'blurred-vision': 'Local note' };
+    d.exams = ['ecg'];
+    const unnoted = base.diseases.flatMap((d) => d.symptoms.filter((s) => !s.note).map((s) => ({ disease: d.id, symptom: s.symptom })))[0]!;
+    const notes = o.diseases[unnoted.disease]!.symptomNotes as Record<string, string>;
+    notes[unnoted.symptom] = 'New local note';
+    o['pain-types'].colic!.examples = [];
+    o.symptoms.headache!.safety = o.symptoms['llq-pain']!.safety;
+    delete o.symptoms['llq-pain']!.safety;
+    const local = localize(base, 'en', o);
+    expect(local.diseases.find((x) => x.id === 'hypertension')).toMatchObject({
+      redFlags: ['Local warning'], signs: [], exams: ['ecg'], seeDoctorSoon: [],
+      symptoms: [{ symptom: 'headache', note: undefined }, { symptom: 'blurred-vision', note: 'Local note' }],
+    });
+    expect(local.diseases.find((d) => d.id === unnoted.disease)!.symptoms.find((s) => s.symptom === unnoted.symptom)?.note).toBe('New local note');
+    expect(local.symptoms.find((x) => x.id === 'headache')!.safety).toBeDefined();
+    expect(local.symptoms.find((x) => x.id === 'llq-pain')!.safety).toBeUndefined();
+    expect(local.painTypes.find((x) => x.id === 'colic')!.examples).toEqual([]);
   });
 
-  it('translates a symptom safety note sign for sign, and only where the source has one', () => {
-    const missing = english();
-    delete missing.symptoms['llq-pain']!.safety;
-    expect(() => localize(base, 'en', missing)).toThrow(/en\/symptoms\/llq-pain: safety must be given exactly when the source has it/);
-    const short = english();
-    (short.symptoms['rlq-pain']!.safety as { redFlags: string[] }).redFlags.pop();
-    expect(() => localize(base, 'en', short)).toThrow(/en\/symptoms\/rlq-pain: safety\.redFlags has 1 items, the source has 2/);
-    const en = loadContent('en').symptoms.find((s) => s.id === 'llq-pain')!;
-    expect(en.safety!.sources.map((s) => s.title)).toEqual(['NHS: Ectopic pregnancy', 'healthdirect: Ovarian torsion']);
-    expect(en.safety!.review).toEqual(base.symptoms.find((s) => s.id === 'llq-pain')!.safety!.review);
+  it('requires the local care file, disease route, and valid local references', () => {
+    const o = english();
+    expect(() => localize(base, 'en', o, {})).toThrow(/en\/care/);
+    delete o.diseases.hypertension!.careRoute;
+    expect(() => localize(base, 'en', o)).toThrow(/careRoute/);
+    o.diseases.hypertension!.careRoute = { urgency: 'routine', first: { department: 'general-practice' }, specialties: [{ department: 'missing', access: 'referral' }] };
+    expect(() => localize(base, 'en', o)).toThrow(/Unknown department id/);
+    o.diseases.hypertension!.careRoute = { urgency: 'routine', first: { service: 'missing' }, specialties: [] };
+    o.diseases.gerd!.exams = ['missing'];
+    o.diseases.asthma!.symptomNotes = { missing: 'Unlinked symptom' };
+    const run = () => localize(base, 'en', o);
+    expect(run).toThrow(/Unknown care service/);
+    expect(run).toThrow(/Unknown exam id/);
+    expect(run).toThrow(/Unknown linked symptom/);
+  });
+
+  it('rejects an unavailable department and a family doctor ahead of an emergency', () => {
+    const o = english();
+    const care = structuredClone(loadContent('en').care);
+    o.diseases.hypertension!.careRoute = { urgency: 'routine', first: { department: 'cardiology' }, specialties: [] };
+    care.unavailableDepartments.push('cardiology');
+    expect(() => localize(base, 'en', o, care)).toThrow(/Unavailable department "cardiology"/);
+    o.diseases.stroke!.careRoute = { urgency: 'emergency', first: { service: 'family-doctor' }, specialties: [] };
+    expect(() => localize(base, 'en', o)).toThrow(/must send people to the emergency department first/);
+  });
+
+  it('rejects duplicate band ids and references outside the local BP record', () => {
+    const o = english();
+    const bp = o.vitals['blood-pressure']!;
+    const bands = bp.bands as { id: string }[];
+    bp.bands = [bands[0], bands[0]];
+    bp.bpRule = { defaultBand: 'missing-band', thresholds: [] };
+    expect(() => localize(base, 'en', o)).toThrow(/Duplicate bands id/);
+    expect(() => localize(base, 'en', o)).toThrow(/Unknown band id "missing-band"/);
   });
 
   it('rejects a Chinese MSD link in another language', () => {

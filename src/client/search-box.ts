@@ -1,15 +1,17 @@
 import { search, type SearchEntry, type SearchKind } from '../domain/search';
+import { guideForLocale } from './blood-pressure-guide';
+import { pageLocale } from './locale';
 import { loadSearchIndex } from './search-index';
 import { fill } from '../i18n/format';
-import { gradeBloodPressure, parseBloodPressure } from '../lib/blood-pressure';
+import { interpretReading, parseBloodPressure, type BloodPressureGuide } from '../lib/blood-pressure';
 
 // Layout writes the search box's strings for the page's language into #search-strings.
 interface SearchStrings {
   kinds: Record<SearchKind, string>;
   empty: string;
   unavailable: string;
-  /** label is a template with {reading} and {band}; bands are the blood pressure page's band labels in order. */
-  bloodPressure: { label: string; kind: string; bands: string[]; href: string };
+  /** label is a template with {reading} and {band}; the guide comes from the edition’s BP record. */
+  bloodPressure: { label: string; kind: string; href: string; bands: string[] };
 }
 
 /** One row of the result list. */
@@ -24,13 +26,13 @@ const strings = JSON.parse(document.getElementById('search-strings')?.textConten
 const hitOf = (entry: SearchEntry): Hit => ({ label: entry.label, kind: strings.kinds[entry.kind], hint: entry.hint, href: entry.href });
 
 // A typed reading like 150/95 is answered on the spot: which band it falls in, opening the blood pressure page on it.
-function readingHit(text: string): Hit | null {
+function readingHit(text: string, guide: BloodPressureGuide): Hit | null {
   const reading = parseBloodPressure(text);
   if (!reading) return null;
-  const { band } = gradeBloodPressure(reading);
+  const { label } = interpretReading(reading, guide, strings.bloodPressure.bands);
   const shown = `${reading.systolic}/${reading.diastolic}`;
   const bp = strings.bloodPressure;
-  return { label: fill(bp.label, { reading: shown, band: bp.bands[band] ?? '' }), kind: bp.kind, hint: '', href: `${bp.href}?reading=${shown}` };
+  return { label: fill(bp.label, { reading: shown, band: label }), kind: bp.kind, hint: '', href: `${bp.href}?reading=${shown}` };
 }
 
 function option(entry: Hit, id: string): HTMLLIElement {
@@ -62,7 +64,7 @@ function option(entry: Hit, id: string): HTMLLIElement {
 }
 
 /** Wires one search box: a combobox input and its listbox of results. */
-export function mountSearch(root: HTMLElement): void {
+export function mountSearch(root: HTMLElement, guide = guideForLocale(pageLocale)): void {
   const input = root.querySelector('input')!;
   const list = root.querySelector<HTMLUListElement>('[role="listbox"]')!;
   const form = root.closest('form');
@@ -115,7 +117,7 @@ export function mountSearch(root: HTMLElement): void {
     close();
     if (!text) return;
     query = text;
-    const reading = readingHit(text);
+    const reading = readingHit(text, guide);
     if (reading) {
       show([reading]);
       return;

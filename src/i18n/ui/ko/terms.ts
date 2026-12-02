@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/ko/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const terms: Dict['terms'] = {
@@ -72,31 +73,7 @@ export const terms: Dict['terms'] = {
     left: '기타 부위',
     right: '기타 부위',
   },
-  departments: {
-    emergency: '응급실',
-    'fever-clinic': '발열 클리닉',
-    'general-practice': '가정의학과',
-    cardiology: '순환기내과',
-    respiratory: '호흡기내과',
-    gastroenterology: '소화기내과',
-    neurology: '신경과',
-    endocrinology: '내분비내과',
-    nephrology: '신장내과',
-    hematology: '혈액내과',
-    rheumatology: '류마티스내과',
-    'general-surgery': '일반외과',
-    'hepatobiliary-surgery': '간담췌외과',
-    'vascular-surgery': '혈관외과',
-    urology: '비뇨의학과',
-    orthopedics: '정형외과',
-    'spine-surgery': '척추외과',
-    'pain-management': '마취통증의학과',
-    rehabilitation: '재활의학과',
-    dermatology: '피부과',
-    gynecology: '산부인과',
-    ophthalmology: '안과',
-    ent: '이비인후과',
-  },
+  departments: care.departmentLabels,
   chapters: {
     'heart-vessels': '심장과 혈관',
     'lungs-airways': '폐와 기도',
@@ -137,11 +114,7 @@ export const terms: Dict['terms'] = {
     high: '높음',
     critical: '위험',
   },
-  urgency: {
-    emergency: '즉시 응급 진료 필요 가능',
-    soon: '가급적 빨리 진료',
-    routine: '일반 외래 진료',
-  },
+  urgency: care.urgency,
   urgencyGroup: {
     emergency: '즉시 응급실에 가야 할 수 있는 질환',
     soon: '1~2일 안에 진료가 필요한 질환',

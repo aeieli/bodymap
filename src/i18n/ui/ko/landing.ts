@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/ko/care.json' with { type: 'json' };
 import { shortName } from '../../../lib/names';
 import type { Dict } from '../types';
 import { eulReul, eunNeun, gwaWa, iGa, joinComma } from './josa';
@@ -57,7 +58,7 @@ export const landing: Dict['landing'] = {
     nearbyIntro: (symptom: string) => `${shortName(symptom)} 외에 이 질환들에서 자주 동반되는 증상입니다. 흔한 순으로 정렬했습니다.`,
     emergencyTitle: '지금 바로 응급 진료가 필요한 경우',
     emergencyEmpty: (_symptom: string) =>
-      '이 사이트에 수록된 관련 질환 중에는 즉시 119 신고가 필요한 별도 위험 신호가 적혀 있지 않습니다. 다만 갑자기 매우 심해지거나 평소와 다르게 이상하다고 느껴지면 바로 응급실로 가세요.',
+      `이 사이트에 수록된 관련 질환 중에는 즉시 ${care.emergencyNumber} 신고가 필요한 별도 위험 신호가 적혀 있지 않습니다. 다만 갑자기 매우 심해지거나 평소와 다르게 이상하다고 느껴지면 바로 응급실로 가세요.`,
     departmentsTitle: '어느 진료과에 갈까요?',
     departmentsMany: '관련 질환을 많이 다루는 진료과 순으로 정렬했습니다',
     departmentsOne: (items: readonly string[]) => `${names(items)}에서 보통 방문하는 순서`,
@@ -80,10 +81,10 @@ export const landing: Dict['landing'] = {
     order: (departments: readonly string[]) => `방문 순서: ${departments.join(' → ')}`,
     diseasesTitle: (department: string) => `${department}에서 다루는 흔한 질환`,
     examsTitle: '주요 검사',
-    emergencyTitle: '이런 증상이 있으면 지금 바로 119에 신고하세요',
+    emergencyTitle: `이런 증상이 있으면 지금 바로 ${care.emergencyNumber}에 신고하세요`,
     skipClinicTitle: '외래를 기다리지 말고 바로 응급실로 가야 하는 경우',
     emergencyEmpty:
-      '이 사이트에 수록된 해당 질환에는 즉시 119 신고가 필요한 별도 위험 신호가 적혀 있지 않습니다. 다만 증상이 갑자기 악화되거나 이상하다고 느껴지면 바로 응급실로 가세요.',
+      `이 사이트에 수록된 해당 질환에는 즉시 ${care.emergencyNumber} 신고가 필요한 별도 위험 신호가 적혀 있지 않습니다. 다만 증상이 갑자기 악화되거나 이상하다고 느껴지면 바로 응급실로 가세요.`,
     alongsideTitle: '이 질환들을 함께 다루는 다른 진료과',
     emergencyLink: '응급실에서 다루는 질환 보기',
   },

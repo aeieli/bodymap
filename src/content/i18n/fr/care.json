@@ -1,0 +1,67 @@
+{
+  "country": "France",
+  "emergencyNumber": "15",
+  "guidance": "Recommandations pour la {country}",
+  "services": {
+    "family-doctor": {
+      "label": "Médecin traitant",
+      "department": "general-practice"
+    },
+    "pharmacist": {
+      "label": "Pharmacien"
+    },
+    "ambulance": {
+      "label": "Urgences médicales",
+      "department": "emergency",
+      "number": "emergency"
+    }
+  },
+  "departmentLabels": {
+    "emergency": "Urgences",
+    "fever-clinic": "Consultation pour la fièvre",
+    "general-practice": "Médecine générale",
+    "cardiology": "Cardiologie",
+    "respiratory": "Pneumologie",
+    "gastroenterology": "Gastro-entérologie",
+    "neurology": "Neurologie",
+    "endocrinology": "Endocrinologie",
+    "nephrology": "Néphrologie (reins)",
+    "hematology": "Hématologie (sang)",
+    "rheumatology": "Rhumatologie",
+    "general-surgery": "Chirurgie générale",
+    "hepatobiliary-surgery": "Chirurgie du foie et de la vésicule biliaire",
+    "vascular-surgery": "Chirurgie vasculaire",
+    "urology": "Urologie",
+    "orthopedics": "Orthopédie",
+    "spine-surgery": "Chirurgie du dos (rachis)",
+    "pain-management": "Consultation de la douleur",
+    "rehabilitation": "Médecine physique et réadaptation",
+    "dermatology": "Dermatologie (peau)",
+    "gynecology": "Gynécologie",
+    "ophthalmology": "Ophtalmologie (yeux)",
+    "ent": "Oto-rhino-laryngologie (ORL)"
+  },
+  "unavailableDepartments": [],
+  "labels": {
+    "start": "Qui contacter en premier",
+    "specialties": "Spécialités concernées",
+    "referral": "Sur orientation",
+    "direct": "Accès direct",
+    "unavailable": "Ce service n’existe pas localement"
+  },
+  "copy": {
+    "footer": "Ces informations de santé ne permettent pas de poser un diagnostic. En cas de signe d’urgence, appelez les secours : {emergencyNumber} ou 112 en France, 112 en Belgique, 144 en Suisse, 911 au Canada.",
+    "urgentAction": "Allez aux urgences maintenant ou appelez les secours ({emergencyNumber} ou 112 en France, 112 en Belgique, 144 en Suisse, 911 au Canada).",
+    "directoryIntro": "La liste suit l’organisation des consultations à l’hôpital en Chine continentale. Plusieurs services peuvent recevoir les patients pour une même maladie. Chaque fiche indique si le service est le premier choix ou une autre possibilité.",
+    "organization": {
+      "lead": "Nous suivons l’organisation des hôpitaux de Chine continentale. ",
+      "text": "Les services correspondent aux consultations hospitalières de Chine continentale, dans l’ordre où les consulter. Les examens sont présentés dans leur ordre habituel. Chaque maladie indique le délai de prise en charge : urgence possible, consultation aujourd’hui ou demain, ou rendez-vous ordinaire."
+    },
+    "routeHelp": "Les fiches des maladies précisent dans quel délai consulter, qui contacter en premier et quels spécialistes peuvent intervenir."
+  },
+  "urgency": {
+    "emergency": "Peut nécessiter des soins d’urgence",
+    "soon": "Consultez rapidement",
+    "routine": "Prenez un rendez-vous ordinaire"
+  }
+}

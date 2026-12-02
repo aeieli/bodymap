@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/es/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const finder: Dict['finder'] = {
@@ -70,7 +71,7 @@ export const finder: Dict['finder'] = {
     urgentArea: { head: 'cabeza o cuello', chest: 'pecho', back: 'espalda', belly: 'abdomen' },
     urgentAt: 'Si tiene dolor repentino en esta zona ({area}) y su intensidad es 7 o más, hay que descartar rápidamente estas afecciones:',
     urgentAnywhere: 'Si tiene dolor repentino y su intensidad es 7 o más, hay que descartar rápidamente estas afecciones:',
-    urgentAction: 'Vaya a urgencias de inmediato o llame a emergencias (112 en España, 911 en México y gran parte de América Latina).',
+    urgentAction: care.copy.urgentAction.replace('{emergencyNumber}', care.emergencyNumber),
     urgentNoWait: 'Busque ayuda sin esperar a terminar estos pasos.',
     painJoin: '; ',
     symptomJoin: ', ',

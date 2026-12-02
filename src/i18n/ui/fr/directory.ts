@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/fr/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 const and = new Intl.ListFormat('fr');
@@ -13,7 +14,7 @@ export const directory: Dict['directory'] = {
   departments: {
     title: (n) => `${n} services hospitaliers : qui consulter et pour quoi ?`,
     description: (n) => `Quel service consulter ? Découvrez ${n} services, les maladies qu’ils prennent en charge, les symptômes, les examens courants et quand aller aux urgences.`,
-    lede: 'La liste suit l’organisation des consultations à l’hôpital en Chine continentale. Plusieurs services peuvent recevoir les patients pour une même maladie. Chaque fiche indique si le service est le premier choix ou une autre possibilité.',
+    lede: care.copy.directoryIntro,
     hint: (shown, total) => `${total === 1 ? '1 maladie' : `${total} maladies`} : ${shown.join(', ')}${total > shown.length ? ' et d’autres' : ''}`,
   },
   exams: {

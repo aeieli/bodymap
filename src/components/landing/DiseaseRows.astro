@@ -1,6 +1,5 @@
 ---
 import { localePath, splitLocale } from '../../i18n/locales';
-import { ui } from '../../i18n/ui';
 import type { Disease } from '../../domain/types';
 import { shortName } from '../../lib/names';
 
@@ -30,7 +29,7 @@ const { locale } = splitLocale(Astro.url.pathname);
             {shortName(disease.name)}
           </a>
           <span class="pill" data-urgency={disease.urgency}>
-            {ui(locale).terms.urgency[disease.urgency]}
+            {disease.care.timeframe}
           </span>
           {tag && <span class="tag">{tag}</span>}
         </div>

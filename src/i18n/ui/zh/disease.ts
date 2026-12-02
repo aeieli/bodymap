@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/zh/care.json' with { type: 'json' };
 // A condition's page: what it feels like, what home devices show, and where to go in a hospital.
 export const disease = {
   /** Body parts in running text, where only the first starts a sentence. */
@@ -24,7 +25,7 @@ export const disease = {
   /** Emergency listed after the usual department, for when the pain is bad. */
   severePain: (department: string) => `痛得厉害 · ${department}`,
   exams: '医生通常会安排',
-  redFlags: '出现这些，马上拨打 120 或去急诊',
+  redFlags: `出现这些，马上拨打 ${care.emergencyNumber} 或去急诊`,
   seeDoctorSoon: '出现这些，当天或第二天看医生',
   related: '同一部位的其他病',
 };

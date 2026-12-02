@@ -3,6 +3,7 @@ import type { Disease, Exam, RegionId, Source, Symptom, Vital } from '../domain/
 import { loadContent } from '../i18n/content';
 import { LOCALES, localePath, type Locale } from '../i18n/locales';
 import { ui } from '../i18n/ui';
+import { careDetails, routesFor } from './care';
 import { aliasName, shortName } from './names';
 import type { Review } from './reviews';
 
@@ -169,6 +170,7 @@ export function medicalCondition(disease: Disease, symptoms: readonly Symptom[],
     '@type': 'MedicalCondition',
     name,
     alternateName,
+    ...(disease.care.distinctRoles ? { description: careDetails(disease, loadContent(locale).care).join(' · ') } : {}),
     url: pageUrl(`/disease/${disease.id}/`, locale),
     ...(disease.icd11 ? { code: { '@type': 'MedicalCode', code: disease.icd11, codingSystem: 'ICD-11' } } : {}),
     signOrSymptom: symptoms.map((s) => symptomRef(s, locale)),
@@ -180,13 +182,14 @@ export function medicalCondition(disease: Disease, symptoms: readonly Symptom[],
 // Regions that are a place on the body; 全身 and 一侧皮肤一条带 are not anatomy anyone would look up.
 const ANATOMY_EXCLUDED: ReadonlySet<RegionId> = new Set(['whole-body', 'skin-dermatome']);
 
-export function medicalSymptom(symptom: Symptom, departments: readonly DepartmentId[], locale: Locale): JsonLdNode {
+export function medicalSymptom(symptom: Symptom, departments: readonly DepartmentId[], locale: Locale, diseases: readonly Disease[] = []): JsonLdNode {
   const anatomy = symptom.regions.filter((r) => !ANATOMY_EXCLUDED.has(r));
   const specialty = specialties(departments);
   return {
     '@type': 'MedicalSymptom',
     name: symptom.name,
     alternateName: [...symptom.aliases],
+    ...(diseases.some((d) => d.care.distinctRoles) ? { description: routesFor(diseases).map((d) => [shortName(d.name), ...careDetails(d, loadContent(locale).care)].join(' · ')).join(' / ') } : {}),
     url: pageUrl(`/symptom/${symptom.id}/`, locale),
     ...(anatomy.length ? { associatedAnatomy: anatomy.map((r) => ({ '@type': 'AnatomicalStructure', name: ui(locale).terms.regions[r] })) } : {}),
     ...(specialty.length ? { relevantSpecialty: specialty } : {}),
@@ -207,7 +210,10 @@ export function medicalTest(exam: Exam, diseases: readonly Disease[], department
 
 export function departmentAbout(id: DepartmentId, diseases: readonly Disease[], locale: Locale): Pick<PageSchema, 'about' | 'specialty'> {
   const specialty = specialties([id])[0];
-  return { about: diseases.map((d) => conditionRef(d, locale)), ...(specialty ? { specialty } : {}) };
+  const about = diseases.length ? diseases.map((d) => conditionRef(d, locale)) : {
+    '@type': 'MedicalEntity', name: loadContent(locale).care.departmentLabels[id], url: pageUrl(`/department/${id}/`, locale),
+  };
+  return { about, ...(specialty ? { specialty } : {}) };
 }
 
 export function graph(nodes: readonly JsonLdNode[]): Record<string, unknown> {

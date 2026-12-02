@@ -1,3 +1,4 @@
+import careProfile from '../../content/i18n/zh/care.json' with { type: 'json' };
 import type { DepartmentId } from '../../domain/departments';
 import type { Disease, Exam, PainType, Symptom, Vital } from '../../domain/types';
 import { aliasName, shortName } from '../../lib/names';
@@ -41,17 +42,18 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   const facts = disease.signs.map((sign) => `${sign.split('。')[0]}。`);
   const emergency = disease.urgency === 'emergency';
   const emergencyAction = disease.id === 'subarachnoid-haemorrhage'
-    ? '怀疑脑卒中（包括蛛网膜下腔出血）时，请立即拨打 120。'
-    : `怀疑${name}时，请立即拨打 120。`;
+    ? `怀疑脑卒中（包括蛛网膜下腔出血）时，请立即拨打 ${careProfile.emergencyNumber}。`
+    : `怀疑${name}时，请立即拨打 ${careProfile.emergencyNumber}。`;
   const lead = `${name}常见的症状有${signs.join('、')}。`;
-  const tests = [`常用检查包括${examNames.join('、')}。`, `常用检查包括${examNames[0]}。`];
+  const tests = examNames.length ? [`常用检查包括${examNames.join('、')}。`, `常用检查包括${examNames[0]}。`] : [];
   return describe(
     [emergency ? `${emergencyAction}${lead}` : lead],
     facts,
     tests,
     emergency ? [] : [`就诊可挂${departments}。`],
-    [disease.redFlags.length ? '页面列出需要立即拨打 120 的危险信号。' : '页面列出了需要尽快就医的症状。'],
+    [disease.redFlags.length ? `页面列出需要立即拨打 ${careProfile.emergencyNumber} 的危险信号。` : '页面列出了需要尽快就医的症状。'],
     ['还可以在三维人体上查看症状可能出现的位置。'],
+    examNames.length ? [] : ['每个症状链接都可以打开，了解这种不适还可能和哪些疾病有关。'],
   );
 }
 
@@ -79,6 +81,7 @@ function painDescription(painType: PainType, diseaseNames: readonly string[]): s
 }
 
 function vitalTitle(vital: Vital): string {
+  if (vital.seo?.title) return vital.seo.title;
   if (vital.id === 'heart-rhythm') return '心律与房颤：有哪些症状，怎么监测';
   if (vital.id === 'sleep-breathing') return '睡眠呼吸暂停怎么分级，家用设备能测什么';
   return `${vital.name}多少算正常，家用设备能测什么`;
@@ -89,7 +92,7 @@ function vitalDescription(vital: Vital): string {
     'heart-rhythm': '了解房颤发作时可能有哪些症状，以及家用设备如何帮助发现心律不齐。',
     'sleep-breathing': '了解睡眠呼吸暂停如何划分严重程度，以及夜间和白天可能出现哪些症状。',
   };
-  const lead = leads[vital.id] ?? `了解${vital.name}的正常范围，以及数值偏高或偏低时可能出现的症状。`;
+  const lead = vital.seo?.lead ?? leads[vital.id] ?? `了解${vital.name}的正常范围，以及数值偏高或偏低时可能出现的症状。`;
   const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly).map((d) => d.name))].slice(0, 2);
   return describe(
     [lead],
@@ -121,7 +124,7 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
     return '消化性溃疡出血时可能出现呕血或黑便，出现其中一种就要立即去急诊。憩室炎也可能引起肛门出血或大便带血，页面介绍这些情况还会伴随哪些症状，以及医生可能安排的检查。';
   }
   if (symptom.id === 'chest-pain') {
-    return '胸痛可能是肺栓塞、心梗或主动脉夹层引起的。胸痛突然发作或一直不缓解，请立即拨打 120。页面还列出了需要马上就医的其他危险信号，以及医生可能安排的检查。';
+    return `胸痛可能是肺栓塞、心梗或主动脉夹层引起的。胸痛突然发作或一直不缓解，请立即拨打 ${careProfile.emergencyNumber}。页面还列出了需要马上就医的其他危险信号，以及医生可能安排的检查。`;
   }
   const cause = diseases.length === 1
     ? `${symptom.name}在本站收录的常见病里主要见于${names(diseases, 1)}。`
@@ -129,15 +132,15 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
   const leading = diseases[0]!;
   if (leading.urgency === 'emergency') {
     const action = symptom.id === 'slurred-speech'
-      ? '突然说话含糊时，请立即拨打 120。'
+      ? `突然说话含糊时，请立即拨打 ${careProfile.emergencyNumber}。`
       : diseases.slice(0, 3).filter((d) => d.urgency === 'emergency').length > 1
-      ? '出现这种症状时，如有任何危险信号，请立即拨打 120。'
-      : `怀疑${shortName(leading.name)}时，请立即拨打 120。`;
+      ? `出现这种症状时，如有任何危险信号，请立即拨打 ${careProfile.emergencyNumber}。`
+      : `怀疑${shortName(leading.name)}时，请立即拨打 ${careProfile.emergencyNumber}。`;
     return describe([`${cause}${action}`],
       ['页面列出了需要急救的危险信号。'], ['还有医生可能安排的检查，以及症状可能出现的位置。']);
   }
   const visit = `一般挂${departments.filter((d) => d !== 'emergency').slice(0, 2).map((d) => DEPARTMENTS[d]).join('或')}。`;
-  const when = diseases.some((d) => d.redFlags.length) ? '看哪些情况要马上打 120，医生一般安排哪些检查。' : '看什么时候该尽快去医院，医生一般安排哪些检查。';
+  const when = diseases.some((d) => d.redFlags.length) ? `看哪些情况要马上打 ${careProfile.emergencyNumber}，医生一般安排哪些检查。` : '看什么时候该尽快去医院，医生一般安排哪些检查。';
   return describe([cause], [visit], [when], ['用三维人体查看症状可能出现的位置。'], ['也可以对照相关疾病的其他表现。']);
 }
 
@@ -154,7 +157,7 @@ function departmentDescription(id: DepartmentId, diseases: readonly Disease[], s
   const what =
     diseases.length === 1 ? `这份${name}指南主要介绍${names(diseases, 1)}。` : `${name}常看${names(diseases, 4)}${more(diseases, 4)}。`;
   const who = `这些病常见${symptoms.slice(0, 3).map((s) => s.name).join('、')}，常做${exams.slice(0, 3).map((e) => e.name).join('、')}。`;
-  const instead = id === 'emergency' ? '也列出哪些情况要马上拨打 120。' : '也写明哪些情况别等门诊、直接去急诊。';
+  const instead = id === 'emergency' ? `也列出哪些情况要马上拨打 ${careProfile.emergencyNumber}。` : '也写明哪些情况别等门诊、直接去急诊。';
   return describe([what], [who], [instead], ['每种病都有详细介绍，包括哪些症状值得尽快就医。']);
 }
 

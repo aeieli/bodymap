@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/en/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const finder: Dict['finder'] = {
@@ -70,7 +71,7 @@ export const finder: Dict['finder'] = {
     urgentArea: { head: 'head or neck', chest: 'chest', back: 'back', belly: 'belly' },
     urgentAt: 'Sudden pain of 7 or more in the {area} can come from these conditions, which need to be ruled out quickly:',
     urgentAnywhere: 'Sudden pain of 7 or more can come from these conditions, which need to be ruled out quickly:',
-    urgentAction: 'Go to an emergency department now, or call emergency services (911 in the US, 999 in the UK, 112 in the EU).',
+    urgentAction: care.copy.urgentAction.replace('{emergencyNumber}', care.emergencyNumber),
     urgentNoWait: 'You don’t need to finish these steps first.',
     painJoin: '; ',
     symptomJoin: ', ',

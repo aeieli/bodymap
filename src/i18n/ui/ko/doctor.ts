@@ -1,10 +1,11 @@
+import care from '../../../content/i18n/ko/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const doctor: Dict['doctor'] = {
   emergencyTitle: '지금 바로 응급 진료가 필요한 경우',
   soonTitle: '오늘이나 내일 안에 진료가 필요한 경우',
   emergencyEmpty:
-    '이 사이트에 수록된 관련 질환 중에는 즉시 119 신고가 필요한 별도 위험 신호가 적혀 있지 않습니다. 다만 갑자기 매우 심해지거나 평소와 다르게 이상하다고 느껴지면 바로 응급실로 가세요.',
+    `이 사이트에 수록된 관련 질환 중에는 즉시 ${care.emergencyNumber} 신고가 필요한 별도 위험 신호가 적혀 있지 않습니다. 다만 갑자기 매우 심해지거나 평소와 다르게 이상하다고 느껴지면 바로 응급실로 가세요.`,
   general: {
     note: '이 사이트에는 이 통증이 주된 증상인 질환이 아직 수록되어 있지 않습니다. 아래 위험 신호는 모든 통증에 공통으로 적용됩니다.',
     emergency: [

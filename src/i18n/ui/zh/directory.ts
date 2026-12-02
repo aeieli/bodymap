@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/zh/care.json' with { type: 'json' };
 // The symptom, department, exam and disease directories.
 export const directory = {
   symptoms: {
@@ -13,7 +14,7 @@ export const directory = {
     title: (n: number) => `挂号科室：${n} 个科室各看什么病`,
     description: (n: number) =>
       `不知道挂哪个科？急诊科、心血管内科、消化内科、神经内科、骨科等 ${n} 个门诊科室，各自常看哪些病、这些病有哪些症状、常做哪些检查，以及哪些情况别等门诊、直接去急诊。`,
-    lede: '按国内医院挂号时的科室名称排列。一种病常有几个科能看，每个科的页面都写清它是首选还是也可以挂。',
+    lede: care.copy.directoryIntro,
     hint: (shown: readonly string[], total: number) => `${total} 种病：${shown.join('、')}${total > shown.length ? ' 等' : ''}`,
   },
   exams: {
@@ -51,7 +52,7 @@ export const directory = {
     urgency: {
       label: '紧急程度',
       hint: '同一种病轻重不同，去处也不同；以每个病页上的急症信号为准',
-      emergencyNote: '出现急症信号时拨打 120 或直接去急诊',
+      emergencyNote: `出现急症信号时拨打 ${care.emergencyNumber} 或直接去急诊`,
     },
     device: {
       label: '在家能测',

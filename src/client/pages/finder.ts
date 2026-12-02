@@ -23,6 +23,7 @@ interface FinderData {
   symptoms: Record<string, string>;
   symptomOrder: string[];
   departments: Record<string, string>;
+  timeframes?: Record<string, string>;
   urgency: Record<Urgency, string>;
   painLevel: Record<PainLevelBand, string>;
   duration: Record<Duration, string>;
@@ -201,7 +202,7 @@ function fillRegionPanel(region: RegionId) {
       const pill = document.createElement('span');
       pill.className = 'pill';
       pill.dataset.urgency = disease.urgency;
-      pill.textContent = data.urgency[disease.urgency];
+      pill.textContent = data.timeframes?.[disease.id] ?? data.urgency[disease.urgency];
       const dept = document.createElement('span');
       dept.className = 'rp-dept';
       dept.textContent = data.departments[disease.id] ?? '';

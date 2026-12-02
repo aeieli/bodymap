@@ -1,3 +1,4 @@
+import care from '../../../content/i18n/en/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -29,7 +30,7 @@ export const site: Dict['site'] = {
     credits: 'Sources',
   },
   footer: {
-    note: 'Health information only, not a diagnosis. If you see emergency warning signs, call emergency services (911 in the US, 999 in the UK, 112 in the EU).',
+    note: care.copy.footer.replace('{emergencyNumber}', care.emergencyNumber),
     nav: 'Footer navigation',
   },
   tabs: { label: 'Bottom navigation', home: 'Home', symptom: 'Symptoms', disease: 'Conditions', pain: 'Pain', vital: 'Readings' },
