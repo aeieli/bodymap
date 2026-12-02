@@ -21,7 +21,7 @@ export const directory: Dict['directory'] = {
     title: (n) => `${n} examens médicaux courants et ce qu’ils vérifient`,
     description: (n) => `Prise de sang, ECG, radio, échographie, endoscopie, scanner, IRM : ${n} examens, leur déroulement, ce qu’ils vérifient et s’ils utilisent des rayonnements.`,
     heading: 'Examens médicaux courants',
-    lede: 'Chaque fiche dit en une phrase comment se passe l’examen et ce qu’il vérifie. La mention « Instrument introduit dans le corps » indique qu’un instrument pénètre dans le corps. La mention « Rayonnements » indique une faible dose de rayonnement.',
+    lede: 'Chaque fiche dit en une phrase comment se passe l’examen et ce qu’il vérifie. Les fiches indiquent quand un instrument peut être introduit dans le corps. Une aiguille peut aussi servir à une prise de sang ou à une injection. Si des rayonnements ionisants sont utilisés, la dose dépend de l’examen et de la technique.',
     invasive: 'Instrument introduit dans le corps',
     radiation: 'Rayonnements',
   },

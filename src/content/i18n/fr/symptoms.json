@@ -61,8 +61,8 @@
     ],
     "safety": {
       "redFlags": [
-        "Vous êtes peut-être enceinte (même sans avoir fait de test ou sans en être sûre) et vous avez mal d’un côté, dans le bas du ventre, surtout avec un saignement vaginal, des étourdissements ou un évanouissement : appelez immédiatement le 15 ou le 112. Il peut s’agir d’une grossesse qui se développe hors de l’utérus (grossesse extra-utérine)",
-        "Une douleur soudaine et intense d’un côté du bas du ventre, avec des vomissements, peut venir d’un ovaire qui s’est tordu (torsion de l’ovaire). C’est aussi une urgence. Appelez le 15 ou le 112 sans attendre."
+        "Si une grossesse est possible et que vous avez mal d’un côté du bas-ventre, appelez le 15 ou le 112, même sans saignement ni test positif. Il peut s’agir d’une grossesse extra-utérine.",
+        "Une douleur brutale et intense d’un côté du bas-ventre peut signaler une torsion de l’ovaire, même sans vomissements. Appelez le 15 ou le 112."
       ],
       "sources": [
         {
@@ -98,8 +98,8 @@
     ],
     "safety": {
       "redFlags": [
-        "Vous êtes peut-être enceinte (même sans avoir fait de test ou sans en être sûre) et vous avez mal d’un côté, dans le bas du ventre, surtout avec un saignement vaginal, des étourdissements ou un évanouissement : appelez immédiatement le 15 ou le 112. Il peut s’agir d’une grossesse qui se développe hors de l’utérus (grossesse extra-utérine)",
-        "Une douleur soudaine et intense d’un côté du bas du ventre, avec des vomissements, peut venir d’un ovaire qui s’est tordu (torsion de l’ovaire). C’est aussi une urgence. Appelez le 15 ou le 112 sans attendre."
+        "Si une grossesse est possible et que vous avez mal d’un côté du bas-ventre, appelez le 15 ou le 112, même sans saignement ni test positif. Il peut s’agir d’une grossesse extra-utérine.",
+        "Une douleur brutale et intense d’un côté du bas-ventre peut signaler une torsion de l’ovaire, même sans vomissements. Appelez le 15 ou le 112."
       ],
       "sources": [
         {
@@ -144,7 +144,7 @@
       "lombalgie",
       "lumbago",
       "tour de reins",
-      "dos barré",
+      "dos bloqué",
       "mal aux reins"
     ],
     "msd": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
@@ -248,8 +248,8 @@
     "msd": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-vaginal-bleeding/menstrual-cramps",
     "safety": {
       "redFlags": [
-        "Vous êtes peut-être enceinte (même sans avoir fait de test ou sans en être sûre) et vous avez mal d’un côté, dans le bas du ventre, surtout avec un saignement vaginal, des étourdissements ou un évanouissement : appelez immédiatement le 15 ou le 112. Il peut s’agir d’une grossesse qui se développe hors de l’utérus (grossesse extra-utérine)",
-        "Une douleur soudaine et intense d’un côté du bas du ventre, avec des vomissements, peut venir d’un ovaire qui s’est tordu (torsion de l’ovaire). C’est aussi une urgence. Appelez le 15 ou le 112 sans attendre."
+        "Si une grossesse est possible et que vous avez mal d’un côté du bas-ventre, appelez le 15 ou le 112, même sans saignement ni test positif. Il peut s’agir d’une grossesse extra-utérine.",
+        "Une douleur brutale et intense d’un côté du bas-ventre peut signaler une torsion de l’ovaire, même sans vomissements. Appelez le 15 ou le 112."
       ],
       "sources": [
         {
@@ -612,7 +612,18 @@
       "oreille pleine",
       "surdité soudaine"
     ],
-    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/hearing-loss-and-deafness/hearing-loss"
+    "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/hearing-loss-and-deafness/hearing-loss",
+    "safety": {
+      "redFlags": [
+        "Baisse soudaine et marquée de l’audition d’une oreille ou des deux : consultez en urgence un ORL ou les urgences hospitalières, même si l’oreille semble seulement bouchée."
+      ],
+      "sources": [
+        {
+          "title": "Surdité soudaine : que faire ?",
+          "url": "https://www.ameli.fr/assure/sante/urgence/pathologies/surdite-soudaine-que-faire"
+        }
+      ]
+    }
   },
   "sore-throat": {
     "name": "Mal de gorge",
@@ -775,7 +786,7 @@
       "je m’endors dans la journée",
       "envie de dormir toute la journée",
       "somnolence diurne",
-      "je cogne des clous"
+      "je m’assoupis dans la journée"
     ],
     "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/insomnia-and-excessive-daytime-sleepiness-eds"
   },
@@ -870,8 +881,8 @@
     ],
     "safety": {
       "redFlags": [
-        "Vous êtes peut-être enceinte (même sans avoir fait de test ou sans en être sûre) et vous avez mal d’un côté, dans le bas du ventre, surtout avec un saignement vaginal, des étourdissements ou un évanouissement : appelez immédiatement le 15 ou le 112. Il peut s’agir d’une grossesse qui se développe hors de l’utérus (grossesse extra-utérine)",
-        "Une douleur soudaine et intense d’un côté du bas du ventre, avec des vomissements, peut venir d’un ovaire qui s’est tordu (torsion de l’ovaire). C’est aussi une urgence. Appelez le 15 ou le 112 sans attendre."
+        "Si une grossesse est possible et que vous avez mal d’un côté du bas-ventre, appelez le 15 ou le 112, même sans saignement ni test positif. Il peut s’agir d’une grossesse extra-utérine.",
+        "Une douleur brutale et intense d’un côté du bas-ventre peut signaler une torsion de l’ovaire, même sans vomissements. Appelez le 15 ou le 112."
       ],
       "sources": [
         {

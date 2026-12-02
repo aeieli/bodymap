@@ -37,7 +37,7 @@ export const terms: Dict['terms'] = {
     'flank-l': 'Côté gauche à la taille',
     'flank-r': 'Côté droit à la taille',
     'lower-back': 'Bas du dos',
-    sacrum: 'Région du coccyx',
+    sacrum: 'Sacrum et coccyx (bas de la colonne)',
     buttock: 'Fesse',
     hip: 'Côté de la hanche',
     'thigh-front': 'Devant de la cuisse',
@@ -117,7 +117,7 @@ export const terms: Dict['terms'] = {
   urgency: care.urgency,
   urgencyGroup: {
     emergency: 'Peut nécessiter des soins d’urgence',
-    soon: 'Consultez aujourd’hui ou demain',
+    soon: 'Consultation rapide, selon le délai indiqué sur chaque fiche',
     routine: 'Consultations ordinaires et suivi à long terme',
   },
   painLevel: {

@@ -9,5 +9,5 @@ export const og: Dict['og'] = {
   specialties: 'Qui consulter : {names}',
   listSeparator: ', ',
   more: ', etc.',
-  symptomEmergency: 'Certaines causes demandent des soins urgents',
+  symptomEmergency: 'En cas de signe d’urgence, appelez le 15 ou le 112',
 };

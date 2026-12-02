@@ -19,7 +19,7 @@ export const site: Dict['site'] = {
     kinds: { symptom: 'Symptôme', disease: 'Maladie', pain: 'Types de douleur' },
     empty: 'Aucun résultat pour « {text} ». Essayez d’autres mots ou touchez la zone qui vous gêne.',
     unavailable: 'La recherche est temporairement indisponible. Réessayez.',
-    bloodPressure: 'Tension {reading} · {band} (repères au cabinet)',
+    bloodPressure: 'Tension {reading} · {band} (adulte hors grossesse). Dès 180 en haut ou 110 en bas, avis médical aujourd’hui. En cas de signe d’urgence, appelez le 15 ou le 112.',
   },
   links: {
     symptoms: 'Symptômes fréquents',
