@@ -79,16 +79,16 @@
       "Bei einem Anfall können Übelkeit, Atemnot, Schwindel oder Schwitzen auftreten."
     ],
     "redFlags": [
-      "Bei Ihnen ist eine Angina pectoris bekannt und die Brustbeschwerden halten trotz Ruhe an. Rufen Sie sofort 112 an und fahren Sie nicht selbst. Nehmen Sie Ihr verordnetes Notfallmedikament nach Ihrem ärztlichen Plan, während Sie auf Hilfe warten.",
-      "Die Beschwerden halten trotz Ihres verordneten Notfallmedikaments an, etwa nach dem Nitro-Spray. Rufen Sie sofort 112 an.",
+      "Neue oder unerklärliche Brustschmerzen, die noch anhalten, oder Brustbeschwerden, die in Ruhe nicht nachlassen: Rufen Sie sofort 112 an und fahren Sie nicht selbst. Wenn Ihnen ein Notfallmedikament verordnet wurde, nehmen Sie es nach Ihrem ärztlichen Plan, während Sie auf Hilfe warten.",
+      "Rufen Sie sofort 112 an, wenn die Beschwerden trotz Ihres verordneten Notfallmedikaments, etwa Nitro-Spray, anhalten, stärker werden oder wiederkommen.",
       "Plötzliche, anhaltende Schmerzen oder Beschwerden im Brustkorb, die sich wie ein Zusammenschnüren, Druck, Brennen oder Verdauungsbeschwerden anfühlen",
       "Brustschmerzen, die in den linken oder rechten Arm, den Hals, den Kiefer, die Schulter, den Oberbauch oder den Rücken ausstrahlen",
       "Brustschmerzen mit Schwitzen, Übelkeit, Benommenheit oder Atemnot",
       "Bei Ihnen ist eine Angina pectoris bekannt und die Anfälle sind stärker, häufiger oder länger als zuvor oder treten in Ruhe auf."
     ],
     "seeDoctorSoon": [
-      "Sie vermuten, dass Sie Angina pectoris haben.",
-      "Brustschmerzen oder andere Anzeichen einer Angina pectoris, die kommen und gehen"
+      "Wenn Sie Angina pectoris vermuten, wenden Sie sich noch heute an Ihre Hausarztpraxis.",
+      "Wenn bekannte, unveränderte Beschwerden einer Angina pectoris wiederkehren, wenden Sie sich noch heute an Ihre Hausarztpraxis."
     ],
     "sources": [
       {
@@ -199,7 +199,7 @@
       "specialties": [
         {
           "department": "cardiology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -231,9 +231,9 @@
       "Schneller oder unregelmäßiger Herzschlag zusammen mit starken Kopfschmerzen, einseitiger Schwäche oder Taubheit im Gesicht oder Körper, verschwommenem Sehen oder Sehverlust, Verwirrtheit oder Schwierigkeiten beim Sprechen (möglicher Schlaganfall)"
     ],
     "seeDoctorSoon": [
-      "Sie vermuten, dass Sie Vorhofflimmern haben.",
-      "Herzklopfen, das immer wiederkommt oder stärker wird",
-      "Bei Ihnen ist Vorhofflimmern bekannt, aber die Beschwerden bessern sich trotz Behandlung nicht."
+      "Wenn Sie Vorhofflimmern vermuten, wenden Sie sich noch heute an Ihre Hausarztpraxis.",
+      "Lassen Sie Herzklopfen, das immer wiederkommt oder stärker wird, noch heute ärztlich abklären.",
+      "Wenn sich die Beschwerden bei bekanntem Vorhofflimmern trotz Behandlung nicht bessern, wenden Sie sich noch heute an Ihre behandelnde Praxis."
     ],
     "sources": [
       {
@@ -324,7 +324,7 @@
       "specialties": [
         {
           "department": "vascular-surgery",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -347,13 +347,13 @@
       "Dasselbe Bein schwillt an.",
       "Die Haut an der schmerzenden Stelle wird rot, bläulich oder dunkler. Auf dunkler Haut fällt das weniger auf. Die Venen schwellen an.",
       "Das Risiko steigt mit jedem dieser Faktoren: Alter über 60, Übergewicht, Rauchen, ein aktueller oder kürzlicher Krankenhausaufenthalt, eine kürzliche Operation, mehr als 3 Tage Bettruhe, Reisen von mehr als 4 Stunden im Flugzeug, Zug oder Auto, Schwangerschaft, eine Geburt in den letzten 6 Wochen oder die Einnahme einer östrogenhaltigen Antibabypille oder Hormonersatztherapie.",
-      "Für die Ultraschalluntersuchung vermittelt die Hausarztpraxis bei Bedarf noch am selben Tag eine Gefäßpraxis (Angiologie oder Phlebologie)."
+      "Bei Verdacht auf eine Thrombose ist eine rasche Untersuchung nötig. Die Hausarztpraxis kann Sie für den Ultraschall zum Beispiel an eine Praxis für Angiologie oder Phlebologie weiterleiten."
     ],
     "redFlags": [
       "Atemnot oder Brustschmerzen zusammen mit Schmerzen und Schwellung im Bein. Das Gerinnsel kann in die Lunge gelangt sein (Lungenembolie). Das kann lebensbedrohlich sein."
     ],
     "seeDoctorSoon": [
-      "Bei Verdacht auf eine Thrombose im Bein wenden Sie sich noch heute an Ihre Hausarztpraxis. Außerhalb der Sprechzeiten hilft 116117 bei der Suche nach einer Anlaufstelle. Bei Brustschmerzen oder Atemnot sofort 112."
+      "Wenden Sie sich bei Verdacht auf eine Thrombose im Bein sofort an Ihre Hausarztpraxis. Die Abklärung muss noch heute erfolgen. Wenn die Untersuchung heute in keiner Praxis möglich ist, gehen Sie in die Notaufnahme. Außerhalb der Sprechzeiten kann Ihnen auch 116117 helfen, noch heute eine Anlaufstelle zu finden. Bei Brustschmerzen oder Atemnot rufen Sie sofort 112 an."
     ],
     "sources": [
       {
@@ -367,6 +367,10 @@
       {
         "title": "MSD Manual Consumer Version: Deep Vein Thrombosis in the Legs",
         "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/venous-disorders/deep-vein-thrombosis-dvt"
+      },
+      {
+        "title": "AWMF: Diagnostik und Therapie der Venenthrombose und Lungenembolie",
+        "url": "https://register.awmf.org/assets/guidelines/065-002l_S2k_Venenthrombose-Lungenembolie_2023-09.pdf"
       }
     ],
     "msd": {
@@ -403,6 +407,7 @@
       "Plötzliche oder starke Atemnot, starke oder anhaltende Brustschmerzen. Rufen Sie sofort 112 an."
     ],
     "seeDoctorSoon": [
+      "Ein Baby unter 3 Monaten mit einer Temperatur ab 38,0 °C muss sofort untersucht werden. Wenden Sie sich an eine Kinder- und Jugendarztpraxis oder gehen Sie in eine Notfallambulanz.",
       "Fieber, das länger als 3 Tage anhält",
       "Die Beschwerden verschlimmern sich oder sind nach 10 Tagen noch nicht besser.",
       "Fieber über 39 °C oder abwechselnd Hitze und Frieren mit Zittern. Wenn das außerhalb der Sprechzeiten nicht warten kann, wählen Sie 116117.",
@@ -426,6 +431,10 @@
       {
         "title": "Der ärztliche Bereitschaftsdienst",
         "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"
+      },
+      {
+        "title": "IQWiG: Fieber bei Kindern",
+        "url": "https://www.gesundheitsinformation.de/fieber-bei-kindern.html"
       }
     ],
     "msd": {
@@ -806,7 +815,7 @@
       "specialties": [
         {
           "department": "general-surgery",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -820,14 +829,14 @@
   "gallstones-cholecystitis": {
     "name": "Gallensteine und akute Gallenblasenentzündung",
     "symptomNotes": {
-      "ruq-pain": "Starke Schmerzen rechts unter den Rippen, die länger anhalten und beim tiefen Einatmen stärker werden können",
+      "ruq-pain": "Bei einer Gallenkolik halten starke Schmerzen rechts unter den Rippen mindestens eine halbe Stunde an. Ist die Gallenblase entzündet, können die Schmerzen beim tiefen Einatmen stärker werden.",
       "epigastric-pain": "Auch Schmerzen in der Mitte des Oberbauchs sind möglich.",
       "shoulder-pain": "Der Schmerz zieht in die rechte Schulter.",
       "fever": "Eine entzündete Gallenblase (Cholezystitis) verursacht oft Fieber",
       "jaundice": "Manchmal werden die Haut und das Weiß der Augen gelb"
     },
     "signs": [
-      "Bei einer Gallenkolik treten starke Schmerzen in der Mitte des Oberbauchs oder rechts unter den Rippen auf. Sie können in Wellen kommen und mehrere Stunden anhalten. Oft kommen Übelkeit und Erbrechen dazu.",
+      "Bei einer Gallenkolik treten starke Schmerzen in der Mitte des Oberbauchs oder rechts unter den Rippen auf. Die Schmerzen können unterschiedlich stark sein, halten aber mindestens eine halbe Stunde und manchmal mehrere Stunden an. Oft kommen Übelkeit und Erbrechen dazu.",
       "Eine akute Gallenblasenentzündung (Cholezystitis) verursacht plötzlich starke, scharfe Schmerzen im rechten Oberbauch. Sie können in die rechte Schulter ziehen und lassen nach mehreren Stunden nicht nach.",
       "Beim tiefen Einatmen wird der Schmerz stärker. Die Berührung des rechten Oberbauchs ist sehr schmerzhaft.",
       "Fieber, Schwitzen und Appetitlosigkeit sind bei einer Gallenblasenentzündung häufig. Manchmal werden Haut und Augenweiß gelb.",
@@ -836,7 +845,7 @@
     "redFlags": [
       "Plötzliche starke Bauchschmerzen. Gehen Sie damit sofort in die Notaufnahme. Bei sehr starken Schmerzen, Kreislaufproblemen oder wenn Sie nicht sicher dorthin kommen, rufen Sie 112 an.",
       "Bauchschmerzen, die in den Rücken ausstrahlen, zusammen mit Erbrechen",
-      "Sehr hohes Fieber oder abwechselnd Hitze und Frieren mit Zittern",
+      "Fieber oder abwechselnd Hitze und Frieren mit Zittern",
       "Gelbfärbung der Haut oder des Weißen in den Augen"
     ],
     "seeDoctorSoon": [
@@ -846,6 +855,10 @@
       {
         "title": "Gallensteine: Ursachen und Behandlung",
         "url": "https://gesund.bund.de/gallensteine"
+      },
+      {
+        "title": "Verschluss der Gallenblase",
+        "url": "https://gesund.bund.de/verschluss-der-gallenblase"
       },
       {
         "title": "NHS: Gallstones",
@@ -873,7 +886,7 @@
       "specialties": [
         {
           "department": "general-surgery",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -939,7 +952,7 @@
       "specialties": [
         {
           "department": "gastroenterology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -1164,6 +1177,7 @@
       "Hohes Fieber zusammen mit Schmerzen seitlich am Rücken oder Schüttelfrost. Gehen Sie sofort in die Notaufnahme."
     ],
     "seeDoctorSoon": [
+      "Ein Baby unter 3 Monaten mit einer Temperatur ab 38,0 °C muss sofort untersucht werden. Wenden Sie sich an eine Kinder- und Jugendarztpraxis oder gehen Sie in eine Notfallambulanz.",
       "Blut im Urin oder Schmerzen im Rücken oder an der Seite",
       "Die Beschwerden werden rasch stärker, bessern sich nicht oder kehren immer wieder zurück.",
       "Sehr hohe oder sehr niedrige Körpertemperatur oder Zittern",
@@ -1181,6 +1195,10 @@
       {
         "title": "MSD Manual Consumer Version: Bladder Infection",
         "url": "https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/bladder-infection"
+      },
+      {
+        "title": "IQWiG: Fieber bei Kindern",
+        "url": "https://www.gesundheitsinformation.de/fieber-bei-kindern.html"
       }
     ],
     "msd": {
@@ -1233,7 +1251,7 @@
     ],
     "seeDoctorSoon": [
       "Keine Besserung nach ein paar Wochen Behandlung zu Hause, stärkere Beschwerden oder Einschränkungen im Alltag",
-      "Rückenschmerzen mit hohem Fieber oder abwechselnd Hitze und Frieren mit Zittern",
+      "Rückenschmerzen mit Fieber oder abwechselnd Hitze und Frieren mit Zittern",
       "Rückenschmerzen zusammen mit Gewichtsverlust ohne erkennbaren Grund oder einem Knoten am Rücken",
       "Rückenschmerzen, die nachts schlimmer sind"
     ],
@@ -1476,7 +1494,7 @@
       "Eine fiebrige Erkrankung, zu viel Alkohol oder Essen, Flüssigkeitsmangel, eine Gelenkverletzung und manche Medikamente können einen Anfall auslösen."
     ],
     "redFlags": [
-      "Zunehmende Gelenkschmerzen und Schwellung zusammen mit hohem Fieber oder abwechselnd Hitze und Frieren mit Zittern oder mit Übelkeit, sodass Sie nichts essen können. Dahinter kann eine Gelenkinfektion stecken.",
+      "Zunehmende Gelenkschmerzen und Schwellung zusammen mit Fieber, mit abwechselndem Hitzegefühl und Frieren mit Zittern oder mit Übelkeit, sodass Sie nichts essen können. Dahinter kann eine Gelenkinfektion stecken.",
       "Fieber, Schüttelfrost oder schwere Beschwerden wie starke Schwäche, Erbrechen, Hautausschlag oder Atemnot"
     ],
     "seeDoctorSoon": [
@@ -1705,7 +1723,7 @@
       "Plötzliche starke Brust- oder Rückenschmerzen, als würde etwas im Inneren reißen, mit Atemnot oder Schwierigkeiten beim Gehen, Sehen oder Sprechen. Dahinter kann ein Einriss der Hauptschlagader (Aortendissektion) stecken."
     ],
     "seeDoctorSoon": [
-      "Lassen Sie die Brustschmerzen zeitnah ärztlich abklären, auch wenn Sie eine Rippenknorpelentzündung vermuten. Ernstere Ursachen müssen zuerst ausgeschlossen werden."
+      "Lassen Sie die Brustschmerzen noch heute ärztlich abklären, auch wenn Sie eine Rippenknorpelentzündung vermuten. Ernstere Ursachen müssen zuerst ausgeschlossen werden."
     ],
     "sources": [
       {
@@ -1905,7 +1923,8 @@
       "Die Person kann nicht beide Arme heben und oben halten",
       "Verwaschene oder unverständliche Sprache",
       "Rufen Sie auch dann sofort 112 an, wenn die Schlaganfallzeichen schon wieder verschwunden sind.",
-      "Plötzlicher Verlust des Gleichgewichts oder Schwierigkeiten, sicher zu stehen oder zu gehen"
+      "Plötzlicher Verlust des Gleichgewichts oder Schwierigkeiten, sicher zu stehen oder zu gehen",
+      "Plötzliche Sehstörungen auf einem oder beiden Augen, plötzliche Schwäche oder Taubheit auf einer Körperseite, plötzliche Verwirrtheit oder plötzlich einsetzende sehr starke Kopfschmerzen ohne erkennbare Ursache. Rufen Sie sofort 112 an."
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -1939,7 +1958,7 @@
       "specialties": [
         {
           "department": "neurology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -2015,7 +2034,7 @@
       "An derselben Hautstelle entstehen dann rote Flecken und Bläschen.",
       "Der Ausschlag betrifft nur eine Körperseite, meist an Brustkorb oder Bauch. Er kann aber auch im Gesicht, um die Augen oder im Genitalbereich auftreten. Ein Ausschlag auf beiden Körperseiten ist meist keine Gürtelrose.",
       "Ein paar Leute haben die Schmerzen ohne Hautausschlag",
-      "Für alle Menschen ab 60 Jahren empfiehlt die STIKO die Impfung gegen Gürtelrose. Bei erhöhtem Risiko durch eine Immunschwäche oder eine schwere chronische Erkrankung empfiehlt sie die Impfung schon ab 18 Jahren. Die zwei Dosen werden im Abstand von 2 bis 6 Monaten gegeben. Für diese Gruppen übernimmt die gesetzliche Krankenkasse die Kosten.",
+      "Die STIKO empfiehlt die Impfung gegen Gürtelrose für alle ab 60 Jahren. Ab 18 Jahren empfiehlt sie die Impfung bei erhöhtem Erkrankungsrisiko durch eine angeborene oder erworbene Immunschwäche, etwa durch bestimmte Medikamente, oder durch eine schwer verlaufende chronische Erkrankung. Leichte oder gut eingestellte chronische Erkrankungen allein fallen bei 18- bis 59-Jährigen nicht unter diese Empfehlung. Die Impfung umfasst zwei Dosen im Abstand von 2 bis 6 Monaten. Für diese Gruppen übernimmt die gesetzliche Krankenkasse die Kosten.",
       "Bei anhaltenden Nervenschmerzen kann die Hausarztpraxis an eine Schmerzpraxis überweisen."
     ],
     "redFlags": [],
@@ -2026,8 +2045,12 @@
     ],
     "sources": [
       {
-        "title": "Gürtelrose (Herpes zoster): Symptome, Behandlung und Impfung",
-        "url": "https://gesund.bund.de/guertelrose"
+        "title": "RKI: Antworten zur Impfung gegen Gürtelrose (STIKO)",
+        "url": "https://www.rki.de/SharedDocs/FAQs/DE/Herpes_zoster/FAQ_Uebersicht_HZ.html"
+      },
+      {
+        "title": "RKI-Ratgeber: Windpocken und Gürtelrose",
+        "url": "https://www.rki.de/DE/Aktuelles/Publikationen/RKI-Ratgeber/Ratgeber/Ratgeber_Varizellen.html"
       },
       {
         "title": "NHS: Shingles",
@@ -2038,8 +2061,8 @@
         "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
       },
       {
-        "title": "Schutzimpfungs-Richtlinie",
-        "url": "https://www.g-ba.de/richtlinien/60/"
+        "title": "G-BA: Schutzimpfungs-Richtlinie zur Gürtelrose-Impfung ab 18 Jahren bei erhöhtem Risiko",
+        "url": "https://www.g-ba.de/beschluesse/7598/"
       }
     ],
     "msd": {
@@ -2203,7 +2226,7 @@
     "seeDoctorSoon": [
       "Drehschwindel mit starken Kopfschmerzen",
       "Drehschwindel mit Erbrechen oder starker Übelkeit",
-      "Drehschwindel mit sehr hohem Fieber oder Hitzegefühl und Zittern"
+      "Drehschwindel mit Fieber oder Hitzegefühl und Zittern"
     ],
     "sources": [
       {
@@ -2326,6 +2349,10 @@
       "Wenn Sie Insulin verwenden und Ihr Blutzucker trotz Insulin hoch bleibt oder der Ketontest auffällig ist, folgen Sie Ihrem ärztlichen Notfallplan und holen Sie umgehend ärztlichen Rat. Bei Notfallzeichen sofort 112 wählen."
     ],
     "sources": [
+      {
+        "title": "Diabetes Typ 2: Symptome und Behandlung",
+        "url": "https://gesund.bund.de/diabetes-typ-2"
+      },
       {
         "title": "NHS: Type 2 diabetes symptoms",
         "url": "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/"
@@ -2499,8 +2526,9 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
+      "Ein Baby unter 3 Monaten mit einer Temperatur ab 38,0 °C muss sofort untersucht werden. Wenden Sie sich an eine Kinder- und Jugendarztpraxis oder gehen Sie in eine Notfallambulanz.",
       "Allgemeines Krankheitsgefühl",
-      "Sehr hohes Fieber oder Hitzegefühl und Zittern",
+      "Fieber oder Hitzegefühl und Zittern",
       "Schwellung um das Ohr",
       "Flüssigkeit kommt aus dem Ohr",
       "Das Gehör hat sich verändert oder ein Hörverlust ist neu aufgetreten.",
@@ -2525,6 +2553,10 @@
       {
         "title": "MSD Manual Consumer Version: Acute Otitis Media",
         "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute"
+      },
+      {
+        "title": "IQWiG: Fieber bei Kindern",
+        "url": "https://www.gesundheitsinformation.de/fieber-bei-kindern.html"
       }
     ],
     "msd": {
@@ -3087,7 +3119,7 @@
       "Schmerzen im Brustkorb oder oberen Rücken zusammen mit plötzlichen Atembeschwerden, sehr schnellem Herzschlag oder Ohnmacht. Dahinter kann ein Blutgerinnsel in der Lunge (Lungenembolie) stecken."
     ],
     "seeDoctorSoon": [
-      "Brustschmerzen zum ersten Mal. Lassen Sie zuerst Erkrankungen von Herz und Lunge ärztlich ausschließen.",
+      "Wenn Sie zum ersten Mal Brustschmerzen haben, lassen Sie noch heute Erkrankungen von Herz und Lunge ärztlich ausschließen. Beachten Sie die Notfallzeichen.",
       "Ausschlag oder Bläschen auf der Seite, die wehtut. Es kann Gürtelrose sein. Lassen Sie es möglichst früh abklären."
     ],
     "sources": [
@@ -3194,7 +3226,7 @@
     "seeDoctorSoon": [
       "Keine Besserung nach ein paar Wochen Behandlung zu Hause",
       "Die Schmerzen schränken Sie im Alltag ein.",
-      "Hohes Fieber zusammen mit Steißbeinschmerzen und Schmerzen an einer anderen Stelle, etwa im Bauch oder unteren Rücken"
+      "Fieber zusammen mit Steißbeinschmerzen und Schmerzen an einer anderen Stelle, etwa im Bauch oder unteren Rücken"
     ],
     "sources": [
       {
@@ -3269,7 +3301,7 @@
       "specialties": [
         {
           "department": "respiratory",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -3285,7 +3317,7 @@
     "name": "Brustdrüsenentzündung (Mastitis)",
     "symptomNotes": {
       "breast-pain": "Eine rote, geschwollene, heiße und schmerzhafte Stelle an einer Brust, manchmal mit keilförmiger Verhärtung. Der Schmerz kann brennen.",
-      "fever": "Hohes Fieber oder Hitzegefühl, Frieren und Zittern",
+      "fever": "Fieber oder Hitzegefühl, Frieren und Zittern",
       "body-aches": "Grippeähnliche Schmerzen",
       "red-swollen-skin": "Eine Hautstelle an der Brust ist rot, geschwollen und heiß."
     },
@@ -3344,7 +3376,7 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Schmerzen in der Brustdrüse mit sehr hohem Fieber oder Hitzegefühl, Frieren und Zittern",
+      "Schmerzen in der Brustdrüse mit Fieber oder Hitzegefühl, Frieren und Zittern",
       "Eine Stelle an der Brust ist heiß, geschwollen oder verfärbt (rot oder dunkler).",
       "Knoten, Schwellung, eine veränderte Brustwarze oder Dellen in der Haut der Brust",
       "Der Schmerz wird nicht besser, oder Schmerzmittel helfen nicht",
@@ -3425,7 +3457,7 @@
       "specialties": [
         {
           "department": "neurology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -3447,7 +3479,7 @@
     "signs": [
       "Häufig ist ein Infekt die Ursache. Auch verunreinigtes Essen kann Beschwerden auslösen.",
       "Eine Lebensmittelvergiftung beginnt meist wenige Stunden bis einige Tage nach dem Essen, gelegentlich erst Wochen später.",
-      "Durchfall, Übelkeit oder Erbrechen, manchmal auch Bauchschmerzen, hohes Fieber und allgemeines Krankheitsgefühl",
+      "Durchfall, Übelkeit oder Erbrechen, manchmal auch Bauchschmerzen, Fieber und allgemeines Krankheitsgefühl",
       "Durchfall klingt meist innerhalb von 5 bis 7 Tagen ab, Erbrechen innerhalb von 1 bis 2 Tagen.",
       "Trinken Sie viel, bei Übelkeit in kleinen Schlucken. Essen Sie, sobald es geht, und meiden Sie anfangs fettiges oder scharfes Essen.",
       "Bleiben Sie zu Hause, solange Sie krank sind, und waschen Sie sich oft gründlich die Hände mit Wasser und Seife. Bei ansteckendem Brechdurchfall sollen Kinder unter 6 Jahren frühestens 48 Stunden nach Ende der Beschwerden wieder in die Kita oder den Hort. Wer beruflich mit bestimmten Lebensmitteln arbeitet, darf diese Tätigkeit frühestens 2 Tage nach Ende der Beschwerden wieder aufnehmen. Klären Sie im Zweifel mit dem Gesundheitsamt, welche Regeln gelten."
@@ -3588,7 +3620,7 @@
     "name": "Divertikulitis",
     "symptomNotes": {
       "lower-abdominal-pain": "Meist starke, anhaltende Schmerzen im linken Unterbauch. Manche spüren sie rechts.",
-      "fever": "Hohes Fieber oder abwechselnd Hitze und Frieren mit Zittern",
+      "fever": "Fieber oder abwechselnd Hitze und Frieren mit Zittern",
       "gi-bleeding": "Blutung aus dem After oder Blut oder Schleim im Stuhl",
       "llq-pain": "Meist links unten. Bei einer Entzündung sind die Schmerzen stark und halten an, oft zusammen mit Fieber.",
       "rlq-pain": "Manchmal auch rechts unten. Bei einer Entzündung sind die Schmerzen stark und halten an, oft zusammen mit Fieber."
@@ -3596,7 +3628,7 @@
     "signs": [
       "Bei vielen entstehen mit dem Alter kleine Ausstülpungen in der Dickdarmwand (Divertikel). Meist verursachen sie keine Beschwerden.",
       "Wenn Divertikel Beschwerden machen, spricht man von einer Divertikelkrankheit. Meist schmerzt der linke Unterbauch, stärker nach dem Essen und schwächer nach dem Stuhlgang oder wenn Winde abgehen.",
-      "Entzünden sich die Ausstülpungen oder kommt eine Infektion dazu, heißt das Divertikulitis. Der Schmerz ist dann stärker und hält an. Oft kommt hohes Fieber dazu.",
+      "Entzünden sich die Ausstülpungen oder kommt eine Infektion dazu, heißt das Divertikulitis. Der Schmerz ist dann stärker und hält an. Oft kommt Fieber dazu.",
       "Verstopfung, Durchfall, Blähungen und Blut oder Schleim im Stuhl",
       "Die Symptome können dem Reizdarmsyndrom (IBS) ähneln",
       "Selten kommt es zu einer Eiteransammlung (Abszess), einem Darmverschluss oder einem Loch im Darm.",
@@ -3611,7 +3643,7 @@
     "seeDoctorSoon": [
       "Blut oder Schleim im Stuhl",
       "Bauchschmerzen, die schlimmer werden oder nicht verschwinden",
-      "Hohes Fieber oder abwechselnd Hitze und Frieren mit Zittern",
+      "Fieber oder abwechselnd Hitze und Frieren mit Zittern",
       "Sie erbrechen immer wieder und können keine Flüssigkeit bei sich behalten.",
       "Durchfall oder Erbrechen, das anhält oder stärker wird"
     ],
@@ -3707,7 +3739,7 @@
       "specialties": [
         {
           "department": "general-surgery",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -3800,11 +3832,11 @@
       "diarrhea": "Durchfall oder Verstopfung"
     },
     "signs": [
-      "Zu Beginn kann es sich wie eine Grippe anfühlen, mit hohem Fieber, Müdigkeit, Kopf- und Muskelschmerzen.",
+      "Zu Beginn kann es sich wie eine Grippe anfühlen, mit Fieber, Müdigkeit, Kopf- und Muskelschmerzen.",
       "Übelkeit oder Erbrechen, Schmerzen im Oberbauch, Durchfall oder Verstopfung",
       "Gelbe Haut und gelbes Augenweiß, dunkler Urin, hellgelber oder grauer Stuhl und juckende Haut",
       "Viele Menschen, vor allem Kinder, haben leichte Symptome oder keine",
-      "Hepatitis A wird über Stuhl übertragen, etwa durch verunreinigtes Wasser, damit gewaschene oder angebaute Lebensmittel, Lebensmittel, die eine infizierte Person angefasst hat, oder engen Kontakt. Sie heilt meist innerhalb von 3 bis 6 Monaten von selbst ab.",
+      "Hepatitis A wird über Stuhl übertragen, etwa durch verunreinigtes Wasser, damit gewaschene oder angebaute Lebensmittel, Lebensmittel, die eine infizierte Person angefasst hat, oder engen Kontakt. Hepatitis A heilt in der Regel ohne Folgen aus und wird nicht chronisch. Bei bis zu 1 von 10 Erkrankten kann sie einige Monate dauern.",
       "Hepatitis B wird über Blut und Körperflüssigkeiten übertragen, etwa durch Sex ohne Kondom, gemeinsam benutzte Nadeln, nicht sterile Geräte beim Tätowieren, Piercen oder bei medizinischen Eingriffen sowie bei der Geburt von der Mutter auf das Kind. Bei Erwachsenen klingt eine neue Infektion meist innerhalb von 1 bis 3 Monaten ab. Dauert sie länger als 6 Monate, gilt sie als chronisch.",
       "Trinken Sie während der Erkrankung keinen Alkohol. Fragen Sie vor der Einnahme von Schmerzmitteln in einer Apotheke oder Arztpraxis nach.",
       "Eine Impfung schützt vor Hepatitis A, etwa bei Reisen in Regionen mit schlechten Hygienebedingungen. Bei Hepatitis A oder E gelten vorübergehend Einschränkungen für den Besuch und die Arbeit in Gemeinschaftseinrichtungen sowie für die Arbeit mit bestimmten Lebensmitteln. Fragen Sie Ihre Arztpraxis oder das Gesundheitsamt, ab wann Sie zurückkehren dürfen.",
@@ -3896,7 +3928,7 @@
     "redFlags": [
       "Der Bruch tut plötzlich sehr weh oder ist druckempfindlich, die Beule wird plötzlich größer oder rot oder sie geht nicht mehr zurück, obwohl das zuvor möglich war. Der Bruch kann eingeklemmt sein.",
       "Leistenbruch mit Blähbauch, Übelkeit oder Erbrechen oder wenn kein Stuhlgang möglich ist",
-      "Leistenbruch mit hohem Fieber oder abwechselnd Hitze und Frieren mit Zittern",
+      "Leistenbruch mit Fieber oder abwechselnd Hitze und Frieren mit Zittern",
       "Blut erbrechen oder Erbrochenes, das wie Kaffeesatz aussieht",
       "Plötzliche Verwirrtheit"
     ],
@@ -3951,13 +3983,13 @@
     "signs": [
       "Ein Hoden verdreht sich. Das verursacht plötzlich starke Schmerzen in diesem Hoden.",
       "Übelkeit, Erbrechen oder Bauchschmerzen können dazukommen.",
-      "Plötzlich einsetzende oder anhaltende Hodenschmerzen müssen sofort im Krankenhaus abgeklärt werden. Gehen Sie in eine Notaufnahme mit Urologie.",
+      "Plötzliche Hodenschmerzen können auf eine Hodenverdrehung hinweisen, auch wenn der Schmerz nachlässt oder verschwindet. Gehen Sie sofort in eine Notaufnahme mit Urologie.",
       "Ohne schnelle Behandlung kann der Hoden verloren gehen. Gehen Sie so schnell wie möglich ins Krankenhaus."
     ],
     "redFlags": [
       "Plötzliche starke Schmerzen in einem Hoden. Gehen Sie damit sofort in eine Notaufnahme mit Urologie. Bei sehr starken Schmerzen, Kreislaufproblemen oder wenn Sie nicht sicher dorthin kommen, rufen Sie 112 an.",
       "Hodenschmerzen mit Übelkeit, Erbrechen oder Bauchschmerzen",
-      "Hodenschmerzen, die anhalten oder in Ruhe nicht nachlassen. Gehen Sie sofort in die Notaufnahme."
+      "Hodenschmerzen, die anhalten oder in Ruhe nicht nachlassen, oder plötzlich einsetzende Hodenschmerzen, die wieder verschwunden sind. Gehen Sie sofort in eine Notaufnahme mit Urologie."
     ],
     "seeDoctorSoon": [
       "Schmerz oder ein unangenehmes Gefühl in einem Hoden, das Ihnen Sorgen macht",
@@ -3987,7 +4019,7 @@
       "specialties": [
         {
           "department": "urology",
-          "access": "direct"
+          "access": "referral"
         }
       ]
     },
@@ -4123,7 +4155,7 @@
         },
         {
           "department": "ophthalmology",
-          "access": "referral"
+          "access": "direct"
         }
       ]
     },
@@ -4154,7 +4186,7 @@
       "Starke Hüftschmerzen nach einem Sturz oder einer Verletzung",
       "Sie können nicht gehen oder das Bein nicht belasten",
       "Kribbeln oder Gefühlsverlust in der Hüfte oder im Bein nach einer Verletzung",
-      "Hüftschmerzen mit hohem Fieber, Hitzegefühl und Zittern oder allgemeinem Krankheitsgefühl"
+      "Hüftschmerzen mit Fieber, Hitzegefühl und Zittern oder allgemeinem Krankheitsgefühl"
     ],
     "seeDoctorSoon": [
       "Starke Hüftschmerzen, die plötzlich begannen, ohne Sturz oder Verletzung",
@@ -4227,7 +4259,7 @@
       "Starke Hüftschmerzen nach einem Sturz oder einer Verletzung",
       "Sie können nicht gehen oder das Bein nicht belasten",
       "Kribbeln oder Gefühlsverlust in der Hüfte oder im Bein nach einer Verletzung",
-      "Hüftschmerzen mit hohem Fieber, Hitzegefühl, Frieren oder Zittern"
+      "Hüftschmerzen mit Fieber, Hitzegefühl, Frieren oder Zittern"
     ],
     "seeDoctorSoon": [
       "Die Hüfte ist geschwollen oder heiß, oder die Haut dort hat ihre Farbe verändert.",
@@ -4429,7 +4461,7 @@
       "Es tut weh, auf dem verletzten Bein zu stehen oder zu gehen",
       "Ihr Bein fühlt sich sehr steif an oder lässt sich schwer bewegen.",
       "Keine Besserung nach Behandlung zu Hause",
-      "Sehr hohes Fieber oder Hitzegefühl und Zittern"
+      "Fieber oder Hitzegefühl und Zittern"
     ],
     "sources": [
       {
@@ -4618,7 +4650,7 @@
       "Die Entzündung muss mit Antibiotika behandelt werden. Halten Sie sich an den ärztlichen Behandlungsplan. Wird es schlimmer, lassen Sie sich sofort erneut untersuchen. Ohne Behandlung kann sich die Infektion auf Blut, Muskeln und Knochen ausbreiten."
     ],
     "redFlags": [
-      "Sehr hohes Fieber, Hitzegefühl, Frieren oder Zittern",
+      "Fieber, Hitzegefühl, Frieren oder Zittern",
       "Schneller Herzschlag oder schnelle Atmung",
       "Violette Flecken auf der Haut, die auf brauner oder schwarzer Haut schwerer zu sehen sind",
       "Schwindel oder das Gefühl, gleich ohnmächtig zu werden",

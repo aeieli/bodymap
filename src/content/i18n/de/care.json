@@ -62,14 +62,14 @@
   ],
   "labels": {
     "start": "Erste Anlaufstelle",
-    "specialties": "Beteiligte Fachrichtungen",
+    "specialties": "Danach beteiligte Fachrichtungen",
     "referral": "Mit Überweisung",
     "direct": "Direkt",
     "unavailable": "In Deutschland keine reguläre erste Anlaufstelle"
   },
   "copy": {
     "footer": "Diese Gesundheitsinfos ersetzen keine Diagnose. Bei Notfallzeichen sofort {emergencyNumber} wählen. Wenn die Praxis geschlossen ist und ein dringendes Problem bis zur nächsten Sprechstunde nicht warten kann, hilft der ärztliche Bereitschaftsdienst unter 116117.",
-    "urgentAction": "Rufen Sie bei Notfallzeichen sofort {emergencyNumber} an. Wenn Sie sicher in die Notaufnahme kommen und keinen Rettungsdienst brauchen, lassen Sie sich hinbringen.",
+    "urgentAction": "Rufen Sie jetzt {emergencyNumber} an. Fahren Sie nicht selbst.",
     "directoryIntro": "In Deutschland ist die Hausarztpraxis meist die erste Anlaufstelle. Viele Facharztpraxen sind auch direkt erreichbar, etwa für Augenheilkunde, Frauenheilkunde und HNO. Radiologie, Nuklearmedizin und reine Laborpraxen brauchen bei gesetzlich Versicherten in der Regel eine Überweisung. Bei Notfallzeichen wählen Sie 112. Bei dringenden Beschwerden außerhalb der Sprechzeiten hilft 116117, wenn Sie bis zur nächsten Sprechstunde nicht warten können.",
     "organization": {
       "lead": "Die Empfehlungen zur Versorgung gelten für Deutschland. ",

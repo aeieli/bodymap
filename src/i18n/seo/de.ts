@@ -27,7 +27,17 @@ const DISEASE_NAMES: Partial<Record<string, string>> = {
 };
 
 const diseaseName = (disease: Disease) => DISEASE_NAMES[disease.id] ?? nameOf(disease);
-const emergencyAction = 'Bei Notfallzeichen sofort 112 wählen oder in die Notaufnahme gehen.';
+
+function emergencyAction(disease: Disease): string {
+  const { first } = disease.careRoute;
+  if ('service' in first) {
+    if (first.service === 'ambulance') return 'Bei Notfallzeichen sofort 112 wählen.';
+    if (first.service === 'eye-emergency') return 'Sofort in die Augenklinik. Wenn Sie nicht sicher hinkommen, 112 wählen.';
+    if (first.service === 'urology-emergency') return 'Sofort in die Notaufnahme mit Urologie. Bei sehr starken Schmerzen oder Kreislaufproblemen 112 wählen.';
+  }
+  return 'Sofort in die Notaufnahme. Bei sehr starken Beschwerden oder unsicherem Transport 112 wählen.';
+}
+
 const summary = 'Hier finden Sie typische Anzeichen und Informationen zur ärztlichen Abklärung.';
 const symptomInSentence = (name: string) =>
   name.replace(/^(Gelbe|Geschwollene|Häufiges|Juckende|Plötzliche|Rote[rs]?|Seitliche|Schlechter|Starkes|Trüber|Ungewollter|Verstopfte|Verschwommenes|Pfeifende|Schwache|Verwaschene)\b/, (word) => word.toLowerCase());
@@ -56,13 +66,13 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   }).filter((sign) => sign !== name).map(symptomInSentence);
   const tests = disease.exams.filter((id) => id !== 'physical-exam').slice(0, 2).map((id) => nameOf(exams.get(id)!));
   const facts = disease.signs.map((sign) => sentence(firstSentence(sign))).filter((fact) => textLength(fact) >= 28);
-  const emergency = disease.urgency === 'emergency';
+  const action = disease.urgency === 'emergency' ? emergencyAction(disease) : undefined;
   const leads = fewer(signs, or).map((sign) => `${name}: Mögliche Symptome sind ${sign}.`);
   const diagnostic = fewer(tests).map((test) => `Zur Abklärung: ${test}.`);
   const care = disease.departments.filter((id) => id !== 'emergency').slice(0, 2).map((id) => nameOfDepartment(id));
   return describe(
-    [...leads, `${name}: Welche Symptome sind typisch?`].map((lead) => emergency ? `${lead} ${emergencyAction}` : lead),
-    ...(emergency ? [facts, diagnostic] : [diagnostic, facts, care.length ? [`Mögliche Anlaufstellen: ${or.format(care)}.`] : []]),
+    [...leads, `${name}: Welche Symptome sind typisch?`, name].map((lead) => action ? `${sentence(lead)} ${action}` : lead),
+    ...(action ? [facts, diagnostic] : [diagnostic, facts, care.length ? [`Mögliche Anlaufstellen: ${or.format(care)}.`] : []]),
     [summary, 'Hier stehen auch die Warnzeichen.', 'Achten Sie auf Warnzeichen.'],
     ['Sehen Sie, wo am Körper die Beschwerden auftreten.', 'Hier finden Sie Anzeichen am Körper.'],
   );
@@ -193,7 +203,16 @@ function departmentTitle(id: DepartmentId): string {
   return title(specialist ? `Wann zum ${specialist}?` : departmentHeading(id), departmentHeading(id), nameOfDepartment(id));
 }
 
+const DEPARTMENT_ACCESS: Partial<Record<DepartmentId, string>> = {
+  'fever-clinic': 'Bei Fieber wenden Sie sich in Deutschland in der Regel zuerst an die Hausarztpraxis. Außerhalb der Sprechzeiten hilft bei dringenden Beschwerden die 116117.',
+  'hepatobiliary-surgery': 'Die Leber- und Gallenchirurgie ist in Deutschland ein Krankenhausbereich. Bei planbaren Beschwerden hilft zuerst die Hausarztpraxis.',
+  'spine-surgery': 'Bei planbaren Wirbelsäulenbeschwerden hilft zuerst die Hausarztpraxis oder die Orthopädie. Bei Bedarf folgt die Überweisung.',
+  rehabilitation: 'Physiotherapie wird ärztlich verordnet. Eine medizinische Reha beantragen Sie mit ärztlicher Unterstützung beim zuständigen Kostenträger.',
+};
+
 function departmentDescription(id: DepartmentId, diseases: readonly Disease[], symptoms: readonly Symptom[], exams: readonly Exam[]): string {
+  const access = DEPARTMENT_ACCESS[id];
+  if (access) return access;
   const name = nameOfDepartment(id);
   const conditions = diseases.slice(0, 3).map(diseaseName);
   const signs = symptoms.slice(0, 2).map(nameOf);

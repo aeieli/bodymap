@@ -57,7 +57,7 @@ export const landing: Dict['landing'] = {
     departmentsOne: (items) => `Übliche Reihenfolge bei „${names(items)}“`,
     ctaTitle: 'Im Symptom-Check genauer nachsehen',
     ctaNote: 'Geben Sie an, wie sich die Schmerzen anfühlen und was Sie sonst noch stört. So können Sie mögliche Ursachen eingrenzen.',
-    soonTitle: 'Heute oder morgen ärztlich abklären. Wenn es außerhalb der Sprechzeiten nicht warten kann, wählen Sie 116117.',
+    soonTitle: 'Lassen Sie diese Anzeichen rasch ärztlich abklären. Wenn es außerhalb der Sprechzeiten nicht warten kann, wählen Sie 116117.',
     safetySources: 'Notfallzeichen ohne Erkrankungsnamen beziehen sich auf Ursachen, die hier noch fehlen. Quellen: ',
   },
   department: {

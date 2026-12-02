@@ -32,12 +32,10 @@
       },
       {
         "id": "optimal",
-        "label": "Optimal",
-        "range": "Systolisch < 120 und diastolisch < 80",
+        "label": "Unter 120/80",
+        "range": "Systolisch < 120 und diastolisch < 80. In der Blutdrucktabelle heißt dieser Bereich „optimal“. Er umfasst auch niedrige Werte.",
         "severity": "normal",
-        "feelings": [
-          "Meist keine spürbaren Beschwerden"
-        ],
+        "feelings": [],
         "regions": []
       },
       {
@@ -184,7 +182,7 @@
       "Liegt der obere Praxiswert bei mindestens 140 mmHg und der untere unter 90 mmHg, spricht man von isolierter systolischer Hypertonie. Der obere Wert bestimmt den Grad.",
       "Die Nationale VersorgungsLeitlinie nennt für die Behandlung einen Praxiswert unter 140/90 mmHg als günstiges Ziel. Welcher Wert für Sie geeignet ist, besprechen Sie mit Ihrer Hausarztpraxis. Nehmen Sie verordnete Medikamente auch dann wie besprochen ein, wenn die Werte sinken.",
       "Wenn Ihnen beim Aufstehen häufig schwindlig wird oder Sie schwarz vor Augen sehen, sprechen Sie mit Ihrer Hausarztpraxis. Dort kann man nach 5 Minuten im Liegen oder Sitzen und dann 1 und 3 Minuten nach dem Aufstehen messen. Fällt der obere Wert um mindestens 20 mmHg oder der untere um mindestens 10 mmHg, kann eine orthostatische Hypotonie vorliegen.",
-      "Ein gelegentlich niedriger Blutdruck ohne Beschwerden ist meist kein Grund zur Sorge. Auch im Rechner können niedrige Werte im Bereich „Optimal“ landen. Lassen Sie wiederkehrende Beschwerden wie Schwindel oder Schwäche ärztlich abklären.",
+      "Ein gelegentlich niedriger Blutdruck ohne Beschwerden ist meist kein Grund zur Sorge. Lassen Sie ungewöhnlich niedrige Werte ärztlich abklären, besonders wenn Ihnen schwindlig oder schwach wird. Bei Bewusstlosigkeit oder Anzeichen eines Schocks wie kalter, feuchter Haut, schneller Atmung oder einem schwachen, schnellen Puls rufen Sie sofort 112 an.",
       "Bei einem plötzlichen starken Anstieg mit akuten Warnzeichen, etwa Brustschmerzen, Atemnot in Ruhe, starken Rückenschmerzen, plötzlicher Schwäche, Sehstörungen oder Schwierigkeiten beim Sprechen, sofort 112 wählen. Warten Sie bei solchen Warnzeichen auf keine weitere Messung.",
       "Liegt der obere Wert über 180 mmHg oder der untere über 110 mmHg und haben Sie keine akuten Beschwerden, messen Sie nach etwa 30 Minuten Ruhe erneut. Bleiben die Werte so hoch, melden Sie sich noch am selben Tag in der Hausarztpraxis. Außerhalb der Sprechzeiten hilft 116117. Ändern Sie Medikamente nur nach ärztlicher Anweisung.",
       "Die europäische ESC-Leitlinie verwendet eine andere Einteilung für erhöhte Blutdruckwerte. Die Bereiche auf dieser Seite richten sich nach der Deutschen Hochdruckliga und der Nationalen VersorgungsLeitlinie."
@@ -454,7 +452,9 @@
           "Starke Kopfschmerzen",
           "Einseitige Schwäche oder Taubheit",
           "Verschwommenes Sehen oder Sehverlust",
-          "Verwirrung oder Schwierigkeiten beim Sprechen"
+          "Verwirrung oder Schwierigkeiten beim Sprechen",
+          "Plötzlicher Gleichgewichtsverlust",
+          "Plötzlich herabhängende Gesichtshälfte"
         ],
         "regions": [
           "chest-center",
@@ -467,10 +467,10 @@
     ],
     "notes": [
       "Vorhofflimmern ist eine Herzrhythmusstörung, bei der das Herz unregelmäßig schlägt. Manche haben keine Beschwerden und erfahren erst bei einer Vorsorge- oder anderen Untersuchung davon.",
-      "Wenn Ihr Herz schnell oder unregelmäßig schlägt und eines der oben genannten Notfallzeichen dazukommt, rufen Sie sofort 112 an. Fahren Sie nicht selbst in die Notaufnahme.",
+      "Wenn Ihr Herz schnell oder unregelmäßig schlägt und eines der oben genannten Notfallzeichen dazukommt, rufen Sie sofort 112 an. Fahren Sie nicht selbst in die Notaufnahme. Rufen Sie bei möglichen Schlaganfallzeichen auch dann sofort 112 an, wenn die Beschwerden schon wieder verschwunden sind.",
       "Wenn Sie Vorhofflimmern vermuten oder Ihr Herzklopfen wiederkommt oder stärker wird, wenden Sie sich zeitnah an Ihre Hausarztpraxis. Bei dringenden Beschwerden außerhalb der Sprechzeiten hilft 116117. Bei den oben genannten Notfallzeichen sofort 112 wählen.",
       "Zur Diagnose dient ein 12-Kanal-EKG oder eine ausreichend lange Ein- oder Mehrkanalaufzeichnung, normalerweise mindestens 30 Sekunden. Eine ärztlich beurteilte Aufnahme mit einer EKG-Uhr kann dafür ausreichen.",
-      "Ein einmaliges EKG soll ab 75 Jahren oder bei erhöhtem Schlaganfallrisiko angeboten werden. Für ein allgemeines Screening mit Smartwatches gibt die deutsche S3-Leitlinie keine Empfehlung.",
+      "Menschen ab 75 Jahren oder mit erhöhtem Schlaganfallrisiko sollte zur Früherkennung von Vorhofflimmern mindestens einmal ein EKG angeboten werden. Die deutsche S3-Leitlinie empfiehlt derzeit kein allgemeines Screening auf Vorhofflimmern mit Smartwatches oder ähnlichen Geräten zur kontinuierlichen Überwachung.",
       "Bei Vorhofflimmern kommen oft Blutverdünner (Gerinnungshemmer) zum Einsatz, um das Risiko für Blutgerinnsel und Schlaganfälle zu senken. Nehmen Sie sie wie verordnet ein und ändern Sie die Einnahme nicht selbst.",
       "Die EKG- und Vorhofflimmern-Funktionen der Apple Watch können keinen Herzinfarkt, keine Blutgerinnsel und keinen Schlaganfall erkennen."
     ],

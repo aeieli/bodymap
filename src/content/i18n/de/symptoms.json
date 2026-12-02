@@ -70,7 +70,7 @@
     ],
     "safety": {
       "redFlags": [
-        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn Sie sich unsicher sind, besonders bei Blutungen aus der Scheide oder Schwindel. Bei starken Schmerzen, Ohnmacht oder Kreislaufproblemen rufen Sie sofort 112 an. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
+        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt besonders bei Blutungen aus der Scheide und auch dann, wenn Sie noch keinen Schwangerschaftstest gemacht haben. Bei starken Schmerzen, besonders wenn sie plötzlich einsetzen, sowie bei Schwindel, Ohnmacht oder anderen Kreislaufproblemen rufen Sie sofort 112 an. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
         "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Gehen Sie sofort in die Notaufnahme. Bei sehr starken Beschwerden oder wenn Sie nicht sicher dorthin kommen, wählen Sie 112."
       ],
       "sources": [
@@ -104,7 +104,7 @@
     ],
     "safety": {
       "redFlags": [
-        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn Sie sich unsicher sind, besonders bei Blutungen aus der Scheide oder Schwindel. Bei starken Schmerzen, Ohnmacht oder Kreislaufproblemen rufen Sie sofort 112 an. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
+        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt besonders bei Blutungen aus der Scheide und auch dann, wenn Sie noch keinen Schwangerschaftstest gemacht haben. Bei starken Schmerzen, besonders wenn sie plötzlich einsetzen, sowie bei Schwindel, Ohnmacht oder anderen Kreislaufproblemen rufen Sie sofort 112 an. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
         "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Gehen Sie sofort in die Notaufnahme. Bei sehr starken Beschwerden oder wenn Sie nicht sicher dorthin kommen, wählen Sie 112."
       ],
       "sources": [
@@ -267,7 +267,7 @@
     "msd": "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-vaginal-bleeding/menstrual-cramps",
     "safety": {
       "redFlags": [
-        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn Sie sich unsicher sind, besonders bei Blutungen aus der Scheide oder Schwindel. Bei starken Schmerzen, Ohnmacht oder Kreislaufproblemen rufen Sie sofort 112 an. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
+        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt besonders bei Blutungen aus der Scheide und auch dann, wenn Sie noch keinen Schwangerschaftstest gemacht haben. Bei starken Schmerzen, besonders wenn sie plötzlich einsetzen, sowie bei Schwindel, Ohnmacht oder anderen Kreislaufproblemen rufen Sie sofort 112 an. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
         "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Gehen Sie sofort in die Notaufnahme. Bei sehr starken Beschwerden oder wenn Sie nicht sicher dorthin kommen, wählen Sie 112."
       ],
       "sources": [
@@ -819,7 +819,9 @@
       "kein Gefühl in der Hand",
       "Taubheitsgefühl",
       "Kribbeln in den Händen",
-      "eingeschlafene Hände"
+      "eingeschlafene Hände",
+      "plötzlich taub auf einer Seite",
+      "Körperhälfte taub"
     ],
     "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/numbness"
   },
@@ -874,7 +876,8 @@
     "name": "Schmerzen in der Brustdrüse",
     "aliases": [
       "Brustdrüse tut weh",
-      "Brust spannt",
+      "Brüste spannen",
+      "Brustspannen vor der Periode",
       "empfindliche Brüste",
       "geschwollene Brust",
       "Schmerzen in der Brustwarze"
@@ -955,7 +958,7 @@
     ],
     "safety": {
       "redFlags": [
-        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt auch ohne Schwangerschaftstest oder wenn Sie sich unsicher sind, besonders bei Blutungen aus der Scheide oder Schwindel. Bei starken Schmerzen, Ohnmacht oder Kreislaufproblemen rufen Sie sofort 112 an. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
+        "Wenn Sie schwanger sein könnten und einseitige Unterbauchschmerzen haben, gehen Sie sofort in die Notaufnahme. Das gilt besonders bei Blutungen aus der Scheide und auch dann, wenn Sie noch keinen Schwangerschaftstest gemacht haben. Bei starken Schmerzen, besonders wenn sie plötzlich einsetzen, sowie bei Schwindel, Ohnmacht oder anderen Kreislaufproblemen rufen Sie sofort 112 an. Die Schwangerschaft kann sich außerhalb der Gebärmutter entwickeln (Extrauteringravidität).",
         "Plötzliche starke Schmerzen auf einer Seite des Unterbauchs zusammen mit Erbrechen können auf einen verdrehten Eierstock (Ovarialtorsion) hinweisen. Das ist ebenfalls ein Notfall. Gehen Sie sofort in die Notaufnahme. Bei sehr starken Beschwerden oder wenn Sie nicht sicher dorthin kommen, wählen Sie 112."
       ],
       "sources": [
