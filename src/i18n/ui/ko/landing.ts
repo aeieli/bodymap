@@ -114,8 +114,8 @@ export const landing: Dict['landing'] = {
     alongsideMeta: (items: readonly string[]) => `${names(items)} 확인 시 함께 시행`,
     diseasesTitle: '어떤 질환을 확인할 때 쓰나요?',
     symptomsIntro: '아래 증상이 있고 의사가 위 질환 중 하나를 의심할 때 이 검사를 권할 수 있습니다.',
-    departmentsTitle: '이 검사를 주로 시행하는 진료과',
-    departmentsNote: '해당 질환에 이 검사를 많이 활용하는 진료과 순입니다',
+    departmentsTitle: '이 검사를 의뢰하는 진료과',
+    departmentsNote: '위 질환 중 이 검사를 의뢰하는 질환 수가 많은 진료과부터 표시합니다',
     alongsideTitle: '함께 자주 시행하는 검사',
   },
 };

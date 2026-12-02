@@ -32,7 +32,7 @@
       "위장 아픔",
       "명치 아픔",
       "윗배 아픔",
-      "속쓰림",
+      "가슴뼈 아래 명치가 아픔",
       "배 아픔",
       "복통"
     ]
@@ -188,7 +188,7 @@
       "엉덩이 통증",
       "좌골신경통",
       "다리 저리고 아픔",
-      "허벅지 바깥쪽 저림"
+      "허벅지 바깥쪽 감각이 둔함"
     ],
     "msd": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/limb-pain"
   },
@@ -272,7 +272,7 @@
     "name": "발열(열이 남)",
     "aliases": [
       "열남",
-      "고열",
+      "열이 남",
       "미열",
       "오한",
       "몸이 으슬으슬함",
@@ -292,12 +292,12 @@
     ]
   },
   "sweating": {
-    "name": "식은땀·과도한 땀",
+    "name": "땀이 많이 남",
     "aliases": [
       "땀 많이 남",
       "식은땀",
-      "식은땀 줄줄",
-      "더위를 못 참음",
+      "갑자기 땀이 쏟아짐",
+      "땀으로 흠뻑 젖음",
       "땀이 비 오듯 남",
       "다한증"
     ]
@@ -358,13 +358,13 @@
     ]
   },
   "thirst": {
-    "name": "심한 갈증",
+    "name": "갈증",
     "aliases": [
       "입 마름",
       "목이 계속 마름",
       "물을 너무 많이 마심",
       "구강 건조",
-      "다음"
+      "물을 계속 마시게 됨"
     ]
   },
   "cough": {
@@ -397,7 +397,7 @@
       "숨소리 휘파람 소리",
       "가슴에서 쌕쌕 소리",
       "천명음",
-      "그르렁거리는 숨소리"
+      "숨 쉴 때 쌕쌕 소리가 남"
     ],
     "msd": "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/wheezing"
   },
@@ -439,10 +439,10 @@
     "name": "속쓰림·신물 올라옴",
     "aliases": [
       "위산 역류",
-      "신물",
-      "가슴 쓰림",
-      "목구멍 따가움",
-      "역류성 식도염 증상",
+      "가슴이 화끈거림",
+      "입에서 신맛이 남",
+      "신물이 올라옴",
+      "신물이 입까지 올라옴",
       "소화불량"
     ]
   },
@@ -473,7 +473,7 @@
       "물설사",
       "묽은 변",
       "배탈 설사",
-      "화장실 자주 감",
+      "묽은 변을 자주 봄",
       "장염 설사"
     ],
     "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/diarrhea-in-adults"
@@ -483,7 +483,7 @@
     "aliases": [
       "대변 안 나옴",
       "딱딱한 변",
-      "화장실 못 감",
+      "대변을 보기 어려움",
       "배변 곤란"
     ],
     "msd": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/constipation-in-adults"
@@ -523,11 +523,11 @@
     "name": "소변을 자주 봄(빈뇨)",
     "aliases": [
       "빈뇨",
-      "화장실 자주 감",
+      "자꾸 소변이 마려움",
       "야간뇨",
       "소변 참기 힘듦",
       "절박뇨",
-      "잔뇨감"
+      "소변량이 많아짐"
     ],
     "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/symptoms-of-kidney-and-urinary-tract-disorders/excessive-or-frequent-urination"
   },
@@ -544,14 +544,14 @@
     "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/symptoms-of-kidney-and-urinary-tract-disorders/blood-in-urine"
   },
   "bladder-bowel-control": {
-    "name": "대소변 조절 장애·소변 막힘",
+    "name": "소변이나 대변을 참지 못하거나 보려 해도 안 나옴",
     "aliases": [
       "요실금",
       "변실금",
       "소변이 안 나옴",
       "소변 참을 수 없음",
       "대소변 실수",
-      "요폐"
+      "대변이 나오지 않음"
     ],
     "msd": "https://www.msdmanuals.com/home/kidney-and-urinary-tract-disorders/disorders-of-urination/urinary-incontinence-in-adults"
   },
@@ -572,7 +572,7 @@
     "aliases": [
       "눈 빨개짐",
       "실핏줄 터짐",
-      "눈병",
+      "결막염",
       "흰자 빨감"
     ],
     "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eye-redness"
@@ -584,7 +584,7 @@
       "눈알 아픔",
       "눈 주변 통증",
       "눈 뻐근함",
-      "안압 높은 느낌"
+      "눈알이 아픔"
     ],
     "msd": "https://www.msdmanuals.com/home/eye-disorders/symptoms-of-eye-disorders/eye-pain"
   },
@@ -623,7 +623,7 @@
     "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/hearing-loss-and-deafness/hearing-loss"
   },
   "sore-throat": {
-    "name": "목 아픔(인후통)",
+    "name": "목구멍 통증(인후통)",
     "aliases": [
       "목구멍 아픔",
       "목 따가움",
@@ -646,13 +646,13 @@
     "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/nasal-congestion-and-discharge"
   },
   "smell-taste-loss": {
-    "name": "후각·미각 저하",
+    "name": "냄새나 맛을 느끼지 못함",
     "aliases": [
       "냄새 못 맡음",
       "맛을 못 느낌",
       "후각 상실",
       "미각 상실",
-      "음식 맛없음"
+      "음식 맛이 잘 느껴지지 않음"
     ],
     "msd": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/symptoms-of-nose-and-throat-disorders/loss-of-smell"
   },
@@ -775,13 +775,13 @@
     "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/numbness"
   },
   "weakness": {
-    "name": "팔다리 힘 빠짐",
+    "name": "팔이나 다리에 힘이 빠짐",
     "aliases": [
       "힘이 안 들어감",
       "손에 힘 빠짐",
       "다리에 힘 풀림",
       "물건 자꾸 떨어뜨림",
-      "한쪽 팔다리 마비",
+      "몸 한쪽에 힘이 빠짐",
       "근력 저하"
     ],
     "msd": "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-nerve-disorders/weakness"
@@ -822,7 +822,7 @@
   "breast-pain": {
     "name": "유방 통증",
     "aliases": [
-      "가슴 아픔",
+      "유방이 아파요",
       "유방 압통",
       "유방 뭉침",
       "젖몸살",
@@ -903,7 +903,7 @@
       "좌하복부 통증",
       "왼쪽 아랫배 아픔",
       "왼쪽 아랫배 콕콕",
-      "게실염 통증",
+      "왼쪽 아랫배가 아픔",
       "배 아픔"
     ],
     "safety": {
@@ -948,7 +948,7 @@
     "aliases": [
       "사타구니 아픔",
       "서혜부 통증",
-      "허벅지 안쪽 통증",
+      "허벅지와 몸통이 만나는 안쪽이 아픔",
       "걸을 때 사타구니 아픔"
     ]
   }

@@ -99,8 +99,8 @@ function painDescription(painType: PainType, diseaseNames: readonly string[]): s
   const definition = PAIN_LEADS[painType.id] ?? (first.includes(painType.name) ? first : `${eunNeun(painType.name)} ${first}`);
   const where = diseaseNames.length
     ? [
-        `주로 ${joinComma(diseaseNames.slice(0, 2))} 등에서 나타납니다.`,
-        `주로 ${diseaseNames[0]} 등에서 나타납니다.`,
+        `이런 통증은 ${joinComma(diseaseNames.slice(0, 2))} 등에서도 나타날 수 있습니다.`,
+        `이런 통증은 ${diseaseNames[0]} 등에서도 나타날 수 있습니다.`,
       ]
     : [];
   return describe(
@@ -118,7 +118,7 @@ const VITAL_TOPICS: Partial<Record<string, { title: string; lead: string }>> = {
   },
   'heart-rhythm': {
     title: '심장 리듬과 심방세동: 증상과 측정 방법',
-    lead: '심방세동이 있을 때 나타나는 증상과 스마트워치로 확인하는 방법을 안내합니다.',
+    lead: '심방세동 때 느낄 수 있는 증상과 스마트워치가 불규칙한 심장 박동의 단서를 알려 주는 방식을 알아보세요. 즉시 응급 진료가 필요한 증상도 안내합니다.',
   },
   'sleep-breathing': {
     title: '수면 무호흡증 단계: AHI 기준과 증상',
@@ -126,7 +126,11 @@ const VITAL_TOPICS: Partial<Record<string, { title: string; lead: string }>> = {
   },
   'body-weight': {
     title: '체중과 BMI 정상 범위: 비만 기준과 측정법',
-    lead: 'BMI 구간 기준과 체중·허리둘레로 건강 상태를 확인하는 방법을 안내합니다.',
+    lead: '중국 성인 기준의 BMI 구간과 허리둘레 기준을 알아보세요. 체중과 허리둘레를 재는 방법과 두 측정값을 BMI와 함께 해석하는 방법을 안내합니다.',
+  },
+  hrv: {
+    title: '심박변이도(HRV)는 어떻게 해석하나요?',
+    lead: '심박변이도는 사람마다 달라 모두에게 적용되는 정상 범위가 없습니다. 자신의 평소 기록과 비교하는 방법과 손목 기기 측정의 한계를 알아보세요.',
   },
 };
 
@@ -137,6 +141,12 @@ function vitalTitle(vital: Vital): string {
 }
 
 function vitalDescription(vital: Vital): string {
+  if (vital.id === 'hrv' || vital.id === 'heart-rhythm' || vital.id === 'body-weight') {
+    return VITAL_TOPICS[vital.id]!.lead;
+  }
+  if (vital.id === 'spo2') {
+    return '산소포화도가 낮을 때 나타날 수 있는 증상과 진료가 필요한 기준을 알아보세요. 손가락 측정기의 오차를 설명합니다. 스마트워치 혈중 산소 기능은 일반 건강 관리용입니다.';
+  }
   const base = shortName(vital.name);
   const lead = VITAL_TOPICS[vital.id]?.lead
     ?? `${base}의 정상 범위와 수치가 높거나 낮을 때 나타나는 증상을 알아보세요.`;
@@ -254,7 +264,7 @@ function examTitle(exam: Exam): string {
 }
 
 const EXAM_LEADS: Partial<Record<string, string>> = {
-  'head-cta': '뇌·경동맥 CT 혈관조영술은 조영제를 주사해 뇌와 목 혈관의 동맥류나 협착을 확인하는 검사입니다.',
+  'head-cta': '머리·목 혈관 CT 조영술은 조영제를 주사해 머리와 목 혈관의 동맥류나 협착을 확인하는 검사입니다.',
   'hepatitis-serology': '간염 바이러스 혈액검사는 항원·항체를 확인해 간염 종류와 최근 감염 여부를 가려냅니다.',
   'office-bp': '병원과 집에서 며칠간 혈압을 여러 번 측정해 평균값으로 고혈압 여부를 판단합니다.',
   'exercise-ecg': '운동부하 심전도 검사는 러닝머신이나 자전거 운동 중 심전도를 기록해 심장 혈류 부족을 확인합니다.',
@@ -272,8 +282,8 @@ function examDescription(exam: Exam, diseases: readonly Disease[], departments: 
   return describe(
     [definition, `${base}의 검사 방법과 확인 항목을 알기 쉽게 설명합니다.`],
     examples(unmentioned, 2).map((conditions) => `${conditions} 등의 진단에 활용됩니다.`),
-    [`주로 ${departmentList(departments)}에서 시행합니다.`],
-    [exam.radiation ? '소량의 방사선을 사용합니다.' : '방사선 노출이 없는 검사입니다.'],
+    [`${departmentList(departments)} 의료진이 이 검사를 의뢰할 수 있습니다.`],
+    [exam.radiation ? '검사에 전리방사선을 사용합니다.' : '검사에 전리방사선을 사용하지 않습니다.'],
   );
 }
 

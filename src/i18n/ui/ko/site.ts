@@ -27,7 +27,7 @@ export const site: Dict['site'] = {
     credits: '출처 및 저작권',
   },
   footer: {
-    note: '이 사이트는 진단이 아닌 건강 정보입니다. 응급 위험 신호가 보이면 즉시 119에 신고하거나 응급실로 가세요.',
+    note: '이 사이트는 진단이 아닌 건강 정보입니다. 응급 위험 신호가 보이면 즉시 119에 신고하세요.',
     nav: '하단 메뉴',
   },
   tabs: { label: '하단 탐색', home: '홈', symptom: '증상', disease: '질환', pain: '통증', vital: '수치' },

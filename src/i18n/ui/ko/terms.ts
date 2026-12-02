@@ -161,8 +161,8 @@ export const terms: Dict['terms'] = {
     minutes: '1시간 미만',
     hours: '몇 시간',
     days: '며칠(일주일 미만)',
-    weeks: '일주일 이상',
-    months: '한 달 이상 반복됨',
+    weeks: '일주일 넘게',
+    months: '한 달 넘게 반복됨',
   },
   nav: {
     region: '부위별',
