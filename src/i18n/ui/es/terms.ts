@@ -139,18 +139,18 @@ export const terms: Dict['terms'] = {
   },
   urgency: {
     emergency: 'Puede requerir atención urgente inmediata',
-    soon: 'Consulta pronto a un médico',
-    routine: 'Pide una cita de rutina',
+    soon: 'Consulte pronto a un médico',
+    routine: 'Pida una cita de rutina',
   },
   urgencyGroup: {
     emergency: 'Puede requerir atención urgente inmediata',
-    soon: 'Consulta a un médico en 1 o 2 días',
+    soon: 'Consulte a un médico en 1 o 2 días',
     routine: 'Citas de rutina y atención a largo plazo',
   },
   painLevel: {
-    mild: 'Puedes seguir con tus actividades, pero el dolor te distrae',
-    moderate: 'Te dificulta trabajar y dormir',
-    severe: 'No puedes hacer nada ni quedarte quieto en una silla o en la cama',
+    mild: 'Puede seguir con sus actividades, pero el dolor lo distrae',
+    moderate: 'Le dificulta trabajar y dormir',
+    severe: 'No puede hacer nada ni quedarse quieto en una silla o en la cama',
   },
   onset: {
     sudden: 'Llegó a su máxima intensidad en segundos o minutos',

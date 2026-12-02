@@ -23,21 +23,21 @@
         "label": "Presión arterial normal",
         "range": "Sistólica < 120 y diastólica < 80",
         "feelings": [
-          "Normalmente nada que puedas sentir"
+          "Normalmente nada que pueda sentir"
         ]
       },
       {
         "label": "Alta normalidad",
         "range": "Sistólica 120–139 y/o diastólica 80–89",
         "feelings": [
-          "Normalmente nada que puedas sentir"
+          "Normalmente nada que pueda sentir"
         ]
       },
       {
         "label": "Presión arterial alta de grado 1 (leve)",
         "range": "Sistólica 140–159 y/o diastólica 90–99",
         "feelings": [
-          "Normalmente nada que puedas sentir",
+          "Normalmente nada que pueda sentir",
           "Algunas personas tienen dolores de cabeza, visión borrosa o dolor en el pecho."
         ]
       },
@@ -45,7 +45,7 @@
         "label": "Presión arterial alta de grado 2 (moderada)",
         "range": "Sistólica 160–179 y/o diastólica 100–109",
         "feelings": [
-          "Normalmente nada que puedas sentir",
+          "Normalmente nada que pueda sentir",
           "Algunas personas tienen dolores de cabeza, visión borrosa o dolor en el pecho."
         ]
       },
@@ -53,7 +53,7 @@
         "label": "Presión arterial alta de grado 3 (grave)",
         "range": "Sistólica ≥ 180 y/o diastólica ≥ 110",
         "feelings": [
-          "Puede que no sientas nada",
+          "Puede que no sienta nada",
           "dolor de cabeza",
           "pecho apretado",
           "hemorragia nasal",
@@ -78,15 +78,15 @@
     ],
     "notes": [
       "Cómo se diagnostica la presión alta según la guía china cuando no se toman medicamentos para la presión: 140/90 o más en consulta en 3 días diferentes, un promedio en casa de 135/85 o más durante 5 a 7 días seguidos, o un promedio ambulatorio de 24 horas de 130/80 o más (135/85 o más de día, 120/70 o más de noche). Cualquiera de estos 3 métodos puede servir de base para el diagnóstico.",
-      "Si la sistólica y la diastólica quedan en grados diferentes, cuenta el más alto.",
-      "Si ya te diagnosticaron presión arterial alta y tomas medicamentos para controlarla, el diagnóstico se mantiene aunque tus mediciones estén por debajo de esos límites.",
-      "Siéntate y descansa al menos 5 minutos. Colócate un tensiómetro electrónico de brazo cuya precisión se haya comprobado y mantén el brazo a la altura del corazón. La guía desaconseja los tensiómetros de mercurio.",
-      "Haz 2 mediciones con 30 a 60 segundos de diferencia y calcula el promedio. Si difieren en más de 10 mmHg, haz una tercera y calcula el promedio de las 3. La primera vez mide la presión en ambos brazos. Después, usa el brazo donde salió la cifra más alta.",
-      "Usa un manguito grande si el contorno de la parte alta del brazo mide más de 32 cm, y uno pequeño si mide menos de 24 cm.",
+      "Si la sistólica y la diastólica quedan en grados diferentes, cuente el más alto.",
+      "Si ya le diagnosticaron presión arterial alta y toma medicamentos para controlarla, el diagnóstico se mantiene aunque sus mediciones estén por debajo de esos límites.",
+      "Siéntese y descanse al menos 5 minutos. Colóquese un tensiómetro electrónico de brazo cuya precisión se haya comprobado y mantenga el brazo a la altura del corazón. La guía desaconseja los tensiómetros de mercurio.",
+      "Haga 2 mediciones con 30 a 60 segundos de diferencia y calcule el promedio. Si difieren en más de 10 mmHg, haga una tercera y calcule el promedio de las 3. La primera vez mida la presión en ambos brazos. Después, use el brazo donde salió la cifra más alta.",
+      "Use un manguito grande si el contorno de la parte alta del brazo mide más de 32 cm, y uno pequeño si mide menos de 24 cm.",
       "Las personas mayores, las personas con diabetes y las personas que suelen sentirse mareadas al ponerse de pie también deben medirse la presión arterial de pie, 1 minuto y 3 minutos después de levantarse.",
-      "Presión baja al ponerse de pie (hipotensión ortostática). En los 3 minutos siguientes a levantarte tras estar sentado o acostado, la presión sistólica baja más de 20 mmHg o la diastólica más de 10 mmHg. Puedes marearte o ver oscuro o borroso al levantarte. Los síntomas ceden al acostarte.",
-      "Si la medición supera 180/120, espera 1 minuto y vuelve a medir. Si sigue por encima y tienes dolor de pecho o espalda, falta de aire, entumecimiento, debilidad, cambios en la visión o dificultad para hablar, llama de inmediato a emergencias. Si no tienes ninguno de esos síntomas, consulta a un médico lo antes posible.",
-      "Una medición baja aislada, sin síntomas, normalmente no es motivo de preocupación. Si tienes síntomas como mareos o náuseas, consulta a un médico y anota cuándo aparecen.",
+      "Presión baja al ponerse de pie (hipotensión ortostática). En los 3 minutos siguientes a levantarse tras estar sentado o acostado, la presión sistólica baja más de 20 mmHg o la diastólica más de 10 mmHg. Puede marearse o ver oscuro o borroso al levantarse. Los síntomas ceden al acostarse.",
+      "Si la medición supera 180/120, espere 1 minuto y vuelva a medir. Si sigue por encima y tiene dolor de pecho o espalda, falta de aire, entumecimiento, debilidad, cambios en la visión o dificultad para hablar, llame de inmediato a emergencias. Si no tiene ninguno de esos síntomas, consulte a un médico lo antes posible.",
+      "Una medición baja aislada, sin síntomas, normalmente no es motivo de preocupación. Si tiene síntomas como mareos o náuseas, consulte a un médico y anote cuándo aparecen.",
       "Las categorías de la Asociación Estadounidense del Corazón (ACC/AHA) usan límites más bajos que los de China. Normal: < 120/80. Elevada: 120–129/< 80. Etapa 1: 130–139 o 80–89. Etapa 2: ≥ 140 o ≥ 90. Los rangos de esta página siguen los criterios de China.",
       "Los objetivos de tratamiento en las directrices de China: para la mayoría de los pacientes, llevar la presión arterial en el consultorio por debajo de 140/90, y aún más por debajo de 130/80 si pueden tolerarla."
     ],
@@ -185,14 +185,14 @@
         "label": "Atletas bien entrenados",
         "range": "40–60 en reposo",
         "feelings": [
-          "Normalmente nada que puedas sentir"
+          "Normalmente nada que pueda sentir"
         ]
       },
       {
         "label": "Frecuencia cardíaca normal en reposo (adultos)",
         "range": "60–100 en reposo",
         "feelings": [
-          "Normalmente nada que puedas sentir"
+          "Normalmente nada que pueda sentir"
         ]
       },
       {
@@ -201,7 +201,7 @@
         "feelings": [
           "Un latido cardíaco muy rápido, que puede aparecer en ráfagas.",
           "Una sensación de aleteo o palpitaciones en el pecho.",
-          "Un pulso fuerte que puedes notar en el cuello.",
+          "Un pulso fuerte que puede notar en el cuello.",
           "Sentirse débil o cansado",
           "Malestar en el pecho",
           "dificultad para respirar",
@@ -213,12 +213,12 @@
       }
     ],
     "notes": [
-      "Descansa al menos 10 minutos antes de medirte el pulso en reposo.",
-      "Busca el pulso en la cara interna de la muñeca, justo debajo de la base del pulgar, o en el hueco blando al lado de la nuez de Adán. Apoya los dedos índice y medio, presiona y cuenta los latidos durante 1 minuto completo. También puedes contarlos durante 30 segundos y multiplicar por 2.",
-      "Siéntate o recuéstate antes de tomarte el pulso en el cuello y presiona solo un lado a la vez. Presionar ambos lados a la vez reduce el flujo de sangre hacia la cabeza.",
+      "Descanse al menos 10 minutos antes de medirse el pulso en reposo.",
+      "Busque el pulso en la cara interna de la muñeca, justo debajo de la base del pulgar, o en el hueco blando al lado de la nuez de Adán. Apoye los dedos índice y medio, presione y cuente los latidos durante 1 minuto completo. También puede contarlos durante 30 segundos y multiplicar por 2.",
+      "Siéntese o recuéstese antes de tomarse el pulso en el cuello y presione solo un lado a la vez. Presionar ambos lados a la vez reduce el flujo de sangre hacia la cabeza.",
       "Su frecuencia cardíaca puede caer por debajo de 60 mientras duerme. Los atletas y las personas que hacen ejercicio con regularidad también pueden tener una frecuencia cardíaca en reposo inferior a 60.",
       "Consulte a un médico si su frecuencia cardíaca en reposo es demasiado rápida o demasiado lenta, o si su pulso es irregular.",
-      "Si tienes dolor, opresión o presión en el pecho, llama de inmediato a emergencias, sin esperar a que el reloj te avise."
+      "Si tiene dolor, opresión o presión en el pecho, llame de inmediato a emergencias, sin esperar a que el reloj le avise."
     ],
     "devices": [
       {
@@ -229,11 +229,11 @@
       {
         "name": "Apple Watch",
         "feature": "App Frecuencia Cardiaca y avisos de frecuencia alta o baja",
-        "notes": "Puede establecer sus propios umbrales de frecuencia cardíaca alto y bajo, y el reloj le avisará cuando su frecuencia cardíaca se mantenga por encima o por debajo de ellos. Necesita Serie 1 o un modelo más nuevo y tener 13 años o más. No recibirás estas alertas mientras el modo de bajo consumo esté activado. Apple Watch no puede detectar un ataque cardíaco."
+        "notes": "Puede establecer sus propios umbrales de frecuencia cardíaca alto y bajo, y el reloj le avisará cuando su frecuencia cardíaca se mantenga por encima o por debajo de ellos. Necesita Serie 1 o un modelo más nuevo y tener 13 años o más. No recibirá estas alertas mientras el modo de bajo consumo esté activado. Apple Watch no puede detectar un ataque cardíaco."
       },
       {
         "name": "Oxímetro de pulso de dedo",
-        "feature": "Muestra tu pulso mientras mide el oxígeno en sangre.",
+        "feature": "Muestra su pulso mientras mide el oxígeno en sangre.",
         "notes": "El número que muestra es el recuento de latidos del pulso."
       }
     ],
@@ -269,7 +269,7 @@
         "label": "Ritmo sinusal (ritmo normal)",
         "range": "Latidos regulares a 50–100 lpm",
         "feelings": [
-          "Normalmente nada que puedas sentir"
+          "Normalmente nada que pueda sentir"
         ]
       },
       {
@@ -304,16 +304,16 @@
     ],
     "notes": [
       "La fibrilación auricular es un problema del ritmo cardíaco que hace que los latidos del corazón sean irregulares. Algunas personas no presentan síntomas y lo descubren durante un chequeo u otra prueba.",
-      "Si tienes latidos rápidos o irregulares y cualquiera de las señales de alarma de arriba, llama de inmediato a emergencias. Evita conducir tú a urgencias.",
+      "Si tiene latidos rápidos o irregulares y cualquiera de las señales de alarma de arriba, llame de inmediato a emergencias. Evite conducir usted mismo a urgencias.",
       "Si cree que puede tener fibrilación auricular o que sus palpitaciones siguen reapareciendo o empeoran, consulte a un médico pronto.",
-      "El tratamiento de la FA a menudo utiliza medicamentos que dificultan la formación de coágulos (anticoagulantes) para reducir el riesgo de coágulos sanguíneos y accidentes cerebrovasculares. Tómalos como te indique tu médico y no los cambies tú mismo.",
+      "El tratamiento de la FA a menudo utiliza medicamentos que dificultan la formación de coágulos (anticoagulantes) para reducir el riesgo de coágulos sanguíneos y accidentes cerebrovasculares. Tómelos como le indique su médico y no los cambie usted mismo.",
       "Las funciones ECG y FA del Apple Watch no pueden detectar un ataque cardíaco, coágulos de sangre o un derrame cerebral."
     ],
     "devices": [
       {
         "name": "Apple Watch",
         "feature": "App ECG (electrocardiograma de una sola derivación)",
-        "notes": "Apoya tu brazo sobre una mesa y toca la Digital Crown con un dedo de la otra mano mientras el reloj registra el ECG durante 30 segundos. El resultado es ritmo sinusal, FA, frecuencia cardíaca alta o baja, o no concluyente; La versión 2 añade «Mala calidad de registro». La versión 2 comprueba la fibrilación auricular a una frecuencia cardíaca de 50 a 150 lpm. Necesita Series 4 o posterior o cualquier Ultra (SE no es compatible) y tener 22 años o más. No puede detectar un ataque cardíaco, coágulos de sangre, un derrame cerebral, presión arterial alta, insuficiencia cardíaca u otros problemas del ritmo cardíaco. Disponible en China continental, donde la página china de Apple lo llama \"software de alerta de FA de ECG móvil\"."
+        "notes": "Apoye su brazo sobre una mesa y toque la Digital Crown con un dedo de la otra mano mientras el reloj registra el ECG durante 30 segundos. El resultado es ritmo sinusal, FA, frecuencia cardíaca alta o baja, o no concluyente; La versión 2 añade «Mala calidad de registro». La versión 2 comprueba la fibrilación auricular a una frecuencia cardíaca de 50 a 150 lpm. Necesita Series 4 o posterior o cualquier Ultra (SE no es compatible) y tener 22 años o más. No puede detectar un ataque cardíaco, coágulos de sangre, un derrame cerebral, presión arterial alta, insuficiencia cardíaca u otros problemas del ritmo cardíaco. Disponible en China continental, donde la página china de Apple lo llama \"software de alerta de FA de ECG móvil\"."
       },
       {
         "name": "Apple Watch",
@@ -332,7 +332,7 @@
         "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
       },
       {
-        "title": "Hacerte un electrocardiograma con la app ECG en el Apple Watch",
+        "title": "Hacerse un electrocardiograma con la app ECG en el Apple Watch",
         "url": "https://support.apple.com/es-es/120278"
       },
       {
@@ -387,7 +387,7 @@
         "label": "Normales",
         "range": "95%–100%",
         "feelings": [
-          "Normalmente nada que puedas sentir"
+          "Normalmente nada que pueda sentir"
         ]
       }
     ],
@@ -399,13 +399,13 @@
     "devices": [
       {
         "name": "Oxímetro de pulso de dedo",
-        "feature": "Mide el oxígeno en sangre y muestra tu pulso al mismo tiempo.",
+        "feature": "Mide el oxígeno en sangre y muestra su pulso al mismo tiempo.",
         "notes": "Las lecturas pueden variar entre un 2% y un 4%. El esmalte de uñas, las uñas artificiales, la piel más oscura, las manos frías y la mala circulación afectan el resultado."
       },
       {
         "name": "Apple Watch",
         "feature": "App Oxígeno en Sangre",
-        "notes": "Necesita Serie 6 o posterior o cualquier Ultra (SE no es compatible) y tener 18 años o más. Para medir, apoye la muñeca con la pantalla hacia arriba y manténgala quieta durante unos 15 segundos. También mide en segundo plano mientras estás quieto. Es posible que no obtenga una lectura cuando hay poco flujo sanguíneo en la piel (por ejemplo, en climas fríos), con algunos tatuajes, cuando se mueve o cuando su frecuencia cardíaca en reposo es superior a 150 lpm. Apple afirma que es sólo para el bienestar general, no para uso médico o autodiagnóstico. En los relojes comprados en EE. UU. después del 18 de enero de 2024 cuyo número de pieza termina en LW/A o LS/A, el oxígeno en sangre se calcula en el iPhone y se muestra solo en la aplicación iPhone Health. Disponible en China continental."
+        "notes": "Necesita Serie 6 o posterior o cualquier Ultra (SE no es compatible) y tener 18 años o más. Para medir, apoye la muñeca con la pantalla hacia arriba y manténgala quieta durante unos 15 segundos. También mide en segundo plano mientras está quieto. Es posible que no obtenga una lectura cuando hay poco flujo sanguíneo en la piel (por ejemplo, en climas fríos), con algunos tatuajes, cuando se mueve o cuando su frecuencia cardíaca en reposo es superior a 150 lpm. Apple afirma que es sólo para el bienestar general, no para uso médico o autodiagnóstico. En los relojes comprados en EE. UU. después del 18 de enero de 2024 cuyo número de pieza termina en LW/A o LS/A, el oxígeno en sangre se calcula en el iPhone y se muestra solo en la aplicación iPhone Health. Disponible en China continental."
       }
     ],
     "sources": [
@@ -447,7 +447,7 @@
         "label": "Normales (orales)",
         "range": "36.3–37.2",
         "feelings": [
-          "Normalmente nada que puedas sentir"
+          "Normalmente nada que pueda sentir"
         ]
       },
       {
@@ -488,9 +488,9 @@
       }
     ],
     "notes": [
-      "La temperatura normal depende de dónde se mide: en la boca 36,3–37,2°C, en el recto 36,5–37,7°C, debajo del brazo 36–37°C. Cuando anotes una temperatura, anota dónde la tomaste.",
+      "La temperatura normal depende de dónde se mide: en la boca 36,3–37,2°C, en el recto 36,5–37,7°C, debajo del brazo 36–37°C. Cuando anote una temperatura, anote dónde la tomó.",
       "La temperatura corporal es más baja entre las 2 y las 6 de la mañana y más alta entre la 1 y las 6 de la tarde. La diferencia no suele superar 1 °C. Sube un poco después de hacer ejercicio o comer, antes de la menstruación y durante el embarazo. Las personas mayores suelen tener una temperatura más baja.",
-      "El NHS considera fiebre a 38°C o más. Es posible que aún tengas fiebre si el termómetro marca menos de 38°C pero sientes calor, frío o escalofríos.",
+      "El NHS considera fiebre a 38°C o más. Es posible que aún tenga fiebre si el termómetro marca menos de 38°C pero siente calor, frío o escalofríos.",
       "Si la fiebre no mejora o empeora después de tratarla en casa, consulte a un médico pronto.",
       "Si cree que alguien tiene hipotermia, llame a los servicios de emergencia o vaya al departamento de emergencias ahora. No conduzca usted mismo."
     ],
@@ -503,7 +503,7 @@
       {
         "name": "Apple Watch",
         "feature": "Temperatura de la muñeca",
-        "notes": "Mide la temperatura de la muñeca mientras duermes. Se necesitan aproximadamente 5 noches para establecer su línea base personal, y después de eso solo muestra los cambios desde la línea base, no una lectura de temperatura. No es un termómetro, no puede tomar una lectura cuando lo desee y no es un dispositivo médico. Necesita Serie 8 o posterior, cualquier Ultra o SE 3 y mayores de 14 años."
+        "notes": "Mide la temperatura de la muñeca mientras duerme. Se necesitan aproximadamente 5 noches para establecer su línea base personal, y después de eso solo muestra los cambios desde la línea base, no una lectura de temperatura. No es un termómetro, no puede tomar una lectura cuando lo desee y no es un dispositivo médico. Necesita Serie 8 o posterior, cualquier Ultra o SE 3 y mayores de 14 años."
       },
       {
         "name": "Apple Watch",
@@ -525,7 +525,7 @@
         "url": "https://www.nhs.uk/symptoms/fever-in-adults/"
       },
       {
-        "title": "Hacer un seguimiento de los cambios de temperatura de la muñeca mientras duermes con el Apple Watch",
+        "title": "Hacer un seguimiento de los cambios de temperatura de la muñeca mientras duerme con el Apple Watch",
         "url": "https://support.apple.com/es-es/102674"
       },
       {
@@ -580,7 +580,7 @@
         "label": "Azúcar normal en sangre en ayunas",
         "range": "En ayunas, de 3.9 a menos de 6.1, y menos de 7.8 a las 2 horas de tomar una bebida con glucosa",
         "feelings": [
-          "Normalmente nada que puedas sentir"
+          "Normalmente nada que pueda sentir"
         ]
       },
       {
@@ -626,7 +626,7 @@
     "devices": [
       {
         "name": "Medidor de glucosa en sangre mediante pinchazo en el dedo",
-        "feature": "Mide el azúcar en sangre en una gota de sangre capilar, para que puedas comprobarlo tú mismo",
+        "feature": "Mide el azúcar en sangre en una gota de sangre capilar, para que pueda comprobarlo usted mismo",
         "notes": "La directriz china aconseja a todas las personas con diabetes que controlen su propio nivel de azúcar en sangre."
       },
       {
@@ -673,7 +673,7 @@
         "label": "Normales",
         "range": "12–20 en reposo",
         "feelings": [
-          "Normalmente nada que puedas sentir"
+          "Normalmente nada que pueda sentir"
         ]
       },
       {
@@ -692,7 +692,7 @@
           "El pecho se contrae con cada respiración.",
           "Fiebre",
           "Respirar requiere esfuerzo",
-          "Nunca antes habías respirado tan rápido",
+          "Nunca antes había respirado tan rápido",
           "Los síntomas empeoran"
         ]
       }
@@ -707,7 +707,7 @@
       {
         "name": "Apple Watch",
         "feature": "Frecuencia respiratoria durante el sueño",
-        "notes": "Registra tu frecuencia respiratoria mientras duermes usando el reloj. Puede ver el rango durante el sueño en Respiratorio en la aplicación Salud del iPhone. Apple afirma que no es para uso médico."
+        "notes": "Registra su frecuencia respiratoria mientras duerme usando el reloj. Puede ver el rango durante el sueño en Respiratorio en la aplicación Salud del iPhone. Apple afirma que no es para uso médico."
       },
       {
         "name": "Apple Watch",
@@ -741,9 +741,9 @@
     "bands": [
       {
         "label": "Compare con su propia línea de base",
-        "range": "No hay un valor normal único. Fíjate en cómo cambian tus valores con el tiempo",
+        "range": "No hay un valor normal único. Fíjese en cómo cambian sus valores con el tiempo",
         "feelings": [
-          "No puedes sentir la VFC en sí"
+          "No puede sentir la VFC en sí"
         ]
       }
     ],
@@ -774,14 +774,14 @@
   },
   "sleep-breathing": {
     "name": "Apnea del sueño",
-    "unit": "IAH, episodios por hora (cuántas veces por hora de sueño dejas de respirar o respiras muy superficialmente)",
+    "unit": "IAH, episodios por hora (cuántas veces por hora de sueño deja de respirar o respira muy superficialmente)",
     "standard": "Los rangos siguen los grados de gravedad de la apnea obstructiva del sueño según el índice de apnea e hipopnea (IAH) del Manual MSD para profesionales.",
     "bands": [
       {
         "label": "Por debajo del nivel para un diagnóstico",
         "range": "IAH < 5",
         "feelings": [
-          "Normalmente nada que puedas sentir"
+          "Normalmente nada que pueda sentir"
         ]
       },
       {
@@ -789,7 +789,7 @@
         "range": "IAH de 5 a menos de 15",
         "feelings": [
           "Ronquidos",
-          "Todavía te sientes inquieto después de despertarte",
+          "Todavía se siente inquieto después de despertarse",
           "Cansado y somnoliento durante el día."
         ]
       },
@@ -830,12 +830,12 @@
       {
         "name": "Prueba casera de apnea del sueño",
         "feature": "Un dispositivo portátil registra la frecuencia cardíaca, el oxígeno en sangre, el esfuerzo respiratorio, la posición del cuerpo y el flujo de aire por la nariz.",
-        "notes": "Conveniente y de bajo costo, pero realmente no puede medir el sueño. Si tienes síntomas y el resultado es negativo, también necesitas una polisomnografía."
+        "notes": "Conveniente y de bajo costo, pero realmente no puede medir el sueño. Si tiene síntomas y el resultado es negativo, también necesita una polisomnografía."
       },
       {
         "name": "Apple Watch",
         "feature": "Notificaciones de apnea del sueño",
-        "notes": "Utiliza el acelerómetro para detectar alteraciones respiratorias durante el sueño y marca cada noche como \"elevada\" o \"no elevada\". Analiza los datos cada 30 días y sugiere una posible apnea del sueño de moderada a grave cuando siguen apareciendo noches elevadas. Es necesario dormir con el reloj puesto al menos 10 noches cada 30 días. No calcula un IAH y no puede diagnosticar. Necesita Serie 9, Ultra 2 o un modelo más nuevo, o SE 3; para personas de 18 años o más que no han sido diagnosticadas. No recibir una notificación no significa que no tengas apnea del sueño. Disponible en China continental, donde la página china de Apple lo llama 'alertas de apnea del sueño'."
+        "notes": "Utiliza el acelerómetro para detectar alteraciones respiratorias durante el sueño y marca cada noche como \"elevada\" o \"no elevada\". Analiza los datos cada 30 días y sugiere una posible apnea del sueño de moderada a grave cuando siguen apareciendo noches elevadas. Es necesario dormir con el reloj puesto al menos 10 noches cada 30 días. No calcula un IAH y no puede diagnosticar. Necesita Serie 9, Ultra 2 o un modelo más nuevo, o SE 3; para personas de 18 años o más que no han sido diagnosticadas. No recibir una notificación no significa que no tenga apnea del sueño. Disponible en China continental, donde la página china de Apple lo llama 'alertas de apnea del sueño'."
       }
     ],
     "sources": [
@@ -871,7 +871,7 @@
         "label": "Peso normal",
         "range": "18.5 ≤ IMC < 24.0",
         "feelings": [
-          "Normalmente nada que puedas sentir"
+          "Normalmente nada que pueda sentir"
         ]
       },
       {
@@ -894,7 +894,7 @@
     ],
     "notes": [
       "El tamaño de la cintura por sí solo puede identificar la obesidad central (grasa extra alrededor del abdomen): una cintura de 90 cm o más para los hombres, o de 85 cm o más para las mujeres. Una cintura de 85 a 90 cm en los hombres o de 80 a 85 cm en las mujeres es obesidad precentral.",
-      "Dónde medir tu cintura: en el costado de tu cuerpo, en la línea recta hacia abajo desde la mitad de la axila, encuentra el punto medio entre la parte inferior de la costilla más baja y la parte superior del hueso de la cadera. Mide recto alrededor de tu cuerpo a esa altura.",
+      "Dónde medir su cintura: en el costado de su cuerpo, en la línea recta hacia abajo desde la mitad de la axila, encuentre el punto medio entre la parte inferior de la costilla más baja y la parte superior del hueso de la cadera. Mida recto alrededor de su cuerpo a esa altura.",
       "Para las personas de 80 años o más, el rango de IMC adecuado es 22,0-26,9 (WS/T 868-2025).",
       "Los niños, adolescentes y mujeres embarazadas tienen sus propios estándares y no deben utilizar las categorías de IMC de adultos.",
       "Los límites del Servicio Nacional de Salud del Reino Unido para chinos y otros asiáticos son: un IMC de 23 a 27,4 es sobrepeso y un IMC de 27,5 o más es obesidad. Las bandas de esta página utilizan el estándar chino."
@@ -903,7 +903,7 @@
       {
         "name": "Báscula",
         "feature": "Mide el peso corporal",
-        "notes": "Divide tu peso por tu altura en metros al cuadrado para obtener tu IMC."
+        "notes": "Divida su peso por su altura en metros al cuadrado para obtener su IMC."
       },
       {
         "name": "Cinta métrica",

@@ -20,8 +20,8 @@ export const pain: Dict['pain'] = {
     legendSource: 'Órgano donde se origina',
     variants: 'Formas comunes',
     hints: {
-      tender: 'Mantén presionado el círculo brillante del modelo o usa el botón Presionar, abajo a la izquierda',
-      rebound: 'Presiona el círculo y suéltalo. Al soltarlo brilla más. Así se muestra el dolor de rebote.',
+      tender: 'Mantenga presionado el círculo brillante del modelo o use el botón Presionar, abajo a la izquierda',
+      rebound: 'Presione el círculo y suéltelo. Al soltarlo brilla más. Así se muestra el dolor de rebote.',
       referred: 'El morado marca el órgano afectado y el naranja indica dónde se siente el dolor',
     },
     mechanism: 'Por qué ocurre',

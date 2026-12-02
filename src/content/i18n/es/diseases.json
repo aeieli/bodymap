@@ -9,7 +9,7 @@
       "La mayoría de la gente no siente nada en absoluto; Sólo un control de la presión arterial lo mostrará.",
       "Algunas personas tienen dolores de cabeza o visión borrosa y, ocasionalmente, dolor en el pecho.",
       "Su presión arterial se considera alta si un trabajador de la salud en una clínica, hospital o farmacia mide 140/90 mmHg o más, o si usted mide 135/85 o más en casa.",
-      "Si tienes más de 40 años y hace más de 5 años que no te controlan la presión arterial, hazlo"
+      "Si tiene más de 40 años y hace más de 5 años que no le controlan la presión arterial, hágalo"
     ],
     "redFlags": [
       "Presión arterial superior a 180/120 mmHg junto con dolor en el pecho, dificultad para respirar o dolor de espalda",
@@ -57,14 +57,14 @@
     ],
     "redFlags": [
       "Le han diagnosticado angina y el dolor en el pecho no cesa después del descanso o los medicamentos (no conduzca hasta el hospital)",
-      "Usando nitroglicerina: la primera dosis no funciona, tomas una segunda dosis 5 minutos después y todavía tienes síntomas 5 minutos después de la segunda dosis",
+      "Usando nitroglicerina: la primera dosis no funciona, usted toma una segunda dosis 5 minutos después y todavía tiene síntomas 5 minutos después de la segunda dosis",
       "Dolor o malestar repentino en el pecho que no desaparece y se siente como opresión, presión, ardor o indigestión.",
       "Dolor en el pecho que se extiende al brazo izquierdo o derecho, al cuello, a la mandíbula, al hombro, a la parte superior del abdomen o a la espalda.",
       "Dolor en el pecho con sudoración, náuseas, aturdimiento o dificultad para respirar.",
       "Le han diagnosticado angina, pero los ataques son peores, más frecuentes o más prolongados que antes, o aparecen mientras está en reposo."
     ],
     "seeDoctorSoon": [
-      "Crees que podrías tener angina",
+      "Cree que podría tener angina",
       "Dolor en el pecho u otros síntomas de angina que aparecen y desaparecen"
     ],
     "sources": [
@@ -107,7 +107,7 @@
       "Aproximadamente un tercio de las personas no siente dolor en el pecho; Las personas mayores pueden sentir principalmente dificultad para respirar y las mujeres suelen tener síntomas menos típicos."
     ],
     "redFlags": [
-      "Dolor en el pecho como una opresión o peso (llama de inmediato a emergencias y evita conducir al hospital)",
+      "Dolor en el pecho como una opresión o peso (llame de inmediato a emergencias y evite conducir al hospital)",
       "Dolor en el pecho que se extiende a los brazos, el cuello o la mandíbula.",
       "Dificultad grave para respirar, con jadeos, sensación de asfixia o imposibilidad de hablar",
       "Labios o piel pálidos, azulados o grises",
@@ -144,9 +144,9 @@
       "chest-tightness": "Algunas personas tienen dolor en el pecho u opresión en el pecho."
     },
     "signs": [
-      "Un latido cardíaco irregular; Tu pulso se siente desigual cuando lo revisas.",
+      "Un latido cardíaco irregular; Su pulso se siente desigual cuando lo revisa.",
       "Palpitaciones: su corazón late con fuerza, se acelera, se acelera o salta latidos, durante unos segundos a unos minutos.",
-      "Tu frecuencia cardíaca puede superar los 100 latidos por minuto.",
+      "Su frecuencia cardíaca puede superar los 100 latidos por minuto.",
       "Cansancio, dificultad para hacer ejercicio, dificultad para respirar, mareos o sensación de desmayo",
       "Algunas personas tienen dolor en el pecho u opresión en el pecho; otros no notan nada en absoluto"
     ],
@@ -156,7 +156,7 @@
       "Latidos rápidos o irregulares con dolor de cabeza intenso, debilidad o entumecimiento en un lado de la cara o el cuerpo, visión borrosa o pérdida de la vista, confusión o dificultad para hablar (posible accidente cerebrovascular)"
     ],
     "seeDoctorSoon": [
-      "Crees que podrías tener fibrilación auricular",
+      "Cree que podría tener fibrilación auricular",
       "Palpitaciones que siguen reapareciendo o empeoran.",
       "Le han diagnosticado fibrilación auricular pero sus síntomas no han mejorado con el tratamiento"
     ],
@@ -247,14 +247,14 @@
     "name": "Resfriado común (catarro, infección de las vías respiratorias altas)",
     "symptomNotes": {
       "sore-throat": "Dolor de garganta y su voz puede volverse ronca.",
-      "fever": "Es posible que tengas fiebre",
+      "fever": "Es posible que tenga fiebre",
       "smell-taste-loss": "Puede perder el sentido del gusto o del olfato."
     },
     "signs": [
       "Nariz tapada o que moquea, estornudos, dolor de garganta, voz ronca, tos",
       "Los síntomas aparecen gradualmente en 2 o 3 días y afectan principalmente a la nariz y la garganta.",
       "Es posible que tenga fiebre, dolor muscular, pérdida del gusto o del olfato y sensación de presión en los oídos y la cara.",
-      "Generalmente mejora en 1 a 2 semanas; La gripe aparece rápidamente (en cuestión de horas) y te hace sentir demasiado mal para continuar con normalidad."
+      "Generalmente mejora en 1 a 2 semanas; La gripe aparece rápidamente (en cuestión de horas) y lo hace sentir demasiado mal para continuar con normalidad."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -299,7 +299,7 @@
       "Dificultad grave para respirar: asfixia, jadeo o incapacidad para hablar.",
       "Piel, labios o lengua pálidos, azules o con manchas.",
       "Toser sangre",
-      "Confusión repentina, como no saber dónde estás.",
+      "Confusión repentina, como no saber dónde está.",
       "Un bebé que no se puede despertar o está flácido"
     ],
     "seeDoctorSoon": [
@@ -335,9 +335,9 @@
       "Generalmente comienza en la niñez, pero puede comenzar a cualquier edad."
     ],
     "redFlags": [
-      "Empeoras en cualquier momento durante un ataque de asma",
-      "No mejoras después de usar el máximo de dosis del inhalador de alivio para un ataque (inhalador azul de alivio: 1 inhalación cada 30 a 60 segundos, hasta 10 inhalaciones. También puedes seguir el plan de acción para el asma que te dio tu médico)",
-      "Tienes un ataque de asma y no llevas contigo el inhalador"
+      "Empeora en cualquier momento durante un ataque de asma",
+      "No mejora después de usar el máximo de dosis del inhalador de alivio para un ataque (inhalador azul de alivio: 1 inhalación cada 30 a 60 segundos, hasta 10 inhalaciones. También puede seguir el plan de acción para el asma que le dio su médico)",
+      "Tiene un ataque de asma y no lleva consigo el inhalador"
     ],
     "seeDoctorSoon": [
       "Después de un ataque de asma, consulte a un médico dentro de los 2 días siguientes, incluso si se siente mejor.",
@@ -366,7 +366,7 @@
       "cough": "Tos con flema que no desaparece."
     },
     "signs": [
-      "Te falta el aire durante o después de una actividad, como caminar cuesta arriba. Ahora te dejan sin aire cosas que antes hacías con facilidad.",
+      "Le falta el aire durante o después de una actividad, como caminar cuesta arriba. Ahora le dejan sin aire cosas que antes hacía con facilidad.",
       "Tos con flema que no desaparece e infecciones respiratorias repetidas.",
       "Los síntomas aparecen lentamente y empeoran a lo largo de muchos años.",
       "Más común en personas que fuman o solían fumar, y en personas que han inhalado polvo, vapores o sustancias químicas en el trabajo durante muchos años.",
@@ -375,7 +375,7 @@
     "redFlags": [
       "Dificultad grave para respirar: jadeos, asfixia o incapacidad para hablar.",
       "Labios o piel muy pálida, azul o gris.",
-      "Confusión repentina, como no saber dónde estás."
+      "Confusión repentina, como no saber dónde está."
     ],
     "seeDoctorSoon": [
       "Más sin aliento de lo habitual",
@@ -418,7 +418,7 @@
     "seeDoctorSoon": [
       "Pérdida de apetito o sensación de saciedad después de comer muy poco.",
       "Bajar de peso sin intentarlo",
-      "Un bulto que puedes sentir en tu vientre.",
+      "Un bulto que puede sentir en su vientre.",
       "Dolor al tragar o dificultad para tragar.",
       "Vomitando una y otra vez."
     ],
@@ -441,12 +441,12 @@
     "name": "Úlcera péptica (úlcera de estómago o duodenal)",
     "symptomNotes": {
       "epigastric-pain": "Un dolor ardiente, sordo o punzante; con úlcera duodenal a menudo duele con el estómago vacío y se alivia después de comer o tomar un antiácido",
-      "poor-sleep": "El dolor puede despertarte por la noche.",
+      "poor-sleep": "El dolor puede despertarlo por la noche.",
       "gi-bleeding": "Vomitar sangre o evacuar heces negras necesita atención médica de inmediato."
     },
     "signs": [
       "Dolor en la parte superior del vientre, justo debajo del esternón; puede arder, ser sordo o roer y, a veces, se siente como hambre",
-      "Una úlcera duodenal suele empezar a doler alrededor de las 10 de la mañana y puede despertarte por la noche; La leche, los alimentos o los antiácidos lo alivian, pero el dolor vuelve 2 o 3 horas después.",
+      "Una úlcera duodenal suele empezar a doler alrededor de las 10 de la mañana y puede despertarlo por la noche; La leche, los alimentos o los antiácidos lo alivian, pero el dolor vuelve 2 o 3 horas después.",
       "También puede haber indigestión, acidez de estómago, hinchazón, náuseas o vómitos.",
       "Causas comunes: infección por la bacteria H. pylori y, a menudo, tomar analgésicos como el ibuprofeno; fumar y la edad avanzada también aumentan el riesgo"
     ],
@@ -454,14 +454,14 @@
       "Vómitos con sangre de color rojo brillante o vómitos que parecen restos de café molido.",
       "Sangre en las heces o heces negras, pegajosas y con muy mal olor.",
       "Dolor de vientre severo",
-      "Te duele mucho el vientre al tocarlo.",
+      "Le duele mucho el vientre al tocarlo.",
       "Dolor en el pecho que comienza repentinamente"
     ],
     "seeDoctorSoon": [
       "Dolor de vientre que sigue empeorando o no desaparece",
       "Pérdida de apetito o sensación de saciedad después de comer muy poco.",
       "Bajar de peso sin intentarlo",
-      "Un bulto que puedes sentir en tu vientre.",
+      "Un bulto que puede sentir en su vientre.",
       "Dolor al tragar o dificultad para tragar.",
       "Vomitando una y otra vez.",
       "Sentirse cansado todo el tiempo"
@@ -486,8 +486,8 @@
     "symptomNotes": {
       "periumbilical-pain": "El dolor suele comenzar alrededor del ombligo.",
       "rlq-pain": "Después de unas horas se desplaza hacia la parte inferior derecha del abdomen y empeora; duele más cuando se libera la presión",
-      "diarrhea": "También puedes tener diarrea.",
-      "constipation": "También puedes estar estreñido",
+      "diarrhea": "También puede tener diarrea.",
+      "constipation": "También puede estar estreñido",
       "confusion": "Las personas mayores pueden sentirse confundidas repentinamente"
     },
     "signs": [
@@ -626,7 +626,7 @@
     "redFlags": [],
     "seeDoctorSoon": [
       "Los síntomas siguen empeorando",
-      "La comida se siente atascada en la garganta cuando la tragas.",
+      "La comida se siente atascada en la garganta cuando la traga.",
       "Vomitar a menudo",
       "Bajar de peso sin motivo conocido"
     ],
@@ -654,7 +654,7 @@
     },
     "signs": [
       "Dolor de vientre o calambres, generalmente en la parte inferior del abdomen, peor después de comer y mejor después de defecar.",
-      "Hinchazón: tu vientre se siente hinchado e incómodamente lleno.",
+      "Hinchazón: su vientre se siente hinchado e incómodamente lleno.",
       "Diarrea (heces acuosas y necesidad de defecar repentinamente) o estreñimiento (esfuerzo y sensación de que no ha vaciado completamente los intestinos); los síntomas van y vienen",
       "También puede haber muchos gases, mucosidad en las heces, cansancio, náuseas o dolor de espalda.",
       "El alcohol, la cafeína, los alimentos picantes o grasos, el estrés y la ansiedad pueden desencadenar un brote"
@@ -779,7 +779,7 @@
     "signs": [
       "El dolor suele aparecer en las nalgas y en la parte posterior de una pierna, llegando a menudo al pie y a los dedos de los pies.",
       "El dolor que recorre la parte posterior de la pierna suele ser agudo o ardiente.",
-      "Puedes notar entumecimiento, hormigueo o debilidad en la pierna o el pie.",
+      "Puede notar entumecimiento, hormigueo o debilidad en la pierna o el pie.",
       "Moverse, estornudar o toser puede hacer que duela más",
       "A menudo viene con dolor lumbar; generalmente causado por un disco en la parte inferior de la columna que sobresale y presiona o frota el nervio ciático"
     ],
@@ -822,7 +822,7 @@
       "neck-pain": "Dolor o rigidez de cuello y hombros que aparece y desaparece",
       "headache": "Dolores de cabeza que a menudo comienzan en la parte posterior del cuello.",
       "arm-hand-pain": "Dolor en un brazo",
-      "numbness": "Hormigueo en un brazo. Si te pasa, consulta pronto a un médico.",
+      "numbness": "Hormigueo en un brazo. Si le pasa, consulte pronto a un médico.",
       "upper-back-pain": "Dolor entre los omóplatos."
     },
     "signs": [
@@ -864,7 +864,7 @@
     "symptomNotes": {
       "shoulder-pain": "Puede ser peor por la noche",
       "stiffness": "El hombro está rígido y difícil de levantar.",
-      "poor-sleep": "El dolor de hombro perturba tu sueño"
+      "poor-sleep": "El dolor de hombro perturba su sueño"
     },
     "signs": [
       "Dolor de hombro que puede empeorar por la noche y perturbar el sueño.",
@@ -944,7 +944,7 @@
     "signs": [
       "Dolor repentino e intenso en las articulaciones, con mayor frecuencia en la base del dedo gordo del pie, pero también puede aparecer en el pie, el tobillo, la rodilla, la mano, la muñeca o el codo.",
       "A menudo comienza por la noche y el dolor sigue empeorando.",
-      "La articulación está roja, hinchada y caliente, y duele más cuando la mueves o algo la toca.",
+      "La articulación está roja, hinchada y caliente, y duele más cuando la mueve o algo la toca.",
       "Sin tratamiento, un ataque suele durar de 1 a 2 semanas.",
       "Una enfermedad con fiebre, beber demasiado alcohol, comer en exceso, deshidratación, una lesión en las articulaciones y algunos medicamentos pueden desencadenar un ataque."
     ],
@@ -953,7 +953,7 @@
       "Temperatura superior a 38,3°C, escalofríos o síntomas graves como debilidad, vómitos, sarpullido o dificultad para respirar."
     ],
     "seeDoctorSoon": [
-      "Tienes síntomas de gota por primera vez."
+      "Tiene síntomas de gota por primera vez."
     ],
     "sources": [
       {
@@ -990,7 +990,7 @@
     "seeDoctorSoon": [
       "No mejora después de 2 semanas de tratarlo usted mismo",
       "Hormigueo o pérdida de sensibilidad en el pie.",
-      "Dolor de pies cuando tienes diabetes."
+      "Dolor de pies cuando tiene diabetes."
     ],
     "sources": [
       {
@@ -1238,7 +1238,7 @@
       "Un lado de la cara cae y la persona no puede sonreír.",
       "La persona no puede levantar ambos brazos y mantenerlos ahí.",
       "Habla arrastrada o confusa",
-      "Señales de un accidente cerebrovascular en cualquier momento de las últimas 24 horas. Llama a emergencias aunque ya hayan desaparecido",
+      "Señales de un accidente cerebrovascular en cualquier momento de las últimas 24 horas. Llame a emergencias aunque ya hayan desaparecido",
       "Pérdida repentina del equilibrio o dificultad para mantenerse de pie o caminar con estabilidad"
     ],
     "seeDoctorSoon": [],
@@ -1307,7 +1307,7 @@
     "seeDoctorSoon": [
       "Consulte a un médico pronto si cree que tiene culebrilla; El medicamento antiviral funciona mejor cuando se comienza a administrar dentro de los 3 días posteriores a la aparición de la erupción y es posible que no funcione después de 3 días.",
       "La erupción está en el ojo o la nariz, o su visión cambia",
-      "Estás embarazada; está amamantando y la erupción está en su seno; su sistema inmunológico está gravemente debilitado, por ejemplo por la quimioterapia; o tienes 17 años o menos"
+      "Está embarazada; está amamantando y la erupción está en su seno; su sistema inmunológico está gravemente debilitado, por ejemplo por la quimioterapia; o tiene 17 años o menos"
     ],
     "sources": [
       {
@@ -1395,7 +1395,7 @@
       "vertigo": "Giros repentinos cuando se da vuelta, gira la cabeza, se agacha o mira hacia arriba, que duran de unos segundos a unos minutos cada vez."
     },
     "signs": [
-      "Una sensación repentina de que usted o todo lo que le rodea está dando vueltas; en los casos malos no puedes mantenerte firme",
+      "Una sensación repentina de que usted o todo lo que le rodea está dando vueltas; en los casos malos no puede mantenerse firme",
       "Provocado por un cambio en la posición de la cabeza, como girar la cabeza sobre la almohada al despertar, darse vuelta en la cama, agacharse o inclinar la cabeza hacia atrás para alcanzar algo alto.",
       "Cada episodio dura sólo unos segundos a unos minutos.",
       "Puede venir con náuseas o vómitos; No causa pérdida de audición ni zumbidos en los oídos.",
@@ -1711,7 +1711,7 @@
       "El glaucoma crónico generalmente no causa síntomas y se detecta principalmente durante un examen ocular de rutina."
     ],
     "redFlags": [
-      "Dolor ocular repentino, ojos rojos, visión borrosa, anillos de arcoíris alrededor de las luces, dolor de cabeza o náuseas y vómitos; no conduzcas hasta el hospital"
+      "Dolor ocular repentino, ojos rojos, visión borrosa, anillos de arcoíris alrededor de las luces, dolor de cabeza o náuseas y vómitos; no conduzca hasta el hospital"
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -1816,7 +1816,7 @@
     "redFlags": [],
     "seeDoctorSoon": [
       "Su respiración se detiene y comienza durante el sueño, o emite jadeos o ruidos de asfixia (es útil traer a la cita a alguien que lo haya visto dormir)",
-      "Siempre tienes mucho sueño durante el día."
+      "Siempre tiene mucho sueño durante el día."
     ],
     "sources": [
       {
@@ -1935,7 +1935,7 @@
     "seeDoctorSoon": [
       "Una caída o lesión reciente y el dolor no mejora",
       "Dolor de espalda que no mejora después de algunas semanas.",
-      "Tu columna se ha vuelto curvada, tu postura encorvada o te has acortado."
+      "Su columna se ha vuelto curvada, su postura encorvada o se ha acortado."
     ],
     "sources": [
       {
@@ -2041,7 +2041,7 @@
     "redFlags": [],
     "seeDoctorSoon": [
       "No mejora después de unas semanas de cuidados domiciliarios.",
-      "El dolor afecta tu vida diaria.",
+      "El dolor afecta su vida diaria.",
       "Temperatura alta junto con dolor en el coxis y dolor en algún otro lugar, como el abdomen o la espalda baja."
     ],
     "sources": [
@@ -2059,7 +2059,7 @@
     "name": "Embolia pulmonar",
     "symptomNotes": {
       "shortness-of-breath": "Dificultad repentina para respirar",
-      "chest-pain": "Peor cuando respiras",
+      "chest-pain": "Peor cuando respira",
       "upper-back-pain": "Dolor de espalda superior",
       "cough": "Toser sangre",
       "palpitations": "Un latido muy rápido",
@@ -2107,11 +2107,11 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Te sientes muy mal",
+      "Se siente muy mal",
       "Los síntomas empeoran rápidamente",
       "No comienza a mejorar 12 a 24 horas después de tratarlo en casa.",
       "No empezar a mejorar 48 horas después de comenzar con los antibióticos",
-      "Tienes mastitis y no estás amamantando."
+      "Tiene mastitis y no está amamantando."
     ],
     "sources": [
       {
@@ -2199,7 +2199,7 @@
       "nausea-vomiting": "El vómito generalmente cesa en 1 o 2 días.",
       "periumbilical-pain": "Dolor de barriga",
       "epigastric-pain": "Dolor de barriga",
-      "thirst": "La diarrea y los vómitos pueden deshidratarte: sed y orinar menos"
+      "thirst": "La diarrea y los vómitos pueden deshidratarlo: sed y orinar menos"
     },
     "signs": [
       "Generalmente causado por un virus estomacal o por alimentos que no eran seguros para comer",
@@ -2212,7 +2212,7 @@
     "redFlags": [
       "Vómitos con sangre o vómitos que parecen restos de café molido.",
       "Vómito verde",
-      "Es posible que hayas tragado algo venenoso.",
+      "Es posible que haya tragado algo venenoso.",
       "Rigidez en el cuello y dolor al mirar luces brillantes.",
       "Un dolor de cabeza intenso y repentino",
       "Un dolor de barriga intenso y repentino.",
@@ -2221,7 +2221,7 @@
       "Confusión o no responder como de costumbre"
     ],
     "seeDoctorSoon": [
-      "Sigues vomitando y no puedes retener líquidos.",
+      "Sigue vomitando y no puede retener líquidos.",
       "Diarrea con sangre o sangrado del fondo.",
       "Diarrea durante más de 7 días o vómitos durante más de 2 días.",
       "Signos de deshidratación que persisten después del uso de sobres de rehidratación oral",
@@ -2270,7 +2270,7 @@
     "seeDoctorSoon": [
       "No mejora con el tratamiento o está estreñido regularmente",
       "Hinchado regularmente",
-      "Sangre en tu caca",
+      "Sangre en su caca",
       "Bajar de peso sin intentarlo",
       "Estreñido y cansado todo el tiempo.",
       "Un medicamento que usted toma lo está causando, como un analgésico opioide.",
@@ -2315,7 +2315,7 @@
       "Confusión, piel pálida o con manchas, temperatura muy alta o baja o respiración rápida (posible sepsis)"
     ],
     "seeDoctorSoon": [
-      "Sangre o moco en tu caca",
+      "Sangre o moco en su caca",
       "Dolor de barriga que empeora o no desaparece",
       "Temperatura alta o sensación de calor y frío con escalofríos.",
       "Vómitos repetidos y no puede retener líquidos.",
@@ -2360,7 +2360,7 @@
       "Dolor intenso en la parte superior izquierda del abdomen o detrás de las costillas izquierdas después de una lesión en el abdomen, incluso si la lesión fue hace días o semanas.",
       "Dolor en la punta del hombro izquierdo o en el lado izquierdo del pecho con dolor en la parte superior izquierda del abdomen o una lesión reciente en el abdomen.",
       "Mareos, latidos cardíacos rápidos, piel pálida, sensación de desmayo o confusión después de una lesión en el abdomen.",
-      "Dolor repentino en la parte alta izquierda del abdomen si tienes el bazo agrandado, por ejemplo, por mononucleosis"
+      "Dolor repentino en la parte alta izquierda del abdomen si tiene el bazo agrandado, por ejemplo, por mononucleosis"
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -2396,7 +2396,7 @@
       "Se llama funcional cuando pruebas como una endoscopia no encuentran úlcera, inflamación u otra causa; es un problema con la forma en que el intestino y el cerebro trabajan juntos",
       "En qué se diferencia de la gastritis y las úlceras de estómago: aquellas muestran un revestimiento del estómago inflamado o una úlcera en la endoscopia, a menudo causada por H. pylori o por analgésicos como el ibuprofeno; en la dispepsia funcional estas pruebas no encuentran nada",
       "Cosas que pueden desencadenar los síntomas: café, alcohol, chocolate, alimentos grasos o picantes, ansiedad o depresión y analgésicos como el ibuprofeno o la aspirina.",
-      "La indigestión es más probable si tienes sobrepeso, fumas o estás embarazada."
+      "La indigestión es más probable si tiene sobrepeso, fuma o está embarazada."
     ],
     "redFlags": [
       "Dolor en el pecho, mandíbula, cuello o brazo.",
@@ -2456,8 +2456,8 @@
     "redFlags": [],
     "seeDoctorSoon": [
       "Síntomas de hepatitis durante el embarazo.",
-      "Síntomas de hepatitis cuando tienes más de 60 años",
-      "Ya tienes una afección hepática.",
+      "Síntomas de hepatitis cuando tiene más de 60 años",
+      "Ya tiene una afección hepática.",
       "Ha estado recientemente en un país donde la hepatitis A es común o ha estado en contacto cercano con alguien que la tiene.",
       "Es posible que haya estado expuesto a la hepatitis B, por ejemplo, a través de relaciones sexuales sin condón o al compartir agujas."
     ],
@@ -2534,7 +2534,7 @@
     },
     "signs": [
       "El testículo se tuerce, provocando un dolor intenso y repentino en un testículo.",
-      "Junto con el dolor de testículo puedes tener náuseas, vómitos o dolor abdominal.",
+      "Junto con el dolor de testículo puede tener náuseas, vómitos o dolor abdominal.",
       "El dolor testicular que dura más de 1 hora o que no desaparece con el reposo debe tratarse como una posible torsión.",
       "Sin un tratamiento rápido el testículo puede perderse, así que acuda al hospital lo antes posible."
     ],
@@ -2544,7 +2544,7 @@
       "Dolor de testículo que dura más de 1 hora o sigue en reposo"
     ],
     "seeDoctorSoon": [
-      "Dolor o malestar en un testículo que te preocupa",
+      "Dolor o malestar en un testículo que le preocupa",
       "Un testículo hinchado, un bulto o un cambio en la forma o sensación",
       "Un testículo más grande que el otro."
     ],
@@ -2577,7 +2577,7 @@
     "signs": [
       "Dolor intenso, agudo, ardiente o punzante en un lado de la cabeza, alrededor del ojo.",
       "Los ataques comienzan y cesan rápidamente sin previo aviso y duran entre 15 minutos y 3 horas.",
-      "El dolor te inquieta, por lo que quizás quieras caminar.",
+      "El dolor lo inquieta, por lo que quizás quiera caminar.",
       "Del mismo lado del dolor: ojo enrojecido y lloroso, párpado caído e hinchado, pupila más pequeña, cara sudorosa y nariz tapada o que moquea.",
       "Los ataques pueden ocurrir varias veces al día durante semanas o meses, a menudo en la misma época del año o a la misma hora del día; los intervalos entre estos períodos pueden durar de semanas a años, o puede que no haya ningún intervalo",
       "Más común en hombres de entre 30 y 40 años y en personas con un pariente cercano que los padece; fumar, el alcohol, los olores fuertes como perfume, pintura o gasolina y el ejercicio pueden desencadenar un ataque",
@@ -2671,13 +2671,13 @@
       "El dolor suele aparecer en la ingle o en la parte externa de la cadera y puede extenderse hasta el muslo, las nalgas o la rodilla.",
       "Por lo general, comienza lentamente y empeora con el tiempo; duele más al caminar o moverse, y luego puede doler en reposo y por la noche",
       "La cadera está rígida después de estar sentado por un tiempo o al despertar, por lo que ponerse zapatos y calcetines o entrar y salir de un automóvil se vuelve difícil.",
-      "La cadera puede rechinar o trabarse cuando se mueve; se mueve menos que antes y es posible que cojees",
+      "La cadera puede rechinar o trabarse cuando se mueve; se mueve menos que antes y es posible que cojee",
       "Los síntomas van y vienen y pueden cambiar según su nivel de actividad y el clima.",
       "Más común a partir de los 50 años; Es más probable si tiene sobrepeso, se ha lesionado la cadera anteriormente, tiene familiares con esta enfermedad o nació con una articulación de la cadera mal formada (displasia de cadera)."
     ],
     "redFlags": [
       "Dolor intenso en la cadera después de una caída o lesión.",
-      "No puedes caminar ni poner peso en tu pierna.",
+      "No puede caminar ni poner peso en su pierna.",
       "Hormigueo o pérdida de sensibilidad en la cadera o la pierna después de una lesión",
       "Dolor de cadera con temperatura alta, sensación de calor y escalofríos o malestar general"
     ],
@@ -2730,7 +2730,7 @@
     ],
     "redFlags": [
       "Dolor intenso en la cadera después de una caída o lesión.",
-      "No puedes caminar ni poner peso en tu pierna.",
+      "No puede caminar ni poner peso en su pierna.",
       "Hormigueo o pérdida de sensibilidad en la cadera o la pierna después de una lesión",
       "Dolor de cadera con temperatura alta o sensación de calor, frío o escalofríos."
     ],
@@ -2777,7 +2777,7 @@
     "signs": [
       "Dolor en el tendón grueso en la parte posterior del tobillo (el tendón de Aquiles), generalmente de 2 a 6 cm por encima del talón, o donde el tendón se une al hueso del talón.",
       "Suele aparecer de forma gradual; la parte posterior del talón duele y está rígida en los primeros pasos después de levantarse o después de descansar",
-      "El tendón puede sentirse caliente y sensible y puede verse hinchado o engrosado; Puede hacer clic cuando mueves el tobillo.",
+      "El tendón puede sentirse caliente y sensible y puede verse hinchado o engrosado; Puede hacer clic cuando mueve el tobillo.",
       "Algunas personas sienten dolor durante el ejercicio, otras después o al caminar y cargar peso.",
       "Más común entre los 30 y 50 años, y más común en hombres; Es más probable después de un aumento repentino de la actividad y con sobrepeso, diabetes, artritis inflamatoria como la artritis reumatoide, tabletas de esteroides a largo plazo, algunos antibióticos de fluoroquinolona, tabaquismo o zapatos duros y muy planos.",
       "La mayoría de las personas mejoran dentro de los 6 meses siguientes a seguir los consejos; algunos tardan hasta un año"
@@ -2788,9 +2788,9 @@
     ],
     "seeDoctorSoon": [
       "Hinchazón y hematomas en la pantorrilla y el tobillo.",
-      "El dolor te causa sensación de desmayo, mareo o náuseas.",
+      "El dolor le causa sensación de desmayo, mareo o náuseas.",
       "No mejora después de 2 semanas de tratamiento en el hogar o empeora",
-      "Hormigueo o entumecimiento en el pie; o dolor en el talón cuando tienes diabetes"
+      "Hormigueo o entumecimiento en el pie; o dolor en el talón cuando tiene diabetes"
     ],
     "sources": [
       {
@@ -2821,7 +2821,7 @@
       "knee-pain": "Dolor u opresión en la rodilla, con un bulto suave detrás de la rodilla"
     },
     "signs": [
-      "Un bulto suave y lleno de líquido detrás de la rodilla, más fácil de ver cuando estás de pie.",
+      "Un bulto suave y lleno de líquido detrás de la rodilla, más fácil de ver cuando está de pie.",
       "Dolor, opresión, rigidez o dolor en las rodillas o piernas; la rodilla es difícil de doblar y puede hacer clic; peor después de caminar",
       "En los adultos suele venir de otro problema de rodilla, como una lesión en la rodilla, artrosis, artritis reumatoide o gota; más común entre 35 y 70 años",
       "Si el quiste estalla, el dolor y la hinchazón en las piernas son peores de lo habitual durante algunas semanas. Dolor e hinchazón repentinos y peores en la pantorrilla, con piel enrojecida o más oscura que se siente caliente, se parece mucho a un coágulo de sangre en la pierna (trombosis venosa profunda); Sólo un médico puede diferenciarlos.",
@@ -2835,7 +2835,7 @@
       "Hinchazón, moretones y piel caliente en la pierna.",
       "Piel roja o más oscura en la pierna (más difícil de ver en piel marrón o negra)",
       "Hinchazón en la pierna que se vuelve más dura o más suave.",
-      "Un bulto en cualquier parte de tu cuerpo y no sabes qué es"
+      "Un bulto en cualquier parte de su cuerpo y no sabe qué es"
     ],
     "sources": [
       {
@@ -2863,7 +2863,7 @@
       "La parte posterior del muslo está sensible y aparecen hinchazón y hematomas a las pocas horas.",
       "Es difícil pararse o caminar con la pierna lesionada.",
       "Las lesiones leves mejoran en unos pocos días; los malos tardan semanas o meses, y varios meses después de la cirugía",
-      "Lo más probable es que no estés en forma, tengas los músculos cansados o te saltes el calentamiento."
+      "Lo más probable es que no esté en forma, tenga los músculos cansados o se salte el calentamiento."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -2897,13 +2897,13 @@
     "signs": [
       "Dolor en la parte delantera de la parte inferior de la pierna (la espinilla), que es sensible al tacto.",
       "Por lo general, sigue a ejercicios como correr o saltar, cuando se ejerce demasiada presión sobre la pierna.",
-      "Más probable cuando empiezas a hacer ejercicio después de un descanso, corres o saltas en terreno duro, o corres con mala técnica.",
+      "Más probable cuando empieza a hacer ejercicio después de un descanso, corre o salta en terreno duro, o corre con mala técnica.",
       "Por lo general, mejora en unas pocas semanas; cambie a ejercicios suaves como natación o yoga mientras se cura, luego vuelva a aumentar lentamente"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "El dolor es severo",
-      "Te has lastimado la espinilla",
+      "Se ha lastimado la espinilla",
       "El dolor empeora o no mejora después de intentarlo usted mismo."
     ],
     "sources": [
@@ -2994,8 +2994,8 @@
       "Temperatura muy alta, o sensación de calor, frío o escalofríos.",
       "Un latido cardíaco rápido o respiración rápida.",
       "Manchas moradas en la piel (más difíciles de ver en pieles morenas o negras)",
-      "Mareo o sensación de que te vas a desmayar",
-      "Confusión o no saber dónde estás",
+      "Mareo o sensación de que se va a desmayar",
+      "Confusión o no saber dónde está",
       "Piel fría, húmeda o pálida",
       "No responder o desmayarse"
     ],

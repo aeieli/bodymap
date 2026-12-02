@@ -74,22 +74,22 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   const tests = disease.exams.filter((id) => id !== 'physical-exam').map((id) => name(exams.get(id)!));
   const facts = disease.signs.map((sign) => sentence(firstSentence(sign)));
   const emergency = disease.urgency === 'emergency';
-  const action = ' Busca atención de urgencia de inmediato.';
+  const action = ' Busque atención de urgencia de inmediato.';
   const leads = [
     ...examples(signs, 3).map((signs) => `${brief}: síntomas como ${signs}.`),
-    `${brief}. Conoce los síntomas y cómo se investiga la causa.`,
+    `${brief}. Conozca los síntomas y cómo se investiga la causa.`,
   ].map((lead) => emergency ? lead + action : lead);
   const checks = examples(tests, 2).map((tests) => `Pueden pedir pruebas como ${tests}.`);
   return describe(leads, ...(emergency ? [facts, checks] : [checks, facts, [
     ...(disease.departments.some((id) => id !== 'emergency')
-      ? [`Consulta en ${departmentList(disease.departments.filter((id) => id !== 'emergency'))}.`]
+      ? [`Consulte en ${departmentList(disease.departments.filter((id) => id !== 'emergency'))}.`]
       : []),
   ]]), [
-    'Revisa también las señales de alarma.',
-    'Conoce cuándo buscar atención médica.',
-    'Mira dónde aparecen los síntomas.',
-    'Consulta las señales de alarma y cuándo es necesario buscar atención médica.',
-  ], ['Mira en qué zonas del cuerpo aparecen los síntomas.']);
+    'Revise también las señales de alarma.',
+    'Conozca cuándo buscar atención médica.',
+    'Mire dónde aparecen los síntomas.',
+    'Consulte las señales de alarma y cuándo es necesario buscar atención médica.',
+  ], ['Mire en qué zonas del cuerpo aparecen los síntomas.']);
 }
 
 const painLeads: Partial<Record<string, string>> = {
@@ -107,29 +107,29 @@ function painTitle(pain: PainType): string {
 function painDescription(pain: PainType, diseases: readonly string[]): string {
   return describe([
     painLeads[pain.id] ?? sentence(firstSentence(pain.definition)),
-    `${pain.name}. Descubre qué se siente y en qué parte del cuerpo puede aparecer este tipo de dolor.`,
+    `${pain.name}. Descubra qué se siente y en qué parte del cuerpo puede aparecer este tipo de dolor.`,
   ], diseases.length ? [`Puede aparecer con problemas como ${lower(diseases[0]!)}.`] : [], [
-    'Mira cómo se manifiesta en un cuerpo en 3D.',
-    'Explóralo en un cuerpo en 3D.',
-  ], ['Compáralo con otros tipos de dolor.']);
+    'Mire cómo se manifiesta en un cuerpo en 3D.',
+    'Explórelo en un cuerpo en 3D.',
+  ], ['Compárelo con otros tipos de dolor.']);
 }
 
 const vitalTopics: Partial<Record<string, { title: string; lead: string }>> = {
   'blood-pressure': {
     title: 'Presión arterial: valores normales, altos y bajos',
-    lead: 'Consulta qué valores de presión arterial se consideran normales, altos o bajos.',
+    lead: 'Consulte qué valores de presión arterial se consideran normales, altos o bajos.',
   },
   'heart-rhythm': {
     title: 'Ritmo cardíaco irregular y fibrilación auricular',
-    lead: 'Descubre cómo se siente la fibrilación auricular y qué dispositivos ayudan a detectar un ritmo irregular.',
+    lead: 'Descubra cómo se siente la fibrilación auricular y qué dispositivos ayudan a detectar un ritmo irregular.',
   },
   'sleep-breathing': {
     title: 'Apnea del sueño: ¿qué significan los grados de gravedad?',
-    lead: 'Descubre cómo se mide la gravedad de la apnea del sueño y qué síntomas pueden aparecer de noche o durante el día.',
+    lead: 'Descubra cómo se mide la gravedad de la apnea del sueño y qué síntomas pueden aparecer de noche o durante el día.',
   },
   'body-weight': {
     title: 'Peso corporal e IMC: valores y qué significan',
-    lead: 'Descubre cómo se definen los rangos de IMC y qué aportan las medidas de peso y cintura.',
+    lead: 'Descubra cómo se definen los rangos de IMC y qué aportan las medidas de peso y cintura.',
   },
 };
 
@@ -140,9 +140,9 @@ function vitalTitle(vital: Vital): string {
 function vitalDescription(vital: Vital): string {
   const lead = vitalTopics[vital.id]?.lead ?? `${shortName(vital.name)}: valores normales y síntomas que pueden aparecer si la lectura es alta o baja.`;
   const devices = [...new Set(vital.devices.filter((device) => device.measuresDirectly).map((device) => device.name))];
-  return describe([lead, `${shortName(vital.name)}: descubre cómo se mide, qué significan los resultados y qué valores requieren atención médica.`],
+  return describe([lead, `${shortName(vital.name)}: descubra cómo se mide, qué significan los resultados y qué valores requieren atención médica.`],
     examples(devices, 2, alternatives).map((devices) => `Opciones para medir: ${devices}.`),
-    ['Mira qué resultados requieren atención médica.', 'Aprende cuándo consultar.']);
+    ['Mire qué resultados requieren atención médica.', 'Aprenda cuándo consultar.']);
 }
 
 const symptomPhrases: Partial<Record<string, string>> = {
@@ -175,32 +175,32 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
     return 'Los cálculos renales pueden causar sangre en la orina. La hepatitis viral aguda puede volverla marrón oscuro. Con una infección urinaria puede verse turbia.';
   }
   if (symptom.id === 'gi-bleeding') {
-    return 'Vomitar sangre o tener heces negras puede indicar una úlcera que sangra. Ve a urgencias de inmediato. La diverticulitis puede causar sangre en las heces.';
+    return 'Vomitar sangre o tener heces negras puede indicar una úlcera que sangra. Vaya a urgencias de inmediato. La diverticulitis puede causar sangre en las heces.';
   }
   if (symptom.id === 'chest-pain') {
-    return 'Si te duele el pecho de repente o el dolor no cede, ve a urgencias de inmediato. Puede indicar un infarto, una disección aórtica o una embolia pulmonar.';
+    return 'Si le duele el pecho de repente o el dolor no cede, vaya a urgencias de inmediato. Puede indicar un infarto, una disección aórtica o una embolia pulmonar.';
   }
   const brief = shortName(symptom.name);
   const conditions = diseases.map(name).filter((condition) => condition !== lower(brief));
   const leads = [...examples(conditions, 2, alternatives).map((conditions) => `${brief}: puede ser un síntoma de ${conditions}.`),
-    `${brief}: qué puedes sentir y qué revisa el médico para averiguar la causa.`];
+    `${brief}: qué puede sentir y qué revisa el médico para averiguar la causa.`];
   if (diseases[0]?.urgency === 'emergency') {
     const action = symptom.id === 'slurred-speech'
-      ? ' Si de repente te cuesta articular las palabras, ve a urgencias de inmediato.'
+      ? ' Si de repente le cuesta articular las palabras, vaya a urgencias de inmediato.'
       : diseases[1]?.urgency === 'emergency'
-        ? ' Ante cualquier señal de alarma, ve a urgencias de inmediato.'
-        : ` Ante sospecha de ${name(diseases[0])}, ve a urgencias de inmediato.`;
+        ? ' Ante cualquier señal de alarma, vaya a urgencias de inmediato.'
+        : ` Ante sospecha de ${name(diseases[0])}, vaya a urgencias de inmediato.`;
     return describe([...leads, `${brief}: causas.`].map((lead) => lead + action),
-      ['Revisa las señales de alarma y las pruebas habituales.', 'Consulta las señales de alarma.', 'Conoce las señales.'],
-      ['Consulta qué pruebas suelen pedir.']);
+      ['Revise las señales de alarma y las pruebas habituales.', 'Consulte las señales de alarma.', 'Conozca las señales.'],
+      ['Consulte qué pruebas suelen pedir.']);
   }
   const care = departmentList(departments.filter((id) => id !== 'emergency'));
   return describe(leads, [
-    ...(care ? [`Averigua cuándo consultar en ${care}.`] : []),
-    'Descubre a qué médico acudir.',
+    ...(care ? [`Averigüe cuándo consultar en ${care}.`] : []),
+    'Descubra a qué médico acudir.',
   ], [diseases.some((disease) => disease.redFlags.length)
-    ? 'Identifica las señales que requieren ir a urgencias.'
-    : 'Conoce cuándo conviene acudir al médico.'], ['Consulta qué pruebas suelen pedir.']);
+    ? 'Identifique las señales que requieren ir a urgencias.'
+    : 'Conozca cuándo conviene acudir al médico.'], ['Consulte qué pruebas suelen pedir.']);
 }
 
 function departmentHeading(id: DepartmentId): string {
@@ -218,20 +218,20 @@ function departmentDescription(id: DepartmentId, diseases: readonly Disease[], s
   const tests = examples(exams.map(name), 2);
   return describe([
     ...examples(diseases.map(name), 3).map((conditions) => `En ${area} se atienden casos de ${conditions}.`),
-    `${area}: descubre qué problemas se atienden, qué síntomas puedes notar y qué pruebas suelen pedir en consulta.`,
+    `${area}: descubra qué problemas se atienden, qué síntomas puede notar y qué pruebas suelen pedir en consulta.`,
   ], signs.map((signs) => `Algunos síntomas son ${signs}.`),
   tests.map((tests) => `Entre las pruebas habituales están ${tests}.`),
-  [id === 'emergency' ? 'Conoce cuándo llamar a emergencias.' : 'Conoce cuándo acudir a urgencias.', 'Averigua cuándo consultar.']);
+  [id === 'emergency' ? 'Conozca cuándo llamar a emergencias.' : 'Conozca cuándo acudir a urgencias.', 'Averigüe cuándo consultar.']);
 }
 
 const examLeads: Partial<Record<string, string>> = {
   'head-cta': 'La angiotomografía de cabeza y cuello usa un medio de contraste para buscar aneurismas o estrechamientos en los vasos sanguíneos.',
   'hepatitis-serology': 'Los análisis de hepatitis buscan antígenos o anticuerpos en la sangre para saber qué virus causó la infección y si es reciente.',
-  'office-bp': 'La presión arterial se mide en consulta y en casa durante varios días. El promedio ayuda a saber si tienes la presión alta.',
-  'exercise-ecg': 'En la prueba de esfuerzo, un electrocardiograma registra la actividad del corazón mientras pedaleas o caminas en una cinta.',
+  'office-bp': 'La presión arterial se mide en consulta y en casa durante varios días. El promedio ayuda a saber si tiene la presión alta.',
+  'exercise-ecg': 'En la prueba de esfuerzo, un electrocardiograma registra la actividad del corazón mientras pedalea o camina en una cinta.',
   gastroscopy: 'En una gastroscopia, un tubo flexible con una cámara permite examinar el esófago, el estómago y el duodeno.',
   'lumbar-puncture': 'En una punción lumbar se extrae líquido de la parte baja de la espalda con una aguja fina para buscar sangre o una infección.',
-  'positional-test': 'En la maniobra de Dix-Hallpike, el médico te recuesta con la cabeza girada para ver si aparecen vértigo y movimientos de los ojos.',
+  'positional-test': 'En la maniobra de Dix-Hallpike, el médico lo recuesta con la cabeza girada para ver si aparecen vértigo y movimientos de los ojos.',
   'slit-lamp': 'En el examen con lámpara de hendidura, el médico usa una luz brillante y un microscopio para observar la parte delantera del ojo.',
 };
 

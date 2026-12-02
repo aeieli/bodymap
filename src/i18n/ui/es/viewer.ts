@@ -10,11 +10,11 @@ export const viewer: Dict['viewer'] = {
   },
   sex: 'Sexo del modelo de cuerpo',
   press: 'Presionar',
-  pressLabel: (region: string) => `Presiona esta zona: ${region}`,
+  pressLabel: (region: string) => `Presione esta zona: ${region}`,
   release: 'Soltar',
   pause: 'Pausar animación',
   play: 'Reproducir animación',
   loading: 'Cargando el cuerpo…',
   noWebgl: 'Este dispositivo no puede mostrar el modelo 3D.',
-  loadFailed: 'El modelo 3D no se cargó. Actualiza la página para intentarlo de nuevo.',
+  loadFailed: 'El modelo 3D no se cargó. Actualice la página para intentarlo de nuevo.',
 };
