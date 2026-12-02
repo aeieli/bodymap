@@ -28,6 +28,6 @@ export const disease: Dict['disease'] = {
   severePain: (department) => `Si el dolor es intenso · ${department}`,
   exams: 'Pruebas que los médicos suelen solicitar',
   redFlags: 'Llame al 112 o vaya a urgencias de inmediato si nota alguna de estas señales',
-  seeDoctorSoon: 'Pida valoración hoy en su centro de salud si nota alguna de estas señales',
+  seeDoctorSoon: 'Si nota alguna de estas señales, pida valoración hoy en su centro de salud. Fuera de horario, acuda al punto de atención continuada (PAC, SUAP o CUAP).',
   related: 'Otras afecciones en la misma zona',
 };

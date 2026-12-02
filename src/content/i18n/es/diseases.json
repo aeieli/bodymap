@@ -35,10 +35,6 @@
         "url": "https://escuelapacientes.riojasalud.es/files/erc/informacion-profesionales/2024_GUIASSEC-HTA_Espa%C3%B1ol.pdf"
       },
       {
-        "title": "NHS: High blood pressure (hypertension)",
-        "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
-      },
-      {
         "title": "MSD Manual Consumer Version: High Blood Pressure",
         "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure"
       }
@@ -88,7 +84,7 @@
     ],
     "redFlags": [
       "Dolor de pecho nuevo o que aparece en reposo, empeora o no cede con el reposo. Llame al 112 y no conduzca.",
-      "Si le han recetado nitroglicerina y la primera dosis no le alivia, llame al 112. Siga la pauta de su plan y el prospecto de su medicamento.",
+      "Si tiene su angina habitual, use la nitroglicerina que le han recetado según su pauta. Llame al 112 si la primera dosis no le alivia, o si el dolor empeora o vuelve. No espere a tomar otra dosis para llamar.",
       "Dolor o malestar repentino en el pecho que no desaparece y se siente como opresión, presión, ardor o indigestión.",
       "Dolor en el pecho que se extiende al brazo izquierdo o derecho, al cuello, a la mandíbula, al hombro, a la parte superior del abdomen o a la espalda.",
       "Dolor en el pecho con sudoración, náuseas, aturdimiento o dificultad para respirar.",
@@ -118,14 +114,6 @@
       {
         "title": "Dolor torácico de origen cardiaco",
         "url": "https://www.saludcastillayleon.es/es/asistencia-sanitaria/urgencias-emergencias/emergencias-sanitarias-castilla-leon/actuar/dolor-toracico-origen-cardiaco"
-      },
-      {
-        "title": "NHS: Angina",
-        "url": "https://www.nhs.uk/conditions/angina/"
-      },
-      {
-        "title": "NHS: Angina treatment",
-        "url": "https://www.nhs.uk/conditions/angina/treatment/"
       },
       {
         "title": "MSD Manual Consumer Version: Angina in Coronary Artery Disease",
@@ -163,7 +151,7 @@
   "myocardial-infarction": {
     "name": "Ataque cardíaco (infarto agudo de miocardio)",
     "symptomNotes": {
-      "chest-pain": "Como un peso que oprime el centro del pecho. Llame al 112 ante la sospecha de infarto, aunque las molestias disminuyan.",
+      "chest-pain": "Presión, opresión o dolor en el centro del pecho. Puede ser continuo o ir y venir. Si sospecha un infarto, llame de inmediato al 112.",
       "arm-hand-pain": "Generalmente se extiende al brazo izquierdo, a veces al derecho.",
       "face-pain": "Puede extenderse al cuello y la mandíbula.",
       "upper-back-pain": "Puede extenderse a la espalda",
@@ -172,12 +160,12 @@
     "signs": [
       "Una sensación en el centro del pecho como si algo pesado lo estuviera presionando o apretando.",
       "El dolor puede extenderse a los brazos (generalmente el izquierdo, a veces el derecho), el cuello, la mandíbula o la espalda; a veces solo duelen estos lugares y el pecho no.",
-      "El dolor suele ser más intenso y durar más que el de una angina. Ante la sospecha de infarto, llame al 112 sin esperar a que ceda con el reposo o la nitroglicerina.",
+      "Las molestias en el pecho pueden ser continuas o ir y venir. Si sospecha un infarto, llame de inmediato al 112 sin esperar a que cedan con el reposo o con nitroglicerina.",
       "A menudo se presenta con dificultad para respirar, sudoración, náuseas y vómitos; algunas personas lo sienten como una indigestión, con ardor o plenitud en el pecho.",
       "Aproximadamente un tercio de las personas no siente dolor en el pecho; Las personas mayores pueden sentir principalmente dificultad para respirar y las mujeres suelen tener síntomas menos típicos."
     ],
     "redFlags": [
-      "Dolor en el pecho como una opresión o un peso. Llame de inmediato al 112 y no conduzca al hospital.",
+      "Dolor en el pecho como una opresión o un peso. Si cree que puede ser un infarto, llame de inmediato al 112 aunque no esté seguro. No conduzca.",
       "Dolor en el pecho que se extiende a los brazos, el cuello o la mandíbula.",
       "Dificultad grave para respirar, con jadeos, sensación de asfixia o imposibilidad de hablar",
       "Labios o piel pálidos, azulados o grises",
@@ -220,7 +208,7 @@
           "access": "referral"
         }
       ],
-      "timeframe": "Llame al 112 ahora"
+      "timeframe": "Llame al 112 ahora. No conduzca."
     },
     "exams": [
       "ecg",
@@ -245,8 +233,8 @@
     ],
     "redFlags": [
       "Latidos rápidos o irregulares con dolor en el pecho, dificultad para respirar, sudoración, náuseas o vómitos. Llame al 112.",
-      "Latidos rápidos o irregulares con desmayos, mareos o caídas.",
-      "Latidos rápidos o irregulares con dolor de cabeza intenso, debilidad o entumecimiento en un lado de la cara o el cuerpo, visión borrosa o pérdida de la vista, confusión o dificultad para hablar (posible accidente cerebrovascular)"
+      "Latidos rápidos o irregulares con desmayos, mareos o caídas. Llame al 112.",
+      "Latidos rápidos o irregulares con dolor de cabeza intenso, debilidad o entumecimiento en un lado de la cara o el cuerpo, visión borrosa o pérdida de la vista, confusión o dificultad para hablar (posible ictus). Llame al 112."
     ],
     "seeDoctorSoon": [
       "Cree que podría tener fibrilación auricular",
@@ -335,7 +323,7 @@
           "access": "referral"
         }
       ],
-      "timeframe": "Llame al 112 ahora"
+      "timeframe": "Llame al 112 ahora. No conduzca."
     },
     "exams": [
       "ecg",
@@ -358,11 +346,11 @@
       "El riesgo aumenta con la edad, el sobrepeso y el tabaco, tras una hospitalización o una operación, al pasar mucho tiempo en cama o en un viaje largo, durante el embarazo o después del parto, y si toma anticonceptivos o terapia hormonal sustitutiva con estrógenos."
     ],
     "redFlags": [
-      "Dolor e hinchazón en una pierna, junto con dificultad para respirar o dolor en el pecho. Es posible que el coágulo haya llegado a los pulmones (embolia pulmonar), lo que puede poner en peligro la vida."
+      "Si le cuesta respirar o tiene dolor en el pecho, llame al 112, sobre todo si también tiene dolor e hinchazón en una pierna. Un coágulo puede haber llegado a los pulmones (embolia pulmonar)."
     ],
     "seeDoctorSoon": [
-      "Si sospecha un coágulo por dolor e hinchazón de una pierna, pida valoración hoy en su centro de salud. Fuera de horario, acuda a urgencias si no puede recibir atención ese mismo día.",
-      "Cree que podría tener un coágulo de sangre en la pierna"
+      "Si cree que tiene un coágulo en la pierna, por ejemplo, por dolor e hinchazón en una sola pierna, pida valoración hoy en su centro de salud.",
+      "Si no pueden valorarle y hacerle las pruebas necesarias ese mismo día, vaya a urgencias hospitalarias."
     ],
     "sources": [
       {
@@ -416,7 +404,8 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Fiebre de 38 °C o más que dura más de 3 días.",
+      "Si un bebé de 3 meses o menos tiene 38 °C o más, contacte de inmediato con su pediatra. Si no pueden atenderlo enseguida, llévelo a urgencias hospitalarias.",
+      "En adultos, fiebre de 38 °C o más que dura más de 3 días.",
       "Los síntomas empeoran o no mejoran después de 10 días.",
       "Temperatura muy alta o sensación de calor y frío con escalofríos.",
       "Dificultad para respirar o dolor en el pecho",
@@ -435,6 +424,10 @@
       {
         "title": "MSD Manual Consumer Version: Common Cold (Upper Respiratory Infection)",
         "url": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/common-cold"
+      },
+      {
+        "title": "Fiebre infantil — Junta de Castilla y León",
+        "url": "https://www.saludcastillayleon.es/ventanafamilias/es/infancia/problemas-salud/fiebre"
       }
     ],
     "msd": {
@@ -827,7 +820,7 @@
           "access": "referral"
         }
       ],
-      "timeframe": "Vaya a urgencias ahora"
+      "timeframe": "Vaya ahora a urgencias hospitalarias"
     },
     "exams": [
       "physical-exam",
@@ -859,7 +852,7 @@
       "Coloración amarillenta de la piel o del blanco de los ojos."
     ],
     "seeDoctorSoon": [
-      "Dolor de vientre que dura más de 30 minutos."
+      "Si cree que está teniendo un cólico biliar, pida valoración de inmediato. Si el dolor es intenso, tiene fiebre alta o escalofríos, o se le ponen amarillos la piel o los ojos, vaya de inmediato a urgencias hospitalarias."
     ],
     "sources": [
       {
@@ -894,7 +887,7 @@
           "access": "referral"
         }
       ],
-      "timeframe": "Vaya a urgencias ahora"
+      "timeframe": "Vaya ahora a urgencias hospitalarias"
     },
     "exams": [
       "abdominal-ultrasound",
@@ -964,7 +957,7 @@
           "access": "referral"
         }
       ],
-      "timeframe": "Vaya a urgencias ahora"
+      "timeframe": "Vaya ahora a urgencias hospitalarias"
     },
     "exams": [
       "amylase-lipase",
@@ -1115,7 +1108,9 @@
       "Fiebre o sensación de calor y frío con escalofríos: un riñón bloqueado que también está infectado necesita tratamiento inmediato. Vaya a urgencias.",
       "Dolor muy intenso por un posible cólico renal. Vaya a urgencias."
     ],
-    "seeDoctorSoon": [],
+    "seeDoctorSoon": [
+      "Si cree que tiene un cólico renal, pida valoración hoy. Si no pueden valorarle y realizar las pruebas necesarias ese mismo día, acuda a urgencias hospitalarias."
+    ],
     "sources": [
       {
         "title": "Cálculos renales",
@@ -1185,8 +1180,9 @@
       "Dolor en un costado o en la espalda bajo las costillas con fiebre o escalofríos, o vómitos. Puede ser una infección del riñón. Vaya a urgencias."
     ],
     "seeDoctorSoon": [
+      "Si un bebé de 3 meses o menos tiene 38 °C o más, contacte de inmediato con su pediatra. Si no pueden atenderlo enseguida, llévelo a urgencias hospitalarias.",
       "Sangre en la orina o dolor en la espalda o el costado.",
-      "Los síntomas empeoran rápidamente, no mejoran después de 48 horas o siguen reapareciendo.",
+      "Los síntomas empeoran rápidamente, no mejoran con el tratamiento indicado o siguen reapareciendo.",
       "Temperatura muy alta o muy baja, o escalofríos.",
       "Síntomas de infección de orina en un niño, un hombre, una persona mayor o embarazada, o en alguien con diabetes, sonda urinaria o defensas bajas. Pida valoración hoy."
     ],
@@ -1206,6 +1202,10 @@
       {
         "title": "MSD Manual Consumer Version: Bladder Infection",
         "url": "https://www.msdmanuals.com/home/infections/urinary-tract-infections-utis/bladder-infection"
+      },
+      {
+        "title": "Fiebre infantil — Junta de Castilla y León",
+        "url": "https://www.saludcastillayleon.es/ventanafamilias/es/infancia/problemas-salud/fiebre"
       }
     ],
     "msd": {
@@ -1984,7 +1984,8 @@
       "Al intentar levantar ambos brazos y mantenerlos en alto, uno no sube o se baja.",
       "Habla arrastrada o confusa",
       "Llame de inmediato al 112 ante cualquier señal de ictus, aunque haya desaparecido. No conduzca.",
-      "Pérdida repentina del equilibrio o dificultad para mantenerse de pie o caminar con estabilidad"
+      "Pérdida repentina del equilibrio o dificultad para mantenerse de pie o caminar con estabilidad",
+      "Dificultad repentina para ver con uno o ambos ojos, debilidad o entumecimiento repentino en un lado del cuerpo, confusión repentina o dolor de cabeza repentino e intenso sin causa conocida."
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -2020,7 +2021,7 @@
           "access": "referral"
         }
       ],
-      "timeframe": "Llame al 112 ahora"
+      "timeframe": "Llame al 112 ahora. No conduzca."
     },
     "exams": [
       "head-ct",
@@ -2354,16 +2355,20 @@
       "La mayoría de las personas mejoran en 6 meses; algunos tardan más."
     ],
     "redFlags": [
-      "Un lado de la cara se cae, un brazo no sube o se baja al intentar mantener ambos en alto, o el habla suena arrastrada. Cualquiera de estas señales puede indicar un ictus."
+      "Si de repente se le cae un lado de la cara, pierde fuerza en un brazo o una pierna, le cuesta hablar o arrastra las palabras, llame al 112. Cualquiera de estas señales puede indicar un ictus."
     ],
     "seeDoctorSoon": [
-      "Si nota que se debilita un lado de la cara, pida valoración hoy o vaya a urgencias para descartar un ictus. Si aparece debilidad en otra parte del cuerpo o dificultad para hablar, llame al 112. El tratamiento de la parálisis de Bell funciona mejor si empieza en las primeras 72 horas.",
+      "Si nota que un lado de la cara se ha ido debilitando, pida valoración hoy. Si no pueden atenderle hoy, vaya a urgencias hospitalarias. El tratamiento de la parálisis de Bell funciona mejor si empieza en las primeras 72 horas.",
       "Consulte a un médico nuevamente si sus síntomas no mejoran después de 3 semanas."
     ],
     "sources": [
       {
         "title": "La parálisis facial: tipos, diagnóstico y tratamiento",
         "url": "https://seorl.net/la-paralisis-facial-tipos-diagnostico-y-tratamiento/"
+      },
+      {
+        "title": "Símptomes de l’ictus (en catalán)",
+        "url": "https://canalsalut.gencat.cat/ca/salut-a-z/i/ictus/simptomes/index.html"
       },
       {
         "title": "NHS: Bell's palsy",
@@ -2416,11 +2421,12 @@
     "redFlags": [
       "Sed y orinar mucho, junto con confusión, somnolencia o imposibilidad de despertarse (posiblemente estado hiperglucémico hiperosmolar, que es más común en la diabetes tipo 2)",
       "Sed y orinar mucho, junto con dolor de barriga, náuseas o vómitos, respiración más profunda y rápida de lo habitual, o aliento con olor a fruta o a quitaesmalte (posiblemente cetoacidosis diabética).",
-      "Si usa insulina y las cetonas en sangre o en orina están muy elevadas o alcanzan el nivel que su plan marca como una emergencia, llame al 112. Si además tiene síntomas de cetoacidosis, llame sin esperar a medir las cetonas."
+      "Si usa insulina y las cetonas en sangre o en orina están muy elevadas o alcanzan el nivel que su plan marca como una emergencia, llame al 112. Si además tiene síntomas de cetoacidosis, llame sin esperar a medir las cetonas.",
+      "Si la glucosa se mantiene muy alta, le cuesta respirar, el aliento le huele a fruta o tiene vómitos que le impiden beber, vaya de inmediato a urgencias hospitalarias o llame al 112."
     ],
     "seeDoctorSoon": [
       "Cree que usted o su hijo pueden tener diabetes tipo 2 o pertenecen a un grupo de riesgo. En niños sin síntomas, el Ministerio recomienda un análisis cada 3 años solo en mayores de 9 años con sobrepeso que además tengan antecedentes familiares de diabetes tipo 2, antecedentes maternos de diabetes gestacional u otra condición asociada a la resistencia a la insulina.",
-      "Si usa insulina y la glucosa sigue alta a pesar del tratamiento o detecta cetonas, contacte hoy con su equipo sanitario, aunque se encuentre bien. Si supera los 250 mg/dL en dos mediciones, compruebe las cetonas según su plan de diabetes."
+      "Si usa insulina y la glucosa sigue alta a pesar del tratamiento o detecta cetonas, contacte hoy con su equipo sanitario, aunque se encuentre bien. Si supera los 250 mg/dL en dos mediciones, compruebe las cetonas según su plan de diabetes. Ante cualquiera de las señales de alarma, busque atención inmediata."
     ],
     "sources": [
       {
@@ -2450,6 +2456,10 @@
       {
         "title": "MSD Manual Consumer Version: Type 2 Diabetes",
         "url": "https://www.msdmanuals.com/home/hormonal-and-metabolic-disorders/diabetes-mellitus-and-low-blood-sugar-hypoglycemia/type-2-diabetes-mellitus"
+      },
+      {
+        "title": "Acerca de la cetoacidosis diabética — CDC",
+        "url": "https://www.cdc.gov/diabetes/es/about/acerca-de-la-cetoacidosis-diabetica.html"
       }
     ],
     "msd": {
@@ -2613,6 +2623,7 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
+      "Si un bebé de 3 meses o menos tiene 38 °C o más, contacte de inmediato con su pediatra. Si no pueden atenderlo enseguida, llévelo a urgencias hospitalarias.",
       "Sentirse mal en general",
       "Temperatura muy alta o sensación de calor y escalofríos.",
       "Hinchazón alrededor de la oreja",
@@ -2620,7 +2631,8 @@
       "Cambios en la audición o nueva pérdida auditiva.",
       "Náuseas, vómitos o mareos, o mucho dolor de garganta.",
       "Un niño menor de 1 año con dolor en ambos oídos.",
-      "Tiene diabetes, una afección cardíaca, pulmonar, renal o del sistema nervioso, o un sistema inmunológico debilitado."
+      "Tiene diabetes, una afección cardíaca, pulmonar, renal o del sistema nervioso, o un sistema inmunológico debilitado.",
+      "Los síntomas empeoran o duran más de 2 o 3 días."
     ],
     "sources": [
       {
@@ -2638,6 +2650,10 @@
       {
         "title": "MSD Manual Consumer Version: Acute Otitis Media",
         "url": "https://www.msdmanuals.com/home/ear-nose-and-throat-disorders/middle-ear-disorders/otitis-media-acute"
+      },
+      {
+        "title": "Fiebre infantil — Junta de Castilla y León",
+        "url": "https://www.saludcastillayleon.es/ventanafamilias/es/infancia/problemas-salud/fiebre"
       }
     ],
     "msd": {
@@ -2682,7 +2698,8 @@
     ],
     "seeDoctorSoon": [
       "Manchas de pus en las amígdalas.",
-      "Dolor de garganta tan intenso que resulta difícil comer o beber."
+      "Dolor de garganta tan intenso que resulta difícil comer o beber.",
+      "Dolor de garganta que no empieza a mejorar en unos días, sangre en la saliva o el moco, o signos de deshidratación, como orinar poco o tener la boca muy seca."
     ],
     "sources": [
       {
@@ -2764,7 +2781,7 @@
     "careRoute": {
       "urgency": "routine",
       "first": {
-        "service": "pharmacist"
+        "service": "pharmacist-or-paediatrician"
       },
       "specialties": [
         {
@@ -2825,7 +2842,7 @@
           "access": "referral"
         }
       ],
-      "timeframe": "Vaya a urgencias ahora"
+      "timeframe": "Vaya ahora a urgencias hospitalarias"
     },
     "exams": [
       "eye-pressure",
@@ -2851,7 +2868,7 @@
       "Sensibilidad a la luz. Pida valoración hoy.",
       "Cambios en la visión, como ver líneas onduladas o luces intermitentes. Pida valoración hoy.",
       "Ojos muy rojos (uno o ambos)",
-      "Un bebé de menos de 30 días tiene un ojo rojo con secreción pegajosa. Pida valoración hoy."
+      "Si un bebé de menos de 30 días tiene un ojo rojo o secreción en el ojo, contacte de inmediato con su pediatra. Si no pueden atenderlo enseguida, llévelo a urgencias hospitalarias."
     ],
     "sources": [
       {
@@ -3153,7 +3170,8 @@
     "seeDoctorSoon": [
       "Una caída o lesión reciente y el dolor no mejora",
       "Dolor de espalda que no mejora después de algunas semanas.",
-      "La columna se le ha curvado, se le ha encorvado la postura o ha perdido estatura."
+      "La columna se le ha curvado, se le ha encorvado la postura o ha perdido estatura.",
+      "Si sospecha una fractura reciente y no pueden valorarle y realizar las pruebas necesarias hoy, acuda a urgencias hospitalarias."
     ],
     "sources": [
       {
@@ -3214,6 +3232,7 @@
       "El dolor puede durar mucho tiempo después de que la causa original haya sanado."
     ],
     "redFlags": [
+      "Llame al 112 si nota opresión en el pecho o si el dolor aparece de repente o se extiende a los brazos, el cuello o la mandíbula. Puede ser un problema del corazón.",
       "Dolor en el pecho o la parte superior de la espalda con dificultad repentina para respirar, latidos cardíacos muy rápidos o desmayos: esto puede ser un coágulo de sangre en el pulmón (embolia pulmonar)"
     ],
     "seeDoctorSoon": [
@@ -3221,6 +3240,10 @@
       "Una zona con sarpullido o ampollas en el lado que duele puede ser culebrilla. Cuanto antes lo valore un médico, mejor."
     ],
     "sources": [
+      {
+        "title": "Dolor torácico de origen cardiaco",
+        "url": "https://www.saludcastillayleon.es/es/asistencia-sanitaria/urgencias-emergencias/emergencias-sanitarias-castilla-leon/actuar/dolor-toracico-origen-cardiaco"
+      },
       {
         "title": "WebMD: What to Know About Intercostal Neuralgia",
         "url": "https://www.webmd.com/pain-management/what-to-know-intercostal-neuralgia"
@@ -3448,7 +3471,7 @@
       "Se siente muy mal",
       "Los síntomas empeoran rápidamente",
       "No comienza a mejorar 12 a 24 horas después de tratarlo en casa.",
-      "Si está tomando los antibióticos recetados y no empieza a mejorar en el plazo que le dieron, pida valoración hoy. Si empeora, consulte antes.",
+      "Empeora, no empieza a mejorar con los antibióticos en el plazo que le indicaron o nota un bulto doloroso que podría ser un absceso.",
       "Tiene mastitis y no está amamantando."
     ],
     "sources": [
@@ -3623,7 +3646,7 @@
     "redFlags": [
       "Vómitos con sangre o vómitos que parecen restos de café molido.",
       "Vómito verde",
-      "Es posible que haya tragado algo venenoso.",
+      "Ante una posible intoxicación por ingestión, pida ayuda de inmediato. Si la persona se desploma, tiene convulsiones, le cuesta respirar o no se despierta, llame primero al 112. Para orientación sobre una posible intoxicación, llame al Servicio de Información Toxicológica (91 562 04 20).",
       "Rigidez en el cuello y dolor al mirar luces brillantes.",
       "Un dolor de cabeza intenso y repentino",
       "Un dolor de barriga intenso y repentino.",
@@ -3632,17 +3655,22 @@
       "Confusión o no responder como de costumbre"
     ],
     "seeDoctorSoon": [
-      "Sigue vomitando y no puede retener líquidos.",
+      "Sigue vomitando y no puede retener líquidos. Pida valoración de inmediato.",
       "Diarrea con sangre o sangrado por el ano.",
-      "Diarrea durante más de 7 días o vómitos durante más de 2 días.",
+      "La diarrea persiste sin mejorar o los vómitos son frecuentes. Pida valoración de inmediato.",
       "Sigue teniendo signos de deshidratación tras tomar sales de rehidratación oral (suero oral). Puede pedir consejo en la farmacia sobre cómo prepararlas según el prospecto.",
-      "Un niño menor de 5 años con signos de deshidratación, como menos pañales mojados",
-      "Un bebé menor de 12 meses que le preocupa, o un niño que deja de alimentarse con pecho o biberón mientras está enfermo"
+      "Pida valoración de inmediato si hay signos de deshidratación, como mareo, orinar muy poco o, en un niño pequeño, mojar menos pañales de lo habitual.",
+      "Si un bebé tiene vómitos o diarrea, o un niño deja de tomar el pecho o el biberón mientras está enfermo, contacte cuanto antes con su pediatra.",
+      "Si los síntomas aparecen durante el embarazo, en una persona mayor o en alguien con las defensas bajas, pida valoración de inmediato."
     ],
     "sources": [
       {
         "title": "GASTROENTERITIS AGUDA",
         "url": "https://www.comunidad.madrid/hospital/gregoriomaranon/file/3379/download?token=sbU9AMRD"
+      },
+      {
+        "title": "Gastroenteritis aguda (en catalán) — Canal Salut",
+        "url": "https://canalsalut.gencat.cat/ca/salut-a-z/g/gastroenteritis-aguda/"
       },
       {
         "title": ".:: CIMA ::. PROSPECTO SUERORAL CASEN POLVO PARA SOLUCION ORAL",
@@ -3659,6 +3687,14 @@
       {
         "title": "MSD Manual Consumer Version: Overview of Gastroenteritis",
         "url": "https://www.msdmanuals.com/home/digestive-disorders/gastroenteritis/overview-of-gastroenteritis"
+      },
+      {
+        "title": "Síntomas y causas de la gastroenteritis viral — NIDDK",
+        "url": "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-digestivas/gastroenteritis-viral/sintomas-causas"
+      },
+      {
+        "title": "Teléfono de urgencias toxicológicas — Ministerio de Justicia",
+        "url": "https://www.mjusticia.gob.es/BUSCADIR/ServletControlador?apartado=buscadorToxicologicos"
       }
     ],
     "msd": {
@@ -3700,7 +3736,7 @@
       "Dolor abdominal, hinchazón y náuseas.",
       "Causas comunes: muy poca fibra, muy poca bebida, sentarse o acostarse mucho, ignorar las ganas de hacer caca, cambios en la dieta o la rutina, algunos medicamentos, estrés, ansiedad o depresión.",
       "Más común durante y después del embarazo y mayores de 65 años; rara vez causado por una afección como enfermedad diverticular o cáncer de intestino.",
-      "El estreñimiento prolongado puede hacer que se acumule caca en el ano; un signo común es la caca que gotea a su alrededor.",
+      "El estreñimiento prolongado puede hacer que se acumulen heces en el recto. Una señal frecuente es que se escapen heces líquidas alrededor de las heces retenidas.",
       "El SNS ofrece un análisis de sangre oculta en heces cada 2 años a las personas de 50 a 74 años. Si tiene síntomas o sangrado, consulte en su centro de salud sin esperar a la invitación del programa."
     ],
     "redFlags": [],
@@ -3976,22 +4012,27 @@
       "Náuseas o vómitos, dolor en la parte alta del abdomen, diarrea o estreñimiento.",
       "Piel y parte blanca de los ojos amarilla, orina oscura, caca de color amarillo pálido o gris y picazón en la piel.",
       "Muchas personas, especialmente los niños, tienen síntomas leves o ninguno.",
-      "La hepatitis A se transmite a través de las heces. Puede contraerse por agua contaminada, por alimentos lavados o cultivados con esa agua, por alimentos manipulados por una persona infectada o por contacto cercano. Suele resolverse por sí sola en un plazo de 3 a 6 meses.",
+      "La hepatitis A se transmite a través de las heces. Puede contraerse por agua contaminada, por alimentos lavados o cultivados con esa agua, por alimentos manipulados por una persona infectada o por contacto cercano. La mayoría de las personas se recupera por completo.",
       "La hepatitis B se transmite a través de la sangre y los fluidos corporales: relaciones sexuales sin condón, agujas compartidas, equipo no esterilizado para tatuajes, perforaciones o tratamientos médicos, y de la madre al bebé al nacer; En los adultos, una nueva infección suele desaparecer en 1 a 3 meses y se denomina crónica si dura más de 6 meses.",
       "No beba alcohol mientras esté enfermo. Antes de tomar analgésicos, consulte a su médico o farmacéutico."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
       "Síntomas de hepatitis durante el embarazo.",
-      "Síntomas de hepatitis en una persona mayor. Pida valoración hoy.",
+      "Tiene más de 60 años y presenta síntomas de hepatitis. Pida valoración hoy.",
       "Ya tiene una afección hepática.",
-      "Ha estado recientemente en un país donde la hepatitis A es común o ha estado en contacto cercano con alguien que la tiene.",
-      "Es posible que haya estado expuesto a la hepatitis B, por ejemplo, a través de relaciones sexuales sin condón o al compartir agujas."
+      "Si cree que ha estado expuesto a la hepatitis A, consulte cuanto antes. Si no está vacunado y el contacto fue en las últimas 2 semanas, pregunte si necesita la vacuna u otra medida preventiva.",
+      "Es posible que haya estado expuesto a la hepatitis B, por ejemplo, a través de relaciones sexuales sin condón o al compartir agujas.",
+      "Si la piel o el blanco de los ojos se le ponen amarillos y se encuentra mal, pida valoración hoy."
     ],
     "sources": [
       {
         "title": "Hepatitis A",
         "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/enfermedades/ciudadanos/hepatitisA.htm"
+      },
+      {
+        "title": "Protocolo de vigilancia de la hepatitis A — Instituto de Salud Carlos III",
+        "url": "https://cne.isciii.es/documents/d/cne/protocolo-20de-20vigilancia-20de-20hepatitis-20a-pdf"
       },
       {
         "title": "NHS: Hepatitis A",
@@ -4102,13 +4143,13 @@
     "signs": [
       "El testículo se tuerce, provocando un dolor intenso y repentino en un testículo.",
       "Junto con el dolor de testículo puede tener náuseas, vómitos o dolor abdominal.",
-      "Si aparece dolor agudo en un testículo o dolor que continúa en reposo, vaya a urgencias de inmediato. Llame al 112 si el traslado va a demorarse o no es seguro.",
+      "Un dolor repentino en un testículo puede ser una torsión aunque se calme o desaparezca. Vaya de inmediato a urgencias hospitalarias si el dolor aparece de repente o continúa en reposo. Llame al 112 si el traslado va a demorarse o no es seguro.",
       "Sin un tratamiento rápido el testículo puede perderse, así que acuda al hospital lo antes posible."
     ],
     "redFlags": [
       "Dolor repentino y severo en un testículo.",
       "Dolor de testículo con náuseas, vómitos o dolor abdominal",
-      "Dolor de testículo que persiste o aparece en reposo. Vaya a urgencias de inmediato."
+      "Dolor en un testículo que continúa en reposo o dolor repentino en un testículo, aunque se calme o desaparezca solo. Vaya de inmediato a urgencias hospitalarias."
     ],
     "seeDoctorSoon": [
       "Dolor o malestar en un testículo que le preocupa",
@@ -4144,7 +4185,7 @@
           "access": "referral"
         }
       ],
-      "timeframe": "Vaya a urgencias ahora"
+      "timeframe": "Vaya ahora a urgencias hospitalarias"
     },
     "exams": [
       "physical-exam",
@@ -4391,7 +4432,7 @@
     },
     "signs": [
       "Dolor en la parte exterior de la cadera, que también se puede sentir en la parte exterior del muslo o en la nalga del mismo lado.",
-      "Acostarse sobre el lado dolorido, caminar, subir escaleras, pararse sobre una pierna por mucho tiempo, sentarse por mucho tiempo, levantarse de una silla o cruzar las piernas puede provocarlo.",
+      "Acostarse sobre el lado dolorido, caminar, subir escaleras, estar de pie sobre una pierna por mucho tiempo, sentarse por mucho tiempo, levantarse de una silla o cruzar las piernas puede provocarlo.",
       "El punto dolorido duele cuando se presiona; el dolor suele ser un dolor sordo.",
       "Solía llamarse bursitis trocantérea; Ahora se cree que se debe principalmente a la tensión repetida en los tendones de las nalgas que se unen al hueso externo de la cadera (tendinopatía glútea).",
       "Mejora lentamente, generalmente en un plazo de 6 a 9 meses y, a veces, más tiempo; Los brotes a lo largo del camino generalmente desaparecen en aproximadamente 6 semanas.",
@@ -4542,7 +4583,7 @@
       "Si tiene artritis, el equipo de atención primaria también puede derivarle a Reumatología."
     ],
     "redFlags": [
-      "Dolor e hinchazón en una pierna, junto con dificultad para respirar o dolor en el pecho. Es posible que un coágulo haya llegado a los pulmones (embolia pulmonar), lo que puede poner en peligro la vida."
+      "Si le cuesta respirar o tiene dolor en el pecho, llame al 112, sobre todo si también tiene dolor e hinchazón en una pierna. Un coágulo puede haber llegado a los pulmones (embolia pulmonar)."
     ],
     "seeDoctorSoon": [
       "Dolor o hinchazón en la pierna que empeora repentinamente",
@@ -4601,7 +4642,7 @@
     "signs": [
       "Dolor repentino y agudo en la parte posterior del muslo durante el ejercicio o el deporte; con una lesión grave, es posible que sienta un chasquido o escuche un pop.",
       "La parte posterior del muslo está sensible y aparecen hinchazón y hematomas a las pocas horas.",
-      "Es difícil pararse o caminar con la pierna lesionada.",
+      "Es difícil ponerse de pie o caminar con la pierna lesionada.",
       "Las lesiones leves mejoran en unos pocos días; los malos tardan semanas o meses, y varios meses después de la cirugía.",
       "La lesión es más probable si no está en forma, tiene los músculos cansados o se salta el calentamiento."
     ],
@@ -4831,7 +4872,7 @@
     ],
     "seeDoctorSoon": [
       "Un parche de piel doloroso, caliente e hinchado.",
-      "Si no empieza a mejorar con los antibióticos recetados en el plazo que le indicaron, pida valoración hoy."
+      "Los síntomas empeoran o no empiezan a mejorar con los antibióticos en el plazo que le indicaron."
     ],
     "sources": [
       {

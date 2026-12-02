@@ -53,7 +53,7 @@ export const landing: Dict['landing'] = {
     painIntro: 'Abra una animación en 3D para ver qué tipo se parece más a su dolor.',
     nearbyTitle: 'Otros síntomas frecuentes',
     nearbyIntro: (symptom: string) => `Además de «${inText(symptom)}», con estas afecciones pueden aparecer los siguientes síntomas. Los más frecuentes aparecen primero.`,
-    emergencyTitle: 'Cuándo buscar atención urgente',
+    emergencyTitle: 'Cuándo llamar al 112 o acudir de inmediato a urgencias hospitalarias',
     emergencyEmpty: (_symptom: string) =>
       'Las fichas de estas afecciones no indican señales para llamar al 112 de inmediato. Si empeora de golpe o siente que algo va mal, puede ir directamente a urgencias.',
     departmentsTitle: 'Cómo recibir atención',
@@ -61,7 +61,7 @@ export const landing: Dict['landing'] = {
     departmentsOne: (items: readonly string[]) => `El orden habitual para ${names(items)}`,
     ctaTitle: 'Acote la búsqueda en el buscador de síntomas',
     ctaNote: 'Añada cómo se siente el dolor y qué otras molestias tiene para ver qué afección coincide mejor',
-    soonTitle: 'Pida valoración hoy en su centro de salud si nota alguna de estas señales',
+    soonTitle: 'Si nota alguna de estas señales, pida valoración hoy en su centro de salud. Fuera de horario, acuda al punto de atención continuada (PAC, SUAP o CUAP).',
     safetySources: 'Las señales de alarma que aparecen sin un nombre de afección se refieren a causas que aún no cubrimos. Fuentes (en inglés): ',
   },
   department: {
