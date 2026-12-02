@@ -17,8 +17,8 @@ export const home: Dict['home'] = {
   symptomsHeading: 'よくある症状',
   allSymptoms: 'すべての症状を見る →',
   painCount: (n) => `${n}種類の痛みをすべて見る →`,
-  vitalsLede: '血圧が高いとどんな症状が出る？スマートウォッチで気づける？',
+  vitalsLede: '血圧が高くても自覚症状がないことはある？スマートウォッチで気づける？',
   offReading: (label, feelings) => `${label}：${feelings.join('、')}。`,
-  device: (name, direct) => `${name}：${direct ? '数値を直接測定' : '通知のみ（数値は非表示）'}`,
+  device: (name, direct) => `${name}：${direct ? '数値を直接測定' : '参考情報のみ'}`,
   emergencyHeading: '調べる前に、今すぐ救急受診または119番（救急車）が必要なサイン',
 };

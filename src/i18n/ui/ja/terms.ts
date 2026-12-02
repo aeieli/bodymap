@@ -160,9 +160,9 @@ export const terms: Dict['terms'] = {
   duration: {
     minutes: '1時間未満',
     hours: '数時間',
-    days: '数日（1週間未満）',
-    weeks: '1週間以上',
-    months: '1か月以上、繰り返している',
+    days: '数日（1週間まで）',
+    weeks: '1週間を超える',
+    months: '1か月を超えて繰り返している',
   },
   nav: {
     region: '部位から探す',

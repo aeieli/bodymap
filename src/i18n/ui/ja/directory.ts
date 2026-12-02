@@ -60,7 +60,7 @@ export const directory: Dict['directory'] = {
       label: '家庭で測れるもの',
       hint: '家庭用機器やスマートウォッチが気づくきっかけになる病気です。機器の数値だけで診断はできません。',
       note: (direct: readonly string[], flags: readonly string[]) =>
-        [direct.length ? `直接測定：${direct.join('、')}。` : '', flags.length ? `通知のみ：${flags.join('、')}。` : ''].filter(Boolean).join(''),
+        [direct.length ? `直接測定：${direct.join('、')}。` : '', flags.length ? `参考情報のみ：${flags.join('、')}。` : ''].filter(Boolean).join(''),
       term: '数値の目安を見る',
     },
     showAll: 'すべて表示',

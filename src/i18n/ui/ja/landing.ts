@@ -27,7 +27,7 @@ export const landing: Dict['landing'] = {
     answerOne: (symptom: string, items: readonly string[]) =>
       `本サイトに掲載している身近な病気のうち、${symptom}は主に${names(items)}でみられます。`,
     answerMany: (symptom: string, shown: readonly string[], total: number) =>
-      `${shortName(symptom)}は、${names(shown)}${total > shown.length ? `など計${total}種類の病気` : ''}が関係していることがあります。`,
+      `本サイトで取り上げている病気のうち、${names(shown)}${total > shown.length ? `など計${total}種類` : ''}で${shortName(symptom)}がみられることがあります。`,
     answerUrgent: (items: readonly string[]) => `このうち${names(items)}は、すぐに救急受診が必要になることがあります。`,
     viewer: (symptom: string, where: string) => `${symptom}が出やすい部位を示した3D人体図：${where}`,
     where: '症状が出やすい部位',
@@ -41,7 +41,7 @@ export const landing: Dict['landing'] = {
     examsTitle: 'よく行われる検査',
     examsOne: (items: readonly string[]) => `${names(items)}でよく行われる検査です。通常先に行われるものを上に並べています。`,
     examsMany: '関係する病気で多く使われる順に並べており、どの病気を調べる検査かも明記しています。実際に必要な検査は診察のうえで医師が判断します。',
-    examMeta: (items: readonly string[], plain: string) => `${names(items)}の確認に用います。${plain}`,
+    examMeta: (items: readonly string[], plain: string) => `${names(items)}を調べる際に使われます。${plain}`,
     painChip: (card: readonly string[], name: string) => `${card.join('、')}（${name}）`,
     feelTitle: (symptom: string) => `痛みの感じ方別に見る${shortName(symptom)}`,
     feelIntro: (symptom: string) =>
@@ -52,7 +52,7 @@ export const landing: Dict['landing'] = {
     nearbyIntro: (symptom: string) => `${symptom}に加えて、これらの病気では次のような症状が伴うことがあります（共通して多い順）。`,
     emergencyTitle: '今すぐ救急受診が必要なサイン',
     emergencyEmpty: (_symptom: string) =>
-      'ここで挙げている病気には、ただちに119番（救急車）を呼ぶべき特定のサインは記載されていません。ただし、急に悪化した場合や強い異常を感じる場合は、迷わず救急外来を受診してください。',
+      'ここで挙げている病気には、ただちに119番（救急車）を呼ぶべき特定のサインは記載されていません。ただし、急に大きく悪化した場合や、何かいつもと違うと感じる場合は、救急外来を直接受診できます。',
     departmentsTitle: '受診する診療科',
     departmentsMany: '関係する病気を多く診る診療科の順に表示',
     departmentsOne: (items: readonly string[]) => `${names(items)}で検討する一般的な順番`,
@@ -78,7 +78,7 @@ export const landing: Dict['landing'] = {
     emergencyTitle: '次のサインがあれば、今すぐ119番（救急車）へ',
     skipClinicTitle: '次のサインがあれば、通常外来を待たず救急外来へ',
     emergencyEmpty:
-      '本サイト上では、これらの病気にただちに119番（救急車）を呼ぶべき特定のサインは記載されていません。ただし、急に悪化した場合や強い異常を感じる場合は、迷わず救急外来を受診してください。',
+      '本サイト上では、これらの病気にただちに119番（救急車）を呼ぶべき特定のサインは記載されていません。ただし、急に大きく悪化した場合や、何かいつもと違うと感じる場合は、救急外来を直接受診できます。',
     alongsideTitle: '同じ病気を診るほかの診療科',
     emergencyLink: '救急科で診る病気を見る',
   },
@@ -90,7 +90,7 @@ export const landing: Dict['landing'] = {
     },
     noninvasive: {
       label: '体内に器具を入れない検査',
-      text: '体内に器具を入れることはありません。採血や電極の貼り付け、皮膚へのゼリー塗布は含みません。',
+      text: 'このサイトでは、採血、電極の貼り付け、皮膚にゼリーを塗ることだけでは「体内に器具を入れる検査」に分類していません。',
     },
     radiation: {
       label: '少量の放射線を使用',
