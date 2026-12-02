@@ -1,0 +1,850 @@
+{
+  "radiating-pain": {
+    "name": "放散痛",
+    "plain": {
+      "short": "手足へ広がる痛み",
+      "card": [
+        "1か所から始まり",
+        "線のように走る"
+      ]
+    },
+    "definition": "ある1か所から始まった痛みが、神経の通り道に沿って遠くまで線のように走っていく痛みです。腰の椎間板ヘルニアで神経の根元が圧迫されると、腰やお尻から太ももの裏、ふくらはぎ、さらには足先まで痛みが走ることがあります。首の神経の根元が圧迫されると、首や肩から腕・手にかけて広がります。",
+    "mechanism": "飛び出した椎間板に脊髄から出る神経の根元（神経根）が押されたり、周囲の炎症物質に刺激されたりすると、その神経が担当する範囲全体に症状が出ます。そのため、実際に圧迫されている場所から離れた部位まで痛みます。咳やくしゃみ、長時間の座位、前かがみの姿勢で悪化しやすいのが特徴です。関連痛と違い、放散痛では痛みが出発する元の場所も痛みます。169人を対象とした研究では、多くの患者で教科書的な皮膚分節（デルマトーム）の地図どおりには一致せず、一致しやすかったのはS1神経根が関わる場合でした。",
+    "examples": [
+      "坐骨神経痛（腰椎椎間板ヘルニアによる神経根の圧迫）",
+      "頸椎椎間板ヘルニア（首や肩から腕へ走る痛み）",
+      "脊柱管狭窄症による脚の痛み"
+    ],
+    "variants": [
+      "腰の神経根が圧迫された場合（坐骨神経痛）",
+      "首の神経根が圧迫された場合（首・肩から腕へ走る痛み）"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sciatica",
+        "url": "https://www.nhs.uk/conditions/sciatica/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Low Back Pain",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Lumbar Disc Herniation",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
+      },
+      {
+        "title": "MSD Manual Professional Version: Cervical Disc Herniation",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/cervical-disc-herniation"
+      },
+      {
+        "title": "Murphy DR et al. Pain patterns and descriptions in patients with radicular pain: Does the pain necessarily follow a specific dermatome? (2009)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2753622/"
+      },
+      {
+        "title": "Wikipedia: Referred pain",
+        "url": "https://en.wikipedia.org/wiki/Referred_pain"
+      }
+    ]
+  },
+  "referred-pain": {
+    "name": "関連痛",
+    "plain": {
+      "short": "別の場所が痛む",
+      "card": [
+        "原因は内臓にあるが",
+        "離れた場所が痛む"
+      ]
+    },
+    "definition": "体の中の内臓に異常があるのに、そこから離れた体の表面に痛みが現れ、元の臓器の上はほとんど痛まないこともある痛みです。たとえば心臓の血流が不足したときに、左肩・左腕・あごが痛むことがあります。",
+    "mechanism": "一般的な説明では、内臓からの感覚神経と体の表面の一部からの感覚神経が脊髄に入るときに同じ神経細胞に合流するため、脳が出どころを区別できず体表の痛みとして認識すると考えられています。これは複数ある仮説の1つで、正確な仕組みはまだ確定していません。アニメーションでは代表的な臓器と痛みを感じる部位を示しています。心臓の痛みは左肩・左腕の内側・あごに、胆のうや肝臓の痛みは右肩や右の肩甲骨に、腎臓や尿管（腎臓と膀胱をつなぐ管）の痛みは下腹部や足の付け根に現れます。初期の虫垂炎はおへその周りが痛み、胃・十二指腸潰瘍やすい臓の痛みは背中に広がることがあります。",
+    "examples": [
+      "狭心症・心筋梗塞（左肩・左腕・あごの痛み）",
+      "胆のうの病気（右の肩甲骨付近の痛み）",
+      "腎結石・尿管結石（下腹部や足の付け根の痛み）",
+      "初期の虫垂炎（おへその周りの痛み）"
+    ],
+    "variants": [
+      "心臓（狭心症・心筋梗塞）",
+      "胆のう・肝臓（胆のう炎・胆石）",
+      "腎臓・尿管（結石）",
+      "虫垂（初期の虫垂炎）",
+      "胃・十二指腸（潰瘍）",
+      "すい臓（すい炎）"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Referred pain",
+        "url": "https://en.wikipedia.org/wiki/Referred_pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Unstable Angina)",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      },
+      {
+        "title": "MSD Manual Professional Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ]
+  },
+  "spreading-pain": {
+    "name": "拡散痛",
+    "plain": {
+      "short": "じわっと広がる",
+      "card": [
+        "1点から始まり",
+        "周囲にぼんやり広がる"
+      ]
+    },
+    "definition": "ある1か所から周囲の全方向へ痛みが広がっていく状態です。範囲が広がって境界がぼやけ、正確にどの1点が痛むのか言いにくくなります。たとえば歯の中の神経（歯髄）が炎症を起こすと、どの歯が痛いのか、上の歯か下の歯かさえわかりにくくなることがよくあります。",
+    "mechanism": "神経が強い刺激を長く受け続けると、痛みを処理する脊髄や脳の神経細胞が興奮しやすくなります（中枢性感作）。その結果、最初に問題が起きた場所よりも広い範囲に痛みを感じるようになります。放散痛は1本の神経に沿って遠くまで線のように走るのに対し、拡散痛は1か所からその周囲へと面のように広がるのが違いです。",
+    "examples": [
+      "歯髄炎（どの歯が痛いのかはっきりわからない）",
+      "神経損傷のあとに少しずつ広がっていく痛み"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Pulpitis",
+        "url": "https://www.msdmanuals.com/professional/dental-disorders/common-dental-disorders/pulpitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      }
+    ]
+  },
+  "tenderness": {
+    "name": "圧痛",
+    "plain": {
+      "short": "押すと痛む",
+      "card": [
+        "その場所を押すと",
+        "はっきり痛む"
+      ]
+    },
+    "definition": "医師が手で押したときに現れる痛みです。診察で見つかる所見の1つで、押して痛む場所は通常、異常が起きている臓器の真上にあります。",
+    "mechanism": "炎症・腫れ・けががある組織では、炎症物質によって痛みの神経末端が過敏になり、少しの刺激でも反応しやすくなります。そこを押すことで力が加わり痛みが引き起こされます。圧痛点は多くの場合、原因となる臓器の真上の体表に出るため、医師は異常の場所を絞り込む手がかりにします。急性虫垂炎で右下腹部のマックバーニー点に圧痛が出るのが典型例です。",
+    "examples": [
+      "急性虫垂炎（右下腹部のマックバーニー点を押すと痛む）",
+      "急性ウイルス性肝炎（肝臓のあたりを押すと痛む）",
+      "肋軟骨炎などの胸壁のトラブル（胸の特定の1点を押すと痛む）",
+      "腎結石（わき腹を押すと痛む）"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Urinary Calculi",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+      }
+    ]
+  },
+  "rebound-tenderness": {
+    "name": "反跳痛",
+    "plain": {
+      "short": "離すともっと痛む",
+      "card": [
+        "押すときも痛むが",
+        "離した瞬間に響く"
+      ]
+    },
+    "definition": "医師がお腹をゆっくり押したあと急に手を離したとき、押したときよりも離した瞬間の方が強く痛む現象を反跳痛といいます。押したときに痛むのは「圧痛」で、両者は別の所見です。",
+    "mechanism": "お腹の壁の内側には腹膜（壁側腹膜）という薄い膜が張っており、炎症が起きると引き伸ばしや揺れに非常に敏感になります。手を急に離すとお腹の壁が元に戻るときに炎症を起こした腹膜が大きく動くため、離した瞬間に最も強い痛みが出ます。反跳痛は腹膜への刺激を示唆し、急性虫垂炎などでみられますが、反跳痛がなくても虫垂炎を否定することはできません。",
+    "examples": [
+      "急性虫垂炎（右下腹部のマックバーニー点）",
+      "胃や腸に穴が開いたことによる腹膜炎"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Blumberg's sign",
+        "url": "https://en.wikipedia.org/wiki/Blumberg%27s_sign"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+      }
+    ]
+  },
+  "percussion-tenderness": {
+    "name": "叩打痛",
+    "plain": {
+      "short": "たたくと響く",
+      "card": [
+        "軽くたたくと",
+        "奥にズンと響く"
+      ]
+    },
+    "definition": "医師が片方の手のひらを体に当て、もう一方の握りこぶしで手の甲を軽くたたいたときに体の奥に響く痛みです。最もよく調べるのは、背中の一番下の肋骨と背骨の間（肋骨脊柱角）で、腎臓のあたりの叩打痛とも呼ばれます。",
+    "mechanism": "肋骨脊柱角のすぐ下に腎臓があります。腎臓に炎症が起きていたり、尿路が詰まって腎臓が腫れていたりすると、たたいた振動が腎臓に伝わって痛みが出ます。医師はまず指で軽く押して確認し、それで痛みが出ない場合にたたいて調べることが一般的です。この所見は腎臓の病気だけでなく、大腸の始まりの裏側にある虫垂の炎症などでも出ることがあるため、あくまで手がかりの1つとして使われます。",
+    "examples": [
+      "急性腎盂腎炎（腎臓の細菌感染）",
+      "腎結石・尿管結石"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Costovertebral angle tenderness",
+        "url": "https://en.wikipedia.org/wiki/Costovertebral_angle_tenderness"
+      },
+      {
+        "title": "Wikipedia: Costovertebral angle",
+        "url": "https://en.wikipedia.org/wiki/Costovertebral_angle"
+      },
+      {
+        "title": "MSD Manual Professional Version: Urinary Calculi",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+      }
+    ]
+  },
+  "colic": {
+    "name": "疝痛",
+    "plain": {
+      "short": "波のように痛む",
+      "card": [
+        "波のように強まり",
+        "少し治まるを繰り返す"
+      ]
+    },
+    "definition": "波のように強弱を繰り返す激しい痛みです。軽い痛みから一気にピークまで強まり、やがて少し和らいだかと思うと、短い間隔のあとにまたぶり返します。代表例は、尿管（腎臓と膀胱をつなぐ管）に結石が詰まって起こる腎疝痛です。",
+    "mechanism": "尿管に結石が詰まると尿が流れなくなり、その上流の尿管や腎臓が引き伸ばされます。内臓の痛みは主に引き伸ばしや筋肉の強い収縮に反応するため、管の壁がぎゅっと縮むたびに痛みがピークになり、緩むと一時的に和らぎます。腸が詰まる腸閉塞でも同じで、詰まった上流に食べ物・水分・ガスがたまって引き伸ばされ、波打つ腹痛が起こり、進行すると持続的な痛みになることがあります。",
+    "examples": [
+      "腎結石・尿管結石による痛み（腎疝痛：わき腹から下腹部・足の付け根へ走る）",
+      "腸閉塞（お腹の張りを伴い、波のように強弱する腹痛）",
+      "胆石発作（胆道疝痛）"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Urinary Calculi",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+      },
+      {
+        "title": "NHS: Kidney stones, symptoms",
+        "url": "https://www.nhs.uk/conditions/kidney-stones/symptoms/"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Intestinal Obstruction",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/intestinal-obstruction"
+      }
+    ]
+  },
+  "distending-pain": {
+    "name": "膨満痛",
+    "plain": {
+      "short": "張って苦しい",
+      "card": [
+        "中からパンパンに",
+        "張って押される感じ"
+      ]
+    },
+    "definition": "内側から外に向かって押し広げられるような重い痛みで、お腹などの張り感を伴うことがよくあります。ピンポイントでどこが一番痛いかは言いにくいのが特徴です。",
+    "mechanism": "腸などの中空の臓器にガス・水分・食べ物がたまったり、肝臓などの臓器が腫れたりすると、臓器の壁が引き伸ばされます。内臓の痛みは引き伸ばしに敏感で、多くの場合、奥深くてぼんやりした鈍い痛みとして感じられ、吐き気を伴うことがよくあります。",
+    "examples": [
+      "急性ウイルス性肝炎（お腹の右上にある肝臓が腫れて張るように痛む）",
+      "腸閉塞（お腹がパンパンに張って痛む）"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Intestinal Obstruction",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/intestinal-obstruction"
+      }
+    ]
+  },
+  "stabbing-pain": {
+    "name": "刺痛",
+    "plain": {
+      "short": "針で刺す痛み",
+      "card": [
+        "針でチクッと刺す",
+        "短い痛みの繰り返し"
+      ]
+    },
+    "definition": "針でチクッと刺されるような痛みです。範囲は狭く、素早く出てすぐ引き、何度も繰り返すことがあります。",
+    "mechanism": "体の表面に近い場所で起きる急な痛みは、伝達の速い神経線維を通って脳に届くため、場所がはっきりしており短時間で消えやすいです。肺を包む薄い膜（胸膜）に炎症があると、息を吸ったり咳をしたりするたびに鋭い刺すような痛みが出ます。数秒で消えて繰り返すチクッとした胸の痛みが重い病気によることはまれですが、胸の痛みが突然起きて15分以上続く場合や、腕やあごへ広がる場合、息苦しさを伴う場合は、すぐに119番（救急車）に連絡するか救急外来を受診してください。",
+    "examples": [
+      "胸膜炎（息を吸うときや咳をするときの胸の痛み）",
+      "ウイルス性胸膜炎",
+      "帯状疱疹（発疹が出る前の皮膚のチクチク・ピリピリした痛み）"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pleurisy",
+        "url": "https://www.nhs.uk/conditions/pleurisy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Viral Pleuritis",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pleural-and-mediastinal-disorders/viral-pleuritis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shingles",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      }
+    ]
+  },
+  "burning-pain": {
+    "name": "灼熱痛",
+    "plain": {
+      "short": "焼けるような痛み",
+      "card": [
+        "火傷したように",
+        "ヒリヒリ熱く痛む"
+      ]
+    },
+    "definition": "火傷したときや酸がしみたときのように、熱くヒリヒリ・ジリジリ焼ける痛みです。",
+    "mechanism": "主な原因は2つあります。1つは消化管によるもので、胃酸が食道へ逆流したり、胃や十二指腸に潰瘍ができたりすると、みぞおちや胸の奥が焼けるように痛みます。食事や制酸薬で和らぐことがよくあります。もう1つは神経そのものの傷みによるもので、傷ついた神経が勝手に異常な痛み信号を出すため、何も触れていなくても焼けつくように痛み、チクチクしたしびれを伴うことがよくあります。",
+    "examples": [
+      "逆流性食道炎・胃食道逆流症（みぞおちからのどへこみ上げる胸やけ）",
+      "胃潰瘍・十二指腸潰瘍（みぞおちの焼けるような痛み）",
+      "糖尿病性末梢神経障害（足の焼けるような痛み）",
+      "帯状疱疹後神経痛"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      },
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      }
+    ]
+  },
+  "dull-pain": {
+    "name": "鈍痛",
+    "plain": {
+      "short": "重く鈍い痛み",
+      "card": [
+        "ズーンと重く鈍い",
+        "場所がはっきりしない"
+      ]
+    },
+    "definition": "鋭くはないものの重苦しく鈍い痛みです。比較的広い範囲に広がり、正確にどの1点が痛むかは特定しにくいです。",
+    "mechanism": "深い部分の筋肉、骨を覆う膜、内臓などから起きることが多く、伝達の遅い細い神経線維で運ばれるため、ゆっくり強まり長く続いて場所を特定しにくいのが特徴です。内臓由来の痛みは吐き気を伴うことがよくあり、腰の奥深くに場所のはっきりしない痛みとして感じることもあります。",
+    "examples": [
+      "腰の筋肉の疲労や筋筋膜性腰痛",
+      "腎結石やすい炎による腰の奥の持続的な痛み",
+      "初期の虫垂炎（おへその周りのぼんやりした痛み）"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Low Back Pain",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+      }
+    ]
+  },
+  "sharp-pain": {
+    "name": "鋭痛",
+    "plain": {
+      "short": "刃物のような痛み",
+      "card": [
+        "鋭く強い痛みで",
+        "場所を指で示せる"
+      ]
+    },
+    "definition": "鋭く強烈で範囲がはっきりした痛みで、ナイフで切られるようだと表現されることもあります。多くの場合、どこが痛いか指で示すことができます。",
+    "mechanism": "皮膚、骨の表面の膜、お腹の壁の内側を覆う腹膜には痛みの神経末端が多く分布しています。突然の強い痛みは伝達の速い神経線維で脳に伝わるため、痛む場所がはっきりわかります。最初から突然激しく痛む腹痛では、胃や腸に穴が開く消化管穿孔を疑う必要があります。胃酸や腸の内容物が腹腔内に漏れて腹膜を直接刺激し、痛みがすぐにお腹全体に広がります。激しい腹痛がある場合は、すぐに119番（救急車）に連絡するか救急外来を受診してください。",
+    "examples": [
+      "胃潰瘍・十二指腸潰瘍の穿孔（上腹部の突然の激痛がすぐにお腹全体へ広がる）",
+      "皮膚の切り傷",
+      "気胸（片側の胸の痛みで、息を吸うと悪化する）"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ]
+  },
+  "tearing-pain": {
+    "name": "引き裂かれるような痛み",
+    "plain": {
+      "short": "裂けるような激痛",
+      "card": [
+        "突然バリッと裂ける",
+        "耐えがたい激痛"
+      ]
+    },
+    "definition": "体の中で何かが引き裂かれるような突然の激しい痛みです。多くの場合、胸の前側や背中の肩甲骨の間に現れます。代表例は、体の最も太い動脈の壁が裂ける大動脈解離です。",
+    "mechanism": "大動脈の内側の膜に裂け目ができると、血液が動脈の壁の層に入り込み、血管に沿って壁を引き裂いていきます。裂け目が広がるにつれて、痛みも最初の場所から別の場所へ移動することがよくあります。大動脈解離は命に関わる緊急事態です。このような痛みが出たら、すぐに119番（救急車）に連絡してください。",
+    "examples": [
+      "大動脈解離（胸の前側や肩甲骨の間の突然の激痛で、裂け目の広がりとともに移動することがある）"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Aortic Dissection",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      }
+    ]
+  },
+  "throbbing-pain": {
+    "name": "拍動痛",
+    "plain": {
+      "short": "脈打つような痛み",
+      "card": [
+        "ズキンズキンと",
+        "心臓の鼓動のように"
+      ]
+    },
+    "definition": "ズキンズキンとリズムを刻む痛みです。多くの人が脈拍に合わせて痛むと感じます。代表例は片頭痛です。",
+    "mechanism": "従来は、心臓の鼓動に合わせて頭部の血管が拍動することで起きると説明されてきました。片頭痛の発作では三叉神経系が活性化し、頭蓋内の血管や髄膜（脳を包む膜）に痛みを伴う炎症を起こす物質が放出されます。ただし、小規模な研究では患者が感じる痛みのリズムは実際の心拍数より遅く同期していないことが示されており、リズムは脳そのものから生じている可能性があり、正確な仕組みはまだわかっていません。",
+    "examples": [
+      "片頭痛（おでこやこめかみに多く、日常の動作で悪化する）",
+      "幻肢痛（脈打つように痛むと表現する人もいる）"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Migraine",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/migraine"
+      },
+      {
+        "title": "Mo J, Maizels M, Ding M, Ahn AH. Does throbbing pain have a brain signature? Pain (2013)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679361"
+      },
+      {
+        "title": "MSD Manual Professional Version: Pain Following Amputation",
+        "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/pain-following-amputation"
+      }
+    ]
+  },
+  "lancinating-pain": {
+    "name": "電撃痛",
+    "plain": {
+      "short": "電気が走る痛み",
+      "card": [
+        "ビリッと一瞬走り",
+        "すぐ消える激痛"
+      ]
+    },
+    "definition": "電気ショックのように一瞬で突き抜ける激しい痛みです。突然現れて素早く引きます。代表例は三叉神経痛で、物をかむ・歯を磨く・笑うといった動作が引き金になり、1回の発作は数秒から2分ほど続きます。",
+    "mechanism": "神経が圧迫されたり傷ついたりすると過敏になり、神経のイオンチャネルが異常に増えるため、わずかな刺激でも強い信号が一斉に発射されます。三叉神経痛のよくある原因は、頭蓋内の血管が三叉神経の根元を圧迫することです。長期間の圧迫で神経を包む絶縁体（髄鞘）が傷むという見方もありますが、詳しい仕組みはまだ完全にはわかっていません。",
+    "examples": [
+      "三叉神経痛（顔の痛みで、上のあご付近に最も多い）",
+      "そのほかの神経障害性疼痛",
+      "幻肢痛でみられる走るような痛み"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Trigeminal Neuralgia",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/trigeminal-neuralgia"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      },
+      {
+        "title": "Wikipedia: Phantom pain",
+        "url": "https://en.wikipedia.org/wiki/Phantom_pain"
+      }
+    ]
+  },
+  "crushing-pain": {
+    "name": "絞扼痛",
+    "plain": {
+      "short": "締め付ける圧迫感",
+      "card": [
+        "胸に重いものが乗り",
+        "締め付けられる感じ"
+      ]
+    },
+    "definition": "胸に重いものがのしかかったり、帯でぎゅっと締め付けられたりするような重苦しい痛みです。痛みというより圧迫感・締め付け感・重だるさとして感じる人もいます。",
+    "mechanism": "心臓に血液を送る冠動脈が狭くなると、心臓の働きに必要な血液や酸素が十分に届かなくなります。血流が不足した心筋（虚血）はこのような痛みを起こします。心臓の痛み神経は脊髄の脇の神経節で腕やあごなどの神経と重なるため、左肩・左腕の内側・あご・背中へ広がることがよくあります。安定狭心症では労作時に起きて数分続き、休むと治まります。心筋梗塞では痛みがより強く長く続き、安静にしてもニトログリセリンを舌下に含んでも治まりません。すぐに119番（救急車）に連絡してください。",
+    "examples": [
+      "安定狭心症（動いたときに起き、数分続いて休むと治まる）",
+      "心筋梗塞（より強く長く続き、休んでも治まらない）"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Stable Angina",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Unstable Angina)",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      }
+    ]
+  },
+  "vague-pain": {
+    "name": "漠然とした痛み",
+    "plain": {
+      "short": "シクシク弱い痛み",
+      "card": [
+        "我慢できる程度に",
+        "シクシク断続的に"
+      ]
+    },
+    "definition": "我慢できる程度の軽くぼんやりした痛みです。出たり引いたりすることもあれば、長く続くこともあります。",
+    "mechanism": "多くは内臓や深い組織から起こり、伝達の遅い細い神経線維で脳に運ばれます。じわっと鈍く続いて場所が特定しにくいのが特徴です。痛みが軽いからといって軽い病気とは限りません。発熱、体重減少、夜間に目が覚める痛み、吐血や血便、皮膚や白目が黄色くなる症状（黄疸）を伴う場合は早めに受診してください。",
+    "examples": [
+      "胃潰瘍・十二指腸潰瘍（みぞおちのシクシクした痛みで、食事や制酸薬で和らぐことがある）",
+      "過敏性腸症候群（繰り返す腹痛に、下痢や便秘など便通の変化を伴うことが多い）"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Chronic Abdominal Pain and Recurring Abdominal Pain",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/chronic-abdominal-pain-and-recurring-abdominal-pain"
+      }
+    ]
+  },
+  "aching-pain": {
+    "name": "うずく痛み",
+    "plain": {
+      "short": "だるく重い痛み",
+      "card": [
+        "筋肉がだるく重く",
+        "動かすと強く感じる"
+      ]
+    },
+    "definition": "筋肉がだるく重くうずく痛みです。動かしたり伸ばしたり押したりすると目立ち、じっとしていると軽くなります。",
+    "mechanism": "慣れない運動や過度な運動、特に筋肉が引き伸ばされながら力を発揮する動きによって筋線維に微細な傷がつき、その後の炎症で痛みの神経末端が刺激されます。運動後1日かけて徐々に強まり、1〜3日後にピークを迎え、およそ1週間で引いていきます。かつては乳酸の蓄積が原因といわれていましたが、現在ではほぼ否定されています。インフルエンザなどの感染症でも全身の筋肉痛が起こり、背中や脚で特に目立ちます。",
+    "examples": [
+      "遅発性筋肉痛（運動の数日後に起こる筋肉痛。太ももの裏など）",
+      "インフルエンザによる全身の筋肉痛"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Delayed onset muscle soreness",
+        "url": "https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Influenza (Flu)",
+        "url": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/influenza-flu"
+      }
+    ]
+  },
+  "migratory-shifting-pain": {
+    "name": "移動痛",
+    "plain": {
+      "short": "別の場所へ移る",
+      "card": [
+        "最初は別の場所で",
+        "あとから移って続く"
+      ]
+    },
+    "definition": "最初は別の場所が痛み、数時間後に別の場所へ移動してそこにとどまる痛みです。典型例は急性虫垂炎で、最初はおへその周りやみぞおちが痛み、そのあとお腹の右下へ移ります。",
+    "mechanism": "虫垂に炎症が始まると、内部が詰まって引き伸ばされます。この段階の内臓痛は場所がはっきりせず、おへその周りに感じられます。炎症が進むと右下腹部の壁側腹膜（お腹の壁の内側の膜）が刺激されるため、場所が明確で鋭い痛みに変わり、右下腹部に固定されて咳や動作で悪化します。ただし半数以上の人ではこの典型的な移動がみられず、痛みが移らなくても虫垂炎は否定できません。",
+    "examples": [
+      "急性虫垂炎（おへその周りやみぞおちから右下腹部へ移動する）"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ]
+  },
+  "wandering-pain": {
+    "name": "遊走痛",
+    "plain": {
+      "short": "あちこち移り動く",
+      "card": [
+        "1か所が落ち着くと",
+        "別の場所が痛む"
+      ]
+    },
+    "definition": "複数の関節や部位の間を痛みが移り動く状態です。1か所が落ち着いてくると別の場所が痛み始め、痛む場所が固定しません。",
+    "mechanism": "免疫の働きを通じて全身に炎症や感染が及ぶ病気で多くみられます。たとえばリウマチ熱では、溶連菌によるのどの感染から2〜3週間後、細菌に対する免疫反応が誤って自分の関節の内側の膜（滑膜）を攻撃し、次々と別の関節に炎症が起きて、1つが引くと別の関節が痛みます。1度だけ移動してそこにとどまる移動痛とは異なります。",
+    "examples": [
+      "リウマチ熱（足首・ひざ・ひじ・手首などの大きな関節が次々と痛む）",
+      "播種性淋菌感染症（全身に広がった淋菌感染）"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Rheumatic Fever",
+        "url": "https://www.msdmanuals.com/professional/pediatrics/miscellaneous-bacterial-infections-in-infants-and-children/rheumatic-fever"
+      },
+      {
+        "title": "MSD Manual Professional Version: Pain in Multiple Joints",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/pain-in-and-around-joints/pain-in-multiple-joints"
+      }
+    ]
+  },
+  "traction-pain": {
+    "name": "牽引痛",
+    "plain": {
+      "short": "伸ばすと痛む",
+      "card": [
+        "神経や筋が伸びると",
+        "引きつるように痛む"
+      ]
+    },
+    "definition": "神経や組織が引っ張られたり引き伸ばされたりしたときに現れる、または悪化する痛みです。",
+    "mechanism": "圧迫や刺激を受けている神経の根元は、引き伸ばされると痛みます。医師はわざと伸ばす動作をしてこの痛みを確かめます。仰向けに寝てひざを伸ばしたまま脚をゆっくり持ち上げたとき、太ももの裏からひざ下へ痛みが走れば、腰の神経根が刺激されているサインです（下肢伸展挙上テスト：SLRテスト）。座った状態でひざを伸ばしたときにも同様の痛みが出ることがあります。",
+    "examples": [
+      "腰椎椎間板ヘルニア（脚を伸ばして持ち上げると腰や脚の痛みが強まる）",
+      "上位の腰椎椎間板ヘルニア（大腿神経伸展テストで太ももの前側が痛む）"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Lumbar Disc Herniation",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
+      }
+    ]
+  },
+  "cramping-pain": {
+    "name": "けいれん痛",
+    "plain": {
+      "short": "つるような痛み",
+      "card": [
+        "筋肉が急にギュッと",
+        "強く縮んで痛む"
+      ]
+    },
+    "definition": "筋肉が自分の意思とは関係なく急に強く縮むことで起きる激しい痛みで、一般には「つる」「こむら返り」などと呼ばれます。持続時間は短く、筋肉が緩むと痛みは和らぎます。",
+    "mechanism": "ふくらはぎなどの筋肉は、運動・脱水・血液中のカルシウムやカリウム、マグネシウム不足などによって急にけいれんすることがあり、運動中や運動後、夜間の睡眠中によく起きます。子宮のような平滑筋もけいれんします。生理痛では子宮内膜で作られるプロスタグランジンが子宮を強く収縮させて血流を減らし、下腹部から腰や太ももへ広がるけいれん性の痛みを引き起こします。",
+    "examples": [
+      "夜間のふくらはぎのこむら返り",
+      "運動中・運動後の筋肉のつり",
+      "機能性月経困難症（一般的な生理痛による下腹部のけいれん痛）"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Muscle Cramps",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/symptoms-of-neurologic-disorders/muscle-cramps"
+      },
+      {
+        "title": "MSD Manual Professional Version: Dysmenorrhea",
+        "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea"
+      }
+    ]
+  },
+  "neuropathic-pain": {
+    "name": "神経障害性疼痛",
+    "plain": {
+      "short": "焼けてしびれる",
+      "card": [
+        "ピリピリ焼ける感じ",
+        "電気が走ることも"
+      ]
+    },
+    "definition": "神経そのものの損傷や病気によって起こる痛みで、神経痛とも呼ばれます。焼けるような痛み、電気が走るような痛み、ピリピリ・チクチクした感覚を伴うことがよくあります。体中に張り巡らされた末梢神経だけでなく、脊髄や脳の障害でも起こります。",
+    "mechanism": "神経が傷つくとイオンチャネルが異常に増え、傷ついた神経が勝手に痛み信号を送り続けるようになります。こうした異常信号が続くと脊髄や脳の痛み経路が過敏になり、普段なら痛まない刺激で痛んだり、痛みの範囲が広がったりします。元の病気が治ったあとも痛みが残ることがよくあります。",
+    "examples": [
+      "糖尿病性末梢神経障害（足が焼けるように痛む）",
+      "帯状疱疹後神経痛",
+      "脳卒中後の中枢性疼痛",
+      "幻肢痛"
+    ],
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      }
+    ]
+  },
+  "allodynia": {
+    "name": "アロディニア",
+    "plain": {
+      "short": "軽く触れても痛む",
+      "card": [
+        "そっと触れただけで",
+        "痛みを感じる"
+      ]
+    },
+    "definition": "軽く触れる、服が肌とこすれる、少し温かい・冷たいものが当たるといった、本来はまったく痛くない刺激で痛みを感じる状態です。異痛症とも呼ばれます。",
+    "mechanism": "神経系が過敏になると、感覚を処理する脊髄や脳の神経細胞が過剰に興奮し、通常なら痛みにならない信号まで痛みとして受け取ってしまいます。「触覚」が「痛み」へと感覚の種類そのものが変わるのが特徴で、もともと痛い刺激がより強く感じられる痛覚過敏とは異なります。",
+    "examples": [
+      "帯状疱疹（発疹に軽く触れただけで強く痛む）",
+      "片頭痛",
+      "線維筋痛症",
+      "複合性局所疼痛症候群（CRPS）"
+    ],
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "Wikipedia: Allodynia",
+        "url": "https://en.wikipedia.org/wiki/Allodynia"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shingles",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      }
+    ]
+  },
+  "hyperalgesia": {
+    "name": "痛覚過敏",
+    "plain": {
+      "short": "痛みを強く感じる",
+      "card": [
+        "少し痛い刺激でも",
+        "普段よりずっと痛む"
+      ]
+    },
+    "definition": "本来から痛みを感じる刺激に対して、普段よりもずっと強い痛みを感じる状態です。感覚の種類は同じで、強さだけが増幅されています。",
+    "mechanism": "組織にけがや炎症があると、プロスタグランジンなどの炎症物質が痛みの神経末端の反応しやすさを高め、さらに持続的な痛み信号によって脊髄での伝達も増幅されます。傷ついた場所そのものが過敏になるのを一次性痛覚過敏、その周囲の傷ついていない組織まで過敏になるのを二次性痛覚過敏といいます。オピオイド鎮痛薬の長期使用でも起こることがあります。",
+    "examples": [
+      "火傷やけがのあとの皮膚",
+      "炎症が起きている組織",
+      "オピオイド鎮痛薬の長期使用による痛みの過敏化（オピオイド誘発性痛覚過敏）"
+    ],
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "Wikipedia: Hyperalgesia",
+        "url": "https://en.wikipedia.org/wiki/Hyperalgesia"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      }
+    ]
+  },
+  "phantom-limb-pain": {
+    "name": "幻肢痛",
+    "plain": {
+      "short": "ない手足が痛む",
+      "card": [
+        "失った手や足が",
+        "今もあるように痛む"
+      ]
+    },
+    "definition": "手足を切断したあとに、すでに失われたはずの部分に痛みを感じる状態です。痛みは実際に感じている本物の痛みであり、「幻」という言葉は痛みを感じる場所を指すにすぎません。",
+    "mechanism": "正確な仕組みはまだ明らかになっておらず、末梢神経と脳・脊髄の両方が関わっていると考えられています。切断された神経の端に神経組織の小さなこぶ（神経腫）ができて勝手に信号を出したり、かつてその手足を担当していた脳の領域が隣接する領域に置き換わったりします。この脳の再編成が大きいほど痛みが強くなる傾向があります。痛みは発作的に起きることが多く、チクチク、走るような痛み、拍動感、焼ける感じ、締め付けられる感じなどさまざまに表現されます。",
+    "examples": [
+      "脚の切断後に、もうない足先が痛むと感じる",
+      "腕の切断後に、もうない手がぎゅっと握りつぶされるように感じる"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Pain Following Amputation",
+        "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/pain-following-amputation"
+      },
+      {
+        "title": "Wikipedia: Phantom pain",
+        "url": "https://en.wikipedia.org/wiki/Phantom_pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      }
+    ]
+  }
+}
