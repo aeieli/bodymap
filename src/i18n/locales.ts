@@ -5,7 +5,22 @@
 export const LOCALE_CODES = ['en', 'zh', 'fr', 'es', 'de', 'ja', 'ko'] as const;
 export type Locale = (typeof LOCALE_CODES)[number];
 
-export interface LocaleInfo {
+interface LocalePresentation {
+  /** Text between complete SEO description sentences. */
+  sentenceSeparator: '' | ' ';
+  /** Show the English medical name next to the localized name on detail pages. */
+  showEnglishMedicalName: boolean;
+  /** Typography and label casing for share cards. */
+  og: {
+    fontFamily: string;
+    titleLayout: 'segmented' | 'balanced';
+    lowercaseLabels?: boolean;
+    keepWords?: boolean;
+    hyphenate?: boolean;
+  };
+}
+
+export interface LocaleInfo extends LocalePresentation {
   code: Locale;
   enabled: boolean;
   /** <html lang> and hreflang. */
@@ -26,7 +41,7 @@ export interface LocaleInfo {
   genericLinks: readonly string[];
 }
 
-export const LOCALES: Readonly<Record<Locale, LocaleInfo>> = {
+const BASE_LOCALES: Readonly<Record<Locale, Omit<LocaleInfo, keyof LocalePresentation>>> = {
   en: {
     code: 'en',
     enabled: true,
@@ -120,9 +135,64 @@ export const LOCALES: Readonly<Record<Locale, LocaleInfo>> = {
   },
 };
 
-export const DEFAULT_LOCALE: Locale = 'en';
+const LATIN_OG_FONT = "system-ui, 'Helvetica Neue', 'Noto Sans', sans-serif";
+const PRESENTATION: Readonly<Record<Locale, LocalePresentation>> = {
+  en: {
+    sentenceSeparator: ' ',
+    showEnglishMedicalName: false,
+    og: { fontFamily: LATIN_OG_FONT, titleLayout: 'balanced', lowercaseLabels: true },
+  },
+  zh: {
+    sentenceSeparator: '',
+    showEnglishMedicalName: true,
+    og: {
+      fontFamily: "'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', system-ui, sans-serif",
+      titleLayout: 'segmented',
+    },
+  },
+  fr: {
+    sentenceSeparator: ' ',
+    showEnglishMedicalName: false,
+    og: { fontFamily: LATIN_OG_FONT, titleLayout: 'balanced' },
+  },
+  es: {
+    sentenceSeparator: ' ',
+    showEnglishMedicalName: false,
+    og: { fontFamily: LATIN_OG_FONT, titleLayout: 'balanced' },
+  },
+  de: {
+    sentenceSeparator: ' ',
+    showEnglishMedicalName: false,
+    og: { fontFamily: LATIN_OG_FONT, titleLayout: 'balanced', hyphenate: true },
+  },
+  ja: {
+    sentenceSeparator: '',
+    showEnglishMedicalName: false,
+    og: {
+      fontFamily: "'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', system-ui, sans-serif",
+      titleLayout: 'segmented',
+    },
+  },
+  ko: {
+    sentenceSeparator: ' ',
+    showEnglishMedicalName: false,
+    og: {
+      fontFamily: "'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif",
+      titleLayout: 'balanced',
+      keepWords: true,
+    },
+  },
+};
 
-export const ENABLED_LOCALES: readonly Locale[] = LOCALE_CODES.filter((code) => LOCALES[code].enabled);
+// Route helpers are also bundled for the browser. Only full-registry consumers need the rendering settings.
+export const LOCALES: Readonly<Record<Locale, LocaleInfo>> = /* @__PURE__ */ Object.fromEntries(
+  /* @__PURE__ */ LOCALE_CODES.map((code) => [code, { ...BASE_LOCALES[code], ...PRESENTATION[code] }]),
+) as Record<Locale, LocaleInfo>;
+
+export const DEFAULT_LOCALE: Locale = 'en';
+export const CONTENT_SOURCE_LOCALE: Locale = 'zh';
+
+export const ENABLED_LOCALES: readonly Locale[] = LOCALE_CODES.filter((code) => BASE_LOCALES[code].enabled);
 
 /** The URL prefix for a language: '' for the default, '/zh' for Chinese. */
 export function localePrefix(locale: Locale): string {

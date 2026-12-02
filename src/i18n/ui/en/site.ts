@@ -3,6 +3,7 @@ import type { Dict } from '../types';
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
 export const site: Dict['site'] = {
+  description: 'BodyMap is Safafish’s interactive 3D guide to symptoms, pain, and common medical tests.',
   home: 'Home',
   mainNav: 'Main navigation',
   menuNav: 'Main navigation (menu)',

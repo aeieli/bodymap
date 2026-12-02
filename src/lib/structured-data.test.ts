@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { z } from 'zod';
 import { DEPARTMENT_IDS } from '../domain/departments';
 import { loadContent } from '../i18n/content';
-import { ENABLED_LOCALES, localePath } from '../i18n/locales';
+import { ENABLED_LOCALES, LOCALES, localePath } from '../i18n/locales';
 import { departmentLanding, examLanding, symptomLanding } from './landing';
 import {
   breadcrumbList,
@@ -28,6 +28,7 @@ const MEDICAL_SPECIALTIES = [
 ];
 const siteUrl = z.string().startsWith(`${SITE}/`);
 const HOMES = ENABLED_LOCALES.map((locale) => `${SITE}${localePath(locale, '/')}`) as [string, ...string[]];
+const language = z.enum(ENABLED_LOCALES.map((locale) => LOCALES[locale].tag));
 const name = z.string().min(1);
 const date = z.iso.date();
 const specialty = z.string().refine((v) => MEDICAL_SPECIALTIES.some((s) => v === `https://schema.org/${s}`), 'a schema.org MedicalSpecialty');
@@ -72,7 +73,7 @@ const WebPage = z.strictObject({
   url: siteUrl,
   name,
   description: name,
-  inLanguage: z.enum(['en', 'zh-CN']),
+  inLanguage: language,
   isPartOf: z.strictObject({ '@id': siteUrl.endsWith('/#website') }),
   publisher: z.strictObject({ '@id': z.literal(`${SITE}/#organization`) }),
   breadcrumb: z.strictObject({ '@id': siteUrl.endsWith('#breadcrumb') }).optional(),
@@ -115,7 +116,7 @@ const WebSite = z.strictObject({
   alternateName: Organization.shape.alternateName,
   description: Organization.shape.description,
   sameAs: Organization.shape.sameAs,
-  inLanguage: z.enum(['en', 'zh-CN']),
+  inLanguage: language,
   publisher: z.strictObject({ '@id': z.literal(`${SITE}/#organization`) }),
   potentialAction: z.strictObject({
     '@type': typed('SearchAction'),

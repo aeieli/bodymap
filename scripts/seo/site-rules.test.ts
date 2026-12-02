@@ -2,6 +2,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
+import { CONTENT_SOURCE_LOCALE, DEFAULT_LOCALE, ENABLED_LOCALES, LOCALES, alternates, localePath, splitLocale } from '../../src/i18n/locales';
 import { checkSite } from './site-rules.mjs';
 
 const SITE = 'https://example.test';
@@ -24,14 +25,12 @@ const words = (key: string) => `${key}：这是一段用来测试的页面描述
 const english = (key: string) =>
   `${key}: a page description written for this test, saying what the page covers, who it is for and what readers find on it, long enough for search results.`;
 
-const HOMES = ['/', '/zh/'];
-const neutral = (route: string) => (route.startsWith('/zh/') ? route.slice(3) : route);
-const isZh = (route: string) => route.startsWith('/zh/');
+const HOMES = ENABLED_LOCALES.map((code) => localePath(code, '/'));
 
 function jsonLd(route: string): string {
   const url = `${SITE}${route}`;
   const page = { '@type': 'WebPage', url };
-  const home = `${SITE}${isZh(route) ? '/zh/' : '/'}`;
+  const home = `${SITE}${localePath(splitLocale(route).locale, '/')}`;
   const graph = HOMES.includes(route)
     ? [page, { '@type': 'WebSite' }, { '@type': 'Organization' }]
     : [page, { '@type': 'BreadcrumbList', itemListElement: [{ item: home }, { item: url }] }];
@@ -39,19 +38,20 @@ function jsonLd(route: string): string {
 }
 
 function alternateLinks(route: string): string {
-  const path = neutral(route);
-  return [`en ${path}`, `zh-CN /zh${path}`, `x-default ${path}`]
-    .map((pair) => pair.split(' '))
-    .map(([hreflang, href]) => `<link rel="alternate" hreflang="${hreflang}" href="${SITE}${href}" />`)
+  return alternates(splitLocale(route).path)
+    .map(({ hreflang, path }) => `<link rel="alternate" hreflang="${hreflang}" href="${SITE}${path}" />`)
     .join('\n');
 }
 
 function html(route: string, page: Page): string {
   const canonical = page.canonical === undefined ? `${SITE}${route}` : page.canonical;
   const ld = page.jsonLd === undefined ? jsonLd(route) : page.jsonLd;
-  const zh = isZh(route);
-  const suffix = HOMES.includes(route) ? '' : zh ? ' · 身体信号图鉴' : ' · BodyMap';
-  return `<!doctype html><html lang="${page.lang ?? (zh ? 'zh-CN' : 'en')}"><head>
+  const { locale, path } = splitLocale(route);
+  const info = LOCALES[locale];
+  const suffix = HOMES.includes(route) ? '' : ` · ${info.siteName}`;
+  const switcher = ENABLED_LOCALES.filter((code) => code !== locale)
+    .map((code) => `<a href="${localePath(code, path)}" hreflang="${LOCALES[code].tag}">${LOCALES[code].native}</a>`);
+  return `<!doctype html><html lang="${page.lang ?? info.tag}"><head>
 <title>${page.title}${suffix}</title>
 <meta name="description" content="${page.description}" />
 ${canonical ? `<link rel="canonical" href="${canonical}" />` : ''}
@@ -64,13 +64,13 @@ ${page.noindex ? '<meta name="robots" content="noindex, nofollow" />' : ''}
 ${ld === null ? '' : `<script type="application/ld+json">${ld}</script>`}
 </head><body>
 ${(page.h1s ?? [page.title]).map((h) => `<h1>${h}</h1>`).join('')}
-${(page.links ?? []).map((href) => `<a href="${href}">${zh ? '去' : 'Go to'} ${href}</a>`).join('')}
-<a href="${zh ? neutral(route) : `/zh${route}`}" hreflang="${zh ? 'en' : 'zh-CN'}">${zh ? 'English' : '简体中文'}</a>
+${(page.links ?? []).map((href) => `<a href="${href}">Go to ${href}</a>`).join('')}
+${switcher.join('')}
 ${page.body ?? ''}
 </body></html>`;
 }
 
-/** A site that passes every rule, in English and Chinese: home links to a list, the list links to two leaves. */
+/** In each enabled language, home links to a list and the list links to two leaves. */
 function goodSite(): Record<string, Page> {
   const site: Record<string, Page> = {
     '/': { title: 'Home', description: english('Home'), links: ['/list/'] },
@@ -83,6 +83,20 @@ function goodSite(): Record<string, Page> {
     '/zh/list/b/': { title: '乙页', description: words('乙'), links: ['/zh/list/'] },
     '/dev/tool/': { title: 'Tool', description: english('Tool'), noindex: true },
   };
+  for (const code of ENABLED_LOCALES) {
+    if (code === DEFAULT_LOCALE || code === CONTENT_SOURCE_LOCALE) continue;
+    const { min, max } = LOCALES[code].description;
+    for (const path of ['/', '/list/', '/list/a/', '/list/b/']) {
+      const page = site[path]!;
+      const key = `${code} ${page.title}`;
+      site[localePath(code, path)] = {
+        ...page,
+        title: key,
+        description: (min > 100 ? english(key) : words(key)).slice(0, max),
+        links: page.links?.map((href) => href.endsWith('/') ? localePath(code, href) : href),
+      };
+    }
+  }
   return site;
 }
 
