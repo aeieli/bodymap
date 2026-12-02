@@ -33,7 +33,7 @@
   },
   "d-dimer": {
     "name": "D-dimer",
-    "plain": "A blood test that shows whether blood clots are forming and breaking down in your body. A normal result largely rules out a clot."
+    "plain": "This blood test measures a substance released when blood clots break down. A normal result can help rule out a clot if your doctor thinks a clot is unlikely. If a clot is more likely, you may still need imaging."
   },
   "amylase-lipase": {
     "name": "Blood amylase and lipase",
@@ -269,7 +269,7 @@
   },
   "temporal-artery-biopsy": {
     "name": "Temporal artery biopsy",
-    "plain": "Under local anaesthetic, a small piece of the artery at the temple is removed and checked under a microscope for inflammation."
+    "plain": "After numbing the area with a local anesthetic, a small piece of the artery at the temple is removed and checked under a microscope for inflammation."
   },
   "joint-mri": {
     "name": "Joint MRI",

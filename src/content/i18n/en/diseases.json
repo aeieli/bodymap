@@ -84,18 +84,19 @@
       "The pain may also be felt in the neck, jaw, shoulder or arm",
       "Usually brought on by exercise, stress, strong emotion or cold, though sometimes there is no clear trigger",
       "An attack usually lasts less than 10 minutes and stops after a few minutes of rest or after using your angina medicine (nitroglycerin)",
-      "During an attack you may feel sick, short of breath, dizzy or sweaty"
+      "During an attack you may feel nauseated, short of breath, dizzy or sweaty"
     ],
     "redFlags": [
       "Call 911 right away for new or unexplained chest pain that is still happening, or chest pain that does not stop with rest or your usual medicine. Do not drive yourself.",
       "For your usual angina, take your prescribed nitroglycerin as directed. Call 911 if the pain has not improved 5 minutes after the first dose, gets worse, or comes back. Follow a different dosing plan only if your provider gave you one.",
-      "Sudden chest pain or discomfort that does not go away and feels like squeezing, pressure, burning or indigestion",
-      "Chest pain that spreads to your left or right arm, neck, jaw, shoulder, upper belly or back",
-      "Chest pain with sweating, nausea, lightheadedness or shortness of breath",
-      "You have been diagnosed with angina, but attacks are worse, more frequent or longer than before, or come on while you are resting"
+      "Sudden chest pain or discomfort that does not go away and feels like squeezing, pressure, burning or indigestion. Call 911 now. Do not drive yourself.",
+      "Chest pain that spreads to your left or right arm, neck, jaw, shoulder, upper belly or back. Call 911 now. Do not drive yourself.",
+      "Chest pain with sweating, nausea, lightheadedness or shortness of breath. Call 911 now. Do not drive yourself.",
+      "You have been diagnosed with angina, but attacks are worse, more frequent or longer than before, or come on while you are resting. Call 911 now. Do not drive yourself."
     ],
     "seeDoctorSoon": [
       "You think you might have angina",
+      "If new chest pain or other possible angina symptoms come and go and have stopped, contact your provider today. If new chest pain is still happening or you have any emergency signs above, call 911.",
       "For stable, unchanged angina, contact your primary care provider or cardiologist within a few days."
     ],
     "sources": [
@@ -428,9 +429,9 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "A fever that lasts more than 4 days. Call promptly for a baby 3 months old or younger with a temperature of 100.4°F (38°C) or higher.",
+      "A fever that lasts more than 4 days. For a baby 3 months old or younger with a rectal temperature of 100.4°F (38°C) or higher, call their provider right away.",
       "Symptoms get worse, or have not improved after 10 days",
-      "A very high temperature, or feeling hot and cold with shivering",
+      "A high fever, or feeling hot and cold with shivering",
       "Shortness of breath or chest pain",
       "A cough that persists, comes back after getting better, or worsens.",
       "You have diabetes, a long-term heart, lung or kidney condition, or a weakened immune system (for example, during chemotherapy)"
@@ -451,6 +452,10 @@
       {
         "title": "Manage Common Cold",
         "url": "https://www.cdc.gov/common-cold/treatment/index.html"
+      },
+      {
+        "title": "MedlinePlus: Fever",
+        "url": "https://medlineplus.gov/ency/article/003090.htm"
       }
     ],
     "msd": {
@@ -863,7 +868,7 @@
     "redFlags": [
       "Sudden severe belly pain",
       "Belly pain that spreads to your back, with vomiting",
-      "A very high temperature, or feeling hot and cold with shivering",
+      "A high fever, or feeling hot and cold with shivering",
       "Yellowing of the skin or the whites of the eyes"
     ],
     "seeDoctorSoon": [
@@ -998,7 +1003,7 @@
       "sore-throat": "A hoarse voice",
       "bloating": "Burping and bloating",
       "difficulty-swallowing": "Food feels stuck in the throat; see a doctor soon",
-      "chest-pain": "Burning behind the breastbone, worse after eating, lying down or bending over; if it is new, or comes with breathlessness, sweating or pain in the arm or jaw, treat it as a heart problem and get emergency care"
+      "chest-pain": "A burning feeling behind the breastbone can get worse after eating, lying down or bending over. If you have new chest pain, or if the pain comes with trouble breathing, sweating or pain in your arm or jaw, it could be a heart attack. Call 911 now. Do not drive yourself."
     },
     "signs": [
       "A burning feeling in the middle of the chest, behind the breastbone (heartburn)",
@@ -1066,7 +1071,7 @@
     "redFlags": [],
     "seeDoctorSoon": [
       "Noticeable weight loss with no known cause",
-      "Bleeding from your bottom, or bloody diarrhea",
+      "Bleeding from the rectum or bloody diarrhea",
       "A hard lump or swelling in your belly",
       "Shortness of breath, a pounding heartbeat, and skin that is paler than usual"
     ],
@@ -1339,7 +1344,7 @@
       "New difficulty walking",
       "Losing control of your bladder or bowels",
       "Hands that suddenly become clumsy, such as being unable to do up buttons",
-      "Signs of a stroke: one side of the face drooping, being unable to lift both arms and keep them up, or slurred or unclear speech"
+      "Signs of a stroke: one side of the face drooping, being unable to lift both arms and keep them up, or slurred or unclear speech. Call 911 now. Do not drive yourself."
     ],
     "seeDoctorSoon": [
       "Sudden severe neck pain, or pain that is getting worse quickly",
@@ -1691,7 +1696,7 @@
       "No feeling around the genitals or anus",
       "Changes in peeing or bowel habits, such as difficulty peeing, or wetting or soiling yourself",
       "Changed feeling in the penis or vagina during sex, or suddenly being unable to get an erection or reach orgasm",
-      "Back pain together with chest pain",
+      "Back pain together with chest pain. Call 911 now. Do not drive yourself.",
       "Back pain that starts after a serious accident, such as a car crash"
     ],
     "seeDoctorSoon": [
@@ -1743,9 +1748,9 @@
       "Can last from a few weeks to a few months"
     ],
     "redFlags": [
-      "Chest pain that starts suddenly or spreads to the arm, neck or jaw, or a tight feeling in the chest: this could be a heart attack",
-      "Chest pain with difficulty breathing, a very fast heartbeat or coughing up blood: this could be a blood clot in the lung (pulmonary embolism)",
-      "Sudden severe pain in the chest or back that feels like something tearing inside, with shortness of breath or difficulty walking, seeing or speaking: this could be a tear in the body's main artery (aortic dissection)"
+      "Chest pain that starts suddenly or spreads to the arm, neck or jaw, or a tight feeling in the chest: this could be a heart attack. Call 911 now. Do not drive yourself.",
+      "Chest pain with difficulty breathing, a very fast heartbeat or coughing up blood: this could be a blood clot in the lung (pulmonary embolism). Call 911 now. Do not drive yourself.",
+      "Sudden severe pain in the chest or back that feels like something tearing inside, with shortness of breath or difficulty walking, seeing or speaking: this could be a tear in the body's main artery (aortic dissection). Call 911 now. Do not drive yourself."
     ],
     "seeDoctorSoon": [
       "Even if you think it is costochondritis, see a doctor soon so that more serious causes of chest pain can be ruled out first"
@@ -1793,13 +1798,13 @@
       "Some people get warning signs (an aura) before an attack: zigzag lines or flashing lights, numbness or pins and needles, dizziness, or difficulty speaking; the aura usually lasts no more than 1 hour"
     ],
     "redFlags": [
-      "A sudden, extremely severe headache",
-      "Difficulty speaking, or problems with memory",
-      "Loss of sight, blurred vision or double vision",
+      "A sudden, extremely severe headache. Call 911 now for a possible stroke. Do not drive yourself.",
+      "Difficulty speaking, or problems with memory. Call 911 now for a possible stroke. Do not drive yourself.",
+      "Loss of sight, blurred vision or double vision. Call 911 now for a possible stroke. Do not drive yourself.",
       "Drowsiness or confusion",
-      "A seizure (fit)",
+      "A seizure",
       "A high fever with signs of meningitis, such as a stiff neck or a rash that does not fade when you press a glass against it",
-      "Weakness or inability to move one arm or leg, or one side of the face",
+      "Weakness or inability to move one arm or leg, or one side of the face. Call 911 now for a possible stroke. Do not drive yourself.",
       "A recent head injury"
     ],
     "seeDoctorSoon": [
@@ -1867,16 +1872,17 @@
     ],
     "redFlags": [
       "A headache after a head injury",
-      "A sudden, extremely severe headache",
-      "Sudden difficulty speaking or problems with memory",
-      "Loss of sight",
+      "A sudden, extremely severe headache. Call 911 now for a possible stroke. Do not drive yourself.",
+      "Sudden difficulty speaking or problems with memory. Call 911 now for a possible stroke. Do not drive yourself.",
+      "Loss of sight. Call 911 now for a possible stroke. Do not drive yourself.",
       "Drowsiness or confusion",
       "A high fever with signs of meningitis, such as a stiff neck or a rash that does not fade when you press a glass against it",
       "A headache with a red white of the eye",
-      "A severe headache with numbness or weakness in an arm or leg"
+      "A severe headache with numbness or weakness in an arm or leg. Call 911 now for a possible stroke. Do not drive yourself.",
+      "A headache with sudden loss of vision, sudden blurred vision or new double vision can be a sign of a stroke. Call 911 now. Do not drive yourself."
     ],
     "seeDoctorSoon": [
-      "A severe headache with jaw pain when eating, blurred or double vision, or a tender scalp",
+      "Contact your provider today for a severe headache with jaw pain when chewing, scalp tenderness or blurred vision that did not start suddenly.",
       "Headaches several times a week, or severe headaches, that pain relievers and relaxing do not help",
       "Throbbing pain on one side of the head or in the forehead, or headaches with nausea, vomiting, or sensitivity to light and sound: this may be migraine or another type of headache"
     ],
@@ -1900,6 +1906,10 @@
       {
         "title": "CDC: Signs and symptoms of stroke",
         "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      },
+      {
+        "title": "MedlinePlus: Giant cell arteritis",
+        "url": "https://medlineplus.gov/ency/article/000448.htm"
       }
     ],
     "msd": {
@@ -2055,7 +2065,7 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Contact a provider as soon as you suspect shingles. Antiviral medicine works best when started within 72 hours of the first symptoms.",
+      "Contact a provider as soon as you suspect shingles. Antiviral treatment works best when started as soon as the rash appears. The first 3 days (72 hours) after the rash starts are especially important. Get advice even if more time has passed.",
       "Get medical care right away if you develop a rash near the eye or on the nose, or have a change in vision.",
       "Call promptly if you are pregnant, breastfeeding with a rash on the breast, have a weakened immune system, or are caring for a child with suspected shingles."
     ],
@@ -2079,6 +2089,14 @@
       {
         "title": "Shingles Vaccination",
         "url": "https://www.cdc.gov/shingles/vaccines/index.html"
+      },
+      {
+        "title": "CDC: About Shingles",
+        "url": "https://www.cdc.gov/shingles/about/index.html"
+      },
+      {
+        "title": "DailyMed: Valtrex prescribing information",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f8e0d8f8-cb73-4206-a484-88f5c4fbd719"
       }
     ],
     "msd": {
@@ -2215,16 +2233,16 @@
       "It is usually not dangerous in itself, but you can fall during an attack, and an attack while driving is dangerous"
     ],
     "redFlags": [
-      "Vertigo with double vision or loss of sight",
+      "Vertigo with double vision or loss of sight. Call 911 now for a possible stroke. Do not drive yourself.",
       "Vertigo with hearing loss",
-      "Vertigo with difficulty speaking",
-      "Vertigo with weakness, numbness or tingling in the arms or legs",
-      "The person cannot be woken up"
+      "Vertigo with difficulty speaking. Call 911 now for a possible stroke. Do not drive yourself.",
+      "Vertigo with weakness, numbness or tingling in the arms or legs. Call 911 now for a possible stroke. Do not drive yourself.",
+      "The person cannot be woken up. Call 911 now. Do not drive yourself."
     ],
     "seeDoctorSoon": [
       "Vertigo with a severe headache",
-      "Vertigo with vomiting, or feeling very sick",
-      "Vertigo with a very high temperature, or feeling hot and shivery"
+      "Vertigo with vomiting or severe nausea",
+      "Vertigo with a high fever, or feeling hot and shivery"
     ],
     "sources": [
       {
@@ -2256,7 +2274,7 @@
         },
         {
           "department": "rehabilitation",
-          "access": "referral"
+          "access": "direct"
         }
       ]
     },
@@ -2338,12 +2356,12 @@
     "name": "Type 2 diabetes",
     "symptomNotes": {
       "frequent-urination": "Peeing more than usual",
-      "itching": "Itching around the genitals, or thrush (yeast infections) that keeps coming back"
+      "itching": "Itching around the genitals or recurring genital yeast infections"
     },
     "signs": [
       "Feeling tired all the time, peeing more than usual, and always feeling thirsty",
       "Losing weight without trying",
-      "Blurred vision, cuts and wounds that heal slowly, itching around the penis or vagina, or thrush that keeps coming back",
+      "Blurred vision, cuts and wounds that heal slowly, itching around the penis or vagina, or recurring genital yeast infections",
       "Not everyone has symptoms, and they can come on slowly; a blood sugar test is needed to find it",
       "Risk is higher at age 45 or older, with overweight, a parent or sibling with type 2 diabetes, low physical activity, high blood pressure or a history of diabetes during pregnancy. Some racial and ethnic groups in the United States also have higher rates.",
       "The USPSTF recommends screening adults ages 35–70 with overweight or obesity. Ask about earlier screening if you are at higher risk, or about screening at a BMI of 23 or higher if you are Asian American."
@@ -2394,6 +2412,14 @@
       {
         "title": "Ketones urine test",
         "url": "https://medlineplus.gov/ency/article/003585.htm"
+      },
+      {
+        "title": "CDC: Managing Sick Days",
+        "url": "https://www.cdc.gov/diabetes/living-with/managing-sick-days.html"
+      },
+      {
+        "title": "American Diabetes Association: Sick Day Guide for People with Diabetes",
+        "url": "https://professional.diabetes.org/sites/dpro/files/2026-05/Sick-Day-Guide-PA-ENG-2026.pdf"
       }
     ],
     "msd": {
@@ -2789,7 +2815,7 @@
       "Pus-like discharge that sticks to the eyelashes, with itchy, watery eyes",
       "Usually affects both eyes",
       "Eye pain is not a usual sign of conjunctivitis; pain may mean a more serious eye problem",
-      "Wash your hands often and avoid sharing towels, pillowcases or eye drops. Ask your provider about going back to school or work, especially if you still have symptoms and will be in close contact with others."
+      "Wash your hands often and avoid sharing towels, pillowcases or eye drops. If work or school involves close contact with others, stay home while you still have symptoms. Ask your provider when you can return."
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -2965,7 +2991,7 @@
       "No feeling around the genitals or anus",
       "Changes in peeing or bowel habits, such as difficulty peeing, or wetting or soiling yourself",
       "Changed feeling in the penis or vagina during sex, or suddenly being unable to get an erection or reach orgasm",
-      "Back pain together with chest pain",
+      "Back pain together with chest pain. Call 911 now. Do not drive yourself.",
       "Back pain that starts after a serious accident, such as a car crash"
     ],
     "seeDoctorSoon": [
@@ -3158,7 +3184,7 @@
       "The pain can last long after the original cause has healed"
     ],
     "redFlags": [
-      "Pain in the chest or upper back with sudden difficulty breathing, a very fast heartbeat, or fainting: this may be a blood clot in the lung (pulmonary embolism)"
+      "Pain in the chest or upper back with sudden difficulty breathing, a very fast heartbeat, or fainting: this may be a blood clot in the lung (pulmonary embolism). Call 911 now. Do not drive yourself."
     ],
     "seeDoctorSoon": [
       "Chest pain for the first time: have a doctor rule out heart and lung problems first",
@@ -3268,7 +3294,7 @@
     "seeDoctorSoon": [
       "No better after a few weeks of home care",
       "The pain affects your daily life",
-      "A high temperature together with tailbone pain and pain somewhere else, such as the belly or lower back"
+      "A fever together with tailbone pain and pain somewhere else, such as the belly or lower back"
     ],
     "sources": [
       {
@@ -3312,10 +3338,10 @@
       "Early treatment improves the chance of recovery. If you are prescribed a blood thinner, take it for as long as your care team tells you."
     ],
     "redFlags": [
-      "Sudden difficulty breathing",
-      "Pain in the chest or upper back",
-      "A very fast heartbeat",
-      "Someone has passed out"
+      "Sudden difficulty breathing. Call 911 now. Do not drive yourself.",
+      "Pain in the chest or upper back. Call 911 now. Do not drive yourself.",
+      "A very fast heartbeat. Call 911 now. Do not drive yourself.",
+      "Someone has passed out. Call 911 now. Do not drive yourself."
     ],
     "seeDoctorSoon": [
       "Coughing up blood"
@@ -3375,7 +3401,7 @@
     "name": "Mastitis",
     "symptomNotes": {
       "breast-pain": "A red, swollen, hot and painful area on one breast, sometimes a wedge-shaped lump; the pain may burn",
-      "fever": "A high temperature, or feeling hot, cold and shivery",
+      "fever": "A fever, or feeling hot, cold and shivery",
       "body-aches": "Flu-like aches",
       "red-swollen-skin": "A patch of skin on the breast is red, swollen and hot"
     },
@@ -3390,7 +3416,7 @@
     "seeDoctorSoon": [
       "You feel very unwell",
       "Symptoms get worse quickly",
-      "Symptoms persist despite home care. Contact a clinician promptly.",
+      "Contact a clinician if your symptoms have not started to improve after 12 to 24 hours of home care.",
       "You are not improving on antibiotics or have a painful lump that could be an abscess.",
       "You have mastitis and are not breastfeeding"
     ],
@@ -3402,6 +3428,10 @@
       {
         "title": "NHS: Mastitis",
         "url": "https://www.nhs.uk/conditions/mastitis/"
+      },
+      {
+        "title": "Alaska Native Medical Center: Mastitis Treatment Guideline",
+        "url": "https://anmc.org/files/Mastitis.pdf"
       }
     ],
     "msd": {
@@ -3438,7 +3468,7 @@
     ],
     "redFlags": [],
     "seeDoctorSoon": [
-      "Breast pain with a very high temperature, or feeling hot, cold and shivery",
+      "Breast pain with a high fever, or feeling hot, cold and shivery",
       "Part of the breast is hot, swollen or has changed colour (red or darker)",
       "A lump, swelling, a change in the nipple, or dimpled skin on the breast",
       "The pain is not getting better, or pain relievers do not help",
@@ -3496,11 +3526,11 @@
       "Recovery can take months or years, and some people are left with lasting physical or mental problems"
     ],
     "redFlags": [
-      "A sudden, extremely painful headache that does not go away",
-      "One side of the face is weak or drooping, or the person cannot smile",
-      "Weakness or numbness in one arm or one side of the body, or cannot lift both arms and keep them up",
-      "Difficulty speaking, confusion, or trouble finding words",
-      "Blurred vision or loss of sight in one or both eyes"
+      "A sudden, extremely painful headache that does not go away. Call 911 now. Do not drive yourself.",
+      "One side of the face is weak or drooping, or the person cannot smile. Call 911 now. Do not drive yourself.",
+      "Weakness or numbness in one arm or one side of the body, or cannot lift both arms and keep them up. Call 911 now. Do not drive yourself.",
+      "Difficulty speaking, confusion, or trouble finding words. Call 911 now. Do not drive yourself.",
+      "Blurred vision or loss of sight in one or both eyes. Call 911 now. Do not drive yourself."
     ],
     "seeDoctorSoon": [],
     "sources": [
@@ -3554,8 +3584,8 @@
       "Food poisoning usually starts a few hours to a few days after the food, occasionally a few weeks later",
       "Diarrhea, nausea or vomiting, and sometimes belly pain, fever and feeling unwell.",
       "How long it lasts depends on the cause. Norovirus symptoms usually improve in 1–3 days.",
-      "Drink plenty of fluids, in small sips if you feel sick; eat when you can and avoid fatty or spicy food at first",
-      "If you may have norovirus, stay home from work, school or daycare until at least 48 hours after symptoms stop. Wash hands with soap and water for at least 20 seconds. Food workers should also follow workplace and local health rules."
+      "Drink plenty of fluids. Take small sips if you feel nauseated. Eat when you can and avoid fatty or spicy food at first.",
+      "Stomach bugs spread easily. Stay home from work, school or daycare until at least 48 hours after diarrhea and vomiting stop. Wash your hands with soap and water for at least 20 seconds. Food workers should also follow workplace and local health department rules."
     ],
     "redFlags": [
       "Vomiting blood, or vomit that looks like coffee grounds",
@@ -3609,6 +3639,10 @@
       {
         "title": "Symptoms & Causes of Viral Gastroenteritis (“Stomach Flu”)",
         "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/symptoms-causes"
+      },
+      {
+        "title": "FDA: Food Code 2022",
+        "url": "https://www.fda.gov/food/fda-food-code/food-code-2022"
       }
     ],
     "msd": {
@@ -3635,7 +3669,7 @@
       "constipation": "Fewer than 3 bowel movements in a week; stool that is dry, hard or lumpy and needs straining",
       "bloating": "Bloated belly",
       "lower-abdominal-pain": "Belly ache",
-      "nausea-vomiting": "Feeling sick",
+      "nausea-vomiting": "Nausea",
       "confusion": "Older people or people with dementia may not say they are in pain; confusion or a change in behaviour may be the only sign",
       "llq-pain": "Can come with belly pain or bloating, sometimes in the lower left"
     },
@@ -3643,10 +3677,10 @@
       "Fewer than 3 bowel movements in the last week, or having bowel movements less often than usual",
       "Stool that is unusually large or small, and dry, hard or lumpy",
       "Straining or pain when having bowel movements, and feeling you have not fully emptied your bowels",
-      "Belly ache, bloating and feeling sick",
+      "Belly ache, bloating and nausea",
       "Common causes: too little fiber, too little to drink, sitting or lying down a lot, ignoring the urge to stool, changes to diet or routine, some medicines, stress, anxiety or depression",
       "More common during and after pregnancy and over 65; rarely caused by a condition such as diverticular disease or colorectal cancer",
-      "Long-term constipation can make stool build up in the back passage; a common sign is runny stool leaking around it"
+      "Long-term constipation can make stool build up in the rectum; a common sign is runny stool leaking around it"
     ],
     "redFlags": [],
     "seeDoctorSoon": [
@@ -3699,28 +3733,28 @@
     "name": "Diverticulitis",
     "symptomNotes": {
       "lower-abdominal-pain": "Usually in the lower left belly, severe and constant; a few people feel it on the right",
-      "fever": "A high temperature, or feeling hot and cold with shivering",
-      "gi-bleeding": "Bleeding from the bottom, or blood or mucus in your stool",
+      "fever": "A fever, or feeling hot and cold with shivering",
+      "gi-bleeding": "Bleeding from the rectum, or blood or mucus in your stool",
       "llq-pain": "In Western countries usually in the lower left; when inflamed the pain is severe and constant, often with fever",
       "rlq-pain": "In people of Asian descent it is often in the lower right; when inflamed the pain is severe and constant, often with fever"
     },
     "signs": [
       "Small pouches called diverticula form in the wall of the large intestine as many people age; most never cause symptoms",
-      "When they cause symptoms it is called diverticular disease: usually pain in the lower left belly that gets worse after eating and better after having bowel movements or passing wind",
-      "When the pouches become inflamed or infected it is diverticulitis: the pain is more severe and constant, often with a high temperature",
+      "When they cause symptoms it is called diverticular disease: usually pain in the lower left belly that gets worse after eating and better after having bowel movements or passing gas",
+      "When the pouches become inflamed or infected it is diverticulitis: the pain is more severe and constant, often with a fever",
       "Constipation, diarrhea, bloating, and blood or mucus in your stool",
       "The symptoms can be similar to irritable bowel syndrome (IBS)",
       "Rarely it leads to an abscess, a blocked bowel or a hole in the bowel"
     ],
     "redFlags": [
       "Severe belly pain with vomiting, a swollen belly, or being unable to stool or pass wind",
-      "Heavy bleeding from the bottom",
+      "Heavy bleeding from the rectum",
       "Confusion, pale or blotchy skin, a very high or low temperature, or fast breathing (possible sepsis)"
     ],
     "seeDoctorSoon": [
       "Blood or mucus in your stool",
       "Belly pain that is getting worse or not going away",
-      "A high temperature, or feeling hot and cold with shivering",
+      "A fever, or feeling hot and cold with shivering",
       "Repeated vomiting and you cannot keep fluids down",
       "Ongoing diarrhea or vomiting. Contact your provider promptly, especially if you cannot keep fluids down.",
       "If you cannot get a same-day exam and any tests you need, go to an emergency room."
@@ -3776,7 +3810,7 @@
       "palpitations": "A fast heartbeat",
       "fainting": "Feeling faint",
       "confusion": "Confusion, restlessness or anxiety",
-      "nausea-vomiting": "Feeling sick"
+      "nausea-vomiting": "Nausea"
     },
     "signs": [
       "The spleen sits in the upper left belly behind the left ribs; the commonest cause of rupture is an injury such as a car accident, a blow in sport, a punch or broken ribs",
@@ -3840,11 +3874,11 @@
     "symptomNotes": {
       "epigastric-pain": "Pain, burning or discomfort in the upper belly, usually after eating or drinking",
       "bloating": "Feeling full after a few bites, or uncomfortably full after a small meal; bloating and burping",
-      "nausea-vomiting": "Feeling sick",
+      "nausea-vomiting": "Nausea",
       "heartburn": "Heartburn can come with it, but heartburn and indigestion are two different problems"
     },
     "signs": [
-      "Pain, burning or discomfort in the upper belly; feeling full too soon or uncomfortably full after eating; bloating, feeling sick and burping",
+      "Pain, burning or discomfort in the upper belly; feeling full too soon or uncomfortably full after eating; bloating, nausea and burping",
       "Symptoms usually come on after eating or drinking, and keep coming back",
       "It is called functional when tests such as an endoscopy find no ulcer, inflammation or other cause; it is a problem with how the gut and brain work together",
       "How it differs from gastritis and stomach ulcers: those show an inflamed stomach lining or an ulcer on endoscopy, often caused by H. pylori or by pain relievers such as ibuprofen; in functional dyspepsia these tests find nothing",
@@ -3852,8 +3886,8 @@
       "Indigestion is more likely if you are overweight, smoke or are pregnant"
     ],
     "redFlags": [
-      "Pain in the chest, jaw, neck or arm",
-      "Shortness of breath",
+      "Pain in the chest, jaw, neck or arm. Call 911 now. Do not drive yourself.",
+      "Shortness of breath. Call 911 now. Do not drive yourself.",
       "Vomiting blood",
       "Black, tarry stool",
       "Severe, constant belly pain"
@@ -3918,7 +3952,7 @@
       "diarrhea": "Diarrhea, or constipation"
     },
     "signs": [
-      "At first it can feel like flu: a high temperature, tiredness, headache and aching muscles",
+      "At first it can feel like flu: a fever, tiredness, headache and aching muscles",
       "Nausea or vomiting, pain in the upper belly, diarrhea or constipation",
       "Yellow skin and whites of the eyes, dark urine, pale yellow or gray stool, and itchy skin",
       "Many people, especially children, have mild symptoms or none",
@@ -4004,7 +4038,7 @@
     "redFlags": [
       "The hernia suddenly becomes very painful or tender, the bulge suddenly gets bigger or turns red, or it no longer goes back in when it used to (the hernia may be stuck)",
       "A hernia with a bloated belly, nausea or vomiting, or being unable to stool",
-      "A hernia with a high temperature, or feeling hot and cold with shivering",
+      "A hernia with a fever, or feeling hot and cold with shivering",
       "Vomiting blood, or vomit that looks like coffee grounds",
       "Sudden confusion"
     ],
@@ -4056,7 +4090,7 @@
       "The testicle twists, causing sudden, severe pain in one testicle",
       "Nausea, vomiting or belly pain can happen along with testicle pain.",
       "Sudden testicle pain can be torsion even if the pain eases or goes away.",
-      "Go to an emergency room right away. Surgery may be needed within hours to save the testicle."
+      "Go straight to the emergency room. Surgery may be needed within hours to save the testicle, so skip urgent care."
     ],
     "redFlags": [
       "Sudden, severe pain in a testicle",
@@ -4113,7 +4147,7 @@
       "eye-irritation": "A watering eye on the side of the pain",
       "nasal-congestion": "A blocked or runny nose on the same side",
       "sweating": "A sweaty face",
-      "nausea-vomiting": "Feeling sick"
+      "nausea-vomiting": "Nausea"
     },
     "signs": [
       "Severe sharp, burning or piercing pain on one side of the head, around the eye",
@@ -4127,12 +4161,11 @@
     "redFlags": [
       "A drooping eyelid on one side for the first time",
       "The pupil of one eye smaller than the other for the first time",
-      "A severe headache with numbness or weakness in the arms or legs"
+      "A severe headache with numbness or weakness in the arms or legs",
+      "A headache with sudden loss of vision, sudden blurred vision or new double vision can be a sign of a stroke. Call 911 now. Do not drive yourself."
     ],
     "seeDoctorSoon": [
-      "A severe headache with jaw pain when eating",
-      "A severe headache with blurred or double vision",
-      "A severe headache with a sore scalp",
+      "Contact your provider today for a severe headache with jaw pain when chewing, scalp tenderness or blurred vision that did not start suddenly.",
       "Headaches that keep coming back and pain relievers do not help",
       "You have been diagnosed but the headaches are getting worse, lasting longer, or your usual treatment is not working"
     ],
@@ -4156,6 +4189,10 @@
       {
         "title": "IMITREX- sumatriptan injection",
         "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fee7d073-0b99-48f2-7985-0d8cf970894b"
+      },
+      {
+        "title": "MedlinePlus: Giant cell arteritis",
+        "url": "https://medlineplus.gov/ency/article/000448.htm"
       }
     ],
     "msd": {
@@ -4270,7 +4307,7 @@
       "Severe hip pain after a fall or injury",
       "You cannot walk or put weight on your leg",
       "Tingling or loss of feeling in your hip or leg after an injury",
-      "Hip pain with a high temperature, feeling hot and shivery, or feeling generally unwell"
+      "Hip pain with a fever, feeling hot and shivery, or feeling generally unwell"
     ],
     "seeDoctorSoon": [
       "Severe hip pain that started suddenly, without a fall or injury",
@@ -4344,7 +4381,7 @@
       "Severe hip pain after a fall or injury",
       "You cannot walk or put weight on your leg",
       "Tingling or loss of feeling in your hip or leg after an injury",
-      "Hip pain with a high temperature, or feeling hot, cold or shivery"
+      "Hip pain with a fever, or feeling hot, cold or shivery"
     ],
     "seeDoctorSoon": [
       "The hip is swollen or feels hot, or the skin around it has changed colour",
@@ -4553,7 +4590,7 @@
       "It hurts to stand or walk on the injured leg",
       "Your leg feels very stiff or is hard to move",
       "It is not getting better after treating it yourself",
-      "A very high temperature, or feeling hot and shivery"
+      "A high fever, or feeling hot and shivery"
     ],
     "sources": [
       {
@@ -4652,7 +4689,7 @@
       "A painful patch of numbness on the outer thigh, with clear edges you can outline with a finger",
       "Pins and needles in the same patch, which can be very uncomfortable",
       "No other symptoms in the legs",
-      "A nerve that carries feeling from the skin of the outer thigh (the lateral cutaneous nerve of the thigh) is squeezed, usually in the groin; recent weight gain and pregnancy are the most common causes",
+      "The nerve that supplies feeling to the skin of the outer thigh (the lateral femoral cutaneous nerve) gets pinched, often in the groin. Weight gain, pregnancy and tight clothing are common causes.",
       "It is harmless and most people need no treatment; it can last a while, and a doctor can suggest tablets if the pain is troublesome"
     ],
     "redFlags": [],
@@ -4739,7 +4776,7 @@
     "name": "Cellulitis",
     "symptomNotes": {
       "red-swollen-skin": "A patch of skin that is painful, hot, swollen and tender, usually on the lower leg",
-      "fever": "A high temperature or chills",
+      "fever": "A fever or chills",
       "rash-blisters": "The swollen skin may blister"
     },
     "signs": [
@@ -4751,7 +4788,7 @@
       "Cellulitis needs antibiotic treatment. Take antibiotics as prescribed and get care promptly if symptoms worsen, because the infection can spread."
     ],
     "redFlags": [
-      "A very high temperature, or feeling hot, cold or shivery",
+      "A high fever, or feeling hot, cold or shivery",
       "A fast heartbeat or fast breathing",
       "Purple patches on the skin (harder to see on brown or black skin)",
       "Feeling dizzy or faint",

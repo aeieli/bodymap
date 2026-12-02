@@ -1,4 +1,5 @@
 import care from '../../../content/i18n/en/care.json' with { type: 'json' };
+import { fill } from '../../format';
 import type { Dict } from '../types';
 
 const list = (items: readonly string[]) => (items.length <= 1 ? (items[0] ?? '') : `${items.slice(0, -1).join(', ')} and ${items.at(-1)}`);
@@ -56,7 +57,7 @@ export const directory: Dict['directory'] = {
     urgency: {
       label: 'Urgency',
       hint: 'The same condition can be mild or severe, and where to go changes with it. Go by the emergency signs on each condition page.',
-      emergencyNote: 'Call 911 for life-threatening symptoms. For other emergency warning signs, go to the emergency room now.',
+      emergencyNote: fill(care.copy.urgentAction, { emergencyNumber: care.emergencyNumber }),
     },
     device: {
       label: 'Home checks',

@@ -60,8 +60,8 @@
       "pain around navel",
       "navel pain",
       "middle stomach pain",
-      "tummy ache",
-      "stomach ache"
+      "stomach ache",
+      "bellyache"
     ]
   },
   "rlq-pain": {
@@ -69,7 +69,6 @@
     "aliases": [
       "lower right stomach pain",
       "pain in lower right side",
-      "right lower tummy pain",
       "appendix pain",
       "stomach ache"
     ],
@@ -105,10 +104,10 @@
     "name": "Lower abdominal pain",
     "aliases": [
       "lower stomach pain",
-      "lower tummy ache",
       "pain below belly button",
       "pelvic pain",
-      "stomach ache"
+      "stomach ache",
+      "lower belly pain"
     ],
     "safety": {
       "redFlags": [
@@ -979,7 +978,6 @@
     "aliases": [
       "lower left stomach pain",
       "pain in lower left side",
-      "left lower tummy pain",
       "left lower abdominal pain",
       "stomach ache"
     ],

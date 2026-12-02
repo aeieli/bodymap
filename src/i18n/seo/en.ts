@@ -50,6 +50,8 @@ const DEPARTMENT_NAMES: Partial<Record<DepartmentId, string>> = {
 const departmentName = (id: DepartmentId) => DEPARTMENT_NAMES[id] ?? lower(shortName(DEPARTMENTS[id]));
 const departmentList = (ids: readonly DepartmentId[]) => list(ids.slice(0, 2).map(departmentName), 'or');
 const conditionName = (disease: Disease) => lower(shortName(disease.name));
+const startsWithAmbulance = ({ careRoute: { first } }: Disease) =>
+  'service' in first && first.service === 'ambulance';
 
 /** Show progressively shorter examples so the surrounding sentence can fit. */
 function examples(diseases: readonly Disease[], max: number): string[] {
@@ -89,10 +91,25 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   const symptomLeads = distinctSigns.length
     ? distinctSigns.map((_, i) => `${name} can cause ${examplesList(distinctSigns.slice(0, distinctSigns.length - i))}.`)
     : [`This guide covers ${lower(name)} and how doctors evaluate it.`];
-  const leads = emergency ? symptomLeads.map((lead) => `${lead} Get emergency care right away.`) : symptomLeads;
+  const start = disease.care.steps[0]!;
+  const timeframe = disease.careRoute.timeframe;
+  const action = startsWithAmbulance(disease) ? 'Call 911 right away.'
+    : emergency ? 'Get emergency care right away.'
+    : '';
+  const contact = start.label === care.services['family-doctor'].label
+    ? 'your primary care provider'
+    : lower(start.label);
+  const timing = timeframe ? ` ${sentence(timeframe)}` : '';
+  const route = action || `Start with ${contact}.${timing}`;
+  const shortRoute = action || (timeframe ? sentence(timeframe) : route);
+  const leads = [
+    ...symptomLeads.map((lead) => `${lead} ${route}`),
+    `Learn about ${lower(name)}. ${route}`,
+    ...symptomLeads.map((lead) => `${lead} ${shortRoute}`),
+  ];
   const tests = examNames.map((_, i) => `Tests may include ${examplesList(examNames.slice(0, examNames.length - i))}.`);
   const details = [...facts, ...shortFacts];
-  return describe(leads, ...(emergency ? [details, tests] : [[`Start with ${lower(disease.care.steps[0]!.label)}.`], tests, details]),
+  return describe(leads, ...(emergency ? [details, tests] : [tests, details]),
     ['The guide lists warning signs and when to get medical help.'],
     ['It also shows where symptoms can appear.']);
 }
@@ -131,7 +148,10 @@ function vitalDescription(vital: Vital): string {
     ?? (vital.id === 'hrv'
       ? 'Learn how to compare heart rate variability with your past readings and what your watch or ring measures.'
       : `See the usual U.S. range for ${lower(shortName(vital.name))} and what symptoms can come with highs or lows.`);
-  const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly).map((d) => lower(d.name)))].slice(0, 2);
+  const wellnessOnly = vital.id === 'respiratory-rate' || vital.id === 'spo2';
+  const devices = [...new Set(vital.devices
+    .filter((d) => d.measuresDirectly && !(wellnessOnly && d.name === 'Apple Watch'))
+    .map((d) => lower(d.name)))].slice(0, 2);
   const tools = devices.map((_, i) => `Measurement options include ${examplesList(devices.slice(i))}.`);
   return describe([lead, `See how ${lower(vital.name)} is measured and what the results mean.`], tools,
     ['See which readings need medical attention.'],
@@ -175,18 +195,29 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
   if (symptom.id === 'chest-pain') {
     return 'If your chest hurts suddenly or the pain lasts, call 911. It can be a heart attack, aortic dissection or pulmonary embolism. See warning signs and tests.';
   }
+  if (symptom.id === 'chest-tightness') {
+    return 'Call 911 if chest tightness or pressure lasts or comes with sweating or shortness of breath. For other new chest symptoms that stop, call primary care today.';
+  }
   const causes = examples(diseases, 2);
   const leads = causes.map((cause) =>
     diseases.length === 1 && lower(name) === cause
       ? `This guide to ${lower(name)} explains how it can feel and what doctors check.`
       : `${upper(name)} can occur with ${cause}.`);
   if (diseases[0]?.urgency === 'emergency') {
+    const [first, second] = diseases;
     const action = symptom.id === 'slurred-speech'
       ? 'Call 911 for sudden slurred speech.'
-      : diseases[1]?.urgency === 'emergency'
-      ? 'Get emergency care right away for any warning signs.'
-      : `Get emergency care right away if you suspect ${conditionName(diseases[0]!)}.`;
-    return describe(leads.map((lead) => `${lead} ${action}`),
+      : second?.urgency === 'emergency'
+      ? startsWithAmbulance(first) && startsWithAmbulance(second)
+        ? 'Call 911 for any warning signs.'
+        : 'Get emergency care right away for any warning signs.'
+      : startsWithAmbulance(first)
+      ? `Call 911 right away if you suspect ${conditionName(first)}.`
+      : `Get emergency care right away if you suspect ${conditionName(first)}.`;
+    const emergencyLeads = second?.urgency === 'emergency' && startsWithAmbulance(first) !== startsWithAmbulance(second)
+      ? leads.slice(1).map((lead) => `${lead} ${startsWithAmbulance(first) ? 'Call 911 right away if you suspect it.' : action}`)
+      : leads.map((lead) => `${lead} ${action}`);
+    return describe(emergencyLeads,
       ['See the warning signs and what doctors check.']);
   }
   return describe(leads,

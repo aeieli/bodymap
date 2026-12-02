@@ -303,7 +303,7 @@
       ]
     },
     "definition": "Pain like being jabbed with a needle. It covers a small area, comes and goes quickly, and can repeat jab after jab.",
-    "mechanism": "Sudden pain near the surface of the body is carried to the brain mainly by fast nerve fibers, so the spot is clear and the pain comes and goes quickly. When the pleura (the thin lining around the lungs) is inflamed, every breath in and every cough brings a sharp jab of pain. Call for an ambulance for sudden chest pain that does not go away, spreads to your arm or jaw, or comes with trouble breathing.",
+    "mechanism": "Sudden pain near the surface of the body is carried to the brain mainly by fast nerve fibers, so the spot is clear and the pain comes and goes quickly. When the pleura (the thin lining around the lungs) is inflamed, every breath in and every cough brings a sharp jab of pain. Call 911 for sudden chest pain that does not go away, spreads to your arm or jaw, or comes with trouble breathing. Do not drive yourself.",
     "examples": [
       "Pleurisy (chest pain when breathing in or coughing)",
       "Viral pleurisy",
@@ -413,7 +413,7 @@
       ]
     },
     "definition": "Pain that is sharp, intense and clearly bounded, also described as cutting, like a knife. People can usually point to where it hurts.",
-    "mechanism": "Skin, the lining of the bones and the lining of the inner abdominal wall (the peritoneum) have many pain nerve endings. Sudden, intense pain is carried to the brain mainly by fast nerve fibers, so its location is clear. Abdominal pain that starts suddenly and is severe from the start should raise the possibility of a hole (perforation) in the stomach or bowel. Stomach acid or bowel contents leak into the abdomen and directly irritate the peritoneum, and the pain quickly spreads across the whole abdomen. For severe abdominal pain, call for an ambulance or go to the emergency department.",
+    "mechanism": "Skin, the lining of the bones and the lining of the inner abdominal wall (the peritoneum) have many pain nerve endings. Sudden, intense pain is carried to the brain mainly by fast nerve fibers, so its location is clear. Abdominal pain that starts suddenly and is severe from the start should raise the possibility of a hole (perforation) in the stomach or bowel. Stomach acid or bowel contents leak into the abdomen and directly irritate the peritoneum, and the pain quickly spreads across the whole abdomen. Call 911 for sudden, severe abdominal pain. Do not drive yourself. Other severe abdominal pain also needs emergency care right away.",
     "examples": [
       "Perforated stomach or duodenal ulcer (sudden severe pain in the upper abdomen that quickly spreads across the whole abdomen)",
       "A cut to the skin",
@@ -439,6 +439,10 @@
       {
         "title": "NHS: Appendicitis",
         "url": "https://www.nhs.uk/conditions/appendicitis/"
+      },
+      {
+        "title": "MedlinePlus: Abdominal pain",
+        "url": "https://medlineplus.gov/ency/article/003120.htm"
       }
     ]
   },
@@ -452,7 +456,7 @@
       ]
     },
     "definition": "Sudden, severe pain that feels like something inside the body is being torn apart. It is usually in the front of the chest or in the back between the shoulder blades. The classic cause is aortic dissection, a tear in the wall of the body's main artery.",
-    "mechanism": "A tear opens in the inner lining of the aorta. Blood rushes into the layers of the artery wall and splits the wall apart along the length of the vessel. As the split extends, the pain often moves with it from where it started to other places. Aortic dissection is an emergency. If you have this kind of pain, call for an ambulance right away.",
+    "mechanism": "A tear opens in the inner lining of the aorta. Blood rushes into the layers of the artery wall and splits the wall apart along the length of the vessel. As the split extends, the pain often moves with it from where it started to other places. Aortic dissection is an emergency. If you have this kind of pain, call 911 right away. Do not drive yourself.",
     "examples": [
       "Aortic dissection (sudden severe pain in the front of the chest or between the shoulder blades, which can move as the tear extends)"
     ],
@@ -542,7 +546,7 @@
       ]
     },
     "definition": "A heavy, tight pain in the chest, as if a heavy weight were pressing on it or a band were squeezing it. Some people would not call it pain at all and only feel pressure, tightness or heaviness.",
-    "mechanism": "When the coronary arteries that supply the heart become narrow, the blood and oxygen the heart needs for its work can exceed what the arteries can deliver. Heart muscle that is short of blood (ischemia) hurts in this way. Pain nerves from the heart overlap with nerves from the arm, jaw and other areas in the nerve ganglia beside the spinal cord, so the pain often spreads to the left shoulder, the inner arm, the jaw or the back. Stable angina is usually brought on by activity, lasts a few minutes and eases with rest. Call for an ambulance right away for possible heart attack symptoms, such as new squeezing chest pain or pressure. Get help even if the pain comes and goes.",
+    "mechanism": "When the coronary arteries that supply the heart become narrow, the blood and oxygen the heart needs for its work can exceed what the arteries can deliver. Heart muscle that is short of blood (ischemia) hurts in this way. Pain nerves from the heart overlap with nerves from the arm, jaw and other areas in the nerve ganglia beside the spinal cord, so the pain often spreads to the left shoulder, the inner arm, the jaw or the back. Stable angina is usually brought on by activity, lasts a few minutes and eases with rest. Call 911 right away for possible heart attack symptoms, such as new squeezing chest pain or pressure. Get help even if the pain comes and goes. Do not drive yourself.",
     "examples": [
       "Stable angina (brought on by activity, lasts a few minutes, eases with rest)",
       "Heart attack, or acute myocardial infarction (worse and longer, does not ease with rest)"
@@ -576,7 +580,7 @@
       ]
     },
     "definition": "A mild, bearable, faint pain. It can come and go, or be there for a long time.",
-    "mechanism": "This kind of pain mostly comes from internal organs or deep tissues and is carried to the brain by slow, thin nerve fibers. It feels slow, dull and steady, and its location is hard to pin down. Mild pain does not mean a mild illness. See a doctor promptly if a faint ache comes with fever, weight loss, pain that wakes you at night, vomiting blood or blood in your stool, or yellowing of the skin and the whites of the eyes.",
+    "mechanism": "This kind of pain mostly comes from internal organs or deep tissues and is carried to the brain by slow, thin nerve fibers. It feels slow, dull and steady, and its location is hard to pin down. Mild pain does not mean a mild illness. See a doctor promptly if a faint ache comes with fever, weight loss, pain that wakes you at night, or yellowing of the skin and the whites of the eyes. Get emergency care right away if you vomit blood or have black or bloody stools.",
     "examples": [
       "Stomach or duodenal ulcer, or peptic ulcer (faint ache in the upper abdomen that may ease after eating or taking antacids)",
       "Irritable bowel syndrome, or IBS (repeated belly pain, often with changes in bowel habits)"
@@ -593,6 +597,10 @@
       {
         "title": "MSD Manual Consumer Version: Chronic Abdominal Pain and Recurring Abdominal Pain",
         "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/chronic-abdominal-pain-and-recurring-abdominal-pain"
+      },
+      {
+        "title": "MedlinePlus: Abdominal pain",
+        "url": "https://medlineplus.gov/ency/article/003120.htm"
       }
     ]
   },
