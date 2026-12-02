@@ -28,7 +28,7 @@ export const landing: Dict['landing'] = {
   symptomsTitle: 'Common symptoms of these conditions',
   symptom: {
     crumb: 'Symptoms',
-    aliases: (aliases: readonly string[]) => `Also called: ${labels(aliases)}`,
+    aliases: (aliases: readonly string[]) => `Related search terms · ${labels(aliases)}`,
     answerOne: (symptom: string, items: readonly string[]) => `Among the common conditions on this site, ${inText(symptom)} is mainly seen in ${names(items)}.`,
     answerMany: (symptom: string, shown: readonly string[], total: number) =>
       `${shortName(symptom)} may be linked to ${list([...shown.map(inText), ...(total > shown.length ? [`${total - shown.length} other conditions`] : [])])}.`,
@@ -56,13 +56,13 @@ export const landing: Dict['landing'] = {
     nearbyIntro: (symptom: string) => `Besides ${inText(symptom)}, these conditions often bring the following. The most common come first.`,
     emergencyTitle: 'When to get emergency care now',
     emergencyEmpty: (_symptom: string) =>
-      `None of these conditions on this site lists a sign that means calling emergency services right away. If it suddenly gets much worse, or something feels wrong, you can still go straight to the emergency department.`,
-    departmentsTitle: 'Which department to see',
-    departmentsMany: 'Sorted by how many of these conditions each one sees',
-    departmentsOne: (items: readonly string[]) => `The usual order for ${names(items)}`,
+      `Get emergency care if symptoms suddenly become severe. Call 911 for life-threatening symptoms or if you cannot get to the emergency room safely.`,
+    departmentsTitle: 'Care services and specialties',
+    departmentsMany: 'Sorted by how many of these conditions each service helps with',
+    departmentsOne: (items: readonly string[]) => `Care for ${names(items)}`,
     ctaTitle: 'Narrow it down in the symptom checker',
     ctaNote: 'Add how the pain feels and anything else that bothers you, and see which condition fits best',
-    soonTitle: 'See a doctor today or tomorrow if you notice',
+    soonTitle: 'Contact a health care provider promptly if you notice',
     safetySources: 'The emergency signs that name no condition are about causes this site does not cover yet. Sources: ',
   },
   department: {
@@ -73,17 +73,17 @@ export const landing: Dict['landing'] = {
       'when-severe': 'Come here if the pain is severe',
     },
     ledeOne: (total: number, items: readonly string[], _department: string) =>
-      `Of the ${total} common conditions on this site, only ${names(items)} says to come to this department. It sees other conditions too that we have not covered yet.`,
+      `Of the ${total} conditions on this site, this service may be involved in care for ${names(items)}. Check the condition page for where to start.`,
     ledeMany: (total: number, n: number, firsts: number, _department: string) =>
-      `${n} of the ${total} common conditions on this site can be seen in this department, and for ${firsts} of them it is the first choice.`,
-    order: (departments: readonly string[]) => `Order to try: ${departments.join(' → ')}`,
+      `This service may be involved in ${n} of the ${total} conditions here${firsts ? `, including ${firsts} where it is a first contact` : ''}. Check the condition page for where to start.`,
+    order: (departments: readonly string[]) => `Care route · ${departments.join(' → ')}`,
     diseasesTitle: (department: string) => `${department}: common conditions`,
     examsTitle: 'Common tests',
-    emergencyTitle: 'Call emergency services right away for these',
+    emergencyTitle: 'When to get emergency care right away',
     skipClinicTitle: 'Skip the clinic and go to the emergency department for these',
     emergencyEmpty:
-      'On this site, these conditions list no sign that means calling emergency services right away. If symptoms suddenly get worse, or something feels wrong, you can still go straight to the emergency department.',
-    alongsideTitle: 'Other departments that see these conditions',
+      'Get emergency care if symptoms suddenly become severe. Call 911 for life-threatening symptoms or if you cannot get to the emergency room safely.',
+    alongsideTitle: 'Other services involved in care',
     emergencyLink: 'What the emergency department sees',
   },
   exam: {

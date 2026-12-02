@@ -3,7 +3,7 @@ import type { Dict } from '../types';
 export const credits: Dict['credits'] = {
   title: 'Copyright and sources',
   description:
-    "BodyMap's 3D body model comes from Z-Anatomy and BodyParts3D. Full license and credits, plus the NHS, MSD Manuals and other sources behind every page.",
+    'Find credits for the 3D anatomy model and the U.S. guidelines, patient resources and other medical references used on BodyMap.',
   intro:
     "This site offers health information, not a diagnosis. We wrote the text in our own words from the sources below. Until a doctor has reviewed it line by line, follow your doctor's advice.",
   diseases: 'Conditions',

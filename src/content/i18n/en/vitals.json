@@ -3,12 +3,12 @@
     "name": "Blood pressure",
     "en": "Blood pressure",
     "unit": "mmHg",
-    "standard": "Bands follow the office blood pressure grades in China's 2024 hypertension guideline (Guidelines for the Prevention and Treatment of Hypertension in China, 2024 revision). The low blood pressure band uses the cutoff the American Heart Association commonly uses. The hypertensive emergency band follows what the Chinese guideline and the American Heart Association both say.",
+    "standard": "The 2025 AHA/ACC guideline gives these categories for nonpregnant adults. A diagnosis is based on an average of at least 2 careful readings on at least 2 occasions. The checker applies the office categories to this reading only.",
     "bands": [
       {
-        "id": "low",
-        "label": "Low blood pressure",
-        "range": "Systolic < 90 or diastolic < 60",
+        "id": "possible-low",
+        "label": "Possible low blood pressure",
+        "range": "Readings below 90/60 may suggest low blood pressure",
         "severity": "low",
         "feelings": [
           "Dizziness",
@@ -32,18 +32,19 @@
       },
       {
         "id": "normal",
-        "label": "Normal blood pressure",
-        "range": "Systolic < 120 and diastolic < 80",
+        "label": "Normal",
+        "range": "Top below 120 and bottom below 80",
         "severity": "normal",
+        "usual": true,
         "feelings": [
           "Usually nothing you can feel"
         ],
         "regions": []
       },
       {
-        "id": "high-normal",
-        "label": "High-normal",
-        "range": "Systolic 120–139 and/or diastolic 80–89",
+        "id": "elevated",
+        "label": "Elevated",
+        "range": "Top 120–129 and bottom below 80",
         "severity": "elevated",
         "feelings": [
           "Usually nothing you can feel"
@@ -51,57 +52,39 @@
         "regions": []
       },
       {
-        "id": "grade-1",
-        "label": "Grade 1 high blood pressure (mild)",
-        "range": "Systolic 140–159 and/or diastolic 90–99",
+        "id": "stage-1",
+        "label": "Stage 1 hypertension",
+        "range": "Top 130–139 or bottom 80–89, with neither in a higher category",
         "severity": "high",
         "feelings": [
-          "Usually nothing you can feel",
-          "A few people get headaches, blurred vision or chest pain"
+          "Usually nothing you can feel"
         ],
-        "regions": [
-          "head",
-          "eye",
-          "chest-center"
-        ]
+        "regions": []
       },
       {
-        "id": "grade-2",
-        "label": "Grade 2 high blood pressure (moderate)",
-        "range": "Systolic 160–179 and/or diastolic 100–109",
+        "id": "stage-2",
+        "label": "Stage 2 hypertension",
+        "range": "Top 140 or higher or bottom 90 or higher, with neither above 180/120",
         "severity": "high",
         "feelings": [
-          "Usually nothing you can feel",
-          "A few people get headaches, blurred vision or chest pain"
+          "Usually nothing you can feel"
         ],
-        "regions": [
-          "head",
-          "eye",
-          "chest-center"
-        ]
+        "regions": []
       },
       {
-        "id": "grade-3",
-        "label": "Grade 3 high blood pressure (severe)",
-        "range": "Systolic ≥ 180 and/or diastolic ≥ 110",
+        "id": "severe",
+        "label": "Severe hypertension",
+        "range": "Top above 180 or bottom above 120, without emergency symptoms",
         "severity": "high",
         "feelings": [
-          "You may feel nothing",
-          "Headache",
-          "Tight chest",
-          "Nosebleed",
-          "Restlessness or agitation"
+          "You may feel nothing"
         ],
-        "regions": [
-          "head",
-          "chest-center",
-          "face-jaw"
-        ]
+        "regions": []
       },
       {
         "id": "emergency",
         "label": "Hypertensive emergency",
-        "range": "A sudden, marked rise in blood pressure (usually systolic > 180 and/or diastolic > 120) together with the symptoms below",
+        "range": "Top above 180 or bottom above 120, with emergency symptoms. Call 911.",
         "severity": "critical",
         "feelings": [
           "Headache",
@@ -127,29 +110,18 @@
       "defaultBand": "normal",
       "thresholds": [
         {
-          "band": "grade-3",
+          "band": "severe",
           "match": "any",
           "systolic": {
-            "min": 180
+            "min": 181
           },
           "diastolic": {
-            "min": 110
+            "min": 121
           },
           "showSplit": true
         },
         {
-          "band": "grade-2",
-          "match": "any",
-          "systolic": {
-            "min": 160
-          },
-          "diastolic": {
-            "min": 100
-          },
-          "showSplit": true
-        },
-        {
-          "band": "grade-1",
+          "band": "stage-2",
           "match": "any",
           "systolic": {
             "min": 140
@@ -160,10 +132,10 @@
           "showSplit": true
         },
         {
-          "band": "high-normal",
+          "band": "stage-1",
           "match": "any",
           "systolic": {
-            "min": 120
+            "min": 130
           },
           "diastolic": {
             "min": 80
@@ -171,8 +143,19 @@
           "showSplit": true
         },
         {
-          "band": "low",
-          "match": "any",
+          "band": "elevated",
+          "match": "all",
+          "systolic": {
+            "min": 120,
+            "below": 130
+          },
+          "diastolic": {
+            "below": 80
+          }
+        },
+        {
+          "band": "possible-low",
+          "match": "all",
           "systolic": {
             "below": 90
           },
@@ -183,110 +166,82 @@
       ]
     },
     "notes": [
-      "How China's guideline diagnoses high blood pressure: without blood pressure medicine, office readings of 140/90 or higher on 3 different days; or an average home reading of 135/85 or higher over 5–7 days in a row; or a 24-hour ambulatory average of 130/80 or higher (daytime 135/85 or higher, nighttime 120/70 or higher). Any of the three methods can be the basis for a diagnosis.",
-      "When your systolic and diastolic readings fall in different grades, the higher grade counts.",
-      "People already diagnosed with high blood pressure who take blood pressure medicine still count as having high blood pressure, even when their readings are below the cutoffs above.",
-      "How to measure: sit quietly and rest for at least 5 minutes, then measure on the upper arm with the arm at heart level. Use an upper-arm electronic blood pressure monitor that has been validated for accuracy. The guideline does not recommend mercury monitors.",
-      "Take 2 readings 30–60 seconds apart and use the average. If the two differ by more than 10 mmHg, take a third and use the average of all 3. The first time, measure both arms. After that, measure the arm that gave the higher reading.",
-      "Use a large cuff if your upper arm is more than 32 cm around, and a small cuff if it is less than 24 cm.",
-      "Older people, people with diabetes and people who often feel dizzy when they stand up should also measure their blood pressure standing, 1 minute and 3 minutes after getting up.",
-      "Low blood pressure on standing (orthostatic hypotension): within 3 minutes of moving from lying or sitting to standing, systolic pressure falls by more than 20 mmHg or diastolic by more than 10 mmHg. After you stand up you feel dizzy, your vision goes dark or blurry, and it eases when you lie down.",
-      "If a reading is over 180/120, wait 1 minute and measure again. If it is still that high and you have chest pain, shortness of breath, back pain, numbness or weakness, changes in vision or difficulty speaking, call emergency services now. If you have none of these symptoms, see a doctor as soon as possible.",
-      "An occasional low reading with no symptoms is usually nothing to worry about. If you have symptoms such as dizziness or nausea, see a doctor and write down when the symptoms happen.",
-      "The American Heart Association (ACC/AHA) uses a different set of categories, with lower cutoffs than China's: normal < 120/80; elevated 120–129/< 80; stage 1 130–139 or 80–89; stage 2 ≥ 140 or ≥ 90. The bands on this page do not use these categories.",
-      "Treatment targets in China's guideline: for most patients, bring office blood pressure below 140/90, and further below 130/80 if they can tolerate it."
+      "Use the higher category when the top and bottom numbers fall into different high blood pressure categories. Your provider may use a series of home readings or a monitor you wear for 24 hours to confirm a diagnosis.",
+      "An office reading of 130/80 corresponds to 130/80 at home and 125/75 on a 24-hour monitor. An office reading of 140/90 corresponds to 135/85 at home and 130/80 on a 24-hour monitor.",
+      "For a home check, use a validated upper-arm cuff that fits your arm. Avoid smoking, caffeine and exercise for 30 minutes and empty your bladder. Sit quietly for at least 5 minutes with your feet flat and your bare arm supported at heart level. Take 2 readings 1 minute apart and write them down.",
+      "Follow the cuff maker’s size chart. Typical upper-arm sizes are small 8.7–10.2 in (22–26 cm), adult 10.6–13.4 in (27–34 cm), large 13.8–17.3 in (35–44 cm) and extra large 17.7–20.5 in (45–52 cm).",
+      "Call 911 now if you have chest or back pain, trouble breathing, numbness, weakness, a change in vision, difficulty speaking or other emergency symptoms and your top number is above 180 or your bottom number is above 120. If you feel well, wait at least 1 minute and check again. If it stays that high, contact your provider as soon as possible.",
+      "Ask your provider about unusually low readings, especially if you feel dizzy or faint. Call 911 for signs of shock such as cold, clammy skin, rapid breathing or a weak, fast pulse.",
+      "If you get dizzy when you stand, your provider can check for a blood pressure drop after 5 minutes lying down and again within 3 minutes of standing. A drop of at least 20 mmHg in the top number or 10 mmHg in the bottom number can signal orthostatic hypotension.",
+      "The guideline’s usual treatment goal is below 130/80 mmHg. Ask your provider what target is right for you."
     ],
     "devices": [
       {
-        "name": "Upper-arm electronic blood pressure monitor",
-        "feature": "Measures systolic pressure, diastolic pressure and pulse rate",
+        "name": "Automatic upper-arm blood pressure monitor",
+        "feature": "Measures blood pressure with a cuff",
         "measuresDirectly": true,
-        "notes": "China's guideline recommends an upper-arm electronic monitor validated for accuracy, for readings at the clinic and at home."
-      },
-      {
-        "name": "HUAWEI WATCH D2",
-        "feature": "An airbag built into the strap measures blood pressure at the wrist, either as a single reading or at set times over 24 hours",
-        "measuresDirectly": true,
-        "notes": "Registered in China as a Class II medical device (Guangdong registration 20242071034), for people aged 18 and over, measuring at rest. Hold the standard posture and stay still while it measures. A wrist circumference outside 13.0–21.0 cm may affect accuracy. People with an irregular heartbeat (arrhythmia), hardened arteries (arteriosclerosis), diabetes, kidney disease or similar conditions should ask a doctor before using it."
-      },
-      {
-        "name": "Samsung Galaxy Watch (Samsung Health Monitor blood pressure feature)",
-        "feature": "Measures blood pressure with the watch; readings depend on calibration with a cuff",
-        "measuresDirectly": false,
-        "notes": "Calibrate it with an upper-arm cuff when you first use it and every 28 days after that, by taking 3 cuff readings within 30 minutes and entering them in the app. Needs a phone running Android 12 or later. Samsung states it is not meant for diagnosing disease."
+        "notes": "Choose a validated device with a cuff that fits. The American Heart Association recommends an upper-arm cuff over wrist or finger monitors. Use a cuff to check your blood pressure instead of relying on a cuffless wearable."
       },
       {
         "name": "Apple Watch",
         "feature": "Hypertension notifications",
         "measuresDirectly": false,
-        "notes": "Does not measure blood pressure. It uses data from the optical heart sensor to look for signs of long-term high blood pressure over 30-day periods, and sends a notification when it finds them. After a notification, it prompts you to log readings with a third-party cuff blood pressure monitor for 7 days and then talk to a doctor. Needs Series 9, Ultra 2 or a newer model (SE is not supported), and users who are 22 or older, not diagnosed with high blood pressure and not pregnant. Not everyone with high blood pressure will get a notification. The feature is not available in mainland China: Apple's feature availability page does not list mainland China, and the mainland China model comparison page does not include the feature (checked December 2026)."
+        "notes": "The FDA cleared this notification feature for people 22 and older who are not pregnant and have not been diagnosed with hypertension. The feature looks for patterns over 30 days. It is available in the U.S. on compatible Series 9 or later and Ultra 2 or later models paired with iPhone 11 or later. Check Apple’s current compatibility information for Series 12 and Ultra 4. Keep checking with a cuff even if you get no alert."
       }
     ],
     "sources": [
       {
-        "title": "Guidelines for the Prevention and Treatment of Hypertension in China (2024 Revision) (Chinese Journal of Hypertension 2024;32(7), slide version of the guideline)",
-        "url": "https://umed.oss-cn-hangzhou.aliyuncs.com/other/guideline_2024.pdf"
+        "title": "Blood pressure measurement",
+        "url": "https://medlineplus.gov/ency/article/007490.htm"
       },
       {
-        "title": "Xinhua: Guidelines for the Prevention and Treatment of Hypertension in China (2024 Revision) officially released",
-        "url": "https://www.news.cn/health/20240812/32ac2d4a596d4efa91f468040022103d/c.html"
-      },
-      {
-        "title": "American Heart Association: Understanding Blood Pressure Readings",
+        "title": "Understanding Blood Pressure Readings",
         "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings"
       },
       {
-        "title": "American Heart Association: Low Blood Pressure - When Blood Pressure Is Too Low",
-        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/low-blood-pressure-when-blood-pressure-is-too-low"
+        "title": "2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001356"
       },
       {
-        "title": "MSD Manual Professional Edition: Orthostatic Hypotension",
-        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/orthostatic-hypotension"
+        "title": "Home Blood Pressure Monitoring",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home"
       },
       {
-        "title": "MSD Manual Consumer Version: High Blood Pressure",
-        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/high-blood-pressure/high-blood-pressure"
+        "title": "Low Blood Pressure",
+        "url": "https://www.nhlbi.nih.gov/health/low-blood-pressure"
       },
       {
-        "title": "NHS: High blood pressure (hypertension)",
-        "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
+        "title": "Orthostatic Hypotension: A Practical Approach",
+        "url": "https://www.aafp.org/pubs/afp/issues/2022/0100/p39.html"
       },
       {
-        "title": "Apple Support: Hypertension notifications on Apple Watch",
-        "url": "https://support.apple.com/117296"
+        "title": "Selecting a Cuff Size",
+        "url": "https://targetbp.org/patient-measured-bp/implementing/smbp-selecting-the-right-cuff-size/"
       },
       {
-        "title": "Apple: watchOS Feature Availability",
+        "title": "Devices | Validate BP",
+        "url": "https://www.validatebp.org/devices"
+      },
+      {
+        "title": "Hypertension Notification Feature (HTNF)",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250507"
+      },
+      {
+        "title": "Hypertension notifications on your Apple Watch",
+        "url": "https://support.apple.com/en-us/117296"
+      },
+      {
+        "title": "watchOS Feature Availability",
         "url": "https://www.apple.com/watchos/feature-availability/"
-      },
-      {
-        "title": "Apple (mainland China): Compare Apple Watch models",
-        "url": "https://www.apple.com.cn/watch/compare/"
-      },
-      {
-        "title": "Huawei: HUAWEI WATCH D2 wrist blood pressure monitor",
-        "url": "https://consumer.huawei.com/cn/wearables/watch-d2/"
-      },
-      {
-        "title": "Samsung US Support: Galaxy Watch blood pressure measurement",
-        "url": "https://www.samsung.com/us/support/answer/ANS10010530/"
       }
     ],
     "review": [
-      "中国指南阈值核对的是指南幻灯版（第 38 页分级表、诊断标准页、要点 3A 测量步骤、第 11 章高血压急症定义），托管在第三方 OSS 链接上；《中华高血压杂志》全文未打开。请确认幻灯版与期刊正文一致。",
-      "bands『低血压 < 90/60』来自美国心脏协会，中国指南幻灯版未见低血压数值界值。",
-      "bands『3 级高血压』的感受（头痛、胸闷、鼻出血、烦躁不安）取自中国指南对『高血压亚急症』的描述（血压显著升高但无靶器官损害），把它放在 3 级是编辑归类，请确认。",
-      "bands『1、2 级高血压』的『少数人有头痛、视物模糊或胸痛』来自 NHS，属编辑归类到这两级。",
-      "bands『高血压急症』的症状合并了美国心脏协会的列表和中国指南『可疑高血压急症评价表』中的头痛、恶心呕吐、胸/背痛；原调研写的『一侧肢体麻木或无力』『剧烈头痛』『意识模糊』在已打开的来源中没有逐字出现，改成了『麻木或无力』『头痛』，删去了『意识模糊』。",
-      "已删除：原调研家庭血压『早晚各测，每次 2–3 遍，连续 7 天，去掉第 1 天取后 6 天平均』的方案，幻灯版只写『连续 5–7 天』，未见具体方案。",
-      "已删除：三星手表『光学传感器（PPG）推算血压』的原理说明和『2026 年 3 月 31 日起在美国推出』，三星支持页未写原理和上市日期；该页一处还写美国不能用此功能监测血压，与正文矛盾，在国内是否提供也未核实。measuresDirectly 设为 false 是基于『需袖带校准』的编辑判断。",
-      "已删除：华为 WATCH D2『准确性数据主要来自厂商』一句（未打开准确性资料）；Apple 高血压通知『2025 年 9 月获 FDA 510(k)』（未查 FDA 数据库）；『Apple 健康 App 血压记录』单独一条（并入高血压通知说明）。",
-      "Apple 高血压通知：支持页写明 Series 12 和 Ultra 4 在部分地区仍在等待监管批准，但没有写『不给出血压数值』；『不测血压』是根据支持页只描述通知、不描述读数得出的。",
-      "regions 映射（低血压的颈背痛 -> neck、upper-back；心慌 -> chest-center；鼻出血 -> face-jaw）为编辑归类。"
+      "Should the single-reading checker use office or home categories, and should it ask where the reading was taken?",
+      "Confirm how to handle a pair with only one low number, the follow-up timeframe for severe hypertension without symptoms, and whether to describe an orthostatic check at home."
     ],
     "seo": {
-      "title": "Blood pressure: normal ranges",
-      "lead": "See which blood pressure readings are normal, high or low."
+      "title": "Blood pressure ranges by AHA/ACC category",
+      "lead": "Check your reading against the 2025 U.S. blood pressure categories and see when to get care."
     }
   },
   "heart-rate": {
@@ -366,19 +321,20 @@
       }
     ],
     "notes": [
-      "Rest for at least 10 minutes before you check your resting heart rate.",
+      "Check your resting heart rate when you are calm and sitting or lying down.",
       "Where to feel your pulse: on the palm side of the wrist, just below the base of the thumb, or in the soft hollow beside the Adam's apple. Press flat with your index and middle fingers and count for a full minute, or count for 30 seconds and multiply by 2.",
       "Sit or lie down before you feel the pulse in your neck, and press on only one side at a time. Pressing both sides at once reduces blood flow to the head.",
       "Your heart rate can drop below 60 while you sleep. Athletes and people who exercise regularly may also have a resting heart rate below 60.",
       "See a doctor if your resting heart rate stays too fast or too slow, or your pulse is irregular.",
-      "If you have chest pain, chest tightness or pressure in your chest, do not wait for a watch alert. Call emergency services now."
+      "Call 911 if your heart rate suddenly becomes very fast or very slow for you, or if you have chest pain, tightness or pressure. Get help right away even if your device has not sent an alert.",
+      "Children may have different resting rates depending on their age."
     ],
     "devices": [
       {
         "name": "Feeling your pulse with your fingers",
         "feature": "Count the pulse on the thumb side of the wrist or the side of the neck",
         "measuresDirectly": true,
-        "notes": "Sit quietly for 10 minutes first, then count for a full minute, or count for 30 seconds and multiply by 2. When you use the neck, press on only one side at a time."
+        "notes": "Sit quietly, then count for a full minute, or count for 30 seconds and double it. To check your neck, use only one side at a time."
       },
       {
         "name": "Apple Watch",
@@ -395,7 +351,7 @@
     ],
     "sources": [
       {
-        "title": "MedlinePlus: Pulse",
+        "title": "Pulse",
         "url": "https://medlineplus.gov/ency/article/003399.htm"
       },
       {
@@ -413,22 +369,21 @@
       {
         "title": "MedlinePlus: Pulse Oximetry",
         "url": "https://medlineplus.gov/lab-tests/pulse-oximetry/"
+      },
+      {
+        "title": "All About Heart Rate",
+        "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse"
       }
     ],
     "review": [
-      "bands 中运动员 40–60 和非运动员 < 60 两档有重叠，按来源原样保留；美国心脏协会说运动员『有时』低于 60，没有说一定没有问题。",
-      "bands『静息心率偏快』的感受来自美国心脏协会对室上性和室性心动过速的症状列表，没有区分类型；『偏慢』的感受来自美国心脏协会心动过缓页。",
-      "已删除：原调研『< 40 次/分或伴症状时需就医』的分档（未找到来源）；Apple 高/低心率通知『静止至少 10 分钟后』的触发条件和 120/40 次/分示例阈值（本次打开的 Apple 支持页未写）。",
-      "已删除：『其他智能手表/手环（华为、小米、Garmin、Fitbit）』一条和『剧烈运动、佩戴松动、纹身、低温时误差增大』的说法，未打开来源。",
-      "已删除：『上臂式电子血压计测压时显示脉率』一条和指夹式血氧仪『房颤时脉率可能低于真实心率（脉搏短绌）』，未找到来源。",
-      "regions 映射（正常心率的摸脉位置 wrist-hand-l、throat；心慌 -> chest-center、chest-l；颈部搏动 -> throat）为编辑归类。"
+      "The 40–60 bpm range describes well-trained athletes and overlaps the slow band. Confirm how best to explain this on the graphic."
     ]
   },
   "heart-rhythm": {
     "name": "Heart rhythm (atrial fibrillation)",
     "en": "Heart rhythm (atrial fibrillation)",
     "unit": "Rhythm result (sinus rhythm / AFib / inconclusive)",
-    "standard": "Bands use the result categories of the Apple Watch ECG app (sinus rhythm, atrial fibrillation) and the symptoms and emergency advice on the NHS atrial fibrillation page.",
+    "standard": "The Apple Watch ECG app supplies the result labels. The 2023 ACC/AHA/ACCP/HRS atrial fibrillation guideline calls for a clinician to review an ECG (EKG) tracing to make the diagnosis. The American Heart Association supplies the emergency advice.",
     "bands": [
       {
         "id": "sinus",
@@ -451,7 +406,6 @@
           "Sudden palpitations: a fast, fluttering or skipping heartbeat that lasts a few seconds to a few minutes",
           "Heart rate over 100 bpm",
           "Tiredness, finding exercise hard",
-          "Chest pain or tightness",
           "Shortness of breath",
           "Dizziness or feeling faint"
         ],
@@ -466,7 +420,7 @@
       {
         "id": "emergency",
         "label": "AFib with emergency symptoms",
-        "range": "A fast or irregular heartbeat together with any of the symptoms below",
+        "range": "Irregular rhythm with emergency symptoms. Call 911.",
         "severity": "critical",
         "feelings": [
           "Chest pain",
@@ -477,7 +431,9 @@
           "Severe headache",
           "Weakness or numbness on one side of the body",
           "Blurred vision or loss of vision",
-          "Confusion or difficulty speaking"
+          "Confusion or difficulty speaking",
+          "Sudden loss of balance",
+          "Sudden facial droop"
         ],
         "regions": [
           "chest-center",
@@ -490,35 +446,36 @@
     ],
     "notes": [
       "Atrial fibrillation is a heart rhythm problem that makes the heartbeat irregular. Some people have no symptoms and find out during a checkup or another test.",
-      "If your heartbeat is fast or irregular and you have any of the emergency symptoms above, call emergency services now. Do not drive yourself to the emergency department.",
+      "Call 911 if you have chest pain or pressure, severe breathing trouble or any of the emergency symptoms above. Call for stroke signs even if they go away. Do not drive yourself if you have signs of a heart attack or stroke.",
       "If you think you may have AFib, or your palpitations keep coming back or get worse, see a doctor soon.",
       "AFib treatment often uses blood thinners (anticoagulants) to lower the risk of blood clots and stroke. Take them as your doctor tells you and do not change them yourself.",
-      "The Apple Watch ECG and AFib features cannot detect a heart attack, blood clots or a stroke."
+      "The Apple Watch ECG and AFib features cannot detect a heart attack, blood clots or a stroke.",
+      "Apple’s sinus rhythm label covers a regular beat of 50–100 bpm in the app. The usual resting pulse range for adults is 60–100 bpm. An optical watch alert can prompt an ECG check, and a clinician needs to review the tracing."
     ],
     "devices": [
       {
         "name": "Apple Watch",
         "feature": "ECG app (single-lead ECG)",
         "measuresDirectly": true,
-        "notes": "Rest your arm on a table and touch the Digital Crown with a finger of your other hand while it records for 30 seconds. The result is sinus rhythm, AFib, low or high heart rate, or inconclusive; version 2 adds 'poor recording'. Version 2 checks for AFib at heart rates of 50–150 bpm. Needs Series 4 or later or any Ultra (SE is not supported), and age 22 or older. It cannot find a heart attack, blood clots, stroke, high blood pressure, heart failure or other heart rhythm problems. Available in mainland China, where Apple's Chinese page calls it 'mobile ECG AFib alert software'."
+        "notes": "Rest your arm on a table and touch the Digital Crown with a finger of your other hand while it records for 30 seconds. The result is sinus rhythm, AFib, low or high heart rate, or inconclusive; version 2 adds 'poor recording'. Version 1 checks for AFib at 50–120 bpm and version 2 at 50–150 bpm. Needs Series 4 or later or any Ultra (SE is not supported), and age 22 or older. It cannot find a heart attack, blood clots, stroke, high blood pressure, heart failure or other heart rhythm problems."
       },
       {
         "name": "Apple Watch",
         "feature": "Irregular rhythm notifications",
         "measuresDirectly": false,
-        "notes": "Uses the optical sensor to check your heart rhythm from time to time while you are still, and suggests possible AFib only after it has found an irregular rhythm several times. It does not monitor continuously, and people with AFib may not get an alert. Not for people under 22 or people already diagnosed with AFib. Available in mainland China."
+        "notes": "Uses the optical sensor to check your heart rhythm from time to time while you are still, and suggests possible AFib only after it has found an irregular rhythm several times. It does not monitor continuously, and people with AFib may not get an alert. Not for people under 22 or people already diagnosed with AFib. Low Power Mode turns off these checks."
       },
       {
         "name": "Apple Watch",
         "feature": "AFib History",
         "measuresDirectly": false,
-        "notes": "For people aged 22 or older who have been diagnosed with AFib. Every Monday it shows the share of time in the past week that your heart rhythm showed signs of AFib; the lowest value it shows is '2% or less'. To get an estimate every week, wear the watch at least 12 hours a day, 5 days a week. It does not alert you while an AFib episode is happening. Available in mainland China."
+        "notes": "For people aged 22 or older who have been diagnosed with AFib. Every Monday it shows the share of time in the past week that your heart rhythm showed signs of AFib; the lowest value it shows is '2% or less'. To get an estimate every week, wear the watch at least 12 hours a day, 5 days a week. It does not alert you while an AFib episode is happening."
       }
     ],
     "sources": [
       {
-        "title": "NHS: Atrial fibrillation",
-        "url": "https://www.nhs.uk/conditions/atrial-fibrillation/"
+        "title": "Arrhythmia",
+        "url": "https://medlineplus.gov/arrhythmia.html"
       },
       {
         "title": "Apple Support: Take an ECG with the ECG app on Apple Watch",
@@ -537,17 +494,28 @@
         "url": "https://www.apple.com/watchos/feature-availability/"
       },
       {
-        "title": "Apple (mainland China): Compare Apple Watch models",
-        "url": "https://www.apple.com.cn/watch/compare/"
+        "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193"
+      },
+      {
+        "title": "What are the Symptoms of Atrial Fibrillation?",
+        "url": "https://www.heart.org/en/health-topics/atrial-fibrillation/what-are-the-symptoms-of-atrial-fibrillation-afib-or-af"
+      },
+      {
+        "title": "Atrial Fibrillation Symptoms",
+        "url": "https://www.nhlbi.nih.gov/health/atrial-fibrillation/symptoms"
+      },
+      {
+        "title": "Signs and Symptoms of Stroke",
+        "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+      },
+      {
+        "title": "Warning Signs of a Heart Attack",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
       }
     ],
     "review": [
-      "bands 用的是 Apple 心电图 App 的分类和 NHS 症状，不是医学指南的分级；『窦性心律 50–100 次/分』取自 Apple 对结果的说明。",
-      "bands『房颤伴急症症状』整体取自 NHS 的拨打急救条件；原调研的『房颤并发脑卒中』一档改为这一档，删去了『一侧面部下垂』（NHS 该页未列）。",
-      "已删除：心电图 App 和心律不齐通知『FDA 2018 年 De Novo 许可』（未查 FDA 数据库）。",
-      "已删除：『其他品牌手表 ECG/PPG 房颤提示（华为、Samsung、Fitbit、Withings）』和『带房颤筛查的上臂式血压计』两条，未打开来源。",
-      "已删除：『心电图上 P 波消失』等心电图定义，未打开来源。",
-      "regions 映射（脉搏不规律 -> wrist-hand-l；一侧无力麻木 -> whole-body；视物模糊 -> eye）为编辑归类。"
+      "Confirm how to show the app’s sinus rhythm interval beside the adult resting pulse range."
     ],
     "seo": {
       "title": "Heart rhythm and atrial fibrillation: what to look for",
@@ -618,27 +586,29 @@
       }
     ],
     "notes": [
-      "For people with a lung condition such as COPD or pneumonia, or who live at high altitude, a level slightly below 95% may be acceptable. Go by the target your doctor gives you.",
+      "Your usual level may be lower if you have a chronic lung condition such as COPD or live at high altitude. Follow the target your provider gives you.",
       "An oximeter reading can be 2%–4% higher or lower than the true value. When an exact value is needed, the hospital takes blood from an artery for a blood gas test.",
-      "Dark nail polish, artificial nails, darker skin, poor circulation, cold skin and smoking can all affect the reading."
+      "Dark nail polish, artificial nails, darker skin, poor circulation, cold skin and smoking can all affect the reading.",
+      "Contact your provider at 92% or lower. At 88% or lower, get medical help right away. Call 911 for severe trouble breathing, blue or gray lips or other emergency symptoms, whatever the reading says.",
+      "Pay attention to how you feel. Symptoms that are serious or getting worse need care even with a reassuring reading."
     ],
     "devices": [
       {
         "name": "Fingertip pulse oximeter",
         "feature": "Measures blood oxygen and shows your pulse rate at the same time",
         "measuresDirectly": true,
-        "notes": "Readings can be off by 2%–4%. Nail polish, artificial nails, darker skin, cold hands and poor circulation affect the result."
+        "notes": "Choose an FDA-cleared medical-purpose oximeter if you need it for care. Oximeters sold for sports or general wellness have not been reviewed by the FDA for medical decisions."
       },
       {
         "name": "Apple Watch",
         "feature": "Blood Oxygen app",
         "measuresDirectly": true,
-        "notes": "Needs Series 6 or later or any Ultra (SE is not supported), and age 18 or older. To measure, rest your wrist flat with the screen facing up and keep still for about 15 seconds. It also measures in the background while you are still. It may not get a reading when there is little blood flow in the skin (for example in cold weather), with some tattoos, when you move, or when your resting heart rate is over 150 bpm. Apple states it is for general wellness only, not for medical use or self-diagnosis. On watches bought in the US after January 18, 2024 whose part number ends in LW/A or LS/A, blood oxygen is calculated on the iPhone and shown only in the iPhone Health app. Available in mainland China."
+        "notes": "Needs Series 6 or later or any Ultra (SE is not supported), and age 18 or older. To measure, rest your wrist flat with the screen facing up and keep still for about 15 seconds. It also measures in the background while you are still. It may not get a reading when there is little blood flow in the skin (for example in cold weather), with some tattoos, when you move, or when your resting heart rate is over 150 bpm. Apple states it is for general wellness only, not for medical use or self-diagnosis. On watches bought in the US on or after January 18, 2024 whose part number ends in LW/A or LS/A, blood oxygen is calculated on the iPhone and shown only in the iPhone Health app."
       }
     ],
     "sources": [
       {
-        "title": "MedlinePlus: Pulse Oximetry",
+        "title": "Pulse Oximetry",
         "url": "https://medlineplus.gov/lab-tests/pulse-oximetry/"
       },
       {
@@ -650,29 +620,28 @@
         "url": "https://www.apple.com/watchos/feature-availability/"
       },
       {
-        "title": "Apple (mainland China): Compare Apple Watch models",
-        "url": "https://www.apple.com.cn/watch/compare/"
+        "title": "Pulse Oximeters",
+        "url": "https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters"
+      },
+      {
+        "title": "When to use the emergency room - adult",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000593.htm"
       }
     ],
     "review": [
-      "bands『93%–94% 低于正常范围』是根据 MedlinePlus『正常 95%–100%』推出来的，来源没有给这一档单独的处理建议，feelings 留空；请医生决定是否补充处理建议。",
-      "已删除：原调研『91%–94% 偏低』分档、『≤ 90% 低氧血症』和『< 85% 严重低氧』分档（WHO 手册未打开，91–94 与 < 85 无统一出处），改用 MedlinePlus 的 92% 和 88% 两个处理界值。",
-      "已删除：低氧感受中的『头痛』『烦躁或意识模糊』『嗜睡』，MedlinePlus 只列了发绀、气短、胸痛胸闷、心跳快。",
-      "已删除：『其他智能手表/戒指，反射式 PPG，准确性低于指夹式』一条，未打开来源。",
-      "Apple 血氧 App measuresDirectly 设为 true（光学测量血氧本身），但 Apple 声明非医疗用途；请确认这样标注是否合适。",
-      "regions 映射（发绀 -> face-jaw、wrist-hand；胸闷心跳快 -> chest-center、chest-l）为编辑归类。"
+      "MedlinePlus gives no separate action for 93%–94%. Confirm the advice for readers with a different usual target."
     ]
   },
   "body-temperature": {
     "name": "Body temperature",
     "en": "Body temperature",
-    "unit": "°C",
-    "standard": "Bands follow the fever grades by mouth (oral) temperature in the Chinese medical textbook Diagnostics. The low body temperature band uses the NHS cutoff (body temperature below 35°C).",
+    "unit": "°F",
+    "standard": "MedlinePlus gives the normal temperature range and hypothermia threshold. The American Academy of Pediatrics uses 100.4°F (38°C) or higher as a general fever threshold. Temperature also depends on where you measure it.",
     "bands": [
       {
         "id": "hypothermia",
         "label": "Low body temperature (hypothermia)",
-        "range": "Body temperature < 35.0",
+        "range": "Below 95°F (35°C). Call 911 for suspected hypothermia.",
         "severity": "critical",
         "feelings": [
           "Shivering",
@@ -690,7 +659,7 @@
       {
         "id": "normal",
         "label": "Normal (oral)",
-        "range": "36.3–37.2",
+        "range": "About 97–99°F (36.1–37.2°C), with 98.6°F (37°C) an average oral temperature",
         "severity": "normal",
         "feelings": [
           "Usually nothing you can feel"
@@ -698,9 +667,9 @@
         "regions": []
       },
       {
-        "id": "low-fever",
-        "label": "Low-grade fever",
-        "range": "Oral 37.3–38.0",
+        "id": "slightly-raised",
+        "label": "Slightly raised oral temperature",
+        "range": "Above 99–99.5°F (37.2–37.5°C), depending on the time of day, and below 100.4°F (38°C)",
         "severity": "elevated",
         "feelings": [
           "Feeling hot or cold",
@@ -711,9 +680,9 @@
         ]
       },
       {
-        "id": "moderate-fever",
-        "label": "Moderate fever",
-        "range": "Oral 38.1–39.0",
+        "id": "fever",
+        "label": "Fever",
+        "range": "100.4°F (38°C) or higher",
         "severity": "high",
         "feelings": [
           "Your chest or back feels hotter than usual to touch",
@@ -730,7 +699,7 @@
       {
         "id": "high-fever",
         "label": "High fever",
-        "range": "Oral 39.1–41.0",
+        "range": "Children: repeatedly above 104°F (40°C). Adults: 105°F (40.6°C) or higher. Contact a provider right away.",
         "severity": "high",
         "feelings": [
           "Your chest or back feels hotter than usual to touch",
@@ -745,13 +714,18 @@
         ]
       },
       {
-        "id": "hyperpyrexia",
-        "label": "Very high fever (hyperpyrexia)",
-        "range": "Oral > 41.0",
+        "id": "fever-emergency",
+        "label": "Fever with emergency symptoms",
+        "range": "Fever with danger signs at any temperature. Call 911.",
         "severity": "critical",
         "feelings": [
-          "Your chest or back feels hotter than usual to touch",
-          "Hot, flushed skin"
+          "Hard to wake",
+          "Confusion",
+          "Difficulty breathing",
+          "Blue lips, tongue or nails",
+          "Very severe headache",
+          "Stiff neck",
+          "Seizure"
         ],
         "regions": [
           "whole-body"
@@ -759,18 +733,18 @@
       }
     ],
     "notes": [
-      "Normal temperature depends on where you measure: in the mouth 36.3–37.2°C, in the rectum 36.5–37.7°C, under the arm 36–37°C. When you write down a temperature, note where you took it.",
-      "Body temperature is lowest between 2 and 6 a.m. and highest between 1 and 6 p.m., and the difference is usually no more than 1°C. It runs slightly higher after exercise or a meal, before a period and during pregnancy. Older people tend to run lower.",
-      "The NHS calls 38°C or higher a fever. You may still have a fever if the thermometer shows under 38°C but you feel hot, cold or shivery.",
-      "If a fever does not get better or gets worse after you treat it at home, see a doctor soon.",
-      "If you think someone has hypothermia, call emergency services or go to the emergency department now. Do not drive yourself."
+      "Write down where you took the temperature. Rectal and ear readings often run 0.5–1°F (about 0.3–0.6°C) higher than oral readings. Armpit and forehead readings often run that much lower. Readings are usually lower in the morning and higher in the evening.",
+      "Wait 20–30 minutes after eating, smoking or drinking something hot or cold, and at least 1 hour after heavy exercise or a hot bath.",
+      "If a baby 3 months old or younger has a rectal temperature of 100.4°F (38°C) or higher, call their provider right away.",
+      "Call your child’s provider if fever lasts more than 24 hours in a child under 2, or more than 3 days in a child 2 or older. Get advice if a fever gets worse or the person looks very sick.",
+      "Call 911 for suspected hypothermia or if a fever comes with difficulty breathing, a seizure, confusion, a very severe headache, a stiff neck, blue lips or difficulty waking up."
     ],
     "devices": [
       {
-        "name": "Thermometer",
-        "feature": "Measures temperature in the mouth, under the arm or in the rectum",
+        "name": "Digital thermometer",
+        "feature": "Measures temperature by mouth, rectum, armpit, forehead or ear, depending on the device",
         "measuresDirectly": true,
-        "notes": "Normal values differ by site, so read the result against the place you measured."
+        "notes": "A rectal reading is most accurate for babies under 3 months. Use a forehead thermometer at any age, an ear thermometer from 6 months or an oral thermometer from age 4. Armpit readings are mainly for screening. Avoid mercury thermometers."
       },
       {
         "name": "Apple Watch",
@@ -782,21 +756,13 @@
         "name": "Apple Watch",
         "feature": "Vitals app",
         "measuresDirectly": false,
-        "notes": "Brings together overnight heart rate, breathing rate, blood oxygen, wrist temperature and sleep duration. After you sleep with the watch for 7 days to set your typical range, it alerts you the next morning when several measures fall outside that range. Series 12 and Ultra 4 add daytime resting heart rate and HRV. Apple states it is not for medical use. Apple's feature availability page says the feature is available worldwide."
+        "notes": "Apple Vitals compares overnight readings with your typical range after 7 nights. It can flag several values outside that range. On U.S. watches with part numbers ending in LW/A or LS/A purchased on or after January 18, 2024, blood oxygen appears in the iPhone Health app. Vitals is for wellness use."
       }
     ],
     "sources": [
       {
-        "title": "Diagnostics (ed. Zhan Huakui): Fever (Zhangyue e-book)",
-        "url": "https://s.zhangyue.com/read?bid=13013882&cid=36"
-      },
-      {
-        "title": "NHS: Hypothermia",
-        "url": "https://www.nhs.uk/conditions/hypothermia/"
-      },
-      {
-        "title": "NHS: High temperature (fever) in adults",
-        "url": "https://www.nhs.uk/symptoms/fever-in-adults/"
+        "title": "Body temperature norms",
+        "url": "https://medlineplus.gov/ency/article/001982.htm"
       },
       {
         "title": "Apple Support: Track your nightly wrist temperature changes with Apple Watch",
@@ -809,27 +775,47 @@
       {
         "title": "Apple: watchOS Feature Availability",
         "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Fever",
+        "url": "https://medlineplus.gov/ency/article/003090.htm"
+      },
+      {
+        "title": "Temperature measurement",
+        "url": "https://medlineplus.gov/ency/article/003400.htm"
+      },
+      {
+        "title": "How to Take Your Child’s Temperature",
+        "url": "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/How-to-Take-a-Childs-Temperature.aspx"
+      },
+      {
+        "title": "Fever Without Fear: Information for Parents",
+        "url": "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/Fever-Without-Fear.aspx"
+      },
+      {
+        "title": "Hypothermia",
+        "url": "https://medlineplus.gov/ency/article/000038.htm"
       }
     ],
     "review": [
-      "发热分度来源是掌阅上的《诊断学》（詹华奎 主编）电子书章节，页面未显示版次和出版社；原调研引用的人卫第 9 版《诊断学》原文未取得。两者数值一致，请确认引用哪本教材。",
-      "bands『低体温 < 35℃』来自 NHS，指的是体温而非口温，和其余各档的口温口径不同；severity 设为 critical 是因为 NHS 建议怀疑低体温时直接去急诊。",
-      "bands 发热各档的感受来自 NHS 对 38℃ 及以上发烧的描述，分配到中等度热、高热、超高热是编辑归类；低热一档用的是 NHS『低于 38℃ 也可能发烧』那句。",
-      "已删除：原调研各档的『乏力』『头痛』『全身肌肉酸痛』『口干』『心跳加快』『呼吸加快』『烦躁』『儿童热性惊厥』，以及超高热的『谵妄、意识障碍、抽搐』，已打开的来源未列。超高热 severity 设为 critical 属编辑判断，请医生确认并考虑补回神经系统症状。",
-      "已删除：『额温、耳温受环境与操作影响较大』和『智能戒指（如 Oura）夜间皮肤温度偏差』，未打开来源。",
-      "苹果功能可用性页面未单独列出手腕温度；国行比较页列有『手腕温度感应』。"
-    ]
+      "Confirm the slightly raised oral range, how to present high fever without assigning severity grades, and the infant age wording."
+    ],
+    "secondaryUnit": "°C",
+    "seo": {
+      "title": "Body temperature and fever ranges in °F",
+      "lead": "See what counts as a fever in Fahrenheit and when a baby, child or adult needs care."
+    }
   },
   "blood-glucose": {
     "name": "Blood sugar (blood glucose)",
     "en": "Blood glucose",
-    "unit": "mmol/L",
-    "standard": "Bands follow the Chinese Medical Association's Guideline for the Prevention and Treatment of Diabetes in China (2024 edition): its glucose status categories (which use the WHO 1999 criteria), its diagnostic criteria for diabetes and its levels of low blood sugar. Values are for plasma glucose from a vein.",
+    "unit": "mg/dL",
+    "standard": "The American Diabetes Association’s 2026 Standards of Care give the lab ranges for nonpregnant adults and the low blood sugar levels for people with diabetes. A home meter or continuous glucose monitor tracks blood sugar and cannot diagnose diabetes.",
     "bands": [
       {
         "id": "low-level-3",
-        "label": "Level 3 low blood sugar (severe)",
-        "range": "Not defined by a number: changes in consciousness or behavior, and the person needs someone else's help to treat it",
+        "label": "Level 3 low blood sugar",
+        "range": "Severe low blood sugar that needs another person’s help, at any reading",
         "severity": "critical",
         "feelings": [
           "Changes in consciousness",
@@ -844,7 +830,7 @@
       {
         "id": "low-level-2",
         "label": "Level 2 low blood sugar",
-        "range": "< 3.0",
+        "range": "Below 54 mg/dL (3.0 mmol/L)",
         "severity": "low",
         "feelings": [
           "A pounding or racing heart (palpitations)",
@@ -864,8 +850,8 @@
       },
       {
         "id": "low-level-1",
-        "label": "Level 1 low blood sugar (people with diabetes on glucose-lowering medicine)",
-        "range": "3.0 to under 3.9",
+        "label": "Level 1 low blood sugar",
+        "range": "54 to below 70 mg/dL (3.0 to below 3.9 mmol/L)",
         "severity": "low",
         "feelings": [
           "A pounding or racing heart (palpitations)",
@@ -887,7 +873,7 @@
       {
         "id": "normal",
         "label": "Normal fasting blood sugar",
-        "range": "Fasting 3.9 to under 6.1, and under 7.8 two hours after a glucose drink",
+        "range": "Fasting below 100 mg/dL (5.6 mmol/L) · 2-hour glucose test below 140 mg/dL (7.8 mmol/L) · A1C below 5.7%",
         "severity": "normal",
         "feelings": [
           "Usually nothing you can feel"
@@ -895,9 +881,9 @@
         "regions": []
       },
       {
-        "id": "impaired",
-        "label": "Impaired fasting glucose (prediabetes)",
-        "range": "Fasting 6.1 to under 7.0, and under 7.8 two hours after a glucose drink",
+        "id": "prediabetes",
+        "label": "Prediabetes",
+        "range": "Fasting 100–125 mg/dL (5.6–6.9 mmol/L) · 2-hour glucose test 140–199 mg/dL (7.8–11.0 mmol/L) · A1C 5.7–6.4% (39–47 mmol/mol)",
         "severity": "elevated",
         "feelings": [],
         "regions": []
@@ -905,7 +891,7 @@
       {
         "id": "diabetes",
         "label": "Diabetes",
-        "range": "Fasting ≥ 7.0; or ≥ 11.1 two hours after a glucose drink; or a random reading ≥ 11.1 with typical symptoms",
+        "range": "Fasting 126 mg/dL (7.0 mmol/L) or higher · 2-hour glucose test 200 mg/dL (11.1 mmol/L) or higher · A1C 6.5% (48 mmol/mol) or higher",
         "severity": "high",
         "feelings": [
           "Very thirsty, drinking a lot",
@@ -924,7 +910,7 @@
       {
         "id": "crisis",
         "label": "High blood sugar crisis (diabetic ketoacidosis, hyperosmolar state)",
-        "range": "Markedly raised blood sugar (≥ 33.3 in the hyperosmolar state; in ketoacidosis, blood sugar is often ≥ 11.1 with raised ketones)",
+        "range": "Blood sugar stays at 300 mg/dL (16.7 mmol/L) or higher, or you have signs of a blood sugar emergency",
         "severity": "critical",
         "feelings": [
           "Poor appetite",
@@ -933,7 +919,7 @@
           "Headache",
           "Restlessness or irritability",
           "Drowsiness",
-          "Deep, heavy breathing, with breath that smells of rotten apples",
+          "Deep, heavy breathing, with breath that smells fruity",
           "In severe cases, peeing less, dry skin and reduced consciousness"
         ],
         "regions": [
@@ -946,76 +932,105 @@
       }
     ],
     "notes": [
-      "For people with diabetes who take glucose-lowering medicine, blood sugar below 3.9 counts as low blood sugar. The lower it goes and the faster it falls, the stronger the symptoms.",
-      "In older people, low blood sugar often shows up as unusual speech or behavior, or other atypical symptoms.",
-      "A level of 7.8 to under 11.1 two hours after a glucose drink, with fasting blood sugar under 7.0, is called impaired glucose tolerance. It also counts as prediabetes.",
-      "An HbA1c (glycated hemoglobin) of 6.5% or higher can also be used to diagnose diabetes.",
-      "People without typical diabetes symptoms need a repeat test on another day to confirm. One result is not enough for a diagnosis.",
-      "A random blood sugar is one taken at any time of day, no matter when you last ate. It cannot be used to identify impaired fasting glucose or impaired glucose tolerance. Fasting means no food for at least 8 hours.",
-      "Stress such as an acute infection or an injury can raise blood sugar for a while. Retest after the stress has passed."
+      "For a fasting lab test, go at least 8 hours without calories. For an oral glucose tolerance test, the lab checks blood sugar 2 hours after you drink a solution with 75 g of glucose. An A1C blood test estimates your average blood sugar over about 3 months.",
+      "With typical symptoms of high blood sugar or a blood sugar crisis, a random lab result of 200 mg/dL (11.1 mmol/L) or higher can diagnose diabetes. Otherwise a diagnosis generally needs two abnormal lab results. Pregnancy uses different cutoffs. Ask which test is right for you if you have anemia or another condition that affects A1C.",
+      "For many adults with diabetes, usual targets are A1C below 7%, 80–130 mg/dL (4.4–7.2 mmol/L) before meals and below 180 mg/dL (10.0 mmol/L) 1–2 hours after a meal starts. Your diabetes care team can set individual targets.",
+      "Follow your diabetes plan for a low. If you can swallow and your blood sugar is 70 mg/dL (3.9 mmol/L) or lower, most adults take 15 g of fast-acting carbs and check again after 15 minutes. Repeat if it is still low.",
+      "If someone with severe low blood sugar cannot safely swallow, passes out or has a seizure, give glucagon if available and call 911 right away, including if you have no glucagon. Keep food and drink out of their mouth.",
+      "If you have diabetes and are sick or your blood sugar reaches 250 mg/dL (13.9 mmol/L), the CDC advises checking glucose every 4–6 hours and checking for ketones. Get emergency care for high ketones, a blood sugar level that stays at 300 mg/dL (16.7 mmol/L) or higher, fruity breath, trouble breathing, vomiting that prevents drinking, or several signs of ketoacidosis. Ketoacidosis can happen at a lower glucose level.",
+      "Ask your primary care provider for lab testing if your home readings are often high. Follow the instructions for your meter, sensor and medicines."
     ],
     "devices": [
       {
-        "name": "Finger-prick blood glucose meter",
-        "feature": "Measures blood sugar in a drop of capillary blood, for checking it yourself",
+        "name": "Fingerstick blood glucose meter",
+        "feature": "Measures glucose in a drop of blood and displays mg/dL",
         "measuresDirectly": true,
-        "notes": "China's guideline advises everyone with diabetes to check their own blood sugar."
+        "notes": "Wash and dry your hands. Use compatible, properly stored test strips. Use a fingertip if you suspect a low or your glucose is changing quickly. Use your device and care team’s instructions for insulin dosing."
       },
       {
         "name": "Continuous glucose monitor (CGM)",
-        "feature": "A sensor measures glucose in the fluid under the skin (interstitial fluid) continuously",
+        "feature": "A sensor under the skin tracks glucose in the fluid around your cells",
         "measuresDirectly": true,
-        "notes": "Gives a fuller picture of how blood sugar changes, filling the gap left by HbA1c, which cannot show blood sugar swings."
+        "notes": "The U.S. has prescription and over-the-counter CGMs. Check whether the model is meant for you and can alert you to dangerous lows. If a sensor result does not match how you feel, follow your care plan and check with a fingerstick meter."
       },
       {
-        "name": "Apple Watch and other smartwatches and smart rings",
-        "feature": "Cannot measure blood sugar",
+        "name": "Smartwatches and smart rings",
+        "feature": "Apps can display results from a compatible glucose monitor",
         "measuresDirectly": false,
-        "notes": "On February 21, 2024 the US FDA warned that it has not approved any watch or ring that claims to measure or estimate blood sugar without piercing the skin, and told people not to buy or use them. A watch that displays data from an approved device such as a CGM is a different matter."
+        "notes": "The FDA has not authorized a watch or ring that measures blood sugar on its own without piercing the skin. Use a glucose meter or a CGM recommended by your care team."
       }
     ],
     "sources": [
       {
-        "title": "Chinese Diabetes Society, Chinese Medical Association: Guideline for the Prevention and Treatment of Diabetes in China (2024 Edition) (Chinese Journal of Diabetes Mellitus 2025;17(1):16-139)",
-        "url": "https://files.sciconf.cn/master/50/33230/202501/20250120111901_47273.pdf"
+        "title": "Blood Glucose",
+        "url": "https://medlineplus.gov/bloodsugar.html"
       },
       {
-        "title": "FDA: Do Not Use Smartwatches or Smart Rings to Measure Blood Glucose Levels (Safety Communication, 2024-02-21)",
+        "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/"
+      },
+      {
+        "title": "6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/"
+      },
+      {
+        "title": "Diabetes Testing",
+        "url": "https://www.cdc.gov/diabetes/diabetes-testing/index.html"
+      },
+      {
+        "title": "Diabetes Tests & Diagnosis",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+      },
+      {
+        "title": "Low Blood Glucose (Hypoglycemia)",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+      },
+      {
+        "title": "Low Blood Sugar (Hypoglycemia)",
+        "url": "https://www.cdc.gov/diabetes/about/low-blood-sugar-hypoglycemia.html"
+      },
+      {
+        "title": "Diabetic Ketoacidosis",
+        "url": "https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html"
+      },
+      {
+        "title": "Hyperglycaemic crises in adults with diabetes: a consensus report",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/"
+      },
+      {
+        "title": "Blood Glucose Monitoring Devices",
+        "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/blood-glucose-monitoring-devices"
+      },
+      {
+        "title": "FDA Clears First Over-the-Counter Continuous Glucose Monitor",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-clears-first-over-counter-continuous-glucose-monitor"
+      },
+      {
+        "title": "Do Not Use Smartwatches or Smart Rings to Measure Blood Glucose Levels: FDA Safety Communication",
         "url": "https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication"
       }
     ],
     "review": [
-      "中国糖尿病指南全文 PDF 托管在 files.sciconf.cn，已打开并核对表 2（糖代谢状态分类）、表 3（诊断标准）、低血糖分级表、DKA 和 HHS 诊断标准。",
-      "bands 低血糖各级的感受：指南只把症状分成交感神经兴奋（心悸、焦虑、出汗、头晕、手抖、饥饿感）和中枢神经症状（神志改变、认知障碍、抽搐、昏迷），没有按级别对应；按级别分配是编辑归类。",
-      "bands『高血糖危象』的界值：高渗状态 ≥ 33.3 是指南诊断标准之一；酮症酸中毒的诊断还需要血酮/尿酮和血 pH 或碳酸氢根，这里只写了血糖部分。原调研写的『酮症酸中毒血糖常 > 13.9』已改为指南的 ≥ 11.1。",
-      "已删除：『非糖尿病者低血糖诊断线 < 2.8』，来源只有澎湃号转载的公众号文章，本次打开的 2024 版指南中没找到这一界值。请医生确认是否补回。",
-      "已删除：『mg/dL = mmol/L × 18』的换算和 ADA 低血糖分级的 mg/dL 数值（ADA 资料本次未打开；指南分级与 ADA 一致）。",
-      "已删除：低血糖『夜间噩梦、晨起头痛』『面色苍白』和糖尿病『多数早期无感觉』，未在已打开来源中找到。",
-      "已删除：CGM 品牌名（Dexcom、FreeStyle Libre、硅基动感、三诺）和『组织间液比血糖滞后几分钟』，未打开来源。",
-      "空腹血糖受损一档 feelings 留空：来源未描述感受。",
-      "regions 映射（口渴 -> throat；尿多 -> suprapubic；饥饿 -> epigastrium；呼吸深大 -> chest-center）为编辑归类。"
-    ]
+      "Confirm how to present lab-only diagnostic bands alongside home meter and CGM readings, whether to give A1C its own display, and how to describe home ketone actions."
+    ],
+    "secondaryUnit": "mmol/L",
+    "seo": {
+      "title": "Blood sugar ranges in mg/dL and A1C",
+      "lead": "Compare U.S. blood sugar and A1C lab ranges, and learn what to do for a low or an emergency high."
+    }
   },
   "respiratory-rate": {
     "name": "Breathing rate (respiratory rate)",
     "en": "Respiratory rate",
     "unit": "breaths per minute",
-    "standard": "Bands follow the adult resting breathing rate from MedlinePlus (US National Library of Medicine): 12–20 breaths per minute.",
+    "standard": "MedlinePlus’s Rapid shallow breathing guide gives 12–20 breaths per minute for adults at rest. Its Vital signs guide lists 12–18 for healthy adults. This guide uses 12–20 as a comparison range.",
     "bands": [
       {
         "id": "slow",
-        "label": "Breathing too slowly",
-        "range": "Under 12 at rest",
+        "label": "Below the usual adult range",
+        "range": "Below 12 breaths per minute at rest",
         "severity": "low",
-        "feelings": [
-          "Dizziness",
-          "Extreme tiredness",
-          "Getting tired quickly when active",
-          "Shortness of breath",
-          "Weakness",
-          "Chest pain",
-          "Confusion"
-        ],
+        "feelings": [],
         "regions": [
           "head",
           "chest-center",
@@ -1034,8 +1049,8 @@
       },
       {
         "id": "fast",
-        "label": "Breathing too fast",
-        "range": "Over 20 at rest",
+        "label": "Above the usual adult range",
+        "range": "Above 20 breaths per minute at rest",
         "severity": "elevated",
         "feelings": [
           "Fast, shallow breathing"
@@ -1073,9 +1088,9 @@
     ],
     "notes": [
       "Fast, shallow breathing is common with asthma, pneumonia, COPD, heart failure, a blood clot in the lung (pulmonary embolism), and anxiety or panic. In diabetic ketoacidosis, breathing is fast and deep.",
-      "Slow breathing can be linked to opioid medicines, alcohol, an underactive thyroid (hypothyroidism), a head injury, or poisoning such as carbon monoxide poisoning. See a doctor to find the cause.",
-      "After a head injury, or if you have difficulty breathing or blue or gray skin or lips, call emergency services now.",
-      "Normal ranges from Cleveland Clinic: 12–20 breaths per minute for ages 18–50, and 13–20 for people over 50."
+      "Contact your provider if your breathing is unusually slow for you. If someone is hard to wake or breathing slowly after taking an opioid or other drug, call 911. For possible poisoning when the person is awake and breathing normally, call Poison Help at 1-800-222-1222.",
+      "Call 911 for fast breathing with the danger signs above, severe difficulty breathing, blue or gray skin or lips, or abnormal breathing after a head injury.",
+      "Babies normally breathe faster than adults. MedlinePlus gives a usual range of 30–60 breaths per minute for infants."
     ],
     "devices": [
       {
@@ -1088,42 +1103,48 @@
         "name": "Apple Watch",
         "feature": "Vitals app",
         "measuresDirectly": false,
-        "notes": "Compares your overnight breathing rate, together with heart rate, blood oxygen, wrist temperature and other measures, against your typical range, and alerts you the next morning when several fall outside it. Apple states it is not for medical use."
+        "notes": "Apple Vitals compares overnight readings with your typical range after 7 nights. It can flag several values outside that range. On U.S. watches with part numbers ending in LW/A or LS/A purchased on or after January 18, 2024, blood oxygen appears in the iPhone Health app. Vitals is for wellness use."
       }
     ],
     "sources": [
       {
-        "title": "MedlinePlus: Rapid shallow breathing",
+        "title": "Vital Signs",
+        "url": "https://medlineplus.gov/vitalsigns.html"
+      },
+      {
+        "title": "Vital signs",
+        "url": "https://medlineplus.gov/ency/article/002341.htm"
+      },
+      {
+        "title": "Rapid shallow breathing",
         "url": "https://medlineplus.gov/ency/article/007198.htm"
       },
       {
-        "title": "Cleveland Clinic: Bradypnea",
-        "url": "https://my.clevelandclinic.org/health/symptoms/24832-bradypnea"
+        "title": "Track your overnight and daytime vitals with Apple Watch",
+        "url": "https://support.apple.com/en-us/120142"
       },
       {
-        "title": "Apple Support: Track your sleep with Apple Watch",
+        "title": "watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "Track your sleep with Apple Watch",
         "url": "https://support.apple.com/guide/watch/track-your-sleep-apd830528336/26/watchos/26"
       },
       {
-        "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
-        "url": "https://support.apple.com/120142"
+        "title": "Poison Help",
+        "url": "https://poisonhelp.hrsa.gov/"
       }
     ],
     "review": [
-      "bands『呼吸过慢 < 12』：MedlinePlus 只给了正常范围 12–20；克利夫兰医学中心说低于正常范围（如 18–50 岁低于 12）可能是呼吸过慢，但它把呼吸过慢定义为『相对年龄和活动水平异常地慢』，没有固定界值。",
-      "bands『呼吸过快伴危险信号』取自 MedlinePlus 的拨打急救条件。",
-      "已删除：原调研『> 24–30 次/分常提示病情较重』（早期预警评分切点，未找到来源）和呼吸过速感受中的『说话断续』『颈部辅助呼吸肌用力』。",
-      "已删除：Apple 呼吸频率『通过加速度计估计』（Apple 页面未写原理）和支持机型列表（未在已打开页面核对）；『其他手表、戒指、床垫式睡眠监测』一条，未打开来源。",
-      "已删除：『常见于镇静药、颅内压增高』，克利夫兰页面未列镇静药；改为该页列出的病因。",
-      "Apple 呼吸频率 measuresDirectly 设为 true 是编辑判断（它记录的是呼吸次数本身，但原理未公开）。",
-      "regions 映射为编辑归类。"
+      "Confirm the choice of 12–20 over 12–18, and whether to give instructions for counting breaths at home."
     ]
   },
   "hrv": {
     "name": "Heart rate variability (HRV)",
     "en": "Heart rate variability (HRV)",
     "unit": "milliseconds (ms)",
-    "standard": "No cutoffs for the population: HRV differs from person to person and falls with age. Following Cleveland Clinic's explanation, compare it only with your own past values.",
+    "standard": "Use Cleveland Clinic’s approach and compare heart rate variability (HRV) with your own readings over time. Typical values vary from person to person.",
     "bands": [
       {
         "id": "baseline",
@@ -1140,46 +1161,60 @@
       "Heart rate variability is the small change in the time between one heartbeat and the next, usually a fraction of a second.",
       "HRV falls as you get older. A value that is normal for one person may not be normal for another.",
       "Too little or poor sleep, high stress, anxiety or depression, a high body mass index (BMI) and a high resting heart rate are all linked to lower HRV.",
-      "An ECG at a hospital measures it more accurately. Devices worn on the wrist are usually not sensitive enough, so their readings are mainly useful for watching trends.",
-      "For what a value or a change means, go by your doctor's reading of it."
+      "An ECG (EKG) can measure HRV more accurately. Wrist trackers are mainly useful for watching trends.",
+      "For what a value or a change means, go by your doctor's reading of it.",
+      "Compare readings taken with the same device and method. Devices can measure at different times and calculate variability differently."
     ],
     "devices": [
       {
         "name": "Apple Watch",
         "feature": "HRV in the Vitals app",
         "measuresDirectly": true,
-        "notes": "On Series 12 and Ultra 4, the Vitals app shows HRV both overnight and during the day and compares it with your typical range. Apple states it is not for medical use."
+        "notes": "On Series 12 and Ultra 4, the Vitals app shows HRV both overnight and during the day and compares it with your typical range. Apple states it is not for medical use. Apple records HRV as SDNN, a measure of how much the time between beats varies. Look for HRV in the iPhone Health app on supported models."
+      },
+      {
+        "name": "Oura Ring",
+        "feature": "Overnight heart rate variability",
+        "measuresDirectly": true,
+        "notes": "The ring samples HRV during sleep and shows the nightly average in milliseconds. Compare your own readings over time."
       }
     ],
     "sources": [
       {
-        "title": "Cleveland Clinic: Heart Rate Variability (HRV)",
+        "title": "Heart Rate Variability: What Is It?",
         "url": "https://my.clevelandclinic.org/health/symptoms/21773-heart-rate-variability-hrv"
       },
       {
-        "title": "Apple Support: Track your overnight and daytime vitals with Apple Watch",
-        "url": "https://support.apple.com/120142"
+        "title": "Track your overnight and daytime vitals with Apple Watch",
+        "url": "https://support.apple.com/en-us/120142"
+      },
+      {
+        "title": "Heart Rate Variability",
+        "url": "https://support.ouraring.com/hc/en-us/articles/360025441974-Heart-Rate-Variability"
+      },
+      {
+        "title": "watchOS Feature Availability",
+        "url": "https://www.apple.com/watchos/feature-availability/"
+      },
+      {
+        "title": "heartRateVariabilitySDNN",
+        "url": "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn"
       }
     ],
     "review": [
-      "克利夫兰医学中心页面给出了 24 小时记录的心跳间期标准差（SDNN）参考值：< 50 ms 不健康，50–100 ms 受损，> 100 ms 健康。手表的短时读数与 24 小时记录不同，本条未采用这组数值；请医生判断是否以说明形式补充。",
-      "已删除：unit 中『Apple 使用 SDNN，多数其他品牌使用 RMSSD』，已打开的 Apple 页面未写算法。",
-      "已删除：『Garmin、华为、Oura、WHOOP 等用 HRV 推算压力或恢复分数』一条，未打开来源。",
-      "已删除：『常与饮酒、生病初期同时出现』，克利夫兰页面未提饮酒和生病。",
-      "Apple HRV measuresDirectly 设为 true 是编辑判断；克利夫兰页面说腕戴设备通常不够灵敏。",
-      "单一 band 的 severity 设为 normal 只表示『比较方法』，不代表任何读数正常。"
+      "Confirm the baseline-only presentation for consumer readings and the wording about comparing devices."
     ]
   },
   "sleep-breathing": {
     "name": "Sleep apnea",
     "en": "Sleep apnea (AHI)",
     "unit": "AHI, events per hour (how many times per hour of sleep your breathing stops or becomes very shallow)",
-    "standard": "Bands follow the severity grades for obstructive sleep apnea by AHI in the MSD Manual Professional Version.",
+    "standard": "The American Academy of Sleep Medicine guideline explains when a sleep study can diagnose obstructive sleep apnea in adults. The apnea-hypopnea index (AHI) counts breathing events per hour of sleep.",
     "bands": [
       {
         "id": "below-diagnosis",
-        "label": "Below the level for a diagnosis",
-        "range": "AHI < 5",
+        "label": "Fewer than 5 events per hour",
+        "range": "AHI below 5. Talk with your provider if you still have symptoms.",
         "severity": "normal",
         "feelings": [
           "Usually nothing you can feel"
@@ -1188,8 +1223,8 @@
       },
       {
         "id": "mild",
-        "label": "Mild",
-        "range": "AHI 5 to under 15",
+        "label": "Mild range",
+        "range": "AHI 5 to below 15. Symptoms and the full test result matter for diagnosis.",
         "severity": "elevated",
         "feelings": [
           "Snoring",
@@ -1203,28 +1238,9 @@
         ]
       },
       {
-        "id": "moderate",
-        "label": "Moderate",
-        "range": "AHI 15–30",
-        "severity": "high",
-        "feelings": [
-          "Loud snoring",
-          "Waking up choking or gasping, or a bed partner sees your breathing stop",
-          "Trouble staying asleep",
-          "Sleepy during the day, trouble concentrating",
-          "Sore throat, dry mouth or headache in the morning"
-        ],
-        "regions": [
-          "throat",
-          "chest-center",
-          "head",
-          "whole-body"
-        ]
-      },
-      {
-        "id": "severe",
-        "label": "Severe",
-        "range": "AHI > 30",
+        "id": "moderate-to-severe",
+        "label": "Moderate to severe range",
+        "range": "AHI 15 or more. Ask your sleep specialist what this means for you.",
         "severity": "high",
         "feelings": [
           "Loud snoring",
@@ -1242,67 +1258,88 @@
       }
     ],
     "notes": [
-      "For someone with symptoms, an AHI of 5 or more is enough for a diagnosis. For someone without symptoms, the AHI must be 15 or more.",
-      "Symptoms here means: waking up unrefreshed, daytime sleepiness or tiredness, falling asleep without meaning to, trouble staying asleep, waking up choking or gasping, or a bed partner noticing loud snoring or pauses in breathing.",
-      "A diagnosis needs a sleep study. An overnight study in hospital (polysomnography) is best. A portable home test is convenient and cheaper but cannot measure actual sleep, so if the result is negative and you still have symptoms, you need polysomnography."
+      "A sleep study can support a diagnosis at 5 or more obstructive breathing events per hour with typical symptoms, or 15 or more even without symptoms. Some reports use RDI or REI. Ask your clinician to interpret the index on your report.",
+      "Typical symptoms include loud snoring, pauses in breathing, waking up gasping, waking unrefreshed, morning headaches or sleepiness during the day. Tell your primary care provider what you or your bed partner notice.",
+      "A clinician may order a sleep lab study or a home sleep apnea test for an adult with symptoms and no complicating conditions. A negative, unclear or technically inadequate home test should be followed by a sleep lab study.",
+      "A watch alert or a questionnaire can help you decide to ask about a sleep study. A clinician uses sleep study results to diagnose sleep apnea."
     ],
     "devices": [
       {
         "name": "Overnight sleep study (polysomnography, PSG)",
         "feature": "Monitoring overnight at a sleep center to confirm the diagnosis and grade how severe it is",
         "measuresDirectly": true,
-        "notes": "The most complete test, but more involved and more expensive."
+        "notes": "A sleep lab tracks sleep, breathing, oxygen and other measures overnight. Your clinician can interpret the results."
       },
       {
         "name": "Home sleep apnea test",
         "feature": "A portable device records heart rate, blood oxygen, breathing effort, body position and airflow through the nose",
         "measuresDirectly": true,
-        "notes": "Convenient and low cost, but it cannot truly measure sleep. If you have symptoms and the result is negative, you need polysomnography as well."
+        "notes": "A clinician can order a home test for some adults. If it is negative, unclear or technically inadequate, ask about an overnight study at a sleep lab."
       },
       {
         "name": "Apple Watch",
         "feature": "Sleep apnea notifications",
         "measuresDirectly": false,
-        "notes": "Uses the accelerometer to detect breathing disturbances during sleep and marks each night as 'elevated' or 'not elevated'. It analyzes the data every 30 days and suggests possible moderate to severe sleep apnea when elevated nights keep showing up. You need to sleep with the watch on for at least 10 nights in each 30 days. It does not calculate an AHI and cannot diagnose. Needs Series 9, Ultra 2 or a newer model, or SE 3; for people 18 or older who have not been diagnosed. Not getting a notification does not mean you do not have sleep apnea. Available in mainland China, where Apple's Chinese page calls it 'sleep apnea alerts'."
+        "notes": "Uses the accelerometer to detect breathing disturbances during sleep and marks each night as 'elevated' or 'not elevated'. It analyzes the data every 30 days and suggests possible moderate to severe sleep apnea when elevated nights keep showing up. You need to sleep with the watch on for at least 10 nights in each 30 days. It does not calculate an AHI and cannot diagnose. Needs Series 9, Ultra 2 or a newer model, or SE 3; for people 18 or older who have not been diagnosed. Not getting a notification does not mean you do not have sleep apnea."
+      },
+      {
+        "name": "Samsung Galaxy Watch",
+        "feature": "Sleep Apnea feature in Samsung Health Monitor",
+        "measuresDirectly": false,
+        "notes": "The FDA authorized this feature to look for signs of moderate to severe obstructive sleep apnea in adults 22 and older who have not been diagnosed. It needs a compatible Galaxy watch and phone, and two nights of readings within 10 days. Check Samsung for compatibility and health restrictions. A clinician can confirm a diagnosis with a sleep study. This feature is not for use during pregnancy. Review the device’s other health restrictions before using it."
       }
     ],
     "sources": [
       {
-        "title": "MSD Manual Professional Version: Obstructive Sleep Apnea",
-        "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea"
+        "title": "Sleep Apnea",
+        "url": "https://medlineplus.gov/sleepapnea.html"
       },
       {
-        "title": "Apple Support: Sleep apnoea notifications on Apple Watch",
-        "url": "https://support.apple.com/en-gb/120031"
+        "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea: An American Academy of Sleep Medicine Clinical Practice Guideline",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337595/"
       },
       {
-        "title": "Apple: watchOS Feature Availability",
+        "title": "Sleep Apnea - Diagnosis",
+        "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/diagnosis"
+      },
+      {
+        "title": "Obstructive sleep apnea - adults",
+        "url": "https://medlineplus.gov/ency/article/000811.htm"
+      },
+      {
+        "title": "Sleep apnea notifications on your Apple Watch",
+        "url": "https://support.apple.com/en-us/120031"
+      },
+      {
+        "title": "watchOS Feature Availability",
         "url": "https://www.apple.com/watchos/feature-availability/"
       },
       {
-        "title": "Apple (mainland China): Compare Apple Watch models",
-        "url": "https://www.apple.com.cn/watch/compare/"
+        "title": "Samsung Health Monitor",
+        "url": "https://www.samsung.com/us/apps/samsung-health-monitor/"
+      },
+      {
+        "title": "Sleep Apnea Feature (DEN230041)",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN230041.pdf"
+      },
+      {
+        "title": "Sleep Apnea Notification Feature (SANF)",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240929"
       }
     ],
     "review": [
-      "AHI 分级原调研引用 AASM（未打开），现改为默沙东专业版；默沙东写法为轻度 ≥ 5 且 < 15、中度 ≥ 15 且 ≤ 30、重度 > 30，本条按此写。中国成人 OSA 指南未打开。",
-      "bands 各级感受：默沙东列的是 OSA 的一般症状，没有按严重程度对应；轻、中、重各档的分配是编辑归类。『AHI < 5 未达到诊断标准』是由诊断界值推出的。",
-      "重度 severity 设为 high 而非 critical：重度 OSA 本身不属于急症，属编辑判断。",
-      "已删除：『夜尿增多』『开车开会时也会睡着』『夜间血氧反复下降』『晨起血压高』『心悸』，默沙东该页未列。",
-      "已删除：Apple 通知『30 天内至少 10 晚升高时通知』的说法，Apple 页面实际写的是每 30 天至少戴表睡 10 晚，以及『持续』升高时通知；已按 Apple 原文改写。",
-      "已删除：『Samsung Galaxy Watch 睡眠呼吸暂停功能，2024 年获 FDA De Novo 授权』（来自记忆，未核实）；Apple 通知『FDA 2024 年 9 月许可』（未查 FDA 数据库）；『夜间连续记录型指夹血氧仪（ODI）』一条（未找到来源）。",
-      "regions 映射为编辑归类。"
+      "Confirm how to distinguish moderate from severe sleep apnea at the AHI 30 boundary."
     ],
     "seo": {
-      "title": "Sleep apnea: what do the severity levels mean?",
-      "lead": "Learn how sleep apnea severity is measured and which symptoms can appear during the night or during the day."
+      "title": "Sleep apnea test results and AHI ranges",
+      "lead": "Learn how a U.S. sleep study reports breathing events and how a wearable alert can help you decide to ask about testing."
     }
   },
   "body-weight": {
     "name": "Body weight and BMI",
     "en": "Body weight and BMI",
-    "unit": "kg; BMI = weight (kg) ÷ height (m)²",
-    "standard": "Bands follow the BMI categories in China's national health standard WS/T 428-2013, Criteria of Weight for Adults.",
+    "unit": "lb and in",
+    "standard": "BMI categories follow the CDC’s guidance for adults age 20 and older. BMI is measured in kg/m² even when you use pounds and inches. Waist guidance is from the National Heart, Lung, and Blood Institute.",
     "bands": [
       {
         "id": "underweight",
@@ -1314,8 +1351,8 @@
       },
       {
         "id": "normal",
-        "label": "Normal weight",
-        "range": "18.5 ≤ BMI < 24.0",
+        "label": "Healthy weight",
+        "range": "BMI 18.5 to below 25",
         "severity": "normal",
         "feelings": [
           "Usually nothing you can feel"
@@ -1325,7 +1362,7 @@
       {
         "id": "overweight",
         "label": "Overweight",
-        "range": "24.0 ≤ BMI < 28.0",
+        "range": "BMI 25 to below 30",
         "severity": "elevated",
         "feelings": [],
         "regions": []
@@ -1333,66 +1370,103 @@
       {
         "id": "obesity",
         "label": "Obesity",
-        "range": "BMI ≥ 28.0",
+        "range": "BMI 30 or higher",
         "severity": "high",
-        "feelings": [
-          "Shortness of breath",
-          "Difficulty moving around",
-          "Feeling very tired",
-          "Joint and back pain",
-          "Snoring",
-          "Low mood"
-        ],
-        "regions": [
-          "chest-center",
-          "knee",
-          "lower-back",
-          "throat",
-          "whole-body"
-        ]
+        "feelings": [],
+        "regions": []
+      },
+      {
+        "id": "obesity-class-1",
+        "label": "Class 1 obesity",
+        "range": "BMI 30 to below 35",
+        "severity": "high",
+        "feelings": [],
+        "regions": []
+      },
+      {
+        "id": "obesity-class-2",
+        "label": "Class 2 obesity",
+        "range": "BMI 35 to below 40",
+        "severity": "high",
+        "feelings": [],
+        "regions": []
+      },
+      {
+        "id": "obesity-class-3",
+        "label": "Class 3 obesity (severe obesity)",
+        "range": "BMI 40 or higher",
+        "severity": "high",
+        "feelings": [],
+        "regions": []
       }
     ],
     "notes": [
-      "Waist size alone can identify central obesity (extra fat around the belly): a waist of 90 cm or more for men, or 85 cm or more for women. A waist of 85–90 cm for men or 80–85 cm for women is pre-central obesity.",
-      "Where to measure your waist: on the side of your body, on the line straight down from the middle of the armpit, find the point halfway between the bottom of your lowest rib and the top of your hip bone. Measure straight around your body at that height.",
-      "For people aged 80 and over, the suitable BMI range is 22.0–26.9 (WS/T 868-2025).",
-      "Children, teenagers and pregnant women have their own standards and should not use the adult BMI categories.",
-      "The UK NHS cutoffs for Chinese and other Asian people are: BMI 23–27.4 is overweight, and 27.5 or more is obese. The bands on this page use the Chinese standard."
+      "To calculate BMI in U.S. units, divide weight in pounds by height in inches squared, then multiply by 703. In metric units, divide weight in kilograms by height in meters squared.",
+      "BMI is one health measure. It does not tell how much of your weight comes from muscle, bone or fat. Your provider can consider it alongside your waist measurement and other health information.",
+      "Stand and measure around your waist just above your hipbones after breathing out. More than 40 in (101.6 cm) for men or more than 35 in (88.9 cm) for women is linked to higher health risks.",
+      "Children and teens ages 2–19 use BMI-for-age percentiles. In pregnancy, ask your provider about a weight gain target based on your prepregnancy BMI.",
+      "The USPSTF recommends diabetes screening for adults ages 35–70 with overweight or obesity. Ask about screening at a BMI of 23 or higher if you are Asian American.",
+      "At a BMI of 30 or higher, ask your primary care provider about an intensive program for long-term support with weight, activity and eating habits."
     ],
     "devices": [
       {
         "name": "Scale",
         "feature": "Measures body weight",
         "measuresDirectly": true,
-        "notes": "Divide your weight by your height in meters squared to get your BMI."
+        "notes": "Record your weight in pounds (or kilograms) and your height in inches (or centimeters). Use the BMI formula with matching units."
       },
       {
         "name": "Tape measure",
         "feature": "Measures waist size",
         "measuresDirectly": true,
-        "notes": "Measure straight around your waist at the position described above."
+        "notes": "Place the tape just above your hipbones. Measure after breathing out and record the result in inches (or centimeters)."
       }
     ],
     "sources": [
       {
-        "title": "National Health Commission health standards site: standards on healthy weight management (including WS/T 428-2013 Criteria of Weight for Adults)",
-        "url": "https://wsbz.nhc.gov.cn/wsbzw/upload/news/0c786e8e45394fdb9e471f02bf48cbcc.pdf"
+        "title": "Body mass index",
+        "url": "https://medlineplus.gov/ency/article/007196.htm"
       },
       {
-        "title": "NHS: Obesity",
-        "url": "https://www.nhs.uk/conditions/obesity/"
+        "title": "Adult BMI Categories",
+        "url": "https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html"
+      },
+      {
+        "title": "Calculating BMI",
+        "url": "https://www.cdc.gov/growth-chart-training/hcp/using-bmi/calculating-bmi.html"
+      },
+      {
+        "title": "BMI Frequently Asked Questions",
+        "url": "https://www.cdc.gov/bmi/faq/index.html"
+      },
+      {
+        "title": "Overweight and Obesity - Symptoms and Diagnosis",
+        "url": "https://www.nhlbi.nih.gov/health/overweight-and-obesity/symptoms"
+      },
+      {
+        "title": "Assessing Your Weight and Health Risk",
+        "url": "https://www.nhlbi.nih.gov/health/educational/lose_wt/risk"
+      },
+      {
+        "title": "Weight Loss to Prevent Obesity-Related Morbidity and Mortality in Adults: Behavioral Interventions",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-adults-interventions"
+      },
+      {
+        "title": "Prediabetes and Type 2 Diabetes: Screening",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes"
+      },
+      {
+        "title": "Weight Gain During Pregnancy",
+        "url": "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/index.html"
       }
     ],
     "review": [
-      "BMI 和腰围界值核对的是国家卫生健康委卫生标准网的科普海报（2025 年世界标准日），海报注明参考 WS/T 428—2013；标准原文未打开。",
-      "bands『肥胖』的感受来自 NHS 肥胖页，原调研的『长期可致膝痛、腰痛、打鼾、活动后气短』大体一致；把『关节痛』映射到 knee 是编辑归类。",
-      "bands『低体重』『超重』feelings 留空：已删除原调研低体重的『乏力、怕冷、易疲劳』，未找到来源；超重没有来源描述感受。",
-      "已删除：『智能体脂秤（生物电阻抗估计体脂率，受饮水、进食、出汗影响大）』和『带电极的智能秤（如 Withings Body Scan）』两条，未打开可靠来源。",
-      "原调研写『超重 24.0–27.9』，标准写法是 24.0 ≤ BMI < 28.0，已按标准写法。"
+      "Confirm how best to explain screening at BMI 23 or higher for Asian American readers while using the CDC’s adult categories."
     ],
     "seo": {
-      "title": "Body weight and BMI: ranges and what they mean",
-      "lead": "Learn how BMI ranges are defined and how weight and waist measurements can help put them in context."
-    }
+      "title": "Body weight, waist size and CDC BMI ranges",
+      "lead": "Use pounds and inches to understand the U.S. adult BMI categories and waist measurements."
+    },
+    "secondaryUnit": "kg and cm"
   }
 }

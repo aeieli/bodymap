@@ -19,11 +19,11 @@ export const site: Dict['site'] = {
     kinds: { symptom: 'Symptom', disease: 'Condition', pain: 'Pain dictionary' },
     empty: 'Nothing found for "{text}". Try other words, or tap the place on the body.',
     unavailable: 'Search is temporarily unavailable. Try again.',
-    bloodPressure: 'Blood pressure {reading} · {band}',
+    bloodPressure: 'Blood pressure {reading} · {band} for this reading',
   },
   links: {
     symptoms: 'Common symptoms',
-    departments: 'Hospital departments',
+    departments: 'Care services and specialties',
     exams: 'Medical tests',
     diseases: 'Common conditions',
     about: 'About this site',
@@ -68,7 +68,7 @@ export const site: Dict['site'] = {
   notFound: {
     title: 'Page not found',
     description:
-      'There is nothing at this address. BodyMap looks up common conditions by body part or symptom, which doctor to see and usual tests, on a 3D body.',
+      'There is nothing at this address. BodyMap looks up common conditions by body part or symptom, where to get care and which tests are common, on a 3D body.',
     before: 'There is nothing at this address. You can ',
     home: 'go to the home page',
     middle: ' or ',

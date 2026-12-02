@@ -1,4 +1,5 @@
 import type { DepartmentId } from '../../domain/departments';
+import care from '../../content/i18n/en/care.json' with { type: 'json' };
 import type { Disease, Exam, PainType, Symptom, Vital } from '../../domain/types';
 import { inSentence as lower, shortName } from '../../lib/names';
 import { LOCALES } from '../locales';
@@ -8,7 +9,7 @@ import type { SeoCopy } from './types';
 
 const DEPARTMENTS = terms.departments;
 const DOCTORS: Partial<Record<DepartmentId, string>> = {
-  'general-practice': 'a general practitioner',
+  'general-practice': 'a primary care provider',
   cardiology: 'a cardiologist',
   respiratory: 'a pulmonologist',
   gastroenterology: 'a gastroenterologist',
@@ -18,15 +19,13 @@ const DOCTORS: Partial<Record<DepartmentId, string>> = {
   hematology: 'a hematologist',
   rheumatology: 'a rheumatologist',
   'general-surgery': 'a general surgeon',
-  'hepatobiliary-surgery': 'a hepatobiliary surgeon',
   'vascular-surgery': 'a vascular surgeon',
   urology: 'a urologist',
   orthopedics: 'an orthopedist',
-  'spine-surgery': 'a spine surgeon',
   'pain-management': 'a pain specialist',
-  rehabilitation: 'a rehabilitation physician',
+  rehabilitation: 'a physical therapist or rehabilitation physician',
   dermatology: 'a dermatologist',
-  gynecology: 'a gynecologist',
+  gynecology: 'an OB-GYN',
   ophthalmology: 'an ophthalmologist',
   ent: 'an ENT doctor',
 };
@@ -46,8 +45,6 @@ const firstSentence = (text: string) => text.split(/(?<!\b[A-Z]\.)(?<=[.!?])\s+/
 const sentence = (text: string) => (/[.!?]$/.test(text) ? text : `${text}.`);
 const DEPARTMENT_NAMES: Partial<Record<DepartmentId, string>> = {
   emergency: 'the emergency department',
-  'fever-clinic': 'the fever clinic',
-  'pain-management': 'the pain clinic',
   ent: 'ENT',
 };
 const departmentName = (id: DepartmentId) => DEPARTMENT_NAMES[id] ?? lower(shortName(DEPARTMENTS[id]));
@@ -69,9 +66,9 @@ function diseaseTitle(disease: Disease, symptoms: ReadonlyMap<string, Symptom>):
   const nameWords = new Set(words(name));
   const repeats = words(symptom).some((word) => nameWords.has(word) && !['a', 'an', 'the', 'in', 'of', 'on', 'and', 'or'].includes(word));
   return fits([
-    ...(repeats ? [] : [`${name}: ${symptom}, which doctor and what tests`]),
-    `${name}: symptoms, which doctor and what tests`,
-    `${name}: which doctor and what tests`,
+    ...(repeats ? [] : [`${name}: ${symptom} and when to get care`]),
+    `${name}: symptoms and when to get care`,
+    `${name}: where to get care`,
     `${name}: symptoms and tests`,
   ], name);
 }
@@ -94,9 +91,8 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
     : [`This guide covers ${lower(name)} and how doctors evaluate it.`];
   const leads = emergency ? symptomLeads.map((lead) => `${lead} Get emergency care right away.`) : symptomLeads;
   const tests = examNames.map((_, i) => `Tests may include ${examplesList(examNames.slice(0, examNames.length - i))}.`);
-  const care = `Usually seen in ${departmentList(disease.departments.filter((id) => id !== 'emergency'))}.`;
   const details = [...facts, ...shortFacts];
-  return describe(leads, ...(emergency ? [details, tests] : [tests, details, [care]]),
+  return describe(leads, ...(emergency ? [details, tests] : [[`Start with ${lower(disease.care.steps[0]!.label)}.`], tests, details]),
     ['The guide lists warning signs and when to get medical help.'],
     ['It also shows where symptoms can appear.']);
 }
@@ -127,12 +123,14 @@ function painDescription(painType: PainType, diseaseNames: readonly string[]): s
 }
 
 function vitalTitle(vital: Vital): string {
-  return vital.seo?.title ?? `${vital.name}: normal ranges`;
+  return vital.seo?.title ?? (vital.id === 'hrv' ? 'Heart rate variability and your usual range' : `${vital.name}: normal ranges`);
 }
 
 function vitalDescription(vital: Vital): string {
   const lead = vital.seo?.lead
-    ?? `See the normal range for ${lower(shortName(vital.name))} and what symptoms can come with highs or lows.`;
+    ?? (vital.id === 'hrv'
+      ? 'Learn how to compare heart rate variability with your past readings and what your watch or ring measures.'
+      : `See the usual U.S. range for ${lower(shortName(vital.name))} and what symptoms can come with highs or lows.`);
   const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly).map((d) => lower(d.name)))].slice(0, 2);
   const tools = devices.map((_, i) => `Measurement options include ${examplesList(devices.slice(i))}.`);
   return describe([lead, `See how ${lower(vital.name)} is measured and what the results mean.`], tools,
@@ -175,7 +173,7 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
     return 'Vomiting blood or passing black stools can signal a bleeding ulcer. Get emergency care right away. Diverticulitis can cause blood in the stool.';
   }
   if (symptom.id === 'chest-pain') {
-    return 'If your chest hurts suddenly or the pain lasts, get emergency care right away. Chest pain can signal a heart attack, aortic dissection or pulmonary embolism.';
+    return 'Call 911 for sudden chest pain that does not go away or comes with trouble breathing. Chest pain can be a sign of a heart attack or another emergency.';
   }
   const causes = examples(diseases, 2);
   const leads = causes.map((cause) =>
@@ -184,7 +182,7 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
       : `${upper(name)} can occur with ${cause}.`);
   if (diseases[0]?.urgency === 'emergency') {
     const action = symptom.id === 'slurred-speech'
-      ? 'Get emergency care right away for sudden slurred speech.'
+      ? 'Call 911 for sudden slurred speech.'
       : diseases[1]?.urgency === 'emergency'
       ? 'Get emergency care right away for any warning signs.'
       : `Get emergency care right away if you suspect ${conditionName(diseases[0]!)}.`;
@@ -192,16 +190,18 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
       ['See the warning signs and what doctors check.']);
   }
   return describe(leads,
-    [`Learn when to seek care in ${departmentList(departments.filter((id) => id !== 'emergency'))}.`, 'See which doctor to consult.'],
+    [departments.includes('general-practice') ? 'Start with your primary care provider for nonemergency symptoms.' : 'See where to start getting care.'],
     [diseases.some((d) => d.redFlags.length) ? 'Learn which signs need emergency care.' : 'Learn when to see a doctor.'],
     ['See which tests doctors may order.']);
 }
 
 function departmentHeading(id: DepartmentId): string {
+  if (care.unavailableDepartments.includes(id)) return `${DEPARTMENTS[id]} and U.S. care options`;
   return `What does ${DEPARTMENTS[id]} treat?`;
 }
 
 function departmentTitle(id: DepartmentId): string {
+  if (care.unavailableDepartments.includes(id)) return departmentHeading(id);
   const heading = `What does ${DOCTORS[id] ?? `the ${lower(DEPARTMENTS[id])}`} treat?`;
   return fits([`${heading} Common symptoms and tests`, heading], departmentHeading(id));
 }
@@ -216,7 +216,7 @@ function departmentDescription(id: DepartmentId, diseases: readonly Disease[], s
       : `Conditions seen in ${departmentName(id)} include ${conditions}.`),
     [`Common symptoms include ${examplesList(signs)}.`, `Read about symptoms such as ${signs[0]}.`],
     [`Common tests include ${examplesList(tests)}.`, `Read about tests such as ${tests[0]}.`],
-    [id === 'emergency' ? 'Learn when to call emergency services.' : 'Learn when to go to the emergency department.', 'See when to seek care.'],
+    [id === 'emergency' ? 'Learn when to call 911.' : 'See where to start and when to get emergency care.', 'See when to seek care.'],
   );
 }
 
@@ -231,7 +231,7 @@ function examTitle(exam: Exam): string {
 const EXAM_LEADS: Partial<Record<string, string>> = {
   'head-cta': 'A CT angiogram of the head and neck uses contrast dye to check blood vessels for aneurysms or narrowing.',
   'hepatitis-serology': 'Hepatitis blood tests look for viral antigens or antibodies to tell which virus is present and whether the infection is recent.',
-  'office-bp': 'Your blood pressure is measured at the clinic and at home over several days. The average helps tell whether you have high blood pressure.',
+  'office-bp': 'Your provider measures your blood pressure in the office. Readings taken at home or with an ambulatory monitor can help confirm high blood pressure.',
   'exercise-ecg': 'During an exercise stress test, an ECG records your heart activity while you pedal a bike or walk on a treadmill.',
   gastroscopy: 'In a gastroscopy, doctors use a flexible tube with a camera to examine your esophagus, stomach, and duodenum.',
   'lumbar-puncture': 'In a lumbar puncture, a thin needle collects fluid from your lower back so it can be checked for blood or infection.',

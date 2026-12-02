@@ -4,7 +4,7 @@ import type { Dict } from '../types';
 export const finder: Dict['finder'] = {
   title: 'Check your symptoms: where it hurts and what it could be',
   description:
-    'Tap where it bothers you on a 3D body, then pick the pain most like yours and anything else going on, like fever. See possible causes and usual tests.',
+    'Tap where it hurts on a 3D body and choose any other symptoms. See possible causes, where to get care, and which tests are common.',
   name: 'Check your symptoms',
   railLabel: 'Lookup steps',
   railNote: 'Five quick steps. For information only, not a diagnosis',
@@ -43,15 +43,15 @@ export const finder: Dict['finder'] = {
     heading: 'These may be linked',
     order: 'Sorted by how well they match what you picked · For information only, not a diagnosis',
     alarm:
-      'If the pain is severe or won’t ease, or you break out in a cold sweat, faint or struggle to breathe, stop reading and go to the emergency room or call emergency services.',
+      'Call 911 for severe trouble breathing, fainting or other life-threatening symptoms. Go to the emergency room now for severe pain that won’t ease or pain with a cold sweat. Call 911 if you cannot get there safely.',
     restartRegion: 'Start again from the body',
-    departments: 'Department',
+    departments: 'Where to get care',
     exams: 'Usual tests',
     go: 'Read about it',
     goWhich: (name) => `: ${name}`,
     restart: 'Start over',
   },
-  why: (signs) => signs.map((sign) => `${sign}.`).join(' '),
+  why: (signs) => signs.map((sign) => /[.!?]$/.test(sign) ? sign : `${sign}.`).join(' '),
   exams: (names) => names.join(', '),
   painCard: (card) => card.join(', '),
   client: {
@@ -69,8 +69,8 @@ export const finder: Dict['finder'] = {
     courseJoin: ' · ',
     urgentTitle: 'This may need care right away',
     urgentArea: { head: 'head or neck', chest: 'chest', back: 'back', belly: 'belly' },
-    urgentAt: 'Sudden pain of 7 or more in the {area} can come from these conditions, which need to be ruled out quickly:',
-    urgentAnywhere: 'Sudden pain of 7 or more can come from these conditions, which need to be ruled out quickly:',
+    urgentAt: 'Sudden, severe pain in the {area} can need emergency care. Here are some possible causes.',
+    urgentAnywhere: 'Sudden, severe pain can need emergency care. Here are some possible causes.',
     urgentAction: care.copy.urgentAction.replace('{emergencyNumber}', care.emergencyNumber),
     urgentNoWait: 'You don’t need to finish these steps first.',
     painJoin: '; ',
@@ -87,7 +87,7 @@ export const finder: Dict['finder'] = {
     symptomNoteAt: '{name}: things that often come along with it. Pick any that apply.',
     matches: 'Matches {n} of your picks',
     noMatch:
-      'We cover common everyday conditions, and none match this combination. Try picking fewer. If you keep feeling unwell or it gets worse, see a doctor.',
+      'We cover common everyday conditions, and none match this combination. Try picking fewer. If you keep feeling unwell or it gets worse, contact your primary care provider.',
     noPicks: 'You haven’t picked a place, a kind of pain or anything else, so there’s nothing to narrow down yet. Start by picking a place.',
     modelMismatch: 'Your current body model can’t use these picks: {symptoms}. You can switch models in the first step.',
     changeModel: 'Change body model',
