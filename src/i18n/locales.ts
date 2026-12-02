@@ -107,7 +107,7 @@ export const LOCALES: Readonly<Record<Locale, LocaleInfo>> = {
   },
   ko: {
     code: 'ko',
-    enabled: false,
+    enabled: true,
     tag: 'ko',
     ogLocale: 'ko_KR',
     native: '한국어',

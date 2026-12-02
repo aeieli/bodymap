@@ -1,11 +1,12 @@
 import { ENABLED_LOCALES, type Locale } from './locales';
 import { en } from './ui/en';
+import { ko } from './ui/ko';
 import type { Dict } from './ui/types';
 import { zh } from './ui/zh';
 
 export type { Dict };
 
-const DICTS: Partial<Record<Locale, Dict>> = { en, zh };
+const DICTS: Partial<Record<Locale, Dict>> = { en, zh, ko };
 
 /** The interface strings for a language. Throws for a language that is enabled without a dictionary. */
 export function ui(locale: Locale): Dict {

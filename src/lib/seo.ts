@@ -1,11 +1,12 @@
 import { LOCALES, type Locale } from '../i18n/locales';
 import { en } from '../i18n/seo/en';
+import { ko } from '../i18n/seo/ko';
 import type { SeoCopy } from '../i18n/seo/types';
 import { zh } from '../i18n/seo/zh';
 
 export { textLength } from '../i18n/seo/text';
 
-const COPY: Partial<Record<Locale, SeoCopy>> = { en, zh };
+const COPY: Partial<Record<Locale, SeoCopy>> = { en, zh, ko };
 
 /** The page-title and description builders for a language. */
 export function seo(locale: Locale): SeoCopy {

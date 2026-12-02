@@ -1,0 +1,850 @@
+{
+  "radiating-pain": {
+    "name": "방사통",
+    "plain": {
+      "short": "따라 뻗치는 통증",
+      "card": [
+        "한곳에서 시작해",
+        "줄처럼 쭉 뻗침"
+      ]
+    },
+    "definition": "한 부위에서 시작된 통증이 신경이 지나가는 길을 따라 선처럼 멀리 뻗어 나가는 현상입니다. 허리 디스크(요추 추간판 탈출증)가 신경근을 누르면 허리와 엉덩이에서 시작해 허벅지 뒤쪽과 종아리를 타고 발과 발가락까지 통증이 뻗칠 수 있습니다. 목 신경근이 눌리면 목과 어깨에서 팔과 손으로 통증이 내려갑니다.",
+    "mechanism": "척추의 신경근이 튀어나온 디스크에 눌리거나 주변 염증 물질에 자극받으면 그 신경이 담당하는 전체 영역에 증상이 나타납니다. 그래서 실제 눌린 곳에서 먼 부위까지 아픕니다. 기침, 재채기, 오래 앉아 있기, 허리 숙이기로 통증이 심해지는 경우가 많습니다. 연관통과 달리 방사통은 통증이 시작된 부위도 함께 아픕니다. 169명을 대상으로 한 연구에서는 대부분 교과서의 피부분절(각 신경근이 담당하는 피부 구역) 지도와 딱 맞아떨어지지 않았으며, S1 신경근이 침범됐을 때 피부분절을 따르는 비율이 가장 높았습니다.",
+    "examples": [
+      "좌골신경통(허리 디스크가 신경근을 압박할 때)",
+      "목 디스크(목·어깨 통증이 팔로 뻗침)",
+      "척추관 협착증으로 인한 다리 통증"
+    ],
+    "variants": [
+      "허리 신경근 압박(좌골신경통)",
+      "목 신경근 압박(목·어깨에서 팔로 뻗치는 통증)"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Sciatica",
+        "url": "https://www.nhs.uk/conditions/sciatica/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Low Back Pain",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Lumbar Disc Herniation",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
+      },
+      {
+        "title": "MSD Manual Professional Version: Cervical Disc Herniation",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/cervical-disc-herniation"
+      },
+      {
+        "title": "Murphy DR et al. Pain patterns and descriptions in patients with radicular pain: Does the pain necessarily follow a specific dermatome? (2009)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2753622/"
+      },
+      {
+        "title": "Wikipedia: Referred pain",
+        "url": "https://en.wikipedia.org/wiki/Referred_pain"
+      }
+    ]
+  },
+  "referred-pain": {
+    "name": "연관통",
+    "plain": {
+      "short": "다른 부위가 아픔",
+      "card": [
+        "문제는 속 장기에",
+        "통증은 다른 곳에"
+      ]
+    },
+    "definition": "몸속 장기에 문제가 생겼는데 정작 통증은 떨어진 피부 표면 부위에서 느껴지며, 문제가 있는 장기 바로 위는 별로 아프지 않을 수 있는 현상입니다. 예를 들어 심장에 혈액이 부족할 때 왼쪽 어깨, 왼팔, 턱이 아플 수 있습니다.",
+    "mechanism": "흔한 설명은 몸속 장기에서 오는 감각 신경과 특정 체표 부위에서 오는 감각 신경이 척수로 들어갈 때 같은 신경세포에 합쳐지기 때문이라는 것입니다. 뇌가 신호의 출처를 구별하지 못해 체표에서 온 통증으로 착각하는 경우가 많습니다. 다만 이는 여러 가설 중 하나이며 정확한 기전은 아직 완전히 밝혀지지 않았습니다. 애니메이션의 여러 양상은 대표적인 장기와 통증이 느껴지는 부위를 보여 줍니다. 심장 통증은 왼쪽 어깨, 왼팔 안쪽, 턱으로 느껴집니다. 담낭과 간 통증은 오른쪽 어깨와 오른쪽 날개뼈로 느껴집니다. 신장과 요관(신장에서 방광으로 이어지는 관) 통증은 아랫배와 사타구니로 느껴집니다. 초기 충수염(맹장염)은 배꼽 주변이 아픕니다. 위·십이지장 궤양이나 췌장 통증은 등으로 퍼질 수 있습니다.",
+    "examples": [
+      "협심증·심근경색(왼쪽 어깨, 왼팔, 턱 통증)",
+      "담낭 질환(오른쪽 날개뼈 통증)",
+      "신장·요관 결석(아랫배, 사타구니 통증)",
+      "초기 충수염(배꼽 주변 통증)"
+    ],
+    "variants": [
+      "심장(협심증, 심근경색)",
+      "담낭·간(담낭염, 담석증)",
+      "신장·요관(결석)",
+      "충수(초기 충수염)",
+      "위·십이지장(궤양)",
+      "췌장(췌장염)"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Referred pain",
+        "url": "https://en.wikipedia.org/wiki/Referred_pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Unstable Angina)",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      },
+      {
+        "title": "MSD Manual Professional Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ]
+  },
+  "spreading-pain": {
+    "name": "확산통",
+    "plain": {
+      "short": "넓게 퍼지는 통증",
+      "card": [
+        "한 점에서 시작해",
+        "주변으로 퍼짐"
+      ]
+    },
+    "definition": "한 부위에서 사방으로 퍼져 나가는 통증입니다. 아픈 범위가 점점 넓어지고 경계가 흐려져 정확히 어느 지점이 아픈지 짚기 어렵습니다. 예를 들어 치아 속 신경(치수)에 염증이 생기면 어느 치아가 아픈지, 심지어 윗니인지 아랫니인지도 구분하기 힘들어집니다.",
+    "mechanism": "신경이 오랫동안 강하게 자극받으면 척수와 뇌에서 통증을 처리하는 신경세포가 과민해집니다. 이를 의학적으로 중추 감작이라고 합니다. 그러면 처음 문제가 생긴 부위보다 더 넓은 범위가 아프게 느껴집니다. 확산통은 방사통과 다릅니다. 방사통은 한 신경을 따라 선처럼 멀리 뻗어 나가는 반면, 확산통은 한 지점에서 주변 전체로 퍼져 나갑니다.",
+    "examples": [
+      "치수염(치아 속 신경 염증으로 어느 치아가 아픈지 구분하기 어려움)",
+      "신경 손상 후 통증 범위가 점점 넓어지는 경우"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Pulpitis",
+        "url": "https://www.msdmanuals.com/professional/dental-disorders/common-dental-disorders/pulpitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      }
+    ]
+  },
+  "tenderness": {
+    "name": "압통",
+    "plain": {
+      "short": "누르면 아픔",
+      "card": [
+        "한 부위를 누르면",
+        "유독 심하게 아픔"
+      ]
+    },
+    "definition": "의사가 손으로 특정 부위를 눌렀을 때 나타나는 통증입니다. 진찰 과정에서 확인하는 징후이며, 대개 문제가 있는 장기 바로 위쪽에서 압통이 느껴집니다.",
+    "mechanism": "염증이나 부종, 손상이 있는 조직에서는 염증 물질이 통증 신경 말단을 예민하게 만들어 작은 자극에도 쉽게 신호를 보냅니다. 손으로 누르면 그 조직에 힘이 가해져 통증이 유발됩니다. 압통 부위는 보통 병변이 있는 장기 바로 위 체표에 나타나므로 의사가 문제 위치를 찾는 데 활용합니다. 예를 들어 급성 충수염에서는 오른쪽 아랫배의 맥버니점에 압통이 나타납니다.",
+    "examples": [
+      "급성 충수염(오른쪽 아랫배 맥버니점 압통)",
+      "급성 바이러스성 간염(간 부위 압통)",
+      "늑연골염 등 흉벽 문제(가슴벽 한 지점을 누르면 아픔)",
+      "신장 결석(옆구리·허리 측면 압통)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Urinary Calculi",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+      }
+    ]
+  },
+  "rebound-tenderness": {
+    "name": "반발통",
+    "plain": {
+      "short": "뗄 때 더 아픔",
+      "card": [
+        "누를 때도 아프지만",
+        "손을 뗄 때 더 아픔"
+      ]
+    },
+    "definition": "의사가 배를 천천히 깊이 눌렀다가 갑자기 손을 뗐을 때, 누를 때보다 떼는 순간 훨씬 더 아프면 반발통이라고 합니다. 누를 때 아픈 것은 압통으로, 둘은 서로 다릅니다.",
+    "mechanism": "복벽 안쪽은 복막(벽측 복막)이라는 얇은 막으로 덮여 있는데, 염증이 생기면 당겨지거나 흔들리는 자극에 매우 예민해집니다. 손을 갑자기 떼면 복벽이 되튀면서 염증이 생긴 복막을 흔들어 떼는 순간 통증이 가장 심해집니다. 반발통은 복막 자극을 시사하며 급성 충수염 등에서 흔히 보입니다. 다만 반발통이 없다고 해서 충수염이 배제되는 것은 아닙니다.",
+    "examples": [
+      "급성 충수염(오른쪽 아랫배 맥버니점)",
+      "위장관 천공으로 인한 복막염(복막 염증)"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Blumberg's sign",
+        "url": "https://en.wikipedia.org/wiki/Blumberg%27s_sign"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+      }
+    ]
+  },
+  "percussion-tenderness": {
+    "name": "타진통",
+    "plain": {
+      "short": "두드리면 아픔",
+      "card": [
+        "가볍게 두드리면",
+        "속 깊은 곳이 아픔"
+      ]
+    },
+    "definition": "의사가 한 손바닥을 몸에 대고 다른 주먹으로 손등을 가볍게 두드렸을 때 깊은 곳에서 느껴지는 통증입니다. 가장 흔히 확인하는 부위는 등 쪽 가장 아래 갈비뼈와 척추가 만나는 부위(늑골척추각)로, 신장 부위 타진통이라고도 합니다.",
+    "mechanism": "늑골척추각 바로 아래에 신장이 자리하고 있습니다. 신장에 염증이 있거나 요로가 막혀 신장이 부어 있을 때 두드리는 충격이 신장까지 전해져 통증이 생깁니다. 의사는 보통 손가락으로 먼저 가볍게 눌러 보고, 통증이 나타나지 않을 때 두드리는 검사를 합니다. 이 징후는 신장 질환뿐 아니라 대장 시작 부위 뒤쪽에 놓인 충수염 등 다른 문제에서도 나타날 수 있어 단서로만 활용합니다.",
+    "examples": [
+      "급성 신우신염(급성 신장 감염)",
+      "신장·요관 결석"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Costovertebral angle tenderness",
+        "url": "https://en.wikipedia.org/wiki/Costovertebral_angle_tenderness"
+      },
+      {
+        "title": "Wikipedia: Costovertebral angle",
+        "url": "https://en.wikipedia.org/wiki/Costovertebral_angle"
+      },
+      {
+        "title": "MSD Manual Professional Version: Urinary Calculi",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+      }
+    ]
+  },
+  "colic": {
+    "name": "산통",
+    "plain": {
+      "short": "파도처럼 밀려옴",
+      "card": [
+        "한 번씩 쥐어짜듯",
+        "세졌다가 풀림"
+      ]
+    },
+    "definition": "파도처럼 밀려왔다 잦아드는 심한 통증입니다. 한 번 시작되면 약하게 시작해 정점에 달했다가 서서히 가라앉고, 잠시 쉬었다가 다시 찾아옵니다. 대표적인 예가 신장 결석이 요관(신장에서 방광으로 이어지는 관)에 걸려 생기는 신장 산통입니다.",
+    "mechanism": "요관에 결석이 걸리면 소변이 내려가지 못해 그 위쪽 요관과 신장이 팽창합니다. 내장 통증은 주로 장기가 늘어나거나 근육이 강하게 수축할 때 나타납니다. 관 벽이 강하게 조여들 때마다 통증이 정점에 이르고, 수축이 풀리면 잠시 덜해집니다. 장이 막힌 장폐색도 비슷합니다. 막힌 위쪽 장에 음식물, 액체, 가스가 차면서 통증이 파도처럼 오르내리다가 나중에는 계속 이어질 수 있습니다.",
+    "examples": [
+      "신장·요관 결석으로 인한 신장 산통(옆구리에서 아랫배·사타구니로 뻗치는 통증)",
+      "장폐색(배가 부풀고 통증이 파도처럼 오르내림)",
+      "담석 발작(담도 산통)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Urinary Calculi",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
+      },
+      {
+        "title": "NHS: Kidney stones, symptoms",
+        "url": "https://www.nhs.uk/conditions/kidney-stones/symptoms/"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Intestinal Obstruction",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/intestinal-obstruction"
+      }
+    ]
+  },
+  "distending-pain": {
+    "name": "팽만통",
+    "plain": {
+      "short": "빵빵하고 묵직함",
+      "card": [
+        "속이 꽉 찬 듯",
+        "밀어내는 느낌"
+      ]
+    },
+    "definition": "속에서 바깥쪽으로 밀어내는 듯한 묵직한 통증으로, 더부룩하거나 꽉 찬 느낌을 동반하는 경우가 많습니다. 정확히 어느 한 지점이 가장 아픈지 짚기 어렵습니다.",
+    "mechanism": "장처럼 속이 빈 장기에 가스, 액체, 음식물이 차거나 간 같은 장기가 부어오르면 장기 벽이 늘어납니다. 내장은 늘어나는 자극에 매우 민감하며, 이때 전달되는 통증은 대개 깊고 모호하며 둔하고 메스꺼움을 동반하는 경우가 많습니다.",
+    "examples": [
+      "급성 바이러스성 간염(오른쪽 윗배 간 부위 통증, 간이 커질 수 있음)",
+      "장폐색(배가 빵빵하게 부풀며 아픔)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Overview of Acute Viral Hepatitis",
+        "url": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Intestinal Obstruction",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastrointestinal-emergencies/intestinal-obstruction"
+      }
+    ]
+  },
+  "stabbing-pain": {
+    "name": "자통",
+    "plain": {
+      "short": "바늘로 찌르는 듯",
+      "card": [
+        "콕콕 찌르듯",
+        "짧고 반복적으로"
+      ]
+    },
+    "definition": "바늘로 콕 찌르는 듯한 통증입니다. 아픈 범위가 좁고 금방 왔다 사라지며 여러 번 반복될 수 있습니다.",
+    "mechanism": "몸 표면 가까이에서 생기는 갑작스러운 통증은 주로 전달 속도가 빠른 신경섬유를 통해 뇌로 전달되므로 위치가 또렷하고 금방 나타났다 사라집니다. 폐를 감싸는 얇은 막(흉막)에 염증이 생기면 숨을 들이쉴 때마다, 기침할 때마다 날카롭게 찌르는 통증이 옵니다. 몇 초만 지속되다 사라지는 콕콕 찌르는 가슴 통증은 중병 때문인 경우가 드뭅니다. 하지만 가슴 통증이 갑자기 시작해 15분 이상 이어지거나 팔·턱으로 퍼지거나 숨참이 동반되면 즉시 119에 신고하거나 응급실로 가세요.",
+    "examples": [
+      "흉막염(숨을 들이쉴 때나 기침할 때 가슴 통증)",
+      "바이러스성 흉막염",
+      "대상포진(발진이 나오기 전 피부가 따끔거림)"
+    ],
+    "sources": [
+      {
+        "title": "NHS: Pleurisy",
+        "url": "https://www.nhs.uk/conditions/pleurisy/"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Viral Pleuritis",
+        "url": "https://www.msdmanuals.com/home/lung-and-airway-disorders/pleural-and-mediastinal-disorders/viral-pleuritis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shingles",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      }
+    ]
+  },
+  "burning-pain": {
+    "name": "작열통",
+    "plain": {
+      "short": "불에 덴 듯 화끈",
+      "card": [
+        "타는 듯 화끈거리고",
+        "쓰리고 따가움"
+      ]
+    },
+    "definition": "불에 데거나 뜨거운 물에 덴 것처럼, 혹은 산에 닿은 것처럼 화끈거리고 쓰린 통증입니다.",
+    "mechanism": "흔한 원인은 두 가지입니다. 하나는 소화기관입니다. 위산이 식도로 역류하거나 위·십이지장에 궤양이 있으면 윗배나 가슴뼈 뒤쪽에 타는 듯한 통증이 생기며, 음식을 먹거나 제산제를 복용하면 가라앉는 경우가 많습니다. 다른 하나는 신경 자체의 손상입니다. 손상된 신경이 스스로 비정상적인 통증 신호를 보내 아무것도 닿지 않아도 화끈거리고, 저릿하거나 따끔거리는 느낌을 동반하는 경우가 많습니다.",
+    "examples": [
+      "위식도 역류질환(윗배에서 목 쪽으로 치밀어 오르는 속쓰림)",
+      "위·십이지장 궤양(소화성 궤양, 윗배의 타는 듯한 통증)",
+      "당뇨병성 신경병증(당뇨병성 말초신경병증)",
+      "대상포진 후 신경통"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      },
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      }
+    ]
+  },
+  "dull-pain": {
+    "name": "둔통",
+    "plain": {
+      "short": "무겁고 묵직한 아픔",
+      "card": [
+        "무겁고 먹먹해",
+        "정확한 곳 모호함"
+      ]
+    },
+    "definition": "날카롭지 않고 무겁고 묵직하게 이어지는 통증입니다. 아픈 범위가 꽤 넓고 정확히 어느 한 지점이 아픈지 짚기 어렵습니다.",
+    "mechanism": "주로 깊은 근육, 뼈를 감싸는 막(골막), 내장에서 비롯됩니다. 전달 속도가 느리고 가는 신경섬유를 통해 전해져 천천히 시작되고 오래 지속되며 위치를 정확히 짚기 어렵습니다. 내장에서 온 통증은 메스꺼움을 동반하는 경우가 많고, 허리 깊은 곳에서 위치가 모호하게 느껴지기도 합니다.",
+    "examples": [
+      "허리 근육 염좌·과사용(요추 염좌)",
+      "신장 결석이나 췌장염으로 인한 허리 깊은 곳의 지속적 통증",
+      "초기 충수염(배꼽 주변의 모호한 통증)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Low Back Pain",
+        "url": "https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/low-back-and-neck-pain/low-back-pain"
+      }
+    ]
+  },
+  "sharp-pain": {
+    "name": "예리한 통증",
+    "plain": {
+      "short": "칼로 베는 듯함",
+      "card": [
+        "날카롭고 강렬해",
+        "위치가 또렷함"
+      ]
+    },
+    "definition": "날카롭고 강렬하며 경계가 뚜렷한 통증으로, 칼로 베는 듯하다고 표현하기도 합니다. 대개 어디가 아픈지 손가락으로 짚을 수 있습니다.",
+    "mechanism": "피부, 골막, 복벽 안쪽의 복막에는 통증 신경 말단이 많이 분포합니다. 갑작스럽고 강한 통증은 빠른 신경섬유를 통해 뇌로 전달되므로 위치가 또렷합니다. 갑자기 시작해 처음부터 매우 심한 복통은 위나 장에 구멍이 뚫리는 천공 가능성을 의심해야 합니다. 위산이나 장 내용물이 뱃속으로 새어 나와 복막을 직접 자극하면서 통증이 순식간에 배 전체로 퍼집니다. 심한 복통이 생기면 즉시 119에 신고하거나 응급실로 가세요.",
+    "examples": [
+      "위·십이지장 궤양 천공(윗배의 갑작스러운 극심한 통증이 빠르게 배 전체로 퍼짐)",
+      "피부가 베였을 때",
+      "기흉(폐에 구멍이 뚫려 한쪽 가슴이 아프고 숨을 들이쉴 때 악화)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ]
+  },
+  "tearing-pain": {
+    "name": "찢어지는 듯한 통증",
+    "plain": {
+      "short": "속이 찢기는 느낌",
+      "card": [
+        "갑자기 갈라지듯",
+        "극심하게 아픔"
+      ]
+    },
+    "definition": "몸속 무언가가 찢어지는 듯한 갑작스럽고 극심한 통증입니다. 주로 앞가슴이나 등 날개뼈 사이에서 나타납니다. 대표적인 원인은 몸에서 가장 큰 동맥 벽이 찢어지는 대동맥 박리입니다.",
+    "mechanism": "대동맥 안쪽 벽에 틈이 생기면 혈액이 혈관 벽 층 사이로 파고들어 혈관을 따라 벽을 갈라놓습니다. 찢어진 부위가 넓어지면서 통증도 처음 시작된 곳에서 다른 부위로 이동하는 경우가 많습니다. 대동맥 박리는 위급한 응급 질환입니다. 이런 통증이 생기면 지금 바로 119에 신고하세요.",
+    "examples": [
+      "대동맥 박리(앞가슴이나 날개뼈 사이의 갑작스럽고 극심한 통증, 찢어짐이 진행되며 이동할 수 있음)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Aortic Dissection",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+      },
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      }
+    ]
+  },
+  "throbbing-pain": {
+    "name": "박동성 통증",
+    "plain": {
+      "short": "맥박처럼 욱신욱신",
+      "card": [
+        "욱신, 욱신",
+        "심장 박동처럼 뜀"
+      ]
+    },
+    "definition": "일정한 리듬으로 뛰듯 찾아오는 통증으로, 욱신거리거나 지끈거린다고 표현합니다. 많은 사람이 맥박에 맞춰 뛰는 것처럼 느끼며, 편두통이 대표적입니다.",
+    "mechanism": "전통적으로는 심장 박동에 맞춰 머리 혈관이 팽창하면서 뛰는 느낌이 생긴다고 설명해 왔습니다. 편두통 발작 때는 삼차신경계가 활성화되어 뇌혈관과 뇌막(뇌를 감싸는 막)에 통증을 유발하는 염증 물질이 분비됩니다. 하지만 소규모 연구에서는 환자가 느끼는 박동이 실제 심박수보다 느리고 일치하지 않는 것으로 나타났습니다. 이 리듬은 뇌 자체에서 나올 가능성이 있으며 정확한 원인은 아직 밝혀지지 않았습니다.",
+    "examples": [
+      "편두통(주로 이마와 관자놀이가 아프고 일상 활동으로 악화)",
+      "환상지통(일부 환자가 욱신거리는 통증으로 표현)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Migraine",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/headache/migraine"
+      },
+      {
+        "title": "Mo J, Maizels M, Ding M, Ahn AH. Does throbbing pain have a brain signature? Pain (2013)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679361"
+      },
+      {
+        "title": "MSD Manual Professional Version: Pain Following Amputation",
+        "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/pain-following-amputation"
+      }
+    ]
+  },
+  "lancinating-pain": {
+    "name": "전격통",
+    "plain": {
+      "short": "전기 통하듯 찌릿",
+      "card": [
+        "번개처럼 스치고",
+        "순식간에 사라짐"
+      ]
+    },
+    "definition": "전기가 통하듯 찌릿하게 꿰뚫는 극심한 통증입니다. 갑자기 찾아왔다가 금방 사라집니다. 대표적인 예가 삼차신경통으로, 씹기·양치질·웃기만 해도 유발되며 한 번 발작은 몇 초에서 2분 정도 이어집니다.",
+    "mechanism": "신경이 눌리거나 손상되면 과민해집니다. 신경의 이온 통로 수가 비정상적으로 늘어나 가벼운 자극에도 강한 신호를 한꺼번에 쏟아냅니다. 삼차신경통의 흔한 원인은 뇌 속 혈관이 삼차신경 뿌리를 누르는 것입니다. 오랜 압박이 신경을 감싸는 절연층(수초)을 손상시킨다는 견해가 있지만, 정확한 기전은 아직 확실하지 않습니다.",
+    "examples": [
+      "삼차신경통(얼굴 통증, 특히 위턱 부위에 흔함)",
+      "그 밖의 신경통(신경병증성 통증)",
+      "환상지통에서 나타나는 찌릿한 통증"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Trigeminal Neuralgia",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/trigeminal-neuralgia"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      },
+      {
+        "title": "Wikipedia: Phantom pain",
+        "url": "https://en.wikipedia.org/wiki/Phantom_pain"
+      }
+    ]
+  },
+  "crushing-pain": {
+    "name": "압박통",
+    "plain": {
+      "short": "짓누르고 조임",
+      "card": [
+        "가슴을 돌로 누르듯",
+        "답답하고 숨막힘"
+      ]
+    },
+    "definition": "가슴 위에 무거운 돌을 올려놓았거나 띠로 꽉 조이는 듯한 무겁고 답답한 통증입니다. 아픔이라기보다 눌리는 느낌, 조임, 묵직함으로만 느끼는 사람도 있습니다.",
+    "mechanism": "심장에 혈액을 공급하는 관상동맥이 좁아지면 심장이 일하는 데 필요한 혈액과 산소량을 혈관이 감당하지 못합니다. 혈액이 부족해진 심장 근육(허혈)이 이런 방식으로 아픕니다. 심장의 통증 신경은 척추 옆 신경절에서 팔·턱 등의 신경과 겹치므로 통증이 왼쪽 어깨, 팔 안쪽, 턱, 등으로 퍼지는 경우가 많습니다. 안정형 협심증은 주로 활동할 때 생겨 몇 분간 이어지다 쉬면 가라앉습니다. 심근경색 통증은 더 심하고 오래가며 쉬거나 혀 밑에 니트로글리세린을 넣어도 가라앉지 않습니다. 즉시 119에 신고하세요.",
+    "examples": [
+      "안정형 협심증(활동할 때 생겨 몇 분 지속, 쉬면 호전)",
+      "심근경색(급성 심근경색, 더 심하고 오래가며 쉬어도 호전되지 않음)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Chest Pain",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Stable Angina",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/stable-angina"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Acute Coronary Syndromes (Heart Attack; Unstable Angina)",
+        "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/coronary-artery-disease/acute-coronary-syndromes-unstable-angina-and-heart-attack-myocardial-infarction"
+      }
+    ]
+  },
+  "vague-pain": {
+    "name": "은근한 통증",
+    "plain": {
+      "short": "약하고 잦은 아픔",
+      "card": [
+        "참을 만하지만",
+        "은근히 계속 아픔"
+      ]
+    },
+    "definition": "심하지 않고 참을 만하지만 은근하게 느껴지는 통증입니다. 생겼다 사라졌다 하거나 오랫동안 이어질 수 있습니다.",
+    "mechanism": "주로 내장이나 깊은 조직에서 비롯되며 느리고 가는 신경섬유를 통해 뇌로 전달됩니다. 느리고 둔하게 이어지며 위치를 정확히 짚기 어렵습니다. 통증이 약하다고 해서 가벼운 병이라는 뜻은 아닙니다. 은근한 통증에 발열, 체중 감소, 밤에 잠에서 깨는 통증, 피를 토하거나 혈변, 피부나 눈 흰자가 노래지는 증상이 동반되면 서둘러 진료를 받으세요.",
+    "examples": [
+      "위·십이지장 궤양(소화성 궤양, 윗배의 은근한 통증이 식사나 제산제 후 덜해질 수 있음)",
+      "과민성 대장증후군(배변 습관 변화와 함께 반복되는 복통)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Peptic Ulcer Disease",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Chronic Abdominal Pain and Recurring Abdominal Pain",
+        "url": "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/chronic-abdominal-pain-and-recurring-abdominal-pain"
+      }
+    ]
+  },
+  "aching-pain": {
+    "name": "쑤시는 통증",
+    "plain": {
+      "short": "뻐근하고 묵직함",
+      "card": [
+        "근육이 뻐근하고",
+        "움직이면 더 아픔"
+      ]
+    },
+    "definition": "근육이 뻐근하고 묵직하게 아픈 느낌입니다. 움직이거나 늘리거나 누를 때 더 뚜렷해지고, 가만히 있으면 덜합니다.",
+    "mechanism": "익숙하지 않거나 과한 운동, 특히 근육이 늘어나면서 힘을 쓰는 동작을 하면 근육에 미세한 손상이 생기고 염증이 뒤따라 통증 신경을 자극합니다. 이런 근육통은 운동 다음 날 서서히 심해져 1~3일째에 가장 심하고 대략 일주일 안에 가라앉습니다. 예전에는 젖산 축적 때문이라고 여겼으나 이 가설은 대부분 부정되었습니다. 독감 같은 감염병도 온몸, 특히 등과 다리에 쑤시는 근육통을 일으킬 수 있습니다.",
+    "examples": [
+      "운동 후 며칠간 나타나는 지연성 근육통(예: 허벅지 뒤쪽)",
+      "독감에 걸렸을 때 온몸이 쑤시는 근육통"
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Delayed onset muscle soreness",
+        "url": "https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Influenza (Flu)",
+        "url": "https://www.msdmanuals.com/home/infections/respiratory-virus-infections/influenza-flu"
+      }
+    ]
+  },
+  "migratory-shifting-pain": {
+    "name": "이동성 통증",
+    "plain": {
+      "short": "위치가 옮겨감",
+      "card": [
+        "다른 곳에서 시작해",
+        "옮겨가 자리 잡음"
+      ]
+    },
+    "definition": "통증이 한 부위에서 먼저 나타났다가 몇 시간 뒤 다른 부위로 옮겨가 그곳에 머무르는 양상입니다. 급성 충수염(맹장염)이 대표적으로, 배꼽 주변이나 윗배에서 시작해 오른쪽 아랫배로 옮겨갑니다.",
+    "mechanism": "충수에 처음 염증이 생기면 안쪽이 막혀 부풀어 오릅니다. 이런 내장 통증은 위치가 모호해 배꼽 주변에서 느껴집니다. 염증이 심해져 오른쪽 아랫배의 복벽 안쪽 막(복막)을 자극하면 위치가 또렷하고 날카로운 통증으로 바뀌어 오른쪽 아랫배에 자리 잡고, 기침하거나 움직일 때 더 아파집니다. 다만 절반 이상에서는 이런 전형적인 이동이 나타나지 않으므로, 위치가 옮겨가지 않았다고 해서 충수염을 배제할 수는 없습니다.",
+    "examples": [
+      "급성 충수염(배꼽 주변이나 윗배에서 오른쪽 아랫배로 이동)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Appendicitis",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+      },
+      {
+        "title": "MSD Manual Professional Version: Acute Abdominal Pain",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain"
+      },
+      {
+        "title": "NHS: Appendicitis",
+        "url": "https://www.nhs.uk/conditions/appendicitis/"
+      }
+    ]
+  },
+  "wandering-pain": {
+    "name": "유주성 통증",
+    "plain": {
+      "short": "여기저기 옮겨 다님",
+      "card": [
+        "한곳이 나아지면",
+        "다른 곳이 아픔"
+      ]
+    },
+    "definition": "통증이 여러 관절이나 부위를 옮겨 다니는 양상입니다. 한 부위가 가라앉으면 다른 부위가 아프기 시작하며 일정한 위치가 없습니다.",
+    "mechanism": "면역계를 통해 전신에 영향을 미치는 염증이나 감염에서 가장 흔합니다. 류마티스열을 예로 들면, 연쇄상구균 인후염을 앓고 2~3주 뒤 세균에 대한 면역 반응이 실수로 자신의 관절 안쪽 막(활막)을 공격합니다. 염증이 관절마다 차례로 나타나 한쪽이 가라앉을 때 다른 관절에 나타납니다. 한 번 옮겨간 뒤 한곳에 머무르는 이동성 통증과는 다릅니다.",
+    "examples": [
+      "류마티스열(발목, 무릎, 팔꿈치, 손목 같은 큰 관절이 번갈아 아픔)",
+      "전신으로 퍼진 임질(파종성 임균 감염)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Rheumatic Fever",
+        "url": "https://www.msdmanuals.com/professional/pediatrics/miscellaneous-bacterial-infections-in-infants-and-children/rheumatic-fever"
+      },
+      {
+        "title": "MSD Manual Professional Version: Pain in Multiple Joints",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/pain-in-and-around-joints/pain-in-multiple-joints"
+      }
+    ]
+  },
+  "traction-pain": {
+    "name": "견인통",
+    "plain": {
+      "short": "당겨지면 아픔",
+      "card": [
+        "신경이 당겨질 때",
+        "통증이 확 나타남"
+      ]
+    },
+    "definition": "신경이나 조직이 늘어나거나 당겨질 때 나타나거나 심해지는 통증입니다.",
+    "mechanism": "눌리거나 자극받은 신경근은 당겨지면 통증이 유발됩니다. 의사는 일부러 신경을 늘리는 동작으로 이 통증을 확인합니다. 바로 누운 상태에서 의사가 무릎을 편 다리를 천천히 들어 올렸을 때 허벅지 뒤쪽을 타고 무릎 아래까지 통증이 뻗치면 허리 신경근 자극을 시사합니다. 이를 하지직거상 검사라고 합니다. 앉아서 무릎을 펼 때도 비슷한 통증이 유발될 수 있습니다.",
+    "examples": [
+      "허리 디스크(무릎을 편 다리를 들어 올릴 때 허리와 다리 통증 악화)",
+      "상부 요추 디스크(대퇴신경 신장 검사 시 허벅지 앞쪽 통증)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Lumbar Disc Herniation",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/neck-and-back-pain/lumbar-disc-herniation"
+      }
+    ]
+  },
+  "cramping-pain": {
+    "name": "경련성 통증",
+    "plain": {
+      "short": "쥐 나듯 뭉침",
+      "card": [
+        "근육이 갑자기",
+        "딱딱하게 뭉침"
+      ]
+    },
+    "definition": "근육이 저절로 갑자기 수축하면서 생기는 심한 통증으로, 흔히 '쥐가 난다'고 합니다. 오래가지 않으며 근육이 풀리면 통증도 가라앉습니다.",
+    "mechanism": "종아리 같은 근육은 운동, 탈수, 혈중 칼슘·칼륨·마그네슘 부족으로 갑자기 수축할 수 있습니다. 주로 운동 중·운동 후 또는 밤에 자다가 생깁니다. 자궁 같은 평활근에서도 경련이 일어날 수 있습니다. 생리통에서는 자궁 내막이 만드는 프로스타글란딘이 자궁을 강하게 수축시키고 혈류를 줄여 아랫배가 쥐어짜듯 아프고 허리와 허벅지로 퍼질 수 있습니다.",
+    "examples": [
+      "밤에 자다 종아리에 쥐가 날 때",
+      "운동 중 또는 운동 후 근육 경련",
+      "일반 생리통(원발성 월경곤란증, 아랫배의 쥐어짜는 통증)"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Muscle Cramps",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/symptoms-of-neurologic-disorders/muscle-cramps"
+      },
+      {
+        "title": "MSD Manual Professional Version: Dysmenorrhea",
+        "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea"
+      }
+    ]
+  },
+  "neuropathic-pain": {
+    "name": "신경병증성 통증",
+    "plain": {
+      "short": "화끈거리고 저릿함",
+      "card": [
+        "화끈·따끔거리고",
+        "때로 전기 오듯 찌릿"
+      ]
+    },
+    "definition": "신경 자체의 손상이나 질환으로 생기는 통증으로, 흔히 신경통이라고도 합니다. 화끈거리거나 전기가 통하는 듯하거나 저릿한 느낌을 동반하는 경우가 많습니다. 손상은 온몸에 퍼진 말초신경에서 생길 수도 있고, 척수나 뇌에서 생길 수도 있습니다.",
+    "mechanism": "신경이 손상되면 이온 통로가 비정상적으로 늘어나 손상된 신경이 스스로 통증 신호를 보냅니다. 이런 비정상 신호가 계속되면 척수와 뇌의 통증 경로가 과민해져 평소에는 아프지 않던 자극도 아프게 느껴지고 통증 범위가 넓어질 수 있습니다. 원래의 병이 나은 뒤에도 통증이 계속 남는 경우가 많습니다.",
+    "examples": [
+      "당뇨병성 신경병증(당뇨병성 말초신경병증, 발이 화끈거림)",
+      "대상포진 후 신경통",
+      "뇌졸중 후 중추성 통증",
+      "환상지통"
+    ],
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      }
+    ]
+  },
+  "allodynia": {
+    "name": "이질통",
+    "plain": {
+      "short": "스치기만 해도 아픔",
+      "card": [
+        "가볍게 닿기만 해도",
+        "통증으로 느껴짐"
+      ]
+    },
+    "definition": "가벼운 접촉, 옷이 피부에 스치는 자극, 약간 따뜻하거나 차가운 느낌처럼 원래는 전혀 아프지 않은 자극이 통증으로 느껴지는 현상입니다.",
+    "mechanism": "신경계가 과민해지면 척수와 뇌에서 감각을 처리하는 신경세포가 지나치게 흥분해, 원래는 통증이 아닌 신호까지 통증으로 받아들입니다. 여기서는 '닿는 느낌'이 '통증'으로 감각의 종류 자체가 바뀝니다. 원래 아픈 자극이 더 크게 아픈 통각과민과는 다릅니다.",
+    "examples": [
+      "대상포진(발진 부위를 살짝만 건드려도 심하게 아픔)",
+      "편두통",
+      "섬유근육통",
+      "복합부위통증증후군"
+    ],
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "Wikipedia: Allodynia",
+        "url": "https://en.wikipedia.org/wiki/Allodynia"
+      },
+      {
+        "title": "MSD Manual Consumer Version: Shingles",
+        "url": "https://www.msdmanuals.com/home/infections/herpesvirus-infections/shingles"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      }
+    ]
+  },
+  "hyperalgesia": {
+    "name": "통각과민",
+    "plain": {
+      "short": "통증이 크게 증폭됨",
+      "card": [
+        "조금 아플 자극이",
+        "훨씬 심하게 아픔"
+      ]
+    },
+    "definition": "원래도 아픈 자극이 평소보다 훨씬 심하게 아픈 현상입니다. 감각의 종류는 그대로이지만 강도가 증폭된 상태입니다.",
+    "mechanism": "조직이 다치거나 염증이 생기면 프로스타글란딘 같은 염증 물질이 통증 신경 말단의 역치를 낮춥니다. 지속적인 통증 신호는 척수에서의 전달도 증폭시킵니다. 다친 부위 자체가 예민해지는 것을 일차성 통각과민, 주변의 다치지 않은 조직까지 예민해지는 것을 이차성 통각과민이라고 합니다. 마약성(오피오이드) 진통제를 오래 복용해도 통각과민이 생길 수 있습니다.",
+    "examples": [
+      "화상이나 외상 후 피부",
+      "염증이 생긴 조직",
+      "오피오이드 장기 복용 후 통증 민감도 증가(오피오이드 유발 통각과민)"
+    ],
+    "sources": [
+      {
+        "title": "IASP: Terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "Wikipedia: Hyperalgesia",
+        "url": "https://en.wikipedia.org/wiki/Hyperalgesia"
+      },
+      {
+        "title": "MSD Manual Professional Version: Overview of Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/overview-of-pain"
+      }
+    ]
+  },
+  "phantom-limb-pain": {
+    "name": "환상지통",
+    "plain": {
+      "short": "없는 팔다리가 아픔",
+      "card": [
+        "절단되어 없는데도",
+        "그 부위가 아픔"
+      ]
+    },
+    "definition": "팔다리를 절단한 뒤 이제는 없는 부위에서 느껴지는 통증입니다. 통증은 실제로 존재하며, '환상'이라는 말은 통증이 느껴지는 위치만을 가리킵니다.",
+    "mechanism": "정확한 기전은 아직 명확하지 않으며 말초신경과 뇌·척수가 모두 관여하는 것으로 봅니다. 잘린 신경 끝부분에 작은 신경 덩어리(신경종)가 자라 스스로 신호를 보낼 수 있습니다. 또한 뇌에서 그 팔다리를 담당하던 영역을 인접 부위가 차지하는 재구성이 일어날 수 있으며, 이 변화가 클수록 통증이 심해지는 경향이 있습니다. 통증은 발작적으로 찾아오는 경우가 많고 찌르는 듯함, 찌릿함, 욱신거림, 화끈거림, 조이는 느낌 등으로 표현됩니다.",
+    "examples": [
+      "다리 절단 후 이제 없는 발에서 통증이 느껴짐",
+      "팔 절단 후 이제 없는 손이 꽉 쥐어지는 느낌이 듦"
+    ],
+    "sources": [
+      {
+        "title": "MSD Manual Professional Version: Pain Following Amputation",
+        "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/pain-following-amputation"
+      },
+      {
+        "title": "Wikipedia: Phantom pain",
+        "url": "https://en.wikipedia.org/wiki/Phantom_pain"
+      },
+      {
+        "title": "MSD Manual Professional Version: Neuropathic Pain",
+        "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/neuropathic-pain"
+      }
+    ]
+  }
+}
