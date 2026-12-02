@@ -4,6 +4,7 @@ const date = new Intl.DateTimeFormat('de', { day: 'numeric', month: 'long', year
 const list = new Intl.ListFormat('de');
 
 export const site: Dict['site'] = {
+  description: "BodyMap ist die Gesundheitsseite von Safafish: Sie erklärt Symptome, Schmerzen und häufige Untersuchungen an einem 3D-Modell des menschlichen Körpers.",
   home: 'Startseite',
   mainNav: 'Hauptnavigation',
   menuNav: 'Hauptnavigation (Menü)',

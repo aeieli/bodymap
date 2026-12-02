@@ -11,6 +11,7 @@ import { pain } from './pain';
 import { site } from './site';
 import { terms } from './terms';
 import { viewer } from './viewer';
+import { og } from './og';
 import { vital } from './vital';
 
-export const de: Dict = { terms, site, home, finder, viewer, disease, pain, vital, landing, doctor, directory, about, credits };
+export const de: Dict = { terms, site, home, finder, viewer, disease, pain, vital, landing, doctor, directory, about, credits, og };
