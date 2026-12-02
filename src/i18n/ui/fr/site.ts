@@ -29,7 +29,7 @@ export const site: Dict['site'] = {
     credits: 'Sources',
   },
   footer: {
-    note: 'Ces informations de santé ne permettent pas de poser un diagnostic. En cas de signe d’urgence, appelez le 15 ou le 112 en France.',
+    note: 'Ces informations de santé ne permettent pas de poser un diagnostic. En cas de signe d’urgence, appelez les secours : 15 ou 112 en France, 112 en Belgique, 144 en Suisse, 911 au Canada.',
     nav: 'Navigation de pied de page',
   },
   tabs: { label: 'Navigation en bas de page', home: 'Accueil', symptom: 'Symptômes', disease: 'Maladies', pain: 'Douleurs', vital: 'Mesures' },

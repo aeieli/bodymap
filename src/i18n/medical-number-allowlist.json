@@ -7,6 +7,11 @@
       "vitals.devices[0].notes": "\"Version 2\" is named once and referred back to with \"Sie\"; no value changed."
     }
   },
+  "fr": {
+    "asthma": {
+      "diseases.redFlags[1]": "UK inhaler dosing replaced by the reader's own action plan; colours and doses differ by product and country."
+    }
+  },
   "ko": {
     "asthma": {
       "diseases.redFlags[1]": "UK inhaler dosing replaced by the reader's own action plan; colours and doses differ by product and country."

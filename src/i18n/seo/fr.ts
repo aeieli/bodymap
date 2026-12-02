@@ -144,10 +144,10 @@ function symptomTitle(symptom: Symptom): string {
 
 function symptomDescription(symptom: Symptom, diseases: readonly Disease[], departments: readonly DepartmentId[]): string {
   if (symptom.id === 'urine-change') {
-    return 'Sang dans les urines : des calculs rénaux sont possibles. Une hépatite virale aiguë peut les rendre brun foncé. Une infection urinaire peut les troubler.';
+    return 'Sang dans les urines : des calculs rénaux sont possibles. Une hépatite virale aiguë peut les rendre brun foncé. Une infection urinaire peut les rendre troubles.';
   }
   if (symptom.id === 'gi-bleeding') {
-    return 'Vomi sanglant ou selles noires : un ulcère peut saigner. Allez aux urgences sans attendre. Une diverticulite peut donner du sang dans les selles.';
+    return 'Vomissements de sang ou selles noires : un ulcère peut saigner. Allez aux urgences sans attendre. Une diverticulite peut donner du sang dans les selles.';
   }
   if (symptom.id === 'chest-pain') {
     return 'Mal à la poitrine, soudain ou persistant ? Allez aux urgences sans attendre. Causes possibles : infarctus, dissection aortique ou embolie pulmonaire.';
