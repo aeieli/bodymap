@@ -1,6 +1,7 @@
 import care from '../../../content/i18n/ja/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 import type { AboutCounts } from '../zh/about';
+import { phoneAdvice } from './doctor';
 
 export const about: Dict['about'] = {
   title: 'BodyMapについて：運営・作成方針・免責事項',
@@ -54,7 +55,7 @@ export const about: Dict['about'] = {
     items: [
       '本サイトは身近な病気の一般的な知識をわかりやすく伝える健康情報です。自己診断には使わず、医師の診察の代わりにはしないでください。',
       '同じ症状でも原因となる病気はさまざまであり、本サイトでは代表的な一部のみを扱っています。ここに載っていない病気が否定されるわけではありません。',
-      `突然の激しい症状で緊急性が高いときは、すぐに${care.emergencyNumber}番で救急車を呼んでください。救急車を呼ぶか迷うときは、実施地域・時間帯では${care.adviceLine}（救急安心センター）、子どもの症状の相談は#8000に電話できます。夜間・休日に受診できる医療機関は、医療情報ネット（ナビイ）で探せます。`,
+      `突然の激しい症状で緊急性が高いときは、すぐに${care.emergencyNumber}番で救急車を呼んでください。${phoneAdvice}夜間・休日に受診できる医療機関は、医療情報ネット（ナビイ）で探せます。`,
       '薬の服用、検査、治療については必ず医師の指示に従ってください。家庭用血圧計・パルスオキシメーター・スマートウォッチの数値はあくまで目安です。',
     ],
   },

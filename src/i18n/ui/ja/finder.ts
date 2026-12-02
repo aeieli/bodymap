@@ -1,5 +1,6 @@
 import care from '../../../content/i18n/ja/care.json' with { type: 'json' };
 import type { Dict } from '../types';
+import { phoneAdvice } from './doctor';
 
 export const finder: Dict['finder'] = {
   title: '症状チェック：痛む場所から考えられる病気を調べる',
@@ -43,7 +44,7 @@ export const finder: Dict['finder'] = {
     heading: '関係する可能性がある病気',
     order: '選んだ内容に近い順に表示 · 一般的な健康情報であり、診断ではありません',
     alarm:
-      `痛みが激しい、痛みが治まらない、冷や汗が出る、気を失う、息が苦しいときは今すぐ${care.emergencyNumber}番で救急車を呼んでください。救急車を呼ぶか迷うときは、実施地域・時間帯では${care.adviceLine}へ。子どもの症状の相談は#8000へ。`,
+      `突然の激痛、激しい腹痛が続く、胸の中央の圧迫感が2〜3分続く、急な息苦しさ、意識の異常などがあれば、痛みの点数にかかわらず今すぐ${care.emergencyNumber}番。${phoneAdvice}`,
     restartRegion: '人体図からやり直す',
     departments: '受診・相談先',
     exams: '主な検査',
@@ -69,8 +70,8 @@ export const finder: Dict['finder'] = {
     courseJoin: ' · ',
     urgentTitle: '今すぐ受診が必要かもしれません',
     urgentArea: { head: '頭や首', chest: '胸', back: '背中', belly: 'お腹' },
-    urgentAt: '{area}に突然起きた7以上の強い痛みは、急いで除外すべき次の病気が原因のことがあります：',
-    urgentAnywhere: '突然起きた7以上の強い痛みは、急いで除外すべき次の病気が原因のことがあります：',
+    urgentAt: '{area}に突然起きた強い痛みは、次のような緊急の病気が原因のことがあります。',
+    urgentAnywhere: '突然起きた強い痛みは、次のような緊急の病気が原因のことがあります。',
     urgentAction: care.copy.urgentAction.replace('{emergencyNumber}', care.emergencyNumber),
     urgentNoWait: 'このチェックを最後まで続ける必要はありません。',
     painJoin: '・',

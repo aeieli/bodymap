@@ -109,7 +109,7 @@ export const terms: Dict['terms'] = {
   },
   severity: {
     low: '低い',
-    normal: '正常',
+    normal: '目安',
     elevated: 'やや高め',
     high: '高い',
     critical: '危険',
@@ -117,7 +117,7 @@ export const terms: Dict['terms'] = {
   urgency: care.urgency,
   urgencyGroup: {
     emergency: '今すぐ救急受診・119番が必要な場合がある',
-    soon: '今日から明日を目安に受診',
+    soon: '早めに受診',
     routine: '通常の診療時間にクリニックで相談',
   },
   painLevel: {

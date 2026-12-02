@@ -51,9 +51,13 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   const firstContact = disease.care.steps[0]?.label;
   const facts = disease.signs.map(firstSentence).filter((f) => len(f) >= 14);
   const emergency = disease.urgency === 'emergency';
-  const emergencyAction = disease.id === 'subarachnoid-haemorrhage'
-    ? `脳卒中（くも膜下出血を含む）が疑われるときは今すぐ${careProfile.emergencyNumber}番（救急車）へ。`
-    : `${name}が疑われるときは今すぐ${careProfile.emergencyNumber}番（救急車）へ連絡してください。`;
+  const emergencyActions: Partial<Record<string, string>> = {
+    'subarachnoid-haemorrhage': '突然の激しい頭痛は、軽くなっても今すぐ119番。',
+    'gallstones-cholecystitis': '突然の激しい腹痛や続く激痛は119番。無症状の胆のう結石は通常の診療時間に消化器内科へ。',
+    'acute-angle-closure-glaucoma': '発作が疑われたら時間帯を問わず今すぐ眼科へ。突然の激しい頭痛や意識の異常は119番。',
+  };
+  const emergencyAction = emergencyActions[disease.id]
+    ?? `${name}が疑われるときは今すぐ${careProfile.emergencyNumber}番（救急車）へ連絡してください。`;
   const baseLeads = distinctSigns.length
     ? [
         `${name}では${distinctSigns.join('、')}などがみられます。`,
@@ -144,12 +148,33 @@ function symptomTitle(symptom: Symptom): string {
   ], base);
 }
 
+const SYMPTOM_EMERGENCIES: Partial<Record<string, string>> = {
+  'slurred-speech': '突然ろれつが回らなくなったら、症状が消えても今すぐ119番。',
+  'facial-droop': '顔の片側が急に下がったり動かしにくくなったりしたら、症状が消えても今すぐ119番。',
+  'upper-back-pain': '胸や背中の突然の激痛、急な息苦しさは今すぐ119番。',
+  'shortness-of-breath': '急に息が苦しくなったら今すぐ119番。',
+  sweating: '胸の中央の圧迫感が2〜3分続く、急に息が苦しい、意識がおかしい場合は119番。',
+  'nausea-vomiting': '突然の激しい頭痛や腹痛、意識の異常、吐血があれば119番。子どもの嘔吐が止まらない場合も119番。',
+  fainting: '意識を失ったり、呼びかけに反応しなかったりしたら119番。',
+  'appetite-loss': '突然の激しい腹痛や、激しい腹痛が続く場合は今すぐ119番。',
+  fever: '成人の突然の高熱、または年齢を問わず意識や呼吸に異常がある場合は今すぐ119番。',
+  confusion: '受け答えや意識が急におかしくなったら今すぐ119番。',
+  'epigastric-pain': '突然の激しい腹痛や、激しい腹痛が続く場合は今すぐ119番。',
+  'shoulder-pain': '突然の激しい腹痛、急な息苦しさ、意識の異常があれば今すぐ119番。',
+  'luq-pain': '突然の激しい腹痛や、激しい腹痛が続く場合は今すぐ119番。',
+  weakness: '体の片側に急に力が入らなくなったら、症状が消えても今すぐ119番。',
+  'blurred-vision': '急な複視や視野の欠けは今すぐ119番。急な強い眼痛や見えにくさは直ちに眼科へ連絡を。',
+  dizziness: '突然ふらついて支えなしでは立てない、片側の手足に急に力が入らない場合は今すぐ119番。',
+  headache: '突然の激しい頭痛は、軽くなっても今すぐ119番。',
+  palpitations: '動悸に胸痛、急な息苦しさ、失神が伴うときは今すぐ119番。',
+};
+
 function symptomDescription(symptom: Symptom, diseases: readonly Disease[], departments: readonly DepartmentId[]): string {
   if (symptom.id === 'urine-change') {
     return '血尿は腎結石、濃い茶色の尿は急性ウイルス性肝炎、尿の濁りは尿路感染症などでみられます。伴いやすい症状や受診する診療科、主な検査をまとめています。';
   }
   if (symptom.id === 'gi-bleeding') {
-    return `吐血や黒いタール状の便は、胃潰瘍や十二指腸潰瘍からの出血のサインであることがあります。今すぐ${careProfile.emergencyNumber}番に電話してください。憩室炎でも血便が出ることがあります。`;
+    return '血を吐いた、便に血が混じった、真っ黒な便が出た場合は今すぐ119番。胃潰瘍や十二指腸潰瘍、大腸憩室炎など、消化管から出血することがある病気と、緊急時の対応をまとめています。';
   }
   if (symptom.id === 'chest-pain') {
     return `突然の激しい胸痛、胸の中央を締め付ける痛みが2〜3分続くときは今すぐ${careProfile.emergencyNumber}番（救急車）へ。胸の痛みは心筋梗塞、大動脈解離、肺塞栓症のサインのことがあります。緊急サインと主な検査を確認できます。`;
@@ -168,13 +193,10 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
     ? cause
     : `${label}は${names(diseases, 2)}などでみられることがあります。`;
   if (diseases[0]?.urgency === 'emergency') {
-    const action = symptom.id === 'slurred-speech'
-      ? `突然ろれつが回らなくなったときは今すぐ${careProfile.emergencyNumber}番（救急車）へ。`
-      : symptom.id === 'facial-droop'
-      ? `顔の片側が急に下がったり動かしにくくなったりしたら、それだけでも今すぐ${careProfile.emergencyNumber}番へ。`
-      : diseases.slice(0, 3).filter((d) => d.urgency === 'emergency').length > 1
-      ? `今の症状も含め、緊急サインが一つでもあれば今すぐ${careProfile.emergencyNumber}番へ。`
-      : `${firstDisease}が疑われるときは今すぐ${careProfile.emergencyNumber}番（救急車）へ。`;
+    const action = SYMPTOM_EMERGENCIES[symptom.id]
+      ?? (diseases[0].id === 'acute-angle-closure-glaucoma'
+        ? '急な目の痛みや見えにくさがあれば今すぐ眼科に連絡してください。'
+        : '突然の激痛、急な息苦しさ、意識の異常があれば今すぐ119番。');
     return describe(
       [`${action}${cause}`, `${action}${shortCause}`],
       ['救急受診が必要な危険サインと主な検査をまとめています。'],
@@ -218,7 +240,7 @@ function departmentDescription(id: DepartmentId, diseases: readonly Disease[], s
     [what, whatShort],
     [`よくある症状は${symNames}など、主な検査は${examNames}などです。`, `主な症状は${symNames}などです。`],
     diseases.some((d) => d.redFlags.length)
-      ? [id === 'emergency' ? `今すぐ${careProfile.emergencyNumber}番（救急車）が必要なサインもまとめています。` : '外来を待たず救急外来へ行くべきサインもまとめています。']
+      ? [`今すぐ${careProfile.emergencyNumber}番が必要なサインや、救急外来を受診する目安も紹介します。`]
       : [],
     ['各病気の詳しい症状や受診の目安を確認できます。'],
   );
@@ -241,8 +263,11 @@ function examTitle(exam: Exam): string {
 
 const EXAM_LEADS: Partial<Record<string, string>> = {
   'head-cta': '頭頸部CT血管造影は、静脈から造影剤を注射して脳や首の血管に動脈瘤や狭まりがないかを調べる検査です。',
-  'hepatitis-serology': '肝炎ウイルス血液検査は、抗原や抗体を調べて肝炎ウイルスの種類や最近の感染かどうかを判定する検査です。',
-  'office-bp': '医療機関と自宅で数日間にわたり複数回血圧を測り、その平均値から高血圧かどうかを判断します。',
+  'hepatitis-serology': '肝炎ウイルスの抗原や抗体から、感染の種類や時期を推定します。今も感染しているかを調べるには、ウイルスRNA検査などを追加することがあります。',
+  'office-bp': '診察室と家庭では血圧を別の基準で判定します。家庭では数日分の朝と晩の血圧を、それぞれ別に平均します。',
+  ecg: '心電図は記録中の不整脈や心筋の血流不足の手がかりを調べます。正常でも、一時的な不整脈や急性冠症候群が隠れていることがあります。',
+  'blood-glucose': '血糖値とHbA1cは血液で調べます。健診や内科・糖尿病内科で相談できます。',
+  'breast-ultrasound': '乳房エコーでは超音波を当てて乳房の内部を調べます。乳腺外科などで相談できます。',
   'exercise-ecg': '運動負荷心電図は、ルームランナーやエアロバイクで運動しながら心電図を記録し心筋の血流不足を調べます。',
   gastroscopy: '胃カメラ（上部消化管内視鏡）は、カメラ付きの細い管で食道・胃・十二指腸の粘膜を直接観察する検査です。',
   'lumbar-puncture': '腰椎穿刺は、腰の背骨の間から細い針で髄液を少量採取し、出血や感染がないかを調べる検査です。',
@@ -257,18 +282,16 @@ const EXAM_PURPOSES: Partial<Record<string, string>> = {
   'pelvic-ultrasound': '生理痛の原因となる病気がないかを調べます。',
 };
 
-function examDescription(exam: Exam, diseases: readonly Disease[], departments: readonly DepartmentId[]): string {
+function examDescription(exam: Exam, diseases: readonly Disease[]): string {
   const plain = firstSentence(exam.plain);
   const definition = EXAM_LEADS[exam.id] ?? (plain.includes(shortName(exam.name)) ? plain : `${shortName(exam.name)}は、${plain}`);
   const used = EXAM_PURPOSES[exam.id] ?? (diseases.length === 1
     ? `このサイトでは、${names(diseases, 1)}を調べる検査として紹介しています。`
     : `${names(diseases, 3)}などを調べる際に使われることがあります。`);
   const usedShort = EXAM_PURPOSES[exam.id] ?? (diseases.length === 1 ? used : `${names(diseases, 2)}などを調べる検査です。`);
-  const where = `主に${departments.slice(0, 2).map((id) => DEPARTMENTS[id]).join('や')}で行われます。`;
   return describe(
     [definition, `${exam.name}の進め方と調べる内容をわかりやすく解説しています。`],
     [used, usedShort],
-    [where],
     [exam.radiation ? '放射線を使用します。' : '放射線は使用しません。'],
     ['一緒に行われることが多い検査もまとめています。'],
   );

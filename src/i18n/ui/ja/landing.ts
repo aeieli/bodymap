@@ -1,10 +1,12 @@
 import care from '../../../content/i18n/ja/care.json' with { type: 'json' };
 import { shortName } from '../../../lib/names';
 import type { Dict } from '../types';
+import { phoneAdvice } from './doctor';
 
 const list = (items: readonly string[]) => items.join('、');
 const names = (items: readonly string[]) => items.map(shortName).join('、');
 const conditions = (n: number) => `${n}件の病気`;
+const emergencyTitle = `すぐに対応が必要なサイン。突然の激痛、急な息苦しさ、片側の脱力、意識の異常、吐血・血便などは${care.emergencyNumber}番。救急外来と案内されている場合は直ちに受診してください`;
 
 export const landing: Dict['landing'] = {
   list,
@@ -40,7 +42,7 @@ export const landing: Dict['landing'] = {
     departments: (items: readonly string[]) => `診療科：${list(items)}`,
     exams: (items: readonly string[]) => `主な検査：${list(items)}`,
     examsTitle: 'よく行われる検査',
-    examsOne: (items: readonly string[]) => `${names(items)}でよく行われる検査です。通常先に行われるものを上に並べています。`,
+    examsOne: (items: readonly string[]) => `${names(items)}でよく行われる検査です。検査の順番は症状や診察の結果によって変わります。`,
     examsMany: '関係する病気で多く使われる順に並べており、どの病気を調べる検査かも明記しています。実際に必要な検査は診察のうえで医師が判断します。',
     examMeta: (items: readonly string[], plain: string) => `${names(items)}を調べる際に使われます。${plain}`,
     painChip: (card: readonly string[], name: string) => `${card.join('、')}（${name}）`,
@@ -53,14 +55,14 @@ export const landing: Dict['landing'] = {
     nearbyIntro: (symptom: string) => `${symptom}に加えて、これらの病気では次のような症状が伴うことがあります（共通して多い順）。`,
     emergencyTitle: '今すぐ救急受診が必要なサイン',
     emergencyEmpty: (_symptom: string) =>
-      `突然の激痛、急な息苦しさ、意識の異常があれば、すぐに${care.emergencyNumber}番で救急車を呼んでください。急な悪化で受診先や救急車が必要か迷ったときは、実施地域・時間帯では${care.adviceLine}へ。子どもの症状の相談は#8000へ。`,
+      `突然の激痛、急な息苦しさ、意識の異常があれば、すぐに${care.emergencyNumber}番で救急車を呼んでください。${phoneAdvice}`,
     departmentsTitle: '受診する診療科',
     departmentsMany: '関係する病気を多く診る診療科の順に表示',
     departmentsOne: (items: readonly string[]) => `${names(items)}で検討する一般的な順番`,
     ctaTitle: '症状チェックでさらに絞り込む',
     ctaNote: '痛みの感じ方やほかに気になる症状を加えて、近い病気を確認できます',
-    soonTitle: '今日から明日にかけて受診すべきサイン',
-    safetySources: '病名が書かれていない緊急サインは、本サイトでまだ扱っていない病気が原因の場合についての注意です。参考資料（英語）：',
+    soonTitle: '早めの受診が必要なサイン（「今日中」「今すぐ」とある場合は、その時期に従ってください）',
+    safetySources: '病名が書かれていない緊急サインは、本サイトでまだ扱っていない病気が原因の場合についての注意です。緊急サインの参考資料',
   },
   department: {
     role: {
@@ -76,10 +78,10 @@ export const landing: Dict['landing'] = {
     order: (departments: readonly string[]) => `受診・紹介の流れ：${departments.join(' → ')}`,
     diseasesTitle: (department: string) => `${department}で診る主な病気`,
     examsTitle: 'よく行われる検査',
-    emergencyTitle: `次のサインのどれか一つでもあれば、今すぐ${care.emergencyNumber}番（救急車）へ`,
-    skipClinicTitle: '次のサインのどれか一つでもあれば、通常外来を待たず救急外来へ',
+    emergencyTitle,
+    skipClinicTitle: emergencyTitle,
     emergencyEmpty:
-      `突然の激痛、急な息苦しさ、意識の異常があれば、すぐに${care.emergencyNumber}番で救急車を呼んでください。急な悪化で受診先や救急車が必要か迷ったときは、実施地域・時間帯では${care.adviceLine}へ。子どもの症状の相談は#8000へ。`,
+      `突然の激痛、急な息苦しさ、意識の異常があれば、すぐに${care.emergencyNumber}番で救急車を呼んでください。${phoneAdvice}`,
     alongsideTitle: '同じ病気を診るほかの診療科',
     emergencyLink: '救急科で診る病気を見る',
   },
@@ -104,14 +106,14 @@ export const landing: Dict['landing'] = {
     coverageOne: (total: number, items: readonly string[]) =>
       `本サイトに掲載している${total}種類の身近な病気のうち、この検査を挙げているのは${names(items)}のみです。未掲載のほかの病気の検査にも使われます。`,
     coverageMany: (total: number, n: number, firsts: number) =>
-      `本サイトに掲載している${total}種類の身近な病気のうち${n}種類でよく行われる検査です${firsts ? `（うち${firsts}種類では通常最初に行われます）` : ''}。`,
-    first: '通常最初に行われる検査',
+      `本サイトに掲載している${total}種類の身近な病気のうち${n}種類でよく行われる検査です${firsts ? `（うち${firsts}種類のページでは先頭に掲載）` : ''}。`,
+    first: '病気ページで先頭に掲載',
     others: (items: readonly string[]) => `ほかによく行われる検査：${list(items) || 'なし'}`,
     alongsideMeta: (items: readonly string[]) => `${names(items)}を調べるときに一緒に行うことが多い検査`,
     diseasesTitle: 'この検査で調べる主な病気',
     symptomsIntro: '次のような症状があり、上のいずれかの病気が疑われるときに、医師がこの検査を検討することがあります。',
-    departmentsTitle: 'この検査を行う主な診療科',
-    departmentsNote: '対象の病気にこの検査を用いる件数が多い順に表示',
+    departmentsTitle: 'この検査を使う病気に関わる診療科',
+    departmentsNote: 'この検査を掲載している関連の病気ページをもとに表示しています。',
     alongsideTitle: '一緒に行われることが多い検査',
   },
 };
