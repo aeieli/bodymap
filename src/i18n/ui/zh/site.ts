@@ -1,5 +1,6 @@
 // The chrome every page shares: header, menu, footer, tab bar, search, credits, trust line, sources, 404.
 export const site = {
+  description: '身体信号图鉴是 Safafish 的互动健康科普网站，用三维人体解释症状、疼痛和常见检查。',
   home: '首页',
   mainNav: '主导航',
   menuNav: '主导航（菜单）',

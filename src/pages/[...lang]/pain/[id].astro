@@ -1,5 +1,5 @@
 ---
-import { localePath, localizedPaths, type Locale } from '../../../i18n/locales';
+import { LOCALES, localePath, localizedPaths, type Locale } from '../../../i18n/locales';
 import { ui } from '../../../i18n/ui';
 import BodyViewer from '../../../components/BodyViewer.astro';
 import PainNav from '../../../components/PainNav.astro';
@@ -65,7 +65,7 @@ const legendSource = painType.pattern.kind === 'referred';
     <article class="article">
       <header class="head">
         <p class="eyebrow"><a href={localePath(locale, '/pain/')}>{t.terms.nav.pain}</a>{group && ` · ${group}`}</p>
-        <h1>{painType.name} {locale !== 'en' && <span class="en">{painType.en}</span>}</h1>
+        <h1>{painType.name} {LOCALES[locale].showEnglishMedicalName && <span class="en">{painType.en}</span>}</h1>
         <p class="plain">{card}</p>
         <p class="definition">{painType.definition}</p>
       </header>

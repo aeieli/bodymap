@@ -1,5 +1,5 @@
 ---
-import { localePath, localizedPaths, type Locale } from '../../../i18n/locales';
+import { LOCALES, localePath, localizedPaths, type Locale } from '../../../i18n/locales';
 import { ui } from '../../../i18n/ui';
 import BodyViewer from '../../../components/BodyViewer.astro';
 import Crumbs from '../../../components/Crumbs.astro';
@@ -34,7 +34,7 @@ const c = t.disease;
 const name = shortName(disease.name);
 const alias = aliasName(disease.name);
 const regionList = (ids: readonly Disease['regions'][number][]) => c.places([...new Set(ids)].map((id) => t.terms.regions[id]));
-const sub = [locale !== 'en' && disease.en, alias && c.alsoCalled(alias)].filter(Boolean).join(' · ');
+const sub = [LOCALES[locale].showEnglishMedicalName && disease.en, alias && c.alsoCalled(alias)].filter(Boolean).join(' · ');
 
 const pains = disease.pain.map(({ painType, pattern }) => {
   const type = painById.get(painType)!;

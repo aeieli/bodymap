@@ -1,5 +1,5 @@
 ---
-import { localePath, localizedPaths, type Locale } from '../../../i18n/locales';
+import { LOCALES, localePath, localizedPaths, type Locale } from '../../../i18n/locales';
 import { ui } from '../../../i18n/ui';
 import BodyViewer from '../../../components/BodyViewer.astro';
 import PageTrust from '../../../components/PageTrust.astro';
@@ -41,7 +41,7 @@ const bands = vital.bands.map((b) => ({
   <main class="wrap layout">
     <header class="head">
       <nav aria-label={t.site.crumbs} class="crumbs"><a href={localePath(locale, '/vitals/')}>{t.terms.nav.vital}</a><span aria-hidden="true">/</span><span>{vital.name}</span></nav>
-      <h1>{vital.name} {locale !== 'en' && <span class="en">{vital.en}</span>}</h1>
+      <h1>{vital.name} {LOCALES[locale].showEnglishMedicalName && <span class="en">{vital.en}</span>}</h1>
       <p class="unit">{p.unit(vital.unit)}</p>
     </header>
 

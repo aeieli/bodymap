@@ -51,7 +51,7 @@ describe.each(ENABLED_LOCALES)('%s page titles and descriptions', (locale) => {
 
   it('ends descriptions with a complete sentence', () => {
     for (const page of pages) {
-      expect(page.description, page.id).toMatch(locale === 'zh' ? /[。！？]$/ : /[.!?]$/);
+      expect(page.description, page.id).toMatch(/\p{Sentence_Terminal}$/u);
     }
   });
 });
@@ -107,16 +107,16 @@ describe('page copy', () => {
     for (const cause of ['心梗', '主动脉夹层', '肺栓塞']) expect(chinese).toContain(cause);
   });
 
-  it.each(ENABLED_LOCALES)('covers all named emergencies in %s symptom descriptions', (locale) => {
+  it.each([
+    { locale: 'zh', pages: zh, action: /(?:出现这种症状时，如有任何危险信号|突然说话含糊时)，请立即拨打 120/ },
+    { locale: 'en', pages: en, action: /Get emergency care right away for (?:any warning signs|sudden slurred speech)\./ },
+  ] as const)('covers all named emergencies in $locale symptom descriptions', ({ locale, pages, action }) => {
     const { diseases } = loadContent(locale);
     const emergencies = diseases.filter((d) => d.urgency === 'emergency').map((d) => shortName(d.name).toLowerCase());
-    const pages = locale === 'zh' ? zh : en;
     for (const { id, description } of pages.filter((p) => p.id.startsWith('symptom ') && p.id !== 'symptom chest-pain')) {
       const named = emergencies.filter((name) => description.toLowerCase().includes(name));
       if (named.length < 2) continue;
-      expect(description, id).toMatch(locale === 'zh'
-        ? /(?:出现这种症状时，如有任何危险信号|突然说话含糊时)，请立即拨打 120/
-        : /Get emergency care right away for (?:any warning signs|sudden slurred speech)\./);
+      expect(description, id).toMatch(action);
     }
   });
 

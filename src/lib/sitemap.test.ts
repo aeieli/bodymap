@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '../i18n/content';
-import { ENABLED_LOCALES } from '../i18n/locales';
+import { ENABLED_LOCALES, LOCALES, localePath } from '../i18n/locales';
 import { STAMPS } from './lastmod';
 import { sitemapIndex, urlset } from './sitemap';
 import { SITEMAP_SECTIONS, sitePages } from './site-pages';
@@ -23,8 +23,7 @@ describe('sitemaps', () => {
     const xml = urlset([page, { ...page, path: '/pain/colic/' }], {});
     const links = [...xml.matchAll(/<url>(.*?)<\/url>/g)].map((m) => [...m[1]!.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map((l) => `${l[1]} ${l[2]}`));
     expect(links[0]).toEqual([
-      'en https://bodymap.safafish.com/pain/colic/',
-      'zh-CN https://bodymap.safafish.com/zh/pain/colic/',
+      ...ENABLED_LOCALES.map((code) => `${LOCALES[code].tag} https://bodymap.safafish.com${localePath(code, page.neutral)}`),
       'x-default https://bodymap.safafish.com/pain/colic/',
     ]);
     expect(links[1]).toEqual(links[0]);

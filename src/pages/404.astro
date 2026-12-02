@@ -1,18 +1,21 @@
 ---
-import { localePath } from '../i18n/locales';
+import { DEFAULT_LOCALE, ENABLED_LOCALES, LOCALES, localePath } from '../i18n/locales';
 import { ui } from '../i18n/ui';
 import Layout from '../layouts/Layout.astro';
 
-// One 404 page serves every language, so it says the same thing in each enabled language, English first.
-const en = ui('en').site.notFound;
-const zh = ui('zh').site.notFound;
+// One 404 page serves every language, with the default language first.
+const primary = ui(DEFAULT_LOCALE).site.notFound;
+const secondary = ENABLED_LOCALES.filter((code) => code !== DEFAULT_LOCALE);
 ---
 
-<Layout title={en.title} description={en.description} alternates={false}>
+<Layout title={primary.title} description={primary.description} alternates={false}>
   <main class="wrap page">
-    <h1>{en.title}</h1>
-    <p>{en.before}<a href={localePath('en', '/')}>{en.home}</a>{en.middle}<a href={localePath('en', '/find/')}>{en.finder}</a>{en.after}</p>
-    <p lang="zh-CN">{zh.before}<a href={localePath('zh', '/')}>{zh.home}</a>{zh.middle}<a href={localePath('zh', '/find/')}>{zh.finder}</a>{zh.after}</p>
+    <h1>{primary.title}</h1>
+    <p>{primary.before}<a href={localePath(DEFAULT_LOCALE, '/')}>{primary.home}</a>{primary.middle}<a href={localePath(DEFAULT_LOCALE, '/find/')}>{primary.finder}</a>{primary.after}</p>
+    {secondary.map((code) => {
+      const text = ui(code).site.notFound;
+      return <p lang={LOCALES[code].tag}>{text.before}<a href={localePath(code, '/')}>{text.home}</a>{text.middle}<a href={localePath(code, '/find/')}>{text.finder}</a>{text.after}</p>;
+    })}
   </main>
 </Layout>
 

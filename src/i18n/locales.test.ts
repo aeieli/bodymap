@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { alternates, DEFAULT_LOCALE, ENABLED_LOCALES, localePath, localizedPaths, splitLocale } from './locales';
+import { alternates, DEFAULT_LOCALE, ENABLED_LOCALES, LOCALES, localePath, localePrefix, localizedPaths, splitLocale } from './locales';
 
 describe('locale registry', () => {
   it('has English as the enabled default at the root, and Simplified Chinese under /zh/', () => {
     expect(DEFAULT_LOCALE).toBe('en');
-    expect(ENABLED_LOCALES).toEqual(['en', 'zh']);
+    expect(ENABLED_LOCALES).toEqual(expect.arrayContaining(['en', 'zh']));
     expect(localePath('en', '/pain/colic/')).toBe('/pain/colic/');
     expect(localePath('zh', '/pain/colic/')).toBe('/zh/pain/colic/');
     expect(localePath('zh', '/')).toBe('/zh/');
@@ -14,13 +14,12 @@ describe('locale registry', () => {
     expect(splitLocale('/zh/pain/colic/')).toEqual({ locale: 'zh', path: '/pain/colic/' });
     expect(splitLocale('/zh/')).toEqual({ locale: 'zh', path: '/' });
     expect(splitLocale('/pain/colic/')).toEqual({ locale: 'en', path: '/pain/colic/' });
-    expect(splitLocale('/fr/pain/')).toEqual({ locale: 'en', path: '/fr/pain/' });
+    expect(splitLocale('/xx/pain/')).toEqual({ locale: 'en', path: '/xx/pain/' });
   });
 
   it('lists every enabled language and x-default -> English as alternates', () => {
     expect(alternates('/find/')).toEqual([
-      { hreflang: 'en', path: '/find/' },
-      { hreflang: 'zh-CN', path: '/zh/find/' },
+      ...ENABLED_LOCALES.map((code) => ({ hreflang: LOCALES[code].tag, path: `${localePrefix(code)}/find/` })),
       { hreflang: 'x-default', path: '/find/' },
     ]);
   });
@@ -34,11 +33,8 @@ describe('locale registry', () => {
 
   it('emits one static path per enabled language and item, the default without a lang segment', () => {
     const paths = localizedPaths(() => [{ params: { id: 'a' }, props: {} }, { params: { id: 'b' }, props: {} }]);
-    expect(paths.map((p) => [p.params.lang, p.params.id, p.props.locale])).toEqual([
-      [undefined, 'a', 'en'],
-      [undefined, 'b', 'en'],
-      ['zh', 'a', 'zh'],
-      ['zh', 'b', 'zh'],
-    ]);
+    expect(paths.map((p) => [p.params.lang, p.params.id, p.props.locale])).toEqual(
+      ENABLED_LOCALES.flatMap((code) => ['a', 'b'].map((id) => [localePrefix(code).slice(1) || undefined, id, code])),
+    );
   });
 });

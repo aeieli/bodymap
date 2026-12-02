@@ -8,14 +8,13 @@ export function descriptionFrom(
   leads: readonly string[],
   ...details: readonly (readonly string[])[]
 ): string {
-  const { min, max } = LOCALES[locale].description;
-  const separator = locale === 'zh' ? '' : ' ';
+  const { description: { min, max }, sentenceSeparator } = LOCALES[locale];
   for (const lead of leads) {
     if (textLength(lead) > max) continue;
     let description = lead;
     for (const group of details) {
-      const sentence = group.find((candidate) => textLength(description + separator + candidate) <= max);
-      if (sentence) description += separator + sentence;
+      const sentence = group.find((candidate) => textLength(description + sentenceSeparator + candidate) <= max);
+      if (sentence) description += sentenceSeparator + sentence;
     }
     if (textLength(description) >= min) return description;
   }

@@ -1,12 +1,13 @@
 ---
-import { ui } from '../../i18n/ui';
 // Renders one 1200x630 share card at a time for scripts/og/render-og.mjs; not linked from the site.
-// Open /dev/og/?card=<key> to preview a card. English keys start with en/.
+// Open /dev/og/?card=<key> to preview a card.
 import { clipPlan } from '../../client/viewer/clip-plan';
 import { patternRegions } from '../../domain/pattern-regions';
 import { REGIONS } from '../../domain/regions';
 import { loadContent } from '../../i18n/content';
-import { ENABLED_LOCALES, LOCALES } from '../../i18n/locales';
+import { CONTENT_SOURCE_LOCALE, ENABLED_LOCALES, LOCALES, type LocaleInfo } from '../../i18n/locales';
+import { fill } from '../../i18n/format';
+import { ui } from '../../i18n/ui';
 import type { Pattern, RegionId } from '../../domain/types';
 import { symptomLanding } from '../../lib/landing';
 import { inSentence, shortName } from '../../lib/names';
@@ -16,7 +17,7 @@ import { seo } from '../../lib/seo';
 interface Card {
   lang: string;
   brand: string;
-  /** Title segments that wrap as a unit on Chinese cards. */
+  /** Title segments that can wrap as a unit. */
   title: string[];
   lines: string[];
   urgent: string | null;
@@ -27,19 +28,22 @@ interface Card {
 }
 
 const cards: Record<string, Card> = {};
+const styles: Record<string, Omit<LocaleInfo['og'], 'lowercaseLabels'>> = {};
+const rendererLocale = LOCALES[CONTENT_SOURCE_LOCALE];
 for (const locale of ENABLED_LOCALES) {
   const content = loadContent(locale);
-  const { terms } = ui(locale);
-  const chinese = locale === 'zh';
-  const identity = { lang: LOCALES[locale].tag, brand: LOCALES[locale].siteName };
+  const { terms, og } = ui(locale);
+  const { tag, siteName, og: { lowercaseLabels, ...style } } = LOCALES[locale];
+  const identity = { lang: tag, brand: siteName };
+  styles[tag] = style;
   const symptomById = new Map(content.symptoms.map((s) => [s.id, s]));
+  const label = lowercaseLabels ? inSentence : (name: string) => name;
   const join = (list: readonly string[], n: number) =>
-    (chinese ? list.slice(0, n) : list.slice(0, n).map(inSentence)).join(chinese ? '、' : ', ') + (list.length > n ? (chinese ? '等' : ' and others') : '');
-  const departments = (names: string) => chinese ? `挂号：${names}` : `Specialties: ${names}`;
+    list.slice(0, n).map(label).join(og.listSeparator) + (list.length > n ? og.more : '');
   cards[ogCardKey(locale, 'site')] = {
     ...identity,
-    title: chinese ? ['哪里不舒服？', '先看看身体在说什么'] : ['What is your body telling you?'],
-    lines: [chinese ? '点人体查症状、挂号科室和检查' : 'Explore symptoms, medical specialties, and tests on a 3D body.'],
+    title: og.siteTitle.split('\n'),
+    lines: [og.siteLine],
     urgent: null,
     regions: [],
     pattern: null,
@@ -52,8 +56,8 @@ for (const locale of ENABLED_LOCALES) {
       ...identity,
       title: [shortName(d.name)],
       lines: [
-        chinese ? `常见：${symptoms}` : `Common symptoms: ${symptoms}`,
-        departments(d.departments.map((id) => chinese ? terms.departments[id] : inSentence(terms.departments[id])).join(' → ')),
+        fill(og.commonSymptoms, { names: symptoms }),
+        fill(og.specialties, { names: d.departments.map((id) => label(terms.departments[id])).join(' → ') }),
       ],
       urgent: d.urgency === 'emergency' ? terms.urgency.emergency : null,
       regions: pattern ? patternRegions(pattern) : [...d.regions],
@@ -65,15 +69,17 @@ for (const locale of ENABLED_LOCALES) {
     const page = symptomLanding(s, content, locale);
     const causes = join(page.diseases.map((d) => shortName(d.name)), 3);
     const heading = seo(locale).symptomHeading(s);
-    const urgent = chinese ? '有的情况要马上急诊' : 'Some causes need emergency care';
+    const title = style.titleLayout === 'segmented' && heading.startsWith(s.name)
+      ? [s.name, heading.slice(s.name.length)]
+      : [heading];
     cards[ogCardKey(locale, `symptom/${s.id}`)] = {
       ...identity,
-      title: chinese ? [s.name, heading.slice(s.name.length)] : [heading],
+      title,
       lines: [
-        chinese ? `可能和${causes}有关` : `Possible causes: ${causes}`,
-        departments(join(page.departments.map(({ item }) => terms.departments[item.id]), 2)),
+        fill(og.possibleCauses, { names: causes }),
+        fill(og.specialties, { names: join(page.departments.map(({ item }) => terms.departments[item.id]), 2) }),
       ],
-      urgent: page.diseases.some((d) => d.urgency === 'emergency') ? urgent : null,
+      urgent: page.diseases.some((d) => d.urgency === 'emergency') ? og.symptomEmergency : null,
       regions: [...s.regions],
       pattern: null,
       t: 0,
@@ -83,21 +89,22 @@ for (const locale of ENABLED_LOCALES) {
 ---
 
 <!doctype html>
-<html lang="zh-CN">
+<html lang={rendererLocale.tag}>
   <head>
     <meta charset="utf-8" />
     <meta name="robots" content="noindex, nofollow" />
-    <title>分享图渲染</title>
+    <title>{ui(rendererLocale.code).og.rendererTitle}</title>
   </head>
-  <body data-cards={JSON.stringify(cards)}>
-    <div class="card">
+  <body data-cards={JSON.stringify(cards)} data-styles={JSON.stringify(styles)}>
+    <div class="card" lang={rendererLocale.tag} data-title-layout={rendererLocale.og.titleLayout}
+      style={{ '--og-font': rendererLocale.og.fontFamily }}>
       <div class="copy">
         <div class="brand">
           <svg width="44" height="44" viewBox="0 0 30 30" aria-hidden="true">
             <circle cx="15" cy="15" r="14" fill="#E8F3FB"></circle>
             <path d="M5 16h5l2.5-6 4 11 3-8 1.5 3H25" fill="none" stroke="#2B8FD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
           </svg>
-          <span data-brand>身体信号图鉴</span>
+          <span data-brand>{rendererLocale.siteName}</span>
         </div>
         <div class="main">
           <p class="urgent" data-urgent hidden></p>
@@ -115,6 +122,7 @@ for (const locale of ENABLED_LOCALES) {
       import { BodyViewer, type ScriptedFrame } from '../../client/viewer/body-viewer';
       import { clipFrame } from '../../client/viewer/clip-plan';
       import type { Pattern, RegionId } from '../../domain/types';
+      import type { LocaleInfo } from '../../i18n/locales';
 
       interface Card {
         lang: string;
@@ -128,6 +136,8 @@ for (const locale of ENABLED_LOCALES) {
       }
 
       const cards = JSON.parse(document.body.dataset.cards!) as Record<string, Card>;
+      const styles = JSON.parse(document.body.dataset.styles!) as Record<string, Omit<LocaleInfo['og'], 'lowercaseLabels'>>;
+      const cardElement = document.querySelector<HTMLElement>('.card')!;
       const canvas = document.querySelector('canvas')!;
       const brand = document.querySelector<HTMLElement>('[data-brand]')!;
       const title = document.querySelector<HTMLElement>('[data-title]')!;
@@ -148,7 +158,13 @@ for (const locale of ENABLED_LOCALES) {
         async function show(key: string) {
           const card = cards[key];
           if (!card) throw new Error(`No card ${key}`);
+          const style = styles[card.lang]!;
           document.documentElement.lang = card.lang;
+          cardElement.lang = card.lang;
+          cardElement.dataset.titleLayout = style.titleLayout;
+          cardElement.style.setProperty('--og-font', style.fontFamily);
+          cardElement.toggleAttribute('data-keep-words', style.keepWords ?? false);
+          cardElement.toggleAttribute('data-hyphenate', style.hyphenate ?? false);
           brand.textContent = card.brand;
           title.replaceChildren(
             ...card.title.map((part) => {
@@ -185,7 +201,6 @@ for (const locale of ENABLED_LOCALES) {
       body {
         margin: 0;
         background: #ffffff;
-        font-family: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', system-ui, sans-serif;
         color: #0f2a3d;
       }
 
@@ -195,6 +210,7 @@ for (const locale of ENABLED_LOCALES) {
         display: grid;
         grid-template-columns: 680px 520px;
         overflow: hidden;
+        font-family: var(--og-font);
       }
 
       .copy {
@@ -238,29 +254,26 @@ for (const locale of ENABLED_LOCALES) {
         letter-spacing: -0.01em;
       }
 
-      h1 :global(span) {
+      .card[data-title-layout='segmented'] h1 :global(span) {
         display: inline-block;
       }
 
-      html[lang='en'] {
-        font-family: system-ui, sans-serif;
-      }
-
-      html[lang='en'] body {
-        font-family: inherit;
-      }
-
-      html[lang='en'] h1 {
+      .card[data-title-layout='balanced'] h1 {
         font-size: 56px;
         text-wrap: balance;
       }
 
-      html[lang='en'] h1 :global(span) {
-        display: inline;
+      .card[data-title-layout='balanced'] .line {
+        font-size: 25px;
       }
 
-      html[lang='en'] .line {
-        font-size: 25px;
+      .card[data-keep-words] {
+        word-break: keep-all;
+      }
+
+      .card[data-hyphenate] {
+        hyphens: auto;
+        overflow-wrap: anywhere;
       }
 
       .line {

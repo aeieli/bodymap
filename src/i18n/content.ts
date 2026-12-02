@@ -2,7 +2,7 @@ import { z } from 'zod';
 import { indexContent, type ContentIndex } from '../domain/content-index';
 import { loadBaseContent, type Content } from '../domain/schema';
 import type { Disease, Exam, PainType, Source, Symptom, Vital } from '../domain/types';
-import { LOCALES, type Locale } from './locales';
+import { CONTENT_SOURCE_LOCALE, LOCALES, type Locale } from './locales';
 
 // Content in other languages. Chinese in src/content/*.json is the source of every record; each other language has
 // src/content/i18n/<code>/<collection>.json, keyed by record id, holding only the text fields. Structure (regions,
@@ -200,7 +200,7 @@ const localizeExam = (e: Exam, o: Overlay<'exams'>): Exam => ({ ...e, name: o.na
 
 /** The source content with a language's overlays applied. Throws one error naming every gap. */
 export function localize(base: Content, locale: Locale, overlays: Overlays): Content {
-  if (locale === 'zh') return base;
+  if (locale === CONTENT_SOURCE_LOCALE) return base;
   const problems = new Problems();
   const apply = <C extends Collection, T extends { id: string }>(
     collection: C,
