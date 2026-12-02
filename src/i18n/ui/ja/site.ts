@@ -14,7 +14,7 @@ export const site: Dict['site'] = {
     menuPlaceholder: '症状を入力（例：右下腹部の痛み）',
     results: '検索結果',
     kinds: { symptom: '症状', disease: '病気', pain: '痛み辞典' },
-    empty: '「{text}」は見つかりませんでした。別の言い方で試すか、人体図の部位をタップしてみてください。',
+    empty: '「{text}」は見つかりませんでした。どのあたりに症状がありますか？「右下腹部の痛み」のように部位を添えて検索するか、人体図でその部位を選んでください。',
     unavailable: '検索を一時的に利用できません。もう一度お試しください。',
     bloodPressure: '血圧 {reading} · {band}',
   },
