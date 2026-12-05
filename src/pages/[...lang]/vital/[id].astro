@@ -57,12 +57,12 @@ const bands = vital.bands.map((b) => ({
               <div class="check-fields">
                 <label>
                   <span>{p.check.top}</span>
-                  <input type="number" inputmode="numeric" min="60" max="300" placeholder="120" data-top />
+                  <input type="text" inputmode="numeric" placeholder="120" data-top />
                 </label>
                 <span class="slash" aria-hidden="true">/</span>
                 <label>
                   <span>{p.check.bottom}</span>
-                  <input type="number" inputmode="numeric" min="30" max="200" placeholder="80" data-bottom />
+                  <input type="text" inputmode="numeric" placeholder="80" data-bottom />
                 </label>
               </div>
               <p class="check-result" data-check-result aria-live="polite" hidden></p>
@@ -80,6 +80,7 @@ const bands = vital.bands.map((b) => ({
                 </span>
                 <span class="band-range">{band.range}</span>
                 <span class="band-feel">{t.vital.feelings(band.feelings)}</span>
+                {band.action && <span class="band-feel">{band.action.text}</span>}
               </button>
             ))
           }

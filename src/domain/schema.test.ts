@@ -66,10 +66,10 @@ const vital = {
   sources: [{ title: 'MedlinePlus: Pulse', url: 'https://medlineplus.gov/ency/article/003399.htm' }],
 };
 
-it.each([[true, 'direct'], [false, 'alert']] as const)('reads a legacy device row with measuresDirectly=%s', (measuresDirectly, measurement) => {
+it('requires a declared device measurement kind', () => {
   const row = { name: 'Device', feature: 'Feature', notes: 'Notes' };
-  const parsed = VitalSchema.parse({ ...vital, devices: [{ ...row, measuresDirectly }] });
-  expect(parsed.devices).toEqual([{ ...row, measurement }]);
+  expect(VitalSchema.safeParse({ ...vital, devices: [{ ...row, measuresDirectly: false }] }).success).toBe(false);
+  expect(VitalSchema.parse({ ...vital, devices: [{ ...row, measurement: 'estimate' }] }).devices).toEqual([{ ...row, measurement: 'estimate' }]);
 });
 
 const symptom = {

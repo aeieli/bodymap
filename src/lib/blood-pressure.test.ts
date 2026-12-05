@@ -1,48 +1,46 @@
 import { describe, expect, it } from 'vitest';
 import { guideForLocale } from '../client/blood-pressure-guide';
+import type { VitalBand } from '../domain/types';
 import { ENABLED_LOCALES } from '../i18n/locales';
 import { loadContent } from '../i18n/content';
 import { bloodPressureCopy } from './blood-pressure-copy';
 import { gradeBloodPressure, parseBloodPressure, readingOf } from './blood-pressure';
 
 describe('parseBloodPressure', () => {
-  it('reads a reading written the usual ways, inside a question too', () => {
-    expect(parseBloodPressure('150/95')).toEqual({ systolic: 150, diastolic: 95 });
-    expect(parseBloodPressure('is 150/95 high?')).toEqual({ systolic: 150, diastolic: 95 });
-    expect(parseBloodPressure('My BP is 150/95.')).toEqual({ systolic: 150, diastolic: 95 });
-    expect(parseBloodPressure('血压150／95高吗')).toEqual({ systolic: 150, diastolic: 95 });
-    expect(parseBloodPressure('150 95')).toEqual({ systolic: 150, diastolic: 95 });
-    expect(parseBloodPressure('150-95')).toEqual({ systolic: 150, diastolic: 95 });
+  it.each(['150/95', '150 95', '150-95', ' 150 / 95 '])('reads the complete pair %s', (text) => {
+    expect(parseBloodPressure(text)).toEqual({ systolic: 150, diastolic: 95, pair: '150/95' });
   });
 
-  it('takes the larger number as the top one when they are swapped', () => {
-    expect(parseBloodPressure('95/150')).toEqual({ systolic: 150, diastolic: 95 });
+  it('preserves full-width digits and leading zeros in the displayed pair', () => {
+    expect(parseBloodPressure('１５０／０９５')).toEqual({ systolic: 150, diastolic: 95, pair: '１５０/０９５' });
   });
 
-  it('reads full-width digits and slashes', () => {
-    expect(parseBloodPressure('１５０／９５')).toEqual({ systolic: 150, diastolic: 95 });
-  });
-
-  it('rejects text that is not a blood pressure', () => {
-    expect(parseBloodPressure('180.50/80')).toBeNull();
-    expect(parseBloodPressure('150/95.5')).toBeNull();
-    expect(parseBloodPressure('oxygen saturation 95-99%')).toBeNull();
-    expect(parseBloodPressure('pain for 10 20 days')).toBeNull();
-    expect(parseBloodPressure('colic')).toBeNull();
-    expect(parseBloodPressure('38.5')).toBeNull();
-    expect(parseBloodPressure('120/120')).toBeNull();
-    expect(parseBloodPressure('900/95')).toBeNull();
-    expect(parseBloodPressure('2024/11')).toBeNull();
+  it.each([
+    '120,75/60', '140/110,5', '90/140', '180.50/80', '150/95.5', '120.0/80', '1e2/80',
+    'is 150/95 high?', 'My BP is 150/95.', '血压150／95高吗', 'oxygen saturation 95-99%',
+    'pain for 10 20 days', 'colic', '38.5', '120/120', '900/95', '2024/11', '120/80/70',
+  ])('rejects %s as a reading', (text) => {
+    expect(parseBloodPressure(text)).toBeNull();
   });
 });
 
 describe('BP result guidance', () => {
-  it.each([['en', 'severe'], ['ko', 'ko-stage-2']] as const)('carries the edition’s conditional emergency action for %s', (locale, band) => {
+  it('uses declared actions without treating a number in band prose as an instruction', () => {
+    const { vitals, care } = loadContent('en');
+    const bp = vitals.find((v) => v.id === 'blood-pressure')!;
+    const fixture = { ...bp, bands: bp.bands.map((band): VitalBand => ({
+      ...band, action: undefined, range: `Fixture text with ${care.emergencyNumber}.`,
+    })) };
+    expect(bloodPressureCopy(fixture, 'en', care).actions).toBeUndefined();
+    fixture.bands[0] = { ...fixture.bands[0]!, action: { text: 'Fixture action', showInResult: true } };
+    expect(bloodPressureCopy(fixture, 'en', care).actions).toEqual({ [fixture.bands[0]!.id]: 'Fixture action' });
+  });
+  it.each([['en', 'severe'], ['fr', 'hypertension'], ['fr', 'severe-hypertension'], ['ko', 'ko-stage-2']] as const)('carries the declared %s action for %s', (locale, band) => {
     const content = loadContent(locale);
     const bp = content.vitals.find((v) => v.id === 'blood-pressure')!;
     const guidance = bloodPressureCopy(bp, locale, content.care).actions?.[band];
     const selected = bp.bands.find((b) => b.id === band)!;
-    expect(guidance).toContain(locale === 'en' ? selected.range : selected.feelings.at(-1));
+    expect(guidance).toBe(selected.action!.text);
     expect(guidance).toContain(content.care.emergencyNumber);
   });
   it.each(['fr', 'de', 'es', 'ja'] as const)('supplies local neutral guidance and the emergency number for %s', (locale) => {
@@ -65,6 +63,10 @@ describe('readingOf', () => {
 describe('gradeBloodPressure', () => {
   const rule = loadContent('zh').vitals.find((v) => v.id === 'blood-pressure')!.bpRule!;
   const grade = (systolic: number, diastolic: number) => gradeBloodPressure({ systolic, diastolic }, rule);
+  it('uses an explicitly declared default band even when there are no low thresholds', () => {
+    const reading = { systolic: 110, diastolic: 65 };
+    expect(gradeBloodPressure(reading, { defaultBand: 'baseline', thresholds: [] })).toEqual({ band: 'baseline', split: false });
+  });
   it.each(ENABLED_LOCALES)('bundles the rule and band ids displayed by %s', (locale) => {
     const bp = loadContent(locale).vitals.find((v) => v.id === 'blood-pressure')!;
     expect(guideForLocale(locale)).toEqual({ rule: bp.bpRule, bandIds: bp.bands.map((b) => b.id) });
@@ -76,7 +78,9 @@ describe('gradeBloodPressure', () => {
   });
   it.each([['en', 'possible-low'], ['ko', 'ko-low'], ['zh', 'low']] as const)('keeps the numeric low band in %s', (locale, band) => {
     const rule = guideForLocale(locale).rule;
-    expect(gradeBloodPressure({ systolic: 80, diastolic: 45 }, rule).band).toBe(band);
+    for (const [systolic, diastolic] of [[80, 45], [60, 30]] as const) {
+      expect(gradeBloodPressure({ systolic, diastolic }, rule).band).toBe(band);
+    }
     expect(gradeBloodPressure({ systolic: 110, diastolic: 72 }, rule).band).toBe(rule.defaultBand);
   });
   it.each([

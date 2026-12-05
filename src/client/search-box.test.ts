@@ -47,7 +47,7 @@ const record = overlay.vitals['blood-pressure'] as Record<string, unknown>;
 record.bands = ['upper', 'baseline'].map((id) => ({
   id, label: `Fixture ${id}`, range: id, severity: 'normal', feelings: [], regions: [],
 }));
-record.bpRule = { defaultBand: 'baseline', thresholds: [{ band: 'upper', match: 'any', systolic: { min: 130 }, diastolic: { min: 85 } }] };
+record.bpRule = { defaultBand: null, thresholds: [{ band: 'upper', match: 'any', systolic: { min: 130 }, diastolic: { min: 85 } }] };
 record.devices = [];
 const local = localize(base, 'en', overlay).vitals.find((v) => v.id === 'blood-pressure')!;
 const guide = { rule: local.bpRule!, bandIds: local.bands.map((b) => b.id) };
@@ -56,7 +56,7 @@ const strings = {
   kinds: ui('en').site.search.kinds,
   empty: ui('en').site.search.empty,
   unavailable: ui('en').site.search.unavailable,
-  bloodPressure: { label: '{reading} · {band}', kind: 'Reading', bands: local.bands.map((b) => b.label), actions: { upper: 'Call the fixture emergency service.' }, unclassified: '{reading} is unclassified. Contact your doctor if unwell.', href: '/vital/blood-pressure/' },
+  bloodPressure: { label: '{reading} · {band}', kind: 'Reading', bands: local.bands.map((b) => b.label), actions: { upper: 'Call the fixture emergency service.' }, unclassified: '{reading} is unclassified. Contact your doctor if unwell.', invalid: ui('en').vital.page.check.invalid, href: '/vital/blood-pressure/' },
 };
 const entries = [
   { id: 'chest-pain', kind: 'symptom', label: 'Chest pain', hint: '', href: '/find/?s=chest-pain', terms: ['chestpain'] },
@@ -120,6 +120,20 @@ async function searchBox() {
   };
 }
 
+function readingForm(search = '') {
+  const form = new ElementStub();
+  const top = new ElementStub();
+  const bottom = new ElementStub();
+  const result = new ElementStub();
+  const copy = new ElementStub();
+  copy.textContent = JSON.stringify({ ...ui('en').vital.page.check, ...strings.bloodPressure });
+  const fields: Record<string, ElementStub> = { '[data-top]': top, '[data-bottom]': bottom, '[data-check-result]': result, '[data-check-strings]': copy };
+  form.querySelector = (key) => fields[key!]!;
+  const select = vi.fn();
+  mountBloodPressureForm(form as unknown as HTMLFormElement, search, guide, select);
+  return { top, bottom, result, select };
+}
+
 describe('site search', () => {
   it.each([[130, 85], [118, 85]])('agrees with the reading form and finder for %i/%i', async (top, bottom) => {
     const pair = `${top}/${bottom}`;
@@ -133,22 +147,44 @@ describe('site search', () => {
     const { finderSearchTarget } = await import('./finder-search');
     expect(await finderSearchTarget(new URLSearchParams({ q: pair }), (path) => path)).toBe(link.href);
 
-    const form = new ElementStub();
-    const fields = Object.fromEntries(['top', 'bottom', 'check-result', 'check-strings'].map((key) => [`[data-${key}]`, new ElementStub()]));
-    fields['[data-check-strings]']!.textContent = JSON.stringify({ ...ui('en').vital.page.check, ...strings.bloodPressure });
-    form.querySelector = (key) => fields[key!]!;
-    const select = vi.fn();
-    mountBloodPressureForm(form as unknown as HTMLFormElement, new URL(link.href, 'https://bodymap.test').search, guide, select);
-    expect(guide.bandIds[select.mock.lastCall![0]]).toBe('upper');
-    expect(fields['[data-check-result]']!.textContent).toContain('Fixture upper. Call the fixture emergency service.');
-    fields['[data-top]']!.value = '80';
-    fields['[data-bottom]']!.value = '45';
-    fields['[data-bottom]']!.dispatchEvent(new Event('input'));
-    expect(select).toHaveBeenLastCalledWith(-1);
+    const form = readingForm(new URL(link.href, 'https://bodymap.test').search);
+    expect(guide.bandIds[form.select.mock.lastCall![0]]).toBe('upper');
+    expect(form.result.textContent).toContain('Fixture upper. Call the fixture emergency service.');
+    form.top.value = '80';
+    form.bottom.value = '45';
+    form.bottom.dispatchEvent(new Event('input'));
+    expect(form.select).toHaveBeenLastCalledWith(-1);
     box.type('80/45');
     const neutral = '80/45 is unclassified. Contact your doctor if unwell.';
-    expect(fields['[data-check-result]']!.textContent).toBe(neutral);
+    expect(form.result.textContent).toBe(neutral);
     expect(box.list.children[0]!.children[0]!.children[0]!.children[0]!.textContent).toBe(neutral);
+  });
+
+  it.each(['120,75/60', '140/110,5', '90/140', '120.0/80', '1e2/80'])('shows the invalid reading message for %s in search and the form', async (pair) => {
+    const box = await searchBox();
+    box.type(pair);
+    expect(box.list.children[0]?.textContent).toBe(strings.bloodPressure.invalid);
+    expect(box.input.attributes.has('aria-activedescendant')).toBe(false);
+    const { finderSearchTarget } = await import('./finder-search');
+    expect(await finderSearchTarget(new URLSearchParams({ q: pair }), (path) => path)).toBeNull();
+    expect(fetchIndex).not.toHaveBeenCalled();
+
+    const form = readingForm();
+    [form.top.value, form.bottom.value] = pair.split('/') as [string, string];
+    form.bottom.dispatchEvent(new Event('change'));
+    expect(form.result.textContent).toBe(strings.bloodPressure.invalid);
+    expect(form.select).toHaveBeenLastCalledWith(-1);
+    expect(readingForm(`?reading=${encodeURIComponent(pair)}`).result.textContent).toBe(strings.bloodPressure.invalid);
+  });
+
+  it('keeps the typed digits in search, the reading URL and the form result', async () => {
+    const box = await searchBox();
+    box.type('１５０／０９５');
+    const link = box.list.children[0]!.children[0]!;
+    expect(link.children[0]!.children[0]!.textContent).toContain('１５０/０９５');
+    const form = readingForm(new URL(link.href, 'https://bodymap.test').search);
+    expect([form.top.value, form.bottom.value]).toEqual(['１５０', '０９５']);
+    expect(form.result.textContent).toContain('１５０/０９５');
   });
 
   it('answers blood pressure locally and clears the previous hit before a failing text lookup', async () => {

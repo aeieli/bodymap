@@ -93,7 +93,7 @@ function vitalSection(vital) {
     '',
     ...block(
       '分段与感受',
-      checklist(vital.bands.map((b) => `${b.label}（${terms.severity[b.severity]}）：${b.range}。感受：${b.feelings.join('、') || '无'}`)),
+      checklist(vital.bands.map((b) => `${b.label}（${terms.severity[b.severity]}）：${b.range}。感受：${b.feelings.join('、') || '无'}${b.action ? `。处置：${b.action.text}` : ''}`)),
     ),
     ...block('需确认的说明', checklist(vital.review)),
     ...block('来源', sourceLines(vital.sources)),
@@ -171,7 +171,7 @@ function englishSection({ painTypes, symptoms, exams, diseases, vitals }, en, do
       '',
       `Unit: ${[o.unit, o.secondaryUnit].filter(Boolean).join(' / ')}. Standard: ${o.standard}`,
       '',
-      ...block('Bands', checklist(o.bands.map((b) => `${b.label}: ${b.range}. Feels like: ${b.feelings.join(', ') || 'nothing'}`))),
+      ...block('Bands', checklist(o.bands.map((b) => `${b.label}: ${b.range}. Feels like: ${b.feelings.join(', ') || 'nothing'}${b.action ? `. Action: ${b.action.text}` : ''}`))),
       ...block('BP rule', o.bpRule ? checklist([JSON.stringify(o.bpRule)]) : []),
       ...block('Sources', sourceLines(o.sources)),
       ...block('Notes', checklist(o.notes)),

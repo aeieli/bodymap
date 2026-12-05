@@ -3553,11 +3553,11 @@ Unit: mmHg. Standard: Die Bereiche gelten für Erwachsene und für Blutdruckwert
 - [ ] Bluthochdruck Grad 1 (leicht): Systolisch 140–159 und/oder diastolisch 90–99. Feels like: Meist keine spürbaren Beschwerden
 - [ ] Bluthochdruck Grad 2 (mittelschwer): Systolisch 160–179 und/oder diastolisch 100–109. Feels like: Meist keine spürbaren Beschwerden
 - [ ] Bluthochdruck Grad 3 (schwer): Systolisch ≥ 180 und/oder diastolisch ≥ 110. Feels like: Meist keine spürbaren Beschwerden
-- [ ] Hypertensiver Notfall: Plötzlicher starker Blutdruckanstieg mit akuten Warnzeichen. Der Blutdruck liegt dabei häufig über 180 mmHg systolisch oder über 110 mmHg diastolisch. Entscheidend sind die akuten Beschwerden.. Feels like: Kopfschmerzen, Brustschmerzen, Rückenschmerzen, Atemnot, Taubheit oder Schwäche, Veränderungen im Sehvermögen, Schwierigkeiten beim Sprechen, Übelkeit und Erbrechen, Verwirrung oder Krampfanfälle
+- [ ] Hypertensiver Notfall: Plötzlicher starker Blutdruckanstieg mit akuten Warnzeichen. Der Blutdruck liegt dabei häufig über 180 mmHg systolisch oder über 110 mmHg diastolisch. Entscheidend sind die akuten Beschwerden.. Feels like: Kopfschmerzen, Brustschmerzen, Rückenschmerzen, Atemnot, Taubheit oder Schwäche, Veränderungen im Sehvermögen, Schwierigkeiten beim Sprechen, Übelkeit und Erbrechen, Verwirrung oder Krampfanfälle. Action: Rufen Sie jetzt 112 an. Fahren Sie nicht selbst.
 
 **BP rule**
 
-- [ ] {"defaultBand":"optimal","thresholds":[{"band":"grade-3","match":"any","systolic":{"min":180},"diastolic":{"min":110},"showSplit":true},{"band":"grade-2","match":"any","systolic":{"min":160},"diastolic":{"min":100},"showSplit":true},{"band":"grade-1","match":"any","systolic":{"min":140},"diastolic":{"min":90},"showSplit":true},{"band":"high-normal","match":"any","systolic":{"min":130},"diastolic":{"min":85},"showSplit":true},{"band":"normal","match":"any","systolic":{"min":120},"diastolic":{"min":80},"showSplit":true}]}
+- [ ] {"defaultBand":null,"thresholds":[{"band":"grade-3","match":"any","systolic":{"min":180},"diastolic":{"min":110},"showSplit":true},{"band":"grade-2","match":"any","systolic":{"min":160},"diastolic":{"min":100},"showSplit":true},{"band":"grade-1","match":"any","systolic":{"min":140},"diastolic":{"min":90},"showSplit":true},{"band":"high-normal","match":"any","systolic":{"min":130},"diastolic":{"min":85},"showSplit":true},{"band":"normal","match":"any","systolic":{"min":120},"diastolic":{"min":80},"showSplit":true}]}
 
 **Sources**
 

@@ -93,6 +93,10 @@
         "id": "emergency",
         "label": "Hypertensiver Notfall",
         "range": "Plötzlicher starker Blutdruckanstieg mit akuten Warnzeichen. Der Blutdruck liegt dabei häufig über 180 mmHg systolisch oder über 110 mmHg diastolisch. Entscheidend sind die akuten Beschwerden.",
+        "action": {
+          "text": "Rufen Sie jetzt 112 an. Fahren Sie nicht selbst.",
+          "showInResult": false
+        },
         "severity": "critical",
         "feelings": [
           "Kopfschmerzen",
@@ -115,7 +119,7 @@
       }
     ],
     "bpRule": {
-      "defaultBand": "optimal",
+      "defaultBand": null,
       "thresholds": [
         {
           "band": "grade-3",
@@ -209,7 +213,7 @@
       {
         "name": "Samsung Galaxy Watch",
         "feature": "Die Blutdruckfunktion in Samsung Health Monitor schätzt Werte am Handgelenk nach Abgleich mit einem Manschettengerät.",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "Die Funktion ist in Deutschland verfügbar. Sie brauchen eine kompatible Galaxy Watch, ein Galaxy-Smartphone mit Android 12 oder neuer und ein Mindestalter von 22 Jahren. Kalibrieren Sie die Uhr bei der Einrichtung und danach alle 28 Tage. Messen Sie dafür innerhalb von 30 Minuten dreimal mit einem Oberarmgerät."
       },
       {
@@ -490,7 +494,7 @@
       {
         "name": "Apple Watch",
         "feature": "Vorhofflimmern-Protokoll",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "Für Personen ab 22 Jahren mit bekanntem Vorhofflimmern. Jeden Montag sehen Sie, bei welchem Anteil der letzten Woche Ihr Herzrhythmus Anzeichen für Vorhofflimmern zeigte. Der niedrigste angezeigte Wert ist „2 % oder weniger“. Für eine wöchentliche Schätzung tragen Sie die Uhr an 5 Tagen pro Woche mindestens 12 Stunden pro Tag. Während eines Anfalls warnt die Uhr Sie nicht. Die Funktion ist in Deutschland verfügbar."
       },
       {
@@ -775,7 +779,7 @@
       {
         "name": "Apple Watch",
         "feature": "Temperaturerkennung am Handgelenk",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "Kompatible Modelle erfassen die Temperatur am Handgelenk im Schlaf und vergleichen die Werte mit Ihrem persönlichen Ausgangswert. Bei Verdacht auf Fieber messen Sie mit einem Fieberthermometer."
       },
       {

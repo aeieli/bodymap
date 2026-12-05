@@ -206,7 +206,7 @@ export interface VitalBand {
   id: string;
   label: string;
   range: string;
-  action?: string;
+  action?: { text: string; showInResult: boolean };
   severity: 'low' | 'normal' | 'elevated' | 'high' | 'critical';
   // Marks the band most people mean by normal when a reading has several normal bands (heart rate: athletes, adults).
   usual?: boolean;
@@ -220,7 +220,8 @@ export interface PressureLimits {
 }
 
 export interface BloodPressureRule {
-  defaultBand: string;
+  /** Band for unmatched readings, or null when the edition does not classify them. */
+  defaultBand: string | null;
   /** First matching row wins. Unspecified axes are ignored. */
   thresholds: readonly {
     band: string;

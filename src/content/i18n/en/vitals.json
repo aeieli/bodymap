@@ -74,7 +74,11 @@
       {
         "id": "severe",
         "label": "Severe hypertension. Call 911 for emergency symptoms",
-        "range": "Top above 180 or bottom above 120. If you have emergency symptoms, call 911 now. If you feel well, wait at least 1 minute and check again. If it stays this high, contact your provider as soon as possible.",
+        "range": "Top above 180 or bottom above 120.",
+        "action": {
+          "text": "If you have emergency symptoms, call 911 now. If you feel well, wait at least 1 minute and check again. If it stays this high, contact your provider as soon as possible.",
+          "showInResult": true
+        },
         "severity": "high",
         "feelings": [
           "You may feel nothing"
@@ -84,7 +88,11 @@
       {
         "id": "emergency",
         "label": "Hypertensive emergency",
-        "range": "Top above 180 or bottom above 120, with emergency symptoms. Call 911.",
+        "range": "Top above 180 or bottom above 120, with emergency symptoms.",
+        "action": {
+          "text": "Call 911.",
+          "showInResult": false
+        },
         "severity": "critical",
         "feelings": [
           "An unusually severe headache",
@@ -484,7 +492,7 @@
       {
         "name": "Apple Watch",
         "feature": "AFib History",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "For people aged 22 or older who have been diagnosed with AFib. Every Monday it shows the share of time in the past week that your heart rhythm showed signs of AFib; the lowest value it shows is '2% or less'. To get an estimate every week, wear the watch at least 12 hours a day, 5 days a week. It does not alert you while an AFib episode is happening."
       }
     ],
@@ -768,7 +776,7 @@
       {
         "name": "Apple Watch",
         "feature": "Wrist temperature",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "Measures wrist temperature while you sleep. It needs about 5 nights to set your personal baseline, and after that shows only changes from the baseline, not a temperature reading. It is not a thermometer, cannot take a reading whenever you want, and is not a medical device. Needs Series 8 or later, any Ultra or SE 3, and age 14 or older."
       },
       {
@@ -975,7 +983,7 @@
       {
         "name": "Smartwatches and smart rings",
         "feature": "Apps can display results from a compatible glucose monitor",
-        "measurement": "alert",
+        "measurement": "direct",
         "notes": "The FDA has not authorized a watch or ring that measures blood sugar on its own without piercing the skin. Use a glucose meter or a CGM recommended by your care team."
       }
     ],

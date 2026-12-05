@@ -42,12 +42,12 @@ const copy = t.vital.index;
               {normal && (
                 <span class="value">
                   <small>{t.terms.severity.normal}</small>
-                  {normal.range}
+                  {[normal.range, normal.action?.text].filter(Boolean).join(' ')}
                 </span>
               )}
               <span class="bands" aria-label={copy.bandCount(v.bands.length)}>
                 {v.bands.map((b) => (
-                  <span class="band" data-severity={b.severity} title={copy.bandTitle(b.label, b.range)}>
+                  <span class="band" data-severity={b.severity} title={copy.bandTitle(b.label, [b.range, b.action?.text].filter(Boolean).join(' '))}>
                     <span class="visually-hidden">
                       {copy.bandHidden(b.label, t.terms.severity[b.severity])}
                     </span>

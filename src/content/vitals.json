@@ -9,7 +9,11 @@
       {
         "id": "low",
         "label": "低血压",
-        "range": "收缩压 < 90 或舒张压 < 60。突然晕倒、意识混乱或叫不醒，立即拨打 120。",
+        "range": "收缩压 < 90 或舒张压 < 60。",
+        "action": {
+          "text": "突然晕倒、意识混乱或叫不醒，立即拨打 120。",
+          "showInResult": false
+        },
         "severity": "low",
         "feelings": [
           "头晕",
@@ -74,7 +78,11 @@
       {
         "id": "grade-3",
         "label": "3 级高血压（无急症信号时复测，仍高当天就医）",
-        "range": "收缩压 ≥ 180 或舒张压 ≥ 110。无急症信号时安静休息后复测，仍这么高就当天就医。突然胸痛、呼吸困难、突发剧烈背痛或卒中信号，立即拨打 120，不用等复测。",
+        "range": "收缩压 ≥ 180 或舒张压 ≥ 110。",
+        "action": {
+          "text": "无急症信号时安静休息后复测，仍这么高就当天就医。突然胸痛、呼吸困难、突发剧烈背痛或卒中信号，立即拨打 120，不用等复测。",
+          "showInResult": false
+        },
         "severity": "high",
         "feelings": [
           "通常没有感觉"
@@ -84,7 +92,11 @@
       {
         "id": "emergency",
         "label": "高血压急症",
-        "range": "血压明显升高且出现下面的急症信号，立即拨打 120。疑似心梗、卒中或主动脉夹层时，不用量血压或等复测。",
+        "range": "血压明显升高且出现下面的急症信号",
+        "action": {
+          "text": "立即拨打 120。疑似心梗、卒中或主动脉夹层时，不用量血压或等复测。",
+          "showInResult": false
+        },
         "severity": "critical",
         "feelings": [
           "突然胸痛或胸口压迫感",
@@ -134,7 +146,7 @@
       {
         "name": "三星 Galaxy Watch（Samsung Health Monitor 血压功能）",
         "feature": "袖带校准后显示估算的高压、低压",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "首次使用和之后每 28 天要用上臂袖带校准一次，30 分钟内测 3 次输入 App；需要 Android 12 及以上的手机。三星说明它不用于诊断疾病。 有心律失常等情况，先查国行说明书的禁忌并请医生确认。"
       },
       {
@@ -486,7 +498,7 @@
       {
         "name": "Apple Watch",
         "feature": "房颤历史",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "给已确诊房颤、22 岁以上的人用。每周一提示上一周心律显示房颤迹象的时间占比，最低显示『2% 或以下』。每天至少戴 12 小时、每周 5 天才能稳定得到估计值。它不会在房颤发作时提醒你。中国大陆可用。"
       }
     ],
@@ -768,13 +780,13 @@
       {
         "name": "Apple Watch",
         "feature": "手腕温度",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "睡眠时测手腕温度，需要约 5 个晚上建立个人基线，之后只显示与基线相比的变化，不显示体温数值。它不是体温计，不能随时测量，也不是医疗器械。需要 Series 8 及以后、任一 Ultra 或 SE 3，14 岁以上。"
       },
       {
         "name": "Apple Watch",
         "feature": "体征 App",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "一般汇总夜间心率、呼吸频率、血氧、手腕温度和睡眠时长。戴表睡满 7 天可建立常态范围，多个指标超出范围时会提醒。Series 12 和 Ultra 4 夜间用心率变异性（HRV）替代睡眠时长，还可查看白天心率和 HRV。Apple 说明不用于医疗。"
       }
     ],

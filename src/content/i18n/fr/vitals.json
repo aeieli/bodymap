@@ -8,7 +8,11 @@
       {
         "id": "symptomatic-low",
         "label": "Tension basse avec symptômes",
-        "range": "Étourdissements, malaise ou autres signes lors d’une baisse de tension. Si la tension est bien plus basse que d’habitude ou s’accompagne d’un malaise, demandez un avis médical. En cas de confusion soudaine, de perte de connaissance persistante ou de signes de choc, appelez le 15 ou le 112.",
+        "range": "Étourdissements, malaise ou autres signes lors d’une baisse de tension.",
+        "action": {
+          "text": "Si la tension est bien plus basse que d’habitude ou s’accompagne d’un malaise, demandez un avis médical. En cas de confusion soudaine, de perte de connaissance persistante ou de signes de choc, appelez le 15 ou le 112.",
+          "showInResult": false
+        },
         "severity": "low",
         "feelings": [
           "Étourdissements ou vertiges",
@@ -33,7 +37,11 @@
       {
         "id": "non-elevated",
         "label": "Pression artérielle non élevée",
-        "range": "Systolique < 120 et diastolique < 70. Ces seuils concernent la tension élevée. Si la tension est bien plus basse que d’habitude ou s’accompagne d’un malaise, demandez un avis médical. En cas de confusion soudaine, de perte de connaissance persistante ou de signes de choc, appelez le 15 ou le 112.",
+        "range": "Systolique < 120 et diastolique < 70. Ces seuils concernent la tension élevée.",
+        "action": {
+          "text": "Si la tension est bien plus basse que d’habitude ou s’accompagne d’un malaise, demandez un avis médical. En cas de confusion soudaine, de perte de connaissance persistante ou de signes de choc, appelez le 15 ou le 112.",
+          "showInResult": false
+        },
         "severity": "normal",
         "usual": true,
         "feelings": [
@@ -54,7 +62,11 @@
       {
         "id": "hypertension",
         "label": "Hypertension artérielle (HTA)",
-        "range": "Systolique ≥ 140 ou diastolique ≥ 90, hors plage sévère. À partir de 180 en haut ou de 110 en bas, demandez un avis médical le jour même. En cas de douleur thoracique, de difficulté respiratoire ou de signe neurologique soudain, appelez immédiatement le 15 ou le 112.",
+        "range": "Systolique ≥ 140 ou diastolique ≥ 90, hors plage sévère.",
+        "action": {
+          "text": "À partir de 180 en haut ou de 110 en bas, demandez un avis médical le jour même. En cas de douleur thoracique, de difficulté respiratoire ou de signe neurologique soudain, appelez immédiatement le 15 ou le 112.",
+          "showInResult": true
+        },
         "severity": "high",
         "feelings": [
           "Le plus souvent, aucun symptôme"
@@ -64,7 +76,11 @@
       {
         "id": "severe-hypertension",
         "label": "Hypertension artérielle sévère",
-        "range": "Systolique > 180 ou diastolique > 110. Demandez un avis médical dans la journée, même si vous vous sentez bien. En cas de douleur thoracique, de difficulté respiratoire ou de signe neurologique soudain, appelez immédiatement le 15 ou le 112.",
+        "range": "Systolique > 180 ou diastolique > 110.",
+        "action": {
+          "text": "Demandez un avis médical dans la journée, même si vous vous sentez bien. En cas de douleur thoracique, de difficulté respiratoire ou de signe neurologique soudain, appelez immédiatement le 15 ou le 112.",
+          "showInResult": true
+        },
         "severity": "high",
         "feelings": [
           "Il se peut que vous ne ressentiez rien"
@@ -74,7 +90,11 @@
       {
         "id": "hypertensive-emergency",
         "label": "Urgence hypertensive",
-        "range": "Tension élevée accompagnée de signes d’alerte comme ceux ci-dessous. Appelez le 15 ou le 112 sans attendre.",
+        "range": "Tension élevée accompagnée de signes d’alerte comme ceux ci-dessous.",
+        "action": {
+          "text": "Appelez le 15 ou le 112 sans attendre.",
+          "showInResult": false
+        },
         "severity": "critical",
         "feelings": [
           "Maux de tête",
@@ -97,7 +117,7 @@
       }
     ],
     "bpRule": {
-      "defaultBand": "non-elevated",
+      "defaultBand": null,
       "thresholds": [
         {
           "band": "severe-hypertension",
@@ -167,7 +187,7 @@
       {
         "name": "Samsung Galaxy Watch (Samsung Health Monitor)",
         "feature": "Estime la tension après étalonnage avec un tensiomètre au bras",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "En France, cette fonction nécessite un téléphone Samsung Galaxy sous Android 12 ou plus récent et un étalonnage tous les 28 jours. Elle est réservée aux personnes de 22 ans ou plus. N’utilisez pas cette fonction si votre situation figure parmi les contre-indications du fabricant, par exemple en cas d’arythmie, d’insuffisance cardiaque, de diabète ou de traitement anticoagulant."
       },
       {
@@ -462,7 +482,7 @@
       {
         "name": "Apple Watch",
         "feature": "Historique de FA",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "Pour les personnes de 22 ans ou plus chez qui une fibrillation auriculaire a été diagnostiquée. Chaque lundi, la montre indique la part du temps, sur la semaine écoulée, pendant laquelle votre rythme cardiaque a montré des signes de fibrillation auriculaire ; la plus petite valeur affichée est « 2 % ou moins ». Pour obtenir une estimation chaque semaine, portez la montre au moins 12 heures par jour et 5 jours par semaine. Elle ne vous prévient pas pendant un épisode de fibrillation auriculaire. Disponible en France."
       },
       {
@@ -702,13 +722,13 @@
       {
         "name": "Apple Watch",
         "feature": "Température au poignet",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "Mesure la température du poignet pendant le sommeil. Il lui faut environ 5 nuits pour établir votre valeur de référence personnelle ; ensuite, elle n’affiche que les écarts par rapport à cette référence, et non une température. Ce n’est pas un thermomètre : elle ne peut pas prendre une mesure à la demande, et ce n’est pas un dispositif médical. Nécessite une Series 8 ou plus récente, n’importe quelle Ultra ou une SE 3, et 14 ans ou plus."
       },
       {
         "name": "Apple Watch",
         "feature": "App Signes vitaux",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "Pendant le sommeil, l’app affiche la fréquence cardiaque, la fréquence respiratoire, l’oxygène sanguin et la température du poignet selon le modèle. Elle affiche aussi la durée du sommeil, remplacée par la variabilité de la fréquence cardiaque (VFC) sur les Series 12 et Ultra 4. Ces deux modèles affichent également la fréquence cardiaque au repos et la VFC pendant la journée. Après 7 nuits pour établir votre plage habituelle, l’app vous prévient le lendemain matin si plusieurs mesures en sortent. Disponible en France, elle est destinée au suivi du bien-être."
       }
     ],

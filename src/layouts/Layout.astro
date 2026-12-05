@@ -62,6 +62,7 @@ const searchStrings = JSON.stringify({
   bloodPressure: {
     label: t.site.search.bloodPressure,
     kind: t.terms.nav.vital,
+    invalid: t.vital.page.check.invalid,
     ...bloodPressureCopy(bloodPressure, locale, content.care),
     href: localePath(locale, '/vital/blood-pressure/'),
   },

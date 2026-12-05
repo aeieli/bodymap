@@ -100,15 +100,15 @@
     "date": "2026-12-05"
   },
   "/de/disease/acute-hepatitis/": {
-    "sha": "5ee78cf3795d9aef",
+    "sha": "9022b1cc35946afd",
     "date": "2026-12-05"
   },
   "/de/disease/acute-otitis-media/": {
-    "sha": "fe5e9a886daa2017",
+    "sha": "98b552a4bb16ed39",
     "date": "2026-12-05"
   },
   "/de/disease/acute-pancreatitis/": {
-    "sha": "cfeedcc6c7e54c97",
+    "sha": "db58483e18bd326d",
     "date": "2026-12-05"
   },
   "/de/disease/angina/": {
@@ -132,7 +132,7 @@
     "date": "2026-12-02"
   },
   "/de/disease/atrial-fibrillation/": {
-    "sha": "4a4c6d99e7721ee4",
+    "sha": "5509ba04aa37907a",
     "date": "2026-12-05"
   },
   "/de/disease/back-muscle-strain/": {
@@ -152,7 +152,7 @@
     "date": "2026-12-02"
   },
   "/de/disease/breast-pain/": {
-    "sha": "245d1478d04cfcea",
+    "sha": "d5fbd882adcc1a10",
     "date": "2026-12-05"
   },
   "/de/disease/carpal-tunnel-syndrome/": {
@@ -160,7 +160,7 @@
     "date": "2026-12-02"
   },
   "/de/disease/cellulitis/": {
-    "sha": "52121cb7a014288f",
+    "sha": "a69d6be900a5b5a8",
     "date": "2026-12-05"
   },
   "/de/disease/cervical-spondylosis/": {
@@ -172,11 +172,11 @@
     "date": "2026-12-02"
   },
   "/de/disease/coccydynia/": {
-    "sha": "d02bdb567a2f273f",
+    "sha": "502e4057327b0198",
     "date": "2026-12-05"
   },
   "/de/disease/common-cold/": {
-    "sha": "5a98028c8d7cf1bc",
+    "sha": "4523d358ca545f59",
     "date": "2026-12-05"
   },
   "/de/disease/conjunctivitis/": {
@@ -200,7 +200,7 @@
     "date": "2026-12-02"
   },
   "/de/disease/diverticulitis/": {
-    "sha": "23a600780f344e99",
+    "sha": "78bb0062102d3ea3",
     "date": "2026-12-05"
   },
   "/de/disease/dysmenorrhea/": {
@@ -216,7 +216,7 @@
     "date": "2026-12-02"
   },
   "/de/disease/gallstones-cholecystitis/": {
-    "sha": "61d5e10e4003f2bd",
+    "sha": "185b5657d431beef",
     "date": "2026-12-05"
   },
   "/de/disease/gastritis/": {
@@ -224,7 +224,7 @@
     "date": "2026-12-02"
   },
   "/de/disease/gastroenteritis/": {
-    "sha": "bbca0a59677caf67",
+    "sha": "720693a72bb498b7",
     "date": "2026-12-05"
   },
   "/de/disease/gerd/": {
@@ -256,7 +256,7 @@
     "date": "2026-12-02"
   },
   "/de/disease/hypertension/": {
-    "sha": "693ec041bb9050aa",
+    "sha": "31bb3d27420bcba1",
     "date": "2026-12-05"
   },
   "/de/disease/hyperthyroidism/": {
@@ -280,7 +280,7 @@
     "date": "2026-12-02"
   },
   "/de/disease/kidney-stone/": {
-    "sha": "77c615c8f7f3f755",
+    "sha": "5ae7e38ad5fd2da5",
     "date": "2026-12-05"
   },
   "/de/disease/knee-osteoarthritis/": {
@@ -296,7 +296,7 @@
     "date": "2026-12-02"
   },
   "/de/disease/mastitis/": {
-    "sha": "2ab9cb8443810811",
+    "sha": "ba11fc0a12cda3ca",
     "date": "2026-12-05"
   },
   "/de/disease/meralgia-paraesthetica/": {
@@ -328,7 +328,7 @@
     "date": "2026-12-02"
   },
   "/de/disease/pneumonia/": {
-    "sha": "93129a47790aed37",
+    "sha": "232953221363597f",
     "date": "2026-12-05"
   },
   "/de/disease/postherpetic-neuralgia/": {
@@ -344,7 +344,7 @@
     "date": "2026-12-02"
   },
   "/de/disease/ruptured-spleen/": {
-    "sha": "eee36d99b24269f0",
+    "sha": "2f7d30317847de2d",
     "date": "2026-12-05"
   },
   "/de/disease/shin-splints/": {
@@ -380,7 +380,7 @@
     "date": "2026-12-02"
   },
   "/de/disease/torticollis/": {
-    "sha": "e6e724bf3b41496b",
+    "sha": "be726a44b1c05d60",
     "date": "2026-12-05"
   },
   "/de/disease/trigeminal-neuralgia/": {
@@ -392,7 +392,7 @@
     "date": "2026-12-05"
   },
   "/de/disease/uti/": {
-    "sha": "c46090a078db9cb2",
+    "sha": "14bfdabd5d1b4d69",
     "date": "2026-12-05"
   },
   "/de/exam/abdominal-ct/": {
@@ -1108,11 +1108,11 @@
     "date": "2026-12-05"
   },
   "/de/vital/blood-pressure/": {
-    "sha": "9705b791a784c02b",
+    "sha": "bde906c1c29e0603",
     "date": "2026-12-05"
   },
   "/de/vital/body-temperature/": {
-    "sha": "45ffb7eadfc8ccb5",
+    "sha": "cd80dddf20b45cd9",
     "date": "2026-12-05"
   },
   "/de/vital/body-weight/": {
@@ -1124,7 +1124,7 @@
     "date": "2026-12-05"
   },
   "/de/vital/heart-rhythm/": {
-    "sha": "afe6ceee262b8e3c",
+    "sha": "64741b524d1bd5f4",
     "date": "2026-12-05"
   },
   "/de/vital/hrv/": {
@@ -1244,15 +1244,15 @@
     "date": "2026-12-05"
   },
   "/disease/acute-hepatitis/": {
-    "sha": "96c6c490b0ccec99",
+    "sha": "fe55b1dc8fad0434",
     "date": "2026-12-05"
   },
   "/disease/acute-otitis-media/": {
-    "sha": "8b1b9525aae00bfd",
+    "sha": "2c86c2197fbf8133",
     "date": "2026-12-05"
   },
   "/disease/acute-pancreatitis/": {
-    "sha": "721dbafdff26ca4e",
+    "sha": "bfc9e39428386f6a",
     "date": "2026-12-05"
   },
   "/disease/angina/": {
@@ -1276,7 +1276,7 @@
     "date": "2026-12-02"
   },
   "/disease/atrial-fibrillation/": {
-    "sha": "b546b87953361674",
+    "sha": "16d13c5bbfc46d40",
     "date": "2026-12-05"
   },
   "/disease/back-muscle-strain/": {
@@ -1296,7 +1296,7 @@
     "date": "2026-12-02"
   },
   "/disease/breast-pain/": {
-    "sha": "ea32915ea75cd300",
+    "sha": "6322c1d874a0f7f5",
     "date": "2026-12-05"
   },
   "/disease/carpal-tunnel-syndrome/": {
@@ -1304,7 +1304,7 @@
     "date": "2026-12-02"
   },
   "/disease/cellulitis/": {
-    "sha": "7a73aa278803e848",
+    "sha": "77c7f795be791f91",
     "date": "2026-12-05"
   },
   "/disease/cervical-spondylosis/": {
@@ -1316,11 +1316,11 @@
     "date": "2026-12-02"
   },
   "/disease/coccydynia/": {
-    "sha": "884f654b8b634320",
+    "sha": "df23913de368be3f",
     "date": "2026-12-05"
   },
   "/disease/common-cold/": {
-    "sha": "960173c9286a0901",
+    "sha": "3f83b3e1a58749a3",
     "date": "2026-12-05"
   },
   "/disease/conjunctivitis/": {
@@ -1344,7 +1344,7 @@
     "date": "2026-12-02"
   },
   "/disease/diverticulitis/": {
-    "sha": "96e0926ad1b1cc7f",
+    "sha": "2a5e2be7f839144b",
     "date": "2026-12-05"
   },
   "/disease/dysmenorrhea/": {
@@ -1360,7 +1360,7 @@
     "date": "2026-12-02"
   },
   "/disease/gallstones-cholecystitis/": {
-    "sha": "5f16959d737da9a9",
+    "sha": "bd27ee4fc012a203",
     "date": "2026-12-05"
   },
   "/disease/gastritis/": {
@@ -1368,7 +1368,7 @@
     "date": "2026-12-02"
   },
   "/disease/gastroenteritis/": {
-    "sha": "329e4bfdbe6f2006",
+    "sha": "8f4dde1b9d85d807",
     "date": "2026-12-05"
   },
   "/disease/gerd/": {
@@ -1400,7 +1400,7 @@
     "date": "2026-12-02"
   },
   "/disease/hypertension/": {
-    "sha": "3a2429c5cb951824",
+    "sha": "091f1ae9fa803006",
     "date": "2026-12-05"
   },
   "/disease/hyperthyroidism/": {
@@ -1424,7 +1424,7 @@
     "date": "2026-12-02"
   },
   "/disease/kidney-stone/": {
-    "sha": "9ff11b41627f9e0f",
+    "sha": "4294a5fbcdd6b2d0",
     "date": "2026-12-05"
   },
   "/disease/knee-osteoarthritis/": {
@@ -1440,7 +1440,7 @@
     "date": "2026-12-02"
   },
   "/disease/mastitis/": {
-    "sha": "ec85951de344a03a",
+    "sha": "df3375297658eecb",
     "date": "2026-12-05"
   },
   "/disease/meralgia-paraesthetica/": {
@@ -1472,7 +1472,7 @@
     "date": "2026-12-02"
   },
   "/disease/pneumonia/": {
-    "sha": "69115ff91a99cfd0",
+    "sha": "751b35b294c99402",
     "date": "2026-12-05"
   },
   "/disease/postherpetic-neuralgia/": {
@@ -1488,7 +1488,7 @@
     "date": "2026-12-02"
   },
   "/disease/ruptured-spleen/": {
-    "sha": "2d17297c6bab3dea",
+    "sha": "c90ca00f466e72ec",
     "date": "2026-12-05"
   },
   "/disease/shin-splints/": {
@@ -1524,7 +1524,7 @@
     "date": "2026-12-02"
   },
   "/disease/torticollis/": {
-    "sha": "295c2809f4720c5f",
+    "sha": "cf15fdb50521b440",
     "date": "2026-12-05"
   },
   "/disease/trigeminal-neuralgia/": {
@@ -1532,11 +1532,11 @@
     "date": "2026-12-02"
   },
   "/disease/type-2-diabetes/": {
-    "sha": "83513bad6090d4c3",
+    "sha": "cfaf5d7956872511",
     "date": "2026-12-05"
   },
   "/disease/uti/": {
-    "sha": "8b418f70ff5778ad",
+    "sha": "93a5c2c548d9c927",
     "date": "2026-12-05"
   },
   "/es/department/cardiology/": {
@@ -1640,15 +1640,15 @@
     "date": "2026-12-05"
   },
   "/es/disease/acute-hepatitis/": {
-    "sha": "2e517e4e488b1e68",
+    "sha": "5d909a4cabfd0786",
     "date": "2026-12-05"
   },
   "/es/disease/acute-otitis-media/": {
-    "sha": "0df91345571529c6",
+    "sha": "43651e7de45f9f27",
     "date": "2026-12-05"
   },
   "/es/disease/acute-pancreatitis/": {
-    "sha": "4b125eadd7205dd7",
+    "sha": "7c63b5125f115ccb",
     "date": "2026-12-05"
   },
   "/es/disease/angina/": {
@@ -1672,7 +1672,7 @@
     "date": "2026-12-02"
   },
   "/es/disease/atrial-fibrillation/": {
-    "sha": "c435885e96d96406",
+    "sha": "48bf75ce193f27ba",
     "date": "2026-12-05"
   },
   "/es/disease/back-muscle-strain/": {
@@ -1692,7 +1692,7 @@
     "date": "2026-12-02"
   },
   "/es/disease/breast-pain/": {
-    "sha": "5827595d47c6a835",
+    "sha": "76816bde3ad88929",
     "date": "2026-12-05"
   },
   "/es/disease/carpal-tunnel-syndrome/": {
@@ -1700,7 +1700,7 @@
     "date": "2026-12-02"
   },
   "/es/disease/cellulitis/": {
-    "sha": "cef4741ea4d19548",
+    "sha": "ad98669ea1200e6b",
     "date": "2026-12-05"
   },
   "/es/disease/cervical-spondylosis/": {
@@ -1712,11 +1712,11 @@
     "date": "2026-12-02"
   },
   "/es/disease/coccydynia/": {
-    "sha": "5827c2b7075f3456",
+    "sha": "42ad990ae850a2a1",
     "date": "2026-12-05"
   },
   "/es/disease/common-cold/": {
-    "sha": "86e369044215cdc1",
+    "sha": "bfe22c31ab6354bf",
     "date": "2026-12-05"
   },
   "/es/disease/conjunctivitis/": {
@@ -1728,7 +1728,7 @@
     "date": "2026-12-02"
   },
   "/es/disease/copd/": {
-    "sha": "1a013cbc29eea8de",
+    "sha": "e050a7bc49074ff8",
     "date": "2026-12-05"
   },
   "/es/disease/costochondritis/": {
@@ -1740,7 +1740,7 @@
     "date": "2026-12-02"
   },
   "/es/disease/diverticulitis/": {
-    "sha": "e6586481a54f2bdc",
+    "sha": "3b8b50ebcb7631d4",
     "date": "2026-12-05"
   },
   "/es/disease/dysmenorrhea/": {
@@ -1756,7 +1756,7 @@
     "date": "2026-12-02"
   },
   "/es/disease/gallstones-cholecystitis/": {
-    "sha": "eb8585e12267f30d",
+    "sha": "b7f810d12f14f6d1",
     "date": "2026-12-05"
   },
   "/es/disease/gastritis/": {
@@ -1764,7 +1764,7 @@
     "date": "2026-12-02"
   },
   "/es/disease/gastroenteritis/": {
-    "sha": "3d93a2bfb2283080",
+    "sha": "06c556055c4bb200",
     "date": "2026-12-05"
   },
   "/es/disease/gerd/": {
@@ -1796,7 +1796,7 @@
     "date": "2026-12-02"
   },
   "/es/disease/hypertension/": {
-    "sha": "699512008bbd03c7",
+    "sha": "3b295ca90bb86aa1",
     "date": "2026-12-05"
   },
   "/es/disease/hyperthyroidism/": {
@@ -1820,7 +1820,7 @@
     "date": "2026-12-02"
   },
   "/es/disease/kidney-stone/": {
-    "sha": "ca43ca26b8ac2fea",
+    "sha": "96d6618c2c3f94a6",
     "date": "2026-12-05"
   },
   "/es/disease/knee-osteoarthritis/": {
@@ -1836,7 +1836,7 @@
     "date": "2026-12-02"
   },
   "/es/disease/mastitis/": {
-    "sha": "690cf2f230d1b4cb",
+    "sha": "a291b36223f2d979",
     "date": "2026-12-05"
   },
   "/es/disease/meralgia-paraesthetica/": {
@@ -1852,7 +1852,7 @@
     "date": "2026-12-05"
   },
   "/es/disease/obstructive-sleep-apnoea/": {
-    "sha": "d49c99e3aee0fdb1",
+    "sha": "d476657f07bda580",
     "date": "2026-12-05"
   },
   "/es/disease/osteoporotic-vertebral-fracture/": {
@@ -1868,7 +1868,7 @@
     "date": "2026-12-02"
   },
   "/es/disease/pneumonia/": {
-    "sha": "40a3eefdf8c3d080",
+    "sha": "1ebdb66b3a783970",
     "date": "2026-12-05"
   },
   "/es/disease/postherpetic-neuralgia/": {
@@ -1884,7 +1884,7 @@
     "date": "2026-12-02"
   },
   "/es/disease/ruptured-spleen/": {
-    "sha": "5a019f3e21a946bf",
+    "sha": "eaa894446c1e6b3c",
     "date": "2026-12-05"
   },
   "/es/disease/shin-splints/": {
@@ -1920,7 +1920,7 @@
     "date": "2026-12-02"
   },
   "/es/disease/torticollis/": {
-    "sha": "8c82b32860518a9c",
+    "sha": "852f2c146af500b8",
     "date": "2026-12-05"
   },
   "/es/disease/trigeminal-neuralgia/": {
@@ -1928,11 +1928,11 @@
     "date": "2026-12-02"
   },
   "/es/disease/type-2-diabetes/": {
-    "sha": "aa70acfd7c60f4f1",
+    "sha": "8088276dd20c5f1f",
     "date": "2026-12-05"
   },
   "/es/disease/uti/": {
-    "sha": "c851e1f434c0ac6c",
+    "sha": "ac1ca9ee1f394173",
     "date": "2026-12-05"
   },
   "/es/exam/abdominal-ct/": {
@@ -2644,15 +2644,15 @@
     "date": "2026-12-02"
   },
   "/es/vital/blood-glucose/": {
-    "sha": "894e429ffc891aa1",
+    "sha": "4b3b5dd431392798",
     "date": "2026-12-05"
   },
   "/es/vital/blood-pressure/": {
-    "sha": "c0170145e2fba24a",
+    "sha": "77aa1b490d701466",
     "date": "2026-12-05"
   },
   "/es/vital/body-temperature/": {
-    "sha": "a0b595ac90acd76c",
+    "sha": "1c230e36d33a8aa4",
     "date": "2026-12-05"
   },
   "/es/vital/body-weight/": {
@@ -2664,7 +2664,7 @@
     "date": "2026-12-05"
   },
   "/es/vital/heart-rhythm/": {
-    "sha": "49e623da94ffa25d",
+    "sha": "88a885dc8f7cab69",
     "date": "2026-12-05"
   },
   "/es/vital/hrv/": {
@@ -2680,7 +2680,7 @@
     "date": "2026-12-05"
   },
   "/es/vital/spo2/": {
-    "sha": "d52b3cb28ad3f6ca",
+    "sha": "85e04731078e9c17",
     "date": "2026-12-05"
   },
   "/exam/abdominal-ct/": {
@@ -3060,15 +3060,15 @@
     "date": "2026-12-05"
   },
   "/fr/disease/acute-hepatitis/": {
-    "sha": "068b73f95d7c405c",
+    "sha": "0f46c8c158eafb94",
     "date": "2026-12-05"
   },
   "/fr/disease/acute-otitis-media/": {
-    "sha": "04878dcdc3637acc",
+    "sha": "29e4167b3768bce6",
     "date": "2026-12-05"
   },
   "/fr/disease/acute-pancreatitis/": {
-    "sha": "b876faaa27845cda",
+    "sha": "91dc43b092252e8e",
     "date": "2026-12-05"
   },
   "/fr/disease/angina/": {
@@ -3092,7 +3092,7 @@
     "date": "2026-12-02"
   },
   "/fr/disease/atrial-fibrillation/": {
-    "sha": "d24aa423877a4e7f",
+    "sha": "1c662feaaf2aa244",
     "date": "2026-12-05"
   },
   "/fr/disease/back-muscle-strain/": {
@@ -3112,7 +3112,7 @@
     "date": "2026-12-02"
   },
   "/fr/disease/breast-pain/": {
-    "sha": "7eb9d51cc293c73d",
+    "sha": "e6ec3d3abd3f7b58",
     "date": "2026-12-05"
   },
   "/fr/disease/carpal-tunnel-syndrome/": {
@@ -3120,7 +3120,7 @@
     "date": "2026-12-02"
   },
   "/fr/disease/cellulitis/": {
-    "sha": "2fffb9d8966a0b7b",
+    "sha": "4eefd2ee811e945a",
     "date": "2026-12-05"
   },
   "/fr/disease/cervical-spondylosis/": {
@@ -3132,11 +3132,11 @@
     "date": "2026-12-02"
   },
   "/fr/disease/coccydynia/": {
-    "sha": "0c0c005d1963b02f",
+    "sha": "fac1cffeb738fa13",
     "date": "2026-12-05"
   },
   "/fr/disease/common-cold/": {
-    "sha": "ddcb4ad51355ef84",
+    "sha": "29029ee6a53d75c1",
     "date": "2026-12-05"
   },
   "/fr/disease/conjunctivitis/": {
@@ -3160,7 +3160,7 @@
     "date": "2026-12-02"
   },
   "/fr/disease/diverticulitis/": {
-    "sha": "14c93275a170b002",
+    "sha": "cf5677cb63ace730",
     "date": "2026-12-05"
   },
   "/fr/disease/dysmenorrhea/": {
@@ -3176,7 +3176,7 @@
     "date": "2026-12-02"
   },
   "/fr/disease/gallstones-cholecystitis/": {
-    "sha": "0c76f0acbd1922e7",
+    "sha": "f8ade88330833ef1",
     "date": "2026-12-05"
   },
   "/fr/disease/gastritis/": {
@@ -3184,7 +3184,7 @@
     "date": "2026-12-02"
   },
   "/fr/disease/gastroenteritis/": {
-    "sha": "ef5922e2a8187b67",
+    "sha": "c7d8d2ca4c5dfd4f",
     "date": "2026-12-05"
   },
   "/fr/disease/gerd/": {
@@ -3216,7 +3216,7 @@
     "date": "2026-12-02"
   },
   "/fr/disease/hypertension/": {
-    "sha": "0bd468061e5d4781",
+    "sha": "988b16f9d4f5dc9a",
     "date": "2026-12-05"
   },
   "/fr/disease/hyperthyroidism/": {
@@ -3240,7 +3240,7 @@
     "date": "2026-12-02"
   },
   "/fr/disease/kidney-stone/": {
-    "sha": "e86b590be422b847",
+    "sha": "e67edf667fafb6d4",
     "date": "2026-12-05"
   },
   "/fr/disease/knee-osteoarthritis/": {
@@ -3256,7 +3256,7 @@
     "date": "2026-12-02"
   },
   "/fr/disease/mastitis/": {
-    "sha": "68b4ee3f0b453028",
+    "sha": "899402fa03afcbdb",
     "date": "2026-12-05"
   },
   "/fr/disease/meralgia-paraesthetica/": {
@@ -3288,7 +3288,7 @@
     "date": "2026-12-02"
   },
   "/fr/disease/pneumonia/": {
-    "sha": "3f6de78d4eecf82e",
+    "sha": "94f1b58eb85484f6",
     "date": "2026-12-05"
   },
   "/fr/disease/postherpetic-neuralgia/": {
@@ -3304,7 +3304,7 @@
     "date": "2026-12-02"
   },
   "/fr/disease/ruptured-spleen/": {
-    "sha": "b422eb8a6737515f",
+    "sha": "626c91c0213d989a",
     "date": "2026-12-05"
   },
   "/fr/disease/shin-splints/": {
@@ -3340,7 +3340,7 @@
     "date": "2026-12-02"
   },
   "/fr/disease/torticollis/": {
-    "sha": "502f2639ba493d6f",
+    "sha": "1302900f1763d7c9",
     "date": "2026-12-05"
   },
   "/fr/disease/trigeminal-neuralgia/": {
@@ -3352,7 +3352,7 @@
     "date": "2026-12-05"
   },
   "/fr/disease/uti/": {
-    "sha": "f296f083d5360e25",
+    "sha": "82597b00afa5ea29",
     "date": "2026-12-05"
   },
   "/fr/exam/abdominal-ct/": {
@@ -4068,11 +4068,11 @@
     "date": "2026-12-05"
   },
   "/fr/vital/blood-pressure/": {
-    "sha": "bbe4493761f743ae",
+    "sha": "151b48c0eda03211",
     "date": "2026-12-05"
   },
   "/fr/vital/body-temperature/": {
-    "sha": "c98e8cd6761aada1",
+    "sha": "4297c2a588b37bef",
     "date": "2026-12-05"
   },
   "/fr/vital/body-weight/": {
@@ -4084,7 +4084,7 @@
     "date": "2026-12-05"
   },
   "/fr/vital/heart-rhythm/": {
-    "sha": "6a5f9a1a03b047ca",
+    "sha": "68a7fd166af6957e",
     "date": "2026-12-05"
   },
   "/fr/vital/hrv/": {
@@ -4204,15 +4204,15 @@
     "date": "2026-12-05"
   },
   "/ja/disease/acute-hepatitis/": {
-    "sha": "bbfc1dd67c5a0f10",
+    "sha": "f699fffc32694b9f",
     "date": "2026-12-05"
   },
   "/ja/disease/acute-otitis-media/": {
-    "sha": "55b8dea783cdfd4f",
+    "sha": "9dc75160c53e091a",
     "date": "2026-12-05"
   },
   "/ja/disease/acute-pancreatitis/": {
-    "sha": "3c29c2f4e998ea1d",
+    "sha": "4c6e11d4aab5d1e2",
     "date": "2026-12-05"
   },
   "/ja/disease/angina/": {
@@ -4236,7 +4236,7 @@
     "date": "2026-12-02"
   },
   "/ja/disease/atrial-fibrillation/": {
-    "sha": "41d5acb9d4ec90ff",
+    "sha": "280c189842be76fc",
     "date": "2026-12-05"
   },
   "/ja/disease/back-muscle-strain/": {
@@ -4256,7 +4256,7 @@
     "date": "2026-12-02"
   },
   "/ja/disease/breast-pain/": {
-    "sha": "18e7b0f447fb42ba",
+    "sha": "fd614532748e93a0",
     "date": "2026-12-05"
   },
   "/ja/disease/carpal-tunnel-syndrome/": {
@@ -4264,7 +4264,7 @@
     "date": "2026-12-02"
   },
   "/ja/disease/cellulitis/": {
-    "sha": "21644eb77cd2223f",
+    "sha": "7024ff3257149f50",
     "date": "2026-12-05"
   },
   "/ja/disease/cervical-spondylosis/": {
@@ -4276,11 +4276,11 @@
     "date": "2026-12-02"
   },
   "/ja/disease/coccydynia/": {
-    "sha": "4f22e6233d785df3",
+    "sha": "98886a3ebbebac4c",
     "date": "2026-12-05"
   },
   "/ja/disease/common-cold/": {
-    "sha": "5721231030d3629e",
+    "sha": "5832963cbb4dec0a",
     "date": "2026-12-05"
   },
   "/ja/disease/conjunctivitis/": {
@@ -4304,7 +4304,7 @@
     "date": "2026-12-02"
   },
   "/ja/disease/diverticulitis/": {
-    "sha": "47a346ab463f8ace",
+    "sha": "3478341231987701",
     "date": "2026-12-05"
   },
   "/ja/disease/dysmenorrhea/": {
@@ -4320,7 +4320,7 @@
     "date": "2026-12-02"
   },
   "/ja/disease/gallstones-cholecystitis/": {
-    "sha": "7ea9bdc2c7796522",
+    "sha": "f2bb7f94e2722a24",
     "date": "2026-12-05"
   },
   "/ja/disease/gastritis/": {
@@ -4328,7 +4328,7 @@
     "date": "2026-12-02"
   },
   "/ja/disease/gastroenteritis/": {
-    "sha": "8adbd2801e24f5d8",
+    "sha": "4b46a092bbdf3538",
     "date": "2026-12-05"
   },
   "/ja/disease/gerd/": {
@@ -4360,11 +4360,11 @@
     "date": "2026-12-02"
   },
   "/ja/disease/hypertension/": {
-    "sha": "2965e30e18e01baf",
+    "sha": "e8ca860986fb8ff8",
     "date": "2026-12-05"
   },
   "/ja/disease/hyperthyroidism/": {
-    "sha": "6ea26eba8c7970c8",
+    "sha": "9b9644f65741417e",
     "date": "2026-12-05"
   },
   "/ja/disease/ibs/": {
@@ -4384,7 +4384,7 @@
     "date": "2026-12-02"
   },
   "/ja/disease/kidney-stone/": {
-    "sha": "1c0d05d7e35dc3ba",
+    "sha": "9cbe4bf13c361d80",
     "date": "2026-12-05"
   },
   "/ja/disease/knee-osteoarthritis/": {
@@ -4400,7 +4400,7 @@
     "date": "2026-12-02"
   },
   "/ja/disease/mastitis/": {
-    "sha": "48783143a0eba5b9",
+    "sha": "52243d56256f773b",
     "date": "2026-12-05"
   },
   "/ja/disease/meralgia-paraesthetica/": {
@@ -4432,7 +4432,7 @@
     "date": "2026-12-02"
   },
   "/ja/disease/pneumonia/": {
-    "sha": "9322f47074e9f4ae",
+    "sha": "6ca401a02455c263",
     "date": "2026-12-05"
   },
   "/ja/disease/postherpetic-neuralgia/": {
@@ -4448,7 +4448,7 @@
     "date": "2026-12-02"
   },
   "/ja/disease/ruptured-spleen/": {
-    "sha": "e144f29361cf30eb",
+    "sha": "b1d5ae0a82a1512f",
     "date": "2026-12-05"
   },
   "/ja/disease/shin-splints/": {
@@ -4484,7 +4484,7 @@
     "date": "2026-12-02"
   },
   "/ja/disease/torticollis/": {
-    "sha": "46b9c1ac3a8812ad",
+    "sha": "4cb2bada344429ea",
     "date": "2026-12-05"
   },
   "/ja/disease/trigeminal-neuralgia/": {
@@ -4496,7 +4496,7 @@
     "date": "2026-12-05"
   },
   "/ja/disease/uti/": {
-    "sha": "1393b9ff1c9a7e0c",
+    "sha": "b3c55b83a9d7a141",
     "date": "2026-12-05"
   },
   "/ja/exam/abdominal-ct/": {
@@ -5212,15 +5212,15 @@
     "date": "2026-12-05"
   },
   "/ja/vital/blood-pressure/": {
-    "sha": "bbdcbe3f3d75aace",
+    "sha": "95931ea8f8bb5c3d",
     "date": "2026-12-05"
   },
   "/ja/vital/body-temperature/": {
-    "sha": "aa3b7b972e3f50a3",
+    "sha": "ede43d555289580e",
     "date": "2026-12-05"
   },
   "/ja/vital/body-weight/": {
-    "sha": "b5071933a5cf134c",
+    "sha": "ba96042e4402b972",
     "date": "2026-12-05"
   },
   "/ja/vital/heart-rate/": {
@@ -5228,7 +5228,7 @@
     "date": "2026-12-05"
   },
   "/ja/vital/heart-rhythm/": {
-    "sha": "588b4e2d163d12c1",
+    "sha": "3d1e36920c4af585",
     "date": "2026-12-05"
   },
   "/ja/vital/hrv/": {
@@ -5348,15 +5348,15 @@
     "date": "2026-12-05"
   },
   "/ko/disease/acute-hepatitis/": {
-    "sha": "3d2500619f3599e2",
+    "sha": "12253bf8b5eab3a0",
     "date": "2026-12-05"
   },
   "/ko/disease/acute-otitis-media/": {
-    "sha": "ec5a649d072f9449",
+    "sha": "9260b45784d360ec",
     "date": "2026-12-05"
   },
   "/ko/disease/acute-pancreatitis/": {
-    "sha": "b1e2c40e5b7ce87b",
+    "sha": "cf8e175c5112c332",
     "date": "2026-12-05"
   },
   "/ko/disease/angina/": {
@@ -5380,7 +5380,7 @@
     "date": "2026-12-02"
   },
   "/ko/disease/atrial-fibrillation/": {
-    "sha": "1a55440a2c613c18",
+    "sha": "18008f44de9b2dfd",
     "date": "2026-12-05"
   },
   "/ko/disease/back-muscle-strain/": {
@@ -5400,7 +5400,7 @@
     "date": "2026-12-02"
   },
   "/ko/disease/breast-pain/": {
-    "sha": "17428d253d0f3063",
+    "sha": "983e2b119e6a85ed",
     "date": "2026-12-05"
   },
   "/ko/disease/carpal-tunnel-syndrome/": {
@@ -5408,7 +5408,7 @@
     "date": "2026-12-02"
   },
   "/ko/disease/cellulitis/": {
-    "sha": "d22c989205231651",
+    "sha": "bd4799d9d0ef34da",
     "date": "2026-12-05"
   },
   "/ko/disease/cervical-spondylosis/": {
@@ -5420,11 +5420,11 @@
     "date": "2026-12-02"
   },
   "/ko/disease/coccydynia/": {
-    "sha": "9e67a81e51160a16",
+    "sha": "8be2f9da2f5c36e1",
     "date": "2026-12-05"
   },
   "/ko/disease/common-cold/": {
-    "sha": "4b83f831e7ddc6ea",
+    "sha": "3b15611287522b7c",
     "date": "2026-12-05"
   },
   "/ko/disease/conjunctivitis/": {
@@ -5448,7 +5448,7 @@
     "date": "2026-12-02"
   },
   "/ko/disease/diverticulitis/": {
-    "sha": "cbc57a9a540ff6d0",
+    "sha": "5493894fdc7c1a19",
     "date": "2026-12-05"
   },
   "/ko/disease/dysmenorrhea/": {
@@ -5464,7 +5464,7 @@
     "date": "2026-12-02"
   },
   "/ko/disease/gallstones-cholecystitis/": {
-    "sha": "03d9a024f4e91e94",
+    "sha": "6642e45c0bd3717e",
     "date": "2026-12-05"
   },
   "/ko/disease/gastritis/": {
@@ -5472,7 +5472,7 @@
     "date": "2026-12-02"
   },
   "/ko/disease/gastroenteritis/": {
-    "sha": "ca1b8600b94447aa",
+    "sha": "955ae46edf33ebee",
     "date": "2026-12-05"
   },
   "/ko/disease/gerd/": {
@@ -5504,7 +5504,7 @@
     "date": "2026-12-02"
   },
   "/ko/disease/hypertension/": {
-    "sha": "8b37eaeb2dc9f874",
+    "sha": "7e61c8620ad1c381",
     "date": "2026-12-05"
   },
   "/ko/disease/hyperthyroidism/": {
@@ -5528,7 +5528,7 @@
     "date": "2026-12-02"
   },
   "/ko/disease/kidney-stone/": {
-    "sha": "cecb227955bd6b3b",
+    "sha": "2c049ae8391fe3ad",
     "date": "2026-12-05"
   },
   "/ko/disease/knee-osteoarthritis/": {
@@ -5544,7 +5544,7 @@
     "date": "2026-12-02"
   },
   "/ko/disease/mastitis/": {
-    "sha": "0650e34358642dad",
+    "sha": "8f76112af0d7f536",
     "date": "2026-12-05"
   },
   "/ko/disease/meralgia-paraesthetica/": {
@@ -5576,7 +5576,7 @@
     "date": "2026-12-02"
   },
   "/ko/disease/pneumonia/": {
-    "sha": "92187fa93d3fdd84",
+    "sha": "5bd2758d3c51656a",
     "date": "2026-12-05"
   },
   "/ko/disease/postherpetic-neuralgia/": {
@@ -5592,7 +5592,7 @@
     "date": "2026-12-02"
   },
   "/ko/disease/ruptured-spleen/": {
-    "sha": "3e42eb8845f33796",
+    "sha": "e70f3c4c7c1b77f8",
     "date": "2026-12-05"
   },
   "/ko/disease/shin-splints/": {
@@ -5628,7 +5628,7 @@
     "date": "2026-12-02"
   },
   "/ko/disease/torticollis/": {
-    "sha": "48b45e6b3e9f3e80",
+    "sha": "78b032039aa8fc52",
     "date": "2026-12-05"
   },
   "/ko/disease/trigeminal-neuralgia/": {
@@ -5640,7 +5640,7 @@
     "date": "2026-12-05"
   },
   "/ko/disease/uti/": {
-    "sha": "ad43bf7d9faa870e",
+    "sha": "11616aeffe49dc9e",
     "date": "2026-12-05"
   },
   "/ko/exam/abdominal-ct/": {
@@ -6356,11 +6356,11 @@
     "date": "2026-12-05"
   },
   "/ko/vital/blood-pressure/": {
-    "sha": "2f3a1d1ca433bed9",
+    "sha": "c295381de4af6fc8",
     "date": "2026-12-05"
   },
   "/ko/vital/body-temperature/": {
-    "sha": "db044fbc82356d82",
+    "sha": "ebad28c19ede0ef2",
     "date": "2026-12-05"
   },
   "/ko/vital/body-weight/": {
@@ -6372,7 +6372,7 @@
     "date": "2026-12-05"
   },
   "/ko/vital/heart-rhythm/": {
-    "sha": "0d2720494a880abc",
+    "sha": "97d8b82c5542bab1",
     "date": "2026-12-05"
   },
   "/ko/vital/hrv/": {
@@ -6824,15 +6824,15 @@
     "date": "2026-12-02"
   },
   "/vital/blood-glucose/": {
-    "sha": "c46fa4eda31ddb80",
+    "sha": "1690b72bd7c0d27d",
     "date": "2026-12-05"
   },
   "/vital/blood-pressure/": {
-    "sha": "cf0a5573cc762dab",
+    "sha": "1c4914d52ac3d089",
     "date": "2026-12-05"
   },
   "/vital/body-temperature/": {
-    "sha": "ca04df4478c96579",
+    "sha": "aa861e64ad2a28ba",
     "date": "2026-12-05"
   },
   "/vital/body-weight/": {
@@ -6844,7 +6844,7 @@
     "date": "2026-12-05"
   },
   "/vital/heart-rhythm/": {
-    "sha": "39cb3d561c36316e",
+    "sha": "2f04b981c229d05a",
     "date": "2026-12-05"
   },
   "/vital/hrv/": {
@@ -6964,15 +6964,15 @@
     "date": "2026-12-05"
   },
   "/zh/disease/acute-hepatitis/": {
-    "sha": "4e036c96f47104ad",
+    "sha": "e9fb83eaa2cece5d",
     "date": "2026-12-05"
   },
   "/zh/disease/acute-otitis-media/": {
-    "sha": "06fa1cded3584660",
+    "sha": "79c1b20e58146d4e",
     "date": "2026-12-05"
   },
   "/zh/disease/acute-pancreatitis/": {
-    "sha": "0e0185c11b848a3f",
+    "sha": "11408eb03c116a42",
     "date": "2026-12-05"
   },
   "/zh/disease/angina/": {
@@ -6996,7 +6996,7 @@
     "date": "2026-12-05"
   },
   "/zh/disease/atrial-fibrillation/": {
-    "sha": "5e824c63f872bcca",
+    "sha": "6c43d65e043b56d5",
     "date": "2026-12-05"
   },
   "/zh/disease/back-muscle-strain/": {
@@ -7016,7 +7016,7 @@
     "date": "2026-12-05"
   },
   "/zh/disease/breast-pain/": {
-    "sha": "7161326f3b989dd7",
+    "sha": "3b1d3c671972b67f",
     "date": "2026-12-05"
   },
   "/zh/disease/carpal-tunnel-syndrome/": {
@@ -7024,7 +7024,7 @@
     "date": "2026-12-05"
   },
   "/zh/disease/cellulitis/": {
-    "sha": "56baa062ce32ad2c",
+    "sha": "a74f30f505273ad6",
     "date": "2026-12-05"
   },
   "/zh/disease/cervical-spondylosis/": {
@@ -7036,11 +7036,11 @@
     "date": "2026-12-05"
   },
   "/zh/disease/coccydynia/": {
-    "sha": "e9bbc8f35c9bd678",
+    "sha": "4972ae0117e3595e",
     "date": "2026-12-05"
   },
   "/zh/disease/common-cold/": {
-    "sha": "3785045d41b39c66",
+    "sha": "71929e9b0d977c2e",
     "date": "2026-12-05"
   },
   "/zh/disease/conjunctivitis/": {
@@ -7064,7 +7064,7 @@
     "date": "2026-12-05"
   },
   "/zh/disease/diverticulitis/": {
-    "sha": "1813de7d297430a8",
+    "sha": "e1e2fa71f5e7e226",
     "date": "2026-12-05"
   },
   "/zh/disease/dysmenorrhea/": {
@@ -7080,7 +7080,7 @@
     "date": "2026-12-05"
   },
   "/zh/disease/gallstones-cholecystitis/": {
-    "sha": "dcb14b228e58d6f0",
+    "sha": "e59485d2677c31e9",
     "date": "2026-12-05"
   },
   "/zh/disease/gastritis/": {
@@ -7088,7 +7088,7 @@
     "date": "2026-12-01"
   },
   "/zh/disease/gastroenteritis/": {
-    "sha": "fabc4ceb76156d83",
+    "sha": "6d180a05a4d2ba4c",
     "date": "2026-12-05"
   },
   "/zh/disease/gerd/": {
@@ -7120,7 +7120,7 @@
     "date": "2026-12-05"
   },
   "/zh/disease/hypertension/": {
-    "sha": "4c87ccad50495d85",
+    "sha": "1d44156c0ec8cfef",
     "date": "2026-12-05"
   },
   "/zh/disease/hyperthyroidism/": {
@@ -7144,7 +7144,7 @@
     "date": "2026-12-05"
   },
   "/zh/disease/kidney-stone/": {
-    "sha": "75fec29002421f4d",
+    "sha": "18dbb8e21def1fa6",
     "date": "2026-12-05"
   },
   "/zh/disease/knee-osteoarthritis/": {
@@ -7160,7 +7160,7 @@
     "date": "2026-12-05"
   },
   "/zh/disease/mastitis/": {
-    "sha": "8c9643ced06a1f1e",
+    "sha": "c626479f79893bf6",
     "date": "2026-12-05"
   },
   "/zh/disease/meralgia-paraesthetica/": {
@@ -7192,7 +7192,7 @@
     "date": "2026-12-01"
   },
   "/zh/disease/pneumonia/": {
-    "sha": "bd06a67125e57bdc",
+    "sha": "45040ce1dbcdad83",
     "date": "2026-12-05"
   },
   "/zh/disease/postherpetic-neuralgia/": {
@@ -7208,7 +7208,7 @@
     "date": "2026-12-05"
   },
   "/zh/disease/ruptured-spleen/": {
-    "sha": "86b4e32b5db999ed",
+    "sha": "461529a118db5d92",
     "date": "2026-12-05"
   },
   "/zh/disease/shin-splints/": {
@@ -7244,7 +7244,7 @@
     "date": "2026-12-05"
   },
   "/zh/disease/torticollis/": {
-    "sha": "d7174958f61edb09",
+    "sha": "d6ee6982a05a0a50",
     "date": "2026-12-05"
   },
   "/zh/disease/trigeminal-neuralgia/": {
@@ -7256,7 +7256,7 @@
     "date": "2026-12-05"
   },
   "/zh/disease/uti/": {
-    "sha": "017679fe8cea9f59",
+    "sha": "be7e37102a8625cc",
     "date": "2026-12-05"
   },
   "/zh/exam/abdominal-ct/": {
@@ -7972,11 +7972,11 @@
     "date": "2026-12-05"
   },
   "/zh/vital/blood-pressure/": {
-    "sha": "f42cada1705ef61d",
+    "sha": "d89df0688f420d78",
     "date": "2026-12-05"
   },
   "/zh/vital/body-temperature/": {
-    "sha": "9d613cdbafa678d9",
+    "sha": "2686ced6218b23d3",
     "date": "2026-12-05"
   },
   "/zh/vital/body-weight/": {
@@ -7988,7 +7988,7 @@
     "date": "2026-12-05"
   },
   "/zh/vital/heart-rhythm/": {
-    "sha": "9e863a8cd94b4eb5",
+    "sha": "de87bcf8fbcd5425",
     "date": "2026-12-05"
   },
   "/zh/vital/hrv/": {

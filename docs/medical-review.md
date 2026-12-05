@@ -4332,13 +4332,13 @@
 
 **分段与感受**
 
-- [ ] 低血压（偏低）：收缩压 < 90 或舒张压 < 60。突然晕倒、意识混乱或叫不醒，立即拨打 120。。感受：头晕、恶心、乏力、晕倒、头痛、视物模糊、心慌、颈部或背部酸痛、意识混乱
+- [ ] 低血压（偏低）：收缩压 < 90 或舒张压 < 60。。感受：头晕、恶心、乏力、晕倒、头痛、视物模糊、心慌、颈部或背部酸痛、意识混乱。处置：突然晕倒、意识混乱或叫不醒，立即拨打 120。
 - [ ] 正常血压（正常）：收缩压 90–119 且舒张压 60–79。感受：通常没有感觉
 - [ ] 正常高值（偏高）：收缩压 120–139 和/或舒张压 80–89。感受：通常没有感觉
 - [ ] 1 级高血压（轻度）（高）：收缩压 140–159 和/或舒张压 90–99。感受：通常没有感觉
 - [ ] 2 级高血压（中度）（高）：收缩压 160–179 和/或舒张压 100–109。感受：通常没有感觉
-- [ ] 3 级高血压（无急症信号时复测，仍高当天就医）（高）：收缩压 ≥ 180 或舒张压 ≥ 110。无急症信号时安静休息后复测，仍这么高就当天就医。突然胸痛、呼吸困难、突发剧烈背痛或卒中信号，立即拨打 120，不用等复测。。感受：通常没有感觉
-- [ ] 高血压急症（危险）：血压明显升高且出现下面的急症信号，立即拨打 120。疑似心梗、卒中或主动脉夹层时，不用量血压或等复测。。感受：突然胸痛或胸口压迫感、突然剧烈背痛或呼吸困难、一侧身体突然发麻或无力、脸歪、说话不清或看不清、突然出现异常剧烈的头痛、意识模糊、抽搐、高血压时伴恶心呕吐或异常烦躁
+- [ ] 3 级高血压（无急症信号时复测，仍高当天就医）（高）：收缩压 ≥ 180 或舒张压 ≥ 110。。感受：通常没有感觉。处置：无急症信号时安静休息后复测，仍这么高就当天就医。突然胸痛、呼吸困难、突发剧烈背痛或卒中信号，立即拨打 120，不用等复测。
+- [ ] 高血压急症（危险）：血压明显升高且出现下面的急症信号。感受：突然胸痛或胸口压迫感、突然剧烈背痛或呼吸困难、一侧身体突然发麻或无力、脸歪、说话不清或看不清、突然出现异常剧烈的头痛、意识模糊、抽搐、高血压时伴恶心呕吐或异常烦躁。处置：立即拨打 120。疑似心梗、卒中或主动脉夹层时，不用量血压或等复测。
 
 **需确认的说明**
 
@@ -8215,8 +8215,8 @@ Unit: mmHg. Standard: The 2025 AHA/ACC guideline gives these categories for nonp
 - [ ] Elevated: Top 120–129 and bottom below 80. Feels like: Usually nothing you can feel
 - [ ] Stage 1 hypertension: Top 130–139 or bottom 80–89, with neither in a higher category. Feels like: Usually nothing you can feel
 - [ ] Stage 2 hypertension: Top 140 or higher or bottom 90 or higher, with the top at most 180 and the bottom at most 120. Feels like: Usually nothing you can feel
-- [ ] Severe hypertension. Call 911 for emergency symptoms: Top above 180 or bottom above 120. If you have emergency symptoms, call 911 now. If you feel well, wait at least 1 minute and check again. If it stays this high, contact your provider as soon as possible.. Feels like: You may feel nothing
-- [ ] Hypertensive emergency: Top above 180 or bottom above 120, with emergency symptoms. Call 911.. Feels like: An unusually severe headache, Chest pain, Back pain, Shortness of breath, Numbness or weakness, Changes in vision, Difficulty speaking, Nausea and vomiting, Confusion or seizures
+- [ ] Severe hypertension. Call 911 for emergency symptoms: Top above 180 or bottom above 120.. Feels like: You may feel nothing. Action: If you have emergency symptoms, call 911 now. If you feel well, wait at least 1 minute and check again. If it stays this high, contact your provider as soon as possible.
+- [ ] Hypertensive emergency: Top above 180 or bottom above 120, with emergency symptoms.. Feels like: An unusually severe headache, Chest pain, Back pain, Shortness of breath, Numbness or weakness, Changes in vision, Difficulty speaking, Nausea and vomiting, Confusion or seizures. Action: Call 911.
 
 **BP rule**
 

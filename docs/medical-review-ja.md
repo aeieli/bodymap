@@ -3592,18 +3592,18 @@ Unit: mmHg. Standard: 日本高血圧学会「高血圧管理・治療ガイド�
 
 **Bands**
 
-- [ ] 血圧が低めで症状がある: 普段より血圧が低く、めまいやふらつきなどがある。意識がおかしい、失神した場合は今すぐ119番。. Feels like: めまい, 吐き気, だるさ・力が入らない, 失神, 頭痛, 目のかすみ, 動悸（脈が速い・強く打つ）, 首や背中の痛み, 意識の混乱
+- [ ] 血圧が低めで症状がある: 普段より血圧が低く、めまいやふらつきなどがある。. Feels like: めまい, 吐き気, だるさ・力が入らない, 失神, 頭痛, 目のかすみ, 動悸（脈が速い・強く打つ）, 首や背中の痛み, 意識の混乱. Action: 意識がおかしい、失神した場合は今すぐ119番。
 - [ ] 正常血圧（高血圧の区分）: 診察室：上120未満かつ下80未満 ／ 家庭：上115未満かつ下75未満。低血圧の危険度は、この範囲からは分かりません。. Feels like: 通常、自覚症状はありません
 - [ ] 正常高値血圧: 診察室：上120〜129かつ下80未満 ／ 家庭：上115〜124かつ下75未満. Feels like: 通常、自覚症状はありません
 - [ ] 高値血圧: 診察室：上130〜139または下80〜89 ／ 家庭：上125〜134または下75〜84. Feels like: 通常、自覚症状はありません
 - [ ] Ⅰ度高血圧: 診察室：上140〜159または下90〜99 ／ 家庭：上135〜144または下85〜89. Feels like: 通常、自覚症状はありません, まれに頭痛、目のかすみ、胸の痛みが出ることがあります
 - [ ] Ⅱ度高血圧: 診察室：上160〜179または下100〜109 ／ 家庭：上145〜159または下90〜99. Feels like: 通常、自覚症状はありません, まれに頭痛、目のかすみ、胸の痛みが出ることがあります
 - [ ] Ⅲ度高血圧: 診察室：上180以上または下110以上 ／ 家庭：上160以上または下100以上. Feels like: 自覚症状がないこともあります, 頭痛, 胸の圧迫感・苦しさ, 鼻血, そわそわして落ち着かない、または普段と違って興奮している
-- [ ] 血圧を測り直さず119番: 急な息苦しさ、胸・背中の突然の激痛、脳卒中のサインなどは、血圧にかかわらず今すぐ119番。. Feels like: 頭痛, 胸の痛み, 背中の痛み, 息切れ・息苦しさ, しびれや脱力, 見え方の変化, 話しにくさ, 吐き気・嘔吐, 混乱する、または発作が起こる（けいれんや突然の反応の途切れなど）
+- [ ] 血圧を測り直さず119番: 急な息苦しさ、胸・背中の突然の激痛、脳卒中のサインなどは. Feels like: 頭痛, 胸の痛み, 背中の痛み, 息切れ・息苦しさ, しびれや脱力, 見え方の変化, 話しにくさ, 吐き気・嘔吐, 混乱する、または発作が起こる（けいれんや突然の反応の途切れなど）. Action: 血圧にかかわらず今すぐ119番。
 
 **BP rule**
 
-- [ ] {"defaultBand":"normal","thresholds":[{"band":"grade3","match":"any","systolic":{"min":180},"diastolic":{"min":110},"showSplit":true},{"band":"grade2","match":"any","systolic":{"min":160},"diastolic":{"min":100},"showSplit":true},{"band":"grade1","match":"any","systolic":{"min":140},"diastolic":{"min":90},"showSplit":true},{"band":"elevated","match":"any","systolic":{"min":130},"diastolic":{"min":80},"showSplit":true},{"band":"high-normal","match":"all","systolic":{"min":120,"below":130},"diastolic":{"below":80}}]}
+- [ ] {"defaultBand":null,"thresholds":[{"band":"grade3","match":"any","systolic":{"min":180},"diastolic":{"min":110},"showSplit":true},{"band":"grade2","match":"any","systolic":{"min":160},"diastolic":{"min":100},"showSplit":true},{"band":"grade1","match":"any","systolic":{"min":140},"diastolic":{"min":90},"showSplit":true},{"band":"elevated","match":"any","systolic":{"min":130},"diastolic":{"min":80},"showSplit":true},{"band":"high-normal","match":"all","systolic":{"min":120,"below":130},"diastolic":{"below":80}}]}
 
 **Sources**
 

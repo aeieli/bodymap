@@ -3,6 +3,7 @@ import { flowReducer, hasPicks, initialFlow, isStep, STEPS, stepStatus, type Flo
 import { regionsForView, viewToShow, type Facing } from '../../domain/finder-regions';
 import { COURSE_QUESTIONS, courseGlow, emergencyNotice, isDuration, isOnset, painLevelBand, type CourseQuestion, type PainLevelBand } from '../../domain/pain-course';
 import { regionsFor } from '../../domain/models';
+import { looksLikeBloodPressure } from '../../lib/blood-pressure';
 import { finderSearchTarget } from '../finder-search';
 import { PAIN_LEVEL_MAX, type Duration, type RegionId, type Urgency } from '../../domain/types';
 import type { PosterPoint } from '../../lib/poster';
@@ -31,6 +32,7 @@ interface FinderData {
   otherHeading: Record<Facing, string>;
   strings: Dict['finder']['client'];
   searchUnavailable: string;
+  invalidReading: string;
 }
 
 const SYMPTOMS_SHOWN = 12;
@@ -606,7 +608,7 @@ if (typed) {
       location.replace(next.href);
     } else {
       history.replaceState({ flow: state }, '', flowUrl(state));
-      picked.textContent = message ?? fill(t.notFound, { text: typed });
+      picked.textContent = message ?? (looksLikeBloodPressure(typed) ? data.invalidReading : fill(t.notFound, { text: typed }));
     }
   };
   void finderSearchTarget(params, href).then(

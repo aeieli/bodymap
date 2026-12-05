@@ -174,7 +174,7 @@ const signs = emergencySigns.flatMap(([id, i]) => {
               {normal && (
                 <span class="reading-value">
                   <small>{t.terms.severity.normal}</small>
-                  {normal.range}
+                  {[normal.range, normal.action?.text].filter(Boolean).join(' ')}
                 </span>
               )}
               {off && (

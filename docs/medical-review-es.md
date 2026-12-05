@@ -3557,18 +3557,18 @@ Unit: mmHg. Standard: La tabla usa la clasificación en consulta de la Sociedad 
 
 **Bands**
 
-- [ ] Por debajo de 120/80: Sistólica < 120 y diastólica < 80. Si la lectura es mucho más baja de lo habitual, se marea o se desmaya, consulte las indicaciones sobre tensión baja.. Feels like: nothing
+- [ ] Por debajo de 120/80: Sistólica < 120 y diastólica < 80.. Feels like: nothing. Action: Si la lectura es mucho más baja de lo habitual, se marea o se desmaya, consulte las indicaciones sobre tensión baja.
 - [ ] Tensión normal: Sistólica 120–129 o diastólica 80–84, sin cifras de una categoría superior. Feels like: Normalmente no se nota nada
 - [ ] Tensión normal-alta: Sistólica 130–139 o diastólica 85–89, sin cifras de una categoría superior. Feels like: Normalmente no se nota nada
 - [ ] Hipertensión de grado 1: Sistólica 140–159 o diastólica 90–99, sin cifras de un grado superior. Feels like: Puede que no sienta nada
 - [ ] Hipertensión de grado 2: Sistólica 160–179 o diastólica 100–109, sin cifras de un grado superior. Feels like: Puede que no sienta nada
 - [ ] Hipertensión de grado 3 si no hay señales de alarma: Sistólica ≥ 180 o diastólica ≥ 110, sin señales de alarma. Feels like: Puede que no sienta nada
-- [ ] Posible emergencia hipertensiva: llame al 112: Sistólica ≥ 180 o diastólica ≥ 110 con señales de alarma. Feels like: Dolor de cabeza, Dolor de pecho, Dolor de espalda, Falta de aire, Entumecimiento o debilidad, Cambios en la visión, Dificultad para hablar, Náuseas y vómitos, Confusión o convulsiones
+- [ ] Posible emergencia hipertensiva: llame al 112: Sistólica ≥ 180 o diastólica ≥ 110 con señales de alarma. Feels like: Dolor de cabeza, Dolor de pecho, Dolor de espalda, Falta de aire, Entumecimiento o debilidad, Cambios en la visión, Dificultad para hablar, Náuseas y vómitos, Confusión o convulsiones. Action: Si sospecha un infarto, un ictus u otra emergencia vital, o si el traslado no es seguro, llame al 112 y no conduzca. Ante otras señales de alarma, vaya de inmediato a urgencias hospitalarias.
 - [ ] Síntomas que pueden acompañar a la tensión baja: Depende de la tensión habitual, de cuánto haya bajado y de los síntomas. Feels like: Mareos, Náuseas, Sentirse débil o cansado, Desmayo, Dolor de cabeza, Visión borrosa, Un corazón acelerado o palpitante (palpitaciones), Dolor de cuello o espalda, Confusión
 
 **BP rule**
 
-- [ ] {"defaultBand":"tension-optima","thresholds":[{"band":"hta-grado-3","match":"any","systolic":{"min":180},"diastolic":{"min":110},"showSplit":true},{"band":"hta-grado-2","match":"any","systolic":{"min":160},"diastolic":{"min":100},"showSplit":true},{"band":"hta-grado-1","match":"any","systolic":{"min":140},"diastolic":{"min":90},"showSplit":true},{"band":"tension-normal-alta","match":"any","systolic":{"min":130},"diastolic":{"min":85},"showSplit":true},{"band":"tension-normal","match":"any","systolic":{"min":120},"diastolic":{"min":80},"showSplit":true}]}
+- [ ] {"defaultBand":null,"thresholds":[{"band":"hta-grado-3","match":"any","systolic":{"min":180},"diastolic":{"min":110},"showSplit":true},{"band":"hta-grado-2","match":"any","systolic":{"min":160},"diastolic":{"min":100},"showSplit":true},{"band":"hta-grado-1","match":"any","systolic":{"min":140},"diastolic":{"min":90},"showSplit":true},{"band":"tension-normal-alta","match":"any","systolic":{"min":130},"diastolic":{"min":85},"showSplit":true},{"band":"tension-normal","match":"any","systolic":{"min":120},"diastolic":{"min":80},"showSplit":true}]}
 
 **Sources**
 

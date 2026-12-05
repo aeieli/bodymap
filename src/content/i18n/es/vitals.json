@@ -8,7 +8,11 @@
       {
         "id": "tension-optima",
         "label": "Por debajo de 120/80",
-        "range": "Sistólica < 120 y diastólica < 80. Si la lectura es mucho más baja de lo habitual, se marea o se desmaya, consulte las indicaciones sobre tensión baja.",
+        "range": "Sistólica < 120 y diastólica < 80.",
+        "action": {
+          "text": "Si la lectura es mucho más baja de lo habitual, se marea o se desmaya, consulte las indicaciones sobre tensión baja.",
+          "showInResult": false
+        },
         "severity": "normal",
         "feelings": [],
         "regions": []
@@ -68,6 +72,10 @@
         "id": "sospecha-emergencia",
         "label": "Posible emergencia hipertensiva: llame al 112",
         "range": "Sistólica ≥ 180 o diastólica ≥ 110 con señales de alarma",
+        "action": {
+          "text": "Si sospecha un infarto, un ictus u otra emergencia vital, o si el traslado no es seguro, llame al 112 y no conduzca. Ante otras señales de alarma, vaya de inmediato a urgencias hospitalarias.",
+          "showInResult": false
+        },
         "severity": "critical",
         "feelings": [
           "Dolor de cabeza",
@@ -115,7 +123,7 @@
       }
     ],
     "bpRule": {
-      "defaultBand": "tension-optima",
+      "defaultBand": null,
       "thresholds": [
         {
           "band": "hta-grado-3",
@@ -202,7 +210,7 @@
       {
         "name": "Samsung Galaxy Watch",
         "feature": "La función de presión arterial de Samsung Health Monitor requiere un tensiómetro de brazo para calibrarse.",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "Compruebe la compatibilidad y la disponibilidad para su reloj y país de compra. Samsung indica 3 tomas de brazo en 30 minutos para calibrarlo y repetir la calibración cada 28 días. Se necesita un teléfono Samsung Galaxy compatible con Android 12 o posterior."
       },
       {
@@ -476,7 +484,7 @@
       {
         "name": "Apple Watch",
         "feature": "Historial de fibrilación auricular",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "Disponible en España para personas de 22 años o más con diagnóstico de FA. Muestra una estimación semanal del tiempo con signos de FA. Para obtenerla, lleve el reloj al menos 12 horas al día, 5 días a la semana. No avisa durante un episodio."
       },
       {
@@ -588,7 +596,7 @@
       {
         "name": "Pulsioxímetro de dedo",
         "feature": "Estima la saturación de oxígeno y muestra el pulso.",
-        "measurement": "direct",
+        "measurement": "estimate",
         "notes": "Mantenga la mano caliente y quieta. Las uñas postizas, el esmalte, la piel oscura y la mala circulación pueden alterar la lectura."
       },
       {
@@ -719,7 +727,7 @@
       {
         "name": "Apple Watch",
         "feature": "Temperatura de la muñeca",
-        "measurement": "alert",
+        "measurement": "estimate",
         "notes": "En Series 8 o posterior, modelos Ultra y SE 3, para personas de 14 años o más. Necesita unas 5 noches para establecer un valor de referencia. Muestra variaciones respecto a ese valor durante el sueño. Para saber si tiene fiebre, use un termómetro."
       },
       {
@@ -923,7 +931,7 @@
       {
         "name": "Reloj o anillo inteligente",
         "feature": "Puede mostrar lecturas de un sensor compatible.",
-        "measurement": "alert",
+        "measurement": "direct",
         "notes": "Para medir la glucosa, use un glucómetro o un sensor específico. La FDA advierte contra confiar en relojes o anillos que dicen medirla por sí solos sin atravesar la piel."
       }
     ],

@@ -215,13 +215,7 @@ const bpThreshold = z.strictObject({
   showSplit: z.boolean().optional(),
 }).refine((t) => t.systolic !== undefined || t.diastolic !== undefined, 'A BP threshold needs at least one limit');
 
-const deviceFields = { name: text, feature: text };
-const device = z.union([
-  z.strictObject({ ...deviceFields, measurement: z.enum(['direct', 'estimate', 'alert']), notes: text }),
-  z.strictObject({ ...deviceFields, measuresDirectly: z.boolean(), notes: text }).transform(({ name, feature, measuresDirectly, notes }) => ({
-    name, feature, measurement: measuresDirectly ? 'direct' as const : 'alert' as const, notes,
-  })),
-]);
+const device = z.strictObject({ name: text, feature: text, measurement: z.enum(['direct', 'estimate', 'alert']), notes: text });
 
 export const VitalSchema = z.strictObject({
   id,
@@ -230,7 +224,7 @@ export const VitalSchema = z.strictObject({
   unit: text,
   secondaryUnit: text.optional(),
   seo: z.strictObject({ title: text.optional(), lead: text.optional(), description: text.optional() }).optional(),
-  bpRule: z.strictObject({ defaultBand: id, thresholds: z.array(bpThreshold) }).optional(),
+  bpRule: z.strictObject({ defaultBand: id.nullable(), thresholds: z.array(bpThreshold) }).optional(),
   standard: text,
   bands: z
     .array(
@@ -238,7 +232,7 @@ export const VitalSchema = z.strictObject({
         id,
         label: text,
         range: text,
-        action: text.optional(),
+        action: z.strictObject({ text, showInResult: z.boolean() }).optional(),
         severity: z.enum(['low', 'normal', 'elevated', 'high', 'critical']),
         usual: z.boolean().optional(),
         feelings: z.array(text),

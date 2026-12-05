@@ -13,31 +13,30 @@ export function readingOf(systolic: number, diastolic: number): BloodPressure | 
   return { systolic, diastolic };
 }
 
-// 150/95 anywhere in the text; 150 95 or 150-95 only as the whole text, since a dash or space also joins ranges and counts.
-const SLASHED = /(?<!\d|\d\.)(\d{2,3})\s*\/\s*(\d{2,3})(?!\d|\.\d|%)/;
-const BARE = /^\s*(\d{2,3})\s*[-\s]\s*(\d{2,3})\s*$/;
+interface TypedBloodPressure extends BloodPressure {
+  pair: string;
+}
 
-/** The first blood pressure in what someone typed. The larger number is taken as the top one. */
-export function parseBloodPressure(text: string): BloodPressure | null {
-  const plain = text.normalize('NFKC');
-  const match = SLASHED.exec(plain) ?? BARE.exec(plain);
+const PAIR = /^\s*([0-9０-９]{2,3})(?:\s*[/／-]\s*|\s+)([0-9０-９]{2,3})\s*$/;
+const NUMERIC_PAIR = /^\s*[+-]?\d[\d.,eE+\-]*(?:\s*[/\-]\s*|\s+)[+-]?\d[\d.,eE+\-]*\s*$/;
+
+/** Recognize a numeric pair in search so a malformed reading gets the reading error. */
+export function looksLikeBloodPressure(text: string): boolean {
+  return NUMERIC_PAIR.test(text.normalize('NFKC'));
+}
+
+/** Parse the whole input in systolic/diastolic order and keep the digits as entered. */
+export function parseBloodPressure(text: string): TypedBloodPressure | null {
+  const match = PAIR.exec(text);
   if (!match) return null;
-  const [a, b] = [Number(match[1]), Number(match[2])];
-  return readingOf(Math.max(a, b), Math.min(a, b));
+  const top = match[1]!;
+  const bottom = match[2]!;
+  const reading = readingOf(Number(top.normalize('NFKC')), Number(bottom.normalize('NFKC')));
+  return reading && { ...reading, pair: `${top}/${bottom}` };
 }
 
 function within(value: number, { min, below }: PressureLimits): boolean {
   return (min === undefined || value >= min) && (below === undefined || value < below);
-}
-
-// A default category is bounded at the low end only if the edition grades low readings
-// on both axes. A displayed symptom-only band supplies no numerical lower bound.
-export function hasLowerBounds(rule: BloodPressureRule) {
-  return (['systolic', 'diastolic'] as const).every((axis) => rule.thresholds.some((row) => {
-    const limits = row[axis];
-    const other = axis === 'systolic' ? row.diastolic : row.systolic;
-    return limits?.below !== undefined && limits.min === undefined && (row.match === 'any' || !other);
-  }));
 }
 
 /** Evaluate the edition’s predicates in priority order, independently of the order of the displayed bands. */
@@ -51,7 +50,7 @@ export function gradeBloodPressure({ systolic, diastolic }: BloodPressure, rule:
       return { band: row.band, split: Boolean(row.showSplit) && !all };
     }
   }
-  return { band: hasLowerBounds(rule) ? rule.defaultBand : null, split: false };
+  return { band: rule.defaultBand, split: false };
 }
 
 export interface BloodPressureGuide {
@@ -65,9 +64,9 @@ export interface ReadingCopy {
   unclassified?: string;
 }
 
-export function interpretReading(reading: BloodPressure, guide: BloodPressureGuide, copy: ReadingCopy, template: string) {
+export function interpretReading(reading: TypedBloodPressure, guide: BloodPressureGuide, copy: ReadingCopy, template: string) {
   const { band, split } = gradeBloodPressure(reading, guide.rule);
-  const pair = `${reading.systolic}/${reading.diastolic}`;
+  const { pair } = reading;
   if (band === null) return { index: -1, label: fill(copy.unclassified!, { reading: pair }), action: '', split };
   const index = guide.bandIds.indexOf(band);
   return { index, label: fill(template, { reading: pair, band: copy.bands[index]! }), action: copy.actions?.[band] ?? '', split };
