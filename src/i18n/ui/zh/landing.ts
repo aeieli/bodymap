@@ -51,7 +51,7 @@ export const landing = {
     painIntro: '点开看三维动画，比一比哪种最像你的痛。',
     nearbyTitle: '常和它一起出现的情况',
     nearbyIntro: (symptom: string) => `这些病除了${symptom}，还常有下面这些情况，出现得多的在前。`,
-    emergencyTitle: '什么时候要马上去急诊',
+    emergencyTitle: `任何一条都要马上处理。疑似心梗、卒中、肺栓塞或主动脉夹层，立即拨打 ${care.emergencyNumber}。`,
     emergencyEmpty: (symptom: string) =>
       `本站收录的这几种病没有列出要立刻拨打 ${care.emergencyNumber} 的信号。如果${symptom}突然变得很重，或者你觉得不对劲，仍然可以直接去急诊。`,
     departmentsTitle: '挂什么科',
@@ -59,7 +59,7 @@ export const landing = {
     departmentsOne: (names: readonly string[]) => `${list(names)}通常按这个顺序挂号`,
     ctaTitle: '在症状查询里继续缩小范围',
     ctaNote: '加上痛起来的样子和别的不舒服，看哪种病更像',
-    soonTitle: '出现这些，当天或第二天看医生',
+    soonTitle: '出现这些，尽快就医',
     safetySources: '急诊信号里没有标病名的几条，说的是本站还没有收录的病，依据：',
   },
   department: {
@@ -67,7 +67,7 @@ export const landing = {
       first: '先挂这个科',
       'after-emergency': '急诊处理后的专科',
       alternative: '也可以挂',
-      'when-severe': '痛得厉害时来急诊',
+      'when-severe': '出现急症信号时去急诊',
     },
     ledeOne: (total: number, names: readonly string[], department: string) =>
       `本站收录的 ${total} 种常见病里，只有${list(names)}写明要挂${department}。别的病也可能在这个科看，本站还没有收录。`,
@@ -76,8 +76,8 @@ export const landing = {
     order: (departments: readonly string[]) => `挂号顺序：${departments.join(' → ')}`,
     diseasesTitle: (department: string) => `${department}常看的病`,
     examsTitle: '常做的检查',
-    emergencyTitle: `出现这些，马上拨打 ${care.emergencyNumber}`,
-    skipClinicTitle: '出现这些，别等门诊，直接去急诊',
+    emergencyTitle: `任何一条都要马上处理。疑似心梗、卒中、肺栓塞或主动脉夹层，立即拨打 ${care.emergencyNumber}。`,
+    skipClinicTitle: `任何一条都要马上处理。疑似心梗、卒中、肺栓塞或主动脉夹层，立即拨打 ${care.emergencyNumber}。`,
     emergencyEmpty: `这些病在本站没有列出要立刻拨打 ${care.emergencyNumber} 的信号。症状突然加重，或者你觉得不对劲，仍然可以直接去急诊。`,
     alongsideTitle: '这些病也常在这些科看',
     emergencyLink: '急诊科看什么病',
@@ -90,11 +90,11 @@ export const landing = {
     },
     noninvasive: {
       label: '不进入身体',
-      text: '不用把器械放进身体里。抽血、贴电极、在皮肤上涂凝胶都不算。',
+      text: '通常不用把器械伸入身体深处。抽血或注射造影剂仍需扎针。',
     },
     radiation: {
-      label: '有少量辐射',
-      text: '会接受少量射线。怀孕或可能怀孕，检查前先告诉医生。',
+      label: '有电离辐射',
+      text: '会接触电离辐射，剂量因检查而异。怀孕或可能怀孕，检查前先告诉医生。',
     },
     noRadiation: {
       label: '没有辐射',
@@ -104,13 +104,13 @@ export const landing = {
       `本站收录的 ${total} 种常见病里，只有${list(names)}把它列为常做的检查。它也用来查别的病，本站还没有收录。`,
     coverageMany: (total: number, n: number, firsts: number) =>
       `本站收录的 ${total} 种常见病里，有 ${n} 种常做这项检查${firsts ? `，其中 ${firsts} 种通常先做它` : ''}。`,
-    first: '通常先做这项',
+    first: '常较早考虑这项检查',
     others: (names: readonly string[]) => `同一种病还常做：${list(names) || '无'}`,
     alongsideMeta: (names: readonly string[]) => `查${list(names)}时一起做`,
     diseasesTitle: '用来查哪些病',
     symptomsIntro: '有这些情况、医生怀疑上面的病时，可能会开这项检查。',
     departmentsTitle: '在哪些科开',
-    departmentsNote: '按会开这项检查的病的多少排',
+    departmentsNote: '这些科室与所列疾病有关。做检查的地点按医院指引。',
     alongsideTitle: '常和它一起做的检查',
   },
 };

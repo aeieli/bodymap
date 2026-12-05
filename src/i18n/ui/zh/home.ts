@@ -21,7 +21,7 @@ export const home = {
   painCount: (n: number) => `${n} 个术语 →`,
   vitalsLede: '血压高了会有什么感觉？手表能发现吗？',
   /** A reading outside the normal range and what it can feel like. */
-  offReading: (label: string, feelings: readonly string[]) => `${label}：${feelings.join('、')}。`,
-  device: (name: string, direct: boolean) => `${name}：${direct ? '直接测' : '只提示，不出数值'}`,
-  emergencyHeading: `这些情况别查了，直接去急诊或拨打 ${care.emergencyNumber}`,
+  offReading: (label: string, feelings: readonly string[]) => `${label}：可能出现${feelings.join('、')}。`,
+  device: (name: string, direct: boolean) => `${name}：${direct ? '直接测' : '供参考'}`,
+  emergencyHeading: `出现以下任何一条，立即拨打 ${care.emergencyNumber}，不要自己开车`,
 };

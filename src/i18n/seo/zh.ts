@@ -9,6 +9,7 @@ import type { SeoCopy } from './types';
 
 const LIMITS = LOCALES.zh;
 const DEPARTMENTS = terms.departments;
+const callNow = `立即拨打 ${careProfile.emergencyNumber}。`;
 const describe = (leads: readonly string[], ...details: readonly (readonly string[])[]) => descriptionFrom('zh', leads, ...details);
 const fits = (candidates: readonly string[], fallback: string) =>
   candidates.find((c) => len(c) <= LIMITS.titleMax) ?? fallback;
@@ -22,7 +23,7 @@ function painPhrase(symptom: string, pain: string): string | null {
 
 function diseaseTitle(disease: Disease, symptoms: ReadonlyMap<string, Symptom>, painTypes: ReadonlyMap<string, PainType>): string {
   const base = shortName(disease.name);
-  const name = fits([disease.name, aliasName(disease.name) ?? base], base);
+  const name = disease.id === 'kidney-stone' ? '肾结石（肾绞痛）' : fits([disease.name, aliasName(disease.name) ?? base], base);
   const symptom = shortName(symptoms.get(disease.symptoms[0]!.symptom)!.name);
   const pain = disease.pain[0] ? painPhrase(symptom, painTypes.get(disease.pain[0].painType)!.plain.short) : null;
   const tail = '，挂什么科、做什么检查';
@@ -41,17 +42,20 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   const examNames = disease.exams.slice(0, 3).map((id) => exams.get(id)!.name);
   const facts = disease.signs.map((sign) => `${sign.split('。')[0]}。`);
   const emergency = disease.urgency === 'emergency';
-  const emergencyAction = disease.id === 'subarachnoid-haemorrhage'
-    ? `怀疑脑卒中（包括蛛网膜下腔出血）时，请立即拨打 ${careProfile.emergencyNumber}。`
-    : `怀疑${name}时，请立即拨打 ${careProfile.emergencyNumber}。`;
+  const first = disease.careRoute.first;
+  const timeframe = disease.careRoute.timeframe;
+  const emergencyAction = 'service' in first && first.service === 'ambulance'
+    ? `怀疑${name}时，${callNow}不要自己开车。`
+    : timeframe ?? `怀疑${name}时，立即去医院急诊。`;
+  const careLead = emergency ? emergencyAction : timeframe ?? '';
   const lead = `${name}常见的症状有${signs.join('、')}。`;
   const tests = examNames.length ? [`常用检查包括${examNames.join('、')}。`, `常用检查包括${examNames[0]}。`] : [];
   return describe(
-    [emergency ? `${emergencyAction}${lead}` : lead],
+    [`${careLead}${lead}`, `${careLead}${name}的常见症状和就医提示。`],
     facts,
     tests,
     emergency ? [] : [`就诊可挂${departments}。`],
-    [disease.redFlags.length ? `页面列出需要立即拨打 ${careProfile.emergencyNumber} 的危险信号。` : '页面列出了需要尽快就医的症状。'],
+    [disease.redFlags.length ? '页面列出需要立即求助的危险信号。' : '页面列出了需要尽快就医的症状。'],
     ['还可以在三维人体上查看症状可能出现的位置。'],
     examNames.length ? [] : ['每个症状链接都可以打开，了解这种不适还可能和哪些疾病有关。'],
   );
@@ -90,10 +94,14 @@ function vitalTitle(vital: Vital): string {
 function vitalDescription(vital: Vital): string {
   const leads: Partial<Record<string, string>> = {
     'heart-rhythm': '了解房颤发作时可能有哪些症状，以及家用设备如何帮助发现心律不齐。',
+    'respiratory-rate': `服用阿片类止痛药或喝酒后呼吸变慢、变弱或叫不醒，或怀疑一氧化碳中毒，${callNow}页面说明静息呼吸次数怎样数、什么时候需要就医。`,
     'sleep-breathing': '了解睡眠呼吸暂停如何划分严重程度，以及夜间和白天可能出现哪些症状。',
+    spo2: `嘴唇发青、突然气短或胸痛，${callNow}血氧读数正常也一样。页面介绍指夹式血氧仪的读数如何解读，以及哪些情况需要就医。`,
   };
   const lead = vital.seo?.lead ?? leads[vital.id] ?? `了解${vital.name}的正常范围，以及数值偏高或偏低时可能出现的症状。`;
-  const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly).map((d) => d.name))].slice(0, 2);
+  const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly && (
+    d.name !== 'Apple Watch' || (vital.id !== 'respiratory-rate' && vital.id !== 'spo2')
+  )).map((d) => d.name))].slice(0, 2);
   return describe(
     [lead],
     devices.length ? [`能直接测的有${devices.join('、')}。`] : [],
@@ -104,6 +112,24 @@ function vitalDescription(vital: Vital): string {
 
 const names = (diseases: readonly Disease[], n: number) => diseases.slice(0, n).map((d) => shortName(d.name)).join('、');
 const more = (diseases: readonly Disease[], shown: number) => (diseases.length > shown ? `等 ${diseases.length} 种病` : '');
+const PELVIC_PAIN_ACTION = `可能怀孕时一侧下腹痛，或一侧下腹突然剧痛，立即去医院急诊。可能怀孕且突然剧痛、头晕或晕倒，${callNow}`;
+const SYMPTOM_ACTIONS: Partial<Record<string, string>> = {
+  'chest-tightness': `新出现胸闷或胸口压迫感，即使不太痛、时有时无，${callNow}不要自己开车。`,
+  'shortness-of-breath': `突然气短或呼吸困难，${callNow}不要自己开车。`,
+  'facial-droop': `一侧脸突然歪斜或下垂，哪怕还能笑，${callNow}`,
+  'slurred-speech': `突然说话含糊或听不懂话，${callNow}`,
+  'blurred-vision': `突然看不清、看不见或重影，${callNow}眼前新出现闪光或像有帘子挡住视线，立即去医院眼科急诊。`,
+  'hearing-loss': '听力突然明显下降，哪怕像耳朵堵住，也要当天到耳鼻喉科急诊。',
+  'headache': `头痛突然发作并很快痛到极点，即使已经减轻，${callNow}`,
+  'numbness': `一侧身体突然发麻，${callNow}`,
+  'weakness': `一侧手臂或腿突然没力气，${callNow}`,
+  'confusion': `突然糊涂或叫不醒，${callNow}`,
+  'bladder-bowel-control': '新出现尿不出、大小便失控或外阴、肛门周围发麻，尤其伴腰背痛时，立即去医院急诊。',
+  'rlq-pain': PELVIC_PAIN_ACTION,
+  'llq-pain': PELVIC_PAIN_ACTION,
+  'lower-abdominal-pain': PELVIC_PAIN_ACTION,
+  'menstrual-pain': PELVIC_PAIN_ACTION,
+};
 
 function symptomHeading(symptom: Symptom): string {
   return `${symptom.name}是怎么回事`;
@@ -117,25 +143,31 @@ function symptomTitle(symptom: Symptom): string {
 // Departments and exams come from the related diseases, not from the symptom, so the description names departments
 // (where the diseases are seen) but leaves exams to the page, which says which disease each exam is for.
 function symptomDescription(symptom: Symptom, diseases: readonly Disease[], departments: readonly DepartmentId[]): string {
+  if (symptom.id === 'chest-pain') {
+    return `胸痛突然发作或一直不缓解，请立即拨打 ${careProfile.emergencyNumber}。新发胸口压迫感也应立即拨打，不要自己开车。胸痛可能是肺栓塞、心梗或主动脉夹层引起的。页面列出了其他危险信号和常做的检查。`;
+  }
   if (symptom.id === 'urine-change') {
-    return '尿里带血可能和肾结石有关，急性病毒性肝炎可使尿色像浓茶，尿浑浊也可见于尿路感染。这里介绍各自还会有哪些症状，以及就诊时医生可能安排哪些检查。';
+    return '尿里带血，同时腰腹剧痛、发热或尿不出，立即去医院急诊。尿里带血可能和肾结石有关，急性病毒性肝炎可使尿色像浓茶，尿浑浊也可见于尿路感染。页面介绍相关症状和检查。';
   }
   if (symptom.id === 'gi-bleeding') {
-    return '消化性溃疡出血时可能出现呕血或黑便，出现其中一种就要立即去急诊。憩室炎也可能引起肛门出血或大便带血，页面介绍这些情况还会伴随哪些症状，以及医生可能安排的检查。';
-  }
-  if (symptom.id === 'chest-pain') {
-    return `胸痛可能是肺栓塞、心梗或主动脉夹层引起的。胸痛突然发作或一直不缓解，请立即拨打 ${careProfile.emergencyNumber}。页面还列出了需要马上就医的其他危险信号，以及医生可能安排的检查。`;
+    return `呕血、柏油样黑便或大量便血，立即去医院急诊。出血不止、头晕欲倒或晕倒，${callNow}页面介绍消化性溃疡、憩室炎等可能的原因，以及医生可能安排的检查。`;
   }
   const cause = diseases.length === 1
     ? `${symptom.name}在本站收录的常见病里主要见于${names(diseases, 1)}。`
     : `${symptom.name}可能和${names(diseases, 3)}${more(diseases, 3)}有关。`;
   const leading = diseases[0]!;
+  const symptomAction = SYMPTOM_ACTIONS[symptom.id];
+  if (symptomAction) {
+    return describe([`${symptomAction}这里介绍${symptom.name}的常见原因和就医提示。`],
+      ['页面也列出了可能伴随的其他不适和医生可能安排的检查。'],
+      ['可以对照相关疾病的表现，了解哪些情况需要马上求助。']);
+  }
   if (leading.urgency === 'emergency') {
-    const action = symptom.id === 'slurred-speech'
-      ? `突然说话含糊时，请立即拨打 ${careProfile.emergencyNumber}。`
-      : diseases.slice(0, 3).filter((d) => d.urgency === 'emergency').length > 1
+    const emergencyCauses = diseases.slice(0, 3).filter((d) => d.urgency === 'emergency');
+    const ambulance = emergencyCauses.some(({ careRoute: { first } }) => 'service' in first && first.service === 'ambulance');
+    const action = ambulance || emergencyCauses.length > 1
       ? `出现这种症状时，如有任何危险信号，请立即拨打 ${careProfile.emergencyNumber}。`
-      : `怀疑${shortName(leading.name)}时，请立即拨打 ${careProfile.emergencyNumber}。`;
+      : '如有页面列出的危险信号，立即去医院急诊。';
     return describe([`${cause}${action}`],
       ['页面列出了需要急救的危险信号。'], ['还有医生可能安排的检查，以及症状可能出现的位置。']);
   }
@@ -157,8 +189,10 @@ function departmentDescription(id: DepartmentId, diseases: readonly Disease[], s
   const what =
     diseases.length === 1 ? `这份${name}指南主要介绍${names(diseases, 1)}。` : `${name}常看${names(diseases, 4)}${more(diseases, 4)}。`;
   const who = `这些病常见${symptoms.slice(0, 3).map((s) => s.name).join('、')}，常做${exams.slice(0, 3).map((e) => e.name).join('、')}。`;
-  const instead = id === 'emergency' ? `也列出哪些情况要马上拨打 ${careProfile.emergencyNumber}。` : '也写明哪些情况别等门诊、直接去急诊。';
-  return describe([what], [who], [instead], ['每种病都有详细介绍，包括哪些症状值得尽快就医。']);
+  const instead = diseases.some(({ careRoute: { first } }) => 'service' in first && first.service === 'ambulance')
+    ? `疑似心梗、卒中、肺栓塞或主动脉夹层，${callNow}`
+    : '也列出哪些情况要立即拨打急救电话或到医院急诊。';
+  return describe([what], [instead], [who], ['每种病都有详细介绍，包括哪些症状值得尽快就医。']);
 }
 
 function examHeading(exam: Exam): string {
@@ -172,11 +206,12 @@ function examTitle(exam: Exam): string {
 }
 
 // Only diseases name an exam, so the description says which diseases it is for and never ties it to a symptom.
-function examDescription(exam: Exam, diseases: readonly Disease[], departments: readonly DepartmentId[]): string {
+function examDescription(exam: Exam, diseases: readonly Disease[]): string {
   const plain = exam.plain.endsWith('。') ? exam.plain : `${exam.plain}。`;
   const used = diseases.length === 1 ? `本站收录的病里，主要用于查${names(diseases, 1)}。` : `常用于查${names(diseases, 3)}${more(diseases, 3)}。`;
-  const where = `多在${departments.slice(0, 2).map((d) => DEPARTMENTS[d]).join('或')}开这项检查。`;
-  return describe([`${exam.name}：${plain}`, `了解${exam.name}怎么做、能查什么。`], [used], [where], [exam.radiation ? '这项检查会用到电离辐射。' : '这项检查不使用电离辐射。'], ['页面也列出了医生可能搭配安排的检查。']);
+  return describe([`${exam.name}：${plain}`, `了解${exam.name}怎么做、能查什么。`], [used],
+    [exam.radiation ? '这项检查会用到电离辐射。' : '这项检查不使用电离辐射。'],
+    ['医生会结合症状和其他检查结果一起判断。'], ['页面也列出了医生可能搭配安排的检查。']);
 }
 
 export const zh: SeoCopy = {

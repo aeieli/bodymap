@@ -9,7 +9,7 @@ export const vital = {
   /** The everyday unit, without the formula some units carry after a semicolon. */
   shortUnit: (unit: string) => unit.split('；')[0]!,
   measuresDirectly: (devices: string) => `直接测：${devices}`,
-  hintOnly: (devices: string) => `只提示：${devices}`,
+  hintOnly: (devices: string) => `供参考：${devices}`,
   index: {
     title: '身体数值：血压、心率、血氧多少算正常',
     description:
@@ -29,7 +29,7 @@ export const vital = {
     reading: '读数',
     caution: '要注意',
     direct: '直接测',
-    hint: '只提示',
+    hint: '供参考',
     notes: '还要知道',
     related: '和它有关的病',
     viewerLabel: (name: string) => `三维人体：${name}在所选分段时感觉出现的部位`,
@@ -37,12 +37,12 @@ export const vital = {
     nothingFelt: '这个范围通常没有感觉',
     /** The blood pressure page's own check: two numbers in, the band they fall in out. */
     check: {
-      heading: '查查你的血压',
+      heading: '按非孕成年人诊室标准查血压',
       top: '高压（收缩压）',
       bottom: '低压（舒张压）',
       /** {reading} is like 150/95, {band} a band label. */
-      result: '{reading} 属于：{band}',
-      split: '两个数落在不同档时，按高的那一档算。',
+      result: '{reading}（诊室分级）：{band}。新发胸痛、呼吸困难、昏厥或卒中信号，立即拨打 120。怀孕或产后高压达到 160 或低压达到 110，立即联系产科急诊。',
+      split: '两个数落在不同档时，按高的一档算。高压低于 90 或低压低于 60，有不适也要就医。家庭血压平均值另有界值。',
       invalid: '请再看一下读数：填整数，高压 60–300，低压 30–200，高压比低压大。',
     },
   },

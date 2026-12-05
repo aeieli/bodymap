@@ -1,4 +1,7 @@
 import care from '../../../content/i18n/zh/care.json' with { type: 'json' };
+
+const emergencyAction = `突然胸痛或胸口压迫感、呼吸困难、晕倒、卒中信号（如突然脸歪或说话不清），或头部、胸部或背部突然剧痛，任何一项都要立即拨打 ${care.emergencyNumber}，不要自己开车。`;
+
 // The four-step finder at /find/. `client` reaches the page script as JSON: plain strings and {slot} templates only.
 export const finder = {
   title: '按症状查病：哪里痛、怎么痛，可能是什么病',
@@ -14,7 +17,7 @@ export const finder = {
   /** Read after 修改 / 查看 by screen readers: which step the button opens. */
   editWhich: (step: string) => `：${step}`,
   region: {
-    lede: '在人体上点一下不舒服的地方，可以转动、换正面背面；也可以直接选部位名称。',
+    lede: `${emergencyAction}也可以在人体上点选或按部位名称查看其他不适。`,
     viewerLabel: '三维人体模型，点一下选择不舒服的部位',
     browse: '换个部位',
     diseases: '可能有关的病',
@@ -25,7 +28,7 @@ export const finder = {
     term: (name: string) => `医生会叫它“${name}”`,
   },
   course: {
-    lede: '三个问题，答不上来的选“说不清”。',
+    lede: `${emergencyAction}不用等填完，也不用先给疼痛打分。其他情况答不上来时可选“说不清”。`,
     level: '有多痛？',
     onset: '怎么开始的？',
     duration: '痛了多久？',
@@ -38,7 +41,7 @@ export const finder = {
   results: {
     heading: '可能和这些有关',
     order: '按和你的描述的符合程度排序 · 仅供了解，不是诊断',
-    alarm: `如果痛得剧烈、持续不缓解，或者出冷汗、晕倒、呼吸困难，不用往下看，直接去急诊或拨打 ${care.emergencyNumber}。`,
+    alarm: `${emergencyAction}胸口不适伴冷汗也要立即拨打。其他持续剧痛立即去医院急诊。`,
     restartRegion: '从部位重新选',
     departments: '挂号科室',
     exams: '常做检查',
@@ -69,11 +72,11 @@ export const finder = {
     onsetShort: { sudden: '突然开始', hours: '几小时里加重', gradual: '慢慢出现' },
     courseJoin: ' · ',
     /** The emergency notice for sudden pain of 7 or more; {area} is one of urgentArea. */
-    urgentTitle: '这可能需要马上处理',
+    urgentTitle: `头、胸或背部突然剧痛立即拨打 ${care.emergencyNumber}，突然剧烈腹痛立即去医院急诊`,
     urgentArea: { head: '头和脖子', chest: '胸口', back: '背和腰', belly: '肚子' },
-    urgentAt: '{area}突然开始、7 分以上的痛，可能是下面这些病，需要尽快排除：',
-    urgentAnywhere: '突然开始、7 分以上的痛，可能是下面这些病，需要尽快排除：',
-    urgentAction: care.copy.urgentAction.replace('{emergencyNumber}', care.emergencyNumber),
+    urgentAt: '{area}突然剧痛时，医生可能需要立即排查这些病：',
+    urgentAnywhere: '突然剧痛时，医生可能需要立即排查这些病：',
+    urgentAction: `${emergencyAction}突然剧烈腹痛，立即去医院急诊。无法安全到达时，立即拨打 ${care.emergencyNumber}。`,
     /** Added to the notice on the question step. */
     urgentNoWait: '不用先做完这里的步骤。',
     painJoin: '；',
@@ -90,7 +93,7 @@ export const finder = {
     symptomNote: '常见的伴随情况，可以多选。',
     symptomNoteAt: '{name}不舒服时常一起出现的情况，可以多选。',
     matches: '符合你选的 {n} 项',
-    noMatch: '这里收录的是家庭常见病，你选的组合不在其中。少选几项再看看；不舒服持续或加重，请去看医生。',
+    noMatch: `${emergencyAction}本站没找到符合的病。其他不适持续或加重，请就医。`,
     noPicks: '你没有选部位、痛法或其他情况，还没法缩小范围。从部位开始选一下吧。',
     modelMismatch: '你选的这些情况和当前人体模型不符：{symptoms}。可以回到第一步切换模型。',
     changeModel: '切换人体模型',
