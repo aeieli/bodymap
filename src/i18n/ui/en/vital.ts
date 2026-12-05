@@ -19,6 +19,7 @@ export const vital: Dict['vital'] = {
     bandTitle: (label, range) => `${label}: ${range}`,
     bandHidden: (label, severity) => `${label} (${lower(severity)})`,
   },
+  unclassified: 'This reading ({reading}) is outside what this guideline classifies. Contact a doctor if you feel dizzy, faint or feel unwell. Call {emergencyNumber} for emergency signs.',
   page: {
     unit: (unit) => {
       const [primary, secondary] = unit.split(' / ');
@@ -31,6 +32,7 @@ export const vital: Dict['vital'] = {
     feature: 'What it does',
     reading: 'Reading',
     caution: 'Keep in mind',
+    estimate: 'Estimated reading',
     direct: 'Measures it',
     hint: 'Hint only',
     notes: 'Also good to know',

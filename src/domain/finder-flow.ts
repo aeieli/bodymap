@@ -26,6 +26,7 @@ export type FlowAction =
   | { type: 'showResults' }
   | { type: 'togglePain'; id: string }
   | { type: 'toggleSymptom'; id: string }
+  | { type: 'setEmergencySign'; marked: boolean }
   /** null is 说不清 (cannot say). */
   | { type: 'setLevel'; level: number | null }
   /** Picking the chosen onset or duration again takes it back, as null (说不清) does. */
@@ -57,7 +58,7 @@ export function isStep(value: string | null): value is Step {
  * or the home page) open on the results with every step done; nothing opens step 1.
  */
 export function initialFlow(query: FinderQuery, step: Step | null = null): FlowState {
-  const picked = query.region !== null || query.painTypes.length > 0 || query.symptoms.length > 0;
+  const picked = hasPicks(query);
   const opening: Step = step ?? (picked ? 'results' : 'region');
   return { ...query, step: opening, furthest: picked && !step ? 'results' : opening, regionList: query.region ? 'closed' : 'open' };
 }
@@ -85,6 +86,10 @@ export function flowReducer(state: FlowState, action: FlowAction): FlowState {
       return { ...state, step: 'results', furthest: 'results' };
     case 'togglePain':
       return { ...state, painTypes: toggle(state.painTypes, action.id) };
+    case 'setEmergencySign': {
+      const { emergencySign, ...rest } = state;
+      return action.marked ? { ...rest, emergencySign: true } : rest;
+    }
     case 'toggleSymptom':
       return { ...state, symptoms: toggle(state.symptoms, action.id) };
     case 'setLevel':
@@ -100,7 +105,7 @@ export function flowReducer(state: FlowState, action: FlowAction): FlowState {
         region: (s) => ({ ...s, region: EMPTY_QUERY.region }),
         pain: (s) => ({ ...s, painTypes: [] }),
         course: (s) => answer(answer(answer(s, 'level', null), 'onset', null), 'duration', null),
-        symptoms: (s) => ({ ...s, symptoms: [] }),
+        symptoms: ({ emergencySign, ...s }) => ({ ...s, symptoms: [] }),
         results: (s) => s,
       };
       return advance(cleared[state.step](state));
@@ -116,5 +121,5 @@ export function stepStatus(state: FlowState, step: Step): StepStatus {
 }
 
 export function hasPicks(state: FinderQuery): boolean {
-  return state.region !== null || state.painTypes.length > 0 || state.symptoms.length > 0;
+  return Boolean(state.emergencySign) || state.region !== null || state.painTypes.length > 0 || state.symptoms.length > 0;
 }

@@ -36,7 +36,7 @@ describe('departmentRole', () => {
   it('reads the order a disease lists departments in', () => {
     expect(departmentRole(disease('appendicitis'), 'emergency')).toBe('first');
     expect(departmentRole(disease('appendicitis'), 'general-surgery')).toBe('after-emergency');
-    expect(departmentRole(disease('gallstones-cholecystitis'), 'gastroenterology')).toBe('alternative');
+    expect(departmentRole(disease('gallstones-cholecystitis'), 'gastroenterology')).toBe('after-emergency');
     expect(departmentRole(disease('kidney-stone'), 'emergency')).toBe('when-severe');
   });
 });

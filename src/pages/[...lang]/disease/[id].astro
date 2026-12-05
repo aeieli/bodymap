@@ -60,6 +60,10 @@ const related = diseases
   .sort((a, b) => b.shared - a.shared)
   .slice(0, 3)
   .map((x) => x.d);
+const firstContact = disease.careRoute.first;
+const warning = 'service' in firstContact && care.services[firstContact.service]?.number === 'emergency'
+  ? c.ambulanceWarning.replace('{emergencyNumber}', care.emergencyNumber)
+  : c.redFlags;
 const [start, ...following] = disease.care.steps;
 const careGroups = disease.care.distinctRoles ? [
   { label: care.labels.start, steps: [start!] },
@@ -174,7 +178,7 @@ const about = medicalCondition(
       {
         disease.redFlags.length > 0 && (
           <div class="flags">
-            <h2>{c.redFlags}</h2>
+            <h2>{warning}</h2>
             <ul>
               {disease.redFlags.map((f) => (
                 <li>{f}</li>
@@ -249,12 +253,14 @@ const about = medicalCondition(
             <h2>{c.devices}</h2>
             <div class="devices">
               {ownVitals.map((v) => {
-                const direct = v.devices.filter((d) => d.measuresDirectly);
-                const flags = v.devices.filter((d) => !d.measuresDirectly);
+                const estimates = [...new Set(v.devices.filter((d) => d.measurement === 'estimate').map((d) => d.name))];
+                const direct = v.devices.filter((d) => d.measurement === 'direct');
+                const flags = v.devices.filter((d) => d.measurement === 'alert');
                 return (
                   <a class="device" href={localePath(locale, `/vital/${v.id}/`)}>
                     <span class="device-name">{v.name}</span>
                     {direct.length > 0 && <span class="device-line">{c.measuresDirectly(t.vital.list([...new Set(direct.map((d) => d.name))]))}</span>}
+                    {estimates.map((name) => <span class="device-line muted">{t.home.device(name, 'estimate')}</span>)}
                     {flags.length > 0 && <span class="device-line muted">{c.hintsOnly(t.vital.list([...new Set(flags.map((d) => d.name))]))}</span>}
                     <span class="device-go">{c.vitalBands}</span>
                   </a>

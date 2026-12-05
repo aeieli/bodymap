@@ -16,6 +16,7 @@ export const vital: Dict['vital'] = {
     bandTitle: (label, range) => `${label}：${range}`,
     bandHidden: (label, severity) => `${label}（${severity}）`,
   },
+  unclassified: 'この指針では今回の測定値（{reading}）を分類できません。めまい、失神、体調不良があれば医師に相談してください。緊急の症状があれば{emergencyNumber}番に電話してください。',
   page: {
     unit: (unit) => `単位：${unit}`,
     bands: '数値の区分と、各区分でみられることがある症状',
@@ -25,6 +26,7 @@ export const vital: Dict['vital'] = {
     feature: 'できること',
     reading: '測定内容',
     caution: '注意点',
+    estimate: '推定値',
     direct: '直接測定',
     hint: '参考情報のみ',
     notes: '知っておきたいポイント',

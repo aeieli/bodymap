@@ -182,7 +182,7 @@ const signs = emergencySigns.flatMap(([id, i]) => {
               )}
               <span class="reading-devices">
                 {devices.map((d) => (
-                  <span class="tag">{t.home.device(d.name, d.measuresDirectly)}</span>
+                  <span class="tag">{t.home.device(d.name, d.measurement)}</span>
                 ))}
               </span>
             </a>

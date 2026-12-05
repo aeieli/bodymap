@@ -25,6 +25,7 @@ export const disease: Dict['disease'] = {
   departments: 'Anlaufstellen',
   severePain: (department) => `Bei starken Schmerzen: ${department}`,
   exams: 'Übliche Untersuchungen',
+  ambulanceWarning: 'Rufen Sie bei einem dieser Warnzeichen sofort {emergencyNumber} an',
   redFlags: 'Wann Sie sofort den Notruf 112 wählen oder in die Notaufnahme müssen',
   seeDoctorSoon: 'Lassen Sie diese Anzeichen rasch ärztlich abklären. Wenn es außerhalb der Sprechzeiten nicht warten kann, wählen Sie 116117.',
   related: 'Andere Erkrankungen an dieser Körperstelle',

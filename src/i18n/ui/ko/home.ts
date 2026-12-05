@@ -21,6 +21,6 @@ export const home: Dict['home'] = {
   painCount: (n) => `통증 표현 ${n}가지 모두 보기 →`,
   vitalsLede: '혈압이 높으면 어떤 느낌이 들까요? 스마트워치로 알 수 있을까요?',
   offReading: (label, feelings) => `${label}: ${joinComma(feelings)}.`,
-  device: (name, direct) => `${name}: ${direct ? '직접 측정 가능' : '추정값 또는 알림 등 참고용'}`,
+  device: (name, measurement) => `${name}: ${measurement === 'estimate' ? '추정값' : measurement === 'direct' ? '직접 측정 가능' : '추정값 또는 알림 등 참고용'}`,
   emergencyHeading: `찾아보지 말고 지금 바로 ${care.emergencyNumber}에 신고하거나 응급실로 가세요`,
 };

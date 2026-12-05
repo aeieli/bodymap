@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { CHAPTER_IDS } from './chapters';
 import { DEPARTMENT_IDS } from './departments';
-import { parseContent } from './schema';
+import { parseContent, VitalSchema } from './schema';
 import { loadContent } from '../i18n/content';
 
 const painType = {
@@ -62,9 +62,15 @@ const vital = {
   notes: [],
   review: [],
   bands: [{ id: 'normal', label: '正常', range: '60–100', severity: 'normal', feelings: [], regions: ['wrist-hand-l'] }],
-  devices: [{ name: 'Apple Watch', feature: '心率', measuresDirectly: true, notes: '光学传感器' }],
+  devices: [{ name: 'Apple Watch', feature: '心率', measurement: 'direct', notes: '光学传感器' }],
   sources: [{ title: 'MedlinePlus: Pulse', url: 'https://medlineplus.gov/ency/article/003399.htm' }],
 };
+
+it.each([[true, 'direct'], [false, 'alert']] as const)('reads a legacy device row with measuresDirectly=%s', (measuresDirectly, measurement) => {
+  const row = { name: 'Device', feature: 'Feature', notes: 'Notes' };
+  const parsed = VitalSchema.parse({ ...vital, devices: [{ ...row, measuresDirectly }] });
+  expect(parsed.devices).toEqual([{ ...row, measurement }]);
+});
 
 const symptom = {
   id: 'leg-pain',

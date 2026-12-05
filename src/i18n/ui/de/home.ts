@@ -22,6 +22,6 @@ export const home: Dict['home'] = {
   painCount: (n) => `Alle ${n} Schmerzarten →`,
   vitalsLede: 'Spürt man hohen Blutdruck? Kann eine Smartwatch ihn erkennen?',
   offReading: (label, feelings) => `${label}: ${and.format(feelings)}.`,
-  device: (name, direct) => `${name}: ${direct ? 'misst den Wert direkt' : 'gibt nur Hinweise, ohne Messwert'}`,
+  device: (name, measurement) => `${name}: ${measurement === 'estimate' ? 'Geschätzter Wert' : measurement === 'direct' ? 'misst den Wert direkt' : 'gibt nur Hinweise, ohne Messwert'}`,
   emergencyHeading: `Rufen Sie bei diesen Warnzeichen sofort ${care.emergencyNumber} an. Schlagen Sie vorher nicht erst nach.`,
 };

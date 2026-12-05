@@ -61,6 +61,7 @@ export const landing: Dict['landing'] = {
     safetySources: 'Notfallzeichen ohne Erkrankungsnamen beziehen sich auf Ursachen, die hier noch fehlen. Quellen: ',
   },
   department: {
+    noConditions: 'Diesem Fachbereich ({department}) ist im Verzeichnis derzeit keine Erkrankung zugeordnet.',
     role: {
       first: 'Erste Anlaufstelle',
       'after-emergency': 'Fachabteilung nach der Notfallversorgung',

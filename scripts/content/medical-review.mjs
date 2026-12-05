@@ -46,7 +46,7 @@ function courseText({ severity: { min, max }, onset, duration }) {
 }
 
 function diseaseSection(disease, symptomZh, examZh, painTypeZh, care) {
-  const route = resolveCare(disease.careRoute, care);
+  const route = resolveCare(disease.careRoute, care, 'zh');
   return [
     `### ${disease.name}（\`${disease.id}\`）`,
     '',
@@ -129,12 +129,12 @@ function translationIntro(code, name) {
 }
 
 // en is the overlay of one language; doctorText its general pain-term advice; intro the heading lines.
-function englishSection({ painTypes, symptoms, exams, diseases, vitals }, en, doctorText = doctorEn, intro = ENGLISH_INTRO) {
+function englishSection({ painTypes, symptoms, exams, diseases, vitals }, en, doctorText = doctorEn, intro = ENGLISH_INTRO, locale = 'en') {
   const lines = [...intro];
   const symptomName = new Map(symptoms.map((s) => [s.id, en.symptoms[s.id].name]));
   for (const disease of diseases) {
     const o = en.diseases[disease.id];
-    const route = resolveCare(o.careRoute, en.care);
+    const route = resolveCare(o.careRoute, en.care, locale);
     lines.push(
       `### ${o.name} (\`${disease.id}\`)`,
       '',
@@ -268,7 +268,7 @@ export function readContent() {
 
 /** One language's checklist file, in the layout of the English section. */
 export function renderTranslationReview(content, overlay, { code, name, doctor: doctorText }) {
-  return `${englishSection(content, overlay, doctorText, translationIntro(code, name)).join('\n').trimEnd()}\n`;
+  return `${englishSection(content, overlay, doctorText, translationIntro(code, name), code).join('\n').trimEnd()}\n`;
 }
 
 /** The English overlay files, by collection. */

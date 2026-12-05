@@ -190,25 +190,25 @@
       {
         "name": "Tensiómetro electrónico de brazo",
         "feature": "Mide la tensión sistólica, la diastólica y el pulso.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Elija un tensiómetro de brazo validado y un manguito que se ajuste a su brazo. Si el aparato tiene más de 4 años, compruebe su precisión con el equipo sanitario o sustitúyalo."
       },
       {
         "name": "HUAWEI WATCH D2",
         "feature": "Mide la tensión en la muñeca con un manguito inflable integrado en la correa.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Huawei España lo indica para mayores de 18 años con una muñeca de 13 a 21 cm. Mida en reposo y con la postura que indican las instrucciones. Si tiene arritmia, arteriosclerosis, diabetes, preeclampsia o enfermedad renal, consulte antes de usarlo."
       },
       {
         "name": "Samsung Galaxy Watch",
         "feature": "La función de presión arterial de Samsung Health Monitor requiere un tensiómetro de brazo para calibrarse.",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Compruebe la compatibilidad y la disponibilidad para su reloj y país de compra. Samsung indica 3 tomas de brazo en 30 minutos para calibrarlo y repetir la calibración cada 28 días. Se necesita un teléfono Samsung Galaxy compatible con Android 12 o posterior."
       },
       {
         "name": "Apple Watch",
         "feature": "Notificaciones de hipertensión",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Disponible en España en modelos compatibles, excepto Apple Watch SE. Analiza datos de los últimos 30 días. Si recibe un aviso, registre la tensión con un tensiómetro de brazo durante 7 días y consulte en su centro de salud. Es para personas de 22 años o más que no están embarazadas y no tienen un diagnóstico de hipertensión. El reloj no da cifras de tensión."
       }
     ],
@@ -347,19 +347,19 @@
       {
         "name": "Tomar el pulso con los dedos",
         "feature": "Cuenta los latidos en la cara de la muñeca del lado del pulgar o a un lado del cuello.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Siéntese en silencio primero durante 10 minutos, luego cuente durante 1 minuto completo, o cuente durante 30 segundos y multiplique por 2. Cuando use el cuello, presione solo un lado a la vez."
       },
       {
         "name": "Apple Watch",
         "feature": "App Frecuencia Cardiaca y notificaciones de frecuencia cardiaca alta o baja",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Puede configurar los límites de pulso alto y bajo. La función requiere un Apple Watch Series 1 o posterior y tener 13 años o más. El modo de bajo consumo desactiva los avisos. Ante señales de infarto, llame al 112."
       },
       {
         "name": "Pulsioxímetro de dedo",
         "feature": "Muestra su pulso mientras mide el oxígeno en sangre.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "El número que muestra es el recuento de latidos del pulso."
       }
     ],
@@ -464,25 +464,25 @@
       {
         "name": "Apple Watch",
         "feature": "App ECG (electrocardiograma de una sola derivación)",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Apoye el brazo y toque la Digital Crown con un dedo de la otra mano durante 30 segundos. La app muestra ritmo sinusal, fibrilación auricular, frecuencia cardiaca alta o baja, o un resultado no concluyente. La versión 2 también indica si el registro es de mala calidad y comprueba la fibrilación auricular entre 50 y 150 lpm. Disponible en España a partir de los 22 años, en Series 4 o posterior y modelos Ultra. Si nota señales de alarma, llame al 112 aunque el resultado parezca normal."
       },
       {
         "name": "Apple Watch",
         "feature": "Notificaciones de ritmo irregular",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "El reloj busca de vez en cuando señales de un ritmo irregular compatible con fibrilación auricular. Está disponible en España a partir de los 22 años para quienes aún no tienen un diagnóstico de FA. Puede haber episodios sin aviso."
       },
       {
         "name": "Apple Watch",
         "feature": "Historial de fibrilación auricular",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Disponible en España para personas de 22 años o más con diagnóstico de FA. Muestra una estimación semanal del tiempo con signos de FA. Para obtenerla, lleve el reloj al menos 12 horas al día, 5 días a la semana. No avisa durante un episodio."
       },
       {
         "name": "Samsung Galaxy Watch",
         "feature": "ECG de Samsung Health Monitor",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Registra un electrocardiograma en modelos compatibles. Siga las instrucciones de Samsung España y consulte los resultados con su médico. Si tiene señales de alarma, llame al 112."
       }
     ],
@@ -588,13 +588,13 @@
       {
         "name": "Pulsioxímetro de dedo",
         "feature": "Estima la saturación de oxígeno y muestra el pulso.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Mantenga la mano caliente y quieta. Las uñas postizas, el esmalte, la piel oscura y la mala circulación pueden alterar la lectura."
       },
       {
         "name": "Apple Watch",
         "feature": "App Oxígeno en Sangre",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Necesita un Series 6 o posterior o cualquier Ultra (SE no es compatible) y tener 18 años o más. Para medir, apoye la muñeca con la pantalla hacia arriba y manténgala quieta durante unos 15 segundos. También mide en segundo plano mientras está quieto. Es posible que no obtenga una lectura cuando hay poco flujo sanguíneo en la piel (por ejemplo, en climas fríos), con algunos tatuajes, cuando se mueve o cuando su frecuencia cardíaca en reposo es superior a 150 lpm. Apple afirma que es para bienestar general y actividad física. Para decisiones médicas, use la medición que le indique su equipo sanitario. La app está disponible en España."
       }
     ],
@@ -713,19 +713,19 @@
       {
         "name": "Termómetro",
         "feature": "Permite comprobar la temperatura, por ejemplo en la axila.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Siga las instrucciones del termómetro y comunique dónde tomó la temperatura. En la UE se restringió la puesta en el mercado de los termómetros de mercurio para la fiebre."
       },
       {
         "name": "Apple Watch",
         "feature": "Temperatura de la muñeca",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "En Series 8 o posterior, modelos Ultra y SE 3, para personas de 14 años o más. Necesita unas 5 noches para establecer un valor de referencia. Muestra variaciones respecto a ese valor durante el sueño. Para saber si tiene fiebre, use un termómetro."
       },
       {
         "name": "Apple Watch",
         "feature": "App Constantes Vitales",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Tras dormir 7 noches con el reloj, la app compara las medidas nocturnas con sus valores habituales. Apple la ofrece para bienestar general. Si sospecha fiebre, use un termómetro."
       }
     ],
@@ -911,19 +911,19 @@
       {
         "name": "Glucómetro",
         "feature": "Mide la glucosa en una gota de sangre del dedo.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Compruebe qué unidad indica la pantalla y siga el plan de seguimiento acordado con su equipo sanitario."
       },
       {
         "name": "Sensor de glucosa (p. ej., FreeStyle Libre 3)",
         "feature": "Mide la glucosa en el líquido que hay bajo la piel.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Muestra cómo cambia la glucosa a lo largo del día. Si los síntomas y la cifra del sensor no coinciden, siga las instrucciones del dispositivo y de su equipo sanitario."
       },
       {
         "name": "Reloj o anillo inteligente",
         "feature": "Puede mostrar lecturas de un sensor compatible.",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Para medir la glucosa, use un glucómetro o un sensor específico. La FDA advierte contra confiar en relojes o anillos que dicen medirla por sí solos sin atravesar la piel."
       }
     ],
@@ -1051,13 +1051,13 @@
       {
         "name": "Apple Watch",
         "feature": "Frecuencia respiratoria durante el sueño",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Puede consultar la frecuencia respiratoria nocturna en la app Salud del iPhone. En caso de dificultad para respirar, busque ayuda sin esperar a una lectura del reloj. Es una función de bienestar general."
       },
       {
         "name": "Apple Watch",
         "feature": "App Constantes Vitales",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Compara sus medidas nocturnas con su rango habitual y avisa si varias se salen de él. Apple ofrece la app para bienestar general."
       }
     ],
@@ -1111,7 +1111,7 @@
       {
         "name": "Apple Watch",
         "feature": "VFC en la app Constantes Vitales",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "En Series 12 y Ultra 4, la app Constantes Vitales compara la variabilidad de día y de noche con sus valores habituales. Apple ofrece la app para bienestar general."
       }
     ],
@@ -1192,19 +1192,19 @@
       {
         "name": "Polisomnografía (PSG)",
         "feature": "Registra la respiración y otras funciones, como la actividad cerebral, durante el sueño.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "La unidad del sueño puede usarla para confirmar el diagnóstico y valorar otros trastornos del sueño."
       },
       {
         "name": "Poligrafía respiratoria",
         "feature": "Registra el flujo de aire, el esfuerzo respiratorio y la saturación de oxígeno.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "El equipo sanitario le dirá dónde hacer la prueba y cómo colocar los sensores. Las pruebas simplificadas en atención primaria se coordinan con una unidad del sueño."
       },
       {
         "name": "Apple Watch",
         "feature": "Notificaciones de apnea del sueño",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Disponible en España en modelos compatibles para mayores de 18 años sin diagnóstico previo. Duerma con el reloj al menos 10 noches en un periodo de 30 días. El reloj revisa los datos cada 30 días. Para confirmar la apnea del sueño, hace falta un estudio indicado por un profesional."
       }
     ],
@@ -1344,13 +1344,13 @@
       {
         "name": "Báscula",
         "feature": "Mide el peso corporal",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Divida su peso por su altura en metros al cuadrado para obtener su IMC."
       },
       {
         "name": "Cinta métrica",
         "feature": "Mide el tamaño de la cintura",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Mida recto alrededor de su cintura en la posición descrita anteriormente."
       }
     ],

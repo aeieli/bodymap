@@ -99,7 +99,7 @@ function vitalTitle(vital: Vital): string {
 function vitalDescription(vital: Vital): string {
   const name = shortName(vital.name);
   const lead = vital.seo?.lead ?? `${name} : quelles valeurs sont normales et que peut-on ressentir si elles sont trop hautes ou trop basses ?`;
-  const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly).map((d) => label(d.name)))];
+  const devices = [...new Set(vital.devices.filter((d) => d.measurement === 'direct').map((d) => label(d.name)))];
   return describe(
     [lead, `${name} : comment prendre cette mesure et interpréter le résultat ?`],
     examples(devices, 2).map((device) => `Appareils de mesure : ${device}.`),

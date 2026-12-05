@@ -149,7 +149,7 @@
 **就诊**
 
 - [ ] 紧急程度：可能要立即急诊
-- [ ] 挂号科室（按先后）：急诊科、心血管内科
+- [ ] 挂号科室（按先后）：急诊科、心血管内科 (院内接诊团队)
 - [ ] 常做检查（常先做的在前）：心电图、肌钙蛋白、心脏超声、冠状动脉造影
 
 **立即就医信号（拨打 120 或去急诊）**
@@ -245,7 +245,7 @@
 **就诊**
 
 - [ ] 紧急程度：可能要立即急诊
-- [ ] 挂号科室（按先后）：急诊科、血管外科
+- [ ] 挂号科室（按先后）：急诊科、血管外科 (院内接诊团队)
 - [ ] 常做检查（常先做的在前）：心电图、胸片、主动脉 CTA、心脏超声
 
 **立即就医信号（拨打 120 或去急诊）**
@@ -567,7 +567,7 @@
 **就诊**
 
 - [ ] 紧急程度：可能要立即急诊
-- [ ] 挂号科室（按先后）：急诊科、呼吸内科
+- [ ] 挂号科室（按先后）：急诊科、呼吸内科 (院内接诊团队)
 - [ ] 常做检查（常先做的在前）：D-二聚体、肺动脉 CTA、心电图、胸片、下肢静脉超声
 
 **立即就医信号（拨打 120 或去急诊）**
@@ -723,7 +723,7 @@
 **就诊**
 
 - [ ] 紧急程度：可能要立即急诊
-- [ ] 挂号科室（按先后）：急诊科、普外科
+- [ ] 挂号科室（按先后）：急诊科、普外科 (院内接诊团队)
 - [ ] 常做检查（常先做的在前）：医生查体、腹部超声、腹部 CT、血常规
 
 **立即就医信号（拨打 120 或去急诊）**
@@ -1139,7 +1139,7 @@
 **就诊**
 
 - [ ] 紧急程度：可能要立即急诊
-- [ ] 挂号科室（按先后）：急诊科、肝胆外科、消化内科
+- [ ] 挂号科室（按先后）：急诊科、肝胆外科 (院内接诊团队)、消化内科 (院内接诊团队)
 - [ ] 常做检查（常先做的在前）：腹部超声、血常规、血生化、腹部 CT
 
 **立即就医信号（拨打 120 或去急诊）**
@@ -1192,7 +1192,7 @@
 **就诊**
 
 - [ ] 紧急程度：可能要立即急诊
-- [ ] 挂号科室（按先后）：急诊科、消化内科、肝胆外科
+- [ ] 挂号科室（按先后）：急诊科、消化内科 (院内接诊团队)、肝胆外科 (院内接诊团队)
 - [ ] 常做检查（常先做的在前）：血淀粉酶和脂肪酶、腹部超声、腹部 CT、血常规、血生化
 
 **立即就医信号（拨打 120 或去急诊）**
@@ -1396,7 +1396,7 @@
 **就诊**
 
 - [ ] 紧急程度：可能要立即急诊
-- [ ] 挂号科室（按先后）：急诊科、泌尿外科
+- [ ] 挂号科室（按先后）：急诊科、泌尿外科 (院内接诊团队)
 - [ ] 常做检查（常先做的在前）：医生查体、阴囊超声
 
 **立即就医信号（拨打 120 或去急诊）**
@@ -2502,7 +2502,7 @@
 **就诊**
 
 - [ ] 紧急程度：可能要立即急诊
-- [ ] 挂号科室（按先后）：急诊科、神经内科
+- [ ] 挂号科室（按先后）：急诊科、神经内科 (院内接诊团队)
 - [ ] 常做检查（常先做的在前）：头颅 CT、头颅 MRI、血糖和糖化血红蛋白、心电图
 
 **立即就医信号（拨打 120 或去急诊）**
@@ -2796,7 +2796,7 @@
 **就诊**
 
 - [ ] 紧急程度：可能要立即急诊
-- [ ] 挂号科室（按先后）：急诊科、神经内科
+- [ ] 挂号科室（按先后）：急诊科、神经内科 (院内接诊团队)
 - [ ] 常做检查（常先做的在前）：头颅 CT、腰椎穿刺、头颈部 CTA
 
 **立即就医信号（拨打 120 或去急诊）**
@@ -3067,7 +3067,7 @@
 **就诊**
 
 - [ ] 紧急程度：可能要立即急诊
-- [ ] 挂号科室（按先后）：急诊科、普外科
+- [ ] 挂号科室（按先后）：急诊科、普外科 (院内接诊团队)
 - [ ] 常做检查（常先做的在前）：腹部超声、腹部 CT、血常规
 
 **立即就医信号（拨打 120 或去急诊）**
@@ -3304,7 +3304,7 @@
 **就诊**
 
 - [ ] 紧急程度：可能要立即急诊
-- [ ] 挂号科室（按先后）：急诊科、眼科
+- [ ] 挂号科室（按先后）：急诊科、眼科 (院内接诊团队)
 - [ ] 常做检查（常先做的在前）：眼压测量、裂隙灯检查、房角镜检查
 
 **立即就医信号（拨打 120 或去急诊）**
@@ -4689,7 +4689,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Care**
 
 - [ ] Call 911 now. Do not drive
-- [ ] Ambulance (911) → Cardiology (By referral)
+- [ ] Ambulance (911) → Cardiology (Hospital team)
 
 **Tests in order**
 
@@ -4786,7 +4786,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Care**
 
 - [ ] Call 911 now. Do not drive
-- [ ] Ambulance (911) → Vascular surgery (By referral)
+- [ ] Ambulance (911) → Vascular surgery (Hospital team)
 
 **Tests in order**
 
@@ -5139,7 +5139,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Care**
 
 - [ ] Go to an emergency room now
-- [ ] Emergency department → General surgery (By referral)
+- [ ] Emergency department → General surgery (Hospital team)
 
 **Tests in order**
 
@@ -5183,7 +5183,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Care**
 
 - [ ] Go to an emergency room now
-- [ ] Emergency department → General surgery (By referral) → Gastroenterology (By referral)
+- [ ] Emergency department → General surgery (Hospital team) → Gastroenterology (Hospital team)
 
 **Tests in order**
 
@@ -5232,7 +5232,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Care**
 
 - [ ] Go to an emergency room now
-- [ ] Emergency department → Gastroenterology (By referral) → General surgery (By referral)
+- [ ] Emergency department → Gastroenterology (Hospital team) → General surgery (Hospital team)
 
 **Tests in order**
 
@@ -5942,7 +5942,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Care**
 
 - [ ] Call 911 now. Do not drive
-- [ ] Ambulance (911) → Neurology (By referral)
+- [ ] Ambulance (911) → Neurology (Hospital team)
 
 **Tests in order**
 
@@ -6488,7 +6488,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Care**
 
 - [ ] Go to an emergency room now
-- [ ] Emergency department → Ophthalmology (eyes) (By referral)
+- [ ] Emergency department → Ophthalmology (eyes) (Hospital team)
 
 **Tests in order**
 
@@ -6896,7 +6896,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Care**
 
 - [ ] Call 911 now. Do not drive
-- [ ] Ambulance (911) → Pulmonology (By referral) → Hematology (blood) (By referral)
+- [ ] Ambulance (911) → Pulmonology (Hospital team) → Hematology (blood) (Hospital team)
 
 **Tests in order**
 
@@ -7022,7 +7022,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Care**
 
 - [ ] Call 911 now. Do not drive
-- [ ] Ambulance (911) → Neurology (By referral)
+- [ ] Ambulance (911) → Neurology (Hospital team)
 
 **Tests in order**
 
@@ -7233,7 +7233,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Care**
 
 - [ ] Go to an emergency room now
-- [ ] Emergency department → General surgery (By referral)
+- [ ] Emergency department → General surgery (Hospital team)
 
 **Tests in order**
 
@@ -7430,7 +7430,7 @@ The English pages show the text below, written from the Chinese above and the En
 **Care**
 
 - [ ] Go to an emergency room now
-- [ ] Emergency department → Urology (By referral)
+- [ ] Emergency department → Urology (Hospital team)
 
 **Tests in order**
 

@@ -179,13 +179,13 @@
       {
         "name": "Automatic upper-arm blood pressure monitor",
         "feature": "Measures blood pressure with a cuff",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Choose a validated device with a cuff that fits. The American Heart Association recommends an upper-arm cuff over wrist or finger monitors. Use a cuff to check your blood pressure instead of relying on a cuffless wearable."
       },
       {
         "name": "Apple Watch",
         "feature": "Hypertension notifications",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "The FDA cleared this notification feature for people 22 and older who are not pregnant and have not been diagnosed with hypertension. The feature looks for patterns over 30 days. It is available in the U.S. on compatible Series 9 or later and Ultra 2 or later models paired with iPhone 11 or later. Check Apple’s current compatibility information for Series 12 and Ultra 4. Keep checking with a cuff even if you get no alert."
       }
     ],
@@ -345,19 +345,19 @@
       {
         "name": "Feeling your pulse with your fingers",
         "feature": "Count the pulse on the thumb side of the wrist or the side of the neck",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Sit quietly, then count for a full minute, or count for 30 seconds and double it. To check your neck, use only one side at a time."
       },
       {
         "name": "Apple Watch",
         "feature": "Heart Rate app and high and low heart rate notifications",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "You can set your own high and low heart rate thresholds, and the watch alerts you when your heart rate stays above or below them. Needs Series 1 or a newer model, and age 13 or older. You will not get these alerts while Low Power Mode is on. Apple Watch cannot detect a heart attack."
       },
       {
         "name": "Fingertip pulse oximeter",
         "feature": "Shows your pulse rate while it measures blood oxygen",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "The number it shows is the count of pulse beats."
       }
     ],
@@ -472,19 +472,19 @@
       {
         "name": "Apple Watch",
         "feature": "ECG app (single-lead ECG)",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Rest your arm on a table and touch the Digital Crown with a finger of your other hand while it records for 30 seconds. The result is sinus rhythm, AFib, low or high heart rate, or inconclusive; version 2 adds 'poor recording'. Version 1 checks for AFib at 50–120 bpm and version 2 at 50–150 bpm. Needs Series 4 or later or any Ultra (SE is not supported), and age 22 or older. It cannot find a heart attack, blood clots, stroke, high blood pressure, heart failure or other heart rhythm problems."
       },
       {
         "name": "Apple Watch",
         "feature": "Irregular rhythm notifications",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Uses the optical sensor to check your heart rhythm from time to time while you are still, and suggests possible AFib only after it has found an irregular rhythm several times. It does not monitor continuously, and people with AFib may not get an alert. Not for people under 22 or people already diagnosed with AFib. Low Power Mode turns off these checks."
       },
       {
         "name": "Apple Watch",
         "feature": "AFib History",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "For people aged 22 or older who have been diagnosed with AFib. Every Monday it shows the share of time in the past week that your heart rhythm showed signs of AFib; the lowest value it shows is '2% or less'. To get an estimate every week, wear the watch at least 12 hours a day, 5 days a week. It does not alert you while an AFib episode is happening."
       }
     ],
@@ -611,13 +611,13 @@
       {
         "name": "Fingertip pulse oximeter",
         "feature": "Measures blood oxygen and shows your pulse rate at the same time",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Choose an FDA-cleared medical-purpose oximeter if you need it for care. Oximeters sold for sports or general wellness have not been reviewed by the FDA for medical decisions."
       },
       {
         "name": "Apple Watch",
         "feature": "Blood Oxygen app",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Needs Series 6 or later or any Ultra (SE is not supported), and age 18 or older. To measure, rest your wrist flat with the screen facing up and keep still for about 15 seconds. It also measures in the background while you are still. It may not get a reading when there is little blood flow in the skin (for example in cold weather), with some tattoos, when you move, or when your resting heart rate is over 150 bpm. Apple states it is for general wellness only, not for medical use or self-diagnosis. On watches bought in the US on or after January 18, 2024 whose part number ends in LW/A or LS/A, blood oxygen is calculated on the iPhone and shown only in the iPhone Health app."
       }
     ],
@@ -762,19 +762,19 @@
       {
         "name": "Digital thermometer",
         "feature": "Measures temperature by mouth, rectum, armpit, forehead or ear, depending on the device",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "A rectal reading is most accurate for babies under 3 months. A temporal artery (forehead) thermometer can be used at any age. Follow the device instructions for swiping or aiming the sensor. Use an ear thermometer from 6 months or an oral thermometer from age 4. Armpit readings are mainly for screening. Avoid mercury thermometers."
       },
       {
         "name": "Apple Watch",
         "feature": "Wrist temperature",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Measures wrist temperature while you sleep. It needs about 5 nights to set your personal baseline, and after that shows only changes from the baseline, not a temperature reading. It is not a thermometer, cannot take a reading whenever you want, and is not a medical device. Needs Series 8 or later, any Ultra or SE 3, and age 14 or older."
       },
       {
         "name": "Apple Watch",
         "feature": "Vitals app",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Apple Vitals compares overnight readings with your typical range after 7 nights. It can flag several values outside that range. On U.S. watches with part numbers ending in LW/A or LS/A purchased on or after January 18, 2024, blood oxygen appears in the iPhone Health app. Vitals is for wellness use."
       }
     ],
@@ -963,19 +963,19 @@
       {
         "name": "Fingerstick blood glucose meter",
         "feature": "Measures glucose in a drop of blood and displays mg/dL",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Wash and dry your hands. Use compatible, properly stored test strips. Use a fingertip if you suspect a low or your glucose is changing quickly. Use your device and care team’s instructions for insulin dosing."
       },
       {
         "name": "Continuous glucose monitor (CGM)",
         "feature": "A sensor under the skin tracks glucose in the fluid around your cells",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "The U.S. has prescription and over-the-counter CGMs. Check whether the model is meant for you and can alert you to dangerous lows. If a sensor result does not match how you feel, follow your care plan and check with a fingerstick meter."
       },
       {
         "name": "Smartwatches and smart rings",
         "feature": "Apps can display results from a compatible glucose monitor",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "The FDA has not authorized a watch or ring that measures blood sugar on its own without piercing the skin. Use a glucose meter or a CGM recommended by your care team."
       }
     ],
@@ -1123,13 +1123,13 @@
       {
         "name": "Apple Watch",
         "feature": "Breathing rate during sleep",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Records your breathing rate while you sleep wearing the watch. You can see the range during sleep under Respiratory in the iPhone Health app. Apple states it is not for medical use."
       },
       {
         "name": "Apple Watch",
         "feature": "Vitals app",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Apple Vitals compares overnight readings with your typical range after 7 nights. It can flag several values outside that range. On U.S. watches with part numbers ending in LW/A or LS/A purchased on or after January 18, 2024, blood oxygen appears in the iPhone Health app. Vitals is for wellness use."
       }
     ],
@@ -1204,13 +1204,13 @@
       {
         "name": "Apple Watch",
         "feature": "HRV in the Vitals app",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "On Series 12 and Ultra 4, the Vitals app shows HRV both overnight and during the day and compares it with your typical range. Apple states it is not for medical use. Apple records HRV as SDNN, a measure of how much the time between beats varies. Look for HRV in the iPhone Health app on supported models."
       },
       {
         "name": "Oura Ring",
         "feature": "Overnight heart rate variability",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "The ring samples HRV during sleep and shows the nightly average in milliseconds. Compare your own readings over time."
       }
     ],
@@ -1302,25 +1302,25 @@
       {
         "name": "Overnight sleep study (polysomnography, PSG)",
         "feature": "Monitoring overnight at a sleep center to confirm the diagnosis and grade how severe it is",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "A sleep lab tracks sleep, breathing, oxygen and other measures overnight. Your clinician can interpret the results."
       },
       {
         "name": "Home sleep apnea test",
         "feature": "A portable device records heart rate, blood oxygen, breathing effort, body position and airflow through the nose",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "A clinician can order a home test for some adults. If it is negative, unclear or technically inadequate, ask about an overnight study at a sleep lab."
       },
       {
         "name": "Apple Watch",
         "feature": "Sleep apnea notifications",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Uses the accelerometer to detect breathing disturbances during sleep and marks each night as 'elevated' or 'not elevated'. It analyzes the data every 30 days and suggests possible moderate to severe sleep apnea when elevated nights keep showing up. You need to sleep with the watch on for at least 10 nights in each 30 days. It does not calculate an AHI and cannot diagnose. Needs Series 9, Ultra 2 or a newer model, or SE 3; for people 18 or older who have not been diagnosed. Not getting a notification does not mean you do not have sleep apnea."
       },
       {
         "name": "Samsung Galaxy Watch",
         "feature": "Sleep Apnea feature in Samsung Health Monitor",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "The FDA authorized this feature to look for signs of moderate to severe obstructive sleep apnea in adults 22 and older who have not been diagnosed. It needs a compatible Galaxy watch and phone, and two nights of readings within 10 days. Check Samsung for compatibility and health restrictions. A clinician can confirm a diagnosis with a sleep study. This feature is not for use during pregnancy. Review the device’s other health restrictions before using it."
       }
     ],
@@ -1447,13 +1447,13 @@
       {
         "name": "Scale",
         "feature": "Measures body weight",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Record your weight in pounds (or kilograms) and your height in inches (or centimeters). Use the BMI formula with matching units."
       },
       {
         "name": "Tape measure",
         "feature": "Measures waist size",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Place the tape just above your hipbones. Measure after breathing out and record the result in inches (or centimeters)."
       }
     ],

@@ -109,7 +109,7 @@ function vitalTitle(vital: Vital): string {
 function vitalDescription(vital: Vital): string {
   if (vital.seo?.lead) return vital.seo.lead;
   const lead = `${vital.name}の正常範囲と、異常値に伴うことがある症状をまとめました。`;
-  const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly).map((d) => d.name))].slice(0, 2);
+  const devices = [...new Set(vital.devices.filter((d) => d.measurement === 'direct').map((d) => d.name))].slice(0, 2);
   const tools = devices.length
     ? [`直接測定できる機器には${devices.join('、')}などがあります。`, `測定には${devices[0]}などを使います。`]
     : [];

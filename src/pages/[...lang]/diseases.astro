@@ -14,7 +14,7 @@ export const getStaticPaths = () => langParams();
 const { locale } = Astro.props as { locale: Locale };
 
 const { diseases, painTypes, vitals, index } = loadContent(locale);
-const { terms, site, landing, directory } = ui(locale);
+const { terms, site, landing, directory, home } = ui(locale);
 const t = directory.diseases;
 
 interface Group {
@@ -72,9 +72,10 @@ const tabs: { id: string; label: string; hint: string; groups: Group[] }[] = [
     label: t.device.label,
     hint: t.device.hint,
     groups: vitals.map((v) => {
-      const direct = [...new Set(v.devices.filter((d) => d.measuresDirectly).map((d) => d.name))];
-      const flags = [...new Set(v.devices.filter((d) => !d.measuresDirectly).map((d) => d.name))];
-      const note = t.device.note(direct, flags);
+      const estimates = [...new Set(v.devices.filter((d) => d.measurement === 'estimate').map((d) => d.name))];
+      const direct = [...new Set(v.devices.filter((d) => d.measurement === 'direct').map((d) => d.name))];
+      const flags = [...new Set(v.devices.filter((d) => d.measurement === 'alert').map((d) => d.name))];
+      const note = [t.device.note(direct, flags), ...estimates.map((name) => home.device(name, 'estimate'))].filter(Boolean).join(' ');
       return { id: `device-${v.id}`, title: v.name, term: { label: t.device.term, href: `/vital/${v.id}/` }, note, items: diseases.filter((d) => d.vitals.includes(v.id)) };
     }),
   },

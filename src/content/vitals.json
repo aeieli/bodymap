@@ -122,25 +122,25 @@
       {
         "name": "上臂式电子血压计",
         "feature": "测量收缩压、舒张压和脉率",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "中国指南推荐用经过准确性验证的上臂式电子血压计做诊室和家庭测量。"
       },
       {
         "name": "华为 WATCH D2",
         "feature": "表带内置气囊，在手腕处测血压，可单次测量，也可在 24 小时内定时测量",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "持国内二类医疗器械注册证（粤械注准 20242071034），适用 18 岁及以上、静止状态下测量。测量时要保持标准姿势不动；手腕周长在 13.0–21.0 厘米之外可能影响准确性；有心律失常、动脉硬化、糖尿病、肾病等情况的人，使用前先问医生。"
       },
       {
         "name": "三星 Galaxy Watch（Samsung Health Monitor 血压功能）",
         "feature": "袖带校准后显示估算的高压、低压",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "首次使用和之后每 28 天要用上臂袖带校准一次，30 分钟内测 3 次输入 App；需要 Android 12 及以上的手机。三星说明它不用于诊断疾病。 有心律失常等情况，先查国行说明书的禁忌并请医生确认。"
       },
       {
         "name": "Apple Watch",
         "feature": "高血压通知",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "不测血压。用光学心率传感器的数据，以 30 天为一个周期寻找慢性高血压的迹象，有迹象时发通知；收到通知后会提示你用第三方袖带血压计连续记录 7 天，再和医生讨论。需要 Series 9、Ultra 2 或更新机型（不支持 SE），使用者年满 22 岁、未确诊高血压、未怀孕。并不是所有高血压患者都会收到通知。中国大陆没有这项功能：苹果功能可用性页面没有列出中国大陆，国行比较页面也没有这项功能（2026 年 12 月查看）。"
       }
     ],
@@ -355,19 +355,19 @@
       {
         "name": "手指摸脉",
         "feature": "在手腕拇指侧或颈侧计数脉搏",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "先静坐 10 分钟，数满 1 分钟，或数 30 秒再乘 2。摸颈部时一次只按一侧。"
       },
       {
         "name": "Apple Watch",
         "feature": "心率 App 与高/低心率通知",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "可以自己设定高、低心率阈值，心率持续高于或低于阈值时提醒。需要 Series 1 或更新机型，13 岁以上。开启低电量模式时不会收到这类提醒。Apple Watch 不能检测心脏病发作。"
       },
       {
         "name": "指夹式脉搏血氧仪",
         "feature": "测血氧的同时显示脉率",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "显示的是脉搏次数。"
       }
     ],
@@ -474,19 +474,19 @@
       {
         "name": "Apple Watch",
         "feature": "心电图 App（单导联心电图）",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "手放在桌上，用另一只手的手指轻触表冠，记录 30 秒，结果分为窦性心律、房颤、心率过低或过高、无法判断；第 2 版还有『记录不佳』。第 2 版在 50–150 次/分范围内判断房颤。需要 Series 4 及以后机型或任一 Ultra（不支持 SE），22 岁以上。不能发现心脏病发作、血栓、卒中、高血压、心衰或其他心律失常。中国大陆可用，国行页面名称为『移动心电图房颤提示软件』。"
       },
       {
         "name": "Apple Watch",
         "feature": "心律不齐通知",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "用光学传感器不定期在你静止时检查心律，多次确认不规律后才提示可能是房颤。不是持续监测，有房颤的人也可能收不到提醒。不适用于 22 岁以下或已确诊房颤的人。中国大陆可用。"
       },
       {
         "name": "Apple Watch",
         "feature": "房颤历史",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "给已确诊房颤、22 岁以上的人用。每周一提示上一周心律显示房颤迹象的时间占比，最低显示『2% 或以下』。每天至少戴 12 小时、每周 5 天才能稳定得到估计值。它不会在房颤发作时提醒你。中国大陆可用。"
       }
     ],
@@ -605,13 +605,13 @@
       {
         "name": "指夹式脉搏血氧仪",
         "feature": "测血氧饱和度，同时显示脉率",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "读数可能有 2%–4% 的误差；指甲油、假指甲、深肤色、手冷、循环差会影响结果。"
       },
       {
         "name": "Apple Watch",
         "feature": "血氧 App",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "需要 Series 6 及以后机型或任一 Ultra（不支持 SE），18 岁以上。测量时手腕放平、屏幕朝上、保持不动约 15 秒；也会在你静止时在后台测量。皮肤血流少（如天冷）、部分纹身、动作、静息心率超过 150 次/分时可能测不出。Apple 说明它只用于一般健康管理，不用于医疗、自我诊断。2024 年 1 月 18 日后在美国购买、部件号以 LW/A 或 LS/A 结尾的手表，血氧由 iPhone 计算，只在 iPhone 健康 App 中显示。中国大陆可用。"
       }
     ],
@@ -762,19 +762,19 @@
       {
         "name": "体温计",
         "feature": "测量口腔、腋下或肛门温度",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "不同部位正常值不同，读数要对应测量部位。"
       },
       {
         "name": "Apple Watch",
         "feature": "手腕温度",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "睡眠时测手腕温度，需要约 5 个晚上建立个人基线，之后只显示与基线相比的变化，不显示体温数值。它不是体温计，不能随时测量，也不是医疗器械。需要 Series 8 及以后、任一 Ultra 或 SE 3，14 岁以上。"
       },
       {
         "name": "Apple Watch",
         "feature": "体征 App",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "一般汇总夜间心率、呼吸频率、血氧、手腕温度和睡眠时长。戴表睡满 7 天可建立常态范围，多个指标超出范围时会提醒。Series 12 和 Ultra 4 夜间用心率变异性（HRV）替代睡眠时长，还可查看白天心率和 HRV。Apple 说明不用于医疗。"
       }
     ],
@@ -966,19 +966,19 @@
       {
         "name": "指尖血糖仪",
         "feature": "测毛细血管血糖，用于自我血糖监测",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "中国指南建议所有糖尿病患者都做自我血糖监测。"
       },
       {
         "name": "持续葡萄糖监测（CGM）",
         "feature": "用传感器连续测皮下组织间液的葡萄糖浓度",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "能提供更全面的血糖变化信息，弥补糖化血红蛋白看不到血糖波动的不足。"
       },
       {
         "name": "Apple Watch 及其他智能手表、戒指",
         "feature": "不能测血糖",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "美国 FDA 在 2024 年 2 月 21 日提醒：没有批准任何不刺破皮肤、自称能测或估算血糖的手表或戒指，不要购买使用。手表上显示 CGM 等经批准设备的数据是另一回事。"
       }
     ],
@@ -1085,13 +1085,13 @@
       {
         "name": "Apple Watch",
         "feature": "睡眠中的呼吸频率",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "戴表睡觉时记录呼吸频率，在 iPhone 健康 App 的『呼吸』中查看睡眠期间的范围。Apple 说明它不用于医疗。"
       },
       {
         "name": "Apple Watch",
         "feature": "体征 App",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "把夜间呼吸频率和心率、血氧、手腕温度等一起与个人常态比较，多项超出时第二天早上提醒。Apple 说明不用于医疗。"
       }
     ],
@@ -1159,7 +1159,7 @@
       {
         "name": "Apple Watch",
         "feature": "体征 App 中的 HRV",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Series 12 和 Ultra 4 的体征 App 夜间和白天都显示 HRV，并与个人常态范围比较。Apple 说明不用于医疗。"
       }
     ],
@@ -1263,19 +1263,19 @@
       {
         "name": "多导睡眠监测（PSG）",
         "feature": "在睡眠中心过夜监测，确诊并判断严重程度",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "检查最全面，但流程复杂、费用较高。"
       },
       {
         "name": "家庭睡眠呼吸监测",
         "feature": "便携设备记录心率、血氧、呼吸努力、体位和鼻腔气流",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "方便、费用低，但不能真正测睡眠；有症状而结果阴性时，需再做多导睡眠监测。"
       },
       {
         "name": "Apple Watch",
         "feature": "睡眠呼吸暂停通知",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "用加速度计在睡眠中检测呼吸紊乱，每晚标为『升高』或『未升高』，每 30 天分析一次，持续出现升高时提示可能有中重度睡眠呼吸暂停。每 30 天至少要戴表睡 10 晚。它不算 AHI，不能诊断。需要 Series 9、Ultra 2 或更新机型，或 SE 3；18 岁以上、未确诊者使用。没收到通知不代表没有睡眠呼吸暂停。中国大陆可用，国行页面名称为『睡眠呼吸暂停提示』。"
       }
     ],
@@ -1377,13 +1377,13 @@
       {
         "name": "体重秤",
         "feature": "测体重",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "体重除以身高（米）的平方得到 BMI。"
       },
       {
         "name": "软尺",
         "feature": "量腰围",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "按上面的位置水平绕腰一圈测量。"
       }
     ],

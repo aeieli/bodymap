@@ -56,6 +56,7 @@ export const finder = {
   /** A pain type's two card lines as one line. */
   painCard: (card: readonly string[]) => card.join('，'),
   client: {
+    markEmergencySign: '我有以上急症信号之一',
     stepTitle: {
       region: '第 1 步：哪里不舒服',
       pain: '第 2 步：哪个最像你的痛',

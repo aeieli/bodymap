@@ -99,7 +99,7 @@ function vitalDescription(vital: Vital): string {
     spo2: `嘴唇发青、突然气短或胸痛，${callNow}血氧读数正常也一样。页面介绍指夹式血氧仪的读数如何解读，以及哪些情况需要就医。`,
   };
   const lead = vital.seo?.lead ?? leads[vital.id] ?? `了解${vital.name}的正常范围，以及数值偏高或偏低时可能出现的症状。`;
-  const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly && (
+  const devices = [...new Set(vital.devices.filter((d) => d.measurement === 'direct' && (
     d.name !== 'Apple Watch' || (vital.id !== 'respiratory-rate' && vital.id !== 'spo2')
   )).map((d) => d.name))].slice(0, 2);
   return describe(

@@ -1,3 +1,4 @@
+import type { DeviceSupport } from '../../../domain/types';
 import care from '../../../content/i18n/zh/care.json' with { type: 'json' };
 // The home page. Section titles that name a way in (按部位, 疼痛词典, 身体数值) come from terms.nav.
 export const home = {
@@ -22,6 +23,6 @@ export const home = {
   vitalsLede: '血压高了会有什么感觉？手表能发现吗？',
   /** A reading outside the normal range and what it can feel like. */
   offReading: (label: string, feelings: readonly string[]) => `${label}：可能出现${feelings.join('、')}。`,
-  device: (name: string, direct: boolean) => `${name}：${direct ? '直接测' : '供参考'}`,
+  device: (name: string, measurement: DeviceSupport['measurement']) => `${name}：${measurement === 'estimate' ? '估算值' : measurement === 'direct' ? '直接测' : '只提示，不出数值'}`,
   emergencyHeading: `出现以下任何一条，立即拨打 ${care.emergencyNumber}，不要自己开车`,
 };

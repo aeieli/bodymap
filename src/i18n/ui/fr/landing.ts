@@ -63,6 +63,7 @@ export const landing: Dict['landing'] = {
     safetySources: 'Les signes d’urgence sans nom de maladie renvoient à des causes que le site ne couvre pas encore. Sources : ',
   },
   department: {
+    noConditions: 'Aucune affection de ce répertoire n’est actuellement associée au service {department}.',
     role: {
       first: 'À consulter en premier',
       'after-emergency': 'Spécialité mobilisée après l’appel au SAMU',

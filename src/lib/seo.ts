@@ -1,4 +1,6 @@
 import { LOCALES, type Locale } from '../i18n/locales';
+import { fill } from '../i18n/format';
+import { ui } from '../i18n/ui';
 import { loadContent } from '../i18n/content';
 import { descriptionFrom } from '../i18n/seo/text';
 import type { SeoCopy } from '../i18n/seo/types';
@@ -19,7 +21,9 @@ export function seo(locale: Locale): SeoCopy {
       if (diseases.length) return copy.departmentDescription(id, diseases, symptoms, exams);
       const { care } = loadContent(locale);
       const end = LOCALES[locale].sentenceSeparator ? '.' : '。';
-      const lead = `${care.departmentLabels[id]}: ${care.labels.unavailable}${end}`;
+      const lead = care.unavailableDepartments.includes(id)
+        ? `${care.departmentLabels[id]}: ${care.labels.unavailable}${end}`
+        : fill(ui(locale).landing.department.noConditions, { department: care.departmentLabels[id] });
       const sentences = [care.copy.directoryIntro, care.copy.routeHelp].flatMap((text) => text.split(/(?<=[.。!?！？])\s*/).filter(Boolean));
       return descriptionFrom(locale, [lead], ...sentences.map((sentence) => [sentence]));
     },

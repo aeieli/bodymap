@@ -17,6 +17,7 @@ export const vital: Dict['vital'] = {
     bandTitle: (label, range) => `${label}: ${range}`,
     bandHidden: (label, severity) => `${label} (${severity.toLowerCase()})`,
   },
+  unclassified: 'Dieser Messwert ({reading}) lässt sich mit dieser Leitlinie nicht einordnen. Wenden Sie sich bei Schwindel, Ohnmacht oder Unwohlsein an eine Ärztin oder einen Arzt. Rufen Sie bei Notfallzeichen {emergencyNumber} an.',
   page: {
     unit: (unit) => {
       const [primary, secondary] = unit.split(' / ', 2);
@@ -29,6 +30,7 @@ export const vital: Dict['vital'] = {
     feature: 'Funktion',
     reading: 'Messwert',
     caution: 'Worauf Sie achten sollten',
+    estimate: 'Geschätzter Wert',
     direct: 'Misst direkt',
     hint: 'Nur ein Hinweis',
     notes: 'Was Sie außerdem wissen sollten',

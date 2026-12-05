@@ -24,6 +24,6 @@ export const home: Dict['home'] = {
   painCount: (n) => `All ${n} kinds of pain →`,
   vitalsLede: 'What does high blood pressure feel like? Can a watch catch it?',
   offReading: (label, feelings) => `${label}: ${and.format(feelings.map(inSentence))}.`,
-  device: (name, direct) => `${name}: ${direct ? 'measures it directly' : 'alerts only, no number'}`,
+  device: (name, measurement) => `${name}: ${measurement === 'estimate' ? 'Estimated reading' : measurement === 'direct' ? 'measures it directly' : 'alerts only, no number'}`,
   emergencyHeading: 'Call 911 now for any of these signs. Do not drive yourself.',
 };

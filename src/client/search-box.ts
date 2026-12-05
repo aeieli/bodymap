@@ -3,7 +3,7 @@ import { guideForLocale } from './blood-pressure-guide';
 import { pageLocale } from './locale';
 import { loadSearchIndex } from './search-index';
 import { fill } from '../i18n/format';
-import { interpretReading, parseBloodPressure, type BloodPressureGuide } from '../lib/blood-pressure';
+import { interpretReading, parseBloodPressure, type BloodPressureGuide, type ReadingCopy } from '../lib/blood-pressure';
 
 // Layout writes the search box's strings for the page's language into #search-strings.
 interface SearchStrings {
@@ -11,7 +11,7 @@ interface SearchStrings {
   empty: string;
   unavailable: string;
   /** label is a template with {reading} and {band}; the guide comes from the edition’s BP record. */
-  bloodPressure: { label: string; kind: string; href: string; bands: string[] };
+  bloodPressure: ReadingCopy & { label: string; kind: string; href: string };
 }
 
 /** One row of the result list. */
@@ -29,10 +29,10 @@ const hitOf = (entry: SearchEntry): Hit => ({ label: entry.label, kind: strings.
 function readingHit(text: string, guide: BloodPressureGuide): Hit | null {
   const reading = parseBloodPressure(text);
   if (!reading) return null;
-  const { label } = interpretReading(reading, guide, strings.bloodPressure.bands);
   const shown = `${reading.systolic}/${reading.diastolic}`;
   const bp = strings.bloodPressure;
-  return { label: fill(bp.label, { reading: shown, band: label }), kind: bp.kind, hint: '', href: `${bp.href}?reading=${shown}` };
+  const { label, action } = interpretReading(reading, guide, bp, bp.label);
+  return { label: [label, action].filter(Boolean).join(' '), kind: bp.kind, hint: '', href: `${bp.href}?reading=${shown}` };
 }
 
 function option(entry: Hit, id: string): HTMLLIElement {

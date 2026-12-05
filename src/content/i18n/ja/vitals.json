@@ -206,19 +206,19 @@
       {
         "name": "上腕式電子血圧計",
         "feature": "上腕のカフで血圧を測定",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "上腕の太さに合うカフを使い、腕を支えて心臓の高さで測ります。脈拍は拍/分で表示されます。"
       },
       {
         "name": "HUAWEI WATCH D2",
         "feature": "手首のカフで血圧を測定",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "日本の管理医療機器（自動電子血圧計、認証番号306AGBZI00008000）です。手首周り13.0〜21.0 cmに対応。睡眠中の自動測定は認証対象外です。新生児や妊娠中の測定には使わないでください。"
       },
       {
         "name": "Apple Watch",
         "feature": "高血圧パターンの通知",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "日本で提供されています。Series 9以降・Ultra 2以降の対応モデルで、22歳以上、高血圧と診断されておらず、妊娠していない方が対象です。SEは対象外です。傾向を知らせる機能です。血圧値を測るには血圧計を使ってください。"
       }
     ],
@@ -364,19 +364,19 @@
       {
         "name": "指で脈を測る",
         "feature": "手首の親指側または首の横で脈拍を数える",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "まず10分間静かに座ってから、1分間数えるか30秒数えて2倍にします。首で測る場合は片側ずつ軽く触れてください。"
       },
       {
         "name": "Apple Watch",
         "feature": "心拍数アプリ、高心拍数・低心拍数の通知",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "手首で心拍数を記録します。対応機種では設定した値より速い、または遅い状態が続くと通知します。通知を使えるのはSeries 1以降で13歳以上の方です。胸の痛みなどがあるときは表示を待たずに救急要請してください。"
       },
       {
         "name": "指先パルスオキシメーター",
         "feature": "血中酸素の測定と同時に脈拍数を表示",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "表示される数値は脈拍の回数です。"
       }
     ],
@@ -482,25 +482,25 @@
       {
         "name": "Apple Watch",
         "feature": "心電図アプリ（第I誘導心電図）",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "日本で利用できます。反対の手の指をDigital Crownに30秒間当てて記録します。表示は「洞調律」「心房細動」「高心拍数または低心拍数」「判定不能」などで、バージョン2には「記録状態が良好でない」もあります。心房細動を判定できる心拍数はバージョン1で毎分50〜120回、バージョン2で毎分50〜150回です。Series 4以降とUltra各モデルに対応し、SEは対象外です。対象は22歳以上です。心筋梗塞や脳卒中は検出できません。"
       },
       {
         "name": "Apple Watch",
         "feature": "不規則な心拍の通知",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "安静時に光学式センサーでときどき心拍リズムを確認し、不規則なリズムが複数回検出された場合のみ心房細動の可能性を通知します。常時監視ではないため、心房細動があっても通知が出ないことがあります。22歳未満およびすでに心房細動と診断されている方は対象外です。日本で利用できます。"
       },
       {
         "name": "Apple Watch",
         "feature": "心房細動履歴",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "心房細動と診断された22歳以上の方が対象です。毎週月曜日に過去1週間で心房細動の兆候が見られた時間の割合を表示します（最小表示は「2%以下」）。毎週推定値を得るには、1日12時間以上・週5日以上装着する必要があります。発作が起きている瞬間に通知する機能ではありません。日本で利用できます。"
       },
       {
         "name": "HUAWEI WATCH D2",
         "feature": "心電図記録",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "日本で承認された心電図機能です（承認番号30600BZI00035000）。結果の判断は医師に相談してください。"
       }
     ],
@@ -614,13 +614,13 @@
       {
         "name": "指先パルスオキシメーター",
         "feature": "血中酸素飽和度を測定し、同時に脈拍数も表示",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "機器の説明書に従い、手を温めてから指を入れ、表示が落ち着くまで動かさずに測ってください。"
       },
       {
         "name": "Apple Watch",
         "feature": "血中酸素ウェルネスアプリ",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Series 6以降またはUltra各モデル（SEは非対応）、18歳以上が対象です。画面を上に向けて手首を平らに置き、約15秒間静止して測ります。安静時にはバックグラウンドでも測定されます。寒さなどで皮膚の血流が少ない場合、一部のタトゥーがある場合、動いた場合、安静時心拍数が150 bpmを超える場合は測定できないことがあります。Appleは一般的なフィットネスとウェルネス目的であり、医療用や自己診断用ではないと明記しています。日本で利用できます。"
       }
     ],
@@ -750,19 +750,19 @@
       {
         "name": "体温計",
         "feature": "体温を測定",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "機種ごとに測れる部位が違います。わきの下で測る場合は、先端をわきの中央に当てて腕を閉じ、説明書の手順で測ります。"
       },
       {
         "name": "Apple Watch",
         "feature": "手首皮膚温",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "睡眠中の手首皮膚温を測定します。個人の基準値を設定するのに約5晩かかり、その後は体温の数値そのものではなく基準値からの変化のみを表示します。体温計の代わりにはならず、好きなタイミングで測ることもできず、医療機器でもありません。Series 8以降、Ultra各モデル、SE 3で14歳以上が対象です。"
       },
       {
         "name": "Apple Watch",
         "feature": "バイタルアプリ",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "夜間の心拍数・呼吸数・血中酸素・手首皮膚温・睡眠時間をまとめて確認できます。7日間装着して睡眠すると通常の範囲が設定され、複数の項目が範囲外になった翌朝に通知します。Series 12とUltra 4では夜間の睡眠時間に代わって心拍変動（HRV）が表示され、日中の安静時心拍数とHRVも確認できます。Appleは医療目的ではないと明記しています。Appleの機能提供状況ページでは世界中で利用可能とされています。"
       }
     ],
@@ -930,19 +930,19 @@
       {
         "name": "指先穿刺の血糖測定器",
         "feature": "少量の毛細血管血から血糖値を測る自己測定器",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "どの時間帯に測り、どんな値で連絡するかは主治医の指示に従ってください。"
       },
       {
         "name": "持続グルコース測定器（CGM）",
         "feature": "皮下の間質液中のグルコース濃度をセンサーで連続測定",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "HbA1cではわからない血糖の変動幅を補い、1日の推移をより詳しく把握できます。"
       },
       {
         "name": "Apple Watchなどのスマートウォッチ・スマートリング",
         "feature": "血糖値は測定できません",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "スマートウォッチやリングの推定値を、血糖測定やインスリンの量の判断に使わないでください。処方された測定器やセンサーを使い、主治医の指示に従ってください。"
       }
     ],
@@ -1072,13 +1072,13 @@
       {
         "name": "Apple Watch",
         "feature": "睡眠中の呼吸数",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "ウォッチを着けて眠ると睡眠中の呼吸数を記録します。iPhoneの「ヘルスケア」アプリの「呼吸」から範囲を確認できます。Appleは医療目的ではないと明記しています。"
       },
       {
         "name": "Apple Watch",
         "feature": "バイタルアプリ",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "夜間の呼吸数を心拍数・血中酸素・手首皮膚温などとあわせて通常の範囲と比較し、複数項目が範囲外になった翌朝に通知します。Appleは医療目的ではないと明記しています。バイタルアプリは日本でも利用できます。"
       }
     ],
@@ -1148,7 +1148,7 @@
       {
         "name": "Apple Watch",
         "feature": "バイタルアプリのHRV",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Series 12とUltra 4では、バイタルアプリに夜間および日中のHRVが表示され、自分の通常の範囲と比較できます。Appleは医療目的ではないと明記しています。バイタルアプリは日本でも利用できます。"
       }
     ],
@@ -1254,19 +1254,19 @@
       {
         "name": "終夜睡眠ポリグラフ検査（ポリソムノグラフィ：PSG）",
         "feature": "睡眠センター等で一晩モニタリングし、確定診断と重症度判定を行う",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "最も詳しい検査ですが、負担が大きく費用も高めです。"
       },
       {
         "name": "自宅で行う簡易睡眠時無呼吸検査",
         "feature": "携帯機器で心拍数・血中酸素・呼吸努力・体位・鼻の気流を記録",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "手軽で費用も抑えられますが、実際の睡眠状態は測れません。症状があるのに陰性だった場合はPSG検査の追加が必要です。"
       },
       {
         "name": "Apple Watch",
         "feature": "睡眠時無呼吸の通知",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "加速度センサーで睡眠中の呼吸の乱れを検知し、毎晩「高い」または「高くない」と分類します。30日ごとに解析し、呼吸の乱れが多い夜が繰り返しみられる場合に中等症〜重症の睡眠時無呼吸の可能性を通知します。30日ごとに、少なくとも10晩はウォッチを着けて眠る必要があります。AHIは算出せず診断もできません。Series 9・Ultra 2以降またはSE 3が必要で、未診断の18歳以上が対象です。通知が来なくても睡眠時無呼吸を否定できません。日本で利用できます。"
       }
     ],
@@ -1353,19 +1353,19 @@
       {
         "name": "体重計",
         "feature": "体重を測定",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "体重（kg）を身長（m）の2乗で割るとBMIが求められます。"
       },
       {
         "name": "体組成計",
         "feature": "体重や体脂肪率の目安を表示",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "体脂肪率は推定値で、水分量などで変わります。経過を見るときは同じ条件で測ってください。"
       },
       {
         "name": "メジャー",
         "feature": "腹囲を測定",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "上の手順の位置で水平に一周測ります。"
       }
     ],

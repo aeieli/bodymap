@@ -198,7 +198,7 @@ export interface Disease {
 export interface DeviceSupport {
   name: string;
   feature: string;
-  measuresDirectly: boolean;
+  measurement: 'direct' | 'estimate' | 'alert';
   notes: string;
 }
 
@@ -206,6 +206,7 @@ export interface VitalBand {
   id: string;
   label: string;
   range: string;
+  action?: string;
   severity: 'low' | 'normal' | 'elevated' | 'high' | 'critical';
   // Marks the band most people mean by normal when a reading has several normal bands (heart rate: athletes, adults).
   usual?: boolean;

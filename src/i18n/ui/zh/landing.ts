@@ -63,6 +63,7 @@ export const landing = {
     safetySources: '急诊信号里没有标病名的几条，说的是本站还没有收录的病，依据：',
   },
   department: {
+    noConditions: '本目录目前还没有关联到{department}的疾病。',
     role: {
       first: '先挂这个科',
       'after-emergency': '急诊处理后的专科',

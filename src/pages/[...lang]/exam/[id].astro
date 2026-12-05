@@ -103,9 +103,9 @@ const alongside = page.alongside.slice(0, 8).map(({ item }) => ({ href: `/exam/$
 
     <Fragment slot="aside">
       <DoctorAdvice advice={page.doctor} />
-      <Panel title={t.departmentsTitle} note={diseases.length > 1 ? t.departmentsNote : undefined}>
+      {departments.length > 0 && <Panel title={t.departmentsTitle} note={diseases.length > 1 ? t.departmentsNote : undefined}>
         <LinkList items={departments} />
-      </Panel>
+      </Panel>}
       {
         alongside.length > 0 && (
           <Panel title={t.alongsideTitle}>

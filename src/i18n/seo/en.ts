@@ -150,7 +150,7 @@ function vitalDescription(vital: Vital): string {
       : `See the usual U.S. range for ${lower(shortName(vital.name))} and what symptoms can come with highs or lows.`);
   const wellnessOnly = vital.id === 'respiratory-rate' || vital.id === 'spo2';
   const devices = [...new Set(vital.devices
-    .filter((d) => d.measuresDirectly && !(wellnessOnly && d.name === 'Apple Watch'))
+    .filter((d) => d.measurement === 'direct' && !(wellnessOnly && d.name === 'Apple Watch'))
     .map((d) => lower(d.name)))].slice(0, 2);
   const tools = devices.map((_, i) => `Measurement options include ${examplesList(devices.slice(i))}.`);
   return describe([lead, `See how ${lower(vital.name)} is measured and what the results mean.`], tools,

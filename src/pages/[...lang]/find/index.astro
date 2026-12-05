@@ -50,6 +50,8 @@ const bands = [
   { id: 'moderate', range: '4–6' },
   { id: 'severe', range: '7–10' },
 ] as const;
+const emergencyAction = care.copy.urgentAction.replaceAll('{emergencyNumber}', care.emergencyNumber);
+const urgentAction = f.client.urgentAction === emergencyAction ? emergencyAction : `${emergencyAction} ${f.client.urgentAction}`;
 const finderData = {
   diseases: slim,
   regions: Object.fromEntries(regionIds.map((id) => [id, { name: t.terms.regions[id], poster: posterPoint(REGIONS[id]) }])),
@@ -63,7 +65,7 @@ const finderData = {
   duration: t.terms.duration,
   facingHeading: t.terms.facingHeading,
   otherHeading: t.terms.otherHeading,
-  strings: f.client,
+  strings: { ...f.client, urgentAction },
   searchUnavailable: t.site.search.unavailable,
 };
 
@@ -170,6 +172,11 @@ const posters = manifest?.body ?? null;
 
     <div class="main">
       <p class="visually-hidden" aria-live="polite" data-announce></p>
+
+      <div class="urgent" data-sign-action hidden>
+        <p class="urgent-action">{urgentAction}</p>
+        <p>{f.client.urgentNoWait}</p>
+      </div>
 
       <section class="panel" data-panel="region" aria-labelledby="panel-region">
         <div class="panel-head">
@@ -331,10 +338,10 @@ const posters = manifest?.body ?? null;
                 </svg>
                 {f.client.urgentTitle}
               </h3>
+              <p class="urgent-action">{urgentAction}</p>
+              <p>{f.client.urgentNoWait}</p>
               <p data-urgent-text></p>
               <ul class="urgent-list" data-urgent-list></ul>
-              <p class="urgent-action">{f.client.urgentAction}</p>
-              <p>{f.client.urgentNoWait}</p>
             </section>
             <fieldset class="question">
               <legend>{f.course.duration}</legend>
@@ -372,6 +379,11 @@ const posters = manifest?.body ?? null;
           }
         </div>
         <button type="button" class="more" data-more aria-expanded="false">{f.symptoms.more}</button>
+        <details>
+          <summary>{t.doctor.emergencyTitle}</summary>
+          <ul>{t.doctor.general.emergency.map((sign) => <li>{sign}</li>)}</ul>
+          <label><input type="checkbox" data-emergency-sign /> {f.client.markEmergencySign}</label>
+        </details>
         <div class="actions">
           <button type="button" class="secondary" data-next>{f.client.skip.symptoms}</button>
         </div>
@@ -392,9 +404,10 @@ const posters = manifest?.body ?? null;
             </svg>
             {f.client.urgentTitle}
           </h3>
+          <p class="urgent-action">{urgentAction}</p>
+          <p>{f.client.urgentNoWait}</p>
           <p data-urgent-text></p>
           <ul class="urgent-list" data-urgent-list></ul>
-          <p class="urgent-action">{f.client.urgentAction}</p>
         </section>
 
         <div class="alarm" role="note" data-alarm hidden>

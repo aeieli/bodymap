@@ -1,3 +1,4 @@
+import { fill } from '../i18n/format';
 import type { BloodPressureRule, PressureLimits } from '../domain/types';
 
 export interface BloodPressure {
@@ -29,6 +30,16 @@ function within(value: number, { min, below }: PressureLimits): boolean {
   return (min === undefined || value >= min) && (below === undefined || value < below);
 }
 
+// A default category is bounded at the low end only if the edition grades low readings
+// on both axes. A displayed symptom-only band supplies no numerical lower bound.
+export function hasLowerBounds(rule: BloodPressureRule) {
+  return (['systolic', 'diastolic'] as const).every((axis) => rule.thresholds.some((row) => {
+    const limits = row[axis];
+    const other = axis === 'systolic' ? row.diastolic : row.systolic;
+    return limits?.below !== undefined && limits.min === undefined && (row.match === 'any' || !other);
+  }));
+}
+
 /** Evaluate the edition’s predicates in priority order, independently of the order of the displayed bands. */
 export function gradeBloodPressure({ systolic, diastolic }: BloodPressure, rule: BloodPressureRule) {
   for (const row of rule.thresholds) {
@@ -40,7 +51,7 @@ export function gradeBloodPressure({ systolic, diastolic }: BloodPressure, rule:
       return { band: row.band, split: Boolean(row.showSplit) && !all };
     }
   }
-  return { band: rule.defaultBand, split: false };
+  return { band: hasLowerBounds(rule) ? rule.defaultBand : null, split: false };
 }
 
 export interface BloodPressureGuide {
@@ -48,9 +59,16 @@ export interface BloodPressureGuide {
   bandIds: readonly string[];
 }
 
-/** Search and the reading form resolve the band id against this edition's displayed labels. */
-export function interpretReading(reading: BloodPressure, guide: BloodPressureGuide, labels: readonly string[]) {
+export interface ReadingCopy {
+  bands: readonly string[];
+  actions?: Record<string, string>;
+  unclassified?: string;
+}
+
+export function interpretReading(reading: BloodPressure, guide: BloodPressureGuide, copy: ReadingCopy, template: string) {
   const { band, split } = gradeBloodPressure(reading, guide.rule);
+  const pair = `${reading.systolic}/${reading.diastolic}`;
+  if (band === null) return { index: -1, label: fill(copy.unclassified!, { reading: pair }), action: '', split };
   const index = guide.bandIds.indexOf(band);
-  return { band, split, index, label: labels[index]! };
+  return { index, label: fill(template, { reading: pair, band: copy.bands[index]! }), action: copy.actions?.[band] ?? '', split };
 }

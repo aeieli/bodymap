@@ -23,6 +23,6 @@ export const home: Dict['home'] = {
   painCount: (n) => `Ver los ${n} tipos de dolor →`,
   vitalsLede: '¿Se siente algo cuando sube la tensión arterial? ¿Puede detectarlo un reloj?',
   offReading: (label, feelings) => `${label}: ${and.format(feelings.map(inSentence))}.`,
-  device: (name, direct) => `${name}: ${direct ? 'lo mide directamente' : 'solo alertas, sin número'}`,
+  device: (name, measurement) => `${name}: ${measurement === 'estimate' ? 'Valor estimado' : measurement === 'direct' ? 'lo mide directamente' : 'solo alertas, sin número'}`,
   emergencyHeading: 'Llame al 112 o acuda de inmediato a urgencias',
 };

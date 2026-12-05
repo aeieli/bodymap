@@ -17,6 +17,7 @@ export const vital: Dict['vital'] = {
     bandTitle: (label, range) => `${label}: ${range}`,
     bandHidden: (label, severity) => `${label} (${severity})`,
   },
+  unclassified: '이 지침으로는 이번 측정값({reading})을 분류할 수 없습니다. 어지럽거나 실신했거나 몸이 좋지 않으면 의사에게 연락하세요. 응급 징후가 있으면 {emergencyNumber}에 신고하세요.',
   page: {
     unit: (unit) => `단위: ${unit}`,
     bands: '수치 구간과 몸의 느낌',
@@ -26,6 +27,7 @@ export const vital: Dict['vital'] = {
     feature: '기능',
     reading: '측정 방식',
     caution: '주의할 점',
+    estimate: '추정값',
     direct: '직접 측정',
     hint: '추정값·알림 등 참고용',
     notes: '함께 알아두면 좋은 점',

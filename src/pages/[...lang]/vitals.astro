@@ -29,8 +29,9 @@ const copy = t.vital.index;
     <div class="grid">
       {
         vitals.map((v) => {
-          const direct = [...new Set(v.devices.filter((d) => d.measuresDirectly).map((d) => d.name))];
-          const flags = [...new Set(v.devices.filter((d) => !d.measuresDirectly).map((d) => d.name))].filter((n) => !direct.includes(n));
+          const estimates = [...new Set(v.devices.filter((d) => d.measurement === 'estimate').map((d) => d.name))];
+          const direct = [...new Set(v.devices.filter((d) => d.measurement === 'direct').map((d) => d.name))];
+          const flags = [...new Set(v.devices.filter((d) => d.measurement === 'alert').map((d) => d.name))].filter((n) => !direct.includes(n));
           const normal = normalBand(v.bands);
           return (
             <a class="card" href={localePath(locale, `/vital/${v.id}/`)}>
@@ -55,6 +56,7 @@ const copy = t.vital.index;
               </span>
               <span class="devices">
                 {direct.length > 0 && <span class="tag">{t.vital.measuresDirectly(t.vital.list(direct))}</span>}
+                {estimates.map((name) => <span class="tag quiet">{t.home.device(name, 'estimate')}</span>)}
                 {flags.length > 0 && <span class="tag quiet">{t.vital.hintOnly(t.vital.list(flags))}</span>}
               </span>
             </a>
