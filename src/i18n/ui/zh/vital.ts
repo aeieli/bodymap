@@ -19,6 +19,7 @@ export const vital = {
     bandTitle: (label: string, range: string) => `${label}：${range}`,
     bandHidden: (label: string, severity: string) => `${label}（${severity}）`,
   },
+  unclassified: '本指南无法对这次读数（{reading}）分级。如有头晕、晕厥或身体不适，请联系医生。如有急症信号，请拨打 {emergencyNumber}。',
   page: {
     unit: (unit: string) => `单位：${unit}`,
     bands: '分段，以及每段会有什么感觉',
@@ -28,6 +29,7 @@ export const vital = {
     feature: '能做什么',
     reading: '读数',
     caution: '要注意',
+    estimate: '估算值',
     direct: '直接测',
     hint: '只提示',
     notes: '还要知道',

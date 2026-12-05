@@ -65,6 +65,7 @@ export const landing: Dict['landing'] = {
     safetySources: 'Las señales de alarma que aparecen sin un nombre de afección se refieren a causas que aún no cubrimos. Fuentes (en inglés): ',
   },
   department: {
+    noConditions: 'Ninguna afección de este directorio está vinculada actualmente a {department}.',
     role: {
       first: 'Primer contacto',
       'after-emergency': 'Especialista después de urgencias',

@@ -1,3 +1,5 @@
+import type { Locale } from '../i18n/locales';
+import { hospitalTeam } from '../i18n/hospital-team.ts';
 import { z } from 'zod';
 import { DEPARTMENT_IDS, type DepartmentId } from './departments.ts';
 import { URGENCIES } from './types.ts';
@@ -51,7 +53,7 @@ export interface CareStep {
 }
 
 /** Resolve the route once, before building any pages or reverse indexes. */
-export function resolveCare(route: CareRoute, profile: CareProfile) {
+export function resolveCare(route: CareRoute, profile: CareProfile, locale: Locale) {
   const { first, specialties, urgency } = route;
   let start: CareStep;
   let emergency: boolean;
@@ -68,10 +70,10 @@ export function resolveCare(route: CareRoute, profile: CareProfile) {
   if (emergency !== (urgency === 'emergency')) {
     throw new Error(`urgency "${urgency}" ${emergency ? 'must not' : 'must'} send people to the emergency department first or call an emergency service`);
   }
-  const distinctRoles = Boolean(route.timeframe) || 'service' in first || specialties.some((s) => s.access === 'referral');
+  const distinctRoles = (emergency && specialties.length > 0) || Boolean(route.timeframe) || 'service' in first || specialties.some((s) => s.access === 'referral');
   const following = specialties.map(({ department, access }) => ({
     department,
-    label: distinctRoles ? `${profile.departmentLabels[department]} (${profile.labels[access]})` : profile.departmentLabels[department],
+    label: distinctRoles ? `${profile.departmentLabels[department]} (${emergency ? hospitalTeam[locale] : profile.labels[access]})` : profile.departmentLabels[department],
   }));
   const steps = [start, ...following];
   const departments = steps.flatMap((step) => step.department ? [step.department] : []);

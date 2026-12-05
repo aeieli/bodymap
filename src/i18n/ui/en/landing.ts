@@ -66,6 +66,7 @@ export const landing: Dict['landing'] = {
     safetySources: 'The emergency signs that name no condition are about causes this site does not cover yet. Sources: ',
   },
   department: {
+    noConditions: 'No conditions in this directory currently link to {department}.',
     role: {
       first: 'Go here first',
       'after-emergency': 'Specialist after emergency care',

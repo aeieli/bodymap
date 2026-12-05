@@ -1,4 +1,5 @@
 ---
+import { bloodPressureCopy } from '../../../lib/blood-pressure-copy';
 import { LOCALES, localePath, localizedPaths, type Locale } from '../../../i18n/locales';
 import { ui } from '../../../i18n/ui';
 import BodyViewer from '../../../components/BodyViewer.astro';
@@ -65,7 +66,7 @@ const bands = vital.bands.map((b) => ({
                 </label>
               </div>
               <p class="check-result" data-check-result aria-live="polite" hidden></p>
-              <script type="application/json" data-check-strings set:html={JSON.stringify({ ...p.check, bands: vital.bands.map((b) => b.label) })} />
+              <script type="application/json" data-check-strings set:html={JSON.stringify({ ...p.check, ...bloodPressureCopy(vital, locale, care) })} />
             </form>
           )
         }
@@ -104,7 +105,7 @@ const bands = vital.bands.map((b) => ({
                     <th scope="row">{d.name}</th>
                     <td data-label={p.feature}>{d.feature}</td>
                     <td>
-                      <span class:list={['tag', { direct: d.measuresDirectly }]}>{d.measuresDirectly ? p.direct : p.hint}</span>
+                      <span class:list={['tag', { direct: d.measurement === 'direct' }]}>{d.measurement === 'alert' ? p.hint : p[d.measurement]}</span>
                     </td>
                     <td class="notes" data-label={p.caution}>{d.notes}</td>
                   </tr>
@@ -171,11 +172,12 @@ const bands = vital.bands.map((b) => ({
   let current = start;
 
   const show = async () => {
-    const band = bands[current]!;
-    where.textContent = band.where;
+    const band = bands[current];
+    where.hidden = !band;
+    where.textContent = band?.where ?? '';
     for (const b of buttons) b.setAttribute('aria-checked', String(Number(b.dataset.band) === current));
     const viewer = await whenViewer(figure);
-    viewer.setHighlight(band.regions.map((region) => ({ region, level: region === 'whole-body' ? 0.25 : 0.85 })));
+    viewer.setHighlight((band?.regions ?? []).map((region) => ({ region, level: region === 'whole-body' ? 0.25 : 0.85 })));
   };
 
   buttons.forEach((button, i) => {

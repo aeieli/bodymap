@@ -18,6 +18,7 @@ export const vital: Dict['vital'] = {
     bandTitle: (label, range) => `${label} : ${range}`,
     bandHidden: (label, severity) => `${label} (${severity.toLocaleLowerCase('fr')})`,
   },
+  unclassified: 'Cette mesure ({reading}) ne peut pas être classée selon ces recommandations. En cas de vertiges, de perte de connaissance ou de malaise, contactez un médecin. En présence de signes d’urgence, appelez le {emergencyNumber}.',
   page: {
     unit: (unit) => `Unité : ${unit}`,
     bands: 'Plages de valeurs et signes possibles',
@@ -27,6 +28,7 @@ export const vital: Dict['vital'] = {
     feature: 'Fonction',
     reading: 'Mesure',
     caution: 'À savoir',
+    estimate: 'Valeur estimée',
     direct: 'Mesure directe',
     hint: 'Simple indice',
     notes: 'Autres repères',

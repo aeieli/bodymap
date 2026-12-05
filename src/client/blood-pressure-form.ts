@@ -1,13 +1,11 @@
-import { fill } from '../i18n/format';
-import { interpretReading, parseBloodPressure, readingOf, type BloodPressureGuide } from '../lib/blood-pressure';
+import { interpretReading, parseBloodPressure, readingOf, type BloodPressureGuide, type ReadingCopy } from '../lib/blood-pressure';
 
 /** The reading page uses the same update for typing and for arrivals from search and the finder. */
 export function mountBloodPressureForm(check: HTMLFormElement, search: string, guide: BloodPressureGuide, select: (index: number) => void) {
-  const text = JSON.parse(check.querySelector('[data-check-strings]')!.textContent!) as {
+  const text = JSON.parse(check.querySelector('[data-check-strings]')!.textContent!) as ReadingCopy & {
     result: string;
     split: string;
     invalid: string;
-    bands: string[];
   };
   const top = check.querySelector<HTMLInputElement>('[data-top]')!;
   const bottom = check.querySelector<HTMLInputElement>('[data-bottom]')!;
@@ -29,8 +27,8 @@ export function mountBloodPressureForm(check: HTMLFormElement, search: string, g
       result.hidden = false;
       return;
     }
-    const { index, label, split } = interpretReading(typed, guide, text.bands);
-    result.textContent = `${fill(text.result, { reading: `${typed.systolic}/${typed.diastolic}`, band: label })}${split ? ` ${text.split}` : ''}`;
+    const { index, label, action, split } = interpretReading(typed, guide, text, text.result);
+    result.textContent = [label, action, split ? text.split : ''].filter(Boolean).join(' ');
     result.dataset.invalid = 'false';
     result.hidden = false;
     select(index);

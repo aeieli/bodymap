@@ -72,6 +72,7 @@ export const landing: Dict['landing'] = {
     safetySources: '질환 이름이 적히지 않은 응급 신호는 이 사이트에 아직 수록되지 않은 원인을 다룹니다. 참고 출처: ',
   },
   department: {
+    noConditions: '이 목록에는 현재 {department}와 연결된 질환이 없습니다.',
     role: {
       first: '먼저 방문하는 과',
       'after-emergency': '응급 진료 후 연계 전문과',

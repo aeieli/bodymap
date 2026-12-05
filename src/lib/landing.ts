@@ -133,10 +133,9 @@ export function symptomNote(disease: Disease, symptomId: string): string | null 
 export type DepartmentRole = 'first' | 'after-emergency' | 'alternative' | 'when-severe';
 
 export function departmentRole(disease: Disease, id: DepartmentId): DepartmentRole {
-  const i = disease.departments.indexOf(id);
   if (disease.care.steps[0]?.department === id) return 'first';
+  if (disease.urgency === 'emergency') return 'after-emergency';
   if (id === 'emergency') return 'when-severe';
-  if (i === 1 && disease.urgency === 'emergency') return 'after-emergency';
   return 'alternative';
 }
 

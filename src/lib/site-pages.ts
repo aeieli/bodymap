@@ -56,7 +56,8 @@ export function sitePages(content: Content & { index: ContentIndex }, locale: Lo
       const unavailable = care.unavailableDepartments.includes(id);
       return page('departments', `/department/${id}/`, {
         name: care.departmentLabels[id], unavailable, diseases: linked,
-        ...(unavailable || linked.some((d) => d.care.distinctRoles) ? { routeLabels: care.labels, routeHelp: care.copy.routeHelp } : {}),
+        ...(!linked.length ? { directoryIntro: care.copy.directoryIntro } : {}),
+        ...(!linked.length || linked.some((d) => d.care.distinctRoles) ? { routeLabels: care.labels, routeHelp: care.copy.routeHelp } : {}),
       });
     }),
     ...exams.map((e) => page('exams', `/exam/${e.id}/`, { exam: e, diseases: related(index.byExam.get(e.id)) })),

@@ -114,7 +114,7 @@ function localizeDisease(d: Disease, o: Overlay<'diseases'>, where: string, loca
   if (o.careRoute.urgency === 'emergency' && !o.redFlags.length) problems.add(where, 'an emergency disease needs red flags');
   let route;
   try {
-    route = resolveCare(o.careRoute, care);
+    route = resolveCare(o.careRoute, care, locale);
   } catch (error) {
     problems.add(where, String(error));
     return d;
@@ -180,7 +180,7 @@ export function localize(base: Content, locale: Locale, overlays: Overlays, care
   const parsed = CareProfileSchema.safeParse(careFile);
   if (!parsed.success) throw new Error(`${locale}/care: ${z.prettifyError(parsed.error)}`);
   const care = parsed.data;
-  if (locale === CONTENT_SOURCE_LOCALE) return { ...base, care, diseases: base.diseases.map((d) => ({ ...d, ...resolveCare(d.careRoute, care) })) };
+  if (locale === CONTENT_SOURCE_LOCALE) return { ...base, care, diseases: base.diseases.map((d) => ({ ...d, ...resolveCare(d.careRoute, care, locale) })) };
   const problems = new Problems();
   const apply = <C extends Collection, T extends { id: string }>(
     collection: C,

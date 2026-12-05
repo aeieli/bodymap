@@ -106,7 +106,7 @@ function vitalTitle(vital: Vital): string {
 }
 
 function vitalDescription(vital: Vital): string {
-  const devices = [...new Set(vital.devices.filter((device) => device.measuresDirectly).map((device) => device.name))].slice(0, 2);
+  const devices = [...new Set(vital.devices.filter((device) => device.measurement === 'direct').map((device) => device.name))].slice(0, 2);
   const tools = fewer(devices, or).map((device) => `Messmöglichkeiten: ${device}.`);
   return describe(
     [vital.seo?.lead ?? `${nameOf(vital)}: Welche Werte sind normal und wie können sich Abweichungen anfühlen?`],

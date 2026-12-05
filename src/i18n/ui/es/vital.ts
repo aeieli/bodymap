@@ -20,6 +20,7 @@ export const vital: Dict['vital'] = {
     bandTitle: (label, range) => `${label}: ${range}`,
     bandHidden: (label, severity) => `${label} (${lower(severity)})`,
   },
+  unclassified: 'Esta guía no clasifica esta lectura ({reading}). Si tiene mareos, se desmaya o se encuentra mal, contacte con un médico. Ante señales de alarma, llame al {emergencyNumber}.',
   page: {
     unit: (unit) => `Unidad: ${unit}`,
     bands: 'Rangos y síntomas que puede notar',
@@ -29,6 +30,7 @@ export const vital: Dict['vital'] = {
     feature: 'Qué hace',
     reading: 'Lectura',
     caution: 'Tenga en cuenta',
+    estimate: 'Valor estimado',
     direct: 'Mide directamente',
     hint: 'Solo orienta',
     notes: 'Otros datos',

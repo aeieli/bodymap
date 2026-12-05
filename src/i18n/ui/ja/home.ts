@@ -20,6 +20,6 @@ export const home: Dict['home'] = {
   painCount: (n) => `${n}種類の痛みをすべて見る →`,
   vitalsLede: '血圧が高くても自覚症状がないことはある？スマートウォッチで気づける？',
   offReading: (label, feelings) => `${label}：${feelings.join('、')}。`,
-  device: (name, direct) => `${name}：${direct ? '数値を直接測定' : '参考情報のみ'}`,
+  device: (name, measurement) => `${name}：${measurement === 'estimate' ? '推定値' : measurement === 'direct' ? '数値を直接測定' : '参考情報のみ'}`,
   emergencyHeading: `今すぐ${care.emergencyNumber}番で救急車を呼ぶサイン`,
 };

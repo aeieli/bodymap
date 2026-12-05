@@ -56,6 +56,7 @@ export const finder: Dict['finder'] = {
   exams: (names) => names.join(', '),
   painCard: (card) => card.join(', '),
   client: {
+    markEmergencySign: 'I have one of these warning signs',
     stepTitle: {
       region: 'Step 1: Where it bothers you',
       pain: 'Step 2: Which pain is most like yours',

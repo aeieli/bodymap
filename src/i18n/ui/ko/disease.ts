@@ -25,6 +25,7 @@ export const disease: Dict['disease'] = {
   departments: '진료과',
   severePain: (department) => `통증이 심할 때 · ${department}`,
   exams: '보통 시행하는 검사',
+  ambulanceWarning: '다음 증상이 하나라도 있으면 즉시 {emergencyNumber}에 신고하세요',
   redFlags: `아래 중 하나라도 있으면 지금 바로 ${care.emergencyNumber}에 신고하거나 응급실로 가세요`,
   seeDoctorSoon: '진료가 필요한 경우와 방문 시점',
   related: '같은 부위의 다른 질환',

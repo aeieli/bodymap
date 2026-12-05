@@ -129,7 +129,7 @@ function vitalDescription(vital: Vital): string {
   const base = shortName(vital.name);
   const lead = vital.seo?.lead
     ?? `${base}의 정상 범위와 수치가 높거나 낮을 때 나타나는 증상을 알아보세요.`;
-  const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly).map((d) => shortName(d.name)))].slice(0, 2);
+  const devices = [...new Set(vital.devices.filter((d) => d.measurement === 'direct').map((d) => shortName(d.name)))].slice(0, 2);
   const tools = devices.map((_, i) => `직접 측정 기기는 ${joinComma(devices.slice(i))} 등입니다.`);
   return describe(
     [lead, `${base} 측정 방법과 수치 해석 기준을 알기 쉽게 정리했습니다.`],

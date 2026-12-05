@@ -93,7 +93,7 @@ function vitalDescription(vital: Vital): string {
     'sleep-breathing': '了解睡眠呼吸暂停如何划分严重程度，以及夜间和白天可能出现哪些症状。',
   };
   const lead = vital.seo?.lead ?? leads[vital.id] ?? `了解${vital.name}的正常范围，以及数值偏高或偏低时可能出现的症状。`;
-  const devices = [...new Set(vital.devices.filter((d) => d.measuresDirectly).map((d) => d.name))].slice(0, 2);
+  const devices = [...new Set(vital.devices.filter((d) => d.measurement === 'direct').map((d) => d.name))].slice(0, 2);
   return describe(
     [lead],
     devices.length ? [`能直接测的有${devices.join('、')}。`] : [],

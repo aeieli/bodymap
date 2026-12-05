@@ -14,6 +14,8 @@ import Layout from '../../../layouts/Layout.astro';
 import { DEPARTMENT_IDS, type DepartmentId } from '../../../domain/departments';
 import { loadContent } from '../../../i18n/content';
 import type { Disease } from '../../../domain/types';
+import { fill } from '../../../i18n/format';
+import { hospitalTeam } from '../../../i18n/hospital-team';
 import { departmentLanding } from '../../../lib/landing';
 import { shortName } from '../../../lib/names';
 import { seo } from '../../../lib/seo';
@@ -43,14 +45,23 @@ const crumbs = [
 ];
 
 const firsts = page.diseases.filter((x) => x.role === 'first').length;
-const lede = unavailable ? content.care.labels.unavailable : diseases.length === 1 ? t.ledeOne(total, names(diseases), name) : t.ledeMany(total, diseases.length, firsts, name);
+let lede;
+if (unavailable) lede = content.care.labels.unavailable;
+else if (diseases.length === 0) lede = [fill(t.noConditions, { department: name }), content.care.copy.directoryIntro].join(' ');
+else if (diseases.length === 1) lede = t.ledeOne(total, names(diseases), name);
+else lede = t.ledeMany(total, diseases.length, firsts, name);
 
-const rows = page.diseases.map(({ disease, role, routeDetails }) => ({
-  disease,
-  tag: disease.careRoute.specialties.find((s) => s.department === id)?.access === 'referral' ? content.care.labels.referral : t.role[role],
-  note: landing.labels(disease.symptoms.slice(0, 4).map((s) => symptomById.get(s.symptom)!.name)),
-  details: routeDetails ?? [t.order(disease.care.steps.map((s) => s.label))],
-}));
+const rows = page.diseases.map(({ disease, role, routeDetails }) => {
+  const specialty = disease.careRoute.specialties.find((s) => s.department === id);
+  let tag = t.role[role];
+  if (role === 'after-emergency') tag = hospitalTeam[locale];
+  else if (specialty?.access === 'referral') tag = content.care.labels.referral;
+  return {
+    disease, tag,
+    note: landing.labels(disease.symptoms.slice(0, 4).map((s) => symptomById.get(s.symptom)!.name)),
+    details: routeDetails ?? [t.order(disease.care.steps.map((s) => s.label))],
+  };
+});
 
 const usedFor = (examId: string) => diseases.filter((d) => d.exams.includes(examId));
 const examItems = page.exams.slice(0, 10).map(({ item }) => ({ href: `/exam/${item.id}/`, label: item.name, meta: landing.usedFor(names(usedFor(item.id))) }));

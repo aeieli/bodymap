@@ -26,6 +26,7 @@ export const disease: Dict['disease'] = {
   departments: 'Care services and specialists',
   severePain: (department) => `If the pain is severe · ${department}`,
   exams: 'Tests doctors usually order',
+  ambulanceWarning: 'Call {emergencyNumber} now for any of these signs',
   redFlags: 'Get emergency care now for any of these signs. Call 911 for life-threatening symptoms, including signs of a heart attack or stroke, or if you cannot get to the emergency room safely.',
   seeDoctorSoon: 'Contact a health care provider promptly for any of these signs',
   related: 'Other conditions in the same area',

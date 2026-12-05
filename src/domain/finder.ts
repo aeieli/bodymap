@@ -13,6 +13,7 @@ export type FinderDisease = Pick<Disease, 'id' | 'name' | 'regions' | 'urgency' 
 
 /** Region, pain types and symptoms, plus the optional level, onset and duration answers of CourseAnswer. */
 export interface FinderQuery extends CourseAnswer {
+  emergencySign?: true;
   region: RegionId | null;
   painTypes: readonly string[];
   symptoms: readonly string[];
@@ -39,6 +40,12 @@ const byName = new Intl.Collator('zh-Hans-CN');
 // typical ranges, which are estimates, reorder diseases but rarely outweigh what someone picked.
 export const MATCH_POINTS = 10;
 export const COURSE_POINTS = 3;
+
+/** A warning sign or a linked emergency condition takes precedence over the ranked matches. */
+export function needsEmergencyAction(query: FinderQuery, diseases: readonly FinderDisease[]): boolean {
+  return Boolean(query.emergencySign) || diseases.some((d) =>
+    d.urgency === 'emergency' && d.symptoms.some(({ symptom }) => query.symptoms.includes(symptom)));
+}
 
 /**
  * The course of the pain entries the picked pain types name, or of all of them when none was picked or none fits; the
@@ -100,6 +107,7 @@ export function parseFinderQuery(
   const onset = params.get('onset');
   const duration = params.get('dur');
   return {
+    ...(params.get('warning') === '1' ? { emergencySign: true as const } : {}),
     region: region !== null && REGION_SET.has(region) ? (region as RegionId) : null,
     painTypes: idList(params.get('pain'), known.painTypes),
     symptoms: idList(params.get('s'), known.symptoms),
@@ -112,6 +120,7 @@ export function parseFinderQuery(
 /** The finder URL for a query; ids are kebab-case, so the commas stay readable. */
 export function finderHref(query: Partial<FinderQuery>): string {
   const parts = [
+    query.emergencySign ? 'warning=1' : '',
     query.region ? `region=${query.region}` : '',
     query.painTypes?.length ? `pain=${query.painTypes.join(',')}` : '',
     query.symptoms?.length ? `s=${query.symptoms.join(',')}` : '',

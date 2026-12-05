@@ -1,4 +1,5 @@
 ---
+import { bloodPressureCopy } from '../lib/blood-pressure-copy';
 import '../styles/global.css';
 import Seo from '../components/Seo.astro';
 import CreditsPopover from '../components/site/CreditsPopover.astro';
@@ -61,7 +62,7 @@ const searchStrings = JSON.stringify({
   bloodPressure: {
     label: t.site.search.bloodPressure,
     kind: t.terms.nav.vital,
-    bands: bloodPressure.bands.map((b) => b.label),
+    ...bloodPressureCopy(bloodPressure, locale, content.care),
     href: localePath(locale, '/vital/blood-pressure/'),
   },
 });

@@ -148,31 +148,31 @@
       {
         "name": "Tensiomètre électronique au bras",
         "feature": "Mesure la pression systolique, la pression diastolique et le pouls",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "La HAS recommande un modèle validé dont le brassard est adapté à votre bras. Préférez-le à un tensiomètre au poignet pour l’automesure."
       },
       {
         "name": "HUAWEI WATCH D2",
         "feature": "Mesure au poignet avec un petit brassard gonflable, ponctuellement ou sur 24 heures",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Dispositif médical marqué CE pour cette fonction. Le fabricant indique un âge d’au moins 18 ans et un tour de poignet de 13 à 21 cm. Suivez la notice et demandez l’avis de votre médecin si vous avez une maladie chronique ou un trouble du rythme."
       },
       {
         "name": "HUAWEI WATCH D3",
         "feature": "Mesure de la tension au poignet avec un brassard gonflable",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Le fabricant indique un marquage CE pour cette fonction. Suivez les indications de la notice."
       },
       {
         "name": "Samsung Galaxy Watch (Samsung Health Monitor)",
         "feature": "Estime la tension après étalonnage avec un tensiomètre au bras",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "En France, cette fonction nécessite un téléphone Samsung Galaxy sous Android 12 ou plus récent et un étalonnage tous les 28 jours. Elle est réservée aux personnes de 22 ans ou plus. Vérifiez les contre-indications du fabricant, notamment si vous avez un trouble du rythme, une insuffisance cardiaque ou un diabète, ou si vous prenez un anticoagulant."
       },
       {
         "name": "Apple Watch",
         "feature": "Notifications d’hypertension",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Disponible en France sur les modèles compatibles. La montre recherche des tendances sur environ 30 jours. Elle ne donne aucun chiffre de tension. En cas de notification, prenez votre tension avec un tensiomètre au bras et parlez-en à votre médecin traitant."
       }
     ],
@@ -316,19 +316,19 @@
       {
         "name": "Prendre son pouls avec les doigts",
         "feature": "Comptez le pouls au poignet, côté pouce, ou sur le côté du cou",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Asseyez-vous d’abord au calme pendant 10 minutes, puis comptez pendant une minute entière, ou pendant 30 secondes puis multipliez par 2. Au cou, n’appuyez que d’un côté à la fois."
       },
       {
         "name": "Apple Watch",
         "feature": "App Fréquence cardiaque et notifications de fréquence cardiaque élevée ou faible",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Vous pouvez choisir vos propres seuils de fréquence cardiaque élevée et basse, et la montre vous prévient quand votre fréquence reste au-dessus ou en dessous. Nécessite une Series 1 ou un modèle plus récent, et 13 ans ou plus. Vous ne recevez pas ces alertes quand le mode Économie d’énergie est activé. L’Apple Watch ne peut pas détecter une crise cardiaque."
       },
       {
         "name": "Oxymètre de pouls au doigt",
         "feature": "Affiche votre pouls pendant qu’il mesure l’oxygène dans le sang",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Le chiffre affiché correspond au nombre de pulsations."
       }
     ],
@@ -445,31 +445,31 @@
       {
         "name": "Apple Watch",
         "feature": "App ECG (ECG à 1 dérivation)",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Posez le bras sur une table et gardez un doigt de l’autre main sur la Digital Crown pendant les 30 secondes d’enregistrement. L’app est disponible en France sur les modèles compatibles, à partir de 22 ans. La version 2 recherche une FA entre 50 et 150 bpm. Un résultat normal ne permet pas d’exclure un infarctus ou un autre trouble du rythme."
       },
       {
         "name": "Apple Watch",
         "feature": "Notifications d’arythmie",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Utilise le capteur optique pour contrôler de temps en temps votre rythme cardiaque quand vous êtes immobile, et ne signale une fibrillation auriculaire possible qu’après avoir détecté un rythme irrégulier à plusieurs reprises. La surveillance n’est pas continue, et une personne atteinte de fibrillation auriculaire peut ne recevoir aucune alerte. Ne convient pas aux personnes de moins de 22 ans ni à celles chez qui une fibrillation auriculaire a déjà été diagnostiquée. Disponible en France."
       },
       {
         "name": "Apple Watch",
         "feature": "Historique de FA",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Pour les personnes de 22 ans ou plus chez qui une fibrillation auriculaire a été diagnostiquée. Chaque lundi, la montre indique la part du temps, sur la semaine écoulée, pendant laquelle votre rythme cardiaque a montré des signes de fibrillation auriculaire ; la plus petite valeur affichée est « 2 % ou moins ». Pour obtenir une estimation chaque semaine, portez la montre au moins 12 heures par jour et 5 jours par semaine. Elle ne vous prévient pas pendant un épisode de fibrillation auriculaire. Disponible en France."
       },
       {
         "name": "Samsung Galaxy Watch (Samsung Health Monitor)",
         "feature": "Électrocardiogramme à une dérivation",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Fonction disponible en France sur les appareils compatibles. Demandez au médecin d’interpréter tout résultat qui vous inquiète."
       },
       {
         "name": "Withings ScanWatch 2",
         "feature": "Électrocardiogramme à une dérivation",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Le fabricant indique un marquage CE pour la fonction ECG. Si la montre signale un rythme irrégulier, montrez l’enregistrement à votre médecin traitant."
       }
     ],
@@ -581,13 +581,13 @@
       {
         "name": "Oxymètre de pouls au doigt",
         "feature": "Mesure l’oxygène dans le sang et affiche votre pouls en même temps",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Posez-le sur un doigt chaud et immobile, sans vernis ni faux ongle. Le résultat peut s’écarter de quelques points de la valeur réelle."
       },
       {
         "name": "Apple Watch",
         "feature": "App Oxygène sanguin",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Fonction disponible en France sur les modèles compatibles, pour les personnes de 18 ans ou plus. Pour mesurer, posez le poignet à plat et restez immobile. Le froid, les mouvements et certains tatouages peuvent gêner la mesure. Apple réserve cette fonction au suivi du bien-être."
       }
     ],
@@ -686,19 +686,19 @@
       {
         "name": "Thermomètre",
         "feature": "Mesure la température corporelle selon la méthode indiquée dans sa notice",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "La valeur dépend de l’endroit où vous faites la mesure. Suivez la notice pour choisir et utiliser le thermomètre."
       },
       {
         "name": "Apple Watch",
         "feature": "Température au poignet",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Mesure la température du poignet pendant le sommeil. Il lui faut environ 5 nuits pour établir votre valeur de référence personnelle ; ensuite, elle n’affiche que les écarts par rapport à cette référence, et non une température. Ce n’est pas un thermomètre : elle ne peut pas prendre une mesure à la demande, et ce n’est pas un dispositif médical. Nécessite une Series 8 ou plus récente, n’importe quelle Ultra ou une SE 3, et 14 ans ou plus."
       },
       {
         "name": "Apple Watch",
         "feature": "App Signes vitaux",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Rassemble la fréquence cardiaque nocturne, la fréquence respiratoire, l’oxygène dans le sang, la température du poignet et la durée du sommeil. Une fois que vous avez dormi 7 jours avec la montre pour établir votre plage habituelle, elle vous prévient le lendemain matin si plusieurs mesures sortent de cette plage. Les Series 12 et Ultra 4 ajoutent la fréquence cardiaque au repos et la VFC pendant la journée. Apple précise que l’app n’est pas destinée à un usage médical. L’app est disponible en France."
       }
     ],
@@ -861,19 +861,19 @@
       {
         "name": "Lecteur de glycémie au doigt",
         "feature": "Mesure le glucose dans une goutte de sang capillaire",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "De nombreux lecteurs vendus en France affichent la glycémie en mg/dL. Vérifiez votre unité et suivez le plan de surveillance de votre équipe soignante."
       },
       {
         "name": "Capteur de glucose en continu",
         "feature": "Suit le glucose dans le liquide sous la peau",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Par exemple FreeStyle Libre 2 Plus, 3 Plus ou Select et Dexcom ONE+ ou G7. Vérifiez l’unité de votre appareil. Si la mesure ne correspond pas à ce que vous ressentez, suivez la notice et le plan convenu avec votre équipe soignante."
       },
       {
         "name": "Apple Watch et autres montres et bagues connectées",
         "feature": "Ne mesurent pas la glycémie",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Le 21 février 2024, la FDA américaine a averti qu’elle n’avait autorisé aucune montre ni aucune bague prétendant mesurer ou estimer la glycémie sans percer la peau, et a demandé de ne pas les acheter ni les utiliser. C’est différent pour une montre qui affiche les données d’un appareil autorisé, comme un capteur de glucose en continu."
       }
     ],
@@ -1001,13 +1001,13 @@
       {
         "name": "Apple Watch",
         "feature": "Fréquence respiratoire pendant le sommeil",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Enregistre votre fréquence respiratoire pendant que vous dormez avec la montre au poignet. Vous pouvez voir la plage pendant le sommeil dans la rubrique Respiration de l’app Santé de l’iPhone. Apple précise que la fonction n’est pas destinée à un usage médical."
       },
       {
         "name": "Apple Watch",
         "feature": "App Signes vitaux",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Compare votre fréquence respiratoire nocturne, ainsi que votre fréquence cardiaque, l’oxygène dans le sang, la température du poignet et d’autres mesures, à votre plage habituelle, et vous prévient le lendemain matin si plusieurs d’entre elles en sortent. Apple précise que l’app n’est pas destinée à un usage médical."
       }
     ],
@@ -1061,13 +1061,13 @@
       {
         "name": "Apple Watch",
         "feature": "VFC dans l’app Signes vitaux",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Sur les Series 12 et Ultra 4, l’app Signes vitaux affiche la VFC la nuit et pendant la journée, et la compare à votre plage habituelle. Apple précise que l’app n’est pas destinée à un usage médical."
       },
       {
         "name": "Withings ScanWatch 2",
         "feature": "Variabilité de la fréquence cardiaque pendant la nuit",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "La montre suit la VFC pendant le sommeil. Comparez vos mesures sur le même appareil au fil du temps."
       }
     ],
@@ -1170,25 +1170,25 @@
       {
         "name": "Enregistrement du sommeil (polysomnographie, PSG)",
         "feature": "Surveillance pendant la nuit dans un centre du sommeil pour confirmer le diagnostic et évaluer sa gravité",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Examen qui enregistre aussi les phases et la qualité du sommeil."
       },
       {
         "name": "Polygraphie ventilatoire à domicile",
         "feature": "Un appareil portable enregistre la fréquence cardiaque, l’oxygène dans le sang, l’effort respiratoire, la position du corps et le flux d’air par le nez.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "L’appareil enregistre la respiration et plusieurs autres paramètres. En cas de résultat négatif avec des symptômes persistants, le médecin peut proposer une polysomnographie."
       },
       {
         "name": "Apple Watch",
         "feature": "Notifications d’apnée du sommeil",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "La montre utilise l’accéléromètre pour repérer les troubles de la respiration pendant le sommeil et classe chaque nuit comme « élevée » ou « non élevée ». Elle analyse les données tous les 30 jours et signale une apnée du sommeil possible, modérée à sévère, quand les nuits élevées se répètent. Vous devez porter la montre pour dormir au moins 10 nuits sur 30 jours. Elle ne calcule pas d’IAH et ne permet pas de poser un diagnostic. Nécessite une Series 9, une Ultra 2 ou un modèle plus récent, ou une SE 3 ; pour les personnes de 18 ans ou plus chez qui aucune apnée du sommeil n’a été diagnostiquée. Ne pas recevoir de notification ne veut pas dire que vous n’avez pas d’apnée du sommeil. Disponible en France."
       },
       {
         "name": "Withings Sleep Analyzer",
         "feature": "Capteur placé sous le matelas qui repère des signes d’apnée du sommeil",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Le fabricant indique un marquage CE pour la détection de l’apnée. Montrez le résultat à votre médecin si vous avez des symptômes ou recevez une alerte."
       }
     ],
@@ -1338,13 +1338,13 @@
       {
         "name": "Pèse-personne",
         "feature": "Mesure le poids corporel",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Divisez votre poids (en kg) par le carré de votre taille (en mètres) pour obtenir votre IMC."
       },
       {
         "name": "Ruban à mesurer",
         "feature": "Mesure le tour de taille",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Faites le tour de la taille à l’horizontale, à l’endroit décrit ci-dessus."
       }
     ],

@@ -65,6 +65,7 @@ export const landing: Dict['landing'] = {
     safetySources: '病名が書かれていない緊急サインは、本サイトでまだ扱っていない病気が原因の場合についての注意です。緊急サインの参考資料',
   },
   department: {
+    noConditions: 'このサイトには現在、{department}に関連付けられた病気はありません。',
     role: {
       first: '最初に相談できる診療科',
       'after-emergency': '救急対応のあとに診る専門科',

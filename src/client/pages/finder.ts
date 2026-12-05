@@ -1,4 +1,4 @@
-import { finderHref, parseFinderQuery, rankDiseases, type FinderDisease } from '../../domain/finder';
+import { finderHref, needsEmergencyAction, parseFinderQuery, rankDiseases, type FinderDisease } from '../../domain/finder';
 import { flowReducer, hasPicks, initialFlow, isStep, STEPS, stepStatus, type FlowAction, type FlowState, type Step } from '../../domain/finder-flow';
 import { regionsForView, viewToShow, type Facing } from '../../domain/finder-regions';
 import { COURSE_QUESTIONS, courseGlow, emergencyNotice, isDuration, isOnset, painLevelBand, type CourseQuestion, type PainLevelBand } from '../../domain/pain-course';
@@ -47,6 +47,8 @@ const figure = $<HTMLElement>('figure.finder-viewer');
 const courseFigure = $<HTMLElement>('figure.course-viewer');
 const slider = $<HTMLInputElement>('[data-level]');
 const levelUnsure = $<HTMLButtonElement>('[data-level-unsure]');
+const signAction = $<HTMLElement>('[data-sign-action]');
+const emergencySign = $<HTMLInputElement>('[data-emergency-sign]');
 const urgentBoxes = $$<HTMLElement>('[data-urgent]');
 const picked = $<HTMLElement>('[data-picked]');
 const tip = $<HTMLElement>('[data-hover-tip]');
@@ -138,7 +140,7 @@ function renderRail() {
   summarize('region', state.region ? name(state.region) : t.none.region);
   summarize('pain', state.painTypes.length ? state.painTypes.map((id) => data.painTypes[id]).join(t.painJoin) : t.none.pain);
   summarize('course', Object.values(courseWords()).filter(Boolean).join(t.courseJoin) || t.none.course);
-  summarize('symptoms', state.symptoms.length ? state.symptoms.map((id) => data.symptoms[id]).join(t.symptomJoin) : t.none.symptoms);
+  summarize('symptoms', [...state.symptoms.map((id) => data.symptoms[id]), ...(state.emergencySign ? [t.markEmergencySign] : [])].join(t.symptomJoin) || t.none.symptoms);
 
   const regionRail = rails.get('region')!;
   const dot = regionRail.querySelector<HTMLElement>('[data-thumb-dot]');
@@ -356,6 +358,9 @@ function glowCourse() {
 // and above the results, whatever the order says.
 function renderUrgent() {
   const notice = emergencyNotice(state, diseasesForSex());
+  emergencySign.checked = Boolean(state.emergencySign);
+  const pickedWarning = needsEmergencyAction(state, data.diseases);
+  signAction.hidden = !pickedWarning || (notice !== null && (state.step === 'course' || state.step === 'results'));
   for (const box of urgentBoxes) {
     box.hidden = !notice;
     if (!notice) continue;
@@ -373,8 +378,9 @@ function renderUrgent() {
       }),
     );
   }
-  if (notice && !urgentShown) announce.textContent = `${t.urgentTitle}. ${t.urgentAction}`;
-  urgentShown = notice !== null;
+  const urgent = pickedWarning || notice !== null;
+  if (urgent && !urgentShown) announce.textContent = t.urgentAction;
+  urgentShown = urgent;
 }
 
 function renderResults() {
@@ -422,7 +428,7 @@ function renderActions() {
     region: state.region !== null,
     pain: state.painTypes.length > 0,
     course: COURSE_QUESTIONS.some((q) => state[q] !== undefined),
-    symptoms: state.symptoms.length > 0,
+    symptoms: state.symptoms.length > 0 || Boolean(state.emergencySign),
     results: false,
   };
   for (const [step, panel] of panels) {
@@ -490,6 +496,7 @@ $<HTMLButtonElement>('[data-rp-next]').addEventListener('click', () => dispatch(
 $<HTMLButtonElement>('[data-show-results]').addEventListener('click', () => dispatch({ type: 'showResults' }));
 figure.addEventListener('bodyviewer:facing', (event) => turnList((event as CustomEvent<Facing>).detail));
 for (const card of $$<HTMLButtonElement>('[data-pain]')) card.addEventListener('click', () => dispatch({ type: 'togglePain', id: card.dataset.pain! }));
+emergencySign.addEventListener('change', () => dispatch({ type: 'setEmergencySign', marked: emergencySign.checked }));
 for (const chip of $$<HTMLButtonElement>('[data-symptom]')) chip.addEventListener('click', () => dispatch({ type: 'toggleSymptom', id: chip.dataset.symptom! }));
 slider.addEventListener('input', () => dispatch({ type: 'setLevel', level: slider.valueAsNumber }));
 // A tap on the track where the hidden thumb already sits changes no value, so it fires no input event.

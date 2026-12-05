@@ -196,7 +196,7 @@ const diseaseSchema = (profile: CareProfile) => z
   })
   .transform(({ symptomNotes, ...disease }, ctx): Disease => {
     try {
-      return { ...disease, symptoms: disease.symptoms.map(({ symptom }) => ({ symptom, note: symptomNotes[symptom] })), ...resolveCare(disease.careRoute, profile) };
+      return { ...disease, symptoms: disease.symptoms.map(({ symptom }) => ({ symptom, note: symptomNotes[symptom] })), ...resolveCare(disease.careRoute, profile, 'zh') };
     } catch (error) {
       ctx.addIssue({ code: 'custom', path: ['careRoute'], message: String(error) });
       return z.NEVER;
@@ -215,6 +215,14 @@ const bpThreshold = z.strictObject({
   showSplit: z.boolean().optional(),
 }).refine((t) => t.systolic !== undefined || t.diastolic !== undefined, 'A BP threshold needs at least one limit');
 
+const deviceFields = { name: text, feature: text };
+const device = z.union([
+  z.strictObject({ ...deviceFields, measurement: z.enum(['direct', 'estimate', 'alert']), notes: text }),
+  z.strictObject({ ...deviceFields, measuresDirectly: z.boolean(), notes: text }).transform(({ name, feature, measuresDirectly, notes }) => ({
+    name, feature, measurement: measuresDirectly ? 'direct' as const : 'alert' as const, notes,
+  })),
+]);
+
 export const VitalSchema = z.strictObject({
   id,
   name: text,
@@ -230,6 +238,7 @@ export const VitalSchema = z.strictObject({
         id,
         label: text,
         range: text,
+        action: text.optional(),
         severity: z.enum(['low', 'normal', 'elevated', 'high', 'critical']),
         usual: z.boolean().optional(),
         feelings: z.array(text),
@@ -238,9 +247,7 @@ export const VitalSchema = z.strictObject({
     )
     .min(1),
   notes: z.array(text),
-  devices: z.array(
-    z.strictObject({ name: text, feature: text, measuresDirectly: z.boolean(), notes: text }),
-  ),
+  devices: z.array(device),
   sources: z.array(SourceSchema).min(1),
   review: z.array(text),
 }).superRefine((v, ctx) => {

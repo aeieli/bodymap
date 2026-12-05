@@ -169,8 +169,8 @@ describe('page copy', () => {
     for (const locale of ['zh', 'en'] as const) {
       const bp = loadContent(locale).vitals.find((v) => v.id === 'blood-pressure')!;
       const devices = [
-        { name: 'DEMO', measuresDirectly: true, feature: 'Reading', notes: 'Fixture' },
-        { name: 'HINT', measuresDirectly: false, feature: 'Alert', notes: 'Fixture' },
+        { name: 'DEMO', measurement: 'direct' as const, feature: 'Reading', notes: 'Fixture' },
+        { name: 'HINT', measurement: 'alert' as const, feature: 'Alert', notes: 'Fixture' },
       ];
       const description = seo(locale).vitalDescription({ ...bp, seo: undefined, devices });
       expect(description).toContain('DEMO');

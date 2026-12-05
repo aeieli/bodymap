@@ -123,7 +123,7 @@ function vitalTitle(vital: Vital): string {
 
 function vitalDescription(vital: Vital): string {
   const lead = vital.seo?.lead ?? `${shortName(vital.name)}: valores normales y síntomas que pueden aparecer si la lectura es alta o baja.`;
-  const devices = [...new Set(vital.devices.filter((device) => device.measuresDirectly).map((device) => device.name))];
+  const devices = [...new Set(vital.devices.filter((device) => device.measurement === 'direct').map((device) => device.name))];
   return describe([lead, `${shortName(vital.name)}: descubra cómo se mide, qué significan los resultados y qué valores requieren atención médica.`],
     examples(devices, 2, alternatives).map((devices) => `Opciones para medir: ${devices}.`),
     ['Mire qué resultados requieren atención médica.', 'Aprenda cuándo consultar.']);

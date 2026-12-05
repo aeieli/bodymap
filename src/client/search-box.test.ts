@@ -56,7 +56,7 @@ const strings = {
   kinds: ui('en').site.search.kinds,
   empty: ui('en').site.search.empty,
   unavailable: ui('en').site.search.unavailable,
-  bloodPressure: { label: '{reading} · {band}', kind: 'Reading', bands: local.bands.map((b) => b.label), href: '/vital/blood-pressure/' },
+  bloodPressure: { label: '{reading} · {band}', kind: 'Reading', bands: local.bands.map((b) => b.label), actions: { upper: 'Call the fixture emergency service.' }, unclassified: '{reading} is unclassified. Contact your doctor if unwell.', href: '/vital/blood-pressure/' },
 };
 const entries = [
   { id: 'chest-pain', kind: 'symptom', label: 'Chest pain', hint: '', href: '/find/?s=chest-pain', terms: ['chestpain'] },
@@ -129,23 +129,26 @@ describe('site search', () => {
     const box = await searchBox();
     box.type(pair);
     const link = box.list.children[0]!.children[0]!;
-    expect(link.children[0]!.children[0]!.textContent).toBe(`${pair} · Fixture upper`);
+    expect(link.children[0]!.children[0]!.textContent).toBe(`${pair} · Fixture upper Call the fixture emergency service.`);
     const { finderSearchTarget } = await import('./finder-search');
     expect(await finderSearchTarget(new URLSearchParams({ q: pair }), (path) => path)).toBe(link.href);
 
     const form = new ElementStub();
     const fields = Object.fromEntries(['top', 'bottom', 'check-result', 'check-strings'].map((key) => [`[data-${key}]`, new ElementStub()]));
-    fields['[data-check-strings]']!.textContent = JSON.stringify({ ...ui('en').vital.page.check, bands: strings.bloodPressure.bands });
+    fields['[data-check-strings]']!.textContent = JSON.stringify({ ...ui('en').vital.page.check, ...strings.bloodPressure });
     form.querySelector = (key) => fields[key!]!;
     const select = vi.fn();
     mountBloodPressureForm(form as unknown as HTMLFormElement, new URL(link.href, 'https://bodymap.test').search, guide, select);
     expect(guide.bandIds[select.mock.lastCall![0]]).toBe('upper');
-    expect(fields['[data-check-result]']!.textContent).toContain('Fixture upper');
-    fields['[data-top]']!.value = '115';
-    fields['[data-bottom]']!.value = '74';
+    expect(fields['[data-check-result]']!.textContent).toContain('Fixture upper. Call the fixture emergency service.');
+    fields['[data-top]']!.value = '80';
+    fields['[data-bottom]']!.value = '45';
     fields['[data-bottom]']!.dispatchEvent(new Event('input'));
-    expect(guide.bandIds[select.mock.lastCall![0]]).toBe('baseline');
-    expect(fields['[data-check-result]']!.textContent).toContain('Fixture baseline');
+    expect(select).toHaveBeenLastCalledWith(-1);
+    box.type('80/45');
+    const neutral = '80/45 is unclassified. Contact your doctor if unwell.';
+    expect(fields['[data-check-result]']!.textContent).toBe(neutral);
+    expect(box.list.children[0]!.children[0]!.children[0]!.children[0]!.textContent).toBe(neutral);
   });
 
   it('answers blood pressure locally and clears the previous hit before a failing text lookup', async () => {
@@ -208,7 +211,9 @@ describe('finder search', () => {
       return rail;
     });
     const symptoms = { 'testicle-pain': 'Testicle pain', 'menstrual-pain': 'Period pain' };
-    const finderData = { diseases: [], regions: {}, painTypes: {}, symptoms, symptomOrder: Object.keys(symptoms), strings: ui('en').finder.client };
+    const diseases = [{ id: 'fixture', name: 'Emergency condition', sex: 'male', urgency: 'emergency', symptoms: [{ symptom: 'testicle-pain' }], regions: [], pain: [] }];
+    const finderData = { diseases, painLevel: ui('en').terms.painLevel, regions: {}, painTypes: {}, symptoms, symptomOrder: Object.keys(symptoms), strings: ui('en').finder.client };
+    const signAction = new ElementStub();
     const mismatch = new ElementStub();
     const mismatchText = new ElementStub();
     vi.stubGlobal('document', {
@@ -219,11 +224,12 @@ describe('finder search', () => {
         return null;
       },
       querySelector: (selector: string) =>
+        selector === '[data-sign-action]' ? signAction :
         selector === '[data-model-mismatch]' ? mismatch :
         selector === '[data-model-mismatch-text]' ? mismatchText : new ElementStub(),
       querySelectorAll: (selector: string) => selector === '[data-rail]' ? rails : [],
     });
-    return { page, replaceState, mismatch, mismatchText, symptoms };
+    return { page, replaceState, mismatch, mismatchText, symptoms, signAction };
   }
 
   it.each([
@@ -242,6 +248,13 @@ describe('finder search', () => {
     else expect(replaceState).toHaveBeenCalledWith(expect.objectContaining({ flow: expect.any(Object) }), '', '/find/');
     if (indexUrl) expect(fetchIndex).toHaveBeenCalledExactlyOnceWith(indexUrl);
     else expect(fetchIndex).not.toHaveBeenCalled();
+  });
+
+  it.each(['?warning=1', '?s=testicle-pain&sex=f&level=1'])('shows the emergency action independently of the results at %s', async (query) => {
+    const { signAction } = openFinder('en', `/find/${query}`);
+    signAction.hidden = true;
+    await import('./pages/finder');
+    expect(signAction.hidden).toBe(false);
   });
 
   it.each([

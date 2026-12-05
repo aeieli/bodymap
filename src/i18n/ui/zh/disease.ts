@@ -25,6 +25,7 @@ export const disease = {
   /** Emergency listed after the usual department, for when the pain is bad. */
   severePain: (department: string) => `痛得厉害 · ${department}`,
   exams: '医生通常会安排',
+  ambulanceWarning: '出现以下信号，立即拨打 {emergencyNumber}',
   redFlags: `出现这些，马上拨打 ${care.emergencyNumber} 或去急诊`,
   seeDoctorSoon: '出现这些，当天或第二天看医生',
   related: '同一部位的其他病',

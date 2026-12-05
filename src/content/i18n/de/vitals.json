@@ -191,31 +191,31 @@
       {
         "name": "Oberarm-Blutdruckmessgerät",
         "feature": "Misst den oberen und unteren Blutdruckwert sowie den Puls.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Wählen Sie möglichst ein geprüftes Gerät mit passender Manschette. Die Deutsche Hochdruckliga führt eine Liste mit Geräten, die ihr Prüfsiegel haben. In der Apotheke können Sie sich zur Auswahl beraten lassen."
       },
       {
         "name": "Handgelenk-Blutdruckmessgerät",
         "feature": "Misst den Blutdruck mit einer Manschette am Handgelenk.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Halten Sie das Handgelenk auf Herzhöhe und halten Sie während der Messung still. Für Kinder empfiehlt die Hochdruckliga ein Oberarmgerät."
       },
       {
         "name": "HUAWEI WATCH D3",
         "feature": "Misst den Blutdruck am Handgelenk mit einer aufblasbaren Manschette. Auch Messungen über 24 Stunden sind möglich.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Die Blutdruckfunktion ist nach der EU-Medizinprodukteverordnung CE-zertifiziert. Die Uhr hat das Prüfsiegel der Deutschen Hochdruckliga. Beachten Sie die Anleitung zu Haltung, Manschettengröße und Anwendungsgrenzen."
       },
       {
         "name": "Samsung Galaxy Watch",
         "feature": "Die Blutdruckfunktion in Samsung Health Monitor schätzt Werte am Handgelenk nach Abgleich mit einem Manschettengerät.",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Die Funktion ist in Deutschland verfügbar. Sie brauchen eine kompatible Galaxy Watch, ein Galaxy-Smartphone mit Android 12 oder neuer und ein Mindestalter von 22 Jahren. Kalibrieren Sie die Uhr bei der Einrichtung und danach alle 28 Tage. Messen Sie dafür innerhalb von 30 Minuten dreimal mit einem Oberarmgerät."
       },
       {
         "name": "Apple Watch",
         "feature": "Bluthochdruck-Mitteilungen",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Die Funktion ist in Deutschland auf kompatiblen Modellen verfügbar. Die Uhr sucht über Zeiträume von 30 Tagen nach Hinweisen auf länger erhöhten Blutdruck. Sie zeigt dabei keine Blutdruckwerte an. Die Funktion ist für Personen ab 22 Jahren ohne bekannte Hypertonie vorgesehen. In der Schwangerschaft soll sie nicht verwendet werden. Nach einer Mitteilung messen Sie mit einem Oberarmgerät und besprechen die Werte mit Ihrer Hausarztpraxis."
       }
     ],
@@ -349,19 +349,19 @@
       {
         "name": "Puls mit den Fingern tasten",
         "feature": "Puls an der Daumenseite des Handgelenks oder seitlich am Hals zählen",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Setzen Sie sich zuerst 10 Minuten ruhig hin. Zählen Sie 1 ganze Minute lang oder zählen Sie 30 Sekunden und nehmen Sie das Ergebnis mal 2. Wenn Sie am Hals messen, drücken Sie jeweils nur auf eine Seite."
       },
       {
         "name": "Apple Watch",
         "feature": "Herzfrequenz-App und Mitteilungen bei hoher und niedriger Herzfrequenz",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Auf kompatiblen Modellen kann die Uhr melden, wenn der Puls in Ruhe längere Zeit über oder unter dem eingestellten Wert liegt. Bei Notfallzeichen sofort 112 anrufen."
       },
       {
         "name": "Finger-Pulsoximeter",
         "feature": "Zeigt gleichzeitig Puls und Blutsauerstoff an",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Der angezeigte Pulswert gibt die Zahl der Pulsschläge an."
       }
     ],
@@ -478,25 +478,25 @@
       {
         "name": "Apple Watch",
         "feature": "EKG-App (Einleiter-EKG)",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Legen Sie Ihren Arm auf einen Tisch und berühren Sie die Digital Crown mit einem Finger der anderen Hand, während die Uhr 30 Sekunden aufzeichnet. Mögliche Ergebnisse sind Sinusrhythmus, Vorhofflimmern, niedrige oder hohe Herzfrequenz oder ein uneindeutiges Ergebnis. Version 2 kann auch „Schlechte Aufzeichnung“ anzeigen. Sie sucht bei einer Herzfrequenz von 50 bis 150 Schlägen pro Minute nach Vorhofflimmern. Erforderlich sind eine Apple Watch Series 4 oder neuer oder eine Ultra (SE wird nicht unterstützt) und ein Alter von mindestens 22 Jahren. Die App kann weder Herzinfarkt, Blutgerinnsel, Schlaganfall, Bluthochdruck, Herzschwäche noch andere Herzrhythmusstörungen erkennen. Die Funktion ist in Deutschland verfügbar."
       },
       {
         "name": "Apple Watch",
         "feature": "Mitteilungen bei unregelmäßigem Herzrhythmus",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Der optische Sensor prüft gelegentlich Ihren Herzrhythmus, wenn Sie sich nicht bewegen. Erst wenn die Uhr mehrmals einen unregelmäßigen Rhythmus erkennt, weist sie auf mögliches Vorhofflimmern hin. Sie misst nicht durchgehend. Auch bei Vorhofflimmern kann eine Mitteilung ausbleiben. Die Funktion ist nicht für Personen unter 22 Jahren oder mit bekanntem Vorhofflimmern bestimmt. Die Funktion ist in Deutschland verfügbar. Lassen Sie eine Meldung mit einem EKG abklären."
       },
       {
         "name": "Apple Watch",
         "feature": "Vorhofflimmern-Protokoll",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Für Personen ab 22 Jahren mit bekanntem Vorhofflimmern. Jeden Montag sehen Sie, bei welchem Anteil der letzten Woche Ihr Herzrhythmus Anzeichen für Vorhofflimmern zeigte. Der niedrigste angezeigte Wert ist „2 % oder weniger“. Für eine wöchentliche Schätzung tragen Sie die Uhr an 5 Tagen pro Woche mindestens 12 Stunden pro Tag. Während eines Anfalls warnt die Uhr Sie nicht. Die Funktion ist in Deutschland verfügbar."
       },
       {
         "name": "Samsung Galaxy Watch",
         "feature": "EKG-Funktion von Samsung Health Monitor",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Die EKG-Funktion ist in Deutschland verfügbar. Sie brauchen eine kompatible Galaxy Watch, ein Galaxy-Smartphone und ein Mindestalter von 22 Jahren. Bei Herzschrittmacher oder implantiertem Defibrillator soll die Funktion nicht verwendet werden. Lassen Sie auffällige Aufnahmen ärztlich beurteilen."
       }
     ],
@@ -611,13 +611,13 @@
       {
         "name": "Finger-Pulsoximeter",
         "feature": "Misst den Blutsauerstoff und zeigt gleichzeitig den Puls an",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Halten Sie beim Messen still und beachten Sie die Anleitung. Nagellack, künstliche Nägel, dunklere Haut, kalte Hände und schlechte Durchblutung können das Ergebnis beeinflussen."
       },
       {
         "name": "Apple Watch",
         "feature": "Blutsauerstoff-App",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Erforderlich sind eine Apple Watch Series 6 oder neuer oder eine Ultra (SE wird nicht unterstützt) und ein Alter von mindestens 18 Jahren. Legen Sie zum Messen das Handgelenk mit dem Display nach oben flach ab und halten Sie etwa 15 Sekunden still. Die Uhr misst auch im Hintergrund, wenn Sie sich nicht bewegen. Bei schlechter Hautdurchblutung, etwa bei Kälte, bei manchen Tätowierungen, bei Bewegung oder einem Ruhepuls über 150 Schlägen pro Minute kann die Messung fehlschlagen. Laut Apple dient die App nur dem allgemeinen Wohlbefinden. Sie ist weder zur medizinischen Nutzung noch zur Selbstdiagnose bestimmt. Die Funktion ist in Deutschland verfügbar."
       }
     ],
@@ -757,31 +757,31 @@
       {
         "name": "Digitales Fieberthermometer",
         "feature": "Misst je nach Gerät im Po, im Mund oder unter der Achsel.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Die Messung im Po ist am genauesten. Beachten Sie die Geräteanleitung."
       },
       {
         "name": "Infrarot-Ohrthermometer",
         "feature": "Misst im Gehörgang.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Schon kleine Abweichungen bei der Ausrichtung können die Messung beeinflussen. Beachten Sie die Anleitung."
       },
       {
         "name": "Stirn- oder Schläfenthermometer",
         "feature": "Misst an der Hautoberfläche.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Die Messung ist weniger genau. Bei kleinen Kindern oder bei unklaren Werten ist eine genauere Messmethode sinnvoll."
       },
       {
         "name": "Apple Watch",
         "feature": "Temperaturerkennung am Handgelenk",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Kompatible Modelle erfassen die Temperatur am Handgelenk im Schlaf und vergleichen die Werte mit Ihrem persönlichen Ausgangswert. Bei Verdacht auf Fieber messen Sie mit einem Fieberthermometer."
       },
       {
         "name": "Apple Watch",
         "feature": "Vitalzeichen-App",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Die App vergleicht nächtliche Werte wie Puls, Atemfrequenz und Temperatur am Handgelenk mit Ihrem üblichen Bereich. Sie dient dem Beobachten von Veränderungen. Für die medizinische Abklärung verwenden Sie ein geeignetes Thermometer."
       }
     ],
@@ -945,19 +945,19 @@
       {
         "name": "Blutzuckermessgerät mit Fingerstich",
         "feature": "Misst den Blutzucker in einem Tropfen Kapillarblut zur Selbstkontrolle",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Prüfen Sie, ob das Gerät mg/dl oder mmol/l anzeigt. Folgen Sie für die Selbstmessung Ihrem ärztlichen Behandlungsplan."
       },
       {
         "name": "Glukosesensor zur kontinuierlichen Messung (CGM)",
         "feature": "Ein Sensor misst fortlaufend Glukose in der Gewebeflüssigkeit unter der Haut",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Ein Sensor mit Alarmfunktion kann bei insulinpflichtigem Diabetes mit intensivierter Insulintherapie unter bestimmten Voraussetzungen eine Leistung der gesetzlichen Krankenkasse sein. Ob ein Sensor sinnvoll ist und welche Einweisung Sie brauchen, klären Sie in Ihrer Diabetespraxis."
       },
       {
         "name": "Apple Watch, andere Smartwatches und smarte Ringe",
         "feature": "Kann den Blutzucker nicht messen",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Nutzen Sie für die Selbstkontrolle ein geeignetes Blutzuckermessgerät oder einen Glukosesensor. Die US-Behörde FDA warnt vor Uhren und Ringen, die eigene Blutzuckerwerte ohne Einstich versprechen. Manche Uhren zeigen Werte eines separaten Glukosesensors an."
       }
     ],
@@ -1086,13 +1086,13 @@
       {
         "name": "Apple Watch",
         "feature": "Atemfrequenz im Schlaf",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Die Uhr erfasst die Atemfrequenz, wenn Sie sie beim Schlafen tragen. Den nächtlichen Wertebereich finden Sie auf dem iPhone in der Health-App unter „Atemwege“. Laut Apple dient die Funktion nicht zur medizinischen Nutzung."
       },
       {
         "name": "Apple Watch",
         "feature": "App „Vitalzeichen“",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Die App vergleicht die nächtliche Atemfrequenz und andere Werte wie Herzfrequenz, Blutsauerstoff und Temperatur am Handgelenk mit Ihrem üblichen Bereich. Liegen mehrere Werte außerhalb, bekommen Sie am nächsten Morgen eine Mitteilung. Laut Apple dient die Funktion nicht zur medizinischen Nutzung."
       }
     ],
@@ -1162,7 +1162,7 @@
       {
         "name": "Apple Watch",
         "feature": "Herzfrequenzvariabilität (HFV) in der Vitalzeichen-App",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Auf kompatiblen Modellen zeigt die Vitalzeichen-App die Herzfrequenzvariabilität als „HFV“. Sie können damit Veränderungen gegenüber Ihrem üblichen Bereich beobachten."
       }
     ],
@@ -1227,25 +1227,25 @@
       {
         "name": "Kardiorespiratorische Polygraphie zu Hause",
         "feature": "Zeichnet Atemfluss, Atembewegungen, Schnarchen, Körperlage, Puls und Blutsauerstoff auf.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Die Arztpraxis erklärt, wie Sie die Sensoren anlegen. Eine dafür zugelassene Praxis wertet die Aufzeichnung aus."
       },
       {
         "name": "Polysomnographie im Schlaflabor",
         "feature": "Erfasst zusätzlich unter anderem Hirnströme, Augenbewegungen und Muskelaktivität im Schlaf.",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Die Untersuchung hilft, wenn nach der Polygraphie offenbleibt, ob eine Überdrucktherapie nötig ist."
       },
       {
         "name": "Apple Watch",
         "feature": "Mitteilungen über Schlafapnoe",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Ein Beschleunigungssensor erfasst Atemstörungen im Schlaf. Die Uhr stuft jede Nacht als „Erhöht“ oder „Nicht erhöht“ ein. Alle 30 Tage wertet sie die Daten aus. Treten Auffälligkeiten wiederholt auf, weist sie auf eine mögliche mittelschwere bis schwere Schlafapnoe hin. Sie müssen die Uhr in jedem Zeitraum von 30 Tagen an mindestens 10 Nächten tragen. Sie berechnet keinen AHI und stellt keine Diagnose. Erforderlich sind eine Apple Watch Series 9, Ultra 2 oder ein neueres Modell oder eine SE 3. Die Funktion ist für Personen ab 18 Jahren ohne Schlafapnoe-Diagnose bestimmt. Auch wenn Sie keine Mitteilung bekommen, können Sie Schlafapnoe haben. Die Funktion ist in Deutschland verfügbar."
       },
       {
         "name": "Samsung Galaxy Watch",
         "feature": "Schlafapnoe-Funktion von Samsung Health Monitor",
-        "measuresDirectly": false,
+        "measurement": "alert",
         "notes": "Auf kompatiblen Modellen in Deutschland verfügbar. Die App sucht anhand des Blutsauerstoffs nach Hinweisen auf eine mittelschwere bis schwere obstruktive Schlafapnoe. Ein auffälliges Ergebnis lassen Sie in der Hausarztpraxis abklären. Beachten Sie die Voraussetzungen in der Geräteanleitung."
       }
     ],
@@ -1389,13 +1389,13 @@
       {
         "name": "Waage",
         "feature": "Misst das Körpergewicht",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Für den BMI teilen Sie das Gewicht in kg durch das Quadrat der Körpergröße in m."
       },
       {
         "name": "Maßband",
         "feature": "Misst Taillenumfang",
-        "measuresDirectly": true,
+        "measurement": "direct",
         "notes": "Halten Sie das Maßband waagerecht um die Taille."
       }
     ],

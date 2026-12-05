@@ -21,6 +21,6 @@ export const home: Dict['home'] = {
   painCount: (n) => `Les ${n} types de douleur →`,
   vitalsLede: 'Peut-on sentir que sa tension est trop élevée ? Une montre peut-elle le détecter ?',
   offReading: (label, feelings) => `${label} : ${and.format(feelings)}.`,
-  device: (name, direct) => `${name} : ${direct ? 'mesure directement' : 'alerte sans donner de valeur'}`,
+  device: (name, measurement) => `${name} : ${measurement === 'estimate' ? 'Valeur estimée' : measurement === 'direct' ? 'mesure directement' : 'alerte sans donner de valeur'}`,
   emergencyHeading: 'Appelez le 15 ou le 112 sans attendre si vous repérez un signe d’urgence',
 };

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { finderHref, MATCH_POINTS, parseFinderQuery, rankDiseases, symptomsAt, type FinderDisease, type FinderQuery } from './finder';
+import { finderHref, needsEmergencyAction, MATCH_POINTS, parseFinderQuery, rankDiseases, symptomsAt, type FinderDisease, type FinderQuery } from './finder';
 import { PICKABLE_REGIONS } from './region-pick';
 import { loadContent } from '../i18n/content';
 import { forSex } from './sex';
@@ -20,6 +20,16 @@ const ibs = disease('ibs', '肠易激综合征', 'routine', ['rlq', 'llq'], ['co
 const migraine = disease('migraine', '偏头痛', 'routine', ['head'], ['throbbing-pain'], ['nausea-vomiting']);
 const all = [stone, appendix, ibs, migraine];
 const ids = (results: { disease: FinderDisease }[]) => results.map((r) => r.disease.id);
+
+it('gives the emergency action for a selected symptom or marked sign even with no ranked emergency', () => {
+  const query: FinderQuery = { region: 'head', painTypes: [], symptoms: ['fever'], level: 1 };
+  expect(rankDiseases(all, query).map((r) => r.disease)).toEqual([migraine]);
+  expect(needsEmergencyAction(query, all)).toBe(true);
+  expect(needsEmergencyAction({ ...query, symptoms: [] }, all)).toBe(false);
+  const marked: FinderQuery = { ...query, symptoms: [], emergencySign: true };
+  const saved = parseFinderQuery(new URL(finderHref(marked), 'https://example.org').searchParams, { symptoms: new Set(), painTypes: new Set() });
+  expect(needsEmergencyAction(saved, [])).toBe(true);
+});
 
 describe('rankDiseases', () => {
   it('narrows to the picked region and keeps its unmatched diseases', () => {
