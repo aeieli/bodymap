@@ -8,5 +8,5 @@ export const og = {
   specialties: '挂号：{names}',
   listSeparator: '、',
   more: '等',
-  symptomEmergency: '有的情况要马上急诊',
+  symptomEmergency: '有危险信号时立即求助',
 };

@@ -17,7 +17,7 @@ export const terms = {
     'face-jaw': '脸颊和下巴',
     eye: '眼睛',
     ear: '耳朵',
-    throat: '嗓子和喉咙',
+    throat: '前脖子和咽喉',
     neck: '后脖子',
     'shoulder-l': '左肩',
     'shoulder-r': '右肩',
@@ -44,7 +44,7 @@ export const terms = {
     'flank-l': '左侧腰',
     'flank-r': '右侧腰',
     'lower-back': '下背和后腰',
-    sacrum: '尾巴骨（骶尾部）',
+    sacrum: '脊柱最下面（骶骨和尾骨）',
     buttock: '屁股',
     hip: '胯骨外侧',
     'thigh-front': '大腿前面',
@@ -126,7 +126,7 @@ export const terms = {
   /** Directory headings for the same three levels. */
   urgencyGroup: {
     emergency: '可能需要立即急诊',
-    soon: '一两天内看医生',
+    soon: '尽快就医，部分情况要当天看',
     routine: '普通门诊、长期管理',
   } satisfies Record<Urgency, string> as Record<Urgency, string>,
   /** The three bands of the 0-10 pain level, by what the pain stops you doing. */
