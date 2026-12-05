@@ -7,6 +7,7 @@ import { DEPARTMENT_IDS } from '../../domain/departments';
 import { loadContent } from '../../i18n/content';
 import { normalise } from '../../domain/search';
 import { URGENCIES, type Disease } from '../../domain/types';
+import { careSummary, hasDetailedCare } from '../../lib/care';
 import { shortName } from '../../lib/names';
 
 export const getStaticPaths = () => langParams();
@@ -64,7 +65,7 @@ const tabs: { id: string; label: string; hint: string; groups: Group[] }[] = [
       id: `urgency-${u}`,
       title: terms.urgencyGroup[u],
       note: u === 'emergency' ? t.urgency.emergencyNote : undefined,
-      items: diseases.filter((d) => d.urgency === u),
+      items: diseases.filter((d) => d.conditionalCare ? d.conditionalCare.some((route) => route.urgency === u) : d.urgency === u),
     })),
   },
   {
@@ -151,7 +152,7 @@ const searchTerms = (d: Disease) => normalise([d.name, d.en, ...d.symptoms.map((
                 <div class="items">
                   {group.items.map((d) => (
                     <a class="item" href={localePath(locale, `/disease/${d.id}/`)} data-terms={searchTerms(d)} data-sex={d.sex}>
-                      {shortName(d.name)}{tab.id === 'department' && d.care.distinctRoles && ` · ${d.care.steps.map((s) => s.label).join(' → ')}`}
+                      {shortName(d.name)}{(tab.id === 'department' && hasDetailedCare(d) || tab.id === 'urgency' && d.conditionalCare) && ` · ${careSummary(d)}`}
                     </a>
                   ))}
                 </div>

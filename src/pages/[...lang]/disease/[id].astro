@@ -6,6 +6,7 @@ import Crumbs from '../../../components/Crumbs.astro';
 import PageTrust from '../../../components/PageTrust.astro';
 import SourcesLine from '../../../components/SourcesLine.astro';
 import Layout from '../../../layouts/Layout.astro';
+import { orderedCareRoutes } from '../../../domain/care';
 import { patternRegions } from '../../../domain/pattern-regions';
 import { loadContent } from '../../../i18n/content';
 import type { Disease } from '../../../domain/types';
@@ -60,15 +61,19 @@ const related = diseases
   .sort((a, b) => b.shared - a.shared)
   .slice(0, 3)
   .map((x) => x.d);
-const firstContact = disease.careRoute.first;
-const warning = 'service' in firstContact && care.services[firstContact.service]?.number === 'emergency'
+const callsEmergency = orderedCareRoutes(disease.careRoute).some(({ first }) =>
+  'service' in first && care.services[first.service]?.number === 'emergency');
+const warning = callsEmergency
   ? c.ambulanceWarning.replace('{emergencyNumber}', care.emergencyNumber)
   : c.redFlags;
-const [start, ...following] = disease.care.steps;
-const careGroups = disease.care.distinctRoles ? [
-  { label: care.labels.start, steps: [start!] },
-  ...(following.length ? [{ label: care.labels.specialties, steps: following }] : []),
-] : [{ label: c.departments, steps: disease.care.steps }];
+const routes = (disease.conditionalCare ?? [{ condition: null, urgency: disease.urgency, care: disease.care }]).map((route) => {
+  const [start, ...following] = route.care.steps;
+  const groups = route.condition || route.care.distinctRoles ? [
+    { label: care.labels.start, steps: [start!] },
+    ...(following.length ? [{ label: care.labels.specialties, steps: following }] : []),
+  ] : [{ label: c.departments, steps: route.care.steps }];
+  return { ...route, groups };
+});
 const departmentClass = (id: string) => (id === 'emergency' ? 'dept emergency' : 'dept');
 const crumbs = [
   { name: t.terms.nav.disease, path: '/diseases/' },
@@ -95,9 +100,9 @@ const about = medicalCondition(
         <h1>{name}</h1>
         {sub && <p class="sub">{sub}</p>}
       </div>
-      <div class="chips">
+      {!disease.conditionalCare && <div class="chips">
         <span class="pill big" data-urgency={disease.urgency}>{disease.care.timeframe}</span>
-      </div>
+      </div>}
     </div>
   </div>
 
@@ -137,19 +142,40 @@ const about = medicalCondition(
       </div>
     </div>
     <aside class="side">
+      {
+        disease.redFlags.length > 0 && (
+          <div class="flags">
+            <h2>{warning}</h2>
+            <ul>
+              {disease.redFlags.map((f) => (
+                <li>{f}</li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
+
       <div class="panel">
         <h2>{c.hospital}</h2>
         <span class="side-label">{care.guidance.replace('{country}', care.country)}</span>
-        {careGroups.map((group) => (
-          <div class="side-block">
-            <span class="side-label">{group.label}</span>
-            <div class="depts">
-              {group.steps.map((step) => step.department ? (
-                <a class={departmentClass(step.department)} href={localePath(locale, `/department/${step.department}/`)}>
-                  {step.department === 'emergency' && disease.urgency !== 'emergency' ? c.severePain(step.label) : step.label}
-                </a>
-              ) : <span class="dept">{step.label}</span>)}
-            </div>
+        {routes.map(({ condition, urgency, care, groups }) => (
+          <div class={condition ? 'conditional-route' : 'single-route'}>
+            {condition && <>
+              <h3>{condition}</h3>
+              <span class="pill" data-urgency={urgency}>{care.timeframe}</span>
+            </>}
+            {groups.map((group) => (
+              <div class="side-block">
+                <span class="side-label">{group.label}</span>
+                <div class="depts">
+                  {group.steps.map((step) => step.department ? (
+                    <a class={departmentClass(step.department)} href={localePath(locale, `/department/${step.department}/`)}>
+                      {step.department === 'emergency' && urgency !== 'emergency' ? c.severePain(step.label) : step.label}
+                    </a>
+                  ) : <span class="dept">{step.label}</span>)}
+                </div>
+              </div>
+            ))}
           </div>
         ))}
         <div class="side-block">
@@ -174,19 +200,6 @@ const about = medicalCondition(
           </ol>
         </div>
       </div>
-
-      {
-        disease.redFlags.length > 0 && (
-          <div class="flags">
-            <h2>{warning}</h2>
-            <ul>
-              {disease.redFlags.map((f) => (
-                <li>{f}</li>
-              ))}
-            </ul>
-          </div>
-        )
-      }
 
       {
         disease.seeDoctorSoon.length > 0 && (
@@ -660,6 +673,24 @@ const about = medicalCondition(
     display: flex;
     flex-direction: column;
     gap: 10px;
+  }
+
+  .single-route {
+    display: contents;
+  }
+
+  .conditional-route {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--line);
+    padding-block: 12px;
+  }
+
+  .conditional-route h3 {
+    margin: 0;
+    font-size: 15px;
   }
 
   .side-label {

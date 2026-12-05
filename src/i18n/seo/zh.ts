@@ -1,3 +1,4 @@
+import { orderedCareRoutes } from '../../domain/care';
 import careProfile from '../../content/i18n/zh/care.json' with { type: 'json' };
 import type { DepartmentId } from '../../domain/departments';
 import type { Disease, Exam, PainType, Symptom, Vital } from '../../domain/types';
@@ -42,8 +43,8 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
   const examNames = disease.exams.slice(0, 3).map((id) => exams.get(id)!.name);
   const facts = disease.signs.map((sign) => `${sign.split('。')[0]}。`);
   const emergency = disease.urgency === 'emergency';
-  const first = disease.careRoute.first;
-  const timeframe = disease.careRoute.timeframe;
+  const first = orderedCareRoutes(disease.careRoute)[0]!.first;
+  const timeframe = orderedCareRoutes(disease.careRoute)[0]!.timeframe;
   const emergencyAction = 'service' in first && first.service === 'ambulance'
     ? `怀疑${name}时，${callNow}不要自己开车。`
     : timeframe ?? `怀疑${name}时，立即去医院急诊。`;
@@ -164,7 +165,7 @@ function symptomDescription(symptom: Symptom, diseases: readonly Disease[], depa
   }
   if (leading.urgency === 'emergency') {
     const emergencyCauses = diseases.slice(0, 3).filter((d) => d.urgency === 'emergency');
-    const ambulance = emergencyCauses.some(({ careRoute: { first } }) => 'service' in first && first.service === 'ambulance');
+    const ambulance = emergencyCauses.some(({ careRoute }) => orderedCareRoutes(careRoute).some(({ first }) => 'service' in first && first.service === 'ambulance'));
     const action = ambulance || emergencyCauses.length > 1
       ? `出现这种症状时，如有任何危险信号，请立即拨打 ${careProfile.emergencyNumber}。`
       : '如有页面列出的危险信号，立即去医院急诊。';
@@ -189,7 +190,7 @@ function departmentDescription(id: DepartmentId, diseases: readonly Disease[], s
   const what =
     diseases.length === 1 ? `这份${name}指南主要介绍${names(diseases, 1)}。` : `${name}常看${names(diseases, 4)}${more(diseases, 4)}。`;
   const who = `这些病常见${symptoms.slice(0, 3).map((s) => s.name).join('、')}，常做${exams.slice(0, 3).map((e) => e.name).join('、')}。`;
-  const instead = diseases.some(({ careRoute: { first } }) => 'service' in first && first.service === 'ambulance')
+  const instead = diseases.some(({ careRoute }) => orderedCareRoutes(careRoute).some(({ first }) => 'service' in first && first.service === 'ambulance'))
     ? `疑似心梗、卒中、肺栓塞或主动脉夹层，${callNow}`
     : '也列出哪些情况要立即拨打急救电话或到医院急诊。';
   return describe([what], [instead], [who], ['每种病都有详细介绍，包括哪些症状值得尽快就医。']);

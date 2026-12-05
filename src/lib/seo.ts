@@ -2,7 +2,8 @@ import { LOCALES, type Locale } from '../i18n/locales';
 import { fill } from '../i18n/format';
 import { ui } from '../i18n/ui';
 import { loadContent } from '../i18n/content';
-import { descriptionFrom } from '../i18n/seo/text';
+import { shortName } from './names';
+import { descriptionFrom, textLength } from '../i18n/seo/text';
 import type { SeoCopy } from '../i18n/seo/types';
 
 export { textLength } from '../i18n/seo/text';
@@ -15,6 +16,24 @@ export function seo(locale: Locale): SeoCopy {
   if (!copy) throw new Error(`No SEO copy for ${locale}; export ${locale} from src/i18n/seo/${locale}.ts`);
   return {
     ...copy,
+    diseaseDescription: (disease, symptoms, exams, pains) => {
+      const description = copy.diseaseDescription(disease, symptoms, exams, pains);
+      const { conditionalCare } = disease;
+      if (!conditionalCare) return description;
+      const { care } = loadContent(locale);
+      const name = shortName(disease.name);
+      const summaries = [false, true].map((compact) => conditionalCare.map(({ condition, care: route }) => {
+        const step = route.steps[0]!;
+        const contact = compact && step.department ? care.departmentLabels[step.department] : step.label;
+        return `${condition} · ${contact}`;
+      }).join(' / '));
+      const { description: { min, max }, sentenceSeparator } = LOCALES[locale];
+      const end = sentenceSeparator ? '.' : '。';
+      const sentence = (text: string) => /\p{Sentence_Terminal}$/u.test(text) ? text : text + end;
+      const leads = summaries.flatMap((routes) => [sentence(`${name} · ${routes}`), sentence(routes)]);
+      return leads.find((lead) => textLength(lead) >= min && textLength(lead) <= max)
+        ?? descriptionFrom(locale, [...leads, description], [sentence(ui(locale).disease.hospital)]);
+    },
     vitalDescription: (v) => v.seo?.description ?? copy.vitalDescription(v),
     // A department the country has no outpatient service for lists no conditions; say so and point to where care starts.
     departmentDescription: (id, diseases, symptoms, exams) => {

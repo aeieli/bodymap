@@ -26,7 +26,7 @@ const { pain, terms } = ui(locale);
           {diseases.map((d) => (
             <li>
               <a href={localePath(locale, `/disease/${d.id}/`)}>{shortName(d.name)}</a>
-              {d.urgency === 'emergency' && (
+              {!d.conditionalCare && d.urgency === 'emergency' && (
                 <span class="pill" data-urgency="emergency">
                   {terms.urgency.emergency}
                 </span>

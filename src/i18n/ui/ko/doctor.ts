@@ -2,6 +2,7 @@ import care from '../../../content/i18n/ko/care.json' with { type: 'json' };
 import type { Dict } from '../types';
 
 export const doctor: Dict['doctor'] = {
+  hospitalTeam: '병원에서 진료를 이어받는 팀',
   emergencyTitle: `아래 위험 신호가 있으면 즉시 ${care.emergencyNumber}에 신고하거나 응급실로 가세요`,
   soonTitle: '진료가 필요한 경우와 방문 시점',
   emergencyEmpty:

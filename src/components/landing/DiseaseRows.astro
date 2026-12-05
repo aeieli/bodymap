@@ -28,9 +28,9 @@ const { locale } = splitLocale(Astro.url.pathname);
           <a class="name" href={localePath(locale, `/disease/${disease.id}/`)}>
             {shortName(disease.name)}
           </a>
-          <span class="pill" data-urgency={disease.urgency}>
+          {!disease.conditionalCare && <span class="pill" data-urgency={disease.urgency}>
             {disease.care.timeframe}
-          </span>
+          </span>}
           {tag && <span class="tag">{tag}</span>}
         </div>
         {note && <p class="note">{note}</p>}

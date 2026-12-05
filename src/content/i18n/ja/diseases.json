@@ -912,23 +912,33 @@
       "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones",
       "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/cholelithiasis"
     },
-    "careRoute": {
-      "urgency": "emergency",
-      "first": {
-        "service": "gallstone-care"
-      },
-      "specialties": [
-        {
-          "department": "hepatobiliary-surgery",
-          "access": "referral"
+    "careRoute": [
+      {
+        "condition": "発作で激しい腹痛が続く、発熱がある、または皮膚や白目が黄色いとき",
+        "urgency": "emergency",
+        "first": {
+          "service": "gallstone-care"
         },
-        {
-          "department": "gastroenterology",
-          "access": "referral"
-        }
-      ],
-      "timeframe": "突然の激しい腹痛や続く激痛は119番。右上腹部の痛みに発熱や黄疸を伴う場合は今すぐ救急外来へ。健診などで胆のう結石を指摘され、症状がない場合は通常の診療時間に消化器内科へ。"
-    },
+        "specialties": [
+          {
+            "department": "hepatobiliary-surgery",
+            "access": "referral"
+          },
+          {
+            "department": "gastroenterology",
+            "access": "referral"
+          }
+        ]
+      },
+      {
+        "condition": "発作が治まり危険な症状がないとき、または健診で胆石が見つかっても症状がないとき",
+        "urgency": "routine",
+        "first": {
+          "department": "gastroenterology"
+        },
+        "specialties": []
+      }
+    ],
     "exams": [
       "abdominal-ultrasound",
       "blood-routine",

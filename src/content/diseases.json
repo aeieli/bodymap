@@ -1771,23 +1771,34 @@
       "urgency 为 emergency：典型发作是突然的剧烈腹痛，正是本条 redFlags 第一条，所以急诊在前；症状缓解后再到肝胆外科或消化内科复诊。exams 依据默沙东胆结石页，急性胆囊炎的检查未单独核对。",
       "pain 程度/起病/持续：依据 NHS 胆结石页和急性胆囊炎页，胆结石发作是突然的剧痛，持续半小时到几个小时；胆囊炎的痛几个小时内不消退。锐痛和牵涉痛起病 sudden，持续“不到一小时”“几个小时”“几天（不到一周）”；胆囊炎的压痛起病 hours，持续“几个小时”“几天（不到一周）”。程度下限（锐痛 4 分，压痛 3 分）为编者估计：老人可能痛得不重，未按“剧痛”收窄到高分。"
     ],
-    "careRoute": {
-      "urgency": "emergency",
-      "first": {
-        "department": "emergency"
-      },
-      "specialties": [
-        {
-          "department": "hepatobiliary-surgery",
-          "access": "referral"
+    "careRoute": [
+      {
+        "condition": "发作时腹痛剧烈且不缓解、发热，或皮肤或眼白发黄",
+        "urgency": "emergency",
+        "first": {
+          "department": "emergency"
         },
-        {
-          "department": "gastroenterology",
-          "access": "referral"
-        }
-      ],
-      "timeframe": "急性发作有危险信号时立即去医院急诊。体检偶然发现、没有不适的结石可看门诊。"
-    },
+        "specialties": [
+          {
+            "department": "hepatobiliary-surgery",
+            "access": "referral"
+          },
+          {
+            "department": "gastroenterology",
+            "access": "referral"
+          }
+        ],
+        "timeframe": "立即去医院急诊"
+      },
+      {
+        "condition": "发作已缓解且没有危险信号，或查出胆结石但没有不适",
+        "urgency": "routine",
+        "first": {
+          "service": "family-doctor"
+        },
+        "specialties": []
+      }
+    ],
     "symptomNotes": {
       "ruq-pain": "右侧肋骨下方剧痛，持续半小时到几个小时，深吸气时更痛",
       "epigastric-pain": "也可在上腹正中",

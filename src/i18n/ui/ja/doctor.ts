@@ -4,6 +4,7 @@ import type { Dict } from '../types';
 export const phoneAdvice = `救急車を呼ぶか迷ったときは、実施地域・受付時間内は${care.adviceLine}へ。休日・夜間などに子どもの症状で保護者が迷ったときは#8000へ。受付時間は都道府県ごとに異なります。`;
 
 export const doctor: Dict['doctor'] = {
+  hospitalTeam: '院内で引き継ぐ診療科',
   emergencyTitle: '今すぐ救急受診が必要なサイン',
   soonTitle: '早めの受診が必要なサイン（「今日中」「今すぐ」とある場合は、その時期に従ってください）',
   emergencyEmpty:

@@ -1,6 +1,7 @@
 import type { Dict } from '../types';
 
 export const doctor: Dict['doctor'] = {
+  hospitalTeam: 'Equipo hospitalario',
   emergencyTitle: 'Cuándo llamar al 112 o acudir de inmediato a urgencias hospitalarias',
   soonTitle: 'Si nota alguna de estas señales, pida valoración hoy en su centro de salud. Fuera de horario, acuda al punto de atención continuada (PAC, SUAP o CUAP).',
   emergencyEmpty:

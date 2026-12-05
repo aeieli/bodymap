@@ -4,7 +4,11 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { checkSite } from '../seo/site-rules.mjs';
-import type { CareProfile, CareRoute } from '../../src/domain/care';
+import type { CareProfile, DiseaseCare } from '../../src/domain/care';
+import { loadContent } from '../../src/i18n/content';
+import { ENABLED_LOCALES } from '../../src/i18n/locales';
+import { ui } from '../../src/i18n/ui';
+import { ogCardKey } from '../../src/lib/og';
 
 // Exercise the actual Astro templates with independent edition files. Keep the shipped medical records intact.
 describe('rendered edition pages', () => {
@@ -16,7 +20,7 @@ describe('rendered edition pages', () => {
     const files = join(root, 'src/content/i18n/en');
     const read = (path: string) => JSON.parse(readFileSync(join(files, path), 'utf8'));
     const write = (path: string, value: unknown) => writeFileSync(join(files, path), JSON.stringify(value));
-    const diseases: Record<string, { careRoute: CareRoute }> = read('diseases.json');
+    const diseases: Record<string, { careRoute: DiseaseCare }> = read('diseases.json');
     diseases.hypertension!.careRoute = {
       urgency: 'routine', first: { service: 'family-doctor' }, timeframe: 'Fixture timeframe',
       specialties: [{ department: 'cardiology', access: 'referral' }],
@@ -25,7 +29,11 @@ describe('rendered edition pages', () => {
       urgency: 'routine', first: { department: 'general-practice' }, specialties: [{ department: 'respiratory', access: 'direct' }],
     };
     diseases.stroke!.careRoute = { urgency: 'emergency', first: { service: 'ambulance' }, specialties: [{ department: 'neurology', access: 'direct' }] };
-    for (const d of Object.values(diseases)) d.careRoute.specialties = d.careRoute.specialties.filter((s) => s.department !== 'fever-clinic');
+    for (const { careRoute } of Object.values(diseases)) {
+      for (const route of Array.isArray(careRoute) ? careRoute : [careRoute]) {
+        route.specialties = route.specialties.filter((s) => s.department !== 'fever-clinic');
+      }
+    }
     diseases['myocardial-infarction']!.careRoute = { urgency: 'emergency', first: { service: 'call-only' }, specialties: [] };
     write('diseases.json', diseases);
     care = read('care.json');
@@ -52,6 +60,10 @@ describe('rendered edition pages', () => {
 
   const page = (url: string) => readFileSync(join(root, 'dist', url, 'index.html'), 'utf8');
   const body = (url: string) => page(url).split('<main')[1]!.split('</main>')[0]!.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  const cards = () => {
+    const encoded = /data-cards="([^"]+)"/.exec(page('dev/og'))![1]!;
+    return JSON.parse(encoded.replaceAll('&quot;', '"').replaceAll('&amp;', '&')) as Record<string, { lines: string[]; urgent: string | null }>;
+  };
 
   it('renders first contacts, access and hospital teams across routes', () => {
     const referral = /Where to start.*?Family doctor.*?Specialties involved.*?Cardiology \(By referral\)/;
@@ -101,6 +113,45 @@ describe('rendered edition pages', () => {
       expect(notice.indexOf('class="urgent-action"')).toBeLessThan(notice.indexOf('data-urgent-list'));
     }
     expect(finder.indexOf('data-sign-action')).toBeLessThan(finder.indexOf('data-results'));
+  });
+
+  it('shows both gallstones routes with their conditions in pages, directories, JSON-LD and share cards', () => {
+    const id = 'gallstones-cholecystitis';
+    const route = /During an attack .*?Emergency department.*?After an attack .*?Family doctor/i;
+    for (const url of [`disease/${id}`, 'department/general-practice', 'symptom/ruq-pain', 'find']) {
+      expect(body(url), url).toMatch(route);
+    }
+    for (const url of ['diseases', 'departments']) expect(page(url), url).toMatch(route);
+    const jsonLd = /<script type="application\/ld\+json">([^<]+)<\/script>/.exec(page(`disease/${id}`))![1]!;
+    expect(JSON.parse(jsonLd)['@graph'].find((node: { '@type': string }) => node['@type'] === 'MedicalWebPage').about.description).toMatch(route);
+    const deck = cards();
+    expect(deck[ogCardKey('en', `disease/${id}`)]!.lines.join(' ')).toMatch(route);
+    for (const locale of ENABLED_LOCALES) {
+      const disease = loadContent(locale).diseases.find((d) => d.id === id)!;
+      expect(disease.conditionalCare?.map((route) => route.urgency), locale).toEqual(['emergency', 'routine']);
+      for (const { condition, care } of disease.conditionalCare!) {
+        expect(deck[ogCardKey(locale, `disease/${id}`)]!.lines).toContainEqual(expect.stringContaining(condition));
+        const start = locale === 'en' && care.steps[0]!.department === 'general-practice' ? 'Family doctor' : care.steps[0]!.label;
+        expect(deck[ogCardKey(locale, `disease/${id}`)]!.lines).toContainEqual(expect.stringContaining(start));
+      }
+    }
+  });
+
+  it('sets each symptom share card badge from the symptom’s own red flags in that edition', () => {
+    const deck = cards();
+    for (const locale of ENABLED_LOCALES) {
+      for (const symptom of loadContent(locale).symptoms) {
+        const key = ogCardKey(locale, `symptom/${symptom.id}`);
+        expect(deck[key]!.urgent, key).toBe(symptom.safety?.redFlags.length ? ui(locale).og.symptomEmergency : null);
+      }
+    }
+  });
+
+  it('shows emergency actions before disease care and symptom causes', () => {
+    const disease = body('disease/stroke');
+    expect(disease).toMatch(/Call 911 now for any of these signs.*?Where to start.*?Emergency services \(911\)/);
+    const symptom = page('symptom/headache');
+    expect(symptom).toMatch(/href="#emergency-signs"[^>]*>When to get emergency care now<\/a>.*?Headache may be linked to/is);
   });
 
   it('passes the page checks', () => {

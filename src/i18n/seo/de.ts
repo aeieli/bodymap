@@ -1,3 +1,4 @@
+import { orderedCareRoutes } from '../../domain/care';
 import careProfile from '../../content/i18n/de/care.json' with { type: 'json' };
 import type { DepartmentId } from '../../domain/departments';
 import type { Disease, Exam, PainType, Symptom, Vital } from '../../domain/types';
@@ -29,7 +30,7 @@ const DISEASE_NAMES: Partial<Record<string, string>> = {
 const diseaseName = (disease: Disease) => DISEASE_NAMES[disease.id] ?? nameOf(disease);
 
 function emergencyAction(disease: Disease): string {
-  const { first } = disease.careRoute;
+  const { first } = orderedCareRoutes(disease.careRoute)[0]!;
   if ('service' in first) {
     if (first.service === 'ambulance') return 'Bei Notfallzeichen sofort 112 wählen.';
     if (first.service === 'eye-emergency') return 'Sofort in die Augenklinik. Wenn Sie nicht sicher hinkommen, 112 wählen.';

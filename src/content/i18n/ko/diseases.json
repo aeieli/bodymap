@@ -895,22 +895,33 @@
       "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones",
       "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/cholelithiasis"
     },
-    "careRoute": {
-      "urgency": "emergency",
-      "first": {
-        "service": "ambulance"
-      },
-      "specialties": [
-        {
-          "department": "hepatobiliary-surgery",
-          "access": "referral"
+    "careRoute": [
+      {
+        "condition": "발작 중 심한 복통이 가라앉지 않거나 열이 나거나 피부나 눈 흰자가 노래질 때",
+        "urgency": "emergency",
+        "first": {
+          "service": "ambulance"
         },
-        {
-          "department": "gastroenterology",
-          "access": "referral"
-        }
-      ]
-    },
+        "specialties": [
+          {
+            "department": "hepatobiliary-surgery",
+            "access": "referral"
+          },
+          {
+            "department": "gastroenterology",
+            "access": "referral"
+          }
+        ]
+      },
+      {
+        "condition": "발작이 가라앉고 위와 같은 위험 신호가 없을 때",
+        "urgency": "routine",
+        "first": {
+          "service": "internal-or-family-medicine"
+        },
+        "specialties": []
+      }
+    ],
     "exams": [
       "abdominal-ultrasound",
       "blood-routine",

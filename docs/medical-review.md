@@ -1142,8 +1142,8 @@
 
 **就诊**
 
-- [ ] 紧急程度：急性发作有危险信号时立即去医院急诊。体检偶然发现、没有不适的结石可看门诊。
-- [ ] 挂号科室（按先后）：急诊科、肝胆外科 (院内接诊团队)、消化内科 (院内接诊团队)
+- [ ] 发作时腹痛剧烈且不缓解、发热，或皮肤或眼白发黄 · 立即去医院急诊 · 急诊科 → 肝胆外科 (院内接诊团队) → 消化内科 (院内接诊团队)
+- [ ] 发作已缓解且没有危险信号，或查出胆结石但没有不适 · 门诊就医 · 家庭医生
 - [ ] 常做检查（常先做的在前）：腹部超声、血常规、血生化、腹部 CT
 
 **立即就医信号（拨打 120 或去急诊）**
@@ -5248,8 +5248,8 @@ The English pages show the text below, written from the Chinese above and the En
 
 **Care**
 
-- [ ] Go to an emergency room now
-- [ ] Emergency department → General surgery (Hospital team) → Gastroenterology (Hospital team)
+- [ ] During an attack with severe ongoing belly pain, fever, or yellow skin or eyes · Go to an emergency room now · Emergency department → General surgery (Hospital team) → Gastroenterology (Hospital team)
+- [ ] After an attack without warning signs · Schedule a routine visit · Primary care provider (PCP)
 
 **Tests in order**
 

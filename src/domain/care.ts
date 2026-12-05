@@ -1,5 +1,3 @@
-import type { Locale } from '../i18n/locales';
-import { hospitalTeam } from '../i18n/hospital-team.ts';
 import { z } from 'zod';
 import { DEPARTMENT_IDS, type DepartmentId } from './departments.ts';
 import { URGENCIES } from './types.ts';
@@ -46,6 +44,18 @@ export const CareRouteSchema = z.strictObject({
   specialties: z.array(z.strictObject({ department: DepartmentIdSchema, access: z.enum(['referral', 'direct']) })),
 });
 export type CareRoute = z.infer<typeof CareRouteSchema>;
+const ConditionalCareRouteSchema = CareRouteSchema.extend({ condition: text });
+const ConditionalCareSchema = z.array(ConditionalCareRouteSchema).min(2);
+export type DiseaseCare = CareRoute | z.infer<typeof ConditionalCareSchema>;
+export const DiseaseCareSchema = z.unknown().transform((input, ctx): DiseaseCare => {
+  const parsed = (Array.isArray(input) ? ConditionalCareSchema : CareRouteSchema).safeParse(input);
+  if (parsed.success) return parsed.data;
+  for (const issue of parsed.error.issues) ctx.addIssue({ ...issue });
+  return z.NEVER;
+});
+
+const byUrgency = (a: CareRoute, b: CareRoute) => URGENCIES.indexOf(a.urgency) - URGENCIES.indexOf(b.urgency);
+export const orderedCareRoutes = (care: DiseaseCare) => Array.isArray(care) ? [...care].sort(byUrgency) : [care];
 
 export interface CareStep {
   label: string;
@@ -53,7 +63,7 @@ export interface CareStep {
 }
 
 /** Resolve the route once, before building any pages or reverse indexes. */
-export function resolveCare(route: CareRoute, profile: CareProfile, locale: Locale) {
+function resolveCare(route: CareRoute, profile: CareProfile, hospitalTeam: string) {
   const { first, specialties, urgency } = route;
   let start: CareStep;
   let emergency: boolean;
@@ -73,7 +83,7 @@ export function resolveCare(route: CareRoute, profile: CareProfile, locale: Loca
   const distinctRoles = (emergency && specialties.length > 0) || Boolean(route.timeframe) || 'service' in first || specialties.some((s) => s.access === 'referral');
   const following = specialties.map(({ department, access }) => ({
     department,
-    label: distinctRoles ? `${profile.departmentLabels[department]} (${emergency ? hospitalTeam[locale] : profile.labels[access]})` : profile.departmentLabels[department],
+    label: distinctRoles ? `${profile.departmentLabels[department]} (${emergency ? hospitalTeam : profile.labels[access]})` : profile.departmentLabels[department],
   }));
   const steps = [start, ...following];
   const departments = steps.flatMap((step) => step.department ? [step.department] : []);
@@ -82,4 +92,20 @@ export function resolveCare(route: CareRoute, profile: CareProfile, locale: Loca
   }
   if (new Set(departments).size !== departments.length) throw new Error('Duplicate department in care route');
   return { urgency, departments, care: { distinctRoles, steps, timeframe: route.timeframe ?? profile.urgency[urgency] } };
+}
+
+/** Use the most urgent route for ranking, and index departments from every route. */
+export function resolveDiseaseCare(care: DiseaseCare, profile: CareProfile, hospitalTeam: string) {
+  if (!Array.isArray(care)) return { ...resolveCare(care, profile, hospitalTeam), conditionalCare: undefined };
+  const routes = [...care].sort(byUrgency);
+  const resolved = routes.map((route) => ({
+    ...resolveCare(route, profile, hospitalTeam),
+    condition: route.condition,
+  }));
+  return {
+    urgency: resolved[0]!.urgency,
+    departments: [...new Set(resolved.flatMap((route) => route.departments))],
+    care: resolved[0]!.care,
+    conditionalCare: resolved,
+  };
 }

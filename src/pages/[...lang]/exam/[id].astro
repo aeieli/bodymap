@@ -12,6 +12,7 @@ import LinkList from '../../../components/landing/LinkList.astro';
 import Panel from '../../../components/landing/Panel.astro';
 import Layout from '../../../layouts/Layout.astro';
 import { loadContent } from '../../../i18n/content';
+import { careDetails } from '../../../lib/care';
 import type { Disease, Exam } from '../../../domain/types';
 import { examLanding } from '../../../lib/landing';
 import { shortName } from '../../../lib/names';
@@ -53,7 +54,10 @@ const rows = page.diseases.map(({ disease, first }) => ({
   disease,
   tag: first ? t.first : undefined,
   note: landing.labels(disease.symptoms.slice(0, 4).map((s) => symptomById.get(s.symptom)!.name)),
-  details: [t.others(disease.exams.filter((e) => e !== exam.id).map((e) => content.exams.find((x) => x.id === e)!.name))],
+  details: [
+    ...(disease.conditionalCare ? careDetails(disease, content.care) : []),
+    t.others(disease.exams.filter((e) => e !== exam.id).map((e) => content.exams.find((x) => x.id === e)!.name)),
+  ],
 }));
 
 const departments = page.departments.map(({ item, count }) => ({

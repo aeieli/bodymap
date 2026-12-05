@@ -1,6 +1,7 @@
 import type { Dict } from '../types';
 
 export const doctor: Dict['doctor'] = {
+  hospitalTeam: 'Hospital team',
   emergencyTitle: 'When to get emergency care now',
   soonTitle: 'Contact a health care provider promptly if you notice',
   emergencyEmpty:
