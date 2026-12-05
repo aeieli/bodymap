@@ -81,7 +81,7 @@
         "range": "收缩压 ≥ 180 或舒张压 ≥ 110。",
         "action": {
           "text": "无急症信号时安静休息后复测，仍这么高就当天就医。突然胸痛、呼吸困难、突发剧烈背痛或卒中信号，立即拨打 120，不用等复测。",
-          "showInResult": false
+          "showInResult": true
         },
         "severity": "high",
         "feelings": [

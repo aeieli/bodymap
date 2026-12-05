@@ -8,7 +8,7 @@
     "date": "2026-12-02"
   },
   "/de/department/emergency/": {
-    "sha": "73dc784fcf8c20d3",
+    "sha": "5cf56933cdac3ba3",
     "date": "2026-12-05"
   },
   "/de/department/endocrinology/": {
@@ -28,11 +28,11 @@
     "date": "2026-12-05"
   },
   "/de/department/general-practice/": {
-    "sha": "365775b6d762aff5",
-    "date": "2026-12-02"
+    "sha": "66714821dc794a8b",
+    "date": "2026-12-05"
   },
   "/de/department/general-surgery/": {
-    "sha": "25bf62f70f6f3661",
+    "sha": "91048d97c69e2f11",
     "date": "2026-12-05"
   },
   "/de/department/gynecology/": {
@@ -216,7 +216,7 @@
     "date": "2026-12-02"
   },
   "/de/disease/gallstones-cholecystitis/": {
-    "sha": "185b5657d431beef",
+    "sha": "cab57e20918c6916",
     "date": "2026-12-05"
   },
   "/de/disease/gastritis/": {
@@ -396,11 +396,11 @@
     "date": "2026-12-05"
   },
   "/de/exam/abdominal-ct/": {
-    "sha": "5b1b1da3a26e17b6",
+    "sha": "20501d5fea2d7ccf",
     "date": "2026-12-05"
   },
   "/de/exam/abdominal-ultrasound/": {
-    "sha": "2b5402db1f10c03f",
+    "sha": "6ce39f435d13d7be",
     "date": "2026-12-05"
   },
   "/de/exam/ambulatory-bp/": {
@@ -416,7 +416,7 @@
     "date": "2026-12-05"
   },
   "/de/exam/blood-biochemistry/": {
-    "sha": "b50592dd5eca6f5b",
+    "sha": "a3ed58570ca9820a",
     "date": "2026-12-05"
   },
   "/de/exam/blood-glucose/": {
@@ -424,7 +424,7 @@
     "date": "2026-12-05"
   },
   "/de/exam/blood-routine/": {
-    "sha": "e7db9c1ea82852da",
+    "sha": "69521bf42c6d3175",
     "date": "2026-12-05"
   },
   "/de/exam/bone-density-scan/": {
@@ -736,11 +736,11 @@
     "date": "2026-12-05"
   },
   "/de/pain/referred-pain/": {
-    "sha": "fb6a5c61e39bba22",
+    "sha": "80503054ca20b303",
     "date": "2026-12-05"
   },
   "/de/pain/sharp-pain/": {
-    "sha": "fdbf284d7d8b3789",
+    "sha": "4eddbd9138c410db",
     "date": "2026-12-05"
   },
   "/de/pain/spreading-pain/": {
@@ -756,7 +756,7 @@
     "date": "2026-12-05"
   },
   "/de/pain/tenderness/": {
-    "sha": "b2f3d944b7b39a76",
+    "sha": "66fcd145b806c269",
     "date": "2026-12-05"
   },
   "/de/pain/throbbing-pain/": {
@@ -776,7 +776,7 @@
     "date": "2026-12-02"
   },
   "/de/symptom/appetite-loss/": {
-    "sha": "db6811bdcbb51eca",
+    "sha": "b0b913c8b10146c6",
     "date": "2026-12-05"
   },
   "/de/symptom/arm-hand-pain/": {
@@ -844,7 +844,7 @@
     "date": "2026-12-02"
   },
   "/de/symptom/epigastric-pain/": {
-    "sha": "13bedce557bed328",
+    "sha": "41df15818f76f40e",
     "date": "2026-12-05"
   },
   "/de/symptom/eye-irritation/": {
@@ -872,7 +872,7 @@
     "date": "2026-12-02"
   },
   "/de/symptom/fever/": {
-    "sha": "f356225cb41c7ca5",
+    "sha": "360f7cdea339036b",
     "date": "2026-12-05"
   },
   "/de/symptom/flank-pain/": {
@@ -924,7 +924,7 @@
     "date": "2026-12-02"
   },
   "/de/symptom/jaundice/": {
-    "sha": "2f749addc258cad7",
+    "sha": "715dc2fd91e71039",
     "date": "2026-12-05"
   },
   "/de/symptom/joint-pain/": {
@@ -976,7 +976,7 @@
     "date": "2026-12-02"
   },
   "/de/symptom/nausea-vomiting/": {
-    "sha": "ad849200b5da983d",
+    "sha": "a73b16f57f319d6c",
     "date": "2026-12-05"
   },
   "/de/symptom/neck-pain/": {
@@ -1028,7 +1028,7 @@
     "date": "2026-12-05"
   },
   "/de/symptom/ruq-pain/": {
-    "sha": "71829b695141e6d6",
+    "sha": "995f480e2df5730e",
     "date": "2026-12-05"
   },
   "/de/symptom/shortness-of-breath/": {
@@ -1036,7 +1036,7 @@
     "date": "2026-12-05"
   },
   "/de/symptom/shoulder-pain/": {
-    "sha": "8ea3feefbc63ee97",
+    "sha": "b7cd94fde598067b",
     "date": "2026-12-05"
   },
   "/de/symptom/skin-band-pain/": {
@@ -1064,7 +1064,7 @@
     "date": "2026-12-05"
   },
   "/de/symptom/sweating/": {
-    "sha": "ec45c89519263499",
+    "sha": "afa450a388240413",
     "date": "2026-12-05"
   },
   "/de/symptom/tailbone-pain/": {
@@ -1112,7 +1112,7 @@
     "date": "2026-12-05"
   },
   "/de/vital/body-temperature/": {
-    "sha": "cd80dddf20b45cd9",
+    "sha": "93fd5918cbd19530",
     "date": "2026-12-05"
   },
   "/de/vital/body-weight/": {
@@ -1152,7 +1152,7 @@
     "date": "2026-12-05"
   },
   "/department/emergency/": {
-    "sha": "ede6b0d3ec7616d4",
+    "sha": "c9cd85653c9676c4",
     "date": "2026-12-05"
   },
   "/department/endocrinology/": {
@@ -1168,15 +1168,15 @@
     "date": "2026-12-05"
   },
   "/department/gastroenterology/": {
-    "sha": "be207e7995585512",
+    "sha": "e1b5d5366cc7079f",
     "date": "2026-12-05"
   },
   "/department/general-practice/": {
-    "sha": "7e660aeb005d3e62",
-    "date": "2026-12-02"
+    "sha": "32b7d64f63cf0523",
+    "date": "2026-12-05"
   },
   "/department/general-surgery/": {
-    "sha": "2da065d13c56fa61",
+    "sha": "4fb055f8933f893a",
     "date": "2026-12-05"
   },
   "/department/gynecology/": {
@@ -1360,7 +1360,7 @@
     "date": "2026-12-02"
   },
   "/disease/gallstones-cholecystitis/": {
-    "sha": "bd27ee4fc012a203",
+    "sha": "3857f94be4ac80bb",
     "date": "2026-12-05"
   },
   "/disease/gastritis/": {
@@ -1548,7 +1548,7 @@
     "date": "2026-12-02"
   },
   "/es/department/emergency/": {
-    "sha": "a793c71535db657e",
+    "sha": "b5c2f9e7517fccaa",
     "date": "2026-12-05"
   },
   "/es/department/endocrinology/": {
@@ -1568,11 +1568,11 @@
     "date": "2026-12-05"
   },
   "/es/department/general-practice/": {
-    "sha": "7bd74d801b085fd7",
-    "date": "2026-12-02"
+    "sha": "1762ba5414188552",
+    "date": "2026-12-05"
   },
   "/es/department/general-surgery/": {
-    "sha": "e3be26ae79f9a55e",
+    "sha": "47407a9c937ed803",
     "date": "2026-12-05"
   },
   "/es/department/gynecology/": {
@@ -1756,7 +1756,7 @@
     "date": "2026-12-02"
   },
   "/es/disease/gallstones-cholecystitis/": {
-    "sha": "b7f810d12f14f6d1",
+    "sha": "1a1b2bcf535aeda6",
     "date": "2026-12-05"
   },
   "/es/disease/gastritis/": {
@@ -1936,11 +1936,11 @@
     "date": "2026-12-05"
   },
   "/es/exam/abdominal-ct/": {
-    "sha": "5be0357df3771045",
+    "sha": "024c670461576a88",
     "date": "2026-12-05"
   },
   "/es/exam/abdominal-ultrasound/": {
-    "sha": "d600893471260e03",
+    "sha": "bdd322790304e69b",
     "date": "2026-12-05"
   },
   "/es/exam/ambulatory-bp/": {
@@ -1956,7 +1956,7 @@
     "date": "2026-12-05"
   },
   "/es/exam/blood-biochemistry/": {
-    "sha": "001652cace433e42",
+    "sha": "c9e018dd1a0e3f5e",
     "date": "2026-12-05"
   },
   "/es/exam/blood-glucose/": {
@@ -1964,7 +1964,7 @@
     "date": "2026-12-05"
   },
   "/es/exam/blood-routine/": {
-    "sha": "a617c7be9572994c",
+    "sha": "a8ff1700860653d2",
     "date": "2026-12-05"
   },
   "/es/exam/bone-density-scan/": {
@@ -2276,11 +2276,11 @@
     "date": "2026-12-05"
   },
   "/es/pain/referred-pain/": {
-    "sha": "84775e19fd629ca1",
+    "sha": "2f3102a88038911a",
     "date": "2026-12-05"
   },
   "/es/pain/sharp-pain/": {
-    "sha": "f465f261e6d9081e",
+    "sha": "679f663091090ee5",
     "date": "2026-12-05"
   },
   "/es/pain/spreading-pain/": {
@@ -2296,7 +2296,7 @@
     "date": "2026-12-05"
   },
   "/es/pain/tenderness/": {
-    "sha": "1de3d3a81c5c5339",
+    "sha": "0964e3a5fb74448f",
     "date": "2026-12-05"
   },
   "/es/pain/throbbing-pain/": {
@@ -2316,7 +2316,7 @@
     "date": "2026-12-02"
   },
   "/es/symptom/appetite-loss/": {
-    "sha": "277225b5bf2dae1b",
+    "sha": "b4fcfa8fdf6d19cb",
     "date": "2026-12-05"
   },
   "/es/symptom/arm-hand-pain/": {
@@ -2384,7 +2384,7 @@
     "date": "2026-12-02"
   },
   "/es/symptom/epigastric-pain/": {
-    "sha": "a656e034f281f2f6",
+    "sha": "8c2bd54b7527ff6c",
     "date": "2026-12-05"
   },
   "/es/symptom/eye-irritation/": {
@@ -2412,7 +2412,7 @@
     "date": "2026-12-02"
   },
   "/es/symptom/fever/": {
-    "sha": "8f512ce0d7b119b0",
+    "sha": "89a9caf20025abca",
     "date": "2026-12-05"
   },
   "/es/symptom/flank-pain/": {
@@ -2464,7 +2464,7 @@
     "date": "2026-12-02"
   },
   "/es/symptom/jaundice/": {
-    "sha": "81498bb91c651cea",
+    "sha": "b809839d41319718",
     "date": "2026-12-05"
   },
   "/es/symptom/joint-pain/": {
@@ -2516,7 +2516,7 @@
     "date": "2026-12-02"
   },
   "/es/symptom/nausea-vomiting/": {
-    "sha": "2443ccb8aa31deb0",
+    "sha": "6d6bddff4bedb903",
     "date": "2026-12-05"
   },
   "/es/symptom/neck-pain/": {
@@ -2568,7 +2568,7 @@
     "date": "2026-12-05"
   },
   "/es/symptom/ruq-pain/": {
-    "sha": "37ed3dd8f4a26ad2",
+    "sha": "2bc2a77ca8bbd6d7",
     "date": "2026-12-05"
   },
   "/es/symptom/shortness-of-breath/": {
@@ -2576,7 +2576,7 @@
     "date": "2026-12-05"
   },
   "/es/symptom/shoulder-pain/": {
-    "sha": "3772fdca28c4b755",
+    "sha": "c7173d00c875726d",
     "date": "2026-12-05"
   },
   "/es/symptom/skin-band-pain/": {
@@ -2604,7 +2604,7 @@
     "date": "2026-12-05"
   },
   "/es/symptom/sweating/": {
-    "sha": "277c9234ba9f1bf4",
+    "sha": "94b602b989880a7e",
     "date": "2026-12-05"
   },
   "/es/symptom/tailbone-pain/": {
@@ -2652,7 +2652,7 @@
     "date": "2026-12-05"
   },
   "/es/vital/body-temperature/": {
-    "sha": "1c230e36d33a8aa4",
+    "sha": "599dbf0467c119ab",
     "date": "2026-12-05"
   },
   "/es/vital/body-weight/": {
@@ -2684,11 +2684,11 @@
     "date": "2026-12-05"
   },
   "/exam/abdominal-ct/": {
-    "sha": "dae9ad2729b3fd9a",
+    "sha": "a08d25d1a7cdeab5",
     "date": "2026-12-05"
   },
   "/exam/abdominal-ultrasound/": {
-    "sha": "4e18401b0f63f63c",
+    "sha": "5e631403fe8ea1e8",
     "date": "2026-12-05"
   },
   "/exam/ambulatory-bp/": {
@@ -2704,7 +2704,7 @@
     "date": "2026-12-05"
   },
   "/exam/blood-biochemistry/": {
-    "sha": "727c027a7a8287e3",
+    "sha": "2665ba9c4e7e0749",
     "date": "2026-12-05"
   },
   "/exam/blood-glucose/": {
@@ -2712,7 +2712,7 @@
     "date": "2026-12-05"
   },
   "/exam/blood-routine/": {
-    "sha": "14e4955d143b1c52",
+    "sha": "29d46cb57525acd2",
     "date": "2026-12-05"
   },
   "/exam/bone-density-scan/": {
@@ -2968,7 +2968,7 @@
     "date": "2026-12-02"
   },
   "/fr/department/emergency/": {
-    "sha": "ce924645715e58fa",
+    "sha": "7bfe32f9586d2040",
     "date": "2026-12-05"
   },
   "/fr/department/endocrinology/": {
@@ -2988,11 +2988,11 @@
     "date": "2026-12-05"
   },
   "/fr/department/general-practice/": {
-    "sha": "ef6cca4b4e7eee99",
-    "date": "2026-12-02"
+    "sha": "eb7fcb5fb9898aeb",
+    "date": "2026-12-05"
   },
   "/fr/department/general-surgery/": {
-    "sha": "10bf4d80c832bfdb",
+    "sha": "dec9122a1866fa96",
     "date": "2026-12-05"
   },
   "/fr/department/gynecology/": {
@@ -3176,7 +3176,7 @@
     "date": "2026-12-02"
   },
   "/fr/disease/gallstones-cholecystitis/": {
-    "sha": "f8ade88330833ef1",
+    "sha": "6de8e15dbb5fd0f2",
     "date": "2026-12-05"
   },
   "/fr/disease/gastritis/": {
@@ -3356,11 +3356,11 @@
     "date": "2026-12-05"
   },
   "/fr/exam/abdominal-ct/": {
-    "sha": "4def34bcefa4c8d3",
+    "sha": "4a223e6c65a7f54d",
     "date": "2026-12-05"
   },
   "/fr/exam/abdominal-ultrasound/": {
-    "sha": "7720d9172115ffc9",
+    "sha": "53a39cf080caf825",
     "date": "2026-12-05"
   },
   "/fr/exam/ambulatory-bp/": {
@@ -3376,7 +3376,7 @@
     "date": "2026-12-05"
   },
   "/fr/exam/blood-biochemistry/": {
-    "sha": "4534cbb4f197f6ef",
+    "sha": "8229f237663881a5",
     "date": "2026-12-05"
   },
   "/fr/exam/blood-glucose/": {
@@ -3384,7 +3384,7 @@
     "date": "2026-12-02"
   },
   "/fr/exam/blood-routine/": {
-    "sha": "12fe752846fa5e75",
+    "sha": "ca5ae67f5edbb370",
     "date": "2026-12-05"
   },
   "/fr/exam/bone-density-scan/": {
@@ -3696,11 +3696,11 @@
     "date": "2026-12-05"
   },
   "/fr/pain/referred-pain/": {
-    "sha": "02e75c2c34660c29",
+    "sha": "e7cffa3f3f7684eb",
     "date": "2026-12-05"
   },
   "/fr/pain/sharp-pain/": {
-    "sha": "ca93285eb4d170bd",
+    "sha": "fc2d31b621595e54",
     "date": "2026-12-05"
   },
   "/fr/pain/spreading-pain/": {
@@ -3716,7 +3716,7 @@
     "date": "2026-12-05"
   },
   "/fr/pain/tenderness/": {
-    "sha": "8d5a737af042446e",
+    "sha": "bc1fbeb846504689",
     "date": "2026-12-05"
   },
   "/fr/pain/throbbing-pain/": {
@@ -3736,7 +3736,7 @@
     "date": "2026-12-02"
   },
   "/fr/symptom/appetite-loss/": {
-    "sha": "0c6dfc4c6fe5e978",
+    "sha": "bbb290aa26243d63",
     "date": "2026-12-05"
   },
   "/fr/symptom/arm-hand-pain/": {
@@ -3804,7 +3804,7 @@
     "date": "2026-12-02"
   },
   "/fr/symptom/epigastric-pain/": {
-    "sha": "46c00fa2c769c2c9",
+    "sha": "4c27e6bb0985e5ab",
     "date": "2026-12-05"
   },
   "/fr/symptom/eye-irritation/": {
@@ -3832,7 +3832,7 @@
     "date": "2026-12-02"
   },
   "/fr/symptom/fever/": {
-    "sha": "89c47a2c399d7024",
+    "sha": "89206e93e7350be7",
     "date": "2026-12-05"
   },
   "/fr/symptom/flank-pain/": {
@@ -3884,7 +3884,7 @@
     "date": "2026-12-02"
   },
   "/fr/symptom/jaundice/": {
-    "sha": "f8c434dde0551a6e",
+    "sha": "a32a7dda88fa0e0e",
     "date": "2026-12-05"
   },
   "/fr/symptom/joint-pain/": {
@@ -3936,7 +3936,7 @@
     "date": "2026-12-02"
   },
   "/fr/symptom/nausea-vomiting/": {
-    "sha": "4a8a91b52043d88d",
+    "sha": "d2e4acec7dedd3cf",
     "date": "2026-12-05"
   },
   "/fr/symptom/neck-pain/": {
@@ -3988,7 +3988,7 @@
     "date": "2026-12-05"
   },
   "/fr/symptom/ruq-pain/": {
-    "sha": "96c8d3a3fc546190",
+    "sha": "9f00dcf1c48fe123",
     "date": "2026-12-05"
   },
   "/fr/symptom/shortness-of-breath/": {
@@ -3996,7 +3996,7 @@
     "date": "2026-12-05"
   },
   "/fr/symptom/shoulder-pain/": {
-    "sha": "b9c0d1739fd6f47b",
+    "sha": "55b81e2aaa25abe3",
     "date": "2026-12-05"
   },
   "/fr/symptom/skin-band-pain/": {
@@ -4024,7 +4024,7 @@
     "date": "2026-12-05"
   },
   "/fr/symptom/sweating/": {
-    "sha": "a98a8bbe61f076a6",
+    "sha": "e6b4a3070c1191aa",
     "date": "2026-12-05"
   },
   "/fr/symptom/tailbone-pain/": {
@@ -4072,7 +4072,7 @@
     "date": "2026-12-05"
   },
   "/fr/vital/body-temperature/": {
-    "sha": "4297c2a588b37bef",
+    "sha": "aa2b86c8f58ce587",
     "date": "2026-12-05"
   },
   "/fr/vital/body-weight/": {
@@ -4112,7 +4112,7 @@
     "date": "2026-12-02"
   },
   "/ja/department/emergency/": {
-    "sha": "d4b86a92b83e9741",
+    "sha": "c52654ee6d3879b1",
     "date": "2026-12-05"
   },
   "/ja/department/endocrinology/": {
@@ -4128,7 +4128,7 @@
     "date": "2026-12-05"
   },
   "/ja/department/gastroenterology/": {
-    "sha": "9ef63d29cf101f0a",
+    "sha": "da924bb99524dbe2",
     "date": "2026-12-05"
   },
   "/ja/department/general-practice/": {
@@ -4148,7 +4148,7 @@
     "date": "2026-12-02"
   },
   "/ja/department/hepatobiliary-surgery/": {
-    "sha": "87a1fc7275adc659",
+    "sha": "6ff14b5cb1471cae",
     "date": "2026-12-05"
   },
   "/ja/department/nephrology/": {
@@ -4320,7 +4320,7 @@
     "date": "2026-12-02"
   },
   "/ja/disease/gallstones-cholecystitis/": {
-    "sha": "f2bb7f94e2722a24",
+    "sha": "70afca4ffb850613",
     "date": "2026-12-05"
   },
   "/ja/disease/gastritis/": {
@@ -4500,11 +4500,11 @@
     "date": "2026-12-05"
   },
   "/ja/exam/abdominal-ct/": {
-    "sha": "d80aedf474638239",
+    "sha": "97a700b8f2e6ebe4",
     "date": "2026-12-05"
   },
   "/ja/exam/abdominal-ultrasound/": {
-    "sha": "27f45eb93c19268f",
+    "sha": "a0573549c770d420",
     "date": "2026-12-05"
   },
   "/ja/exam/ambulatory-bp/": {
@@ -4520,7 +4520,7 @@
     "date": "2026-12-05"
   },
   "/ja/exam/blood-biochemistry/": {
-    "sha": "5e28b0e5b39b2be6",
+    "sha": "5fc452dbf9218312",
     "date": "2026-12-05"
   },
   "/ja/exam/blood-glucose/": {
@@ -4528,7 +4528,7 @@
     "date": "2026-12-05"
   },
   "/ja/exam/blood-routine/": {
-    "sha": "3824a3650b9a53e7",
+    "sha": "8275d08b75292a94",
     "date": "2026-12-05"
   },
   "/ja/exam/bone-density-scan/": {
@@ -4840,11 +4840,11 @@
     "date": "2026-12-05"
   },
   "/ja/pain/referred-pain/": {
-    "sha": "c9bf5c86ef9d51c3",
+    "sha": "7706f2216aa8354a",
     "date": "2026-12-05"
   },
   "/ja/pain/sharp-pain/": {
-    "sha": "2e48d99089fcb8c3",
+    "sha": "28756ff498452d56",
     "date": "2026-12-05"
   },
   "/ja/pain/spreading-pain/": {
@@ -4860,7 +4860,7 @@
     "date": "2026-12-05"
   },
   "/ja/pain/tenderness/": {
-    "sha": "695660e6df2be727",
+    "sha": "7aea5051db17cb64",
     "date": "2026-12-05"
   },
   "/ja/pain/throbbing-pain/": {
@@ -4880,7 +4880,7 @@
     "date": "2026-12-02"
   },
   "/ja/symptom/appetite-loss/": {
-    "sha": "b580cd7737909d3f",
+    "sha": "965cabdce997b05c",
     "date": "2026-12-05"
   },
   "/ja/symptom/arm-hand-pain/": {
@@ -4948,7 +4948,7 @@
     "date": "2026-12-02"
   },
   "/ja/symptom/epigastric-pain/": {
-    "sha": "7be3df6a7f2df2ba",
+    "sha": "aa4ac7a498b4d00f",
     "date": "2026-12-05"
   },
   "/ja/symptom/eye-irritation/": {
@@ -4976,7 +4976,7 @@
     "date": "2026-12-02"
   },
   "/ja/symptom/fever/": {
-    "sha": "6de4f18d0a670d45",
+    "sha": "be8f73f8060043c8",
     "date": "2026-12-05"
   },
   "/ja/symptom/flank-pain/": {
@@ -5028,7 +5028,7 @@
     "date": "2026-12-02"
   },
   "/ja/symptom/jaundice/": {
-    "sha": "6dddc6a4ab0a8c3d",
+    "sha": "3153aba487b7462b",
     "date": "2026-12-05"
   },
   "/ja/symptom/joint-pain/": {
@@ -5080,7 +5080,7 @@
     "date": "2026-12-02"
   },
   "/ja/symptom/nausea-vomiting/": {
-    "sha": "4f639436796882e4",
+    "sha": "6fc6d5b501af2b9d",
     "date": "2026-12-05"
   },
   "/ja/symptom/neck-pain/": {
@@ -5132,7 +5132,7 @@
     "date": "2026-12-05"
   },
   "/ja/symptom/ruq-pain/": {
-    "sha": "d02286e1d2e7fbae",
+    "sha": "c798872beabc533e",
     "date": "2026-12-05"
   },
   "/ja/symptom/shortness-of-breath/": {
@@ -5140,7 +5140,7 @@
     "date": "2026-12-05"
   },
   "/ja/symptom/shoulder-pain/": {
-    "sha": "514af8aff6b66d22",
+    "sha": "a8fd389fbff2ff13",
     "date": "2026-12-05"
   },
   "/ja/symptom/skin-band-pain/": {
@@ -5168,7 +5168,7 @@
     "date": "2026-12-02"
   },
   "/ja/symptom/sweating/": {
-    "sha": "7de3094bda8439d3",
+    "sha": "9f8e408949af79c2",
     "date": "2026-12-05"
   },
   "/ja/symptom/tailbone-pain/": {
@@ -5216,7 +5216,7 @@
     "date": "2026-12-05"
   },
   "/ja/vital/body-temperature/": {
-    "sha": "ede43d555289580e",
+    "sha": "b9aa24f25d808e87",
     "date": "2026-12-05"
   },
   "/ja/vital/body-weight/": {
@@ -5256,7 +5256,7 @@
     "date": "2026-12-02"
   },
   "/ko/department/emergency/": {
-    "sha": "e78c666a0b3952de",
+    "sha": "544968dc95053384",
     "date": "2026-12-05"
   },
   "/ko/department/endocrinology/": {
@@ -5272,12 +5272,12 @@
     "date": "2026-12-05"
   },
   "/ko/department/gastroenterology/": {
-    "sha": "55843f0b446833ee",
+    "sha": "4f6008c68012f19e",
     "date": "2026-12-05"
   },
   "/ko/department/general-practice/": {
-    "sha": "2af1a238ff77adc8",
-    "date": "2026-12-02"
+    "sha": "c7e18baa3b307d1e",
+    "date": "2026-12-05"
   },
   "/ko/department/general-surgery/": {
     "sha": "9ffb8a6718d03f96",
@@ -5292,7 +5292,7 @@
     "date": "2026-12-02"
   },
   "/ko/department/hepatobiliary-surgery/": {
-    "sha": "59093fd14e05d7da",
+    "sha": "427b8c445d67b4da",
     "date": "2026-12-05"
   },
   "/ko/department/nephrology/": {
@@ -5464,7 +5464,7 @@
     "date": "2026-12-02"
   },
   "/ko/disease/gallstones-cholecystitis/": {
-    "sha": "6642e45c0bd3717e",
+    "sha": "eafebac12b6b769b",
     "date": "2026-12-05"
   },
   "/ko/disease/gastritis/": {
@@ -5644,11 +5644,11 @@
     "date": "2026-12-05"
   },
   "/ko/exam/abdominal-ct/": {
-    "sha": "9bacfdc21ad738cc",
+    "sha": "bae8f9fd0f30e047",
     "date": "2026-12-05"
   },
   "/ko/exam/abdominal-ultrasound/": {
-    "sha": "60da9faeb6eac491",
+    "sha": "ef1bada44a551ebf",
     "date": "2026-12-05"
   },
   "/ko/exam/ambulatory-bp/": {
@@ -5664,7 +5664,7 @@
     "date": "2026-12-05"
   },
   "/ko/exam/blood-biochemistry/": {
-    "sha": "44e62d090de5e7fd",
+    "sha": "4a034b53576a9c86",
     "date": "2026-12-05"
   },
   "/ko/exam/blood-glucose/": {
@@ -5672,7 +5672,7 @@
     "date": "2026-12-05"
   },
   "/ko/exam/blood-routine/": {
-    "sha": "ec5a0a4434181baf",
+    "sha": "74d01d1ba7e10605",
     "date": "2026-12-05"
   },
   "/ko/exam/bone-density-scan/": {
@@ -5984,11 +5984,11 @@
     "date": "2026-12-05"
   },
   "/ko/pain/referred-pain/": {
-    "sha": "343056f537bf2185",
+    "sha": "9cac3cb55330c5df",
     "date": "2026-12-05"
   },
   "/ko/pain/sharp-pain/": {
-    "sha": "2b77405e0cadeee3",
+    "sha": "b179c2d04e179564",
     "date": "2026-12-05"
   },
   "/ko/pain/spreading-pain/": {
@@ -6004,7 +6004,7 @@
     "date": "2026-12-05"
   },
   "/ko/pain/tenderness/": {
-    "sha": "c97e3de72a9fc1cc",
+    "sha": "7fa91c3cda471289",
     "date": "2026-12-05"
   },
   "/ko/pain/throbbing-pain/": {
@@ -6024,7 +6024,7 @@
     "date": "2026-12-02"
   },
   "/ko/symptom/appetite-loss/": {
-    "sha": "7d0e97be62656cdd",
+    "sha": "f2f46af1b0e00740",
     "date": "2026-12-05"
   },
   "/ko/symptom/arm-hand-pain/": {
@@ -6092,7 +6092,7 @@
     "date": "2026-12-02"
   },
   "/ko/symptom/epigastric-pain/": {
-    "sha": "c53cee9b47a95f3e",
+    "sha": "a1f11ae7015c417b",
     "date": "2026-12-05"
   },
   "/ko/symptom/eye-irritation/": {
@@ -6120,7 +6120,7 @@
     "date": "2026-12-02"
   },
   "/ko/symptom/fever/": {
-    "sha": "9a412853735ab928",
+    "sha": "03435556f5aa4439",
     "date": "2026-12-05"
   },
   "/ko/symptom/flank-pain/": {
@@ -6172,7 +6172,7 @@
     "date": "2026-12-02"
   },
   "/ko/symptom/jaundice/": {
-    "sha": "8af88ef1e5e6327a",
+    "sha": "da6248f5431a9f91",
     "date": "2026-12-05"
   },
   "/ko/symptom/joint-pain/": {
@@ -6224,7 +6224,7 @@
     "date": "2026-12-02"
   },
   "/ko/symptom/nausea-vomiting/": {
-    "sha": "0c81bcabbd244b25",
+    "sha": "6d2def45aa71cb50",
     "date": "2026-12-05"
   },
   "/ko/symptom/neck-pain/": {
@@ -6276,7 +6276,7 @@
     "date": "2026-12-05"
   },
   "/ko/symptom/ruq-pain/": {
-    "sha": "6d0cd34d75e5358f",
+    "sha": "ffc4a437f3b0e4d8",
     "date": "2026-12-05"
   },
   "/ko/symptom/shortness-of-breath/": {
@@ -6284,7 +6284,7 @@
     "date": "2026-12-05"
   },
   "/ko/symptom/shoulder-pain/": {
-    "sha": "6bb2dc80ae7eed3d",
+    "sha": "1954ff841a371765",
     "date": "2026-12-05"
   },
   "/ko/symptom/skin-band-pain/": {
@@ -6312,7 +6312,7 @@
     "date": "2026-12-05"
   },
   "/ko/symptom/sweating/": {
-    "sha": "0ed9b691e05033b9",
+    "sha": "6bf0e2e4301d02fa",
     "date": "2026-12-05"
   },
   "/ko/symptom/tailbone-pain/": {
@@ -6360,7 +6360,7 @@
     "date": "2026-12-05"
   },
   "/ko/vital/body-temperature/": {
-    "sha": "ebad28c19ede0ef2",
+    "sha": "10bc7c5a50944356",
     "date": "2026-12-05"
   },
   "/ko/vital/body-weight/": {
@@ -6456,11 +6456,11 @@
     "date": "2026-12-05"
   },
   "/pain/referred-pain/": {
-    "sha": "800843b9fae99935",
+    "sha": "8e74d872ed76caf4",
     "date": "2026-12-05"
   },
   "/pain/sharp-pain/": {
-    "sha": "65908b2148ea1a4d",
+    "sha": "7d0de35fa6dd1b33",
     "date": "2026-12-05"
   },
   "/pain/spreading-pain/": {
@@ -6476,7 +6476,7 @@
     "date": "2026-12-05"
   },
   "/pain/tenderness/": {
-    "sha": "d8fd80078d8199b0",
+    "sha": "2abbd93c6fc0f238",
     "date": "2026-12-05"
   },
   "/pain/throbbing-pain/": {
@@ -6496,7 +6496,7 @@
     "date": "2026-12-01"
   },
   "/symptom/appetite-loss/": {
-    "sha": "d6fc70320d3b41bc",
+    "sha": "59de626b1b6f1ab2",
     "date": "2026-12-05"
   },
   "/symptom/arm-hand-pain/": {
@@ -6564,7 +6564,7 @@
     "date": "2026-12-02"
   },
   "/symptom/epigastric-pain/": {
-    "sha": "224b7052c2352a5b",
+    "sha": "b5d59a19040c4493",
     "date": "2026-12-05"
   },
   "/symptom/eye-irritation/": {
@@ -6592,7 +6592,7 @@
     "date": "2026-12-02"
   },
   "/symptom/fever/": {
-    "sha": "e583ff4e8462b1a3",
+    "sha": "891263d9efdd801d",
     "date": "2026-12-05"
   },
   "/symptom/flank-pain/": {
@@ -6644,7 +6644,7 @@
     "date": "2026-12-02"
   },
   "/symptom/jaundice/": {
-    "sha": "b5029fc5241d2c59",
+    "sha": "54c7823c14b75453",
     "date": "2026-12-05"
   },
   "/symptom/joint-pain/": {
@@ -6696,7 +6696,7 @@
     "date": "2026-12-02"
   },
   "/symptom/nausea-vomiting/": {
-    "sha": "0326180aea2a52ed",
+    "sha": "af4e7da198742be1",
     "date": "2026-12-05"
   },
   "/symptom/neck-pain/": {
@@ -6748,7 +6748,7 @@
     "date": "2026-12-05"
   },
   "/symptom/ruq-pain/": {
-    "sha": "682b3ecb9aa24bd0",
+    "sha": "0aac50c365de202a",
     "date": "2026-12-05"
   },
   "/symptom/shortness-of-breath/": {
@@ -6756,7 +6756,7 @@
     "date": "2026-12-05"
   },
   "/symptom/shoulder-pain/": {
-    "sha": "2fb9ff9365cb6699",
+    "sha": "490bd89f741e16c4",
     "date": "2026-12-05"
   },
   "/symptom/skin-band-pain/": {
@@ -6784,7 +6784,7 @@
     "date": "2026-12-05"
   },
   "/symptom/sweating/": {
-    "sha": "d5e5df760d61f6ad",
+    "sha": "37cd9b595f908722",
     "date": "2026-12-05"
   },
   "/symptom/tailbone-pain/": {
@@ -6832,7 +6832,7 @@
     "date": "2026-12-05"
   },
   "/vital/body-temperature/": {
-    "sha": "aa861e64ad2a28ba",
+    "sha": "fd3ce011976dad99",
     "date": "2026-12-05"
   },
   "/vital/body-weight/": {
@@ -6872,7 +6872,7 @@
     "date": "2026-12-05"
   },
   "/zh/department/emergency/": {
-    "sha": "ff03d06f84f68e7b",
+    "sha": "ae59b5cf05522371",
     "date": "2026-12-05"
   },
   "/zh/department/endocrinology/": {
@@ -6888,11 +6888,11 @@
     "date": "2026-12-05"
   },
   "/zh/department/gastroenterology/": {
-    "sha": "372df9c456d7f879",
+    "sha": "3bc5ce0bc1e65768",
     "date": "2026-12-05"
   },
   "/zh/department/general-practice/": {
-    "sha": "d38884e755386b26",
+    "sha": "5ae9f29f6ff86909",
     "date": "2026-12-05"
   },
   "/zh/department/general-surgery/": {
@@ -6908,7 +6908,7 @@
     "date": "2026-12-05"
   },
   "/zh/department/hepatobiliary-surgery/": {
-    "sha": "664859f220720091",
+    "sha": "b78e579be07f0fdc",
     "date": "2026-12-05"
   },
   "/zh/department/nephrology/": {
@@ -7080,7 +7080,7 @@
     "date": "2026-12-05"
   },
   "/zh/disease/gallstones-cholecystitis/": {
-    "sha": "e59485d2677c31e9",
+    "sha": "118e3cbae3a75d11",
     "date": "2026-12-05"
   },
   "/zh/disease/gastritis/": {
@@ -7120,7 +7120,7 @@
     "date": "2026-12-05"
   },
   "/zh/disease/hypertension/": {
-    "sha": "1d44156c0ec8cfef",
+    "sha": "89aa0d8dd06a4088",
     "date": "2026-12-05"
   },
   "/zh/disease/hyperthyroidism/": {
@@ -7208,7 +7208,7 @@
     "date": "2026-12-05"
   },
   "/zh/disease/ruptured-spleen/": {
-    "sha": "461529a118db5d92",
+    "sha": "39d62854c6d315d2",
     "date": "2026-12-05"
   },
   "/zh/disease/shin-splints/": {
@@ -7260,11 +7260,11 @@
     "date": "2026-12-05"
   },
   "/zh/exam/abdominal-ct/": {
-    "sha": "1170268951bfb763",
+    "sha": "4537354ba5792375",
     "date": "2026-12-05"
   },
   "/zh/exam/abdominal-ultrasound/": {
-    "sha": "c08268a757fd2a7d",
+    "sha": "2084a693160705e0",
     "date": "2026-12-05"
   },
   "/zh/exam/ambulatory-bp/": {
@@ -7280,7 +7280,7 @@
     "date": "2026-12-05"
   },
   "/zh/exam/blood-biochemistry/": {
-    "sha": "98cf64bcd40f29ec",
+    "sha": "89f680539351ddf1",
     "date": "2026-12-05"
   },
   "/zh/exam/blood-glucose/": {
@@ -7288,7 +7288,7 @@
     "date": "2026-12-05"
   },
   "/zh/exam/blood-routine/": {
-    "sha": "721c279ab3d15a92",
+    "sha": "2fd04111edeaa937",
     "date": "2026-12-05"
   },
   "/zh/exam/bone-density-scan/": {
@@ -7600,11 +7600,11 @@
     "date": "2026-12-05"
   },
   "/zh/pain/referred-pain/": {
-    "sha": "16ef76670eb935fa",
+    "sha": "91d22a564a3bb22f",
     "date": "2026-12-05"
   },
   "/zh/pain/sharp-pain/": {
-    "sha": "aa76354a392990a0",
+    "sha": "d548b2ead01fc716",
     "date": "2026-12-05"
   },
   "/zh/pain/spreading-pain/": {
@@ -7620,7 +7620,7 @@
     "date": "2026-12-05"
   },
   "/zh/pain/tenderness/": {
-    "sha": "15c1e09421862c2b",
+    "sha": "ecf37dfbe808431a",
     "date": "2026-12-05"
   },
   "/zh/pain/throbbing-pain/": {
@@ -7640,7 +7640,7 @@
     "date": "2026-12-01"
   },
   "/zh/symptom/appetite-loss/": {
-    "sha": "69c35cc2d0253d23",
+    "sha": "e848b3e0857ed2b5",
     "date": "2026-12-05"
   },
   "/zh/symptom/arm-hand-pain/": {
@@ -7708,7 +7708,7 @@
     "date": "2026-12-05"
   },
   "/zh/symptom/epigastric-pain/": {
-    "sha": "6901cec42ada0ce9",
+    "sha": "eef0e0b5f4aeb049",
     "date": "2026-12-05"
   },
   "/zh/symptom/eye-irritation/": {
@@ -7736,7 +7736,7 @@
     "date": "2026-12-05"
   },
   "/zh/symptom/fever/": {
-    "sha": "5b8ea33bee69fc21",
+    "sha": "42d3e84d6daecbba",
     "date": "2026-12-05"
   },
   "/zh/symptom/flank-pain/": {
@@ -7788,7 +7788,7 @@
     "date": "2026-12-05"
   },
   "/zh/symptom/jaundice/": {
-    "sha": "eb2be36fac0b60f4",
+    "sha": "e430c0ecf86d17f6",
     "date": "2026-12-05"
   },
   "/zh/symptom/joint-pain/": {
@@ -7840,7 +7840,7 @@
     "date": "2026-12-05"
   },
   "/zh/symptom/nausea-vomiting/": {
-    "sha": "08fddade5d520a28",
+    "sha": "49c2b32907fa302c",
     "date": "2026-12-05"
   },
   "/zh/symptom/neck-pain/": {
@@ -7892,7 +7892,7 @@
     "date": "2026-12-05"
   },
   "/zh/symptom/ruq-pain/": {
-    "sha": "e1d982209d92d0bd",
+    "sha": "f21affd9a0ae88cc",
     "date": "2026-12-05"
   },
   "/zh/symptom/shortness-of-breath/": {
@@ -7900,7 +7900,7 @@
     "date": "2026-12-05"
   },
   "/zh/symptom/shoulder-pain/": {
-    "sha": "5c42e2774248265f",
+    "sha": "78b3fa2949f5e805",
     "date": "2026-12-05"
   },
   "/zh/symptom/skin-band-pain/": {
@@ -7928,7 +7928,7 @@
     "date": "2026-12-05"
   },
   "/zh/symptom/sweating/": {
-    "sha": "33ca3b8581037b5b",
+    "sha": "78c9cb7a7e41e8b9",
     "date": "2026-12-05"
   },
   "/zh/symptom/tailbone-pain/": {
@@ -7972,11 +7972,11 @@
     "date": "2026-12-05"
   },
   "/zh/vital/blood-pressure/": {
-    "sha": "d89df0688f420d78",
+    "sha": "7a36efc1ba956d81",
     "date": "2026-12-05"
   },
   "/zh/vital/body-temperature/": {
-    "sha": "2686ced6218b23d3",
+    "sha": "34fa49dd534d580b",
     "date": "2026-12-05"
   },
   "/zh/vital/body-weight/": {
