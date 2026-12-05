@@ -15,7 +15,7 @@ import { DEPARTMENT_IDS, type DepartmentId } from '../../../domain/departments';
 import { loadContent } from '../../../i18n/content';
 import type { Disease } from '../../../domain/types';
 import { fill } from '../../../i18n/format';
-import { hospitalTeam } from '../../../i18n/hospital-team';
+import { orderedCareRoutes } from '../../../domain/care';
 import { departmentLanding } from '../../../lib/landing';
 import { shortName } from '../../../lib/names';
 import { seo } from '../../../lib/seo';
@@ -30,7 +30,7 @@ const { locale } = Astro.props as { locale: Locale };
 const content = loadContent(locale);
 const page = departmentLanding(id, content, locale);
 const diseases = page.diseases.map((x) => x.disease);
-const { terms, landing, site } = ui(locale);
+const { terms, landing, site, doctor } = ui(locale);
 const t = landing.department;
 const name = terms.departments[id];
 const unavailable = content.care.unavailableDepartments.includes(id);
@@ -52,10 +52,10 @@ else if (diseases.length === 1) lede = t.ledeOne(total, names(diseases), name);
 else lede = t.ledeMany(total, diseases.length, firsts, name);
 
 const rows = page.diseases.map(({ disease, role, routeDetails }) => {
-  const specialty = disease.careRoute.specialties.find((s) => s.department === id);
+  const referral = orderedCareRoutes(disease.careRoute).some(({ specialties }) => specialties.some((s) => s.department === id && s.access === 'referral'));
   let tag = t.role[role];
-  if (role === 'after-emergency') tag = hospitalTeam[locale];
-  else if (specialty?.access === 'referral') tag = content.care.labels.referral;
+  if (role === 'after-emergency') tag = doctor.hospitalTeam;
+  else if (role !== 'first' && referral) tag = content.care.labels.referral;
   return {
     disease, tag,
     note: landing.labels(disease.symptoms.slice(0, 4).map((s) => symptomById.get(s.symptom)!.name)),

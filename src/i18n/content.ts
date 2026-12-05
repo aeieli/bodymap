@@ -1,8 +1,9 @@
 import { z } from 'zod';
 import { indexContent, type ContentIndex } from '../domain/content-index';
 import { loadBaseContent, VitalSchema, type Content } from '../domain/schema';
-import { CareProfileSchema, CareRouteSchema, resolveCare, type CareProfile } from '../domain/care';
+import { CareProfileSchema, DiseaseCareSchema, orderedCareRoutes, resolveDiseaseCare, type CareProfile } from '../domain/care';
 import type { Disease, Exam, PainType, Source, Symptom, Vital } from '../domain/types';
+import { ui } from './ui';
 import { CONTENT_SOURCE_LOCALE, LOCALES, type Locale } from './locales';
 
 // Shared concept ids, anatomy and animations come from the base. Country guidance is required locally.
@@ -16,7 +17,7 @@ const sources = z.array(z.strictObject({ title: text, url: https })).min(1);
 
 const DiseaseOverlay = z.strictObject({
   name: text,
-  careRoute: CareRouteSchema,
+  careRoute: DiseaseCareSchema,
   exams: z.array(text),
   symptomNotes: z.record(z.string(), text),
   signs: texts,
@@ -111,10 +112,10 @@ function localizeDisease(d: Disease, o: Overlay<'diseases'>, where: string, loca
     if (!d.symptoms.some((s) => s.symptom === key)) problems.add(where, `Unknown linked symptom "${key}"`);
   }
   for (const id of o.exams) if (!exams.has(id)) problems.add(where, `Unknown exam id "${id}"`);
-  if (o.careRoute.urgency === 'emergency' && !o.redFlags.length) problems.add(where, 'an emergency disease needs red flags');
+  if (orderedCareRoutes(o.careRoute).some((route) => route.urgency === 'emergency') && !o.redFlags.length) problems.add(where, 'an emergency disease needs red flags');
   let route;
   try {
-    route = resolveCare(o.careRoute, care, locale);
+    route = resolveDiseaseCare(o.careRoute, care, ui(locale).doctor.hospitalTeam);
   } catch (error) {
     problems.add(where, String(error));
     return d;
@@ -180,7 +181,7 @@ export function localize(base: Content, locale: Locale, overlays: Overlays, care
   const parsed = CareProfileSchema.safeParse(careFile);
   if (!parsed.success) throw new Error(`${locale}/care: ${z.prettifyError(parsed.error)}`);
   const care = parsed.data;
-  if (locale === CONTENT_SOURCE_LOCALE) return { ...base, care, diseases: base.diseases.map((d) => ({ ...d, ...resolveCare(d.careRoute, care, locale) })) };
+  if (locale === CONTENT_SOURCE_LOCALE) return { ...base, care, diseases: base.diseases.map((d) => ({ ...d, ...resolveDiseaseCare(d.careRoute, care, ui(locale).doctor.hospitalTeam) })) };
   const problems = new Problems();
   const apply = <C extends Collection, T extends { id: string }>(
     collection: C,

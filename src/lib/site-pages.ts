@@ -4,6 +4,7 @@ import type { Content } from '../domain/schema';
 import type { ContentIndex } from '../domain/content-index';
 import type { Disease } from '../domain/types';
 import { REVIEWS } from './reviews';
+import { hasDetailedCare } from './care';
 
 // Every public page of one language, in the sitemap section it belongs to. The sitemaps, lastmod stamping and
 // check:pages all read this list, and check:pages fails when a built page is missing from it or a listed page was not
@@ -37,7 +38,7 @@ export function sitePages(content: Content & { index: ContentIndex }, locale: Lo
       page('diseases', `/disease/${d.id}/`, {
         country: content.care.country,
         guidance: content.care.guidance,
-        ...(d.care.distinctRoles ? { routeLabels: care.labels } : {}),
+        ...(hasDetailedCare(d) ? { routeLabels: care.labels } : {}),
         disease: d,
         symptoms: pick(symptoms, d.symptoms.map((s) => s.symptom)),
         exams: pick(exams, d.exams),
@@ -49,7 +50,7 @@ export function sitePages(content: Content & { index: ContentIndex }, locale: Lo
       const linked = related(index.bySymptom.get(s.id));
       // The page names pain types in its feeling groups and pain chips.
       const shown = pick(painTypes, [...(s.painTypes ?? []), ...linked.flatMap((d) => d.pain.map((p) => p.painType))]);
-      return page('symptoms', `/symptom/${s.id}/`, { symptom: s, diseases: linked, painTypes: shown, ...(linked.some((d) => d.care.distinctRoles) ? { routeLabels: care.labels } : {}) });
+      return page('symptoms', `/symptom/${s.id}/`, { symptom: s, diseases: linked, painTypes: shown, ...(linked.some(hasDetailedCare) ? { routeLabels: care.labels } : {}) });
     }),
     ...DEPARTMENT_IDS.map((id) => {
       const linked = related(index.byDepartment.get(id));
@@ -57,7 +58,7 @@ export function sitePages(content: Content & { index: ContentIndex }, locale: Lo
       return page('departments', `/department/${id}/`, {
         name: care.departmentLabels[id], unavailable, diseases: linked,
         ...(!linked.length ? { directoryIntro: care.copy.directoryIntro } : {}),
-        ...(!linked.length || linked.some((d) => d.care.distinctRoles) ? { routeLabels: care.labels, routeHelp: care.copy.routeHelp } : {}),
+        ...(!linked.length || linked.some(hasDetailedCare) ? { routeLabels: care.labels, routeHelp: care.copy.routeHelp } : {}),
       });
     }),
     ...exams.map((e) => page('exams', `/exam/${e.id}/`, { exam: e, diseases: related(index.byExam.get(e.id)) })),

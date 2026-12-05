@@ -24,7 +24,7 @@ interface FinderData {
   symptoms: Record<string, string>;
   symptomOrder: string[];
   departments: Record<string, string>;
-  timeframes?: Record<string, string>;
+  timeframes?: Record<string, string | null>;
   urgency: Record<Urgency, string>;
   painLevel: Record<PainLevelBand, string>;
   duration: Record<Duration, string>;
@@ -206,7 +206,9 @@ function fillRegionPanel(region: RegionId) {
       const pill = document.createElement('span');
       pill.className = 'pill';
       pill.dataset.urgency = disease.urgency;
-      pill.textContent = data.timeframes?.[disease.id] ?? data.urgency[disease.urgency];
+      const timeframe = data.timeframes?.[disease.id];
+      pill.hidden = timeframe === null;
+      pill.textContent = timeframe ?? data.urgency[disease.urgency];
       const dept = document.createElement('span');
       dept.className = 'rp-dept';
       dept.textContent = data.departments[disease.id] ?? '';
@@ -419,7 +421,7 @@ function renderResults() {
     ? fill(t.modelMismatch, { symptoms: mismatched.map((id) => data.symptoms[id]).join(t.symptomJoin) })
     : '';
   // The emergency notice already says to go now; the general warning would repeat it.
-  $<HTMLElement>('[data-alarm]').hidden = urgentShown || !results.some((r) => r.disease.urgency === 'emergency');
+  $<HTMLElement>('[data-alarm]').hidden = urgentShown;
   $<HTMLElement>('[data-heading]').textContent = state.region ? fill(t.headingAt, { name: name(state.region) }) : t.headingPicked;
 }
 

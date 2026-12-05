@@ -876,19 +876,30 @@
       "consumer": "https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/gallbladder-and-bile-duct-disorders/gallstones",
       "professional": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/cholelithiasis"
     },
-    "careRoute": {
-      "urgency": "emergency",
-      "first": {
-        "department": "emergency"
+    "careRoute": [
+      {
+        "condition": "Dolor intenso que no cede, fiebre o piel u ojos amarillos",
+        "urgency": "emergency",
+        "first": {
+          "department": "emergency"
+        },
+        "specialties": [
+          {
+            "department": "general-surgery",
+            "access": "referral"
+          }
+        ],
+        "timeframe": "Vaya ahora a urgencias hospitalarias"
       },
-      "specialties": [
-        {
-          "department": "general-surgery",
-          "access": "referral"
-        }
-      ],
-      "timeframe": "Vaya ahora a urgencias hospitalarias"
-    },
+      {
+        "condition": "Tras el ataque, si no hay señales de alarma",
+        "urgency": "routine",
+        "first": {
+          "service": "family-doctor"
+        },
+        "specialties": []
+      }
+    ],
     "exams": [
       "abdominal-ultrasound",
       "blood-routine",

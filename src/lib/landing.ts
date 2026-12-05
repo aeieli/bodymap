@@ -1,4 +1,4 @@
-import { careDetails } from './care';
+import { careDetails, hasDetailedCare } from './care';
 import type { ContentIndex } from '../domain/content-index';
 import { DEPARTMENT_IDS, type DepartmentId } from '../domain/departments';
 import type { Content } from '../domain/schema';
@@ -128,13 +128,13 @@ export function symptomNote(disease: Disease, symptomId: string): string | null 
   return disease.symptoms.find((s) => s.symptom === symptomId)?.note ?? null;
 }
 
-// Where a department sits in a disease's list of departments to try. Disease.departments puts 急诊 first exactly when
-// the disease is an emergency, and lists 急诊 later when only a severe episode needs it.
+// A first contact takes priority if a department serves different roles across routes.
 export type DepartmentRole = 'first' | 'after-emergency' | 'alternative' | 'when-severe';
 
 export function departmentRole(disease: Disease, id: DepartmentId): DepartmentRole {
-  if (disease.care.steps[0]?.department === id) return 'first';
-  if (disease.urgency === 'emergency') return 'after-emergency';
+  const routes = disease.conditionalCare ?? [disease];
+  if (routes.some(({ care }) => care.steps[0]?.department === id)) return 'first';
+  if (routes.some((route) => route.urgency === 'emergency' && route.departments.includes(id))) return 'after-emergency';
   if (id === 'emergency') return 'when-severe';
   return 'alternative';
 }
@@ -154,7 +154,7 @@ export function departmentLanding(id: DepartmentId, content: Indexed, locale: Lo
     diseases: diseases.map((disease) => ({
       disease,
       role: departmentRole(disease, id),
-      routeDetails: disease.care.distinctRoles ? careDetails(disease, content.care) : undefined,
+      routeDetails: hasDetailedCare(disease) ? careDetails(disease, content.care) : undefined,
     })),
     symptoms: tally(diseases, (d) => d.symptoms.map((s) => s.symptom), content.symptoms),
     exams: tally(diseases, (d) => d.exams, content.exams),

@@ -10,7 +10,7 @@ import { REGIONS } from '../../../domain/regions';
 import { DURATIONS, ONSETS, PAIN_LEVEL_MAX } from '../../../domain/types';
 import { loadContent } from '../../../i18n/content';
 import { loadClipManifest } from '../../../lib/clips';
-import { finderCare } from '../../../lib/care';
+import { finderCare, hasDetailedCare } from '../../../lib/care';
 import { shortName } from '../../../lib/names';
 import { posterPoint } from '../../../lib/poster';
 
@@ -60,7 +60,9 @@ const finderData = {
   symptomOrder: symptomOrder.map((s) => s.id),
   departments: Object.fromEntries(diseases.map((d) => [d.id, finderCare(d)])),
   urgency: t.terms.urgency,
-  ...(diseases.some((d) => d.careRoute.timeframe) ? { timeframes: Object.fromEntries(diseases.filter((d) => d.careRoute.timeframe).map((d) => [d.id, d.care.timeframe])) } : {}),
+  timeframes: Object.fromEntries(diseases.flatMap<[string, string | null]>((d) =>
+    d.conditionalCare ? [[d.id, null]] : !Array.isArray(d.careRoute) && d.careRoute.timeframe ? [[d.id, d.care.timeframe]] : [],
+  )),
   painLevel: t.terms.painLevel,
   duration: t.terms.duration,
   facingHeading: t.terms.facingHeading,
@@ -437,9 +439,9 @@ const posters = manifest?.body ?? null;
                 <div class="result-head">
                   <div class="result-title">
                     <h3>{shortName(disease.name)}</h3>
-                    <span class="pill" data-urgency={disease.urgency}>
+                    {!disease.conditionalCare && <span class="pill" data-urgency={disease.urgency}>
                       {disease.care.timeframe}
-                    </span>
+                    </span>}
                   </div>
                   <span class="match" data-match />
                 </div>
@@ -450,7 +452,7 @@ const posters = manifest?.body ?? null;
                       <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M4 20V9l8-5 8 5v11H4z M10 20v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
                       </svg>
-                      {disease.care.distinctRoles ? care.labels.start : f.results.departments}
+                      {hasDetailedCare(disease) ? care.labels.start : f.results.departments}
                     </span>
                     <span class="fact-dept">{departments}</span>
                   </div>

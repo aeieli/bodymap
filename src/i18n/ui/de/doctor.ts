@@ -1,6 +1,7 @@
 import type { Dict } from '../types';
 
 export const doctor: Dict['doctor'] = {
+  hospitalTeam: 'Behandelndes Klinikteam',
   emergencyTitle: 'Wann Sie sofort den Notruf 112 wählen oder in die Notaufnahme müssen',
   soonTitle: 'Lassen Sie diese Anzeichen rasch ärztlich abklären. Wenn es außerhalb der Sprechzeiten nicht warten kann, wählen Sie 116117.',
   emergencyEmpty: 'Bei einer plötzlichen schweren Verschlechterung wählen Sie 112 oder gehen Sie sofort in die Notaufnahme. Bei dringenden Beschwerden außerhalb der Sprechzeiten hilft 116117.',

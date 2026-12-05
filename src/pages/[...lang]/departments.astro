@@ -7,6 +7,7 @@ import Layout from '../../layouts/Layout.astro';
 import { DEPARTMENT_IDS } from '../../domain/departments';
 import { loadContent } from '../../i18n/content';
 import { byUrgency } from '../../lib/landing';
+import { careSummary, hasDetailedCare } from '../../lib/care';
 import { shortName } from '../../lib/names';
 
 export const getStaticPaths = () => langParams();
@@ -21,7 +22,8 @@ const available = DEPARTMENT_IDS.filter((id) => !care.unavailableDepartments.inc
 const entries = available.map((id) => {
   const diseases = byUrgency(index.byDepartment.get(id) ?? [], locale);
   const shown = diseases.slice(0, 3).map((d) => shortName(d.name));
-  const routes = diseases.some((d) => d.care.distinctRoles) ? diseases.slice(0, 3).map((d) => `${shortName(d.name)} · ${d.care.steps.map((s) => s.label).join(' → ')}`).join(' / ') : undefined;
+  const examples = diseases.filter((d, i) => i < 3 || d.conditionalCare);
+  const routes = diseases.some(hasDetailedCare) ? examples.map((d) => `${shortName(d.name)} · ${careSummary(d)}`).join(' / ') : undefined;
   return { href: `/department/${id}/`, label: terms.departments[id], hint: routes ?? t.hint(shown, diseases.length) };
 });
 ---

@@ -34,6 +34,7 @@ const date = z.iso.date();
 const specialty = z.string().refine((v) => MEDICAL_SPECIALTIES.some((s) => v === `https://schema.org/${s}`), 'a schema.org MedicalSpecialty');
 const typed = (type: string) => z.literal(type);
 const refTo = (type: string) => z.strictObject({ '@type': typed(type), name, url: siteUrl });
+const conditionRef = refTo('MedicalCondition').extend({ description: name.optional() });
 
 const MedicalCondition = z.strictObject({
   '@type': typed('MedicalCondition'),
@@ -62,7 +63,7 @@ const MedicalTest = z.strictObject({
   name,
   description: name,
   url: siteUrl,
-  usedToDiagnose: z.array(refTo('MedicalCondition')),
+  usedToDiagnose: z.array(conditionRef),
   relevantSpecialty: z.array(specialty).min(1).optional(),
 });
 
@@ -83,7 +84,7 @@ const WebPage = z.strictObject({
   lastReviewed: date.optional(),
   reviewedBy: z.strictObject({ '@type': typed('Person'), name, jobTitle: name }).optional(),
   specialty: specialty.optional(),
-  about: z.union([MedicalCondition, MedicalSymptom, MedicalTest, Pain, Vital, z.array(refTo('MedicalCondition')).min(1)]).optional(),
+  about: z.union([MedicalCondition, MedicalSymptom, MedicalTest, Pain, Vital, z.array(conditionRef).min(1)]).optional(),
   citation: z.array(z.strictObject({ '@type': typed('CreativeWork'), name, url: z.url({ protocol: /^https$/ }) })).min(1).optional(),
 }).refine((page) => page['@type'] !== 'MedicalWebPage' || page.about !== undefined, 'MedicalWebPage identifies its subject');
 

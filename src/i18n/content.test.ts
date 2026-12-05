@@ -93,6 +93,21 @@ describe('localized content', () => {
     expect(() => localize(base, 'en', o)).toThrow(/must send people to the emergency department first/);
   });
 
+  it('requires conditions and validates each route even when another route is valid', () => {
+    const o = english();
+    const emergency = { condition: 'During an attack', urgency: 'emergency', first: { department: 'emergency' }, specialties: [] };
+    const routine = { condition: 'After the attack', urgency: 'routine', first: { service: 'family-doctor' }, specialties: [] };
+    const record = o.diseases['gallstones-cholecystitis']!;
+    record.careRoute = [routine, emergency];
+    const disease = localize(base, 'en', o).diseases.find((d) => d.id === 'gallstones-cholecystitis')!;
+    expect(disease.conditionalCare?.map((route) => route.condition)).toEqual([emergency.condition, routine.condition]);
+    expect(disease.departments).toEqual(['emergency', 'general-practice']);
+    record.careRoute = [emergency, { ...routine, condition: ' ' }];
+    expect(() => localize(base, 'en', o)).toThrow(/careRoute\[1\]\.condition/);
+    record.careRoute = [emergency, { ...routine, first: { service: 'missing' } }];
+    expect(() => localize(base, 'en', o)).toThrow(/Unknown care service "missing"/);
+  });
+
   it('rejects duplicate band ids and references outside the local BP record', () => {
     const o = english();
     const bp = o.vitals['blood-pressure']!;

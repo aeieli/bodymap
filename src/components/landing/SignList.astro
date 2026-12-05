@@ -5,6 +5,7 @@ import type { Attributed } from '../../lib/landing';
 import { shortName } from '../../lib/names';
 
 interface Props {
+  id?: string;
   tone: 'emergency' | 'soon';
   title: string;
   signs: readonly Attributed[];
@@ -13,7 +14,7 @@ interface Props {
   /** Names which disease each sign comes from; off when the page is about one disease's signs only. */
   credit?: boolean;
 }
-const { tone, title, signs, empty, credit = true } = Astro.props;
+const { id, tone, title, signs, empty, credit = true } = Astro.props;
 // A long list folds after the first few, so on a phone the rest of the page is not pushed far down; the folded signs
 // stay in the HTML.
 const SHOWN = 6;
@@ -22,7 +23,7 @@ const folded = signs.slice(shown.length);
 const t = ui(splitLocale(Astro.url.pathname).locale).landing.signs;
 ---
 
-<div class="signs" data-tone={tone}>
+<div class="signs" data-tone={tone} id={id}>
   <h2>{title}</h2>
   {
     signs.length ? (
@@ -58,6 +59,7 @@ const t = ui(splitLocale(Astro.url.pathname).locale).landing.signs;
 <style>
   .signs {
     border-radius: 20px;
+    scroll-margin-top: 88px;
     padding: 22px;
     display: flex;
     flex-direction: column;

@@ -6,7 +6,8 @@ import symptomsJson from '../content/symptoms.json';
 import vitalsJson from '../content/vitals.json';
 import { CHAPTER_IDS } from './chapters';
 import zhCare from '../content/i18n/zh/care.json';
-import { CareProfileSchema, CareRouteSchema, resolveCare, type CareProfile } from './care';
+import { CareProfileSchema, DiseaseCareSchema, orderedCareRoutes, resolveDiseaseCare, type CareProfile } from './care';
+import { doctor } from '../i18n/ui/zh/doctor';
 import { LANCINATE_FLASH_SEC } from './evaluate';
 import { confusableWith, PAIN_GROUPS } from './pain-groups';
 import { patternRegions } from './pattern-regions';
@@ -164,7 +165,7 @@ const diseaseSchema = (profile: CareProfile) => z
     pain: z.array(DiseasePainSchema),
     course: z.object(PainCourseShape).optional(),
     vitals: z.array(id),
-    careRoute: CareRouteSchema,
+    careRoute: DiseaseCareSchema,
     exams: z.array(id),
     redFlags: z.array(text),
     seeDoctorSoon: z.array(text),
@@ -176,7 +177,7 @@ const diseaseSchema = (profile: CareProfile) => z
     for (const key of Object.keys(disease.symptomNotes)) {
       if (!disease.symptoms.some((s) => s.symptom === key)) ctx.addIssue({ code: 'custom', path: ['symptomNotes', key], message: 'Unknown linked symptom' });
     }
-    if (disease.careRoute.urgency === 'emergency' && disease.redFlags.length === 0) {
+    if (orderedCareRoutes(disease.careRoute).some((route) => route.urgency === 'emergency') && disease.redFlags.length === 0) {
       ctx.addIssue({ code: 'custom', path: ['redFlags'], message: 'an emergency disease needs red flags' });
     }
     if (disease.pain.length === 0 && !disease.course) {
@@ -196,7 +197,7 @@ const diseaseSchema = (profile: CareProfile) => z
   })
   .transform(({ symptomNotes, ...disease }, ctx): Disease => {
     try {
-      return { ...disease, symptoms: disease.symptoms.map(({ symptom }) => ({ symptom, note: symptomNotes[symptom] })), ...resolveCare(disease.careRoute, profile, 'zh') };
+      return { ...disease, symptoms: disease.symptoms.map(({ symptom }) => ({ symptom, note: symptomNotes[symptom] })), ...resolveDiseaseCare(disease.careRoute, profile, doctor.hospitalTeam) };
     } catch (error) {
       ctx.addIssue({ code: 'custom', path: ['careRoute'], message: String(error) });
       return z.NEVER;

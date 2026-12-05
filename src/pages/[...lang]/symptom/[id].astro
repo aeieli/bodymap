@@ -18,7 +18,8 @@ import { PICKABLE_REGIONS } from '../../../domain/region-pick';
 import { loadContent } from '../../../i18n/content';
 import type { Disease, Symptom } from '../../../domain/types';
 import { symptomLanding, symptomNote } from '../../../lib/landing';
-import { careDetails } from '../../../lib/care';
+import { orderedCareRoutes } from '../../../domain/care';
+import { careDetails, hasDetailedCare } from '../../../lib/care';
 import { shortName } from '../../../lib/names';
 import { ogImage } from '../../../lib/og';
 import { seo } from '../../../lib/seo';
@@ -59,11 +60,11 @@ const answer =
   (diseases.length === 1 ? t.answerOne(symptom.name, names(diseases)) : t.answerMany(symptom.name, names(diseases.slice(0, 3)), diseases.length)) +
   (urgent.length ? t.answerUrgent(names(urgent)) : '');
 
-const hasServices = diseases.some((d) => d.care.distinctRoles);
+const hasServices = diseases.some(hasDetailedCare);
 const rows = diseases.map((d) => ({
   disease: d,
   note: symptomNote(d, symptom.id),
-  details: [...(d.care.distinctRoles ? careDetails(d, content.care) : [t.departments(d.care.steps.map((s) => s.label))]), t.exams(d.exams.slice(0, 3).map((id) => examById.get(id)!.name))],
+  details: [...(hasDetailedCare(d) ? careDetails(d, content.care) : [t.departments(d.care.steps.map((s) => s.label))]), t.exams(d.exams.slice(0, 3).map((id) => examById.get(id)!.name))],
 }));
 
 const usedFor = (examId: string) => diseases.filter((d) => d.exams.includes(examId));
@@ -72,10 +73,10 @@ const examItems = page.exams.map(({ item }) => ({
   label: item.name,
   meta: t.examMeta(names(usedFor(item.id)), item.plain),
 }));
-const specialtyIds = new Set(diseases.flatMap((d) => [
-  ...('department' in d.careRoute.first ? [d.careRoute.first.department] : []),
-  ...d.careRoute.specialties.map((s) => s.department),
-]));
+const specialtyIds = new Set(diseases.flatMap((d) => orderedCareRoutes(d.careRoute).flatMap(({ first, specialties }) => [
+  ...('department' in first ? [first.department] : []),
+  ...specialties.map((s) => s.department),
+])));
 const departmentItems = page.departments.filter(({ item }) => specialtyIds.has(item.id)).map(({ item, count }) => ({
   href: `/department/${item.id}/`,
   label: terms.departments[item.id],
@@ -104,6 +105,7 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
   <LandingShell crumbs={crumbs} heading={heading} asideFirst>
     <Fragment slot="lede">
       {aliases.length > 0 && <p class="aliases">{t.aliases(aliases)}</p>}
+      {page.emergency.length > 0 && <p class="lede"><a class="emergency-link" href="#emergency-signs">{t.emergencyTitle}</a></p>}
       <p class="lede">{answer}</p>
     </Fragment>
 
@@ -169,6 +171,7 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
 
     <Fragment slot="aside">
       <SignList
+        id="emergency-signs"
         tone="emergency"
         title={t.emergencyTitle}
         signs={page.emergency}
@@ -207,6 +210,11 @@ const highlight = symptom.regions.map((region) => ({ region, level: 0.85 }));
 </script>
 
 <style>
+  .emergency-link {
+    color: var(--red-ink);
+    font-weight: 700;
+  }
+
   .aliases {
     margin: 0;
     font-size: 15px;

@@ -7,7 +7,7 @@
 // a test fails when the committed file is stale.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { resolveCare } from '../../src/domain/care.ts';
+import { resolveDiseaseCare } from '../../src/domain/care.ts';
 import { CHAPTER_IDS } from '../../src/domain/chapters.ts';
 import { doctor as doctorDe } from '../../src/i18n/ui/de/doctor.ts';
 import { doctor as doctorEn } from '../../src/i18n/ui/en/doctor.ts';
@@ -45,8 +45,12 @@ function courseText({ severity: { min, max }, onset, duration }) {
   return `痛的程度 ${level} 分；${terms.onset[onset]}；${duration.map((d) => terms.duration[d]).join('、')}`;
 }
 
+function conditionRoutes(conditionalCare) {
+  return conditionalCare?.map(({ condition, care }) => [condition, care.timeframe, care.steps.map((step) => step.label).join(' → ')].join(' · '));
+}
+
 function diseaseSection(disease, symptomZh, examZh, painTypeZh, care) {
-  const route = resolveCare(disease.careRoute, care, 'zh');
+  const route = resolveDiseaseCare(disease.careRoute, care, doctor.hospitalTeam);
   return [
     `### ${disease.name}（\`${disease.id}\`）`,
     '',
@@ -60,8 +64,10 @@ function diseaseSection(disease, symptomZh, examZh, painTypeZh, care) {
     ...block(
       '就诊',
       checklist([
-        `紧急程度：${route.care.timeframe}`,
-        `挂号科室（按先后）：${route.care.steps.map((s) => s.label).join('、')}`,
+        ...(conditionRoutes(route.conditionalCare) ?? [
+          `紧急程度：${route.care.timeframe}`,
+          `挂号科室（按先后）：${route.care.steps.map((s) => s.label).join('、')}`,
+        ]),
         `常做检查（常先做的在前）：${disease.exams.map((e) => examZh.get(e)).join('、')}`,
       ]),
     ),
@@ -129,16 +135,16 @@ function translationIntro(code, name) {
 }
 
 // en is the overlay of one language; doctorText its general pain-term advice; intro the heading lines.
-function englishSection({ painTypes, symptoms, exams, diseases, vitals }, en, doctorText = doctorEn, intro = ENGLISH_INTRO, locale = 'en') {
+function englishSection({ painTypes, symptoms, exams, diseases, vitals }, en, doctorText = doctorEn, intro = ENGLISH_INTRO) {
   const lines = [...intro];
   const symptomName = new Map(symptoms.map((s) => [s.id, en.symptoms[s.id].name]));
   for (const disease of diseases) {
     const o = en.diseases[disease.id];
-    const route = resolveCare(o.careRoute, en.care, locale);
+    const route = resolveDiseaseCare(o.careRoute, en.care, doctorText.hospitalTeam);
     lines.push(
       `### ${o.name} (\`${disease.id}\`)`,
       '',
-      ...block('Care', checklist([route.care.timeframe, route.care.steps.map((s) => s.label).join(' → ')])),
+      ...block('Care', checklist(conditionRoutes(route.conditionalCare) ?? [route.care.timeframe, route.care.steps.map((s) => s.label).join(' → ')])),
       ...block('Tests in order', checklist(o.exams.map((id) => en.exams[id].name))),
       ...block('Symptom notes', checklist(Object.entries(o.symptomNotes).map(([id, note]) => `${symptomName.get(id)}: ${note}`))),
       ...block('Signs', checklist(o.signs)),
@@ -268,7 +274,7 @@ export function readContent() {
 
 /** One language's checklist file, in the layout of the English section. */
 export function renderTranslationReview(content, overlay, { code, name, doctor: doctorText }) {
-  return `${englishSection(content, overlay, doctorText, translationIntro(code, name), code).join('\n').trimEnd()}\n`;
+  return `${englishSection(content, overlay, doctorText, translationIntro(code, name)).join('\n').trimEnd()}\n`;
 }
 
 /** The English overlay files, by collection. */

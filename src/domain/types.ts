@@ -1,4 +1,4 @@
-import type { CareRoute, resolveCare } from './care';
+import type { DiseaseCare, resolveDiseaseCare } from './care';
 import type { ChapterId } from './chapters';
 import type { DepartmentId } from './departments';
 import type { Sex } from './sex';
@@ -179,10 +179,11 @@ export interface Disease {
   // but not what kind of pain), so level, onset and duration answers still reorder it.
   course?: PainCourse;
   vitals: readonly string[];
-  careRoute: CareRoute;
-  care: ReturnType<typeof resolveCare>['care'];
+  careRoute: DiseaseCare;
+  care: ReturnType<typeof resolveDiseaseCare>['care'];
+  conditionalCare?: ReturnType<typeof resolveDiseaseCare>['conditionalCare'];
   urgency: Urgency;
-  // Outpatient departments in the order to try; 'emergency' first exactly when urgency is 'emergency'.
+  // All linked departments, in route order.
   departments: readonly DepartmentId[];
   // Usual first exam first.
   exams: readonly string[];

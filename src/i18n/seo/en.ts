@@ -1,3 +1,4 @@
+import { orderedCareRoutes } from '../../domain/care';
 import type { DepartmentId } from '../../domain/departments';
 import care from '../../content/i18n/en/care.json' with { type: 'json' };
 import type { Disease, Exam, PainType, Symptom, Vital } from '../../domain/types';
@@ -50,8 +51,8 @@ const DEPARTMENT_NAMES: Partial<Record<DepartmentId, string>> = {
 const departmentName = (id: DepartmentId) => DEPARTMENT_NAMES[id] ?? lower(shortName(DEPARTMENTS[id]));
 const departmentList = (ids: readonly DepartmentId[]) => list(ids.slice(0, 2).map(departmentName), 'or');
 const conditionName = (disease: Disease) => lower(shortName(disease.name));
-const startsWithAmbulance = ({ careRoute: { first } }: Disease) =>
-  'service' in first && first.service === 'ambulance';
+const startsWithAmbulance = ({ careRoute }: Disease) =>
+  orderedCareRoutes(careRoute).some(({ first }) => 'service' in first && first.service === 'ambulance');
 
 /** Show progressively shorter examples so the surrounding sentence can fit. */
 function examples(diseases: readonly Disease[], max: number): string[] {
@@ -92,7 +93,7 @@ function diseaseDescription(disease: Disease, symptoms: ReadonlyMap<string, Symp
     ? distinctSigns.map((_, i) => `${name} can cause ${examplesList(distinctSigns.slice(0, distinctSigns.length - i))}.`)
     : [`This guide covers ${lower(name)} and how doctors evaluate it.`];
   const start = disease.care.steps[0]!;
-  const timeframe = disease.careRoute.timeframe;
+  const timeframe = orderedCareRoutes(disease.careRoute)[0]!.timeframe;
   const action = startsWithAmbulance(disease) ? 'Call 911 right away.'
     : emergency ? 'Get emergency care right away.'
     : '';

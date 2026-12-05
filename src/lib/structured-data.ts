@@ -3,7 +3,7 @@ import type { Disease, Exam, RegionId, Source, Symptom, Vital } from '../domain/
 import { loadContent } from '../i18n/content';
 import { LOCALES, localePath, type Locale } from '../i18n/locales';
 import { ui } from '../i18n/ui';
-import { careDetails, routesFor } from './care';
+import { careDetails, hasDetailedCare, routesFor } from './care';
 import { aliasName, shortName } from './names';
 import type { Review } from './reviews';
 
@@ -158,7 +158,10 @@ export function vitalAbout(vital: Vital, locale: Locale): JsonLdNode {
   return { '@type': 'MedicalEntity', name: vital.name, url: pageUrl(`/vital/${vital.id}/`, locale) };
 }
 
-const conditionRef = (d: Disease, locale: Locale): JsonLdNode => ({ '@type': 'MedicalCondition', name: shortName(d.name), url: pageUrl(`/disease/${d.id}/`, locale) });
+const conditionRef = (d: Disease, locale: Locale): JsonLdNode => ({
+  '@type': 'MedicalCondition', name: shortName(d.name), url: pageUrl(`/disease/${d.id}/`, locale),
+  ...(d.conditionalCare ? { description: careDetails(d, loadContent(locale).care).join(' / ') } : {}),
+});
 const symptomRef = (s: Symptom, locale: Locale): JsonLdNode => ({ '@type': 'MedicalSymptom', name: s.name, url: pageUrl(`/symptom/${s.id}/`, locale) });
 const testRef = (e: Exam, locale: Locale): JsonLdNode => ({ '@type': 'MedicalTest', name: e.name, url: pageUrl(`/exam/${e.id}/`, locale) });
 
@@ -170,7 +173,7 @@ export function medicalCondition(disease: Disease, symptoms: readonly Symptom[],
     '@type': 'MedicalCondition',
     name,
     alternateName,
-    ...(disease.care.distinctRoles ? { description: careDetails(disease, loadContent(locale).care).join(' · ') } : {}),
+    ...(hasDetailedCare(disease) ? { description: careDetails(disease, loadContent(locale).care).join(disease.conditionalCare ? ' / ' : ' · ') } : {}),
     url: pageUrl(`/disease/${disease.id}/`, locale),
     ...(disease.icd11 ? { code: { '@type': 'MedicalCode', code: disease.icd11, codingSystem: 'ICD-11' } } : {}),
     signOrSymptom: symptoms.map((s) => symptomRef(s, locale)),
@@ -189,7 +192,7 @@ export function medicalSymptom(symptom: Symptom, departments: readonly Departmen
     '@type': 'MedicalSymptom',
     name: symptom.name,
     alternateName: [...symptom.aliases],
-    ...(diseases.some((d) => d.care.distinctRoles) ? { description: routesFor(diseases).map((d) => [shortName(d.name), ...careDetails(d, loadContent(locale).care)].join(' · ')).join(' / ') } : {}),
+    ...(diseases.some(hasDetailedCare) ? { description: routesFor(diseases).map((d) => [shortName(d.name), ...careDetails(d, loadContent(locale).care)].join(' · ')).join(' / ') } : {}),
     url: pageUrl(`/symptom/${symptom.id}/`, locale),
     ...(anatomy.length ? { associatedAnatomy: anatomy.map((r) => ({ '@type': 'AnatomicalStructure', name: ui(locale).terms.regions[r] })) } : {}),
     ...(specialty.length ? { relevantSpecialty: specialty } : {}),
