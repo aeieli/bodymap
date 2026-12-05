@@ -42,7 +42,7 @@ export const vital: Dict['vital'] = {
       heading: 'Blutdruck aus Praxis oder Klinik einordnen',
       top: 'Oberer Wert (systolisch)',
       bottom: 'Unterer Wert (diastolisch)',
-      result: 'Praxiswerte: {reading} · {band}. Ungewöhnlich niedrige Werte, besonders mit Schwindel oder Schwäche, ärztlich abklären lassen. Bei Bewusstlosigkeit sofort 112 wählen.',
+      result: 'Praxiswerte: {reading} · {band}.',
       split: 'Die beiden Zahlen liegen in verschiedenen Bereichen. Es zählt der höhere Bereich.',
       invalid: 'Prüfen Sie die Eingabe. Verwenden Sie ganze Zahlen: oben 60–300, unten 30–200. Die obere Zahl muss größer sein.',
     },

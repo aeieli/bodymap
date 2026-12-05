@@ -132,8 +132,10 @@ input::placeholder {
   font-weight: 600;
   line-height: 1.4;
   padding: 4px 10px;
-  border-radius: 999px;
-  white-space: nowrap;
+  /* Fully round on one line; a long local timeframe wraps into a rounded box instead of overflowing. */
+  border-radius: 14px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .pill[data-urgency='emergency'] {

@@ -515,6 +515,9 @@ const signs = emergencySigns.flatMap(([id, i]) => {
   }
 
   .tile-hint {
+    min-width: 0;
+    hyphens: auto;
+    overflow-wrap: anywhere;
     font-size: 13px;
     color: var(--muted);
     text-align: right;
